@@ -15,7 +15,7 @@ AP Psychology, Calculus AB, Calculus BC, Chemistry, Biology, Environmental Scien
 | Statistics            | `stats`  | `ap-statistics`            | 1, 2        | `kit.js` adds `histogram`, `dotplot`, and `boxplots`. Follows the revised course for the May 2027 exam.                                          |
 | Human Geography       | `hug`    | `ap-human-geography`       | 1, 2        | Each FRQ is worth 7 points.                                                                                                                      |
 | English Language      | `lang`   | `ap-english-language`      | 1, 2        | Passages are in `excerpts.js`. Essays use the 6-point rubric rows in `kit.js`. Unit and topic titles are Page One's, because the CED gives none. |
-| English Literature    | `lit`    | `ap-english-literature`    | 1           | Passages are in `excerpts.js`. Topic titles are Page One's.                                                                                      |
+| English Literature    | `lit`    | `ap-english-literature`    | 1, 2        | Passages are in `excerpts.js`. Topic titles are Page One's.                                                                                      |
 | Environmental Science | `apes`   | `ap-environmental-science` | 1 to 4      | Data in graphs is checked against the agency that cites it.                                                                                      |
 
 ## A topic
@@ -56,6 +56,8 @@ The CED gives the two courses the same topics in Units 1 to 8 except for a few t
 Check scope and exclusions in the Course and Exam Description first, and then compare with Fiveable, Albert, Khan Academy, and The Princeton Review where their pages describe the current exam. List in `sources.js` only pages that were read. Khan Academy pages often cannot be read by automated tools.
 
 ## Free-response questions
+
+A `source` block with `verse: true` is a poem. Each line of `text` stays on its own line, blank lines separate stanzas, a line that starts with spaces is indented, and every fifth line is numbered. The poems are in the `excerpts.js` of AP English Literature.
 
 `frq(unit, number, { title, headline, kind, prompt, blocks, parts, alternate, errors })` builds one question for a unit's `writing.js`. Each entry in a part's `points` is worth one point, and the build checks the total against the real exam: 9 for Calculus, 10 or 4 for Chemistry, 9 or 4 for Biology, 3, 4, or 6 for U.S. Government, 10 for Statistics, 7 for Human Geography, 6 for both English courses, 10 for Environmental Science, and 7 for Psychology (`FRQ_POINTS` in `scripts/lib/validate.mjs`).
 

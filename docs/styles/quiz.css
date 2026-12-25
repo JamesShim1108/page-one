@@ -955,6 +955,36 @@
 .source-excerpt blockquote p:last-child {
   margin-bottom: 0;
 }
+/* Poems: one line to a line. A line that is too long for the screen hangs, so that it
+   does not look like two lines. */
+.source-excerpt blockquote.verse {
+  padding-left: 1.75rem;
+}
+@media (max-width: 560px) {
+  .source-excerpt blockquote.verse {
+    padding-left: 1.4rem;
+    font-size: 0.94rem;
+  }
+}
+.verse-line {
+  position: relative;
+  display: block;
+  padding-left: 2.2em;
+  text-indent: -2.2em;
+}
+.verse-line.is-indented {
+  text-indent: -1.1em;
+}
+.verse-line[data-line]::before {
+  content: attr(data-line);
+  position: absolute;
+  left: -2em;
+  width: 1.6em;
+  text-indent: 0;
+  text-align: right;
+  font: 600 0.75rem/2.25 var(--sans);
+  color: var(--muted);
+}
 .source-citation,
 .source-note,
 .source-credit {

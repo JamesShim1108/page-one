@@ -1,0 +1,640 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-2",
+    "courseId": "lit",
+    "number": 2,
+    "title": "Poetry I",
+    "period": "Multiple-choice weighting 36–45% with Units 5 and 8",
+    "status": "ready",
+    "description": "Read poems by Shakespeare, Dickinson, Dunbar, Housman, Frost, and Millay. Learn who is speaking, where a poem turns, and what its comparisons carry.",
+    "quizzes": [
+      {
+        "id": "lit-2-practice",
+        "courseId": "lit",
+        "unitId": "lit-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q09"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-2-1-quiz",
+        "title": "Speaker and Situation topic quiz"
+      },
+      {
+        "id": "lit-2-2-quiz",
+        "title": "Lines and Stanzas topic quiz"
+      },
+      {
+        "id": "lit-2-3-quiz",
+        "title": "Contrasts and Shifts topic quiz"
+      },
+      {
+        "id": "lit-2-4-quiz",
+        "title": "Words That Do More topic quiz"
+      },
+      {
+        "id": "lit-2-5-quiz",
+        "title": "Simile and Metaphor topic quiz"
+      },
+      {
+        "id": "lit-2-6-quiz",
+        "title": "Writing About a Poem topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "lit-2-1",
+      "courseId": "lit",
+      "unitId": "lit-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Speaker and Situation",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Someone is talking. Before you ask what a poem means, ask who that is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-2-frq-1",
+        "title": "The caged bird",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-2-frq-2",
+        "title": "What the wind says",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-2-3",
+    "courseId": "lit",
+    "unitId": "lit-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Contrasts and Shifts",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Find the place where the poem turns. The meaning is usually waiting there."
+  },
+  "framework": null,
+  "contentRevision": "6c8171fdec565bab",
+  "questions": [
+    {
+      "id": "lit-2-3-q01",
+      "topicId": "lit-2-3",
+      "concept": "signals",
+      "difficulty": "easy",
+      "skill": "structure",
+      "prompt": "Which word is most likely to mark a shift in a poem?",
+      "choices": [
+        "Yet",
+        "The",
+        "And",
+        "Of"
+      ],
+      "correctAnswer": 0,
+      "explanation": "“Yet” tells you that what follows goes against what came before.",
+      "choiceExplanations": [
+        "“Yet” tells you that what follows goes against what came before.",
+        "This is too common to be a signal.",
+        "This usually adds more of the same.",
+        "This links two nouns."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for a word that turns.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-2-3-q02",
+      "topicId": "lit-2-3",
+      "concept": "road",
+      "difficulty": "easy",
+      "skill": "structure",
+      "prompt": "According to the second and third stanzas, how do the two roads compare?",
+      "choices": [
+        "One is much more worn than the other.",
+        "One is beautiful, and the other is ugly.",
+        "They are nearly alike.",
+        "One is a dead end."
+      ],
+      "correctAnswer": 2,
+      "explanation": "He calls them “about the same” and says that they “equally lay” in leaves.",
+      "choiceExplanations": [
+        "The passing there had worn them “really about the same.”",
+        "The other is “just as fair.”",
+        "He calls them “about the same” and says that they “equally lay” in leaves.",
+        "Neither end can be seen."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for words that compare.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "frost-road-not-taken",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "Robert Frost, “The Road Not Taken,” a poem in a collection published in 1916",
+          "citation": "Robert Frost, Mountain Interval (New York, 1916). Project Gutenberg eBook #29345.",
+          "text": "Two roads diverged in a yellow wood,\nAnd sorry I could not travel both\nAnd be one traveler, long I stood\nAnd looked down one as far as I could\nTo where it bent in the undergrowth;\n\nThen took the other, as just as fair,\nAnd having perhaps the better claim,\nBecause it was grassy and wanted wear;\nThough as for that the passing there\nHad worn them really about the same,\n\nAnd both that morning equally lay\nIn leaves no step had trodden black.\nOh, I kept the first for another day!\nYet knowing how way leads on to way,\nI doubted if I should ever come back.\n\nI shall be telling this with a sigh\nSomewhere ages and ages hence:\nTwo roads diverged in a wood, and I--\nI took the one less traveled by,\nAnd that has made all the difference.",
+          "note": "“Diverged” means split apart. “Hence” here means from now."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-2-3-q03",
+      "topicId": "lit-2-3",
+      "concept": "signals",
+      "difficulty": "easy",
+      "skill": "structure",
+      "prompt": "What is juxtaposition?",
+      "choices": [
+        "A change of tone in the middle of a poem",
+        "The repeating of a word",
+        "A comparison that uses “like” or “as”",
+        "Two unlike things placed side by side"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Nothing turns. The two things stand next to each other, and we compare them.",
+      "choiceExplanations": [
+        "This is a shift.",
+        "This is repetition.",
+        "This is a simile.",
+        "Nothing turns. The two things stand next to each other, and we compare them."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The word comes from “next to” and “place.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-2-3-q04",
+      "topicId": "lit-2-3",
+      "concept": "road",
+      "difficulty": "medium",
+      "skill": "structure",
+      "prompt": "What changes at the beginning of the last stanza?",
+      "choices": [
+        "The speaker goes back to try the other road.",
+        "The speaker leaps ahead to a later telling.",
+        "A second speaker begins to answer him.",
+        "The season turns from autumn to spring."
+      ],
+      "correctAnswer": 1,
+      "explanation": "“I shall be telling this . . . ages and ages hence” moves from the woods to the far future.",
+      "choiceExplanations": [
+        "He doubts that he will ever come back.",
+        "“I shall be telling this . . . ages and ages hence” moves from the woods to the far future.",
+        "There is only one voice.",
+        "No season is named here."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look at the verb tense.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "frost-road-not-taken",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "Robert Frost, “The Road Not Taken,” a poem in a collection published in 1916",
+          "citation": "Robert Frost, Mountain Interval (New York, 1916). Project Gutenberg eBook #29345.",
+          "text": "Two roads diverged in a yellow wood,\nAnd sorry I could not travel both\nAnd be one traveler, long I stood\nAnd looked down one as far as I could\nTo where it bent in the undergrowth;\n\nThen took the other, as just as fair,\nAnd having perhaps the better claim,\nBecause it was grassy and wanted wear;\nThough as for that the passing there\nHad worn them really about the same,\n\nAnd both that morning equally lay\nIn leaves no step had trodden black.\nOh, I kept the first for another day!\nYet knowing how way leads on to way,\nI doubted if I should ever come back.\n\nI shall be telling this with a sigh\nSomewhere ages and ages hence:\nTwo roads diverged in a wood, and I--\nI took the one less traveled by,\nAnd that has made all the difference.",
+          "note": "“Diverged” means split apart. “Hence” here means from now."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-2-3-q05",
+      "topicId": "lit-2-3",
+      "concept": "kinds",
+      "difficulty": "medium",
+      "skill": "structure",
+      "prompt": "What is contrasted in the two lines?",
+      "choices": [
+        "What is safe and dull with what is splendid",
+        "What is rich with what is poor",
+        "What is past with what is future",
+        "What is real with what is only a dream"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The houses are “safe” and “ugly.” The palace is “shining,” and it is “upon the sand,” where it cannot last.",
+      "choiceExplanations": [
+        "The houses are “safe” and “ugly.” The palace is “shining,” and it is “upon the sand,” where it cannot last.",
+        "The word “ugly” is about looks, and nothing is said of money.",
+        "Both houses stand now.",
+        "She invites us to come and see the palace."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "List the words that go with each building.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "millay-second-fig",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "Edna St. Vincent Millay, “Second Fig,” a poem published in 1920",
+          "citation": "Edna St. Vincent Millay, A Few Figs from Thistles (New York, 1922). Project Gutenberg eBook #4399.",
+          "text": "Safe upon the solid rock the ugly houses stand:\nCome and see my shining palace built upon the sand!"
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-2-3-q06",
+      "topicId": "lit-2-3",
+      "concept": "signals",
+      "difficulty": "medium",
+      "skill": "structure",
+      "prompt": "Where is the main shift in this sonnet, and what does it do?",
+      "choices": [
+        "In line 5, where he begins to describe the roses that she wears",
+        "In line 9, where he says that he does not like her voice",
+        "In line 13, where a list of faults turns into praise",
+        "In line 11, where he compares her to a goddess"
+      ],
+      "correctAnswer": 2,
+      "explanation": "“And yet by heaven” turns the poem around. He loves her as she is and does not need to lie.",
+      "choiceExplanations": [
+        "He says that he sees “no such roses” in her cheeks.",
+        "He says, “I love to hear her speak.”",
+        "“And yet by heaven” turns the poem around. He loves her as she is and does not need to lie.",
+        "He says that she “treads on the ground.”"
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find “and yet.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "shakespeare-sonnet-130",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "William Shakespeare, Sonnet 130, published in 1609",
+          "citation": "William Shakespeare, Shakespeare’s Sonnets (1609). Project Gutenberg eBook #1041.",
+          "text": "My mistress' eyes are nothing like the sun;\nCoral is far more red, than her lips red:\nIf snow be white, why then her breasts are dun;\nIf hairs be wires, black wires grow on her head.\nI have seen roses damask'd, red and white,\nBut no such roses see I in her cheeks;\nAnd in some perfumes is there more delight\nThan in the breath that from my mistress reeks.\nI love to hear her speak, yet well I know\nThat music hath a far more pleasing sound:\nI grant I never saw a goddess go,--\nMy mistress, when she walks, treads on the ground:\n  And yet by heaven, I think my love as rare,\n  As any she belied with false compare.",
+          "note": "“Dun” is a dull gray-brown. “Damask’d” means patterned in more than one color. “Belied with false compare” means described with untrue comparisons."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-2-3-q07",
+      "topicId": "lit-2-3",
+      "concept": "kinds",
+      "difficulty": "medium",
+      "skill": "structure",
+      "prompt": "Which two people does the poem set against each other?",
+      "choices": [
+        "A soldier who is brave and one who is a coward",
+        "An old soldier and a young one",
+        "A king and one of his subjects",
+        "Those who have won and one who has lost"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The winners cannot say what victory is. The dying soldier who has lost it understands it best.",
+      "choiceExplanations": [
+        "Nothing is said about courage.",
+        "Age is not mentioned.",
+        "“Purple” suggests royalty, but both sides are soldiers.",
+        "The winners cannot say what victory is. The dying soldier who has lost it understands it best."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Who “took the flag,” and who is “defeated”?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dickinson-success",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "Emily Dickinson, “Success is counted sweetest,” in a collection published in 1890",
+          "citation": "Emily Dickinson, Poems (Boston, 1890). Project Gutenberg eBook #2678.",
+          "text": "Success is counted sweetest\nBy those who ne'er succeed.\nTo comprehend a nectar\nRequires sorest need.\n\nNot one of all the purple host\nWho took the flag to-day\nCan tell the definition,\nSo clear, of victory,\n\nAs he, defeated, dying,\nOn whose forbidden ear\nThe distant strains of triumph\nBreak, agonized and clear!",
+          "note": "“Nectar” is a sweet drink. A “host” is an army, and purple was a color of kings. “Took the flag” means won the battle."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-2-3-q08",
+      "topicId": "lit-2-3",
+      "concept": "road",
+      "difficulty": "hard",
+      "skill": "structure",
+      "prompt": "Which reading of the last three lines takes account of the whole poem?",
+      "choices": [
+        "He is proud, because he chose the hard road when everybody else chose the easy one.",
+        "He expects to tell a neater story than the one that he has just told us.",
+        "He is angry, because somebody gave him bad directions.",
+        "He has learned that choices make no difference and that all roads lead to the same place."
+      ],
+      "correctAnswer": 1,
+      "explanation": "He will say “less traveled by,” although he has told us that the roads were alike. The contrast shows how memory shapes a life into a story.",
+      "choiceExplanations": [
+        "The roads were worn “about the same.”",
+        "He will say “less traveled by,” although he has told us that the roads were alike. The contrast shows how memory shapes a life into a story.",
+        "Nobody else is in the poem.",
+        "He does not know where the other road leads."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare “less traveled by” with lines 9 to 12.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "frost-road-not-taken",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "Robert Frost, “The Road Not Taken,” a poem in a collection published in 1916",
+          "citation": "Robert Frost, Mountain Interval (New York, 1916). Project Gutenberg eBook #29345.",
+          "text": "Two roads diverged in a yellow wood,\nAnd sorry I could not travel both\nAnd be one traveler, long I stood\nAnd looked down one as far as I could\nTo where it bent in the undergrowth;\n\nThen took the other, as just as fair,\nAnd having perhaps the better claim,\nBecause it was grassy and wanted wear;\nThough as for that the passing there\nHad worn them really about the same,\n\nAnd both that morning equally lay\nIn leaves no step had trodden black.\nOh, I kept the first for another day!\nYet knowing how way leads on to way,\nI doubted if I should ever come back.\n\nI shall be telling this with a sigh\nSomewhere ages and ages hence:\nTwo roads diverged in a wood, and I--\nI took the one less traveled by,\nAnd that has made all the difference.",
+          "note": "“Diverged” means split apart. “Hence” here means from now."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-2-3-q09",
+      "topicId": "lit-2-3",
+      "concept": "kinds",
+      "difficulty": "hard",
+      "skill": "structure",
+      "prompt": "How does the first part of the sonnet help the couplet to succeed?",
+      "choices": [
+        "It proves that he has never looked at her closely.",
+        "It makes her seem unkind, so that his love is more surprising.",
+        "It shows that he will not flatter, so we trust his praise.",
+        "It shows that other women are lovelier, so he must be mistaken."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Someone who refuses to lie for twelve lines has earned our trust. When he calls his love “rare,” it means something.",
+      "choiceExplanations": [
+        "The details show that he has.",
+        "Nothing is said about her character.",
+        "Someone who refuses to lie for twelve lines has earned our trust. When he calls his love “rare,” it means something.",
+        "He laughs at the comparisons that other poets make."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Whom are you more likely to believe: someone who always praises, or someone who seldom does?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "shakespeare-sonnet-130",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "William Shakespeare, Sonnet 130, published in 1609",
+          "citation": "William Shakespeare, Shakespeare’s Sonnets (1609). Project Gutenberg eBook #1041.",
+          "text": "My mistress' eyes are nothing like the sun;\nCoral is far more red, than her lips red:\nIf snow be white, why then her breasts are dun;\nIf hairs be wires, black wires grow on her head.\nI have seen roses damask'd, red and white,\nBut no such roses see I in her cheeks;\nAnd in some perfumes is there more delight\nThan in the breath that from my mistress reeks.\nI love to hear her speak, yet well I know\nThat music hath a far more pleasing sound:\nI grant I never saw a goddess go,--\nMy mistress, when she walks, treads on the ground:\n  And yet by heaven, I think my love as rare,\n  As any she belied with false compare.",
+          "note": "“Dun” is a dull gray-brown. “Damask’d” means patterned in more than one color. “Belied with false compare” means described with untrue comparisons."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lit-2-3-quick",
+      "courseId": "lit",
+      "unitId": "lit-2",
+      "topicId": "lit-2-3",
+      "title": "Topic 2.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lit-2-3-q01",
+        "lit-2-3-q02",
+        "lit-2-3-q03"
+      ]
+    },
+    {
+      "id": "lit-2-3-quiz",
+      "courseId": "lit",
+      "unitId": "lit-2",
+      "topicId": "lit-2-3",
+      "title": "Contrasts and Shifts topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lit-2-3-q04",
+        "lit-2-3-q05",
+        "lit-2-3-q06",
+        "lit-2-3-q07",
+        "lit-2-3-q08",
+        "lit-2-3-q09"
+      ]
+    }
+  ],
+  "concepts": {
+    "signals": {
+      "id": "signals",
+      "title": "Signs that a poem is turning.",
+      "section": "signals",
+      "topicId": "lit-2-3"
+    },
+    "road": {
+      "id": "road",
+      "title": "Read it as if you never had.",
+      "section": "road",
+      "topicId": "lit-2-3"
+    },
+    "kinds": {
+      "id": "kinds",
+      "title": "What is being contrasted?",
+      "section": "kinds",
+      "topicId": "lit-2-3"
+    }
+  },
+  "assets": {}
+}

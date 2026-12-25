@@ -1,5 +1,5 @@
 // AP English Literature topic titles and skills, passed to the shared course kit. The CED
-// lists the skills of Unit 1 and gives them no titles, so these titles are Page One's.
+// lists the skills of each unit and gives them no titles, so these titles are Page One's.
 import { courseKit } from "../course-kit.js";
 
 export { order, question, section, sort, stimulus, table } from "../course-kit.js";
@@ -14,6 +14,12 @@ const kit = courseKit({
     1.3: "Plot and Structure",
     1.4: "Narrator and Point of View",
     1.5: "Writing About a Story",
+    2.1: "Speaker and Situation",
+    2.2: "Lines and Stanzas",
+    2.3: "Contrasts and Shifts",
+    2.4: "Words That Do More",
+    2.5: "Simile and Metaphor",
+    2.6: "Writing About a Poem",
   },
   frqStyle: {
     exam: "AP English Literature",

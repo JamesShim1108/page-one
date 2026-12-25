@@ -36,6 +36,7 @@ export function renderSource(block, renderText = esc, assets = {}) {
   let body;
   if (medium === "image") body = sourceImage(block, assets[block.assetId]);
   else if (medium === "table") body = renderTable(block, renderText);
+  else if (block.verse) body = verse(block.text, renderText);
   else
     body = `<blockquote>${String(block.text || "")
       .split(/\n{2,}/)
@@ -51,6 +52,25 @@ export function renderSource(block, renderText = esc, assets = {}) {
     ${block.citation ? `<p class="source-citation">${esc(block.citation)}</p>` : ""}
     ${block.note ? `<p class="source-note">${esc(block.note)}</p>` : ""}
   </figure>`;
+}
+
+// A poem keeps its lines. Every fifth line is numbered, as on the AP exam, and a line
+// that starts with spaces is indented.
+export function verse(text, renderText = esc) {
+  let count = 0;
+  const stanzas = String(text)
+    .split(/\n{2,}/)
+    .map((stanza) =>
+      stanza
+        .split("\n")
+        .map((line) => {
+          count += 1;
+          const number = count % 5 === 0 ? ` data-line="${count}"` : "";
+          return `<span class="verse-line${/^\s/.test(line) ? " is-indented" : ""}"${number}>${renderText(line.trim())}</span>`;
+        })
+        .join(" "),
+    );
+  return `<blockquote class="verse">${stanzas.map((stanza) => `<p>${stanza}</p>`).join("")}</blockquote>`;
 }
 
 // The image fills the source frame; its written description stays one tap

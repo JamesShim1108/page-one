@@ -271,6 +271,12 @@ export function validateBlocks(
           );
         }
         validateSourceMedium(block, assets, at);
+        requireValue(
+          block.verse === undefined ||
+            (block.verse === true && block.text.includes("\n")),
+          at,
+          "verse must be true and mark a text with line breaks",
+        );
         if (block.sourceType !== "original") requireText(block.citation, at);
         if (block.note !== undefined) requireText(block.note, at);
         // Provenance: a source record ID for quotations, or the CED key concept

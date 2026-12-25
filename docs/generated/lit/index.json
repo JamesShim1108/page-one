@@ -4,14 +4,14 @@
     "id": "lit",
     "title": "AP English Literature and Composition",
     "shortTitle": "AP English Literature",
-    "description": "Read stories, poems, and plays closely, and say what their details do. Unit 1 is ready, and eight more units are on the way.",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 and 2 are ready, and seven more units are on the way.",
     "status": "ready",
     "period": "Fiction, poetry, and drama",
     "subject": "English",
     "sourceReview": "ced_review",
     "order": 15,
-    "previewDescription": "Read short stories by Chopin, Mansfield, and Joyce, and learn how each one works.",
-    "readyTopicCount": 5,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works.",
+    "readyTopicCount": 11,
     "previewTopics": [
       {
         "id": "lit-1-1",
@@ -240,19 +240,190 @@
       "number": 2,
       "title": "Poetry I",
       "period": "Multiple-choice weighting 36–45% with Units 5 and 8",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Read poems by Shakespeare, Dickinson, Dunbar, Housman, Frost, and Millay. Learn who is speaking, where a poem turns, and what its comparisons carry.",
+      "quizzes": [
+        {
+          "id": "lit-2-practice",
+          "courseId": "lit",
+          "unitId": "lit-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lit-2-1",
+              "questionIds": [
+                "lit-2-1-q04"
+              ]
+            },
+            {
+              "topicId": "lit-2-3",
+              "questionIds": [
+                "lit-2-3-q05"
+              ]
+            },
+            {
+              "topicId": "lit-2-2",
+              "questionIds": [
+                "lit-2-2-q04"
+              ]
+            },
+            {
+              "topicId": "lit-2-5",
+              "questionIds": [
+                "lit-2-5-q04"
+              ]
+            },
+            {
+              "topicId": "lit-2-4",
+              "questionIds": [
+                "lit-2-4-q04"
+              ]
+            },
+            {
+              "topicId": "lit-2-6",
+              "questionIds": [
+                "lit-2-6-q05"
+              ]
+            },
+            {
+              "topicId": "lit-2-1",
+              "questionIds": [
+                "lit-2-1-q06"
+              ]
+            },
+            {
+              "topicId": "lit-2-4",
+              "questionIds": [
+                "lit-2-4-q05"
+              ]
+            },
+            {
+              "topicId": "lit-2-3",
+              "questionIds": [
+                "lit-2-3-q06"
+              ]
+            },
+            {
+              "topicId": "lit-2-2",
+              "questionIds": [
+                "lit-2-2-q06"
+              ]
+            },
+            {
+              "topicId": "lit-2-5",
+              "questionIds": [
+                "lit-2-5-q05"
+              ]
+            },
+            {
+              "topicId": "lit-2-6",
+              "questionIds": [
+                "lit-2-6-q06"
+              ]
+            },
+            {
+              "topicId": "lit-2-3",
+              "questionIds": [
+                "lit-2-3-q07"
+              ]
+            },
+            {
+              "topicId": "lit-2-1",
+              "questionIds": [
+                "lit-2-1-q08"
+              ]
+            },
+            {
+              "topicId": "lit-2-4",
+              "questionIds": [
+                "lit-2-4-q08"
+              ]
+            },
+            {
+              "topicId": "lit-2-2",
+              "questionIds": [
+                "lit-2-2-q09"
+              ]
+            },
+            {
+              "topicId": "lit-2-5",
+              "questionIds": [
+                "lit-2-5-q09"
+              ]
+            },
+            {
+              "topicId": "lit-2-6",
+              "questionIds": [
+                "lit-2-6-q09"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "lit-2-1-quiz",
+          "title": "Speaker and Situation topic quiz"
+        },
+        {
+          "id": "lit-2-2-quiz",
+          "title": "Lines and Stanzas topic quiz"
+        },
+        {
+          "id": "lit-2-3-quiz",
+          "title": "Contrasts and Shifts topic quiz"
+        },
+        {
+          "id": "lit-2-4-quiz",
+          "title": "Words That Do More topic quiz"
+        },
+        {
+          "id": "lit-2-5-quiz",
+          "title": "Simile and Metaphor topic quiz"
+        },
+        {
+          "id": "lit-2-6-quiz",
+          "title": "Writing About a Poem topic quiz"
+        }
+      ],
+      "topicCount": 6,
+      "firstTopic": {
+        "id": "lit-2-1",
+        "courseId": "lit",
+        "unitId": "lit-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Speaker and Situation",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "Someone is talking. Before you ask what a poem means, ask who that is."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "lit-2-frq-1",
+          "title": "The caged bird",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lit-2-frq-2",
+          "title": "What the wind says",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

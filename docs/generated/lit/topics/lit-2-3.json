@@ -1,0 +1,434 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-2",
+    "courseId": "lit",
+    "number": 2,
+    "title": "Poetry I",
+    "period": "Multiple-choice weighting 36–45% with Units 5 and 8",
+    "status": "ready",
+    "description": "Read poems by Shakespeare, Dickinson, Dunbar, Housman, Frost, and Millay. Learn who is speaking, where a poem turns, and what its comparisons carry.",
+    "quizzes": [
+      {
+        "id": "lit-2-practice",
+        "courseId": "lit",
+        "unitId": "lit-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q09"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-2-1-quiz",
+        "title": "Speaker and Situation topic quiz"
+      },
+      {
+        "id": "lit-2-2-quiz",
+        "title": "Lines and Stanzas topic quiz"
+      },
+      {
+        "id": "lit-2-3-quiz",
+        "title": "Contrasts and Shifts topic quiz"
+      },
+      {
+        "id": "lit-2-4-quiz",
+        "title": "Words That Do More topic quiz"
+      },
+      {
+        "id": "lit-2-5-quiz",
+        "title": "Simile and Metaphor topic quiz"
+      },
+      {
+        "id": "lit-2-6-quiz",
+        "title": "Writing About a Poem topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "lit-2-1",
+      "courseId": "lit",
+      "unitId": "lit-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Speaker and Situation",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Someone is talking. Before you ask what a poem means, ask who that is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-2-frq-1",
+        "title": "The caged bird",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-2-frq-2",
+        "title": "What the wind says",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-2-3",
+    "courseId": "lit",
+    "unitId": "lit-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Contrasts and Shifts",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Find the place where the poem turns. The meaning is usually waiting there."
+  },
+  "framework": null,
+  "contentRevision": "6c8171fdec565bab",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "lit-2-3",
+    "courseId": "lit",
+    "unitId": "lit-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Contrasts and Shifts",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Read it closely.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "lit-2-3-shift",
+        "topicId": "lit-2-3",
+        "term": "Shift",
+        "definition": "A change of direction in a text, such as a change of tone, time, or focus."
+      },
+      {
+        "id": "lit-2-3-juxtaposition",
+        "topicId": "lit-2-3",
+        "term": "Juxtaposition",
+        "definition": "The placing of two unlike things side by side."
+      },
+      {
+        "id": "lit-2-3-contrast",
+        "topicId": "lit-2-3",
+        "term": "Contrast",
+        "definition": "A difference between two parts or things that a writer wants us to notice."
+      },
+      {
+        "id": "lit-2-3-ambiguity",
+        "topicId": "lit-2-3",
+        "term": "Ambiguity",
+        "definition": "The quality of having more than one possible meaning."
+      }
+    ],
+    "sections": [
+      {
+        "id": "signals",
+        "title": "Signs that a poem is turning.",
+        "conceptTitle": "Signs that a poem is turning.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A shift is a change in the direction of a poem. It may be a change of tone, of time, or of the thing that the speaker is looking at. A juxtaposition puts two unlike things next to each other, with no change of direction."
+          },
+          {
+            "type": "table",
+            "caption": "What to look for",
+            "columns": [
+              "Signal",
+              "Example"
+            ],
+            "rows": [
+              [
+                "A word",
+                "“But,” “yet,” “and yet,” “now,” “still”"
+              ],
+              [
+                "Punctuation",
+                "A dash, a question mark, or a new sentence in the middle of a line"
+              ],
+              [
+                "A new part",
+                "A stanza break, or the couplet at the end of a sonnet"
+              ],
+              [
+                "Time",
+                "A change from past to present, or to the future"
+              ],
+              [
+                "Sound",
+                "A line that is suddenly shorter or longer"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Circle “but,” “yet,” and “now” on every poem that you read."
+      },
+      {
+        "id": "road",
+        "title": "Read it as if you never had.",
+        "conceptTitle": "Read it as if you never had.",
+        "blocks": [
+          {
+            "id": "frost-road-not-taken",
+            "type": "source",
+            "sourceType": "primary",
+            "kind": "Poem",
+            "verse": true,
+            "source": "CED Unit 2: Poetry I",
+            "ced_review": "pending",
+            "attribution": "Robert Frost, “The Road Not Taken,” a poem in a collection published in 1916",
+            "citation": "Robert Frost, Mountain Interval (New York, 1916). Project Gutenberg eBook #29345.",
+            "text": "Two roads diverged in a yellow wood,\nAnd sorry I could not travel both\nAnd be one traveler, long I stood\nAnd looked down one as far as I could\nTo where it bent in the undergrowth;\n\nThen took the other, as just as fair,\nAnd having perhaps the better claim,\nBecause it was grassy and wanted wear;\nThough as for that the passing there\nHad worn them really about the same,\n\nAnd both that morning equally lay\nIn leaves no step had trodden black.\nOh, I kept the first for another day!\nYet knowing how way leads on to way,\nI doubted if I should ever come back.\n\nI shall be telling this with a sigh\nSomewhere ages and ages hence:\nTwo roads diverged in a wood, and I--\nI took the one less traveled by,\nAnd that has made all the difference.",
+            "note": "“Diverged” means split apart. “Hence” here means from now."
+          },
+          {
+            "type": "paragraph",
+            "text": "Many people remember this poem as praise for being different: take the road that nobody takes. Now check it. Were the roads different? The speaker says that one was “just as fair,” that people had worn them “really about the same,” and that both “equally lay” in fresh leaves."
+          },
+          {
+            "type": "paragraph",
+            "text": "Then comes the shift. “I shall be telling this with a sigh.” The last stanza jumps far into the future. There, he says, he will claim that he took “the one less traveled by.” What he will say does not match what he saw."
+          },
+          {
+            "type": "callout",
+            "title": "What does the contrast do?",
+            "text": "It shows someone making a story out of a choice. We want our lives to make sense, so we may say that a small choice “made all the difference.” The poem lets us understand the wish and notice the change in the facts."
+          }
+        ],
+        "takeaway": "Compare what the speaker saw with what he will say."
+      },
+      {
+        "id": "kinds",
+        "title": "What is being contrasted?",
+        "conceptTitle": "What is being contrasted?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Contrasts may be of focus, tone, point of view, time, place, or image. Say what is on each side, and then what we learn from having both."
+          },
+          {
+            "type": "sort",
+            "title": "Kinds of contrast",
+            "prompt": "Choose the main kind in each example.",
+            "bins": [
+              "Time",
+              "Tone",
+              "Image"
+            ],
+            "items": [
+              {
+                "text": "A poem describes a noisy schoolyard. Then it says, “That was before the war.”",
+                "bin": 0,
+                "why": "It moves from then to now."
+              },
+              {
+                "text": "A speaker jokes for ten lines about his bad cooking. Then he says, “She used to laugh at that.”",
+                "bin": 1,
+                "why": "A joke turns into grief."
+              },
+              {
+                "text": "A white bird stands on a black rock.",
+                "bin": 2,
+                "why": "Two pictures are side by side."
+              },
+              {
+                "text": "A woman remembers being carried by her father and then says that she carries him.",
+                "bin": 0,
+                "why": "It sets the past against the present."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Use both halves",
+            "text": "“There is a contrast between light and dark” is half an idea. Finish it: “so the hope at the end seems small and hard to keep.”"
+          }
+        ],
+        "takeaway": "From what, to what, and so what?"
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Background",
+        "title": "A joke that got away",
+        "body": "Frost often walked in the English countryside with his friend Edward Thomas, a writer. Thomas would choose a path and then regret that they had not taken the other. Frost said that the poem was partly a joke about him. Many readers have taken it as serious advice.",
+        "transferQuestion": "Does knowing this settle what the poem means?",
+        "feedback": "No. It supports a reading in which the speaker is gently teased, and the words of the poem have to bear it out. They do: the two roads are “about the same.” But a poem can be more than its first purpose, and the sigh can also be heard as real."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Find the place where the poem turns. The meaning is usually waiting there.",
+    "minutes": 8,
+    "learningGoals": [
+      "3.D (STR-1) Explain the function of contrasts within a text."
+    ],
+    "bigIdea": "Poems think by setting one thing against another. A contrast may be a sudden turn, or it may be two things side by side.",
+    "context": "This topic uses one of the best-known poems in English, and one of the most misread."
+  },
+  "bankPath": "lit/banks/lit-2-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP English Literature and Composition Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-english-literature-and-composition-course-and-exam-description.pdf",
+      "note": "Units, skills, and essential knowledge."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP English Literature Unit 2 review",
+      "url": "https://fiveable.me/ap-lit/unit-2",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP English Literature poetry cheat sheet",
+      "url": "https://www.albert.io/blog/ap-english-literature-poetry-cheat-sheet/",
+      "note": "Checked for coverage of speaker, shifts, lines, and comparisons, and for exam tips."
+    }
+  ],
+  "assets": {}
+}

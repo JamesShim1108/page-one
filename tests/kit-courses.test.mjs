@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { verse } from "../docs/app/blocks.js";
 
 const generated = async (path) =>
   JSON.parse(await readFile(new URL(`../docs/generated/${path}`, import.meta.url)));
@@ -14,7 +15,7 @@ const UNITS = {
   stats: { folder: "ap-statistics", topics: { 1: 13, 2: 12 } },
   hug: { folder: "ap-human-geography", topics: { 1: 7, 2: 12 } },
   lang: { folder: "ap-english-language", topics: { 1: 3, 2: 3 } },
-  lit: { folder: "ap-english-literature", topics: { 1: 5 } },
+  lit: { folder: "ap-english-literature", topics: { 1: 5, 2: 6 } },
 };
 
 test("each ready unit has every CED topic in order, and its writing is complete", async () => {
@@ -167,4 +168,12 @@ test("AP Statistics worked examples in Unit 1 are right", async () => {
   const [calls] = await writing("ap-statistics", 1);
   assert.equal(8 + 1.5 * (8 - 4), 14);
   assert.match(calls.modelResponse, /8 \+ 1\.5\(4\) = 14 minutes/);
+});
+
+test("a poem keeps its lines, its stanzas, and a number on every fifth line", () => {
+  const html = verse("One\n  Two\nThree\n\nFour\nFive");
+  assert.equal(html.match(/class="verse-line/g).length, 5);
+  assert.equal(html.match(/<p>/g).length, 2);
+  assert.match(html, /is-indented">Two</);
+  assert.match(html, /data-line="5">Five</);
 });

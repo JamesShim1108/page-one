@@ -205,6 +205,29 @@
   font-size: 0.95rem;
 }
 
+.print-source blockquote.verse {
+  padding-left: 2.75rem;
+}
+.verse-line {
+  position: relative;
+  display: block;
+  padding-left: 2.2em;
+  text-indent: -2.2em;
+}
+.verse-line.is-indented {
+  text-indent: -1.1em;
+}
+.verse-line[data-line]::before {
+  content: attr(data-line);
+  position: absolute;
+  left: -2.1em;
+  width: 1.6em;
+  text-indent: 0;
+  text-align: right;
+  font: 600 0.75rem/2.25 sans-serif;
+  color: var(--print-ink);
+}
+
 .print-stimulus {
   margin: 0.75rem 0;
   padding: 0.7rem 1rem;

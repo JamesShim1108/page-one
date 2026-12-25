@@ -1,0 +1,595 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-2",
+    "courseId": "lit",
+    "number": 2,
+    "title": "Poetry I",
+    "period": "Multiple-choice weighting 36–45% with Units 5 and 8",
+    "status": "ready",
+    "description": "Read poems by Shakespeare, Dickinson, Dunbar, Housman, Frost, and Millay. Learn who is speaking, where a poem turns, and what its comparisons carry.",
+    "quizzes": [
+      {
+        "id": "lit-2-practice",
+        "courseId": "lit",
+        "unitId": "lit-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q09"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-2-1-quiz",
+        "title": "Speaker and Situation topic quiz"
+      },
+      {
+        "id": "lit-2-2-quiz",
+        "title": "Lines and Stanzas topic quiz"
+      },
+      {
+        "id": "lit-2-3-quiz",
+        "title": "Contrasts and Shifts topic quiz"
+      },
+      {
+        "id": "lit-2-4-quiz",
+        "title": "Words That Do More topic quiz"
+      },
+      {
+        "id": "lit-2-5-quiz",
+        "title": "Simile and Metaphor topic quiz"
+      },
+      {
+        "id": "lit-2-6-quiz",
+        "title": "Writing About a Poem topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "lit-2-1",
+      "courseId": "lit",
+      "unitId": "lit-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Speaker and Situation",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Someone is talking. Before you ask what a poem means, ask who that is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-2-frq-1",
+        "title": "The caged bird",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-2-frq-2",
+        "title": "What the wind says",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-2-6",
+    "courseId": "lit",
+    "unitId": "lit-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Writing About a Poem",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Claim, evidence, and the sentence that everyone forgets: what the evidence shows."
+  },
+  "framework": null,
+  "contentRevision": "b8e4adf24c6f4c85",
+  "questions": [
+    {
+      "id": "lit-2-6-q01",
+      "topicId": "lit-2-6",
+      "concept": "claim",
+      "difficulty": "easy",
+      "skill": "literary-argument",
+      "prompt": "Which sentence about a poem is a claim that needs to be defended?",
+      "choices": [
+        "The poem was published in 1896.",
+        "The poem has twelve lines in three stanzas.",
+        "The speaker visits some trees.",
+        "The speaker treats beauty as a deadline."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A careful reader could doubt it, so you would have to show it with words from the poem.",
+      "choiceExplanations": [
+        "This is a fact.",
+        "This can be checked by counting.",
+        "This retells the lines.",
+        "A careful reader could doubt it, so you would have to show it with words from the poem."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which one could someone argue with?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-2-6-q02",
+      "topicId": "lit-2-6",
+      "concept": "paragraph",
+      "difficulty": "easy",
+      "skill": "literary-argument",
+      "prompt": "What should come right after a quotation in a paragraph of analysis?",
+      "choices": [
+        "Another quotation that says the same thing",
+        "An explanation of the quoted words",
+        "The definition of the device that is used",
+        "A summary of the rest of the poem"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Evidence does not speak for itself. The explanation is where most of the points are.",
+      "choiceExplanations": [
+        "Explain the first one before you add another.",
+        "Evidence does not speak for itself. The explanation is where most of the points are.",
+        "Your reader knows what a simile is.",
+        "This leads away from your point."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What does the reader still need to be told?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-2-6-q03",
+      "topicId": "lit-2-6",
+      "concept": "commentary",
+      "difficulty": "easy",
+      "skill": "literary-argument",
+      "prompt": "What is commentary?",
+      "choices": [
+        "Your explanation of the evidence",
+        "Your opinion of whether the poem is good",
+        "The words that you quote from the poem",
+        "A summary of what the poem says"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It answers the question “So what?”",
+      "choiceExplanations": [
+        "It answers the question “So what?”",
+        "You are asked to analyze and not to review.",
+        "This is evidence.",
+        "This does not explain anything."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "It is the part that only you can write.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-2-6-q04",
+      "topicId": "lit-2-6",
+      "concept": "claim",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "Which is the best thesis for an essay on this poem?",
+      "choices": [
+        "Millay uses contrast, rhyme, and imagery in “Second Fig.”",
+        "In “Second Fig,” there are ugly houses on a rock and a palace on sand.",
+        "Millay invites us to prefer a palace that is sure to fall.",
+        "Everyone should live an exciting life, because life is short."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It names two things that pull against each other, and it can be proved from the words.",
+      "choiceExplanations": [
+        "This lists devices and could be about many poems.",
+        "This is a summary.",
+        "It names two things that pull against each other, and it can be proved from the words.",
+        "This is advice and not a claim about the poem."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which one is about this poem and could be doubted?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "millay-second-fig",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "Edna St. Vincent Millay, “Second Fig,” a poem published in 1920",
+          "citation": "Edna St. Vincent Millay, A Few Figs from Thistles (New York, 1922). Project Gutenberg eBook #4399.",
+          "text": "Safe upon the solid rock the ugly houses stand:\nCome and see my shining palace built upon the sand!"
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-2-6-q05",
+      "topicId": "lit-2-6",
+      "concept": "paragraph",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "A student claims that the poem values longing over having. Which quotation is the best evidence?",
+      "choices": [
+        "“Not one of all the purple host”",
+        "“Requires sorest need”",
+        "“On whose forbidden ear”",
+        "“Who took the flag to-day”"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It says that only someone in great need can understand the sweetness of a thing.",
+      "choiceExplanations": [
+        "This names the winners but does not yet say what they lack.",
+        "It says that only someone in great need can understand the sweetness of a thing.",
+        "This tells us that he may not share in the triumph. The link to understanding is less direct.",
+        "This says only that they won."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which quotation links need with understanding?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dickinson-success",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "Emily Dickinson, “Success is counted sweetest,” in a collection published in 1890",
+          "citation": "Emily Dickinson, Poems (Boston, 1890). Project Gutenberg eBook #2678.",
+          "text": "Success is counted sweetest\nBy those who ne'er succeed.\nTo comprehend a nectar\nRequires sorest need.\n\nNot one of all the purple host\nWho took the flag to-day\nCan tell the definition,\nSo clear, of victory,\n\nAs he, defeated, dying,\nOn whose forbidden ear\nThe distant strains of triumph\nBreak, agonized and clear!",
+          "note": "“Nectar” is a sweet drink. A “host” is an army, and purple was a color of kings. “Took the flag” means won the battle."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-2-6-q06",
+      "topicId": "lit-2-6",
+      "concept": "commentary",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "A student writes, “The speaker says that he has fifty springs left. This is a number.” Which revision has the best commentary?",
+      "choices": [
+        "The speaker says that he has fifty springs left, and fifty is half of a hundred.",
+        "The speaker says that he has fifty springs left, which is an example of imagery.",
+        "The speaker says that he has fifty springs left, so he must be healthy.",
+        "Fifty springs may seem plenty, but he calls them “little room,” as if beauty shrank time."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It sets the number against the speaker’s surprising reaction and explains the difference.",
+      "choiceExplanations": [
+        "This is about arithmetic.",
+        "This names a device, and it is not a good label for a number.",
+        "This is not what the poem is concerned with.",
+        "It sets the number against the speaker’s surprising reaction and explains the difference."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which one tells you something that you had not noticed?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "housman-cherry",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "A. E. Housman, “Loveliest of trees, the cherry now,” a poem published in 1896",
+          "citation": "A. E. Housman, A Shropshire Lad (1896). Project Gutenberg eBook #5720.",
+          "text": "Loveliest of trees, the cherry now\nIs hung with bloom along the bough,\nAnd stands about the woodland ride\nWearing white for Eastertide.\n\nNow, of my threescore years and ten,\nTwenty will not come again,\nAnd take from seventy springs a score,\nIt only leaves me fifty more.\n\nAnd since to look at things in bloom\nFifty springs are little room,\nAbout the woodlands I will go\nTo see the cherry hung with snow.",
+          "note": "“Eastertide” is the season of Easter. A score is 20, so “threescore years and ten” is 70. A “ride” is a path for riding."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-2-6-q07",
+      "topicId": "lit-2-6",
+      "concept": "claim",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "A prompt asks how a poet conveys the speaker’s “complex attitude” toward his hometown. Which plan fits the prompt best?",
+      "choices": [
+        "Show that he resents the town and also loves it",
+        "Show that he dislikes the town, and give three reasons",
+        "Show that the poem has imagery, diction, and tone",
+        "Show that the poet grew up in a small town too"
+      ],
+      "correctAnswer": 0,
+      "explanation": "“Complex” means that there is more than one feeling and that they pull against each other.",
+      "choiceExplanations": [
+        "“Complex” means that there is more than one feeling and that they pull against each other.",
+        "One feeling is not complex.",
+        "These are tools and not an attitude.",
+        "The question is about the speaker."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for two feelings.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-2-6-q08",
+      "topicId": "lit-2-6",
+      "concept": "paragraph",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "Read this paragraph: “Dickinson uses a metaphor in the poem. She also uses alliteration. In addition, there is imagery of battle.” What is its main weakness?",
+      "choices": [
+        "It does not quote enough long passages.",
+        "It mentions too few devices.",
+        "It has no idea for the devices to support.",
+        "It fails to say when the poem was written."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A paragraph needs a claim. Each device should then be shown to help to prove it.",
+      "choiceExplanations": [
+        "Long quotations would not help.",
+        "Adding more would make the problem worse.",
+        "A paragraph needs a claim. Each device should then be shown to help to prove it.",
+        "This is not needed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "After you read it, what do you know about the poem’s meaning?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-2-6-q09",
+      "topicId": "lit-2-6",
+      "concept": "commentary",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "Which sentence of commentary goes furthest with the words “agonized and clear” in the last line?",
+      "choices": [
+        "The words “agonized and clear” are adjectives that describe the sound of the music.",
+        "The words “agonized and clear” show that the soldier is in a great deal of pain.",
+        "The words “agonized and clear” end the poem on a sad and serious note.",
+        "The words “agonized and clear” join pain to hearing well."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It explains why the two words stand together, and it connects them to the idea of the whole poem.",
+      "choiceExplanations": [
+        "This is grammar.",
+        "This is true, but it uses only one of the two words.",
+        "This is vague.",
+        "It explains why the two words stand together, and it connects them to the idea of the whole poem."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which one uses both words?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dickinson-success",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Poem",
+          "verse": true,
+          "source": "CED Unit 2: Poetry I",
+          "ced_review": "pending",
+          "attribution": "Emily Dickinson, “Success is counted sweetest,” in a collection published in 1890",
+          "citation": "Emily Dickinson, Poems (Boston, 1890). Project Gutenberg eBook #2678.",
+          "text": "Success is counted sweetest\nBy those who ne'er succeed.\nTo comprehend a nectar\nRequires sorest need.\n\nNot one of all the purple host\nWho took the flag to-day\nCan tell the definition,\nSo clear, of victory,\n\nAs he, defeated, dying,\nOn whose forbidden ear\nThe distant strains of triumph\nBreak, agonized and clear!",
+          "note": "“Nectar” is a sweet drink. A “host” is an army, and purple was a color of kings. “Took the flag” means won the battle."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lit-2-6-quick",
+      "courseId": "lit",
+      "unitId": "lit-2",
+      "topicId": "lit-2-6",
+      "title": "Topic 2.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lit-2-6-q01",
+        "lit-2-6-q02",
+        "lit-2-6-q03"
+      ]
+    },
+    {
+      "id": "lit-2-6-quiz",
+      "courseId": "lit",
+      "unitId": "lit-2",
+      "topicId": "lit-2-6",
+      "title": "Writing About a Poem topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lit-2-6-q04",
+        "lit-2-6-q05",
+        "lit-2-6-q06",
+        "lit-2-6-q07",
+        "lit-2-6-q08",
+        "lit-2-6-q09"
+      ]
+    }
+  ],
+  "concepts": {
+    "claim": {
+      "id": "claim",
+      "title": "Three things that look like claims.",
+      "section": "claim",
+      "topicId": "lit-2-6"
+    },
+    "paragraph": {
+      "id": "paragraph",
+      "title": "Build one paragraph.",
+      "section": "paragraph",
+      "topicId": "lit-2-6"
+    },
+    "commentary": {
+      "id": "commentary",
+      "title": "Go one step further.",
+      "section": "commentary",
+      "topicId": "lit-2-6"
+    }
+  },
+  "assets": {}
+}

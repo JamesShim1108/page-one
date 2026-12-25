@@ -233,6 +233,34 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["joyce-dubliners.txt"],
     label: "Project Gutenberg #2814 (James Joyce, Dubliners), file 2814-0.txt",
   },
+  "housman-": {
+    files: ["housman-shropshire.txt"],
+    label: "Project Gutenberg #5720 (A. E. Housman, A Shropshire Lad)",
+  },
+  "shakespeare-sonnet-": {
+    files: ["shakespeare-sonnets.txt"],
+    label: "Project Gutenberg #1041 (Shakespeare’s Sonnets)",
+  },
+  "frost-road-": {
+    files: ["frost-mountain-interval.txt"],
+    label: "Project Gutenberg #29345 (Robert Frost, Mountain Interval)",
+  },
+  "frost-storm-": {
+    files: ["frost-boys-will.txt"],
+    label: "Project Gutenberg #3021 (Robert Frost, A Boy’s Will)",
+  },
+  "dickinson-": {
+    files: ["dickinson-poems-1890.txt"],
+    label: "Project Gutenberg #2678 (Emily Dickinson, Poems, first series)",
+  },
+  "dunbar-": {
+    files: ["dunbar-complete-poems.txt"],
+    label: "Project Gutenberg #18338 (The Complete Poems of Paul Laurence Dunbar)",
+  },
+  "millay-": {
+    files: ["millay-figs.txt"],
+    label: "Project Gutenberg #4399 (Edna St. Vincent Millay, A Few Figs from Thistles)",
+  },
   "polk-inaugural-": {
     files: ["inaugural-1845-Polk.txt"],
     label: "NLTK inaugural corpus, 1845-Polk.txt (C-SPAN transcript)",

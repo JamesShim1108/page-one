@@ -1,5 +1,5 @@
 import { escapeHtml as esc } from "../ui.js";
-import { renderBlocks } from "../blocks.js";
+import { renderBlocks, verse } from "../blocks.js";
 import { renderGraph } from "../graph/render.js";
 import { formatWritingExport } from "../writing/export.js";
 import { qrSvg } from "../share/qr.js";
@@ -112,15 +112,7 @@ function renderQuestion(question, index, { key = false, responseSpace = false } 
       if (block.type === "image")
         return block.alt ? `<p class="muted">[Image: ${esc(block.alt)}]</p>` : "";
       if (block.type === "graph") return renderGraph(block);
-      if (block.type === "source")
-        return `<figure class="print-source"><figcaption><strong>${esc(block.kind ? block.kind : block.sourceType === "original" ? "Practice passage written by Page One" : block.sourceType === "secondary" ? "Secondary source" : "Primary source")}.</strong> ${esc(block.attribution || "")}</figcaption><blockquote>${String(
-          block.text || "",
-        )
-          .split(/\n{2,}/)
-          .map((paragraph) => `<p>${esc(paragraph)}</p>`)
-          .join(
-            "",
-          )}</blockquote>${block.citation ? `<p class="muted">${esc(block.citation)}</p>` : ""}</figure>`;
+      if (block.type === "source") return printSourceBlock(block);
       return block.text ? `<p>${esc(block.text)}</p>` : "";
     })
     .join("");
@@ -192,19 +184,19 @@ export function renderTermsDocument({
 
 function printSourceBlock(block, heading = "") {
   const kind =
-    block.sourceType === "original"
+    block.kind ||
+    (block.sourceType === "original"
       ? "Practice passage written by Page One"
       : block.sourceType === "secondary"
         ? "Secondary source"
-        : "Primary source";
-  return `<figure class="print-source">${heading ? `<h3>${esc(heading)}</h3>` : ""}<figcaption><strong>${esc(kind)}.</strong> ${esc(block.attribution || "")}</figcaption><blockquote>${String(
-    block.text || "",
-  )
-    .split(/\n{2,}/)
-    .map((paragraph) => `<p>${esc(paragraph)}</p>`)
-    .join(
-      "",
-    )}</blockquote>${block.citation ? `<p class="muted">${esc(block.citation)}</p>` : ""}</figure>`;
+        : "Primary source");
+  const quoted = block.verse
+    ? verse(block.text)
+    : `<blockquote>${String(block.text || "")
+        .split(/\n{2,}/)
+        .map((paragraph) => `<p>${esc(paragraph)}</p>`)
+        .join("")}</blockquote>`;
+  return `<figure class="print-source">${heading ? `<h3>${esc(heading)}</h3>` : ""}<figcaption><strong>${esc(kind)}.</strong> ${esc(block.attribution || "")}</figcaption>${quoted}${block.citation ? `<p class="muted">${esc(block.citation)}</p>` : ""}</figure>`;
 }
 
 // Stimulus excerpts and released DBQ documents print with the prompt.

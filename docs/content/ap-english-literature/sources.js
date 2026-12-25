@@ -28,4 +28,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-english-literature-short-fiction-cheat-sheet/",
     note: "Checked for coverage of short fiction and for exam tips.",
   },
+  {
+    id: "fiveable-2",
+    label: "Fiveable: AP English Literature Unit 2 review",
+    url: "https://fiveable.me/ap-lit/unit-2",
+    note: "Checked for common mistakes and for the topics that students miss most.",
+  },
+  {
+    id: "albert-2",
+    label: "Albert: AP English Literature poetry cheat sheet",
+    url: "https://www.albert.io/blog/ap-english-literature-poetry-cheat-sheet/",
+    note: "Checked for coverage of speaker, shifts, lines, and comparisons, and for exam tips.",
+  },
 ];

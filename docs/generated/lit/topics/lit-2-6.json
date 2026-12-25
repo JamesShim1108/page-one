@@ -1,0 +1,435 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-2",
+    "courseId": "lit",
+    "number": 2,
+    "title": "Poetry I",
+    "period": "Multiple-choice weighting 36–45% with Units 5 and 8",
+    "status": "ready",
+    "description": "Read poems by Shakespeare, Dickinson, Dunbar, Housman, Frost, and Millay. Learn who is speaking, where a poem turns, and what its comparisons carry.",
+    "quizzes": [
+      {
+        "id": "lit-2-practice",
+        "courseId": "lit",
+        "unitId": "lit-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q05"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "lit-2-3",
+            "questionIds": [
+              "lit-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "lit-2-1",
+            "questionIds": [
+              "lit-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "lit-2-4",
+            "questionIds": [
+              "lit-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-2-2",
+            "questionIds": [
+              "lit-2-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-2-5",
+            "questionIds": [
+              "lit-2-5-q09"
+            ]
+          },
+          {
+            "topicId": "lit-2-6",
+            "questionIds": [
+              "lit-2-6-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-2-1-quiz",
+        "title": "Speaker and Situation topic quiz"
+      },
+      {
+        "id": "lit-2-2-quiz",
+        "title": "Lines and Stanzas topic quiz"
+      },
+      {
+        "id": "lit-2-3-quiz",
+        "title": "Contrasts and Shifts topic quiz"
+      },
+      {
+        "id": "lit-2-4-quiz",
+        "title": "Words That Do More topic quiz"
+      },
+      {
+        "id": "lit-2-5-quiz",
+        "title": "Simile and Metaphor topic quiz"
+      },
+      {
+        "id": "lit-2-6-quiz",
+        "title": "Writing About a Poem topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "lit-2-1",
+      "courseId": "lit",
+      "unitId": "lit-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Speaker and Situation",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Someone is talking. Before you ask what a poem means, ask who that is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-2-frq-1",
+        "title": "The caged bird",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-2-frq-2",
+        "title": "What the wind says",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-2-6",
+    "courseId": "lit",
+    "unitId": "lit-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Writing About a Poem",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Claim, evidence, and the sentence that everyone forgets: what the evidence shows."
+  },
+  "framework": null,
+  "contentRevision": "b8e4adf24c6f4c85",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "lit-2-6",
+    "courseId": "lit",
+    "unitId": "lit-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Writing About a Poem",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Read it closely.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "lit-2-6-claim",
+        "topicId": "lit-2-6",
+        "term": "Claim",
+        "definition": "A statement about a text that needs to be defended with evidence."
+      },
+      {
+        "id": "lit-2-6-evidence",
+        "topicId": "lit-2-6",
+        "term": "Evidence",
+        "definition": "Words and details from the text that support a claim."
+      },
+      {
+        "id": "lit-2-6-commentary",
+        "topicId": "lit-2-6",
+        "term": "Commentary",
+        "definition": "An explanation of how the evidence supports the claim."
+      },
+      {
+        "id": "lit-2-6-thesis",
+        "topicId": "lit-2-6",
+        "term": "Thesis",
+        "definition": "The claim that a whole essay defends."
+      },
+      {
+        "id": "lit-2-6-line-of-reasoning",
+        "topicId": "lit-2-6",
+        "term": "Line of reasoning",
+        "definition": "The order of claims that leads a reader through an argument."
+      }
+    ],
+    "sections": [
+      {
+        "id": "claim",
+        "title": "Three things that look like claims.",
+        "conceptTitle": "Three things that look like claims.",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Which is a claim?",
+            "prompt": "All of them are about “We Wear the Mask.” Choose the best label.",
+            "bins": [
+              "Summary",
+              "Device list",
+              "Claim"
+            ],
+            "items": [
+              {
+                "text": "The people in the poem hide their feelings behind a mask.",
+                "bin": 0,
+                "why": "It says what happens, and nobody could disagree."
+              },
+              {
+                "text": "Dunbar uses metaphor, repetition, and rhyme to convey his theme.",
+                "bin": 1,
+                "why": "It could be about any poem."
+              },
+              {
+                "text": "Dunbar presents the mask as both a protection and a second injury.",
+                "bin": 2,
+                "why": "It needs to be proved, and it can be."
+              },
+              {
+                "text": "The speaker says that the world should not count their tears.",
+                "bin": 0,
+                "why": "This repeats lines 6 and 7."
+              },
+              {
+                "text": "The rhythm of the poem, like the mask, stays smooth while the words inside it cry out.",
+                "bin": 2,
+                "why": "It is an idea about how form and feeling pull against each other."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Look for two feelings",
+            "text": "The prompt nearly always asks about something “complex.” Name two things that pull against each other, and you have the beginning of a thesis."
+          }
+        ],
+        "takeaway": "A claim is something that a careful reader could doubt."
+      },
+      {
+        "id": "paragraph",
+        "title": "Build one paragraph.",
+        "conceptTitle": "Build one paragraph.",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "Put the paragraph together",
+            "prompt": "Put the sentences in order.",
+            "steps": [
+              "In “First Fig,” Millay turns a warning into a boast.",
+              "The first two lines sound like a warning: a candle lit “at both ends” cannot “last the night.”",
+              "Yet “my” in the first line shows that nobody did this to her. She lit it.",
+              "So when she calls the light “lovely,” she is not making the best of a loss. She is naming the price of a thing that she wanted."
+            ],
+            "why": "Claim, evidence, a closer look, and then what it adds up to."
+          },
+          {
+            "type": "paragraph",
+            "text": "Notice how short the quotations are. Each one is a few words, placed inside the writer’s own sentence, and each is followed by an explanation."
+          }
+        ],
+        "takeaway": "Claim, a few quoted words, what they show, and so what."
+      },
+      {
+        "id": "commentary",
+        "title": "Go one step further.",
+        "conceptTitle": "Go one step further.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "After you quote, ask “so what?” twice. The first answer is usually obvious. The second is worth a point."
+          },
+          {
+            "type": "table",
+            "caption": "“He kindly stopped for me”",
+            "columns": [
+              "Step",
+              "What you might write"
+            ],
+            "rows": [
+              [
+                "What it says",
+                "Death is called kind."
+              ],
+              [
+                "So what?",
+                "The word makes dying sound like a favor."
+              ],
+              [
+                "So what?",
+                "It also hides the fact that she was never asked, and so the politeness becomes a little frightening."
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Before you write",
+            "text": "Read the poem twice. Mark the speaker, the shift, and one comparison. Then write one sentence that says what is complex. You have about 40 minutes, so spend five of them on this."
+          }
+        ],
+        "takeaway": "Ask “so what?” twice."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam",
+        "title": "What the readers say",
+        "body": "The people who score these essays read hundreds of them a day. Many begin, “In this poem, the poet uses many literary devices such as imagery, diction, and tone.”",
+        "transferQuestion": "What could you write as a first sentence that would make a tired reader sit up?",
+        "feedback": "Say something that is true of this poem only. For example: “The speaker of ‘Sympathy’ knows too much about birds.” It is short, it is odd, and it promises an explanation."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "overview",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Claim, evidence, and the sentence that everyone forgets: what the evidence shows.",
+    "minutes": 7,
+    "learningGoals": [
+      "7.A (LAN-1) Develop a paragraph that includes a claim that requires defense with evidence from the text and the evidence itself."
+    ],
+    "bigIdea": "A list of devices is not an argument. Begin with an idea about the poem, and use the devices to prove it.",
+    "context": "The first essay on the exam is about a poem that you have probably never seen. It is worth 6 points: 1 for the thesis, 4 for evidence and commentary, and 1 for sophistication."
+  },
+  "bankPath": "lit/banks/lit-2-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP English Literature and Composition Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-english-literature-and-composition-course-and-exam-description.pdf",
+      "note": "Units, skills, and essential knowledge."
+    },
+    {
+      "id": "overview",
+      "label": "College Board: AP English Literature and Composition Course Overview",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-english-literature-and-composition-course-overview.pdf",
+      "note": "Question counts, timing, and the three essays."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP English Literature Unit 2 review",
+      "url": "https://fiveable.me/ap-lit/unit-2",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP English Literature poetry cheat sheet",
+      "url": "https://www.albert.io/blog/ap-english-literature-poetry-cheat-sheet/",
+      "note": "Checked for coverage of speaker, shifts, lines, and comparisons, and for exam tips."
+    }
+  ],
+  "assets": {}
+}

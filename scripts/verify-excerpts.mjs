@@ -79,8 +79,13 @@ const royOcrCorrections = [
   ["the Govern- ment, it will", "the Government, it will"],
 ];
 const mexicoOcrCorrections = [["¬ ", ""]];
+// The edition sets the first word of each poem in capitals.
+const frostCapitals = [
+  ["WHEN the wind works against us", "When the wind works against us"],
+];
 
 const corrections = {
+  "frost-storm-": frostCapitals,
   "battuta-": gibbOcrCorrections,
   "zhao-": zhaoOcrCorrections,
   "barani-": baraniOcrCorrections,
