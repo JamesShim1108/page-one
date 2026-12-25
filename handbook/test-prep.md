@@ -122,6 +122,8 @@ test > section > domain > skill > item. Tests list their sections (`rw`, `math`)
 
 - `docs/content/test-prep/math-kit.js` and `rw-kit.js` hold the builders. `mathKit(prefix)` gives `choice` and `typed`, `passageItems(prefix)` writes questions on passages, and `writingItems(prefix)` writes boundaries, form, transition, and notes questions. New sets go in a new file in `items/`, which the build finds by itself.
 
+- Practice also saves how often each reason for a miss is chosen (`whys`) and the seconds spent on the first try at recent questions (`pace`, 3 to 300 seconds, 40 per section). The test page shows them under “What your practice shows” after three reasons or five times, with one plan for the most common reason. There is no visible timer in untimed practice.
+
 ## Checking passages
 
 Before committing a new or changed passage, download the Gutenberg plain-text files it cites (named by ebook number, such as `205.txt`) and run:

@@ -223,3 +223,7 @@ export function formatClock(milliseconds) {
   const minutes = Math.floor(seconds / 60);
   return `${minutes}:${String(seconds % 60).padStart(2, "0")}`;
 }
+
+// Seconds per question that the official timing allows, to the nearest 5.
+export const targetPace = (section) =>
+  Math.round((section.minutes * 60) / section.questions / 5) * 5;

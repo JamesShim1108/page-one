@@ -321,6 +321,90 @@ body:has(.tp-item[data-tp-section="rw"][data-tp-mode]) .calc-launcher {
   margin-bottom: 0.3rem;
 }
 
+.tp-pace {
+  max-width: 720px;
+  margin: 1.25rem 0;
+}
+.tp-pace h3,
+.tp-pattern h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+}
+.tp-pace dl,
+.tp-pace p,
+.tp-pattern p {
+  margin: 0;
+}
+.tp-pace dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  padding: 0.35rem 0;
+}
+.tp-pace dt {
+  min-width: 11rem;
+}
+.tp-pace dd,
+.tp-pattern dd {
+  margin: 0;
+}
+
+/* Patterns in the student's own practice */
+.tp-patterns {
+  margin-bottom: 3rem;
+}
+.tp-patterns h2 {
+  margin: 0 0 1rem;
+  font-size: 1.6rem;
+}
+.tp-patterns-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem;
+}
+.tp-pattern {
+  padding: 1.4rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+}
+.tp-pattern-bars {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0 0 1.1rem;
+  padding: 0;
+  list-style: none;
+}
+.tp-pattern-bars li {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr) 1.5rem;
+  align-items: center;
+  gap: 0.7rem;
+}
+.tp-pattern-bars i {
+  height: 0.8rem;
+  min-width: 0.3rem;
+  border-radius: 3px;
+  background: var(--green);
+}
+.tp-pattern-bars b {
+  text-align: right;
+  font-weight: 600;
+}
+.tp-pattern-pace {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0 0 1.1rem;
+}
+.tp-pattern-pace dt {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.tp-pattern-pace dd .muted {
+  display: block;
+  font-size: 0.92rem;
+}
+
 /* Skill guides */
 .tp-guide .page-intro {
   padding-bottom: 2rem;
@@ -732,4 +816,8 @@ body:has(.tp-item[data-tp-section="rw"][data-tp-mode]) .calc-launcher {
     padding-inline: 0.7rem;
     white-space: nowrap;
   }
+}
+
+.tp-results > .actions {
+  margin-top: 1.5rem;
 }

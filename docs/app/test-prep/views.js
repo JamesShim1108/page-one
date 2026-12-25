@@ -9,9 +9,12 @@ import {
   dueIds,
   emptyProgress,
   missedIds,
+  missReasonCounts,
   skillLevel,
+  usualPace,
   week,
 } from "./progress.js";
+import { targetPace } from "./practice.js";
 
 export const FORMAT_LABELS = {
   "single-select": "Multiple choice",
@@ -223,6 +226,39 @@ function todayCard(test, items, progress, now) {
   </section>`;
 }
 
+// What the student's own misses and times show. It appears once there is enough to say.
+function patternsCard(test, progress) {
+  const reasons = missReasonCounts(progress);
+  const total = reasons.reduce((sum, reason) => sum + reason.count, 0);
+  const paces = test.sections
+    .map((section) => ({ section, usual: usualPace(progress, section.id) }))
+    .filter((entry) => entry.usual !== null);
+  if (total < 3 && !paces.length) return "";
+  const top = reasons[0];
+  const misses =
+    total < 3
+      ? ""
+      : `<div class="tp-pattern"><h3>Why you miss questions</h3>
+      <ul class="tp-pattern-bars">${reasons.map((reason) => `<li><span>${esc(reason.label)}</span><i style="width:${Math.round((reason.count / top.count) * 100)}%" aria-hidden="true"></i><b>${reason.count}</b></li>`).join("")}</ul>
+      <p><strong>Work on this first:</strong> ${esc(top.plan)}</p></div>`;
+  const pace = paces.length
+    ? `<div class="tp-pattern"><h3>Your usual pace</h3>
+      <dl class="tp-pattern-pace">${paces
+        .map(({ section, usual }) => {
+          const target = targetPace(section);
+          const word =
+            usual <= target
+              ? "Within test-day time"
+              : `${usual - target} s over test-day time`;
+          return `<div><dt>${esc(section.title)}</dt><dd><strong>${usual} s</strong> a question <span class="muted">${word} (${target} s)</span></dd></div>`;
+        })
+        .join("")}</dl>
+      <p class="muted">Based on up to ${PACE_SAMPLE} recent questions. Get them right first, and then try a timed module.</p></div>`
+    : "";
+  return `<section class="tp-patterns" aria-labelledby="tp-patterns-title"><h2 id="tp-patterns-title">What your practice shows</h2><div class="tp-patterns-grid">${misses}${pace}</div></section>`;
+}
+const PACE_SAMPLE = 40;
+
 export function testPrepTestPage({
   testPrep,
   test,
@@ -236,6 +272,7 @@ export function testPrepTestPage({
     <div class="page-intro tp-test-intro"><p class="eyebrow">${esc(test.audience)}</p><h1>${esc(test.title)}</h1><p>${esc(test.description)}</p>
       <p class="tp-scale" role="note"><strong>${esc(scale.total)}</strong> total, ${esc(scale.section)} per section. <span class="muted">${esc(scaleNote(test))}</span></p></div>
     ${todayCard(test, items, progress, now)}
+    ${patternsCard(test, progress)}
     ${test.sections.map((section) => sectionBlock(test, section, progress)).join("")}
     ${fullTestCard(test)}
     ${howItWorks()}

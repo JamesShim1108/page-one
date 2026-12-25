@@ -10,9 +10,12 @@ import {
   readProgress,
   recordAnswer,
   reviewDelay,
+  missReasonCounts,
   setMissReason,
   skillLevel,
+  usualPace,
 } from "../docs/app/test-prep/progress.js";
+import { testPrepTestPage } from "../docs/app/test-prep/views.js";
 import { buildSmartSet, interleave } from "../docs/app/test-prep/smart-set.js";
 import {
   generateItem,
@@ -103,6 +106,52 @@ test("miss reasons accept only known choices", () => {
   const progress = recordAnswer(emptyProgress(), item("a"), { correct: false, now: NOW });
   assert.equal(setMissReason(progress, "a", "misread").items.a.why, "misread");
   assert.equal(setMissReason(progress, "a", "nonsense"), progress);
+});
+
+test("reasons are counted once per miss, and stay counted after the question is fixed", () => {
+  let progress = recordAnswer(emptyProgress(), item("a"), { correct: false, now: NOW });
+  progress = setMissReason(progress, "a", "misread");
+  progress = setMissReason(progress, "a", "trap"); // Changed their mind
+  assert.deepEqual(progress.whys, { misread: 0, trap: 1 });
+  progress = recordAnswer(progress, item("a"), { correct: true, now: NOW });
+  progress = recordAnswer(progress, item("a"), { correct: false, now: NOW });
+  progress = setMissReason(progress, "a", "trap");
+  assert.deepEqual(
+    missReasonCounts(progress).map(({ id, count }) => [id, count]),
+    [["trap", 2]],
+  );
+});
+
+test("pace uses the middle of recent times and ignores breaks", () => {
+  let progress = emptyProgress();
+  const add = (seconds) => {
+    progress = recordAnswer(progress, item("a"), {
+      correct: true,
+      seconds,
+      sectionId: "math",
+      now: NOW,
+    });
+  };
+  [40, 60, 80, 900].forEach(add); // 900 seconds is a break and not a pace
+  assert.equal(usualPace(progress, "math"), null, "too few to say");
+  [100, 120].forEach(add);
+  assert.equal(usualPace(progress, "math"), 80);
+  assert.equal(usualPace(progress, "rw"), null);
+});
+
+test("the patterns panel waits for enough practice and never shows zeros", () => {
+  const page = (progress) =>
+    testPrepTestPage({ testPrep: index, test: sat, items, progress, now: NOW });
+  assert.doesNotMatch(page(emptyProgress()), /What your practice shows/);
+  const html = page({
+    ...emptyProgress(),
+    whys: { misread: 3, slip: 1 },
+    pace: { math: [90, 100, 110, 120, 130] },
+  });
+  assert.match(html, /Work on this first:<\/strong> Before you look at the choices/);
+  assert.match(html, /110 s<\/strong> a question/);
+  assert.match(html, /15 s over test-day time \(95 s\)/);
+  assert.doesNotMatch(html, /Fell for a trap/);
 });
 
 test("a first smart set samples widely with no repeated neighbors", () => {

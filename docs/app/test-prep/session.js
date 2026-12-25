@@ -15,7 +15,13 @@ import {
 } from "./engine.js";
 import { itemView } from "./views.js";
 import { check, respond, retry } from "./controller.js";
-import { createProgressStore, MISS_REASONS, missedIds, skillLevel } from "./progress.js";
+import {
+  createProgressStore,
+  MISS_REASONS,
+  missedIds,
+  PACE_LIMIT,
+  skillLevel,
+} from "./progress.js";
 import { buildSmartSet, REASON_LABELS, SMART_SIZES, testSkills } from "./smart-set.js";
 import { generateForSkill, templatesFor } from "./generators.js";
 import {
@@ -25,6 +31,7 @@ import {
   scopeLabel,
   sectionEstimate,
   summarize,
+  targetPace,
 } from "./practice.js";
 
 const WARNING_MS = 5 * 60 * 1000;
@@ -152,6 +159,9 @@ export function createTestPrepSession({
   }
   const practiceIds = pickIds();
   const states = new Map(practiceIds.map((id) => [id, retry()]));
+  // When the question on screen first appeared, and seconds used on each one.
+  let shown = { id: "", at: 0 };
+  const seconds = new Map();
   // Marked before checking, so a lucky guess is not mistaken for knowing it.
   const guesses = new Set();
   const whys = new Map();
@@ -344,6 +354,7 @@ export function createTestPrepSession({
     if (!ids.length) return emptyPractice();
     const item = current();
     const state = states.get(item.id);
+    if (shown.id !== item.id) shown = { id: item.id, at: Date.now() };
     const last = index === ids.length - 1;
     const previous = index > 0 ? button("prev", "Previous", { secondary: true }) : "";
     const forward =
@@ -381,6 +392,23 @@ export function createTestPrepSession({
     return `<aside class="tp-next-step"><p class="eyebrow">Best next step</p><p><strong>${esc(target.title)}</strong> gave you the most trouble here. The guide takes about three minutes.</p>${link(`/test-skill/${test.id}?skill=${target.id}`, `Open the guide ${arrow}`, "btn")}</aside>`;
   }
 
+  // Time per question in this set, beside the time that test day allows.
+  function paceNote(set) {
+    const rows = test.sections
+      .map((entry) => {
+        const times = set
+          .filter((item) => skillsById.get(item.skillId)?.sectionId === entry.id)
+          .map((item) => seconds.get(item.id))
+          .filter((time) => time && time <= PACE_LIMIT);
+        if (times.length < 2) return null;
+        const average = times.reduce((sum, time) => sum + time, 0) / times.length;
+        return `<div><dt>${esc(entry.title)}</dt><dd><strong>${Math.round(average)} s</strong> each. Test day allows about ${targetPace(entry)} s.</dd></div>`;
+      })
+      .filter(Boolean);
+    if (!rows.length) return "";
+    return `<section class="tp-pace" aria-labelledby="tp-pace-title"><h3 id="tp-pace-title">Your pace</h3><dl>${rows.join("")}</dl><p class="muted">Get them right first. Speed comes with practice.</p></section>`;
+  }
+
   function practiceResults() {
     const shown = kind === "endless" ? ids.filter((id) => states.get(id).checked) : ids;
     const set = shown.map((id) => byId.get(id));
@@ -404,6 +432,7 @@ export function createTestPrepSession({
       <h2 id="tp-results-title" tabindex="-1">${summary.correct} of ${summary.total} correct</h2>
       <p class="muted">${summary.answered} of ${summary.total} checked. Practice shows accuracy only; timed modules give a practice estimate.${strong ? ` ${strong} ${strong === 1 ? "skill here is" : "skills here are"} now strong.` : ""} ${progress.saved ? "Your skill map is updated on this device." : "This browser is not saving progress, so your skill map will not update."}</p>
       ${nextStep(summary)}
+      ${paceNote(set)}
       ${kind === "smart" ? "" : groupTable("By skill", summary.bySkill)}
       <h3>Review</h3>${reviewList(summary)}
       <div class="actions">${button("restart", again)}${link(`/test-prep/${test.id}`, "Back to skills", "btn secondary")}</div>
@@ -439,6 +468,8 @@ export function createTestPrepSession({
       }
       guesses.clear();
       whys.clear();
+      seconds.clear();
+      shown = { id: "", at: 0 };
       if (kind !== "scope") ids = pickIds();
       else ids = [...practiceIds];
       for (const id of ids) states.set(id, retry());
@@ -502,7 +533,16 @@ export function createTestPrepSession({
     window.addEventListener("resize", placeBar);
     if (pendingFocus) {
       root.querySelector(pendingFocus)?.setAttribute("tabindex", "-1");
-      root.querySelector(pendingFocus)?.focus({ preventScroll: false });
+      const target = root.querySelector(pendingFocus);
+      target?.focus({ preventScroll: true });
+      // Focus alone can leave a new screen's heading under the site header. A control
+      // that was just used stays where it is, unless it is out of view.
+      const top = target?.getBoundingClientRect().top;
+      const header = document.querySelector(".site-header")?.offsetHeight || 0;
+      const opens = [QUESTION_TOP, "#tp-results-title", "#tp-review-title", "h1"];
+      const lowest = window.innerHeight * (opens.includes(pendingFocus) ? 0.6 : 0.95);
+      if (target && (top < header + 12 || top > lowest))
+        window.scrollTo({ top: window.scrollY + top - header - 28 });
       pendingFocus = "";
     }
     const onClick = (event) => {
@@ -565,11 +605,18 @@ export function createTestPrepSession({
       const id = ids[index];
       const next = check(byId.get(id), states.get(id));
       states.set(id, next);
-      if (next.checked)
+      if (next.checked) {
+        // Only the first try is timed. A retry starts from the explanation.
+        const time = seconds.has(id) ? null : (Date.now() - shown.at) / 1000;
+        if (time) seconds.set(id, time);
+        const { skillId } = byId.get(id);
         progress.record(byId.get(id), {
           correct: next.result.correct,
           guessed: guesses.has(id),
+          seconds: time,
+          sectionId: skillsById.get(skillId)?.sectionId,
         });
+      }
       focusAfter(next.checked ? ".answer-feedback" : "[data-tp-entry]");
     };
     root.addEventListener("click", onClick);

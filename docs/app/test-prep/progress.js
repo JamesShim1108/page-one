@@ -17,19 +17,35 @@ export const REVIEW_DAYS = Object.freeze([1, 3, 7, 16, 35]);
 const MISS_DELAY = 10 * 60 * 1000;
 const RECENT_LIMIT = 12;
 const DAYS_KEPT = 120;
+const PACE_KEPT = 40;
+// A longer gap means that the student stepped away, so it is not a pace.
+export const PACE_LIMIT = 300;
+const PACE_LEAST = 3; // Faster than anyone reads: a slip or a test tap
 
 export const MISS_REASONS = Object.freeze([
-  { id: "concept", label: "Didn’t know how", advice: "Open the skill guide first." },
-  { id: "misread", label: "Misread it", advice: "Underline what the question asks for." },
+  {
+    id: "concept",
+    label: "Didn’t know how",
+    advice: "Open the skill guide first.",
+    plan: "Read the skill guide before you practice, and then try two questions from it.",
+  },
+  {
+    id: "misread",
+    label: "Misread it",
+    advice: "Underline what the question asks for.",
+    plan: "Before you look at the choices, say in your own words what the question asks for.",
+  },
   {
     id: "slip",
     label: "Careless slip",
     advice: "Do a ten-second check before moving on.",
+    plan: "Save ten seconds at the end of each question to put your answer back into it.",
   },
   {
     id: "trap",
     label: "Fell for a trap",
     advice: "Name the trap before you choose next time.",
+    plan: "Before you choose, find the most tempting wrong answer and say why it is wrong.",
   },
 ]);
 
@@ -45,6 +61,8 @@ export const emptyProgress = () => ({
   items: {},
   skills: {},
   days: {},
+  whys: {}, // How often each reason for a miss was chosen
+  pace: {}, // Seconds spent on recent questions, by section
   testDate: "",
 });
 
@@ -59,6 +77,8 @@ export function readProgress(value) {
     items: isObject(value.items) ? value.items : {},
     skills: isObject(value.skills) ? value.skills : {},
     days: isObject(value.days) ? value.days : {},
+    whys: isObject(value.whys) ? value.whys : {},
+    pace: isObject(value.pace) ? value.pace : {},
     testDate: /^\d{4}-\d{2}-\d{2}$/.test(value.testDate) ? value.testDate : "",
   };
 }
@@ -89,7 +109,11 @@ const DIFFICULTY_WEIGHT = { easy: 0.8, medium: 1, hard: 1.25 };
 
 // Records one checked answer. Generated questions count toward their skill but
 // are not scheduled, because that exact question never comes back.
-export function recordAnswer(progress, item, { correct, guessed = false, now }) {
+export function recordAnswer(
+  progress,
+  item,
+  { correct, guessed = false, seconds = null, sectionId = item.sectionId, now },
+) {
   const previous = progress.items[item.id];
   const streak = correct && !guessed ? (previous?.streak || 0) + 1 : 0;
   const delay = correct
@@ -113,9 +137,19 @@ export function recordAnswer(progress, item, { correct, guessed = false, now }) 
   const today = dayKey(now);
   const days = { ...progress.days, [today]: (progress.days[today] || 0) + 1 };
   const kept = Object.keys(days).sort().slice(-DAYS_KEPT);
+  const timed = sectionId && seconds >= PACE_LEAST && seconds <= PACE_LIMIT;
+  const pace = timed
+    ? {
+        ...progress.pace,
+        [sectionId]: [...(progress.pace?.[sectionId] || []), Math.round(seconds)].slice(
+          -PACE_KEPT,
+        ),
+      }
+    : progress.pace;
   return {
     ...progress,
     items,
+    pace,
     skills: {
       ...progress.skills,
       [item.skillId]: {
@@ -132,13 +166,30 @@ export function recordAnswer(progress, item, { correct, guessed = false, now }) 
   };
 }
 
+// One reason per miss: choosing again before the next try replaces the first choice.
 export function setMissReason(progress, itemId, why) {
   const record = progress.items[itemId];
   if (!record || !MISS_REASONS.some((reason) => reason.id === why)) return progress;
-  return { ...progress, items: { ...progress.items, [itemId]: { ...record, why } } };
+  const whys = { ...progress.whys };
+  if (record.explained) whys[record.why] = Math.max(0, (whys[record.why] || 0) - 1);
+  whys[why] = (whys[why] || 0) + 1;
+  return {
+    ...progress,
+    whys,
+    items: { ...progress.items, [itemId]: { ...record, why, explained: true } },
+  };
 }
 
-// 0 to 1, weighting harder questions and recent answers more. Null until tried.
+// The middle value, so that one long question does not distort the pace.
+export function usualPace(progress, sectionId) {
+  const times = [...(progress.pace?.[sectionId] || [])].sort((a, b) => a - b);
+  if (times.length < 5) return null;
+  const middle = Math.floor(times.length / 2);
+  return times.length % 2
+    ? times[middle]
+    : Math.round((times[middle - 1] + times[middle]) / 2);
+}
+
 export function skillScore(progress, skillId) {
   const recent = progress.skills[skillId]?.recent;
   if (!recent?.length) return null;
@@ -183,9 +234,10 @@ export function week(progress, now) {
 export function missReasonCounts(progress) {
   return MISS_REASONS.map((reason) => ({
     ...reason,
-    count: Object.values(progress.items).filter((record) => record.why === reason.id)
-      .length,
-  })).filter((reason) => reason.count);
+    count: progress.whys?.[reason.id] || 0,
+  }))
+    .filter((reason) => reason.count)
+    .sort((left, right) => right.count - left.count);
 }
 
 function browserStorage() {
