@@ -92,6 +92,44 @@ function recentWorkSection(work) {
   </section>`;
 }
 
+// One real question on the home page: answering is the fastest way to see what
+// the site does.
+const HOME_QUESTION = {
+  text: "Halley’s Comet last passed Earth in ______ will return in 2061.",
+  options: ["1986, it", "1986; it", "1986 it"],
+  correct: 1,
+  notes: [
+    "Two complete sentences cannot be joined by only a comma.",
+    "Right. Both sides can stand alone, so a semicolon can join them.",
+    "With no mark, two complete sentences run together.",
+  ],
+};
+
+function satBand() {
+  return `<section class="home-sat" aria-labelledby="home-sat-title">
+    <div><p class="eyebrow">PSAT 8/9, PSAT 10, PSAT/NMSQT, SAT</p><h2 id="home-sat-title">Ten questions a day, picked for you</h2>
+      <p>Mixed sets that find your weak skills, bring back what you missed, and explain every choice.</p>
+      <div class="actions">${link("/test-practice/sat?mode=smart", `Start 10 SAT questions ${arrow}`, "btn")}${link("/test-prep", "Choose a test", "text-link")}</div></div>
+    <div class="home-sat-card" data-home-question><p>${esc(HOME_QUESTION.text)}</p>
+      <ol>${HOME_QUESTION.options.map((option, index) => `<li><button type="button" data-home-option="${index}">${esc(option)}</button></li>`).join("")}</ol>
+      <p data-home-note aria-live="polite">Try one: which punctuation is correct?</p></div>
+  </section>`;
+}
+
+export function enhanceHome(root) {
+  const card = root.querySelector("[data-home-question]");
+  if (!card) return () => {};
+  const onClick = (event) => {
+    const button = event.target.closest("[data-home-option]");
+    if (!button) return;
+    const index = Number(button.dataset.homeOption);
+    button.classList.add(index === HOME_QUESTION.correct ? "is-right" : "is-wrong");
+    card.querySelector("[data-home-note]").textContent = HOME_QUESTION.notes[index];
+  };
+  card.addEventListener("click", onClick);
+  return () => card.removeEventListener("click", onClick);
+}
+
 export function homePage({ courses }, recent = null) {
   const work =
     recent && (Object.hasOwn(recent, "resume") || Object.hasOwn(recent, "items"))
@@ -118,10 +156,11 @@ export function homePage({ courses }, recent = null) {
         <div class="actions">${resume ? link(resume.route, `Resume ${arrow}`, "btn") : link("/?section=courses", `Browse courses ${arrow}`, "btn")}
           ${link("/session", `Build a short session ${arrow}`, "text-link")}
         </div>
-        <p class="free-note"><span>${icon("unlock")}Free access</span><span>${icon("person")}No account needed</span></p>
+        <p class="access-note"><span>${icon("unlock")}Free access</span><span>${icon("person")}No account needed</span></p>
       </div>${coursePreview(courses)}
     </section>
     ${recentWorkSection(work)}
+    ${satBand()}
     <section class="home-courses" id="courses" aria-labelledby="courses-title">
       <div class="section-heading"><h2 id="courses-title">Find your next chapter</h2>${link("/courses", `View all courses ${arrow}`, "text-link")}</div>
       <div class="course-catalog">${courses.map(courseCard).join("")}</div>

@@ -80,7 +80,8 @@ export function createContentStore({ fetchJson = readJson } = {}) {
       ].includes(type)
     )
       return { courses };
-    if (type === "test-prep") return testPrepPage(id);
+    if (type === "test-prep") return id ? testPracticePage(id) : testPrepPage();
+    if (type === "test-skill") return testSkillPage(id);
     if (type === "test-practice") return testPracticePage(id);
     // Course IDs have no hyphens; content IDs begin with the owning course ID.
     const courseId = type === "course" ? id : id?.split("-")[0];
@@ -149,6 +150,13 @@ export function createContentStore({ fetchJson = readJson } = {}) {
     const paths = page.test.sections.map((section) => section.bankPath).filter(Boolean);
     const banks = await Promise.all(paths.map((path) => load(path)));
     return { ...page, items: banks.flatMap((bank) => bank.items) };
+  }
+
+  async function testSkillPage(testId = "") {
+    const page = await testPrepPage(testId);
+    if (!page?.test) return null;
+    const { guides } = await load("test-prep/guides.json");
+    return { ...page, guides };
   }
 
   async function searchIndexes(courseId = "") {

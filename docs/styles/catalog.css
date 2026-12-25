@@ -58,7 +58,7 @@
   display: inline-block;
   margin-top: 1rem;
 }
-.free-note {
+.access-note {
   font-size: var(--text-md);
   color: var(--muted);
   margin: 1rem 0 0;
@@ -751,5 +751,98 @@
 @media (max-width: 1100px) {
   .unit-tools {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Home: the PSAT / SAT band, with a small preview of a skill map. */
+.home-sat {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+  margin: 0 0 4.5rem;
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  border-radius: var(--radius-md);
+  background: var(--green);
+  color: #f2f6f1;
+}
+.home-sat h2 {
+  margin: 0.3rem 0 0.7rem;
+  color: inherit;
+  font-size: clamp(1.8rem, 3.6vw, 2.5rem);
+}
+.home-sat p {
+  max-width: 46ch;
+  margin: 0;
+  color: #d5e4dc;
+}
+.home-sat .eyebrow {
+  color: #cfe3d8;
+}
+.home-sat .actions {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin-top: 1.5rem;
+}
+.home-sat .btn {
+  border-color: #f2f6f1;
+  background: #f2f6f1;
+  color: #173e34;
+}
+.home-sat .text-link {
+  color: #f2f6f1;
+}
+.home-sat-card {
+  padding: 1.2rem 1.3rem;
+  border-radius: 10px;
+  background: #f2f6f1;
+  color: #173e34;
+}
+.home-sat-card p {
+  margin: 0 0 0.9rem;
+  color: #173e34;
+  font: 400 1.05rem/1.55 var(--serif);
+}
+.home-sat-card ol {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.home-sat-card button {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #b4c7bf;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: 500 0.95rem/1.3 var(--sans);
+  text-align: left;
+  cursor: pointer;
+}
+.home-sat-card button:hover {
+  border-color: #245548;
+  background: #dce9e2;
+}
+.home-sat-card button.is-right {
+  border-color: #245548;
+  background: #dce9e2;
+  font-weight: 650;
+}
+.home-sat-card button.is-wrong {
+  color: #8b3d31;
+  text-decoration: line-through;
+}
+.home-sat-card [data-home-note] {
+  min-height: 2.9em;
+  margin: 0.8rem 0 0;
+  font: 400 0.9rem/1.5 var(--sans);
+}
+@media (max-width: 800px) {
+  .home-sat {
+    grid-template-columns: minmax(0, 1fr);
+    margin-bottom: 3rem;
   }
 }

@@ -1,7 +1,11 @@
-// PSAT/SAT practice sessions. Two modes share one controller:
+// PSAT/SAT practice sessions. These modes share one controller:
 //   practice: a skill, domain, or section, one item at a time with feedback
+//   smart:    a short mixed set chosen from the student's progress
+//   missed:   questions last answered incorrectly
+//   endless:  generated math questions for one skill, until the student stops
 //   module:   a timed set drawn by the test's domain mix, scored at the end
-// Answers live in this tab only. Leaving the page ends the session.
+// Answers live in this tab only. What each answer says about a skill is saved by
+// progress.js in this browser.
 import { escapeHtml as esc, link, arrow, breadcrumbs } from "../ui.js";
 import {
   gridInEntryProblem,
@@ -11,6 +15,9 @@ import {
 } from "./engine.js";
 import { itemView } from "./views.js";
 import { check, respond, retry } from "./controller.js";
+import { createProgressStore, MISS_REASONS, missedIds, skillLevel } from "./progress.js";
+import { buildSmartSet, REASON_LABELS, SMART_SIZES, testSkills } from "./smart-set.js";
+import { generateForSkill, templatesFor } from "./generators.js";
 import {
   drawModule,
   formatClock,
@@ -73,28 +80,84 @@ function reviewState(item, response) {
   };
 }
 
-export function createTestPrepSession({ testPrep, test, items, params, repaint }) {
+const LIVE_MODES = ["smart", "missed", "endless"];
+
+export function createTestPrepSession({
+  testPrep,
+  test,
+  items,
+  params,
+  repaint,
+  progress = createProgressStore(),
+}) {
   const scope = {
     section: params.get("section") || "",
     domain: params.get("domain") || "",
     skill: params.get("skill") || "",
   };
-  const mode = params.get("mode") === "module" ? "module" : "practice";
+  const wanted = params.get("mode");
+  const mode = wanted === "module" ? "module" : "practice";
+  const kind = LIVE_MODES.includes(wanted) ? wanted : "scope";
+  const skillsById = new Map(testSkills(test).map((skill) => [skill.id, skill]));
   const byId = new Map(items.map((item) => [item.id, item]));
   const label =
     mode === "module"
       ? `${scopeLabel(test, { section: scope.section })} module`
-      : scopeLabel(test, scope);
+      : kind === "smart"
+        ? `${scope.section ? `${scopeLabel(test, { section: scope.section })} ` : ""}mixed set`.replace(
+            /^m/,
+            "M",
+          )
+        : kind === "missed"
+          ? "Missed questions"
+          : scopeLabel(test, scope);
   const section = test.sections.find((entry) => entry.id === scope.section);
   let pendingFocus = "";
 
   // Practice state
-  const practiceIds =
-    mode === "practice" ? scopeItems(items, test, scope).map((item) => item.id) : [];
+  let reasons = {};
+  let generatedCount = 0;
+  function newQuestion(skillId) {
+    const item = generateForSkill(skillsById.get(skillId), test.id, {
+      round: generatedCount,
+    });
+    generatedCount += 1;
+    if (item) byId.set(item.id, item);
+    return item;
+  }
+  function pickIds() {
+    if (mode === "module") return [];
+    if (kind === "smart") {
+      const size = Number(params.get("size"));
+      const set = buildSmartSet({
+        items,
+        test,
+        progress: progress.value,
+        now: progress.now(),
+        size: SMART_SIZES.includes(size) ? size : 10,
+        sectionId: scope.section,
+      });
+      reasons = set.reasons;
+      return set.ids;
+    }
+    if (kind === "missed") {
+      const inTest = new Set(scopeItems(items, test, scope).map((item) => item.id));
+      return missedIds(progress.value).filter((id) => inTest.has(id));
+    }
+    if (kind === "endless") {
+      const first = skillsById.has(scope.skill) && newQuestion(scope.skill);
+      return first ? [first.id] : [];
+    }
+    return scopeItems(items, test, scope).map((item) => item.id);
+  }
+  const practiceIds = pickIds();
   const states = new Map(practiceIds.map((id) => [id, retry()]));
+  // Marked before checking, so a lucky guess is not mistaken for knowing it.
+  const guesses = new Set();
+  const whys = new Map();
 
   // Shared position and module state
-  let ids = practiceIds;
+  let ids = [...practiceIds];
   let index = 0;
   let phase = mode === "module" ? "intro" : "active";
   let responses = {};
@@ -122,6 +185,11 @@ export function createTestPrepSession({ testPrep, test, items, params, repaint }
   }
 
   function finish() {
+    if (mode === "module" && phase !== "results")
+      for (const id of ids) {
+        const result = checkResponse(byId.get(id), responses[id]);
+        if (result.answered) progress.record(byId.get(id), { correct: result.correct });
+      }
     phase = "results";
     focusAfter("#tp-results-title");
   }
@@ -222,38 +290,120 @@ export function createTestPrepSession({ testPrep, test, items, params, repaint }
     </section>`;
   }
 
+  function emptyPractice() {
+    if (kind === "missed")
+      return `<section class="empty-state"><h2>Nothing to redo.</h2><p>Questions you miss will wait here until you get them right.</p>${link(`/test-practice/${test.id}?mode=smart`, "Start a mixed set", "btn")}</section>`;
+    return `<section class="empty-state"><h2>No practice items here yet.</h2><p>Items for this skill are still being written.</p>${link(`/test-prep/${test.id}`, "Back to skills", "btn")}</section>`;
+  }
+
+  // Under the explanation: say why it was missed, then try the same idea again.
+  function afterAnswer(item, state) {
+    const guideLink = link(
+      `/test-skill/${test.id}?skill=${item.skillId}`,
+      "Open the skill guide",
+      "text-link",
+    );
+    const again =
+      kind !== "endless" && templatesFor(item.skillId, test.id).length
+        ? button("similar", "Try one like it", { secondary: true })
+        : "";
+    if (state.result?.correct && !guesses.has(item.id))
+      return again ? `<div class="tp-after">${again}</div>` : "";
+    const chosen = whys.get(item.id);
+    const advice = MISS_REASONS.find((reason) => reason.id === chosen)?.advice || "";
+    const why =
+      state.result?.correct || item.generated
+        ? ""
+        : `<fieldset class="tp-why"><legend>What happened?</legend>${MISS_REASONS.map((reason) => `<button type="button" class="tp-chip" data-tp-why="${reason.id}" aria-pressed="${chosen === reason.id}">${esc(reason.label)}</button>`).join("")}<p aria-live="polite">${esc(advice)}</p></fieldset>`;
+    return `<div class="tp-after">${why}<div class="tp-after-links">${again}${guideLink}</div></div>`;
+  }
+
+  function progressBar() {
+    if (kind === "endless") {
+      const checked = [...states.values()].filter((entry) => entry.checked);
+      const right = checked.filter((entry) => entry.result?.correct).length;
+      return `<p class="tp-progress">${checked.length ? `${right} of ${checked.length} correct so far` : "New numbers every time. Stop whenever you like."}</p>`;
+    }
+    return `<div class="tp-dots" role="img" aria-label="Question ${index + 1} of ${ids.length}">${ids
+      .map((id, position) => {
+        const state = states.get(id);
+        const mark = !state.checked
+          ? ""
+          : state.result?.correct
+            ? "is-right"
+            : "is-missed";
+        return `<i class="${mark} ${position === index ? "is-current" : ""}"></i>`;
+      })
+      .join("")}</div>`;
+  }
+
   function practiceActive() {
-    if (!ids.length)
-      return `<section class="empty-state"><h2>No practice items here yet.</h2><p>Items for this skill are still being written.</p>${link(`/test-prep/${test.id}`, "Back to skills", "btn")}</section>`;
+    if (!ids.length) return emptyPractice();
     const item = current();
     const state = states.get(item.id);
     const last = index === ids.length - 1;
     const previous = index > 0 ? button("prev", "Previous", { secondary: true }) : "";
-    const forward = last
-      ? button("finish", `See results ${arrow}`)
-      : button("next", `Next ${arrow}`);
+    const forward =
+      kind === "endless" && last
+        ? `${button("finish", "Stop here", { secondary: true })}${button("more", `Next question ${arrow}`)}`
+        : last
+          ? button("finish", `See results ${arrow}`)
+          : button("next", `Next ${arrow}`);
+    const skip =
+      kind === "endless"
+        ? button("more", "Skip", { secondary: true })
+        : button(last ? "finish" : "next", last ? "Finish" : "Skip", { secondary: true });
     const footer = state.checked
       ? `${previous}${forward}`
-      : `${previous}${button(last ? "finish" : "next", last ? "Finish" : "Skip", { secondary: true })}`;
-    return `<p class="tp-progress">${index + 1} of ${ids.length} · ${[...states.values()].filter((entry) => entry.checked).length} checked</p>
-      ${itemView(item, state, { number: index + 1, total: ids.length, footer })}`;
+      : `${kind === "endless" ? "" : previous}${skip}`;
+    const guess = `<label class="tp-guess"><input type="checkbox" data-tp-guess ${guesses.has(item.id) ? "checked" : ""}> I’m guessing</label>`;
+    return `${progressBar()}
+      ${itemView(item, state, {
+        number: index + 1,
+        total: kind === "endless" ? null : ids.length,
+        footer,
+        tag: item.generated ? "New numbers" : REASON_LABELS[reasons[item.id]] || "",
+        before: guess,
+        after: afterAnswer(item, state),
+      })}`;
+  }
+
+  // The skill to work on next: missed in this set, and weakest overall.
+  function nextStep(summary) {
+    const missed = summary.bySkill.filter((row) => row.correct < row.total);
+    if (!missed.length) return "";
+    const target = missed.sort(
+      (left, right) => left.correct / left.total - right.correct / right.total,
+    )[0];
+    return `<aside class="tp-next-step"><p class="eyebrow">Best next step</p><p><strong>${esc(target.title)}</strong> gave you the most trouble here. The guide takes about three minutes.</p>${link(`/test-skill/${test.id}?skill=${target.id}`, `Open the guide ${arrow}`, "btn")}</aside>`;
   }
 
   function practiceResults() {
-    const set = ids.map((id) => byId.get(id));
+    const shown = kind === "endless" ? ids.filter((id) => states.get(id).checked) : ids;
+    const set = shown.map((id) => byId.get(id));
     const checkedResponses = Object.fromEntries(
-      ids.map((id) => [id, states.get(id).checked ? states.get(id).response : ""]),
+      shown.map((id) => [id, states.get(id).checked ? states.get(id).response : ""]),
     );
     const summary = {
       ...summarize(test, set, checkedResponses),
       responses: checkedResponses,
     };
+    const strong = summary.bySkill.filter(
+      (row) => skillLevel(progress.value, row.id) === "strong",
+    ).length;
+    const again =
+      kind === "scope"
+        ? "Practice again"
+        : kind === "smart"
+          ? "Another set"
+          : "Start again";
     return `<section class="tp-results" aria-labelledby="tp-results-title">
       <h2 id="tp-results-title" tabindex="-1">${summary.correct} of ${summary.total} correct</h2>
-      <p class="muted">${summary.answered} of ${summary.total} checked. Skill practice shows accuracy only; timed modules give a practice estimate.</p>
-      ${groupTable("By skill", summary.bySkill)}
+      <p class="muted">${summary.answered} of ${summary.total} checked. Practice shows accuracy only; timed modules give a practice estimate.${strong ? ` ${strong} ${strong === 1 ? "skill here is" : "skills here are"} now strong.` : ""} ${progress.saved ? "Your skill map is updated on this device." : "This browser is not saving progress, so your skill map will not update."}</p>
+      ${nextStep(summary)}
+      ${kind === "smart" ? "" : groupTable("By skill", summary.bySkill)}
       <h3>Review</h3>${reviewList(summary)}
-      <div class="actions">${button("restart", "Practice again")}${link(`/test-prep/${test.id}`, "Back to skills", "btn secondary")}</div>
+      <div class="actions">${button("restart", again)}${link(`/test-prep/${test.id}`, "Back to skills", "btn secondary")}</div>
     </section>`;
   }
 
@@ -284,9 +434,21 @@ export function createTestPrepSession({ testPrep, test, items, params, repaint }
         deadline = 0;
         return focusAfter("h1");
       }
+      guesses.clear();
+      whys.clear();
+      if (kind !== "scope") ids = pickIds();
+      else ids = [...practiceIds];
       for (const id of ids) states.set(id, retry());
       index = 0;
       phase = "active";
+      return focusAfter(QUESTION_TOP);
+    }
+    if (action === "more" || action === "similar") {
+      const item = newQuestion(current().skillId);
+      if (!item) return undefined;
+      ids = [...ids.slice(0, index + 1), item.id, ...ids.slice(index + 1)];
+      states.set(item.id, retry());
+      index += 1;
       return focusAfter(QUESTION_TOP);
     }
     if (action === "next") {
@@ -342,7 +504,12 @@ export function createTestPrepSession({ testPrep, test, items, params, repaint }
     }
     const onClick = (event) => {
       const target = event.target.closest?.("[data-tp-session]");
-      if (target) act(target.dataset.tpSession, target);
+      const why = event.target.closest?.("[data-tp-why]");
+      if (why) {
+        whys.set(ids[index], why.dataset.tpWhy);
+        progress.explainMiss(ids[index], why.dataset.tpWhy);
+        focusAfter(`[data-tp-why="${why.dataset.tpWhy}"]`);
+      } else if (target) act(target.dataset.tpSession, target);
       else if (event.target.closest?.('[data-tp-action="retry"]')) {
         states.set(ids[index], retry());
         focusAfter("[data-tp-choice], [data-tp-entry]");
@@ -351,6 +518,11 @@ export function createTestPrepSession({ testPrep, test, items, params, repaint }
     const onChange = (event) => {
       if (event.target.matches?.('[data-tp-session-toggle="timed"]')) {
         timed = event.target.checked;
+        return;
+      }
+      if (event.target.matches?.("[data-tp-guess]")) {
+        if (event.target.checked) guesses.add(ids[index]);
+        else guesses.delete(ids[index]);
         return;
       }
       if (!event.target.matches?.("[data-tp-choice]") || phase !== "active") return;
@@ -390,6 +562,11 @@ export function createTestPrepSession({ testPrep, test, items, params, repaint }
       const id = ids[index];
       const next = check(byId.get(id), states.get(id));
       states.set(id, next);
+      if (next.checked)
+        progress.record(byId.get(id), {
+          correct: next.result.correct,
+          guessed: guesses.has(id),
+        });
       focusAfter(next.checked ? ".answer-feedback" : "[data-tp-entry]");
     };
     root.addEventListener("click", onClick);

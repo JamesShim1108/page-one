@@ -18,6 +18,7 @@ import {
   NOT_AFFILIATED,
   gridInEntryProblem,
 } from "../../docs/app/test-prep/engine.js";
+import { labs } from "../../docs/app/test-prep/labs.js";
 
 export const TEST_IDS = Object.freeze(["psat89", "psat10", "psatnmsqt", "sat"]);
 export const SCALE_FAMILIES = Object.freeze(["psat89", "psat", "sat"]);
@@ -1317,6 +1318,54 @@ function publicItem(item, place, passages) {
   };
 }
 
+// Skill guides: one per skill, short, with a worked example the student steps
+// through. Limits keep them from growing into long readings.
+export function validateGuides(guides, skills, location, labIds = []) {
+  requireValue(Array.isArray(guides), location, "guides must be an array");
+  const seen = new Set();
+  for (const guide of guides) {
+    const at = `${location} ${guide.skillId}`;
+    requireValue(skills.has(guide.skillId), at, `unknown skill ${guide.skillId}`);
+    requireValue(!seen.has(guide.skillId), at, "each skill has one guide");
+    seen.add(guide.skillId);
+    for (const field of ["spot", "trap"]) {
+      requireText(guide[field], at);
+      requireValue(wordCount(guide[field]) <= 40, at, `${field} is at most 40 words`);
+    }
+    requireValue(
+      Array.isArray(guide.moves) && guide.moves.length === 3,
+      at,
+      "a guide has three moves",
+    );
+    guide.moves.forEach((move) => requireText(move, at));
+    requireText(guide.example?.prompt, at);
+    requireValue(
+      Array.isArray(guide.example.steps) && guide.example.steps.length >= 2,
+      at,
+      "a worked example has at least two steps",
+    );
+    for (const step of guide.example.steps) {
+      requireText(step.ask, at);
+      requireText(step.why, at);
+      requireValue(
+        Array.isArray(step.options) &&
+          step.options.length >= 2 &&
+          new Set(step.options).size === step.options.length &&
+          Number.isInteger(step.correct) &&
+          step.correct >= 0 &&
+          step.correct < step.options.length,
+        at,
+        `step "${step.ask}" needs different options and a correct index`,
+      );
+    }
+    if (guide.lab !== undefined)
+      requireValue(labIds.includes(guide.lab), at, `unknown lab ${guide.lab}`);
+  }
+  for (const id of skills.keys())
+    requireValue(seen.has(id), location, `skill ${id} has no guide`);
+  return guides;
+}
+
 export async function compileTestPrep({
   contentRoot,
   emit,
@@ -1381,6 +1430,16 @@ export async function compileTestPrep({
         .map(({ item }) => item),
       `test-prep ${section.id} items`,
     );
+
+  emit("test-prep/guides.json", {
+    schemaVersion: 1,
+    guides: validateGuides(
+      await readModule(join(root, "guides.js"), "guides"),
+      skills,
+      "test-prep/guides.js",
+      Object.keys(labs),
+    ),
+  });
 
   const count = (testId, predicate) =>
     items.filter(({ place }) => place.tests.includes(testId) && predicate(place)).length;

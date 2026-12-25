@@ -204,6 +204,9 @@ test("routes reach the selection page and each test page", async () => {
   const files = {
     "catalog.json": await readGenerated("catalog.json"),
     "test-prep/index.json": index,
+    // A test page also reads its banks, to show what is due for review.
+    "test-prep/banks/rw.json": { items: [] },
+    "test-prep/banks/math.json": { items: [] },
   };
   const store = createContentStore({ fetchJson: async (path) => files[path] });
   assert.equal((await store.page("test-prep")).testPrep.tests.length, 4);
@@ -228,10 +231,8 @@ test("the selection page shows four cards, the scale note, and no affiliation", 
   assert.doesNotMatch(psat89, /Circles|trigonometry/);
   const sat = testPrepTestPage({ testPrep: index, test: index.tests[3] });
   assert.match(sat, /Circles/);
-  assert.match(
-    sat,
-    /Command of Evidence<\/a><span class="muted"> \(Textual, Quantitative\)/,
-  );
+  assert.match(sat, /href="#\/test-skill\/sat\?skill=rw-command-of-evidence"/);
+  assert.match(sat, /href="#\/test-practice\/sat\?mode=smart"/);
   assert.match(
     sat,
     /href="#\/test-practice\/sat\?section=math&amp;mode=module"|href="#\/test-practice\/sat\?section=math&mode=module"/,
@@ -557,7 +558,7 @@ test("compiled banks strip verification and update counts", async () => {
     const source = fileURLToPath(new URL("docs/content/test-prep/", root));
     const target = join(temp, "test-prep");
     await mkdir(join(target, "items"), { recursive: true });
-    for (const file of ["tests.js", "taxonomy.js", "sources.js"])
+    for (const file of ["tests.js", "taxonomy.js", "sources.js", "guides.js"])
       await copyFile(join(source, file), join(target, file));
     // Every passage must belong to an item, so the fixture build has none.
     await writeFile(join(target, "passages.js"), "export const passages = [];\n");

@@ -5,6 +5,7 @@
 // Progress is kept in this browser (localStorage), so a reload or a closed tab
 // can resume. The timer pauses while the page is closed. Nothing leaves the
 // device, and a cleared browser simply starts over.
+import { createProgressStore } from "./progress.js";
 import { escapeHtml as esc, link, arrow, breadcrumbs } from "../ui.js";
 import {
   checkResponse,
@@ -93,6 +94,7 @@ const REFERENCE = [
 ];
 
 export function createFullTest({
+  progress = createProgressStore(),
   testPrep,
   test,
   items,
@@ -207,6 +209,10 @@ export function createFullTest({
       (item) => checkResponse(item, record.responses[item.id]).correct,
     ).length;
     record.correct = correct;
+    for (const item of set) {
+      const result = checkResponse(item, record.responses[item.id]);
+      if (result.answered) progress.record(item, { correct: result.correct });
+    }
     notice = timedOut
       ? `Time is up for ${section.title} Module ${record.moduleIndex + 1}.`
       : "";

@@ -3,6 +3,7 @@ import { parseRoute, createRouteLoader } from "./router.js";
 import { pageTitle, emptyPage, link } from "./ui.js";
 import {
   homePage,
+  enhanceHome,
   courseListPage,
   coursePage,
   unitPage,
@@ -280,10 +281,11 @@ async function selectPage(route, data, generation) {
       const cleanups = enhancements.map((enhance) => enhance()).filter(Boolean);
       return () => cleanups.forEach((cleanup) => cleanup());
     };
-  if (route.type === "home")
+  if (route.type === "home") {
     selected.html = () =>
       homePage(data, { resume: recentWork.resume(), items: recentWork.list() });
-  else if (route.type === "courses") {
+    selected.enhance = () => enhanceHome(main);
+  } else if (route.type === "courses") {
     selected.html = () => courseListPage(data);
     selected.title = "Courses";
   } else if (route.type === "course") selected.html = () => coursePage(data);
@@ -419,17 +421,30 @@ async function selectPage(route, data, generation) {
       "Prepare a clean browser printout from existing Page One material.";
     selected.html = print.page;
   } else if (route.type === "test-prep") {
-    const { testPrepIndexPage, testPrepTestPage } = await import("./test-prep/views.js");
+    const { testPrepIndexPage, testPrepTestPage, enhanceTestPage } =
+      await import("./test-prep/views.js");
+    const { createProgressStore } = await import("./test-prep/progress.js");
     if (generation !== routeGeneration) return null;
+    const store = createProgressStore();
     if (data.test) {
       selected.title = `${data.test.title} prep`;
       selected.description = `Sections, skill domains, and timing for ${data.test.title} practice.`;
-      selected.html = () => testPrepTestPage(data);
+      selected.html = () =>
+        testPrepTestPage({ ...data, progress: store.value, now: store.now() });
+      selected.enhance = () => enhanceTestPage(main, store, repaint);
     } else {
       selected.title = "PSAT / SAT prep";
       selected.description = "Choose PSAT 8/9, PSAT 10, PSAT/NMSQT, or SAT practice.";
       selected.html = () => testPrepIndexPage(data);
     }
+  } else if (route.type === "test-skill") {
+    const { createSkillPage } = await import("./test-prep/skill.js");
+    if (generation !== routeGeneration) return null;
+    const skill = createSkillPage({ ...data, params: route.params, repaint });
+    selected.title = skill.title;
+    selected.description = `How to recognize and solve ${skill.title} questions, with a worked example.`;
+    selected.html = skill.page;
+    selected.enhance = skill.enhance;
   } else if (route.type === "test-practice" && route.params.get("mode") === "full") {
     const { createFullTest } = await import("./test-prep/full-test.js");
     if (generation !== routeGeneration) return null;
@@ -587,9 +602,11 @@ async function selectPage(route, data, generation) {
       };
 }
 
-// Math course pages and SAT practice get the calculator button.
+// Math course pages, SAT practice, and SAT math guides get the calculator button.
 function mathRoute(route) {
-  if (["test-prep", "test-practice", "calculator"].includes(route.type)) return true;
+  if (route.type === "test-skill")
+    return String(route.params.get("skill")).startsWith("math-");
+  if (["test-practice", "calculator"].includes(route.type)) return true;
   const courseId = route.type === "course" ? route.id : route.id?.split("-")[0];
   return isMathCourse(courseId);
 }
@@ -723,7 +740,10 @@ async function render(focus = false) {
       for (const [id, active] of [
         ["nav-home", route.type === "home"],
         ["nav-courses", courseRoute],
-        ["nav-test-prep", ["test-prep", "test-practice"].includes(route.type)],
+        [
+          "nav-test-prep",
+          ["test-prep", "test-practice", "test-skill"].includes(route.type),
+        ],
         ["nav-history", route.type === "history"],
         ["nav-search", route.type === "search"],
         ["nav-session", route.type === "session"],

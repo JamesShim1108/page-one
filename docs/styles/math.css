@@ -633,6 +633,10 @@ html.mathkeys-open .calc-launcher,
 html:has(.tp-module-bar) .calc-launcher {
   display: none;
 }
+/* Stay clear of the action bar that sticks to the bottom of a question. */
+body:has(.question-actions) .calc-launcher {
+  bottom: 6.5rem;
+}
 .calc-panel {
   position: fixed;
   right: 1rem;
