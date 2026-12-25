@@ -372,14 +372,21 @@ export function createFullTest({
     const last = record.index === record.ids.length - 1;
     const flagged = record.flags.includes(item.id);
     const footer = [
-      `<button type="button" class="btn secondary tp-menu-button" data-tp-full="menu" aria-expanded="${menuOpen}" aria-controls="tp-question-menu">Question ${record.index + 1} of ${record.ids.length}</button>`,
-      button("flag", flagged ? "Unmark" : "Mark for review", {
-        secondary: true,
-        extra: `aria-pressed="${flagged}"`,
-      }),
+      `<button type="button" class="btn secondary tp-menu-button" data-tp-full="menu" aria-expanded="${menuOpen}" aria-controls="tp-question-menu"><span class="tp-wide">Question ${record.index + 1} of ${record.ids.length}</span><span class="tp-narrow"><span class="visually-hidden">Question </span>${record.index + 1}/${record.ids.length}</span></button>`,
+      button(
+        "flag",
+        flagged ? "Unmark" : 'Mark<span class="tp-wide"> for review</span>',
+        {
+          secondary: true,
+          extra: `aria-pressed="${flagged}"`,
+        },
+      ),
       record.index > 0 ? button("prev", "Back", { secondary: true }) : "",
       last
-        ? button("review", `Check your work ${arrow}`)
+        ? button(
+            "review",
+            `<span class="tp-wide">Check your work</span><span class="tp-narrow">Review</span> ${arrow}`,
+          )
         : button("next", `Next ${arrow}`),
     ].join("");
     const response = record.responses[item.id] ?? "";
@@ -465,6 +472,30 @@ export function createFullTest({
         .join("")}</div></details>`;
   }
 
+  // The questions a student missed are the most useful thing a practice test gives.
+  // Name the skills behind the most misses and link straight to practice.
+  function nextStep(parts) {
+    const misses = new Map();
+    let missed = 0;
+    for (const { first, second } of parts)
+      for (const record of [first, second])
+        for (const id of record.ids) {
+          if (checkResponse(byId.get(id), record.responses[id]).correct) continue;
+          missed += 1;
+          const { skillId, skillTitle } = byId.get(id);
+          const entry = misses.get(skillId) || { skillId, skillTitle, count: 0 };
+          entry.count += 1;
+          misses.set(skillId, entry);
+        }
+    if (!missed)
+      return `<section class="tp-section-result"><h3>What to do next</h3><p>You missed nothing. Take another test in a week or two, and keep a mixed set going in between.</p></section>`;
+    const top = [...misses.values()].sort((a, b) => b.count - a.count).slice(0, 3);
+    return `<section class="tp-section-result tp-next-step"><h3>What to do next</h3>
+      <p>${top.length === 1 ? "This skill" : "These skills"} cost you the most questions. Read a guide first, then practice.</p>
+      <ul>${top.map((entry) => `<li>${link(`/test-skill/${test.id}?skill=${entry.skillId}`, esc(entry.skillTitle), "text-link")} · ${entry.count} missed</li>`).join("")}</ul>
+      <div class="actions">${link(`/test-practice/${test.id}?mode=missed`, `Retry what you missed ${arrow}`, "btn")}</div></section>`;
+  }
+
   function resultsView() {
     const parts = sections.map(sectionResult);
     const total = totalEstimate(
@@ -489,7 +520,8 @@ export function createFullTest({
       </section>`,
         )
         .join("")}
-      <div class="actions">${button("discard", "Start a new practice test")}${link(`/test-prep/${test.id}`, "Back to skills", "btn secondary")}</div>
+      ${nextStep(parts)}
+      <div class="actions">${button("discard", "Start a new practice test", { secondary: true })}${link(`/test-prep/${test.id}`, "Back to skills", "btn secondary")}</div>
       <p class="muted">${esc(NOT_AFFILIATED)}</p>
     </section>`;
   }

@@ -715,3 +715,21 @@ body:has(.tp-item[data-tp-section="rw"][data-tp-mode]) .calc-launcher {
     font-size: 0.95rem;
   }
 }
+
+/* The full test has four buttons in its bar. On phones they use short labels. */
+.tp-narrow {
+  display: none;
+}
+@media (max-width: 700px) {
+  .tp-full .tp-wide {
+    display: none;
+  }
+  .tp-full .tp-narrow {
+    display: inline;
+  }
+  .tp-full .question-actions .btn {
+    min-width: 0;
+    padding-inline: 0.7rem;
+    white-space: nowrap;
+  }
+}
