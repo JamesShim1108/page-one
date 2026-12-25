@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "9d0ab9bc1faf4e00",
+  "revision": "6d1e3ccf5e9de84f",
   "courses": [
     {
       "schemaVersion": 1,
@@ -580,6 +580,68 @@
       "indexPath": "bio/index.json",
       "routesPath": "bio/routes.json",
       "customPracticePath": "bio/custom-practice.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gov",
+      "title": "AP U.S. Government and Politics",
+      "shortTitle": "AP U.S. Government",
+      "description": "See how the Constitution divides power, and why people still argue about where the lines are. Unit 1 is ready, and four more units are on the way.",
+      "status": "ready",
+      "period": "Power, rights, and participation",
+      "subject": "Social sciences",
+      "order": 11,
+      "previewDescription": "Read the founding documents, compare Supreme Court cases, and practice the arguments the AP Exam asks for.",
+      "readyTopicCount": 9,
+      "previewTopics": [
+        {
+          "id": "gov-1-1",
+          "courseId": "gov",
+          "unitId": "gov-1",
+          "order": 1,
+          "code": "1.1",
+          "title": "Ideals of Democracy",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Four ideas under the whole system, and the documents that state them."
+        },
+        {
+          "id": "gov-1-2",
+          "courseId": "gov",
+          "unitId": "gov-1",
+          "order": 2,
+          "code": "1.2",
+          "title": "Types of Democracy",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Three models of who really shapes decisions, all of them alive in one system."
+        },
+        {
+          "id": "gov-1-3",
+          "courseId": "gov",
+          "unitId": "gov-1",
+          "order": 3,
+          "code": "1.3",
+          "title": "Government Power and Individual Rights",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Federalist No. 10 against Brutus No. 1: is a large republic the cure or the danger?"
+        }
+      ],
+      "firstTopic": {
+        "id": "gov-1-1",
+        "courseId": "gov",
+        "unitId": "gov-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Ideals of Democracy",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Four ideas under the whole system, and the documents that state them."
+      },
+      "indexPath": "gov/index.json",
+      "routesPath": "gov/routes.json",
+      "customPracticePath": "gov/custom-practice.json"
     }
   ]
 }

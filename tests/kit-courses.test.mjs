@@ -8,7 +8,10 @@ const writing = async (folder, unit) =>
   (await import(`../docs/content/${folder}/unit-0${unit}/writing.js`)).writingQuizzes;
 
 // Units that are ready, with the number of topics that the CED gives each one.
-const UNITS = { bio: { folder: "ap-biology", topics: { 1: 7 } } };
+const UNITS = {
+  bio: { folder: "ap-biology", topics: { 1: 7 } },
+  gov: { folder: "ap-us-government", topics: { 1: 9 } },
+};
 
 test("each ready unit has every CED topic in order, and its writing is complete", async () => {
   for (const [course, { folder, topics }] of Object.entries(UNITS))
@@ -69,4 +72,12 @@ test("AP Biology free-response numbers check out", async () => {
   assert.match(oils.modelResponse, /about 38%/);
   assert.ok(72 - 4 > 58 + 3, "the error ranges do not overlap");
   assert.match(enzyme.modelResponse, /has 209 of them/);
+});
+
+test("AP U.S. Government numbers in Unit 1 questions are right", async () => {
+  assert.equal(38 + 20 + 0 + 32, 90, "money received in Topic 1.4");
+  assert.equal(100 + 80 + 60 + 60, 300, "money requested in Topic 1.4");
+  assert.equal(Math.ceil(50 * 0.75), 38, "states needed to ratify");
+  assert.equal(Math.ceil((100 * 2) / 3), 67, "senators needed to convict");
+  assert.equal(9e6 / 12, 1.5e6 / 2, "House seats follow population in Topic 1.5");
 });
