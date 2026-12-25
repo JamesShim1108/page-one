@@ -9441,6 +9441,1113 @@
       "sectionId": "math",
       "domainId": "math-data-analysis",
       "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-001",
+      "skillId": "math-linear-functions",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The table shows the depth of water in a pool at several times after a drain was opened. The relationship between time and depth is linear. What was the depth, in inches, when the drain was opened?",
+      "table": {
+        "title": "Depth of water in a pool",
+        "columns": [
+          "Time (hours)",
+          "Depth (inches)"
+        ],
+        "rows": [
+          [
+            "1",
+            "52"
+          ],
+          [
+            "3",
+            "40"
+          ],
+          [
+            "6",
+            "22"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "acceptedAnswers": [
+        "58"
+      ],
+      "explanation": "From 1 hour to 3 hours the depth falls 12 inches, or 6 inches per hour. One hour before the first reading, the depth was 52 + 6 = 58 inches.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-002",
+      "skillId": "math-linear-functions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The tank holds 900 gallons when the valve is opened."
+        },
+        {
+          "id": "B",
+          "text": "The tank is empty 120 minutes after the valve is opened."
+        },
+        {
+          "id": "C",
+          "text": "The tank loses 120 gallons of water each minute."
+        },
+        {
+          "id": "D",
+          "text": "The tank holds 120 gallons 900 minutes after the valve is opened."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the y-intercept, where t = 0.",
+        "C": "The tank loses 7.5 gallons each minute, and the t-intercept is a time.",
+        "D": "At the t-intercept the amount of water is 0 gallons."
+      },
+      "stem": "The function g(t) = 900 − 7.5t gives the number of gallons of water in a tank t minutes after a valve is opened. What is the best interpretation of the t-intercept of the graph of y = g(t) in the ty-plane?",
+      "explanation": "At the t-intercept, g(t) = 0. Solving 900 − 7.5t = 0 gives t = 120, so the tank is empty after 120 minutes.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-003",
+      "skillId": "math-linear-functions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "f(x) = 2x + 2"
+        },
+        {
+          "id": "B",
+          "text": "f(x) = 2x + 7"
+        },
+        {
+          "id": "C",
+          "text": "f(x) = 2x − 3"
+        },
+        {
+          "id": "D",
+          "text": "f(x) = 2x − 5"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the line that is described, which equals f(x) + 5 and not f(x).",
+        "B": "This adds 5 to the line, but f(x) is 5 less than the line.",
+        "D": "This subtracts 5 but leaves out the y-intercept, 2."
+      },
+      "stem": "The graph of y = f(x) + 5 in the xy-plane is a line that passes through the points (0, 2) and (4, 10). Which equation defines the function f?",
+      "explanation": "The line has slope (10 − 2)/(4 − 0) = 2 and y-intercept 2, so f(x) + 5 = 2x + 2. Subtracting 5 gives f(x) = 2x − 3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-004",
+      "skillId": "math-linear-functions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "18/7"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "198"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "rationales": {
+        "B": "This subtracts 12 from 30, but undoing the subtraction means adding 12.",
+        "C": "This is 30 + 12, which still has to be divided by 7.",
+        "D": "This is f(30), which puts 30 in for x."
+      },
+      "stem": "The function f is defined by f(x) = 7x − 12. For what value of x does f(x) = 30?",
+      "explanation": "Set 7x − 12 equal to 30. Then 7x = 42, so x = 6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-005",
+      "skillId": "math-linear-systems",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the value of x, but the question asks for y.",
+        "B": "This treats 2y as 2x and solves 3x + 2x = 40.",
+        "C": "This divides 44 by 4 and leaves out the 3x term."
+      },
+      "stem": "y = 4x\n\n3x + 2y = 44\n\nThe solution to the given system of equations is (x, y). What is the value of y?",
+      "explanation": "Substitute 4x for y: 3x + 8x = 44, so 11x = 44 and x = 4. Then y = 4(4) = 16.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-006",
+      "skillId": "math-linear-systems",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "7x + 5y = 59\n\n5x + 7y = 61\n\nThe solution to the given system of equations is (x, y). What is the value of x + y?",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "Add the equations: 12x + 12y = 120. Dividing by 12 gives x + y = 10, with no need to find x or y alone.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-007",
+      "skillId": "math-linear-systems",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "s + l = 285; 8s + 15l = 26"
+        },
+        {
+          "id": "B",
+          "text": "s + l = 26; 8s + 15l = 285"
+        },
+        {
+          "id": "C",
+          "text": "s + l = 26; 15s + 8l = 285"
+        },
+        {
+          "id": "D",
+          "text": "8s + 15l = 26; s + l = 23"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "The totals are switched, because there are 26 trays and 285 people.",
+        "C": "Small trays serve 8 people, so 8 multiplies s.",
+        "D": "The number of people served by all the trays is 285, and 23 is only 8 + 15."
+      },
+      "stem": "A caterer prepared 26 trays of food for a total of 285 people. Each small tray serves 8 people, and each large tray serves 15 people. Which system of equations represents this situation, where s is the number of small trays and l is the number of large trays?",
+      "explanation": "The number of trays is s + l = 26. The number of people served is 8 for each small tray and 15 for each large tray, so 8s + 15l = 285.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-008",
+      "skillId": "math-linear-systems",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "−6"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "−3/2"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "Multiplying the second equation by −2 makes 3x into −6x, so the sign matters.",
+        "C": "The y-coefficients differ by a factor of −2, so multiply 3 by −2 and do not divide by it.",
+        "D": "With a = 0, the first equation gives y = 3, and then x = 11/3, which is one solution."
+      },
+      "stem": "ax + 4y = 12\n\n3x − 2y = 5\n\nIn the given system of equations, a is a constant. The system has exactly one solution for every value of a except one. What is that value?",
+      "explanation": "A system fails to have exactly one solution when the lines have equal slopes. Multiplying 3x − 2y = 5 by −2 gives −6x + 4y = −10. The slopes match when a = −6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-009",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "5x − 8 = 2x + 22\n\nWhat value of x is the solution to the given equation?",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "Subtract 2x from both sides and add 8 to both sides: 3x = 30, so x = 10.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-010",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5.5"
+        },
+        {
+          "id": "B",
+          "text": "8.5"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This is x − 3, and the expression 2x − 6 is twice as large.",
+        "B": "This is the value of x.",
+        "D": "This is 2x, and the 6 still has to be subtracted."
+      },
+      "stem": "If 4(x − 3) = 22, what is the value of 2x − 6?",
+      "explanation": "2x − 6 = 2(x − 3), which is half of 4(x − 3). So its value is half of 22, or 11.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-011",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "65"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "Tank B gains 90 liters in 5 minutes, but tank A still holds much more.",
+        "C": "This adds 480 and 90, but the starting difference between the tanks is 390 liters.",
+        "D": "This divides by 18 − 12, but the gap closes from both sides, so the rates add."
+      },
+      "stem": "Tank A holds 480 liters of water and drains at 12 liters per minute. Tank B holds 90 liters of water and fills at 18 liters per minute. If both changes begin at the same time, after how many minutes will the tanks hold the same amount of water?",
+      "explanation": "Set the amounts equal: 480 − 12t = 90 + 18t. Then 390 = 30t, so t = 13.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-012",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "(2/3)x − 1/2 = (1/6)x + 4\n\nWhat value of x is the solution to the given equation?",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "Multiply both sides by 6 to clear the fractions: 4x − 3 = x + 24. Then 3x = 27, so x = 9.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-013",
+      "skillId": "math-inference",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "47%"
+        },
+        {
+          "id": "B",
+          "text": "50.5%"
+        },
+        {
+          "id": "C",
+          "text": "54%"
+        },
+        {
+          "id": "D",
+          "text": "51.5%"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This is plausible for the first poll, but it is below 51%, the low end of the second.",
+        "B": "This is halfway between the estimates, but it is below 51%.",
+        "C": "This is plausible for the second poll, but it is above 52%, the high end of the first."
+      },
+      "stem": "Two polls used random samples from the same city to estimate the percentage of all residents who own a bicycle. The first estimate is 48% with a margin of error of 4 percentage points. The second is 53% with a margin of error of 2 percentage points. Which percentage is plausible according to both polls?",
+      "explanation": "The first poll makes 44% to 52% plausible, and the second makes 51% to 55% plausible. Only values from 51% to 52% are in both ranges.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-014",
+      "skillId": "math-inference",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The 90 juniors in the sample"
+        },
+        {
+          "id": "B",
+          "text": "All juniors at the school"
+        },
+        {
+          "id": "C",
+          "text": "All students at the school"
+        },
+        {
+          "id": "D",
+          "text": "All juniors in the country"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "A random sample lets the results reach beyond the people who were asked.",
+        "C": "No sophomores, seniors, or other students could have been chosen.",
+        "D": "Only juniors at this school could have been chosen."
+      },
+      "stem": "A school has 1,400 juniors. A random sample of 90 of the juniors was asked how many hours they sleep on school nights. What is the largest group to which the results can be applied?",
+      "explanation": "Results from a random sample apply to the group from which the sample was drawn. Here that group is all juniors at the school.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-015",
+      "skillId": "math-statistical-claims",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Wait times from noon to 1 p.m. on a Monday may not represent wait times for the whole week."
+        },
+        {
+          "id": "B",
+          "text": "She did not randomly assign customers to different lines."
+        },
+        {
+          "id": "C",
+          "text": "Wait times are numbers, so they cannot be used to estimate an average."
+        },
+        {
+          "id": "D",
+          "text": "She recorded every customer in that hour when she should have recorded only a few."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "Random assignment matters for claims about cause, and her goal is to estimate an average.",
+        "C": "Averages are computed from numbers.",
+        "D": "More data from the hour is not a problem, but the choice of hour is."
+      },
+      "stem": "The manager of a grocery store wants to estimate the average time that customers wait in line during a typical week. She records the wait times of all customers in line from noon to 1 p.m. on a Monday. Why might her estimate be unreliable?",
+      "explanation": "To estimate a weekly average, the sample should come from the whole week. One lunch hour could be much busier or quieter than usual.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-016",
+      "skillId": "math-statistical-claims",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It is supported, because the employees were chosen at random."
+        },
+        {
+          "id": "B",
+          "text": "It is supported, because the averages for the two groups were different."
+        },
+        {
+          "id": "C",
+          "text": "It is not supported, because 240 employees are too few to study."
+        },
+        {
+          "id": "D",
+          "text": "It is not supported, because employees were not randomly assigned to bike or drive."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "Random selection lets a result apply to all employees, but it does not show cause.",
+        "B": "A difference in averages can come from other differences between the groups.",
+        "C": "A random sample of 240 can support conclusions, and the problem is how the groups were formed."
+      },
+      "stem": "A company chose 240 of its employees at random and recorded how each one usually travels to work. Those who bike reported less stress, on average, than those who drive. A manager concludes that biking to work reduces employees’ stress. Which statement best evaluates the conclusion?",
+      "explanation": "The employees chose how to travel, so those who bike may differ in other ways, such as living closer. Without random assignment, the study shows a link and not a cause.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-017",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In right triangle ABC, angle B is the right angle. Point D lies on side AC, and segment BD is perpendicular to side AC. If AD = 4 and DC = 9, what is the length of segment BD?",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "Triangles ADB and BDC are similar, so AD/BD = BD/DC. Then BD² = 4 · 9 = 36, and BD = 6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-018",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "50°"
+        },
+        {
+          "id": "B",
+          "text": "62°"
+        },
+        {
+          "id": "C",
+          "text": "68°"
+        },
+        {
+          "id": "D",
+          "text": "112°"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This is the measure of angle A.",
+        "B": "This is the measure of angle B, which corresponds to angle ADE.",
+        "D": "This is the sum of the two given angles, which must be subtracted from 180°."
+      },
+      "stem": "In triangle ABC, point D lies on side AB and point E lies on side AC. Segment DE is parallel to side BC. The measure of angle A is 50°, and the measure of angle ADE is 62°. What is the measure of angle C?",
+      "explanation": "Because DE is parallel to BC, angle B equals angle ADE, which is 62°. The angles of triangle ABC add to 180°, so angle C is 180° − 50° − 62° = 68°.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-019",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "35°"
+        },
+        {
+          "id": "B",
+          "text": "72.5°"
+        },
+        {
+          "id": "C",
+          "text": "145°"
+        },
+        {
+          "id": "D",
+          "text": "110°"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "Angles Y and Z are the equal pair, because they are opposite the equal sides.",
+        "B": "This treats 35° as the angle between the equal sides.",
+        "C": "This subtracts only one of the two 35° angles."
+      },
+      "stem": "In triangle XYZ, XY = XZ and the measure of angle Y is 35°. What is the measure of angle X?",
+      "explanation": "Angles opposite equal sides are equal, so angle Z is also 35°. Angle X is 180° − 35° − 35° = 110°.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-020",
+      "skillId": "math-area-volume",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "23"
+        },
+        {
+          "id": "B",
+          "text": "63"
+        },
+        {
+          "id": "C",
+          "text": "126"
+        },
+        {
+          "id": "D",
+          "text": "252"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This adds the base and the height.",
+        "C": "This is the area of a rectangle with the same base and height, and a triangle has half of it.",
+        "D": "This doubles the product when it should be halved."
+      },
+      "stem": "A triangle has a base of 14 inches and a height of 9 inches. What is the area, in square inches, of the triangle?",
+      "explanation": "The area is (1/2)(14)(9) = 63 square inches.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-021",
+      "skillId": "math-area-volume",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "40π"
+        },
+        {
+          "id": "B",
+          "text": "360π"
+        },
+        {
+          "id": "C",
+          "text": "120π"
+        },
+        {
+          "id": "D",
+          "text": "480π"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This uses the radius, 6, twice as 2 · 6 when it should be squared.",
+        "B": "This is the volume of a cylinder, and a cone has one-third of it.",
+        "D": "This uses the diameter, 12, in place of the radius, 6."
+      },
+      "stem": "A right circular cone has a base with a diameter of 12 centimeters and a height of 10 centimeters. What is the volume, in cubic centimeters, of the cone?",
+      "explanation": "The radius is 6. The volume is (1/3)π(6)²(10) = 120π cubic centimeters.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-022",
+      "skillId": "math-area-volume",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "290"
+        },
+        {
+          "id": "B",
+          "text": "265"
+        },
+        {
+          "id": "C",
+          "text": "240"
+        },
+        {
+          "id": "D",
+          "text": "110"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "This counts only one of the two square bases.",
+        "C": "This is the area of the four sides without the bases.",
+        "D": "This counts one of the four rectangular sides along with both bases."
+      },
+      "stem": "A right rectangular prism has a square base. The height of the prism is 12 inches, and its volume is 300 cubic inches. What is the surface area, in square inches, of the prism?",
+      "explanation": "The base area is 300/12 = 25, so each side of the base is 5. The surface area is 2(25) + 4(5)(12) = 50 + 240 = 290 square inches.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-023",
+      "skillId": "math-area-volume",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "64 + 4π"
+        },
+        {
+          "id": "B",
+          "text": "64 + 16π"
+        },
+        {
+          "id": "C",
+          "text": "64 + 32π"
+        },
+        {
+          "id": "D",
+          "text": "64 + 8π"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This is half the circumference of the circle and not half its area.",
+        "B": "This adds the area of a whole circle.",
+        "C": "This uses the diameter, 8, as the radius."
+      },
+      "stem": "A window is made of a square with sides 8 feet long and a semicircle on top. The diameter of the semicircle is the top side of the square. What is the area, in square feet, of the window?",
+      "explanation": "The square has area 64. The semicircle has radius 4, so its area is (1/2)π(4)² = 8π. The total is 64 + 8π.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-024",
+      "skillId": "math-percentages",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "The number 35 is what percent of 140? (Disregard the percent sign when entering your answer.)",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "explanation": "35/140 = 0.25, which is 25%.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-025",
+      "skillId": "math-percentages",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "400"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This is 3% of 300, but the added water also changes the total volume.",
+        "C": "This is the amount of salt in the solution.",
+        "D": "This is the new total volume, and the original 300 milliliters must be subtracted from it."
+      },
+      "stem": "A chemist has 300 milliliters of a solution that is 12% salt by volume. How many milliliters of water should be added to make a solution that is 9% salt by volume?",
+      "explanation": "The salt stays at 0.12(300) = 36 milliliters. For that to be 9%, the total must be 36/0.09 = 400 milliliters, so 100 milliliters of water should be added.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-026",
+      "skillId": "math-percentages",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The area does not change."
+        },
+        {
+          "id": "B",
+          "text": "The area increases by 1%."
+        },
+        {
+          "id": "C",
+          "text": "The area decreases by 1%."
+        },
+        {
+          "id": "D",
+          "text": "The area decreases by 20%."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The 10% decrease is taken from an area that is already larger.",
+        "B": "The factor 1.1 × 0.9 is 0.99, which is less than 1.",
+        "D": "This adds the two percents, but one is an increase and the other is a decrease."
+      },
+      "stem": "The length of a rectangle is increased by 10%, and its width is decreased by 10%. Which statement describes the change in the area of the rectangle?",
+      "explanation": "The new area is (1.1)(0.9) = 0.99 of the original area, a decrease of 1%.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-027",
+      "skillId": "math-ratios-rates",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "$15.75"
+        },
+        {
+          "id": "B",
+          "text": "$17.50"
+        },
+        {
+          "id": "C",
+          "text": "$19.25"
+        },
+        {
+          "id": "D",
+          "text": "$21.00"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This adds 7, one dollar for each additional notebook.",
+        "B": "This is the cost of 10 notebooks.",
+        "C": "This is the cost of 11 notebooks."
+      },
+      "stem": "At a store, 5 notebooks cost $8.75. At this rate, what is the cost of 12 notebooks?",
+      "explanation": "Each notebook costs $8.75/5 = $1.75, so 12 notebooks cost 12 × $1.75 = $21.00.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-028",
+      "skillId": "math-ratios-rates",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A cyclist rides at a constant speed of 18 kilometers per hour. What is this speed in meters per minute? (1 kilometer = 1,000 meters)",
+      "acceptedAnswers": [
+        "300"
+      ],
+      "explanation": "18 kilometers is 18,000 meters, and one hour is 60 minutes. 18,000/60 = 300 meters per minute.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s5-029",
+      "skillId": "math-ratios-rates",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "100.8"
+        },
+        {
+          "id": "B",
+          "text": "16.8"
+        },
+        {
+          "id": "C",
+          "text": "67.2"
+        },
+        {
+          "id": "D",
+          "text": "105"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "This is the increase in density, which must be added to 84.",
+        "C": "This subtracts the increase, but the population goes up, so the density does too.",
+        "D": "This is the original population in thousands and not a density."
+      },
+      "stem": "A county has an area of 1,250 square miles and a population density of 84 people per square mile. If the population of the county increases by 21,000 and its area does not change, what is the new population density, in people per square mile?",
+      "explanation": "The density rises by 21,000/1,250 = 16.8 people per square mile. The new density is 84 + 16.8 = 100.8.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
     }
   ]
 }
