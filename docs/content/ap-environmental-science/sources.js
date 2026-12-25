@@ -1,0 +1,35 @@
+// Source records for AP Environmental Science. Lessons are original explanations
+// organized around the CED. They are not College Board materials and imply no endorsement.
+
+export const sources = [
+  {
+    id: "ced",
+    label: "College Board: AP Environmental Science Course and Exam Description",
+    url: "https://apcentral.collegeboard.org/pdf/ap-environmental-science-course-and-exam-description.pdf",
+    note: "Units, topics, learning objectives, and essential knowledge.",
+  },
+  {
+    id: "fiveable",
+    label: "Fiveable: AP Environmental Science Unit 1 overview",
+    url: "https://fiveable.me/ap-enviro/unit-1",
+    note: "Checked for exam tips and common mistakes, such as giving phosphorus an atmospheric phase.",
+  },
+  {
+    id: "albert",
+    label: "Albert: AP Environmental Science Unit 1 cheat sheet",
+    url: "https://www.albert.io/blog/ap-environmental-science-unit-1-cheat-sheet/",
+    note: "Checked for coverage of the unit’s topics.",
+  },
+  {
+    id: "albert-productivity",
+    label: "Albert: Primary productivity, AP Environmental Science review",
+    url: "https://www.albert.io/blog/primary-productivity-ap-environmental-science-review/",
+    note: "Checked for how GPP, NPP, and limiting nutrients are taught.",
+  },
+  {
+    id: "noaa-co2",
+    label: "NOAA: Climate change, atmospheric carbon dioxide",
+    url: "https://prod-01-asg-www-climate.woc.noaa.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide",
+    note: "Mauna Loa record used for the graph in Topic 1.4. Values are annual means, rounded.",
+  },
+];

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "fccceb3bbf638547",
+  "revision": "975a842c0bae7137",
   "courses": [
     {
       "schemaVersion": 1,
@@ -387,6 +387,67 @@
       "indexPath": "chem/index.json",
       "routesPath": "chem/routes.json",
       "customPracticePath": "chem/custom-practice.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes",
+      "title": "AP Environmental Science",
+      "shortTitle": "AP Environmental Science",
+      "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Unit 1 is ready, and eight more units are on the way.",
+      "status": "ready",
+      "period": "Ecosystems, resources, and people",
+      "order": 8,
+      "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for.",
+      "readyTopicCount": 11,
+      "previewTopics": [
+        {
+          "id": "apes-1-1",
+          "courseId": "apes",
+          "unitId": "apes-1",
+          "order": 1,
+          "code": "1.1",
+          "title": "Introduction to Ecosystems",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "How species interact when they share space and resources, and how they avoid competing."
+        },
+        {
+          "id": "apes-1-2",
+          "courseId": "apes",
+          "unitId": "apes-1",
+          "order": 2,
+          "code": "1.2",
+          "title": "Terrestrial Biomes",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "How temperature and rainfall sort the land into nine major biomes, and how to identify one from its climate."
+        },
+        {
+          "id": "apes-1-3",
+          "courseId": "apes",
+          "unitId": "apes-1",
+          "order": 3,
+          "code": "1.3",
+          "title": "Aquatic Biomes",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "How salt, depth, light, nutrients, and temperature shape life in fresh and salt water."
+        }
+      ],
+      "firstTopic": {
+        "id": "apes-1-1",
+        "courseId": "apes",
+        "unitId": "apes-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Introduction to Ecosystems",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How species interact when they share space and resources, and how they avoid competing."
+      },
+      "indexPath": "apes/index.json",
+      "routesPath": "apes/routes.json",
+      "customPracticePath": "apes/custom-practice.json"
     }
   ]
 }

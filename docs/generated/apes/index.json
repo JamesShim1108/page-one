@@ -1,0 +1,416 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "order": 8,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for.",
+    "readyTopicCount": 11,
+    "previewTopics": [
+      {
+        "id": "apes-1-1",
+        "courseId": "apes",
+        "unitId": "apes-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Introduction to Ecosystems",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How species interact when they share space and resources, and how they avoid competing."
+      },
+      {
+        "id": "apes-1-2",
+        "courseId": "apes",
+        "unitId": "apes-1",
+        "order": 2,
+        "code": "1.2",
+        "title": "Terrestrial Biomes",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How temperature and rainfall sort the land into nine major biomes, and how to identify one from its climate."
+      },
+      {
+        "id": "apes-1-3",
+        "courseId": "apes",
+        "unitId": "apes-1",
+        "order": 3,
+        "code": "1.3",
+        "title": "Aquatic Biomes",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How salt, depth, light, nutrients, and temperature shape life in fresh and salt water."
+      }
+    ],
+    "firstTopic": {
+      "id": "apes-1-1",
+      "courseId": "apes",
+      "unitId": "apes-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introduction to Ecosystems",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How species interact when they share space and resources, and how they avoid competing."
+    },
+    "indexPath": "apes/index.json",
+    "routesPath": "apes/routes.json",
+    "customPracticePath": "apes/custom-practice.json"
+  },
+  "units": [
+    {
+      "schemaVersion": 1,
+      "id": "apes-1",
+      "courseId": "apes",
+      "number": 1,
+      "title": "The Living World: Ecosystems",
+      "period": "AP Exam weighting 6–8%",
+      "status": "ready",
+      "description": "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+      "quizzes": [
+        {
+          "id": "apes-1-practice",
+          "courseId": "apes",
+          "unitId": "apes-1",
+          "title": "Unit 1 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-1-10",
+              "questionIds": [
+                "apes-1-10-q03"
+              ]
+            },
+            {
+              "topicId": "apes-1-5",
+              "questionIds": [
+                "apes-1-5-q05"
+              ]
+            },
+            {
+              "topicId": "apes-1-2",
+              "questionIds": [
+                "apes-1-2-q04"
+              ]
+            },
+            {
+              "topicId": "apes-1-8",
+              "questionIds": [
+                "apes-1-8-q05"
+              ]
+            },
+            {
+              "topicId": "apes-1-6",
+              "questionIds": [
+                "apes-1-6-q03"
+              ]
+            },
+            {
+              "topicId": "apes-1-11",
+              "questionIds": [
+                "apes-1-11-q03"
+              ]
+            },
+            {
+              "topicId": "apes-1-4",
+              "questionIds": [
+                "apes-1-4-q05"
+              ]
+            },
+            {
+              "topicId": "apes-1-1",
+              "questionIds": [
+                "apes-1-1-q04"
+              ]
+            },
+            {
+              "topicId": "apes-1-7",
+              "questionIds": [
+                "apes-1-7-q07"
+              ]
+            },
+            {
+              "topicId": "apes-1-3",
+              "questionIds": [
+                "apes-1-3-q08"
+              ]
+            },
+            {
+              "topicId": "apes-1-9",
+              "questionIds": [
+                "apes-1-9-q08"
+              ]
+            },
+            {
+              "topicId": "apes-1-5",
+              "questionIds": [
+                "apes-1-5-q08"
+              ]
+            },
+            {
+              "topicId": "apes-1-8",
+              "questionIds": [
+                "apes-1-8-q07"
+              ]
+            },
+            {
+              "topicId": "apes-1-11",
+              "questionIds": [
+                "apes-1-11-q08"
+              ]
+            },
+            {
+              "topicId": "apes-1-10",
+              "questionIds": [
+                "apes-1-10-q07"
+              ]
+            },
+            {
+              "topicId": "apes-1-4",
+              "questionIds": [
+                "apes-1-4-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "apes-1-1-quiz",
+          "title": "Introduction to Ecosystems topic quiz"
+        },
+        {
+          "id": "apes-1-2-quiz",
+          "title": "Terrestrial Biomes topic quiz"
+        },
+        {
+          "id": "apes-1-3-quiz",
+          "title": "Aquatic Biomes topic quiz"
+        },
+        {
+          "id": "apes-1-4-quiz",
+          "title": "The Carbon Cycle topic quiz"
+        },
+        {
+          "id": "apes-1-5-quiz",
+          "title": "The Nitrogen Cycle topic quiz"
+        },
+        {
+          "id": "apes-1-6-quiz",
+          "title": "The Phosphorus Cycle topic quiz"
+        },
+        {
+          "id": "apes-1-7-quiz",
+          "title": "The Hydrologic (Water) Cycle topic quiz"
+        },
+        {
+          "id": "apes-1-8-quiz",
+          "title": "Primary Productivity topic quiz"
+        },
+        {
+          "id": "apes-1-9-quiz",
+          "title": "Trophic Levels topic quiz"
+        },
+        {
+          "id": "apes-1-10-quiz",
+          "title": "Energy Flow and the 10% Rule topic quiz"
+        },
+        {
+          "id": "apes-1-11-quiz",
+          "title": "Food Chains and Food Webs topic quiz"
+        }
+      ],
+      "topicCount": 11,
+      "firstTopic": {
+        "id": "apes-1-1",
+        "courseId": "apes",
+        "unitId": "apes-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Introduction to Ecosystems",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How species interact when they share space and resources, and how they avoid competing."
+      },
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-2",
+      "courseId": "apes",
+      "number": 2,
+      "title": "The Living World: Biodiversity",
+      "period": "AP Exam weighting 6–8%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-3",
+      "courseId": "apes",
+      "number": 3,
+      "title": "Populations",
+      "period": "AP Exam weighting 10–15%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-4",
+      "courseId": "apes",
+      "number": 4,
+      "title": "Earth Systems and Resources",
+      "period": "AP Exam weighting 10–15%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-5",
+      "courseId": "apes",
+      "number": 5,
+      "title": "Land and Water Use",
+      "period": "AP Exam weighting 10–15%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-6",
+      "courseId": "apes",
+      "number": 6,
+      "title": "Energy Resources and Consumption",
+      "period": "AP Exam weighting 10–15%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-7",
+      "courseId": "apes",
+      "number": 7,
+      "title": "Atmospheric Pollution",
+      "period": "AP Exam weighting 7–10%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-8",
+      "courseId": "apes",
+      "number": 8,
+      "title": "Aquatic and Terrestrial Pollution",
+      "period": "AP Exam weighting 7–10%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-9",
+      "courseId": "apes",
+      "number": 9,
+      "title": "Global Change",
+      "period": "AP Exam weighting 15–20%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    }
+  ]
+}
