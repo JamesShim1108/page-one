@@ -1,0 +1,50 @@
+# The shared course kit
+
+AP Psychology, Calculus AB, Calculus BC, Chemistry, and Environmental Science share one set of builders, `docs/content/course-kit.js`. Each topic lists only what is unique to it, and the kit adds identity, ownership, and quiz wiring. World History, U.S. History, and Precalculus were written before the kit and use plain objects.
+
+## Courses
+
+| Course                | ID       | Folder                     | Ready units | Notes                                                       |
+| --------------------- | -------- | -------------------------- | ----------- | ----------------------------------------------------------- |
+| Psychology            | `psych`  | `ap-psychology`            | 1, 2        | See [AP Psychology](psychology.md).                         |
+| Calculus AB           | `calcab` | `ap-calculus-ab`           | 1, 2, 3     | `kit.js` also exports `graph(caption, alt, x, y, drawing)`. |
+| Calculus BC           | `calcbc` | `ap-calculus-bc`           | 1, 2, 3     | Reuses AB topics (below).                                   |
+| Chemistry             | `chem`   | `ap-chemistry`             | 1           | `kit.js` adds `massSpectrum` and `pes` graphs.              |
+| Environmental Science | `apes`   | `ap-environmental-science` | 1           | Data in graphs is checked against the agency that cites it. |
+
+## A topic
+
+Make a folder in the unit's `topics/` with two files, and add the topic's title to `topics` in the course's `kit.js`. Topic codes are text: write `"1.10"`, because the number 1.10 becomes 1.1.
+
+```js
+// lesson.js
+export const lesson = build("2.1", {
+  summary: "…", minutes: 10, learningGoals: ["…"], bigIdea: "…", context: "…",
+  sections: [section("id", "Title.", ["A paragraph.", ["Callout title", "Text"], table(…), sort(…)], "Takeaway.")],
+  terms: { Term: "definition" },
+  connections: [{ type: "…", title: "…", body: "…", transferQuestion: "…", feedback: "…" }],
+  sourceIds: ["…"],
+});
+
+// questions.js
+question("section-id", practice, "easy", "Prompt",
+  [["Choice", "Why it misses"], ["The answer", null], …],
+  "A",             // The most tempting wrong choice
+  "Explanation.",
+  "What separates that choice from the answer.",
+  stimulus(table(…)))
+```
+
+The first three questions make the quick check, and the rest make the topic quiz. `mix("2.1", [4])` in `unit.js` picks question 4 for the unit quiz.
+
+## Calculus AB and BC
+
+The CED gives the two courses the same topics in Units 1 to 8 except for a few that are BC only. Write a shared topic once in `ap-calculus-ab`. Its BC copy is two short files that pass the AB record through `fromAB()`, which changes the course ID so that results and review stay separate. Edit only the AB files. `tests/calculus.test.mjs` compares numeric and formula answers with numerical limits and derivatives, so add each new answer that has a number to its lists.
+
+## On the home page
+
+`subject` in `course.js` is `"History"`, `"Math"`, or `"Science"`. It decides the group in which the course appears, and `order` decides its place there.
+
+## Sources
+
+Check scope and exclusions in the Course and Exam Description first, and then compare with Fiveable, Albert, Khan Academy, and The Princeton Review where their pages describe the current exam. List in `sources.js` only pages that were read. Khan Academy pages often cannot be read by automated tools.

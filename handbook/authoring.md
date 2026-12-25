@@ -10,7 +10,7 @@ For the AP Precalculus course, its math-writing conventions, and how to add a to
 
 For AP U.S. History, its CED framework file, the May 2027 exam format, visual and data stimuli, and the practice types it needs, see [AP U.S. History](ap-us-history.md).
 
-To draw a coordinate graph from data instead of adding an image, see [Graphs](graphs.md). The calculator and math keys for math courses are described in [Math tools](math-tools.md). A proposal for practice questions that generate themselves is in [Generated practice](generated-practice.md).
+To draw a coordinate graph from data instead of adding an image, see [Graphs](graphs.md). The calculator and math keys for math courses are described in [Math tools](math-tools.md). A proposal for practice questions that generate themselves is in [Generated practice](generated-practice.md). Newer AP courses use shared builders, described in [The shared course kit](course-kit.md).
 
 For the PSAT / SAT section, its item schema, and grid-in rules, see [PSAT / SAT prep](test-prep.md).
 

@@ -120,6 +120,8 @@ test > section > domain > skill > item. Tests list their sections (`rw`, `math`)
 - A blank must appear exactly once in its passage, and the correct choice must be the hidden wording. The tests also check that no other item shows a blank's hidden words.
 - Each test section's `moduleDomains` must list every tested domain and add up to one module (questions ÷ modules).
 
+- `docs/content/test-prep/math-kit.js` and `rw-kit.js` hold the builders. `mathKit(prefix)` gives `choice` and `typed`, `passageItems(prefix)` writes questions on passages, and `writingItems(prefix)` writes boundaries, form, transition, and notes questions. New sets go in a new file in `items/`, which the build finds by itself.
+
 ## Checking passages
 
 Before committing a new or changed passage, download the Gutenberg plain-text files it cites (named by ebook number, such as `205.txt`) and run:
