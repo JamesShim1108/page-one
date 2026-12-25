@@ -1,0 +1,56 @@
+// AP English Literature topic titles and skills, passed to the shared course kit. The CED
+// lists the skills of Unit 1 and gives them no titles, so these titles are Page One's.
+import { courseKit } from "../course-kit.js";
+
+export { order, question, section, sort, stimulus, table } from "../course-kit.js";
+export { excerpts } from "./excerpts.js";
+
+const kit = courseKit({
+  courseId: "lit",
+  learn: "Read it closely.",
+  topics: {
+    1.1: "Character",
+    1.2: "Setting",
+    1.3: "Plot and Structure",
+    1.4: "Narrator and Point of View",
+    1.5: "Writing About a Story",
+  },
+  frqStyle: {
+    exam: "AP English Literature",
+    instructions:
+      "Allow about 40 minutes. Read the passage twice, plan for five minutes, and then write. Your thesis goes in the first box and the rest of your essay in the second.",
+    placeholder: "Make a point, quote a few words, and say what they show.",
+    scaffold: [
+      [
+        "Offer an interpretation",
+        "Your thesis has to say what the passage means and not only what happens.",
+      ],
+      [
+        "Quote a few words at a time",
+        "Then say why those words and not others. That is where the points are.",
+      ],
+      [
+        "Do not retell the story",
+        "Your reader knows it. If a sentence only says what happened, cut it or explain it.",
+      ],
+    ],
+  },
+  skills: {
+    1: "character",
+    2: "setting",
+    3: "structure",
+    4: "narration",
+    5: "figurative-language",
+    6: "comparison",
+    7: "literary-argument",
+  },
+});
+export const { lesson, bank, mix, frq } = kit;
+
+export const image = (assetId, alt, caption, look) => ({
+  type: "image",
+  assetId: `lit-${assetId}`,
+  alt,
+  caption,
+  ...(look ? { look: { ask: look[0], answer: look[1] } } : {}),
+});

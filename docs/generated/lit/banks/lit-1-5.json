@@ -1,0 +1,598 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read short stories by Chopin, Mansfield, and Joyce, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-1",
+    "courseId": "lit",
+    "number": 1,
+    "title": "Short Fiction I",
+    "period": "Multiple-choice weighting 42–49% with Units 4 and 7",
+    "status": "ready",
+    "description": "Read three short stories closely. Learn how character, setting, plot, and the narrator work, and how to write about them.",
+    "quizzes": [
+      {
+        "id": "lit-1-practice",
+        "courseId": "lit",
+        "unitId": "lit-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-2",
+            "questionIds": [
+              "lit-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-2",
+            "questionIds": [
+              "lit-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-1-1-quiz",
+        "title": "Character topic quiz"
+      },
+      {
+        "id": "lit-1-2-quiz",
+        "title": "Setting topic quiz"
+      },
+      {
+        "id": "lit-1-3-quiz",
+        "title": "Plot and Structure topic quiz"
+      },
+      {
+        "id": "lit-1-4-quiz",
+        "title": "Narrator and Point of View topic quiz"
+      },
+      {
+        "id": "lit-1-5-quiz",
+        "title": "Writing About a Story topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-1-1",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Character",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Writers seldom tell you what a person is like. They let you catch the person in the act."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-1-frq-1",
+        "title": "At the silk counter",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-1-frq-2",
+        "title": "The lid on the box",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-1-5",
+    "courseId": "lit",
+    "unitId": "lit-1",
+    "order": 5,
+    "code": "1.5",
+    "title": "Writing About a Story",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Turn what you noticed into a claim, and prove it with the story’s own words."
+  },
+  "framework": null,
+  "contentRevision": "cae52d579a738cd2",
+  "questions": [
+    {
+      "id": "lit-1-5-q01",
+      "topicId": "lit-1-5",
+      "concept": "claim",
+      "difficulty": "easy",
+      "skill": "literary-argument",
+      "prompt": "Which sentence is a claim about a story and not a summary?",
+      "choices": [
+        "The boy walks to the market with his aunt on Saturdays.",
+        "The story is set in Dublin.",
+        "The boy never tells the girl that he loves her.",
+        "The boy enjoys his secret more than he wants the girl."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Another reader could disagree, so it has to be defended.",
+      "choiceExplanations": [
+        "This is an event.",
+        "This is a fact about the setting.",
+        "This is part of the plot.",
+        "Another reader could disagree, so it has to be defended."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for an explanation and not an event.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-1-5-q02",
+      "topicId": "lit-1-5",
+      "concept": "evidence",
+      "difficulty": "easy",
+      "skill": "literary-argument",
+      "prompt": "Which is the best way to use a quotation in a literary essay?",
+      "choices": [
+        "Quote a few telling words, and then explain them.",
+        "Quote a whole paragraph so that nothing is missed.",
+        "Quote the first and the last line of the passage.",
+        "Quote several lines, and let them speak for themselves."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Short quotations leave room for your own thinking.",
+      "choiceExplanations": [
+        "Short quotations leave room for your own thinking.",
+        "A long quotation leaves the reader to find the point.",
+        "Choose words for what they show and not for where they are.",
+        "The explanation is what earns the points."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask where the writer’s own ideas would be.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-1-5-q03",
+      "topicId": "lit-1-5",
+      "concept": "claim",
+      "difficulty": "easy",
+      "skill": "literary-argument",
+      "prompt": "What is missing from this paragraph? “Miss Brill is lonely. She talks to her fur. She calls it ‘little rogue.’”",
+      "choices": [
+        "A claim about Miss Brill",
+        "A sentence that explains what the evidence shows",
+        "Evidence from the story, in quotation marks",
+        "The title of the story’s collection"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It never says why talking to a fur is a sign of loneliness.",
+      "choiceExplanations": [
+        "The first sentence makes one.",
+        "It never says why talking to a fur is a sign of loneliness.",
+        "The words “little rogue” are evidence.",
+        "This would not improve the argument."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the claim, then the evidence, and see what is left.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-1-5-q04",
+      "topicId": "lit-1-5",
+      "concept": "evidence",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "Which words from the passage best support the claim that Miss Brill treats the fur as if it were alive?",
+      "choices": [
+        "“She had taken it out of its box that afternoon, shaken out the moth-powder”",
+        "“given it a good brush”",
+        "“‘What has been happening to me?’ said the sad little eyes”",
+        "“by her left ear”"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In her mind, it speaks and has feelings.",
+      "choiceExplanations": [
+        "This is how anyone would treat stored clothing.",
+        "This is ordinary care.",
+        "In her mind, it speaks and has feelings.",
+        "This tells us where the fur sits."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Match the words to the exact claim: alive, and not only cared for.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-brill-fur",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, from the opening of “Miss Brill,” a short story first published in 1920. Miss Brill, an Englishwoman who lives alone in France, is on her way to the public gardens.",
+          "citation": "Katherine Mansfield, “Miss Brill,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "Miss Brill put up her hand and touched her fur. Dear little thing! It was nice to feel it again. She had taken it out of its box that afternoon, shaken out the moth-powder, given it a good brush, and rubbed the life back into the dim little eyes. \"What has been happening to me?\" said the sad little eyes. Oh, how sweet it was to see them snap at her again from the red eiderdown! . . . Little rogue! Yes, she really felt like that about it. Little rogue biting its tail just by her left ear. She could have taken it off and laid it on her lap and stroked it.",
+          "note": "The fur is a fox-fur collar with a head and glass eyes. An “eiderdown” is a quilt."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-1-5-q05",
+      "topicId": "lit-1-5",
+      "concept": "evidence",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "A student claims that Mrs. Sommers is relieved to stop making decisions. Which words best support this?",
+      "choices": [
+        "“something very soothing, very pleasant to touch”",
+        "“holding them up to see them glisten”",
+        "“the ultimate view of purchasing it”",
+        "“freed her of responsibility”"
+      ],
+      "correctAnswer": 3,
+      "explanation": "“Freed” makes responsibility sound like a prison that she has left.",
+      "choiceExplanations": [
+        "This shows pleasure and not relief from deciding.",
+        "This shows her delight in the silk.",
+        "This is about pretending to buy a tiara.",
+        "“Freed” makes responsibility sound like a prison that she has left."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for words about duty and freedom, and not about touch.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-counter",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, from the middle of “A Pair of Silk Stockings,” 1897. Mrs. Sommers had planned to spend fifteen dollars on her children. She has just rested her hand on a store counter.",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "By degrees she grew aware that her hand had encountered something very soothing, very pleasant to touch. She looked down to see that her hand lay upon a pile of silk stockings. . . . She smiled, just as if she had been asked to inspect a tiara of diamonds with the ultimate view of purchasing it. But she went on feeling the soft, sheeny luxurious things--with both hands now, holding them up to see them glisten, and to feel them glide serpent-like through her fingers. . . .\n\nShe was not going through any acute mental process or reasoning with herself, nor was she striving to explain to her satisfaction the motive of her action. She was not thinking at all. She seemed for the time to be taking a rest from that laborious and fatiguing function and to have abandoned herself to some mechanical impulse that directed her actions and freed her of responsibility.",
+          "note": "“Ultimate view” means final purpose. “Laborious” means requiring hard work."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-1-5-q06",
+      "topicId": "lit-1-5",
+      "concept": "evidence",
+      "difficulty": "medium",
+      "skill": "figurative-language",
+      "prompt": "Which sentence gives the best commentary on the phrase “serpent-like”?",
+      "choices": [
+        "The word “serpent-like” is a simile about the stockings.",
+        "A serpent suggests temptation, so the silk seems to lead her toward something forbidden.",
+        "Serpents are found in many parts of the world, and some of them, such as cobras, are deadly.",
+        "Mrs. Sommers is afraid of snakes, so she puts the stockings down at once."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It says what the comparison brings to mind and how that shapes the scene.",
+      "choiceExplanations": [
+        "This names the device and says nothing about its effect.",
+        "It says what the comparison brings to mind and how that shapes the scene.",
+        "This is a fact about snakes.",
+        "She goes on feeling them with both hands."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Commentary explains an effect. A label does not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-counter",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, from the middle of “A Pair of Silk Stockings,” 1897. Mrs. Sommers had planned to spend fifteen dollars on her children. She has just rested her hand on a store counter.",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "By degrees she grew aware that her hand had encountered something very soothing, very pleasant to touch. She looked down to see that her hand lay upon a pile of silk stockings. . . . She smiled, just as if she had been asked to inspect a tiara of diamonds with the ultimate view of purchasing it. But she went on feeling the soft, sheeny luxurious things--with both hands now, holding them up to see them glisten, and to feel them glide serpent-like through her fingers. . . .\n\nShe was not going through any acute mental process or reasoning with herself, nor was she striving to explain to her satisfaction the motive of her action. She was not thinking at all. She seemed for the time to be taking a rest from that laborious and fatiguing function and to have abandoned herself to some mechanical impulse that directed her actions and freed her of responsibility.",
+          "note": "“Ultimate view” means final purpose. “Laborious” means requiring hard work."
+        }
+      ],
+      "skillLabel": "Word choice, imagery, and symbols",
+      "skillCode": "5"
+    },
+    {
+      "id": "lit-1-5-q07",
+      "topicId": "lit-1-5",
+      "concept": "paragraph",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "A paragraph about “Araby” begins, “The boy’s home offers him nothing that is alive.” Which sentence should come next?",
+      "choices": [
+        "The house once belonged to a priest who died there, and its air is “musty.”",
+        "The boy later goes to a bazaar to buy a gift.",
+        "James Joyce was born in Dublin in 1882.",
+        "In conclusion, setting is very important in this story, as it is in most stories."
+      ],
+      "correctAnswer": 0,
+      "explanation": "It gives specific evidence from the house for the claim just made.",
+      "choiceExplanations": [
+        "It gives specific evidence from the house for the claim just made.",
+        "This moves away from the home.",
+        "This is about the author’s life.",
+        "This ends a paragraph that has not begun."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "After a claim, the reader wants proof.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "joyce-araby-street",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "James Joyce, the opening of “Araby,” a short story published in 1914. The narrator is looking back at his boyhood in Dublin, Ireland.",
+          "citation": "James Joyce, “Araby,” in Dubliners (London, 1914). Project Gutenberg eBook #2814.",
+          "text": "North Richmond Street, being blind, was a quiet street except at the hour when the Christian Brothers' School set the boys free. An uninhabited house of two storeys stood at the blind end, detached from its neighbours in a square ground. The other houses of the street, conscious of decent lives within them, gazed at one another with brown imperturbable faces.\n\nThe former tenant of our house, a priest, had died in the back drawing-room. Air, musty from having been long enclosed, hung in all the rooms, and the waste room behind the kitchen was littered with old useless papers.",
+          "note": "A “blind” street is a dead end. “Imperturbable” means calm and hard to move."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-1-5-q08",
+      "topicId": "lit-1-5",
+      "concept": "claim",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "Which thesis would best guide an essay on the first passage of “A Pair of Silk Stockings”?",
+      "choices": [
+        "Chopin uses diction, imagery, and simile in the passage.",
+        "Mrs. Sommers finds some silk stockings and decides to buy them.",
+        "Chopin presents the purchase as a rest from duty and not as a greedy act.",
+        "The passage shows that people should be more careful with the money that they have."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It interprets the act, and another reader could argue against it.",
+      "choiceExplanations": [
+        "This is a list with no interpretation.",
+        "This is a summary.",
+        "It interprets the act, and another reader could argue against it.",
+        "This is a lesson that the passage does not teach."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask which one could be defended, and is worth defending.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-counter",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, from the middle of “A Pair of Silk Stockings,” 1897. Mrs. Sommers had planned to spend fifteen dollars on her children. She has just rested her hand on a store counter.",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "By degrees she grew aware that her hand had encountered something very soothing, very pleasant to touch. She looked down to see that her hand lay upon a pile of silk stockings. . . . She smiled, just as if she had been asked to inspect a tiara of diamonds with the ultimate view of purchasing it. But she went on feeling the soft, sheeny luxurious things--with both hands now, holding them up to see them glisten, and to feel them glide serpent-like through her fingers. . . .\n\nShe was not going through any acute mental process or reasoning with herself, nor was she striving to explain to her satisfaction the motive of her action. She was not thinking at all. She seemed for the time to be taking a rest from that laborious and fatiguing function and to have abandoned herself to some mechanical impulse that directed her actions and freed her of responsibility.",
+          "note": "“Ultimate view” means final purpose. “Laborious” means requiring hard work."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-1-5-q09",
+      "topicId": "lit-1-5",
+      "concept": "paragraph",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "A student writes, “The houses ‘gazed at one another with brown imperturbable faces,’ which is personification.” Which revision improves it the most?",
+      "choices": [
+        "Add that personification gives human qualities to things.",
+        "Quote the rest of the paragraph after it as well, so that nothing is lost.",
+        "Say that Joyce is a skilled user of personification.",
+        "Explain that the faces make the street seem to watch and to judge."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It says what the choice does, which is what a reader needs to know.",
+      "choiceExplanations": [
+        "This defines the term and still says nothing about the story.",
+        "More words will not explain these.",
+        "Praise is not analysis.",
+        "It says what the choice does, which is what a reader needs to know."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Replace the label with an effect.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "joyce-araby-street",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "James Joyce, the opening of “Araby,” a short story published in 1914. The narrator is looking back at his boyhood in Dublin, Ireland.",
+          "citation": "James Joyce, “Araby,” in Dubliners (London, 1914). Project Gutenberg eBook #2814.",
+          "text": "North Richmond Street, being blind, was a quiet street except at the hour when the Christian Brothers' School set the boys free. An uninhabited house of two storeys stood at the blind end, detached from its neighbours in a square ground. The other houses of the street, conscious of decent lives within them, gazed at one another with brown imperturbable faces.\n\nThe former tenant of our house, a priest, had died in the back drawing-room. Air, musty from having been long enclosed, hung in all the rooms, and the waste room behind the kitchen was littered with old useless papers.",
+          "note": "A “blind” street is a dead end. “Imperturbable” means calm and hard to move."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lit-1-5-quick",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "topicId": "lit-1-5",
+      "title": "Topic 1.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lit-1-5-q01",
+        "lit-1-5-q02",
+        "lit-1-5-q03"
+      ]
+    },
+    {
+      "id": "lit-1-5-quiz",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "topicId": "lit-1-5",
+      "title": "Writing About a Story topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lit-1-5-q04",
+        "lit-1-5-q05",
+        "lit-1-5-q06",
+        "lit-1-5-q07",
+        "lit-1-5-q08",
+        "lit-1-5-q09"
+      ]
+    }
+  ],
+  "concepts": {
+    "claim": {
+      "id": "claim",
+      "title": "Summary, or a claim?",
+      "section": "claim",
+      "topicId": "lit-1-5"
+    },
+    "evidence": {
+      "id": "evidence",
+      "title": "Choose few words, and choose them well.",
+      "section": "evidence",
+      "topicId": "lit-1-5"
+    },
+    "paragraph": {
+      "id": "paragraph",
+      "title": "Put it together.",
+      "section": "paragraph",
+      "topicId": "lit-1-5"
+    }
+  },
+  "assets": {}
+}

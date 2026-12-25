@@ -13,6 +13,8 @@ const UNITS = {
   gov: { folder: "ap-us-government", topics: { 1: 9 } },
   stats: { folder: "ap-statistics", topics: { 1: 13 } },
   hug: { folder: "ap-human-geography", topics: { 1: 7 } },
+  lang: { folder: "ap-english-language", topics: { 1: 3 } },
+  lit: { folder: "ap-english-literature", topics: { 1: 5 } },
 };
 
 test("each ready unit has every CED topic in order, and its writing is complete", async () => {
@@ -25,7 +27,11 @@ test("each ready unit has every CED topic in order, and its writing is complete"
       );
       for (const quiz of await writing(folder, number)) {
         assert.match(quiz.note, /not an official AP question/);
-        assert.equal(quiz.modelResponse.split("\n\n").length, quiz.responseFields.length);
+        // One answer for each part. An essay answer can run to several paragraphs.
+        assert.equal(
+          quiz.modelResponse.match(/^\([a-z]\) /gm).length,
+          quiz.responseFields.length,
+        );
         for (const field of quiz.responseFields)
           assert.ok(quiz.rubric.some((row) => row.field === field.id));
       }

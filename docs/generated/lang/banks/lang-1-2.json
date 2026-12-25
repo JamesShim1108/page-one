@@ -1,0 +1,596 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-1",
+    "courseId": "lang",
+    "number": 1,
+    "title": "The Rhetorical Situation and Claims",
+    "period": "Skills 1.A, 3.A, and 4.A",
+    "status": "ready",
+    "description": "Read a text through its moment, its audience, and its purpose. Then find its claims, and write a paragraph of your own.",
+    "quizzes": [
+      {
+        "id": "lang-1-practice",
+        "courseId": "lang",
+        "unitId": "lang-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q09"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-1-1-quiz",
+        "title": "The Rhetorical Situation topic quiz"
+      },
+      {
+        "id": "lang-1-2-quiz",
+        "title": "Claims and Evidence topic quiz"
+      },
+      {
+        "id": "lang-1-3-quiz",
+        "title": "Writing a Paragraph with a Claim and Evidence topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-1-1",
+      "courseId": "lang",
+      "unitId": "lang-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "The Rhetorical Situation",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Every text is written by someone, to someone, for a reason, at a moment. Find those first."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-1-frq-1",
+        "title": "Douglass explains why he will write",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-1-frq-2",
+        "title": "Is it better to be bored?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-1-2",
+    "courseId": "lang",
+    "unitId": "lang-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Claims and Evidence",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "A claim needs a defense. Learn to tell claims from facts, and to name what holds them up."
+  },
+  "framework": null,
+  "contentRevision": "8b75633971cefdc2",
+  "questions": [
+    {
+      "id": "lang-1-2-q01",
+      "topicId": "lang-1-2",
+      "concept": "claim-or-fact",
+      "difficulty": "easy",
+      "skill": "claims-reading",
+      "prompt": "Which sentence is a claim that needs a defense?",
+      "choices": [
+        "The library opened in 1911.",
+        "The library has 40,000 books and 12 computers.",
+        "The library is on Main Street.",
+        "The library is the town’s most valuable building."
+      ],
+      "correctAnswer": 3,
+      "explanation": "People could disagree about what “most valuable” means and about which building it is.",
+      "choiceExplanations": [
+        "A record can settle this.",
+        "Someone could count them.",
+        "This can be seen on a map.",
+        "People could disagree about what “most valuable” means and about which building it is."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask if anyone would argue with it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-1-2-q02",
+      "topicId": "lang-1-2",
+      "concept": "kinds-of-evidence",
+      "difficulty": "easy",
+      "skill": "claims-reading",
+      "prompt": "“My grandmother planted a garden the year she turned eighty, and she says it kept her alive.” What kind of evidence is this?",
+      "choices": [
+        "Statistic",
+        "Anecdote",
+        "Expert opinion",
+        "Analogy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is a brief story about one person.",
+      "choiceExplanations": [
+        "There is no measured number about a group.",
+        "It is a brief story about one person.",
+        "She is not presented as a specialist in health.",
+        "Nothing is compared with something unlike it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "One person’s story is an anecdote, even if it has a number in it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-1-2-q03",
+      "topicId": "lang-1-2",
+      "concept": "how-it-works",
+      "difficulty": "easy",
+      "skill": "claims-reading",
+      "prompt": "What does reasoning do in an argument?",
+      "choices": [
+        "It explains how the evidence supports the claim.",
+        "It gives the reader more facts.",
+        "It tells the reader where the evidence was found.",
+        "It repeats the claim in stronger words."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Reasoning is the link between what is shown and what is claimed.",
+      "choiceExplanations": [
+        "Reasoning is the link between what is shown and what is claimed.",
+        "More facts are more evidence.",
+        "This is a citation.",
+        "Repeating is not explaining."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for the sentence that answers “So what?”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-1-2-q04",
+      "topicId": "lang-1-2",
+      "concept": "how-it-works",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "What does Douglass use as evidence for his claim?",
+      "choices": [
+        "Stories of people who learned to read in secret",
+        "The opinions of teachers in the South",
+        "Laws that slaveholders themselves have passed",
+        "Studies of how animals behave"
+      ],
+      "correctAnswer": 2,
+      "explanation": "He points to southern statute books, which forbid teaching enslaved people to read or write.",
+      "choiceExplanations": [
+        "The passage does not tell such stories.",
+        "No teacher is quoted.",
+        "He points to southern statute books, which forbid teaching enslaved people to read or write.",
+        "Animals appear only in the reasoning."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the thing that he says anyone could look up.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bondage-july-argument",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 1, skill 3.A: identify and explain claims and evidence",
+          "ced_review": "pending",
+          "attribution": "Frederick Douglass, later in the same speech in Rochester, New York, July 5, 1852",
+          "citation": "Frederick Douglass, “What to the Slave Is the Fourth of July?” in My Bondage and My Freedom (New York, 1855). Project Gutenberg eBook #202.",
+          "text": "What point in the anti-slavery creed would you have me argue? On what branch of the subject do the people of this country need light? Must I undertake to prove that the slave is a man? That point is conceded already. Nobody doubts it. The slaveholders themselves acknowledge it in the enactment of laws for their government. They acknowledge it when they punish disobedience on the part of the slave. . . . It is admitted in the fact that southern statute books are covered with enactments forbidding, under severe fines and penalties, the teaching of the slave to read or write. When you can point to any such laws, in reference to the beasts of the field, then I may consent to argue the manhood of the slave.",
+          "note": "“Conceded” means admitted. “Enactments” are laws."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-1-2-q05",
+      "topicId": "lang-1-2",
+      "concept": "how-it-works",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "Why is it effective for Douglass to take his evidence from the slaveholders’ own laws?",
+      "choices": [
+        "The laws show that slaveholders treated people kindly.",
+        "The laws had been written by Douglass and his friends.",
+        "The laws were not known to anyone in the audience.",
+        "His opponents cannot easily deny what they have written."
+      ],
+      "correctAnswer": 3,
+      "explanation": "An admission from the other side is hard to dismiss.",
+      "choiceExplanations": [
+        "The laws carry “severe fines and penalties.”",
+        "He says that they were enacted by slaveholders.",
+        "He speaks as if anyone could check them.",
+        "An admission from the other side is hard to dismiss."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask who would object to the claim, and what they could say.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bondage-july-argument",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 1, skill 3.A: identify and explain claims and evidence",
+          "ced_review": "pending",
+          "attribution": "Frederick Douglass, later in the same speech in Rochester, New York, July 5, 1852",
+          "citation": "Frederick Douglass, “What to the Slave Is the Fourth of July?” in My Bondage and My Freedom (New York, 1855). Project Gutenberg eBook #202.",
+          "text": "What point in the anti-slavery creed would you have me argue? On what branch of the subject do the people of this country need light? Must I undertake to prove that the slave is a man? That point is conceded already. Nobody doubts it. The slaveholders themselves acknowledge it in the enactment of laws for their government. They acknowledge it when they punish disobedience on the part of the slave. . . . It is admitted in the fact that southern statute books are covered with enactments forbidding, under severe fines and penalties, the teaching of the slave to read or write. When you can point to any such laws, in reference to the beasts of the field, then I may consent to argue the manhood of the slave.",
+          "note": "“Conceded” means admitted. “Enactments” are laws."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-1-2-q06",
+      "topicId": "lang-1-2",
+      "concept": "how-it-works",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "Which sentence states the reasoning that links the laws to the claim?",
+      "choices": [
+        "Animals should be protected by better laws.",
+        "No one forbids teaching a creature that is not able to learn.",
+        "Every person ought to obey the laws of the state.",
+        "Reading and writing are useful skills for workers."
+      ],
+      "correctAnswer": 1,
+      "explanation": "He asks the audience to find such a law about “the beasts of the field.” There is none, so the laws admit that the enslaved can think.",
+      "choiceExplanations": [
+        "He is not arguing about animals.",
+        "He asks the audience to find such a law about “the beasts of the field.” There is none, so the laws admit that the enslaved can think.",
+        "He is using the laws as evidence and not defending them.",
+        "This may be true, but it is not his point."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Say it as a sentence with “because”: the laws matter because…",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bondage-july-argument",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 1, skill 3.A: identify and explain claims and evidence",
+          "ced_review": "pending",
+          "attribution": "Frederick Douglass, later in the same speech in Rochester, New York, July 5, 1852",
+          "citation": "Frederick Douglass, “What to the Slave Is the Fourth of July?” in My Bondage and My Freedom (New York, 1855). Project Gutenberg eBook #202.",
+          "text": "What point in the anti-slavery creed would you have me argue? On what branch of the subject do the people of this country need light? Must I undertake to prove that the slave is a man? That point is conceded already. Nobody doubts it. The slaveholders themselves acknowledge it in the enactment of laws for their government. They acknowledge it when they punish disobedience on the part of the slave. . . . It is admitted in the fact that southern statute books are covered with enactments forbidding, under severe fines and penalties, the teaching of the slave to read or write. When you can point to any such laws, in reference to the beasts of the field, then I may consent to argue the manhood of the slave.",
+          "note": "“Conceded” means admitted. “Enactments” are laws."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-1-2-q07",
+      "topicId": "lang-1-2",
+      "concept": "kinds-of-evidence",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "Which sentence of the draft uses a statistic as evidence?",
+      "choices": [
+        "Sentence 1",
+        "Sentence 3",
+        "Sentence 2",
+        "Sentence 5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It reports that 71 percent of 412 students sleep less than seven hours.",
+      "choiceExplanations": [
+        "This is the claim.",
+        "This is a quotation from a teacher.",
+        "It reports that 71 percent of 412 students sleep less than seven hours.",
+        "This is reasoning."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for a number that summarizes a group.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-sleep",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 1, skill 4.A: develop a paragraph with a claim and evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who is writing to the school board. The school and the numbers are made up for practice.",
+          "text": "(1) Our high school should start at 8:45 instead of 7:30. (2) In a survey of 412 students last fall, 71 percent said that they sleep less than seven hours on school nights. (3) Ms. Ortiz, who teaches first period, told me that “half the room is still asleep when the bell rings.” (4) Some students also have jobs after school. (5) A later start would give students more than an hour in which to sleep."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-1-2-q08",
+      "topicId": "lang-1-2",
+      "concept": "claim-or-fact",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "Which sentence of the draft is its main claim?",
+      "choices": [
+        "Sentence 1",
+        "Sentence 2",
+        "Sentence 4",
+        "Sentence 5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Every other sentence that belongs is there to defend it.",
+      "choiceExplanations": [
+        "Every other sentence that belongs is there to defend it.",
+        "This is evidence that students sleep too little.",
+        "This is a fact that does not serve the argument yet.",
+        "This is a reason, and it supports sentence 1."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The main claim is what the writer wants the board to accept.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-sleep",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 1, skill 4.A: develop a paragraph with a claim and evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who is writing to the school board. The school and the numbers are made up for practice.",
+          "text": "(1) Our high school should start at 8:45 instead of 7:30. (2) In a survey of 412 students last fall, 71 percent said that they sleep less than seven hours on school nights. (3) Ms. Ortiz, who teaches first period, told me that “half the room is still asleep when the bell rings.” (4) Some students also have jobs after school. (5) A later start would give students more than an hour in which to sleep."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-1-2-q09",
+      "topicId": "lang-1-2",
+      "concept": "kinds-of-evidence",
+      "difficulty": "hard",
+      "skill": "claims-reading",
+      "prompt": "A school board member asks, “How do we know that students would use the extra time to sleep?” Which evidence would best answer the question?",
+      "choices": [
+        "A quotation from another teacher who sees tired students",
+        "Data on sleep from a similar school that moved to a later start",
+        "The number of students who take a bus to school",
+        "A doctor’s statement that teenagers need more sleep than adults"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It shows what students did when they had the same chance.",
+      "choiceExplanations": [
+        "This shows again that students are tired.",
+        "It shows what students did when they had the same chance.",
+        "This is about travel and not about sleep.",
+        "This shows a need. It does not show what they would do."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Match the evidence to the exact doubt.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-sleep",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 1, skill 4.A: develop a paragraph with a claim and evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who is writing to the school board. The school and the numbers are made up for practice.",
+          "text": "(1) Our high school should start at 8:45 instead of 7:30. (2) In a survey of 412 students last fall, 71 percent said that they sleep less than seven hours on school nights. (3) Ms. Ortiz, who teaches first period, told me that “half the room is still asleep when the bell rings.” (4) Some students also have jobs after school. (5) A later start would give students more than an hour in which to sleep."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-1-2-q10",
+      "topicId": "lang-1-2",
+      "concept": "claim-or-fact",
+      "difficulty": "hard",
+      "skill": "claims-reading",
+      "prompt": "Which statement would be the weakest claim for an essay about public libraries?",
+      "choices": [
+        "Libraries should stop charging fines for late books.",
+        "Libraries matter more now that so much reading is online.",
+        "Libraries do more for a town than its police do.",
+        "Libraries lend books to people who want to read them."
+      ],
+      "correctAnswer": 3,
+      "explanation": "No one would disagree, so there is nothing to defend.",
+      "choiceExplanations": [
+        "This is a clear position that someone could oppose.",
+        "Many people would say the opposite.",
+        "This is bold, but it can be argued.",
+        "No one would disagree, so there is nothing to defend."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A risky claim can still be a good one. An obvious one cannot.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-1-2-quick",
+      "courseId": "lang",
+      "unitId": "lang-1",
+      "topicId": "lang-1-2",
+      "title": "Topic 1.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-1-2-q01",
+        "lang-1-2-q02",
+        "lang-1-2-q03"
+      ]
+    },
+    {
+      "id": "lang-1-2-quiz",
+      "courseId": "lang",
+      "unitId": "lang-1",
+      "topicId": "lang-1-2",
+      "title": "Claims and Evidence topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-1-2-q04",
+        "lang-1-2-q05",
+        "lang-1-2-q06",
+        "lang-1-2-q07",
+        "lang-1-2-q08",
+        "lang-1-2-q09",
+        "lang-1-2-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "claim-or-fact": {
+      "id": "claim-or-fact",
+      "title": "What makes a sentence a claim.",
+      "section": "claim-or-fact",
+      "topicId": "lang-1-2"
+    },
+    "kinds-of-evidence": {
+      "id": "kinds-of-evidence",
+      "title": "What can hold a claim up.",
+      "section": "kinds-of-evidence",
+      "topicId": "lang-1-2"
+    },
+    "how-it-works": {
+      "id": "how-it-works",
+      "title": "Follow the thread from evidence to claim.",
+      "section": "how-it-works",
+      "topicId": "lang-1-2"
+    }
+  },
+  "assets": {}
+}

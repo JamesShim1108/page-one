@@ -1,0 +1,31 @@
+// Source records for AP English Literature. Lessons are original explanations organized
+// around the CED. They are not College Board materials and imply no endorsement.
+// Quoted passages are in excerpts.js, with their own citations.
+
+export const sources = [
+  {
+    id: "ced",
+    label:
+      "College Board: AP English Literature and Composition Course and Exam Description",
+    url: "https://apcentral.collegeboard.org/media/pdf/ap-english-literature-and-composition-course-and-exam-description.pdf",
+    note: "Units, skills, and essential knowledge.",
+  },
+  {
+    id: "overview",
+    label: "College Board: AP English Literature and Composition Course Overview",
+    url: "https://apcentral.collegeboard.org/media/pdf/ap-english-literature-and-composition-course-overview.pdf",
+    note: "Question counts, timing, and the three essays.",
+  },
+  {
+    id: "fiveable",
+    label: "Fiveable: AP English Literature Unit 1 review",
+    url: "https://fiveable.me/ap-lit/unit-1",
+    note: "Checked for common mistakes, such as treating the narrator as the author.",
+  },
+  {
+    id: "albert",
+    label: "Albert: AP English Literature short fiction cheat sheet",
+    url: "https://www.albert.io/blog/ap-english-literature-short-fiction-cheat-sheet/",
+    note: "Checked for coverage of short fiction and for exam tips.",
+  },
+];

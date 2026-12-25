@@ -79,6 +79,8 @@ test("every kit lesson has an activity, key terms, and a quick check in each cou
     "gov",
     "stats",
     "hug",
+    "lang",
+    "lit",
   ]) {
     const entry = catalog.courses.find((item) => item.id === course);
     const codes = [];

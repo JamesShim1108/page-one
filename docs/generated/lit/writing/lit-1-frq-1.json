@@ -1,0 +1,314 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read short stories by Chopin, Mansfield, and Joyce, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-1",
+    "courseId": "lit",
+    "number": 1,
+    "title": "Short Fiction I",
+    "period": "Multiple-choice weighting 42–49% with Units 4 and 7",
+    "status": "ready",
+    "description": "Read three short stories closely. Learn how character, setting, plot, and the narrator work, and how to write about them.",
+    "quizzes": [
+      {
+        "id": "lit-1-practice",
+        "courseId": "lit",
+        "unitId": "lit-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-2",
+            "questionIds": [
+              "lit-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-2",
+            "questionIds": [
+              "lit-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-1-1-quiz",
+        "title": "Character topic quiz"
+      },
+      {
+        "id": "lit-1-2-quiz",
+        "title": "Setting topic quiz"
+      },
+      {
+        "id": "lit-1-3-quiz",
+        "title": "Plot and Structure topic quiz"
+      },
+      {
+        "id": "lit-1-4-quiz",
+        "title": "Narrator and Point of View topic quiz"
+      },
+      {
+        "id": "lit-1-5-quiz",
+        "title": "Writing About a Story topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-1-1",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Character",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Writers seldom tell you what a person is like. They let you catch the person in the act."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-1-frq-1",
+        "title": "At the silk counter",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-1-frq-2",
+        "title": "The lid on the box",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "lit-1-frq-1",
+    "version": 1,
+    "courseId": "lit",
+    "unitId": "lit-1",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Prose fiction analysis · 6 points",
+    "instructions": "Allow about 40 minutes. Read the passage twice, plan for five minutes, and then write. Your thesis goes in the first box and the rest of your essay in the second.",
+    "note": "Original practice question in the AP English Literature free-response format (6 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "id": "chopin-silk-counter",
+        "type": "source",
+        "sourceType": "primary",
+        "kind": "Short story",
+        "source": "CED Unit 1: Short Fiction I",
+        "ced_review": "pending",
+        "attribution": "Kate Chopin, from the middle of “A Pair of Silk Stockings,” 1897. Mrs. Sommers had planned to spend fifteen dollars on her children. She has just rested her hand on a store counter.",
+        "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+        "text": "By degrees she grew aware that her hand had encountered something very soothing, very pleasant to touch. She looked down to see that her hand lay upon a pile of silk stockings. . . . She smiled, just as if she had been asked to inspect a tiara of diamonds with the ultimate view of purchasing it. But she went on feeling the soft, sheeny luxurious things--with both hands now, holding them up to see them glisten, and to feel them glide serpent-like through her fingers. . . .\n\nShe was not going through any acute mental process or reasoning with herself, nor was she striving to explain to her satisfaction the motive of her action. She was not thinking at all. She seemed for the time to be taking a rest from that laborious and fatiguing function and to have abandoned herself to some mechanical impulse that directed her actions and freed her of responsibility.",
+        "note": "“Ultimate view” means final purpose. “Laborious” means requiring hard work."
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Offer an interpretation",
+        "text": "Your thesis has to say what the passage means and not only what happens."
+      },
+      {
+        "label": "Quote a few words at a time",
+        "text": "Then say why those words and not others. That is where the points are."
+      },
+      {
+        "label": "Do not retell the story",
+        "text": "Your reader knows it. If a sentence only says what happened, cut it or explain it."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Write your thesis. Say what is complex about her response.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Make a point, quote a few words, and say what they show.",
+        "review": [
+          {
+            "topicId": "lit-1-5",
+            "sectionId": "claim",
+            "label": "Summary, or a claim?"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write the rest of your essay. Use at least two paragraphs, each with evidence and commentary.",
+        "required": true,
+        "rows": 12,
+        "placeholder": "Make a point, quote a few words, and say what they show.",
+        "review": [
+          {
+            "topicId": "lit-1-5",
+            "sectionId": "paragraph",
+            "label": "Put it together"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Thesis",
+        "points": 1,
+        "guidance": "Earn the point for an interpretation of her response that you can defend. A thesis that only repeats the prompt, or only lists techniques, does not earn it."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Evidence",
+        "points": 1,
+        "guidance": "Earn the point if you give specific evidence from the passage, such as quoted words."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Some commentary",
+        "points": 1,
+        "guidance": "Earn the point if you also explain how some of the evidence relates to your thesis."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) A line of reasoning",
+        "points": 1,
+        "guidance": "Earn the point if every claim has specific evidence, and your paragraphs build one line of reasoning."
+      },
+      {
+        "id": "b-p4",
+        "field": "b",
+        "label": "(b) Consistent commentary",
+        "points": 1,
+        "guidance": "Earn the point if you explain throughout how the evidence supports your reasoning, and how more than one technique adds to the meaning."
+      },
+      {
+        "id": "b-p5",
+        "field": "b",
+        "label": "(b) Sophistication",
+        "points": 1,
+        "guidance": "Earn the point if the whole essay shows a deeper understanding, for example by exploring the tension between freedom and the loss of control. One good sentence is not enough."
+      }
+    ],
+    "modelResponse": "(a) Chopin shows that Mrs. Sommers is drawn to the stockings less by greed than by exhaustion: the silk tempts her, but what it offers is a rest from having to decide anything at all.\n\n(b) At first, the silk reaches Mrs. Sommers before she has any chance to refuse it. “By degrees she grew aware” that her hand was on something “very soothing.” The hand acts, and the mind follows. The slow pace of the sentence copies her slow waking. She has not chosen to touch the stockings, and so she does not seem guilty. Chopin has taken care to make desire arrive like an accident.\n\nThe language soon grows richer and more dangerous. Mrs. Sommers smiles as if she had been asked to look at “a tiara of diamonds,” a comparison that measures how far such things are from her life. Then the stockings “glide serpent-like through her fingers.” The serpent recalls an old story of temptation, and it warns us that something will be lost. Yet the words around it, “soft, sheeny luxurious,” are full of pleasure. We are made to feel the warning and the delight together, as she does, though she seems to notice only the delight.\n\nThe last lines explain why she gives in, and the reason is surprising. She is “taking a rest” from thought, which is called a “laborious and fatiguing function.” Those are words for housework. Thinking, for Mrs. Sommers, has meant counting, patching, and planning for other people. When a “mechanical impulse” takes over, she is “freed . . . of responsibility.” It is an uneasy kind of freedom. A machine is not free, and neither is a person who is ruled by an impulse. Chopin lets both ideas stand: this is the first restful hour that she has had in years, and she has had to give up herself in order to have it.\n\nThe narrator does not blame her or excuse her. By staying so close to her senses, and by telling us what she does not tell herself, the passage asks us to see how tired a person must be before a pair of stockings can feel like an escape.",
+    "alternateModel": "You could focus on point of view. One paragraph could show how the narrator stays inside her senses, and another could show how the narrator steps back in the last lines to name what she does not know about herself.",
+    "commonErrors": [
+      "Retelling the passage. Each paragraph should begin with an idea and not with an event.",
+      "Calling her greedy or selfish. Judge less, and explain more.",
+      "Naming “simile” or “imagery” and moving on.",
+      "Missing the word “complexity.” The prompt wants more than one feeling."
+    ],
+    "title": "At the silk counter",
+    "headline": "Explain how Chopin makes a small purchase matter.",
+    "prompt": "The passage below is from Kate Chopin’s “A Pair of Silk Stockings” (1897). Mrs. Sommers, a mother with little money, has come to a store to buy clothes for her children. Read the passage carefully. Then, in a well-written essay, analyze how Chopin uses literary elements and techniques to convey the complexity of Mrs. Sommers’s response to the stockings."
+  }
+}

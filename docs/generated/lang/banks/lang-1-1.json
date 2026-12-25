@@ -1,0 +1,636 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-1",
+    "courseId": "lang",
+    "number": 1,
+    "title": "The Rhetorical Situation and Claims",
+    "period": "Skills 1.A, 3.A, and 4.A",
+    "status": "ready",
+    "description": "Read a text through its moment, its audience, and its purpose. Then find its claims, and write a paragraph of your own.",
+    "quizzes": [
+      {
+        "id": "lang-1-practice",
+        "courseId": "lang",
+        "unitId": "lang-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q09"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-1-1-quiz",
+        "title": "The Rhetorical Situation topic quiz"
+      },
+      {
+        "id": "lang-1-2-quiz",
+        "title": "Claims and Evidence topic quiz"
+      },
+      {
+        "id": "lang-1-3-quiz",
+        "title": "Writing a Paragraph with a Claim and Evidence topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-1-1",
+      "courseId": "lang",
+      "unitId": "lang-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "The Rhetorical Situation",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Every text is written by someone, to someone, for a reason, at a moment. Find those first."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-1-frq-1",
+        "title": "Douglass explains why he will write",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-1-frq-2",
+        "title": "Is it better to be bored?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-1-1",
+    "courseId": "lang",
+    "unitId": "lang-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "The Rhetorical Situation",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Every text is written by someone, to someone, for a reason, at a moment. Find those first."
+  },
+  "framework": null,
+  "contentRevision": "5e3f6bc5b41762d1",
+  "questions": [
+    {
+      "id": "lang-1-1-q01",
+      "topicId": "lang-1-1",
+      "concept": "exigence-purpose",
+      "difficulty": "easy",
+      "skill": "situation-reading",
+      "prompt": "A city announces that it will close its only public pool. The next day, a coach publishes an essay asking the city to change its mind. What is the exigence of the essay?",
+      "choices": [
+        "The importance of swimming",
+        "The coach’s wish to keep the pool open",
+        "The city’s plan to close the pool",
+        "The readers of the newspaper"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The announcement is what pushed the coach to write.",
+      "choiceExplanations": [
+        "This is a topic and not an event that set off the essay.",
+        "This is the purpose.",
+        "The announcement is what pushed the coach to write.",
+        "This is an audience."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Exigence comes before the writing. Purpose is what the writer wants after it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-1-1-q02",
+      "topicId": "lang-1-1",
+      "concept": "audience",
+      "difficulty": "easy",
+      "skill": "situation-reading",
+      "prompt": "Which is the most useful description of an audience?",
+      "choices": [
+        "Everyone who can read English",
+        "Parents who are worried about the cost of college",
+        "The person who wrote the text and signed it",
+        "The year and the place in which the text was first published"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It names a group and something that the group cares about.",
+      "choiceExplanations": [
+        "This is too broad to explain any choice.",
+        "It names a group and something that the group cares about.",
+        "This is the writer.",
+        "This is part of the context."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask which description would help you to explain a writer’s choice.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-1-1-q03",
+      "topicId": "lang-1-1",
+      "concept": "read-one",
+      "difficulty": "easy",
+      "skill": "situation-reading",
+      "prompt": "What is the occasion of the speech?",
+      "choices": [
+        "A trial of a man who escaped from slavery",
+        "A meeting of members of Congress",
+        "A funeral for the writers of the Declaration",
+        "A celebration of Independence Day"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The introduction says so, and so does “this glorious anniversary.”",
+      "choiceExplanations": [
+        "“Mourn” and “stripes” describe slavery and not a trial.",
+        "The audience is a group of citizens in Rochester.",
+        "The Declaration is mentioned as an inheritance.",
+        "The introduction says so, and so does “this glorious anniversary.”"
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look at the lines above the passage before the passage itself.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bondage-july-opening",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 1, skill 1.A: identify components of the rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "Frederick Douglass, who had escaped from slavery, speaking to an audience in Rochester, New York, on July 5, 1852. He had been invited to give an Independence Day address.",
+          "citation": "Frederick Douglass, “What to the Slave Is the Fourth of July?” in My Bondage and My Freedom (New York, 1855). Project Gutenberg eBook #202.",
+          "text": "Fellow-Citizens--Pardon me, and allow me to ask, why am I called upon to speak here to-day? What have I, or those I represent, to do with your national independence? Are the great principles of political freedom and of natural justice, embodied in that Declaration of Independence, extended to us? . . .\n\nBut, such is not the state of the case. I say it with a sad sense of the disparity between us. I am not included within the pale of this glorious anniversary! Your high independence only reveals the immeasurable distance between us. The blessings in which you this day rejoice, are not enjoyed in common. The rich inheritance of justice, liberty, prosperity, and independence, bequeathed by your fathers, is shared by you, not by me. The sunlight that brought life and healing to you, has brought stripes and death to me. This Fourth of July is yours, not mine. You may rejoice, I must mourn.",
+          "note": "“Stripes” are the marks left by a whip. “Within the pale” means inside the boundary."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-1-1-q04",
+      "topicId": "lang-1-1",
+      "concept": "read-one",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "Which best describes Douglass’s purpose in the passage?",
+      "choices": [
+        "To make his listeners see that the freedom they celebrate is denied to others",
+        "To thank his listeners for including him in their celebration",
+        "To explain how the Declaration of Independence was written and first received",
+        "To persuade his listeners that independence was a mistake"
+      ],
+      "correctAnswer": 0,
+      "explanation": "“Shared by you, not by me” and “yours, not mine” drive the point home.",
+      "choiceExplanations": [
+        "“Shared by you, not by me” and “yours, not mine” drive the point home.",
+        "He asks why he was invited and says that he must mourn.",
+        "He names it only to ask if it applies to him.",
+        "He calls it a “rich inheritance.” He objects to who is left out."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "He does not attack independence. He attacks the way it is shared.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bondage-july-opening",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 1, skill 1.A: identify components of the rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "Frederick Douglass, who had escaped from slavery, speaking to an audience in Rochester, New York, on July 5, 1852. He had been invited to give an Independence Day address.",
+          "citation": "Frederick Douglass, “What to the Slave Is the Fourth of July?” in My Bondage and My Freedom (New York, 1855). Project Gutenberg eBook #202.",
+          "text": "Fellow-Citizens--Pardon me, and allow me to ask, why am I called upon to speak here to-day? What have I, or those I represent, to do with your national independence? Are the great principles of political freedom and of natural justice, embodied in that Declaration of Independence, extended to us? . . .\n\nBut, such is not the state of the case. I say it with a sad sense of the disparity between us. I am not included within the pale of this glorious anniversary! Your high independence only reveals the immeasurable distance between us. The blessings in which you this day rejoice, are not enjoyed in common. The rich inheritance of justice, liberty, prosperity, and independence, bequeathed by your fathers, is shared by you, not by me. The sunlight that brought life and healing to you, has brought stripes and death to me. This Fourth of July is yours, not mine. You may rejoice, I must mourn.",
+          "note": "“Stripes” are the marks left by a whip. “Within the pale” means inside the boundary."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-1-1-q05",
+      "topicId": "lang-1-1",
+      "concept": "read-one",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "What is the main effect of the questions that open the passage?",
+      "choices": [
+        "They show that Douglass does not know why he was invited there.",
+        "They ask the audience to vote on whether he should speak.",
+        "They make the audience think about how odd the invitation is.",
+        "They prove that the Declaration applies to all people."
+      ],
+      "correctAnswer": 2,
+      "explanation": "He does not expect answers. The questions expose the gap between the holiday and the lives of the enslaved.",
+      "choiceExplanations": [
+        "He knows. The questions make a point.",
+        "Nothing suggests a vote.",
+        "He does not expect answers. The questions expose the gap between the holiday and the lives of the enslaved.",
+        "They raise the doubt that it does."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A question in a speech is often a claim in disguise.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bondage-july-opening",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 1, skill 1.A: identify components of the rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "Frederick Douglass, who had escaped from slavery, speaking to an audience in Rochester, New York, on July 5, 1852. He had been invited to give an Independence Day address.",
+          "citation": "Frederick Douglass, “What to the Slave Is the Fourth of July?” in My Bondage and My Freedom (New York, 1855). Project Gutenberg eBook #202.",
+          "text": "Fellow-Citizens--Pardon me, and allow me to ask, why am I called upon to speak here to-day? What have I, or those I represent, to do with your national independence? Are the great principles of political freedom and of natural justice, embodied in that Declaration of Independence, extended to us? . . .\n\nBut, such is not the state of the case. I say it with a sad sense of the disparity between us. I am not included within the pale of this glorious anniversary! Your high independence only reveals the immeasurable distance between us. The blessings in which you this day rejoice, are not enjoyed in common. The rich inheritance of justice, liberty, prosperity, and independence, bequeathed by your fathers, is shared by you, not by me. The sunlight that brought life and healing to you, has brought stripes and death to me. This Fourth of July is yours, not mine. You may rejoice, I must mourn.",
+          "note": "“Stripes” are the marks left by a whip. “Within the pale” means inside the boundary."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-1-1-q06",
+      "topicId": "lang-1-1",
+      "concept": "exigence-purpose",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "Which statement best describes the exigence of the letter?",
+      "choices": [
+        "Douglass wants to be praised for his achievements.",
+        "A friend has urged him to write while the public judges slavery.",
+        "The enslaved people are about to go to court to win their freedom.",
+        "The editor has refused to print the autobiography."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The introduction names the request, and the letter names the moment: slavery is “at the bar of public opinion.”",
+      "choiceExplanations": [
+        "He says that the book is not about “heroic achievements.”",
+        "The introduction names the request, and the letter names the moment: slavery is “at the bar of public opinion.”",
+        "“On trial” is a metaphor for being judged by the public.",
+        "The editor urged him to write it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for what was happening before he wrote.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bondage-letter",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Letter",
+          "source": "CED Unit 1, skill 1.A: identify components of the rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "Frederick Douglass, in a letter to the editor of his second autobiography, dated July 2, 1855. The editor had urged him to write about his life in slavery. The letter was printed in the preface.",
+          "citation": "Frederick Douglass, letter in the preface to My Bondage and My Freedom (New York, 1855). Project Gutenberg eBook #202.",
+          "text": "It is not to illustrate any heroic achievements of a man, but to vindicate a just and beneficent principle, in its application to the whole human family, by letting in the light of truth upon a system, esteemed by some as a blessing, and by others as a curse and a crime. I agree with you, that this system is now at the bar of public opinion--not only of this country, but of the whole civilized world--for judgment. . . . Any facts, either from slaves, slaveholders, or by-standers, calculated to enlighten the public mind, by revealing the true nature, character, and tendency of the slave system, are in order, and can scarcely be innocently withheld.\n\nI see, too, that there are special reasons why I should write my own biography, in preference to employing another to do it. Not only is slavery on trial, but unfortunately, the enslaved people are also on trial. It is alleged, that they are, naturally, inferior; that they are so low in the scale of humanity, and so utterly stupid, that they are unconscious of their wrongs, and do not apprehend their rights.",
+          "note": "“Vindicate” means defend. “At the bar” means on trial. “Apprehend” means understand."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-1-1-q07",
+      "topicId": "lang-1-1",
+      "concept": "audience",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "What does the second paragraph suggest about some of the readers whom Douglass expects?",
+      "choices": [
+        "They already know every fact about his life.",
+        "They believe that slavery has already ended.",
+        "They are enslaved people who have never been taught to read.",
+        "They may believe that enslaved people are inferior."
+      ],
+      "correctAnswer": 3,
+      "explanation": "He names this belief because he hopes to disprove it by writing his own book.",
+      "choiceExplanations": [
+        "He writes in order to give them facts.",
+        "He writes of a system that is still being judged.",
+        "The book is meant for the “public mind.”",
+        "He names this belief because he hopes to disprove it by writing his own book."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A writer often names a belief because someone in the audience holds it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bondage-letter",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Letter",
+          "source": "CED Unit 1, skill 1.A: identify components of the rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "Frederick Douglass, in a letter to the editor of his second autobiography, dated July 2, 1855. The editor had urged him to write about his life in slavery. The letter was printed in the preface.",
+          "citation": "Frederick Douglass, letter in the preface to My Bondage and My Freedom (New York, 1855). Project Gutenberg eBook #202.",
+          "text": "It is not to illustrate any heroic achievements of a man, but to vindicate a just and beneficent principle, in its application to the whole human family, by letting in the light of truth upon a system, esteemed by some as a blessing, and by others as a curse and a crime. I agree with you, that this system is now at the bar of public opinion--not only of this country, but of the whole civilized world--for judgment. . . . Any facts, either from slaves, slaveholders, or by-standers, calculated to enlighten the public mind, by revealing the true nature, character, and tendency of the slave system, are in order, and can scarcely be innocently withheld.\n\nI see, too, that there are special reasons why I should write my own biography, in preference to employing another to do it. Not only is slavery on trial, but unfortunately, the enslaved people are also on trial. It is alleged, that they are, naturally, inferior; that they are so low in the scale of humanity, and so utterly stupid, that they are unconscious of their wrongs, and do not apprehend their rights.",
+          "note": "“Vindicate” means defend. “At the bar” means on trial. “Apprehend” means understand."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-1-1-q08",
+      "topicId": "lang-1-1",
+      "concept": "audience",
+      "difficulty": "hard",
+      "skill": "situation-reading",
+      "prompt": "James tells the teachers that he is “a little anxious” that they may be disappointed. Why is this a good choice for his audience?",
+      "choices": [
+        "It lowers their expectations while showing that he takes their hopes seriously.",
+        "It shows that he has little respect for the work that teachers do.",
+        "It persuades them that psychology has nothing to offer them.",
+        "It proves that he has not prepared for the lectures."
+      ],
+      "correctAnswer": 0,
+      "explanation": "He is an expert speaking to people who expect a great deal. A gentle warning protects their trust.",
+      "choiceExplanations": [
+        "He is an expert speaking to people who expect a great deal. A gentle warning protects their trust.",
+        "He says that psychology “ought certainly” to help them.",
+        "He says the opposite in the sentence before.",
+        "He is anxious about their hopes and not about his preparation."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask what this audience hopes for, and what could go wrong.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "james-talks-hopes",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Lecture",
+          "source": "CED Unit 1, skill 1.A: identify components of the rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "William James, a psychologist and Harvard professor, opening a series of lectures for schoolteachers, published in 1899",
+          "citation": "William James, Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals (New York, 1899), chap. 1. Project Gutenberg eBook #16287.",
+          "text": "The desire of the schoolteachers for a completer professional training, and their aspiration toward the 'professional' spirit in their work, have led them more and more to turn to us for light on fundamental principles. And in these few hours which we are to spend together you look to me, I am sure, for information concerning the mind's operations, which may enable you to labor more easily and effectively in the several schoolrooms over which you preside.\n\nFar be it from me to disclaim for psychology all title to such hopes. Psychology ought certainly to give the teacher radical help. And yet I confess that, acquainted as I am with the height of some of your expectations, I feel a little anxious lest, at the end of these simple talks of mine, not a few of you may experience some disappointment at the net results.",
+          "note": "“Us” means psychologists. “Radical” here means deep or basic. “Lest” means “for fear that.”"
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-1-1-q09",
+      "topicId": "lang-1-1",
+      "concept": "exigence-purpose",
+      "difficulty": "hard",
+      "skill": "situation-reading",
+      "prompt": "Which fact in the passage best helps to explain its exigence?",
+      "choices": [
+        "Teachers preside over “several schoolrooms” around the country.",
+        "James will speak for only a “few hours.”",
+        "Teachers have “more and more” turned to psychologists for help.",
+        "James calls his own lectures “simple talks.”"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The growing demand from teachers is the reason that the lectures exist.",
+      "choiceExplanations": [
+        "This describes the audience and not what led to the talks.",
+        "This is part of the context.",
+        "The growing demand from teachers is the reason that the lectures exist.",
+        "This is a modest description and not a cause."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Exigence answers “Why did this need to be said now?”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "james-talks-hopes",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Lecture",
+          "source": "CED Unit 1, skill 1.A: identify components of the rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "William James, a psychologist and Harvard professor, opening a series of lectures for schoolteachers, published in 1899",
+          "citation": "William James, Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals (New York, 1899), chap. 1. Project Gutenberg eBook #16287.",
+          "text": "The desire of the schoolteachers for a completer professional training, and their aspiration toward the 'professional' spirit in their work, have led them more and more to turn to us for light on fundamental principles. And in these few hours which we are to spend together you look to me, I am sure, for information concerning the mind's operations, which may enable you to labor more easily and effectively in the several schoolrooms over which you preside.\n\nFar be it from me to disclaim for psychology all title to such hopes. Psychology ought certainly to give the teacher radical help. And yet I confess that, acquainted as I am with the height of some of your expectations, I feel a little anxious lest, at the end of these simple talks of mine, not a few of you may experience some disappointment at the net results.",
+          "note": "“Us” means psychologists. “Radical” here means deep or basic. “Lest” means “for fear that.”"
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-1-1-q10",
+      "topicId": "lang-1-1",
+      "concept": "six-parts",
+      "difficulty": "hard",
+      "skill": "situation-reading",
+      "prompt": "A student writes, “Douglass uses rhetorical questions to make his speech more interesting.” What is the main weakness of this sentence?",
+      "choices": [
+        "It names a choice that Douglass does not make.",
+        "It ignores who was listening and what he wanted from them.",
+        "It should name more than one choice in the same sentence.",
+        "It should say if the student agrees or disagrees with Douglass."
+      ],
+      "correctAnswer": 1,
+      "explanation": "“More interesting” could be said of any text. Analysis links the choice to this audience and purpose.",
+      "choiceExplanations": [
+        "He does ask questions.",
+        "“More interesting” could be said of any text. Analysis links the choice to this audience and purpose.",
+        "One choice that is explained well is better than several that are only listed.",
+        "Analysis explains how a text works. Agreement is not needed."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask if the sentence could be copied into an essay about another text.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bondage-july-opening",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 1, skill 1.A: identify components of the rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "Frederick Douglass, who had escaped from slavery, speaking to an audience in Rochester, New York, on July 5, 1852. He had been invited to give an Independence Day address.",
+          "citation": "Frederick Douglass, “What to the Slave Is the Fourth of July?” in My Bondage and My Freedom (New York, 1855). Project Gutenberg eBook #202.",
+          "text": "Fellow-Citizens--Pardon me, and allow me to ask, why am I called upon to speak here to-day? What have I, or those I represent, to do with your national independence? Are the great principles of political freedom and of natural justice, embodied in that Declaration of Independence, extended to us? . . .\n\nBut, such is not the state of the case. I say it with a sad sense of the disparity between us. I am not included within the pale of this glorious anniversary! Your high independence only reveals the immeasurable distance between us. The blessings in which you this day rejoice, are not enjoyed in common. The rich inheritance of justice, liberty, prosperity, and independence, bequeathed by your fathers, is shared by you, not by me. The sunlight that brought life and healing to you, has brought stripes and death to me. This Fourth of July is yours, not mine. You may rejoice, I must mourn.",
+          "note": "“Stripes” are the marks left by a whip. “Within the pale” means inside the boundary."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-1-1-quick",
+      "courseId": "lang",
+      "unitId": "lang-1",
+      "topicId": "lang-1-1",
+      "title": "Topic 1.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-1-1-q01",
+        "lang-1-1-q02",
+        "lang-1-1-q03"
+      ]
+    },
+    {
+      "id": "lang-1-1-quiz",
+      "courseId": "lang",
+      "unitId": "lang-1",
+      "topicId": "lang-1-1",
+      "title": "The Rhetorical Situation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-1-1-q04",
+        "lang-1-1-q05",
+        "lang-1-1-q06",
+        "lang-1-1-q07",
+        "lang-1-1-q08",
+        "lang-1-1-q09",
+        "lang-1-1-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "six-parts": {
+      "id": "six-parts",
+      "title": "Six questions to ask of any text.",
+      "section": "six-parts",
+      "topicId": "lang-1-1"
+    },
+    "exigence-purpose": {
+      "id": "exigence-purpose",
+      "title": "Exigence is behind the writer. Purpose is ahead.",
+      "section": "exigence-purpose",
+      "topicId": "lang-1-1"
+    },
+    "read-one": {
+      "id": "read-one",
+      "title": "Try it on a real speech.",
+      "section": "read-one",
+      "topicId": "lang-1-1"
+    },
+    "audience": {
+      "id": "audience",
+      "title": "“Everyone” is not an audience.",
+      "section": "audience",
+      "topicId": "lang-1-1"
+    }
+  },
+  "assets": {}
+}

@@ -202,6 +202,29 @@ export const EXCERPT_SOURCES = Object.freeze({
     label:
       "Project Gutenberg #23 (Narrative of the Life of Frederick Douglass, an American Slave), file 23.txt",
   },
+  "bondage-": {
+    files: ["douglass-bondage.txt"],
+    label:
+      "Project Gutenberg #202 (Frederick Douglass, My Bondage and My Freedom), file 202.txt",
+  },
+  "james-talks-": {
+    files: ["james-talks.txt"],
+    label: "Project Gutenberg #16287 (William James, Talks to Teachers on Psychology)",
+  },
+  "chopin-": {
+    files: ["chopin-awakening-stories.txt"],
+    label:
+      "Project Gutenberg #160 (Kate Chopin, The Awakening and Selected Short Stories)",
+  },
+  "mansfield-": {
+    files: ["mansfield-garden-party.txt"],
+    label:
+      "Project Gutenberg #1429 (Katherine Mansfield, The Garden Party and Other Stories)",
+  },
+  "joyce-": {
+    files: ["joyce-dubliners.txt"],
+    label: "Project Gutenberg #2814 (James Joyce, Dubliners), file 2814-0.txt",
+  },
   "polk-inaugural-": {
     files: ["inaugural-1845-Polk.txt"],
     label: "NLTK inaugural corpus, 1845-Polk.txt (C-SPAN transcript)",

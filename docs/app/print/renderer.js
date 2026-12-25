@@ -113,7 +113,7 @@ function renderQuestion(question, index, { key = false, responseSpace = false } 
         return block.alt ? `<p class="muted">[Image: ${esc(block.alt)}]</p>` : "";
       if (block.type === "graph") return renderGraph(block);
       if (block.type === "source")
-        return `<figure class="print-source"><figcaption><strong>${esc(block.sourceType === "original" ? "Practice passage written by Page One" : block.sourceType === "secondary" ? "Secondary source" : "Primary source")}.</strong> ${esc(block.attribution || "")}</figcaption><blockquote>${String(
+        return `<figure class="print-source"><figcaption><strong>${esc(block.kind ? block.kind : block.sourceType === "original" ? "Practice passage written by Page One" : block.sourceType === "secondary" ? "Secondary source" : "Primary source")}.</strong> ${esc(block.attribution || "")}</figcaption><blockquote>${String(
           block.text || "",
         )
           .split(/\n{2,}/)

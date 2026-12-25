@@ -1,0 +1,626 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read short stories by Chopin, Mansfield, and Joyce, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-1",
+    "courseId": "lit",
+    "number": 1,
+    "title": "Short Fiction I",
+    "period": "Multiple-choice weighting 42–49% with Units 4 and 7",
+    "status": "ready",
+    "description": "Read three short stories closely. Learn how character, setting, plot, and the narrator work, and how to write about them.",
+    "quizzes": [
+      {
+        "id": "lit-1-practice",
+        "courseId": "lit",
+        "unitId": "lit-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-2",
+            "questionIds": [
+              "lit-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-2",
+            "questionIds": [
+              "lit-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-1-1-quiz",
+        "title": "Character topic quiz"
+      },
+      {
+        "id": "lit-1-2-quiz",
+        "title": "Setting topic quiz"
+      },
+      {
+        "id": "lit-1-3-quiz",
+        "title": "Plot and Structure topic quiz"
+      },
+      {
+        "id": "lit-1-4-quiz",
+        "title": "Narrator and Point of View topic quiz"
+      },
+      {
+        "id": "lit-1-5-quiz",
+        "title": "Writing About a Story topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-1-1",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Character",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Writers seldom tell you what a person is like. They let you catch the person in the act."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-1-frq-1",
+        "title": "At the silk counter",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-1-frq-2",
+        "title": "The lid on the box",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-1-1",
+    "courseId": "lit",
+    "unitId": "lit-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Character",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Writers seldom tell you what a person is like. They let you catch the person in the act."
+  },
+  "framework": null,
+  "contentRevision": "4377bf0a29906d0e",
+  "questions": [
+    {
+      "id": "lit-1-1-q01",
+      "topicId": "lit-1-1",
+      "concept": "clues",
+      "difficulty": "easy",
+      "skill": "character",
+      "prompt": "Which sentence reveals a character through action?",
+      "choices": [
+        "He was a proud and difficult man.",
+        "He counted the change twice and then counted it again.",
+        "“I have never trusted banks, and I never will,” he said.",
+        "His shoes were older than his children."
+      ],
+      "correctAnswer": 1,
+      "explanation": "What he does with the coins shows that he is careful or suspicious.",
+      "choiceExplanations": [
+        "The narrator tells us directly.",
+        "What he does with the coins shows that he is careful or suspicious.",
+        "This is speech.",
+        "This is description."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for something that the character does.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-1-1-q02",
+      "topicId": "lit-1-1",
+      "concept": "perspective",
+      "difficulty": "easy",
+      "skill": "character",
+      "prompt": "What does the detail of the “worn old porte-monnaie” suggest about Mrs. Sommers?",
+      "choices": [
+        "She has recently lost a much better purse.",
+        "She likes to collect old things.",
+        "She has stolen the fifteen dollars.",
+        "She has had little money for a long time."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A purse that is worn and seldom full belongs to someone who has gone without.",
+      "choiceExplanations": [
+        "She has it with her.",
+        "Nothing suggests that she owns it by choice.",
+        "She “found herself” with it, but nothing suggests theft.",
+        "A purse that is worn and seldom full belongs to someone who has gone without."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Put it beside the word “bulged,” and ask what is unusual to her.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-opening",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, from the opening of “A Pair of Silk Stockings,” a short story published in 1897",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "Little Mrs. Sommers one day found herself the unexpected possessor of fifteen dollars. It seemed to her a very large amount of money, and the way in which it stuffed and bulged her worn old porte-monnaie gave her a feeling of importance such as she had not enjoyed for years. . . .\n\nThe neighbors sometimes talked of certain \"better days\" that little Mrs. Sommers had known before she had ever thought of being Mrs. Sommers. She herself indulged in no such morbid retrospection. She had no time--no second of time to devote to the past. The needs of the present absorbed her every faculty. A vision of the future like some dim, gaunt monster sometimes appalled her, but luckily to-morrow never comes.",
+          "note": "A “porte-monnaie” is a purse. “Morbid retrospection” is unhealthy looking back at the past."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-1-1-q03",
+      "topicId": "lit-1-1",
+      "concept": "clues",
+      "difficulty": "easy",
+      "skill": "character",
+      "prompt": "Laura says “Good morning” in a copy of her mother’s voice. What does this show?",
+      "choices": [
+        "She wants to seem older and more sure of herself than she is.",
+        "She wants to make fun of her mother in front of the men.",
+        "She has forgotten why her family sent her out to the garden.",
+        "She believes that the men have met her mother before."
+      ],
+      "correctAnswer": 0,
+      "explanation": "She borrows a voice of authority, and it fails her at once.",
+      "choiceExplanations": [
+        "She borrows a voice of authority, and it fails her at once.",
+        "She is ashamed of the voice, not amused.",
+        "She asks about the marquee.",
+        "Nothing suggests this."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask why a girl would sound like her mother at this moment.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-party-marquee",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, from the opening of “The Garden Party,” 1922. Laura, the daughter of a wealthy family, has been sent to tell the workmen where to put up a tent.",
+          "citation": "Katherine Mansfield, “The Garden Party,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "Four men in their shirt-sleeves stood grouped together on the garden path. They carried staves covered with rolls of canvas, and they had big tool-bags slung on their backs. They looked impressive. Laura wished now that she had not got the bread-and-butter, but there was nowhere to put it, and she couldn't possibly throw it away. She blushed and tried to look severe and even a little bit short-sighted as she came up to them.\n\n\"Good morning,\" she said, copying her mother's voice. But that sounded so fearfully affected that she was ashamed, and stammered like a little girl, \"Oh--er--have you come--is it about the marquee?\"",
+          "note": "“Affected” means false or put on. “Staves” are poles. A “marquee” is a large tent."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-1-1-q04",
+      "topicId": "lit-1-1",
+      "concept": "motive",
+      "difficulty": "medium",
+      "skill": "character",
+      "prompt": "Which best describes Laura’s feelings as she walks up to the workmen?",
+      "choices": [
+        "She is angry that she was sent and rude to the men.",
+        "She is bored by the party and glad to be outside.",
+        "She wants to seem in charge, but she feels like a child.",
+        "She fears the men, because they are carrying heavy tools."
+      ],
+      "correctAnswer": 2,
+      "explanation": "She tries to “look severe,” then blushes and stammers “like a little girl.”",
+      "choiceExplanations": [
+        "She is embarrassed and not angry.",
+        "She is far too nervous to be bored.",
+        "She tries to “look severe,” then blushes and stammers “like a little girl.”",
+        "She finds them “impressive,” but it is her own appearance that troubles her."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for the answer that names both sides of the conflict.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-party-marquee",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, from the opening of “The Garden Party,” 1922. Laura, the daughter of a wealthy family, has been sent to tell the workmen where to put up a tent.",
+          "citation": "Katherine Mansfield, “The Garden Party,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "Four men in their shirt-sleeves stood grouped together on the garden path. They carried staves covered with rolls of canvas, and they had big tool-bags slung on their backs. They looked impressive. Laura wished now that she had not got the bread-and-butter, but there was nowhere to put it, and she couldn't possibly throw it away. She blushed and tried to look severe and even a little bit short-sighted as she came up to them.\n\n\"Good morning,\" she said, copying her mother's voice. But that sounded so fearfully affected that she was ashamed, and stammered like a little girl, \"Oh--er--have you come--is it about the marquee?\"",
+          "note": "“Affected” means false or put on. “Staves” are poles. A “marquee” is a large tent."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-1-1-q05",
+      "topicId": "lit-1-1",
+      "concept": "clues",
+      "difficulty": "medium",
+      "skill": "figurative-language",
+      "prompt": "What is the effect of the bread-and-butter in the passage?",
+      "choices": [
+        "It shows that the workmen have not eaten.",
+        "It undercuts Laura’s attempt to look grown up.",
+        "It proves that Laura’s family is not really rich.",
+        "It gives Laura a gift to offer the men."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is hard to give orders with a snack in your hand, and she knows it.",
+      "choiceExplanations": [
+        "Nothing is said of their hunger.",
+        "It is hard to give orders with a snack in your hand, and she knows it.",
+        "The family can hire men to set up a tent.",
+        "She only wishes that she did not have it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Picture the scene, and ask how she looks to the men.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-party-marquee",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, from the opening of “The Garden Party,” 1922. Laura, the daughter of a wealthy family, has been sent to tell the workmen where to put up a tent.",
+          "citation": "Katherine Mansfield, “The Garden Party,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "Four men in their shirt-sleeves stood grouped together on the garden path. They carried staves covered with rolls of canvas, and they had big tool-bags slung on their backs. They looked impressive. Laura wished now that she had not got the bread-and-butter, but there was nowhere to put it, and she couldn't possibly throw it away. She blushed and tried to look severe and even a little bit short-sighted as she came up to them.\n\n\"Good morning,\" she said, copying her mother's voice. But that sounded so fearfully affected that she was ashamed, and stammered like a little girl, \"Oh--er--have you come--is it about the marquee?\"",
+          "note": "“Affected” means false or put on. “Staves” are poles. A “marquee” is a large tent."
+        }
+      ],
+      "skillLabel": "Word choice, imagery, and symbols",
+      "skillCode": "5"
+    },
+    {
+      "id": "lit-1-1-q06",
+      "topicId": "lit-1-1",
+      "concept": "perspective",
+      "difficulty": "medium",
+      "skill": "character",
+      "prompt": "“She had no time--no second of time to devote to the past.” What does this suggest?",
+      "choices": [
+        "She has forgotten the years before she was married.",
+        "She is angry with the neighbors for talking about her.",
+        "She thinks that the past was worse than the present.",
+        "She keeps herself from thinking of what she has lost."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The repeated “no time” sounds like someone who is pushing a thought away.",
+      "choiceExplanations": [
+        "Nothing suggests that she cannot remember.",
+        "She does not react to their talk.",
+        "The neighbors speak of “better days.”",
+        "The repeated “no time” sounds like someone who is pushing a thought away."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "She calls it “morbid.” Ask why it would hurt.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-opening",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, from the opening of “A Pair of Silk Stockings,” a short story published in 1897",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "Little Mrs. Sommers one day found herself the unexpected possessor of fifteen dollars. It seemed to her a very large amount of money, and the way in which it stuffed and bulged her worn old porte-monnaie gave her a feeling of importance such as she had not enjoyed for years. . . .\n\nThe neighbors sometimes talked of certain \"better days\" that little Mrs. Sommers had known before she had ever thought of being Mrs. Sommers. She herself indulged in no such morbid retrospection. She had no time--no second of time to devote to the past. The needs of the present absorbed her every faculty. A vision of the future like some dim, gaunt monster sometimes appalled her, but luckily to-morrow never comes.",
+          "note": "A “porte-monnaie” is a purse. “Morbid retrospection” is unhealthy looking back at the past."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-1-1-q07",
+      "topicId": "lit-1-1",
+      "concept": "perspective",
+      "difficulty": "medium",
+      "skill": "character",
+      "prompt": "How does Miss Brill think of her fur?",
+      "choices": [
+        "As a living companion with moods of its own",
+        "As a costly object that she hopes to sell",
+        "As a reminder of a person who has died",
+        "As a warm coat that she needs in the cold"
+      ],
+      "correctAnswer": 0,
+      "explanation": "She gives it a voice, sad eyes, and a playful name.",
+      "choiceExplanations": [
+        "She gives it a voice, sad eyes, and a playful name.",
+        "She shows no interest in its price.",
+        "No such person is mentioned.",
+        "She does not speak of needing it. She strokes it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look at the words that would fit a pet.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-brill-fur",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, from the opening of “Miss Brill,” a short story first published in 1920. Miss Brill, an Englishwoman who lives alone in France, is on her way to the public gardens.",
+          "citation": "Katherine Mansfield, “Miss Brill,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "Miss Brill put up her hand and touched her fur. Dear little thing! It was nice to feel it again. She had taken it out of its box that afternoon, shaken out the moth-powder, given it a good brush, and rubbed the life back into the dim little eyes. \"What has been happening to me?\" said the sad little eyes. Oh, how sweet it was to see them snap at her again from the red eiderdown! . . . Little rogue! Yes, she really felt like that about it. Little rogue biting its tail just by her left ear. She could have taken it off and laid it on her lap and stroked it.",
+          "note": "The fur is a fox-fur collar with a head and glass eyes. An “eiderdown” is a quilt."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-1-1-q08",
+      "topicId": "lit-1-1",
+      "concept": "motive",
+      "difficulty": "hard",
+      "skill": "character",
+      "prompt": "What does the way that Miss Brill speaks of the fur most suggest about her?",
+      "choices": [
+        "She is losing her mind and believes that the fur can really speak.",
+        "She has little company, though she does not say so.",
+        "She is proud of being the best-dressed person in the gardens.",
+        "She is cruel to animals and does not care about how the fur was made."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Affection that has nowhere else to go has settled on a fox collar.",
+      "choiceExplanations": [
+        "“She really felt like that about it” shows that she knows it is a feeling.",
+        "Affection that has nowhere else to go has settled on a fox collar.",
+        "She enjoys the fur but compares it with nothing.",
+        "Her tone is tender, and the story does not raise this."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what is missing from the scene. Who else is there?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-brill-fur",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, from the opening of “Miss Brill,” a short story first published in 1920. Miss Brill, an Englishwoman who lives alone in France, is on her way to the public gardens.",
+          "citation": "Katherine Mansfield, “Miss Brill,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "Miss Brill put up her hand and touched her fur. Dear little thing! It was nice to feel it again. She had taken it out of its box that afternoon, shaken out the moth-powder, given it a good brush, and rubbed the life back into the dim little eyes. \"What has been happening to me?\" said the sad little eyes. Oh, how sweet it was to see them snap at her again from the red eiderdown! . . . Little rogue! Yes, she really felt like that about it. Little rogue biting its tail just by her left ear. She could have taken it off and laid it on her lap and stroked it.",
+          "note": "The fur is a fox-fur collar with a head and glass eyes. An “eiderdown” is a quilt."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-1-1-q09",
+      "topicId": "lit-1-1",
+      "concept": "motive",
+      "difficulty": "hard",
+      "skill": "character",
+      "prompt": "Which statement about a character is the best start for an analysis?",
+      "choices": [
+        "Mrs. Sommers is a mother who has several children.",
+        "Mrs. Sommers is a very interesting character to read about.",
+        "Mrs. Sommers is careful with money because she fears the future.",
+        "Mrs. Sommers should have saved the fifteen dollars."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It links a trait to a cause that the text supports: the “dim, gaunt monster” of the future.",
+      "choiceExplanations": [
+        "This is a fact of the plot.",
+        "This says nothing about her.",
+        "It links a trait to a cause that the text supports: the “dim, gaunt monster” of the future.",
+        "This judges her and does not explain her."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a claim that you could defend with quotations.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-opening",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, from the opening of “A Pair of Silk Stockings,” a short story published in 1897",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "Little Mrs. Sommers one day found herself the unexpected possessor of fifteen dollars. It seemed to her a very large amount of money, and the way in which it stuffed and bulged her worn old porte-monnaie gave her a feeling of importance such as she had not enjoyed for years. . . .\n\nThe neighbors sometimes talked of certain \"better days\" that little Mrs. Sommers had known before she had ever thought of being Mrs. Sommers. She herself indulged in no such morbid retrospection. She had no time--no second of time to devote to the past. The needs of the present absorbed her every faculty. A vision of the future like some dim, gaunt monster sometimes appalled her, but luckily to-morrow never comes.",
+          "note": "A “porte-monnaie” is a purse. “Morbid retrospection” is unhealthy looking back at the past."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lit-1-1-quick",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "topicId": "lit-1-1",
+      "title": "Topic 1.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lit-1-1-q01",
+        "lit-1-1-q02",
+        "lit-1-1-q03"
+      ]
+    },
+    {
+      "id": "lit-1-1-quiz",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "topicId": "lit-1-1",
+      "title": "Character topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lit-1-1-q04",
+        "lit-1-1-q05",
+        "lit-1-1-q06",
+        "lit-1-1-q07",
+        "lit-1-1-q08",
+        "lit-1-1-q09"
+      ]
+    }
+  ],
+  "concepts": {
+    "clues": {
+      "id": "clues",
+      "title": "Five kinds of clues.",
+      "section": "clues",
+      "topicId": "lit-1-1"
+    },
+    "perspective": {
+      "id": "perspective",
+      "title": "Perspective: how the world looks from inside.",
+      "section": "perspective",
+      "topicId": "lit-1-1"
+    },
+    "motive": {
+      "id": "motive",
+      "title": "Motive: why people do what they do.",
+      "section": "motive",
+      "topicId": "lit-1-1"
+    }
+  },
+  "assets": {}
+}

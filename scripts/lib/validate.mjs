@@ -260,6 +260,16 @@ export function validateBlocks(
           `source block sourceType must be one of ${[...SOURCE_BLOCK_TYPES].join(", ")}`,
         );
         requireText(block.attribution, at);
+        // "kind" replaces the label "Primary source" where that would read oddly, as
+        // for a short story. A Page One passage still has to say who wrote it.
+        if (block.kind !== undefined) {
+          requireText(block.kind, at);
+          requireValue(
+            block.sourceType !== "original" || block.kind.includes("Written by Page One"),
+            at,
+            "an original passage's kind must say Written by Page One",
+          );
+        }
         validateSourceMedium(block, assets, at);
         if (block.sourceType !== "original") requireText(block.citation, at);
         if (block.note !== undefined) requireText(block.note, at);
@@ -839,15 +849,17 @@ export function validateWriting(
       new Set(),
       options,
     );
-    // Free-response math questions give tables and definitions instead of excerpts.
+    // Free-response questions can also give tables, graphs, and definitions.
     for (const block of quiz.stimulusBlocks)
       requireValue(
         quiz.exerciseType === "frq"
-          ? ["paragraph", "table", "list", "callout", "graph"].includes(block.type)
+          ? ["paragraph", "table", "list", "callout", "graph", "source"].includes(
+              block.type,
+            )
           : block.type === "source",
         location,
         quiz.exerciseType === "frq"
-          ? "FRQ stimulusBlocks must be paragraphs, tables, lists, callouts, or graphs"
+          ? "FRQ stimulusBlocks must be passages, paragraphs, tables, lists, callouts, or graphs"
           : "writing stimulusBlocks must be source excerpts",
       );
   }
@@ -905,6 +917,8 @@ const FRQ_POINTS = {
   gov: [3, 4, 6],
   stats: [10],
   hug: [7],
+  lang: [6],
+  lit: [6],
 };
 
 function validateTypedWriting(

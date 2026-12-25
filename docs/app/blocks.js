@@ -31,7 +31,7 @@ const SOURCE_LABELS = {
 // with the published edition below it. A source can also be an image (cartoon,
 // poster, photograph, map) or a data table, as on the AP U.S. History exam.
 export function renderSource(block, renderText = esc, assets = {}) {
-  const kind = SOURCE_LABELS[block.sourceType] || "Source";
+  const kind = block.kind || SOURCE_LABELS[block.sourceType] || "Source";
   const medium = block.medium || "text";
   let body;
   if (medium === "image") body = sourceImage(block, assets[block.assetId]);
@@ -39,6 +39,10 @@ export function renderSource(block, renderText = esc, assets = {}) {
   else
     body = `<blockquote>${String(block.text || "")
       .split(/\n{2,}/)
+      // Spaced ellipsis points stay together at the end of a line.
+      .map((paragraph) =>
+        paragraph.replace(/(?: \.){3,}/g, (dots) => dots.replaceAll(" ", "\u00a0")),
+      )
       .map((paragraph) => `<p>${renderText(paragraph)}</p>`)
       .join("")}</blockquote>`;
   return `<figure class="source-excerpt source-excerpt--${esc(block.sourceType || "primary")}${medium === "text" ? "" : ` source-excerpt--${esc(medium)}`}">

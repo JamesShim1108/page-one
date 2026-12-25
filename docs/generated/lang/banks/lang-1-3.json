@@ -1,0 +1,590 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-1",
+    "courseId": "lang",
+    "number": 1,
+    "title": "The Rhetorical Situation and Claims",
+    "period": "Skills 1.A, 3.A, and 4.A",
+    "status": "ready",
+    "description": "Read a text through its moment, its audience, and its purpose. Then find its claims, and write a paragraph of your own.",
+    "quizzes": [
+      {
+        "id": "lang-1-practice",
+        "courseId": "lang",
+        "unitId": "lang-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-1-1",
+            "questionIds": [
+              "lang-1-1-q09"
+            ]
+          },
+          {
+            "topicId": "lang-1-3",
+            "questionIds": [
+              "lang-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-1-2",
+            "questionIds": [
+              "lang-1-2-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-1-1-quiz",
+        "title": "The Rhetorical Situation topic quiz"
+      },
+      {
+        "id": "lang-1-2-quiz",
+        "title": "Claims and Evidence topic quiz"
+      },
+      {
+        "id": "lang-1-3-quiz",
+        "title": "Writing a Paragraph with a Claim and Evidence topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-1-1",
+      "courseId": "lang",
+      "unitId": "lang-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "The Rhetorical Situation",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Every text is written by someone, to someone, for a reason, at a moment. Find those first."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-1-frq-1",
+        "title": "Douglass explains why he will write",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-1-frq-2",
+        "title": "Is it better to be bored?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-1-3",
+    "courseId": "lang",
+    "unitId": "lang-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Writing a Paragraph with a Claim and Evidence",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Claim, evidence, reasoning. Build one good paragraph, and you can build an essay."
+  },
+  "framework": null,
+  "contentRevision": "dbb9c096464d37fb",
+  "questions": [
+    {
+      "id": "lang-1-3-q01",
+      "topicId": "lang-1-3",
+      "concept": "shape",
+      "difficulty": "easy",
+      "skill": "claims-writing",
+      "prompt": "Which part is most often missing from a weak paragraph?",
+      "choices": [
+        "Evidence, such as a fact or a quotation",
+        "A sentence that explains what the evidence shows",
+        "The name of the writer, the class, and the date",
+        "A second quotation from the same source"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Many writers stop after the evidence and leave the reader to guess the point.",
+      "choiceExplanations": [
+        "Many weak paragraphs have plenty of evidence.",
+        "Many writers stop after the evidence and leave the reader to guess the point.",
+        "This does not belong in a paragraph.",
+        "More evidence will not help if none of it is explained."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what comes after the quotation.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-1-3-q02",
+      "topicId": "lang-1-3",
+      "concept": "weave",
+      "difficulty": "easy",
+      "skill": "claims-writing",
+      "prompt": "Which sentence uses a quotation correctly?",
+      "choices": [
+        "The coach is proud. “We never gave up.”",
+        "The coach was proud that her team “never gave up.”",
+        "The coach said that “We never gave up” proud.",
+        "“We never gave up” is a quotation that comes from the coach."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The quoted words are part of the writer’s own sentence.",
+      "choiceExplanations": [
+        "The quotation stands alone, with nothing to join it to the sentence.",
+        "The quoted words are part of the writer’s own sentence.",
+        "The words do not fit together as a sentence.",
+        "It announces the quotation and does not use it."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Read it aloud without the quotation marks. It should still be a sentence.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-1-3-q03",
+      "topicId": "lang-1-3",
+      "concept": "weave",
+      "difficulty": "easy",
+      "skill": "claims-writing",
+      "prompt": "What is a paraphrase?",
+      "choices": [
+        "One idea from a source, restated in your own words",
+        "The exact words of a source, in quotation marks",
+        "The main point of a long source, given in one sentence",
+        "Your own opinion about a source"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A paraphrase keeps the idea and changes the words.",
+      "choiceExplanations": [
+        "A paraphrase keeps the idea and changes the words.",
+        "This is a quotation.",
+        "This is a summary.",
+        "This is commentary."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A summary makes a long text short. A paraphrase stays about the same length.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-1-3-q04",
+      "topicId": "lang-1-3",
+      "concept": "revise",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "The writer wants to begin with a sentence that states the claim of the paragraph. Which is best?",
+      "choices": [
+        "Many cities have empty lots.",
+        "Have you ever walked down Fifth Street on a hot summer afternoon?",
+        "I am going to write about a garden.",
+        "The city should turn the lot on Fifth Street into a garden."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It tells the council what the writer wants it to do.",
+      "choiceExplanations": [
+        "This is a fact that no one would dispute.",
+        "This may interest a reader, but it states no position.",
+        "This announces a topic.",
+        "It tells the council what the writer wants it to do."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A claim takes a position that the rest of the paragraph can defend.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-garden",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 1, skill 4.A: develop a paragraph with a claim and evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who wants the city council to turn an empty lot into a community garden. The student, the town, and the numbers are made up for practice.",
+          "text": "(1) There is an empty lot on Fifth Street. (2) It has been empty since a store there was torn down in 2015. (3) Last spring, volunteers planted a small garden on a similar lot on Oak Avenue. (4) By August, 34 families had picked vegetables there, and most of them lived within three blocks. (5) Gardens have been around for thousands of years. (6) The nearest grocery store to Fifth Street is two miles away."
+        }
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-1-3-q05",
+      "topicId": "lang-1-3",
+      "concept": "revise",
+      "difficulty": "medium",
+      "skill": "reasoning-writing",
+      "prompt": "Which sentence should the writer cut?",
+      "choices": [
+        "Sentence 3",
+        "Sentence 4",
+        "Sentence 5",
+        "Sentence 6"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The history of gardens has nothing to do with the needs of Fifth Street.",
+      "choiceExplanations": [
+        "This introduces the example.",
+        "This is the strongest evidence in the paragraph.",
+        "The history of gardens has nothing to do with the needs of Fifth Street.",
+        "This shows why the neighborhood needs fresh food."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask of each sentence, “Would the council miss it?”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-garden",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 1, skill 4.A: develop a paragraph with a claim and evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who wants the city council to turn an empty lot into a community garden. The student, the town, and the numbers are made up for practice.",
+          "text": "(1) There is an empty lot on Fifth Street. (2) It has been empty since a store there was torn down in 2015. (3) Last spring, volunteers planted a small garden on a similar lot on Oak Avenue. (4) By August, 34 families had picked vegetables there, and most of them lived within three blocks. (5) Gardens have been around for thousands of years. (6) The nearest grocery store to Fifth Street is two miles away."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-1-3-q06",
+      "topicId": "lang-1-3",
+      "concept": "revise",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "The writer wants to add a sentence after sentence 4 that explains why the evidence matters. Which is best?",
+      "choices": [
+        "The volunteers had to buy seeds, soil, and tools with their own money.",
+        "A garden on an empty lot can feed the people who live beside it.",
+        "The garden on Oak Avenue also had some flowers.",
+        "August is one of the hottest months of the year."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It turns the 34 families into a reason to act on Fifth Street.",
+      "choiceExplanations": [
+        "This adds a fact and no reason. It may even hurt the case.",
+        "It turns the 34 families into a reason to act on Fifth Street.",
+        "This is another detail.",
+        "This is off the subject."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for reasoning, and not one more fact.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-garden",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 1, skill 4.A: develop a paragraph with a claim and evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who wants the city council to turn an empty lot into a community garden. The student, the town, and the numbers are made up for practice.",
+          "text": "(1) There is an empty lot on Fifth Street. (2) It has been empty since a store there was torn down in 2015. (3) Last spring, volunteers planted a small garden on a similar lot on Oak Avenue. (4) By August, 34 families had picked vegetables there, and most of them lived within three blocks. (5) Gardens have been around for thousands of years. (6) The nearest grocery store to Fifth Street is two miles away."
+        }
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-1-3-q07",
+      "topicId": "lang-1-3",
+      "concept": "revise",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "Sentence 4 does not yet help the argument. Which revision would link it to the claim?",
+      "choices": [
+        "Some students also have jobs after school, such as in stores.",
+        "Some students, but not all of them, also have jobs after school.",
+        "Some students have jobs, and I think that this is good for them.",
+        "Some students work until late, so an early bell costs them even more sleep."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It explains why the jobs matter to the question of when school should start.",
+      "choiceExplanations": [
+        "This adds a detail but no link to sleep.",
+        "This is more exact, but it still does no work.",
+        "This changes the subject.",
+        "It explains why the jobs matter to the question of when school should start."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the word that shows a cause, such as “so” or “because.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-sleep",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 1, skill 4.A: develop a paragraph with a claim and evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who is writing to the school board. The school and the numbers are made up for practice.",
+          "text": "(1) Our high school should start at 8:45 instead of 7:30. (2) In a survey of 412 students last fall, 71 percent said that they sleep less than seven hours on school nights. (3) Ms. Ortiz, who teaches first period, told me that “half the room is still asleep when the bell rings.” (4) Some students also have jobs after school. (5) A later start would give students more than an hour in which to sleep."
+        }
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-1-3-q08",
+      "topicId": "lang-1-3",
+      "concept": "weave",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "In sentence 3, why does the writer include the words “who teaches first period”?",
+      "choices": [
+        "To show that Ms. Ortiz has seen the problem herself",
+        "To show that Ms. Ortiz agrees with the school board",
+        "To make the sentence longer and more formal",
+        "To explain what time the school day should begin"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It tells the reader why her words are worth hearing.",
+      "choiceExplanations": [
+        "It tells the reader why her words are worth hearing.",
+        "The sentence does not say what the board thinks.",
+        "Length is not a purpose.",
+        "Sentence 1 does that."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask what the reader would wonder if the words were missing.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-sleep",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 1, skill 4.A: develop a paragraph with a claim and evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who is writing to the school board. The school and the numbers are made up for practice.",
+          "text": "(1) Our high school should start at 8:45 instead of 7:30. (2) In a survey of 412 students last fall, 71 percent said that they sleep less than seven hours on school nights. (3) Ms. Ortiz, who teaches first period, told me that “half the room is still asleep when the bell rings.” (4) Some students also have jobs after school. (5) A later start would give students more than an hour in which to sleep."
+        }
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-1-3-q09",
+      "topicId": "lang-1-3",
+      "concept": "shape",
+      "difficulty": "hard",
+      "skill": "reasoning-writing",
+      "prompt": "Which sentence would make the best ending for the paragraph about school hours?",
+      "choices": [
+        "In conclusion, sleep is a very important part of life.",
+        "Ms. Ortiz has been a teacher for eleven years.",
+        "A board that wants students to learn should let them wake up first.",
+        "There are many other problems with our school schedule and lunch hour."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It returns to the claim and ties it to something that the board already wants.",
+      "choiceExplanations": [
+        "This is so broad that it could end any paragraph on sleep.",
+        "This is a new fact and not a conclusion.",
+        "It returns to the claim and ties it to something that the board already wants.",
+        "This starts a new subject."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think about the audience: what does a school board care about?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-sleep",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 1, skill 4.A: develop a paragraph with a claim and evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who is writing to the school board. The school and the numbers are made up for practice.",
+          "text": "(1) Our high school should start at 8:45 instead of 7:30. (2) In a survey of 412 students last fall, 71 percent said that they sleep less than seven hours on school nights. (3) Ms. Ortiz, who teaches first period, told me that “half the room is still asleep when the bell rings.” (4) Some students also have jobs after school. (5) A later start would give students more than an hour in which to sleep."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-1-3-q10",
+      "topicId": "lang-1-3",
+      "concept": "shape",
+      "difficulty": "hard",
+      "skill": "claims-writing",
+      "prompt": "Claim: “Douglass uses the slaveholders’ own words against them.” Evidence: He says that southern laws forbid teaching enslaved people to read. Which sentence adds the best commentary?",
+      "choices": [
+        "This quotation shows how Douglass uses evidence in his speech.",
+        "By quoting laws that they wrote, he leaves his opponents no way to deny it.",
+        "Many other states also had laws at that time that were harsh and unfair.",
+        "I agree with Douglass, because everyone has a right to read."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It says how the evidence works on the people who disagree.",
+      "choiceExplanations": [
+        "It repeats that there is evidence and explains nothing.",
+        "It says how the evidence works on the people who disagree.",
+        "This adds a fact and leaves the claim behind.",
+        "This gives an opinion and not an explanation of how the speech works."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Commentary answers “How does this prove the claim?”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-1-3-quick",
+      "courseId": "lang",
+      "unitId": "lang-1",
+      "topicId": "lang-1-3",
+      "title": "Topic 1.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-1-3-q01",
+        "lang-1-3-q02",
+        "lang-1-3-q03"
+      ]
+    },
+    {
+      "id": "lang-1-3-quiz",
+      "courseId": "lang",
+      "unitId": "lang-1",
+      "topicId": "lang-1-3",
+      "title": "Writing a Paragraph with a Claim and Evidence topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-1-3-q04",
+        "lang-1-3-q05",
+        "lang-1-3-q06",
+        "lang-1-3-q07",
+        "lang-1-3-q08",
+        "lang-1-3-q09",
+        "lang-1-3-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "shape": {
+      "id": "shape",
+      "title": "The shape of a paragraph.",
+      "section": "shape",
+      "topicId": "lang-1-3"
+    },
+    "weave": {
+      "id": "weave",
+      "title": "Weave the words of others into your own.",
+      "section": "weave",
+      "topicId": "lang-1-3"
+    },
+    "revise": {
+      "id": "revise",
+      "title": "Fix a weak paragraph.",
+      "section": "revise",
+      "topicId": "lang-1-3"
+    }
+  },
+  "assets": {}
+}

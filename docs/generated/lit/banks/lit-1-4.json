@@ -1,0 +1,610 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read short stories by Chopin, Mansfield, and Joyce, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-1",
+    "courseId": "lit",
+    "number": 1,
+    "title": "Short Fiction I",
+    "period": "Multiple-choice weighting 42–49% with Units 4 and 7",
+    "status": "ready",
+    "description": "Read three short stories closely. Learn how character, setting, plot, and the narrator work, and how to write about them.",
+    "quizzes": [
+      {
+        "id": "lit-1-practice",
+        "courseId": "lit",
+        "unitId": "lit-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-2",
+            "questionIds": [
+              "lit-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-2",
+            "questionIds": [
+              "lit-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-1-1-quiz",
+        "title": "Character topic quiz"
+      },
+      {
+        "id": "lit-1-2-quiz",
+        "title": "Setting topic quiz"
+      },
+      {
+        "id": "lit-1-3-quiz",
+        "title": "Plot and Structure topic quiz"
+      },
+      {
+        "id": "lit-1-4-quiz",
+        "title": "Narrator and Point of View topic quiz"
+      },
+      {
+        "id": "lit-1-5-quiz",
+        "title": "Writing About a Story topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-1-1",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Character",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Writers seldom tell you what a person is like. They let you catch the person in the act."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-1-frq-1",
+        "title": "At the silk counter",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-1-frq-2",
+        "title": "The lid on the box",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-1-4",
+    "courseId": "lit",
+    "unitId": "lit-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Narrator and Point of View",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Someone is telling you this. Find out who, how close they are, and what they cannot see."
+  },
+  "framework": null,
+  "contentRevision": "487ffbc4114f3f50",
+  "questions": [
+    {
+      "id": "lit-1-4-q01",
+      "topicId": "lit-1-4",
+      "concept": "who-tells",
+      "difficulty": "easy",
+      "skill": "narration",
+      "prompt": "“We never spoke of it again, though I thought of it every winter.” What is the point of view?",
+      "choices": [
+        "First person",
+        "Third person limited",
+        "Third person omniscient",
+        "Third person objective"
+      ],
+      "correctAnswer": 0,
+      "explanation": "“We” and “I” show that the narrator takes part in the events.",
+      "choiceExplanations": [
+        "“We” and “I” show that the narrator takes part in the events.",
+        "The narrator says “I” and is part of the story.",
+        "The narrator shares only his or her own thoughts.",
+        "We are given a private thought."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look at the pronouns outside of any quotation marks.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Narrator or speaker",
+      "skillCode": "4"
+    },
+    {
+      "id": "lit-1-4-q02",
+      "topicId": "lit-1-4",
+      "concept": "who-tells",
+      "difficulty": "easy",
+      "skill": "narration",
+      "prompt": "Whose thoughts are given to us in the passage?",
+      "choices": [
+        "The old man’s",
+        "The old woman’s",
+        "Miss Brill’s",
+        "Those of all three people"
+      ],
+      "correctAnswer": 2,
+      "explanation": "“She thought” and “looked forward” take us into her mind and no other.",
+      "choiceExplanations": [
+        "We see only his coat and his stick.",
+        "We see only how she sits.",
+        "“She thought” and “looked forward” take us into her mind and no other.",
+        "The old couple’s silence is seen from outside."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask whose feelings are named.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-brill-seat",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, from “Miss Brill,” 1920. Miss Brill sits in the public gardens, as she does every Sunday.",
+          "citation": "Katherine Mansfield, “Miss Brill,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "Only two people shared her \"special\" seat: a fine old man in a velvet coat, his hands clasped over a huge carved walking-stick, and a big old woman, sitting upright, with a roll of knitting on her embroidered apron. They did not speak. This was disappointing, for Miss Brill always looked forward to the conversation. She had become really quite expert, she thought, at listening as though she didn't listen, at sitting in other people's lives just for a minute while they talked round her."
+        }
+      ],
+      "skillLabel": "Narrator or speaker",
+      "skillCode": "4"
+    },
+    {
+      "id": "lit-1-4-q03",
+      "topicId": "lit-1-4",
+      "concept": "pov-perspective",
+      "difficulty": "easy",
+      "skill": "narration",
+      "prompt": "What is the difference between point of view and perspective?",
+      "choices": [
+        "Point of view is an opinion, and perspective is a pronoun.",
+        "Point of view is the storyteller’s position, and perspective is how someone sees things.",
+        "Point of view belongs to poems and songs, and perspective belongs to stories and novels.",
+        "There is no difference between them."
+      ],
+      "correctAnswer": 1,
+      "explanation": "One is about where the story is told from. The other is about attitude and understanding.",
+      "choiceExplanations": [
+        "This reverses the two.",
+        "One is about where the story is told from. The other is about attitude and understanding.",
+        "Both belong to all kinds of writing.",
+        "They answer two different questions."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Test it: “third person” names which one?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Narrator or speaker",
+      "skillCode": "4"
+    },
+    {
+      "id": "lit-1-4-q04",
+      "topicId": "lit-1-4",
+      "concept": "pov-perspective",
+      "difficulty": "medium",
+      "skill": "narration",
+      "prompt": "“She had become really quite expert, she thought, at listening as though she didn’t listen.” What do the words “she thought” suggest?",
+      "choices": [
+        "The narrator is certain that she is an expert.",
+        "She has told someone else about her skill.",
+        "She is trying to stop listening to people.",
+        "Other people may have noticed that she listens."
+      ],
+      "correctAnswer": 3,
+      "explanation": "By making it her opinion, the narrator leaves room for us to doubt it.",
+      "choiceExplanations": [
+        "The words mark it as her opinion.",
+        "It is a private thought.",
+        "She looks forward to it.",
+        "By making it her opinion, the narrator leaves room for us to doubt it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask why the narrator does not simply say that she was an expert.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-brill-seat",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, from “Miss Brill,” 1920. Miss Brill sits in the public gardens, as she does every Sunday.",
+          "citation": "Katherine Mansfield, “Miss Brill,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "Only two people shared her \"special\" seat: a fine old man in a velvet coat, his hands clasped over a huge carved walking-stick, and a big old woman, sitting upright, with a roll of knitting on her embroidered apron. They did not speak. This was disappointing, for Miss Brill always looked forward to the conversation. She had become really quite expert, she thought, at listening as though she didn't listen, at sitting in other people's lives just for a minute while they talked round her."
+        }
+      ],
+      "skillLabel": "Narrator or speaker",
+      "skillCode": "4"
+    },
+    {
+      "id": "lit-1-4-q05",
+      "topicId": "lit-1-4",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "narration",
+      "prompt": "The narrator of “Araby” says that he spoke in “strange prayers and praises which I myself did not understand.” What does this suggest about when he is telling the story?",
+      "choices": [
+        "He is telling it as it happens.",
+        "He is telling it the next morning.",
+        "He is telling it years later, when he can judge his younger self.",
+        "He is telling it on the day before he first speaks to the girl."
+      ],
+      "correctAnswer": 2,
+      "explanation": "He can name what the boy did not understand, so he now stands outside the feeling.",
+      "choiceExplanations": [
+        "The past tense and the judgment both suggest a later time.",
+        "The distance in his tone suggests much more time.",
+        "He can name what the boy did not understand, so he now stands outside the feeling.",
+        "He is already in love with her in the scene."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Two people share the word “I” here: the boy and the man.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "joyce-araby-market",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "James Joyce, from “Araby,” 1914. The narrator, then a boy, has fallen in love with a friend’s sister, to whom he has hardly spoken.",
+          "citation": "James Joyce, “Araby,” in Dubliners (London, 1914). Project Gutenberg eBook #2814.",
+          "text": "Her image accompanied me even in places the most hostile to romance. On Saturday evenings when my aunt went marketing I had to go to carry some of the parcels. We walked through the flaring streets, jostled by drunken men and bargaining women, amid the curses of labourers, the shrill litanies of shop-boys who stood on guard by the barrels of pigs' cheeks . . . . These noises converged in a single sensation of life for me: I imagined that I bore my chalice safely through a throng of foes. Her name sprang to my lips at moments in strange prayers and praises which I myself did not understand.",
+          "note": "A “chalice” is a cup used in church. “Litanies” are long prayers with repeated lines."
+        }
+      ],
+      "skillLabel": "Narrator or speaker",
+      "skillCode": "4"
+    },
+    {
+      "id": "lit-1-4-q06",
+      "topicId": "lit-1-4",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "narration",
+      "prompt": "“She thought she heard something crying.” Why does the narrator not say who was crying?",
+      "choices": [
+        "Miss Brill will not admit to herself that the sorrow is her own.",
+        "The narrator does not know what is in the box.",
+        "A neighbor’s child has begun to cry in the next room of the house.",
+        "The narrator wants readers to believe in ghosts."
+      ],
+      "correctAnswer": 0,
+      "explanation": "We are held to what she thinks, and she gives her grief to the fur.",
+      "choiceExplanations": [
+        "We are held to what she thinks, and she gives her grief to the fur.",
+        "We are told that it is the fur.",
+        "Nothing suggests a child.",
+        "The tone is quiet and realistic."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The point of view is limited to a person who hides things from herself.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-brill-end",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, the end of “Miss Brill,” 1920. Miss Brill has just overheard a young couple call her a “stupid old thing” and laugh at her fur.",
+          "citation": "Katherine Mansfield, “Miss Brill,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "But to-day she passed the baker's by, climbed the stairs, went into the little dark room--her room like a cupboard--and sat down on the red eiderdown. She sat there for a long time. The box that the fur came out of was on the bed. She unclasped the necklet quickly; quickly, without looking, laid it inside. But when she put the lid on she thought she heard something crying.",
+          "note": "The “necklet” is the fur collar. On other Sundays, she buys a slice of cake at the baker’s."
+        }
+      ],
+      "skillLabel": "Narrator or speaker",
+      "skillCode": "4"
+    },
+    {
+      "id": "lit-1-4-q07",
+      "topicId": "lit-1-4",
+      "concept": "who-tells",
+      "difficulty": "medium",
+      "skill": "narration",
+      "prompt": "What does the narrator of this passage know that the man with “keen eyes” does not?",
+      "choices": [
+        "The price of the tickets to the play",
+        "The name of the street where the car will stop",
+        "The age of Mrs. Sommers’s children",
+        "The wish that Mrs. Sommers is hiding"
+      ],
+      "correctAnswer": 3,
+      "explanation": "He studies her and sees “nothing.” The narrator tells us about the “powerful longing.”",
+      "choiceExplanations": [
+        "This is not mentioned.",
+        "This is not mentioned.",
+        "The children are not in this passage.",
+        "He studies her and sees “nothing.” The narrator tells us about the “powerful longing.”"
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare what he can see with what we are told.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-end",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, the end of “A Pair of Silk Stockings,” 1897. Mrs. Sommers has spent the money on stockings, boots, gloves, lunch, and a play.",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "The play was over, the music ceased, the crowd filed out. It was like a dream ended. People scattered in all directions. Mrs. Sommers went to the corner and waited for the cable car.\n\nA man with keen eyes, who sat opposite to her, seemed to like the study of her small, pale face. It puzzled him to decipher what he saw there. In truth, he saw nothing-unless he were wizard enough to detect a poignant wish, a powerful longing that the cable car would never stop anywhere, but go on and on with her forever.",
+          "note": "“Poignant” means deeply felt and a little sad."
+        }
+      ],
+      "skillLabel": "Narrator or speaker",
+      "skillCode": "4"
+    },
+    {
+      "id": "lit-1-4-q08",
+      "topicId": "lit-1-4",
+      "concept": "limits",
+      "difficulty": "hard",
+      "skill": "narration",
+      "prompt": "What is the effect of bringing in the man at this late point in the story?",
+      "choices": [
+        "He offers to help Mrs. Sommers, and she refuses him.",
+        "He shows how hidden her feelings are, even from a careful observer.",
+        "He takes over the story and tells us the rest of it in his own words.",
+        "He reminds her of her husband, whom she has forgotten."
+      ],
+      "correctAnswer": 1,
+      "explanation": "He has “keen eyes” and still sees nothing. Only the reader has been let in.",
+      "choiceExplanations": [
+        "They do not speak.",
+        "He has “keen eyes” and still sees nothing. Only the reader has been let in.",
+        "The narrator remains the same.",
+        "Her husband is not mentioned."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask what we learn about her from his failure.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-end",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, the end of “A Pair of Silk Stockings,” 1897. Mrs. Sommers has spent the money on stockings, boots, gloves, lunch, and a play.",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "The play was over, the music ceased, the crowd filed out. It was like a dream ended. People scattered in all directions. Mrs. Sommers went to the corner and waited for the cable car.\n\nA man with keen eyes, who sat opposite to her, seemed to like the study of her small, pale face. It puzzled him to decipher what he saw there. In truth, he saw nothing-unless he were wizard enough to detect a poignant wish, a powerful longing that the cable car would never stop anywhere, but go on and on with her forever.",
+          "note": "“Poignant” means deeply felt and a little sad."
+        }
+      ],
+      "skillLabel": "Narrator or speaker",
+      "skillCode": "4"
+    },
+    {
+      "id": "lit-1-4-q09",
+      "topicId": "lit-1-4",
+      "concept": "pov-perspective",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "Which sentence best explains the function of point of view in “Miss Brill”?",
+      "choices": [
+        "Mansfield tells the story in the third person limited point of view.",
+        "The point of view is effective, because it makes the story more interesting to readers.",
+        "Because we know only her thoughts, her hurt reaches us with the same shock.",
+        "The narrator is Miss Brill, who tells us what she did on that Sunday in the gardens."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It says what the point of view does to a reader and why.",
+      "choiceExplanations": [
+        "This names the point of view and stops.",
+        "This could be said of any story.",
+        "It says what the point of view does to a reader and why.",
+        "The narrator is outside the story and calls her “she.”"
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Function means effect. Look for “because” and a result.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-brill-end",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, the end of “Miss Brill,” 1920. Miss Brill has just overheard a young couple call her a “stupid old thing” and laugh at her fur.",
+          "citation": "Katherine Mansfield, “Miss Brill,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "But to-day she passed the baker's by, climbed the stairs, went into the little dark room--her room like a cupboard--and sat down on the red eiderdown. She sat there for a long time. The box that the fur came out of was on the bed. She unclasped the necklet quickly; quickly, without looking, laid it inside. But when she put the lid on she thought she heard something crying.",
+          "note": "The “necklet” is the fur collar. On other Sundays, she buys a slice of cake at the baker’s."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lit-1-4-quick",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "topicId": "lit-1-4",
+      "title": "Topic 1.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lit-1-4-q01",
+        "lit-1-4-q02",
+        "lit-1-4-q03"
+      ]
+    },
+    {
+      "id": "lit-1-4-quiz",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "topicId": "lit-1-4",
+      "title": "Narrator and Point of View topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lit-1-4-q04",
+        "lit-1-4-q05",
+        "lit-1-4-q06",
+        "lit-1-4-q07",
+        "lit-1-4-q08",
+        "lit-1-4-q09"
+      ]
+    }
+  ],
+  "concepts": {
+    "who-tells": {
+      "id": "who-tells",
+      "title": "Where the narrator stands.",
+      "section": "who-tells",
+      "topicId": "lit-1-4"
+    },
+    "pov-perspective": {
+      "id": "pov-perspective",
+      "title": "Point of view is a position. Perspective is an attitude.",
+      "section": "pov-perspective",
+      "topicId": "lit-1-4"
+    },
+    "limits": {
+      "id": "limits",
+      "title": "What the narrator cannot or will not tell you.",
+      "section": "limits",
+      "topicId": "lit-1-4"
+    }
+  },
+  "assets": {}
+}

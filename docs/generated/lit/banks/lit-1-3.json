@@ -1,0 +1,612 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read short stories by Chopin, Mansfield, and Joyce, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-1",
+    "courseId": "lit",
+    "number": 1,
+    "title": "Short Fiction I",
+    "period": "Multiple-choice weighting 42–49% with Units 4 and 7",
+    "status": "ready",
+    "description": "Read three short stories closely. Learn how character, setting, plot, and the narrator work, and how to write about them.",
+    "quizzes": [
+      {
+        "id": "lit-1-practice",
+        "courseId": "lit",
+        "unitId": "lit-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-2",
+            "questionIds": [
+              "lit-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-2",
+            "questionIds": [
+              "lit-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "lit-1-3",
+            "questionIds": [
+              "lit-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-1",
+            "questionIds": [
+              "lit-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-4",
+            "questionIds": [
+              "lit-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-1-5",
+            "questionIds": [
+              "lit-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-1-1-quiz",
+        "title": "Character topic quiz"
+      },
+      {
+        "id": "lit-1-2-quiz",
+        "title": "Setting topic quiz"
+      },
+      {
+        "id": "lit-1-3-quiz",
+        "title": "Plot and Structure topic quiz"
+      },
+      {
+        "id": "lit-1-4-quiz",
+        "title": "Narrator and Point of View topic quiz"
+      },
+      {
+        "id": "lit-1-5-quiz",
+        "title": "Writing About a Story topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-1-1",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Character",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Writers seldom tell you what a person is like. They let you catch the person in the act."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-1-frq-1",
+        "title": "At the silk counter",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-1-frq-2",
+        "title": "The lid on the box",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-1-3",
+    "courseId": "lit",
+    "unitId": "lit-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Plot and Structure",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "A plot is a set of choices about what comes first, what comes next, and what is left out."
+  },
+  "framework": null,
+  "contentRevision": "09989bd05f71c0fe",
+  "questions": [
+    {
+      "id": "lit-1-3-q01",
+      "topicId": "lit-1-3",
+      "concept": "cause",
+      "difficulty": "easy",
+      "skill": "structure",
+      "prompt": "Which pair of events forms a plot and not only a list?",
+      "choices": [
+        "He bought a boat, and it was Tuesday.",
+        "He bought a boat because his father had drowned.",
+        "He bought a boat, and she liked music.",
+        "He bought a boat. The boat was blue, with white sails."
+      ],
+      "correctAnswer": 1,
+      "explanation": "One event leads to the other, and we begin to ask what he plans to do.",
+      "choiceExplanations": [
+        "The two facts are not connected.",
+        "One event leads to the other, and we begin to ask what he plans to do.",
+        "Nothing links the two.",
+        "The second sentence only describes."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a cause.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-1-3-q02",
+      "topicId": "lit-1-3",
+      "concept": "order-matters",
+      "difficulty": "easy",
+      "skill": "structure",
+      "prompt": "A story about an old woman stops to show her as a girl, on the day that she left home. What is this called?",
+      "choices": [
+        "Foreshadowing",
+        "Exposition",
+        "Flashback",
+        "Setting"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The story returns to an earlier time.",
+      "choiceExplanations": [
+        "This hints at what is to come.",
+        "This is any background, often at the start. The scene here goes back in time.",
+        "The story returns to an earlier time.",
+        "This is time and place."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask which way the story moves in time.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-1-3-q03",
+      "topicId": "lit-1-3",
+      "concept": "shape",
+      "difficulty": "easy",
+      "skill": "structure",
+      "prompt": "What happens to Mrs. Sommers’s mood from the first sentence to the last?",
+      "choices": [
+        "It falls from pleasure to longing.",
+        "It rises from quiet sadness to joy.",
+        "It stays calm and happy.",
+        "It changes from fear to anger."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The music stops, the crowd leaves, and she wishes that the ride would never end.",
+      "choiceExplanations": [
+        "The music stops, the crowd leaves, and she wishes that the ride would never end.",
+        "The dream has ended, and she longs for it to go on.",
+        "“Poignant” shows that something hurts.",
+        "Neither is shown."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare “the play” with “a powerful longing.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-end",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, the end of “A Pair of Silk Stockings,” 1897. Mrs. Sommers has spent the money on stockings, boots, gloves, lunch, and a play.",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "The play was over, the music ceased, the crowd filed out. It was like a dream ended. People scattered in all directions. Mrs. Sommers went to the corner and waited for the cable car.\n\nA man with keen eyes, who sat opposite to her, seemed to like the study of her small, pale face. It puzzled him to decipher what he saw there. In truth, he saw nothing-unless he were wizard enough to detect a poignant wish, a powerful longing that the cable car would never stop anywhere, but go on and on with her forever.",
+          "note": "“Poignant” means deeply felt and a little sad."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-1-3-q04",
+      "topicId": "lit-1-3",
+      "concept": "shape",
+      "difficulty": "medium",
+      "skill": "structure",
+      "prompt": "Why is the moment in this passage a turning point in the story?",
+      "choices": [
+        "It is the first time that Mrs. Sommers has been in a store.",
+        "She learns that the stockings are much too expensive for her.",
+        "A clerk tells her that she must leave the counter.",
+        "She stops following her plan and starts to follow her senses."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Until now she has been counting and planning. Here she is “not thinking at all.”",
+      "choiceExplanations": [
+        "She is an experienced shopper.",
+        "She goes on to buy them.",
+        "Nothing of the kind happens.",
+        "Until now she has been counting and planning. Here she is “not thinking at all.”"
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare who is in control before and after.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-counter",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, from the middle of “A Pair of Silk Stockings,” 1897. Mrs. Sommers had planned to spend fifteen dollars on her children. She has just rested her hand on a store counter.",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "By degrees she grew aware that her hand had encountered something very soothing, very pleasant to touch. She looked down to see that her hand lay upon a pile of silk stockings. . . . She smiled, just as if she had been asked to inspect a tiara of diamonds with the ultimate view of purchasing it. But she went on feeling the soft, sheeny luxurious things--with both hands now, holding them up to see them glisten, and to feel them glide serpent-like through her fingers. . . .\n\nShe was not going through any acute mental process or reasoning with herself, nor was she striving to explain to her satisfaction the motive of her action. She was not thinking at all. She seemed for the time to be taking a rest from that laborious and fatiguing function and to have abandoned herself to some mechanical impulse that directed her actions and freed her of responsibility.",
+          "note": "“Ultimate view” means final purpose. “Laborious” means requiring hard work."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-1-3-q05",
+      "topicId": "lit-1-3",
+      "concept": "cause",
+      "difficulty": "medium",
+      "skill": "structure",
+      "prompt": "Earlier, we are told that Mrs. Sommers forgot to eat lunch. How does this detail work in the plot?",
+      "choices": [
+        "It shows that she cannot afford any food for herself.",
+        "It helps to explain why she gives in at the counter.",
+        "It hints that she will become seriously ill.",
+        "It proves that she does not like to cook."
+      ],
+      "correctAnswer": 1,
+      "explanation": "She is weak and tired, and she has been caring for everyone but herself.",
+      "choiceExplanations": [
+        "She forgot because she was busy with the children.",
+        "She is weak and tired, and she has been caring for everyone but herself.",
+        "She enjoys the rest of the day in good health.",
+        "She has just fed the children."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask how the scene at the counter would differ if she had been rested.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-counter",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, from the middle of “A Pair of Silk Stockings,” 1897. Mrs. Sommers had planned to spend fifteen dollars on her children. She has just rested her hand on a store counter.",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "By degrees she grew aware that her hand had encountered something very soothing, very pleasant to touch. She looked down to see that her hand lay upon a pile of silk stockings. . . . She smiled, just as if she had been asked to inspect a tiara of diamonds with the ultimate view of purchasing it. But she went on feeling the soft, sheeny luxurious things--with both hands now, holding them up to see them glisten, and to feel them glide serpent-like through her fingers. . . .\n\nShe was not going through any acute mental process or reasoning with herself, nor was she striving to explain to her satisfaction the motive of her action. She was not thinking at all. She seemed for the time to be taking a rest from that laborious and fatiguing function and to have abandoned herself to some mechanical impulse that directed her actions and freed her of responsibility.",
+          "note": "“Ultimate view” means final purpose. “Laborious” means requiring hard work."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-1-3-q06",
+      "topicId": "lit-1-3",
+      "concept": "order-matters",
+      "difficulty": "medium",
+      "skill": "structure",
+      "prompt": "What is the main effect of ending the story in the cable car and not at Mrs. Sommers’s home?",
+      "choices": [
+        "It shows that she has decided to leave her family.",
+        "It gives the man who sits across from her the most important role.",
+        "It holds her between the dream and the life that waits for her.",
+        "It proves that the whole afternoon was a dream."
+      ],
+      "correctAnswer": 2,
+      "explanation": "We know where the car is going, and so does she. The story stops before it arrives.",
+      "choiceExplanations": [
+        "She only wishes that the ride would not end.",
+        "He sees “nothing.”",
+        "We know where the car is going, and so does she. The story stops before it arrives.",
+        "“Like a dream” is a comparison."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Imagine one more scene at her door, and ask what would change.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-end",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, the end of “A Pair of Silk Stockings,” 1897. Mrs. Sommers has spent the money on stockings, boots, gloves, lunch, and a play.",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "The play was over, the music ceased, the crowd filed out. It was like a dream ended. People scattered in all directions. Mrs. Sommers went to the corner and waited for the cable car.\n\nA man with keen eyes, who sat opposite to her, seemed to like the study of her small, pale face. It puzzled him to decipher what he saw there. In truth, he saw nothing-unless he were wizard enough to detect a poignant wish, a powerful longing that the cable car would never stop anywhere, but go on and on with her forever.",
+          "note": "“Poignant” means deeply felt and a little sad."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-1-3-q07",
+      "topicId": "lit-1-3",
+      "concept": "shape",
+      "difficulty": "medium",
+      "skill": "structure",
+      "prompt": "The passage says that Miss Brill “passed the baker’s by.” Usually she stops there for a Sunday treat. What does the break in her habit show?",
+      "choices": [
+        "She has been hurt so much that a treat no longer appeals to her.",
+        "She has spent all of her money in the gardens.",
+        "The baker’s shop is closed on this Sunday.",
+        "She has decided to eat less and to save her money from now on."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The routine was one of her small pleasures. When it breaks, we see how deep the hurt is.",
+      "choiceExplanations": [
+        "The routine was one of her small pleasures. When it breaks, we see how deep the hurt is.",
+        "She only sat and watched.",
+        "Nothing suggests that it is closed.",
+        "The story gives no such plan."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When a habit is broken, ask what happened just before.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-brill-end",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, the end of “Miss Brill,” 1920. Miss Brill has just overheard a young couple call her a “stupid old thing” and laugh at her fur.",
+          "citation": "Katherine Mansfield, “Miss Brill,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "But to-day she passed the baker's by, climbed the stairs, went into the little dark room--her room like a cupboard--and sat down on the red eiderdown. She sat there for a long time. The box that the fur came out of was on the bed. She unclasped the necklet quickly; quickly, without looking, laid it inside. But when she put the lid on she thought she heard something crying.",
+          "note": "The “necklet” is the fur collar. On other Sundays, she buys a slice of cake at the baker’s."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-1-3-q08",
+      "topicId": "lit-1-3",
+      "concept": "order-matters",
+      "difficulty": "hard",
+      "skill": "structure",
+      "prompt": "The story begins with Miss Brill lifting the fur out of its box, and it ends with her putting it back. What does this pattern achieve?",
+      "choices": [
+        "It shows that nothing has happened to her.",
+        "It shows that the fur was never important.",
+        "It shows that she will wear the fur again on the next Sunday.",
+        "It lets us measure how much one afternoon has cost her."
+      ],
+      "correctAnswer": 3,
+      "explanation": "At first she is tender with it. At the end she is quick and does not look. The repeated act shows the change.",
+      "choiceExplanations": [
+        "The same act now has a different meaning.",
+        "It frames the whole story.",
+        "The haste and the crying suggest otherwise.",
+        "At first she is tender with it. At the end she is quick and does not look. The repeated act shows the change."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare how she does it each time.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "mansfield-brill-end",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Katherine Mansfield, the end of “Miss Brill,” 1920. Miss Brill has just overheard a young couple call her a “stupid old thing” and laugh at her fur.",
+          "citation": "Katherine Mansfield, “Miss Brill,” in The Garden Party and Other Stories (New York, 1922). Project Gutenberg eBook #1429.",
+          "text": "But to-day she passed the baker's by, climbed the stairs, went into the little dark room--her room like a cupboard--and sat down on the red eiderdown. She sat there for a long time. The box that the fur came out of was on the bed. She unclasped the necklet quickly; quickly, without looking, laid it inside. But when she put the lid on she thought she heard something crying.",
+          "note": "The “necklet” is the fur collar. On other Sundays, she buys a slice of cake at the baker’s."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-1-3-q09",
+      "topicId": "lit-1-3",
+      "concept": "cause",
+      "difficulty": "hard",
+      "skill": "structure",
+      "prompt": "Which best describes the conflict in this passage?",
+      "choices": [
+        "A woman argues with a clerk about the price of an item.",
+        "A woman competes with other shoppers for a bargain.",
+        "A woman’s habit of duty gives way to a wish that she does not name.",
+        "A woman debates with herself at length and then makes a careful choice."
+      ],
+      "correctAnswer": 2,
+      "explanation": "She is resting from the “laborious and fatiguing function” of deciding. The struggle is hidden, even from her.",
+      "choiceExplanations": [
+        "There is no argument.",
+        "She has left the crowd behind.",
+        "She is resting from the “laborious and fatiguing function” of deciding. The struggle is hidden, even from her.",
+        "The passage says that she was “not thinking at all.”"
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The conflict is inside her, but look at whether she is aware of it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chopin-silk-counter",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Short story",
+          "source": "CED Unit 1: Short Fiction I",
+          "ced_review": "pending",
+          "attribution": "Kate Chopin, from the middle of “A Pair of Silk Stockings,” 1897. Mrs. Sommers had planned to spend fifteen dollars on her children. She has just rested her hand on a store counter.",
+          "citation": "Kate Chopin, “A Pair of Silk Stockings” (1897), in The Awakening and Selected Short Stories. Project Gutenberg eBook #160.",
+          "text": "By degrees she grew aware that her hand had encountered something very soothing, very pleasant to touch. She looked down to see that her hand lay upon a pile of silk stockings. . . . She smiled, just as if she had been asked to inspect a tiara of diamonds with the ultimate view of purchasing it. But she went on feeling the soft, sheeny luxurious things--with both hands now, holding them up to see them glisten, and to feel them glide serpent-like through her fingers. . . .\n\nShe was not going through any acute mental process or reasoning with herself, nor was she striving to explain to her satisfaction the motive of her action. She was not thinking at all. She seemed for the time to be taking a rest from that laborious and fatiguing function and to have abandoned herself to some mechanical impulse that directed her actions and freed her of responsibility.",
+          "note": "“Ultimate view” means final purpose. “Laborious” means requiring hard work."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lit-1-3-quick",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "topicId": "lit-1-3",
+      "title": "Topic 1.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lit-1-3-q01",
+        "lit-1-3-q02",
+        "lit-1-3-q03"
+      ]
+    },
+    {
+      "id": "lit-1-3-quiz",
+      "courseId": "lit",
+      "unitId": "lit-1",
+      "topicId": "lit-1-3",
+      "title": "Plot and Structure topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lit-1-3-q04",
+        "lit-1-3-q05",
+        "lit-1-3-q06",
+        "lit-1-3-q07",
+        "lit-1-3-q08",
+        "lit-1-3-q09"
+      ]
+    }
+  ],
+  "concepts": {
+    "cause": {
+      "id": "cause",
+      "title": "Events that are linked.",
+      "section": "cause",
+      "topicId": "lit-1-3"
+    },
+    "shape": {
+      "id": "shape",
+      "title": "Rising and falling fortunes.",
+      "section": "shape",
+      "topicId": "lit-1-3"
+    },
+    "order-matters": {
+      "id": "order-matters",
+      "title": "Why this order?",
+      "section": "order-matters",
+      "topicId": "lit-1-3"
+    }
+  },
+  "assets": {}
+}

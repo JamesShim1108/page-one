@@ -1,0 +1,31 @@
+// Source records for AP English Language. Lessons are original explanations organized
+// around the CED. They are not College Board materials and imply no endorsement.
+// Quoted passages are in excerpts.js, with their own citations.
+
+export const sources = [
+  {
+    id: "ced",
+    label:
+      "College Board: AP English Language and Composition Course and Exam Description",
+    url: "https://apcentral.collegeboard.org/pdf/ap-english-language-and-composition-course-and-exam-description.pdf",
+    note: "Units, skills, and essential knowledge.",
+  },
+  {
+    id: "exam",
+    label: "College Board: AP English Language and Composition Exam page",
+    url: "https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam",
+    note: "Question counts, timing, and the three essays.",
+  },
+  {
+    id: "fiveable",
+    label: "Fiveable: AP English Language Unit 1 review",
+    url: "https://fiveable.me/ap-lang/unit-2WvQrcEhvsUihaKB/review/study-guide/uYotkqPdSoVOIZ91xjKd",
+    note: "Checked for common mistakes, such as confusing exigence with the topic.",
+  },
+  {
+    id: "albert",
+    label: "Albert: AP English Language rhetorical situation cheat sheet",
+    url: "https://www.albert.io/blog/?p=130800",
+    note: "Checked for coverage of the rhetorical situation and for exam tips.",
+  },
+];

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "983d30db6755dc82",
+  "revision": "0b36ea7792f529a4",
   "courses": [
     {
       "schemaVersion": 1,
@@ -766,6 +766,132 @@
       "indexPath": "hug/index.json",
       "routesPath": "hug/routes.json",
       "customPracticePath": "hug/custom-practice.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lang",
+      "title": "AP English Language and Composition",
+      "shortTitle": "AP English Language",
+      "description": "Read real arguments, see how they work on an audience, and write your own. Unit 1 is ready, and eight more units are on the way.",
+      "status": "ready",
+      "period": "Reading and writing arguments",
+      "subject": "English",
+      "sourceReview": "ced_review",
+      "order": 14,
+      "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does.",
+      "readyTopicCount": 3,
+      "previewTopics": [
+        {
+          "id": "lang-1-1",
+          "courseId": "lang",
+          "unitId": "lang-1",
+          "order": 1,
+          "code": "1.1",
+          "title": "The Rhetorical Situation",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Every text is written by someone, to someone, for a reason, at a moment. Find those first."
+        },
+        {
+          "id": "lang-1-2",
+          "courseId": "lang",
+          "unitId": "lang-1",
+          "order": 2,
+          "code": "1.2",
+          "title": "Claims and Evidence",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "A claim needs a defense. Learn to tell claims from facts, and to name what holds them up."
+        },
+        {
+          "id": "lang-1-3",
+          "courseId": "lang",
+          "unitId": "lang-1",
+          "order": 3,
+          "code": "1.3",
+          "title": "Writing a Paragraph with a Claim and Evidence",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Claim, evidence, reasoning. Build one good paragraph, and you can build an essay."
+        }
+      ],
+      "firstTopic": {
+        "id": "lang-1-1",
+        "courseId": "lang",
+        "unitId": "lang-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "The Rhetorical Situation",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Every text is written by someone, to someone, for a reason, at a moment. Find those first."
+      },
+      "indexPath": "lang/index.json",
+      "routesPath": "lang/routes.json",
+      "customPracticePath": "lang/custom-practice.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lit",
+      "title": "AP English Literature and Composition",
+      "shortTitle": "AP English Literature",
+      "description": "Read stories, poems, and plays closely, and say what their details do. Unit 1 is ready, and eight more units are on the way.",
+      "status": "ready",
+      "period": "Fiction, poetry, and drama",
+      "subject": "English",
+      "sourceReview": "ced_review",
+      "order": 15,
+      "previewDescription": "Read short stories by Chopin, Mansfield, and Joyce, and learn how each one works.",
+      "readyTopicCount": 5,
+      "previewTopics": [
+        {
+          "id": "lit-1-1",
+          "courseId": "lit",
+          "unitId": "lit-1",
+          "order": 1,
+          "code": "1.1",
+          "title": "Character",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Writers seldom tell you what a person is like. They let you catch the person in the act."
+        },
+        {
+          "id": "lit-1-2",
+          "courseId": "lit",
+          "unitId": "lit-1",
+          "order": 2,
+          "code": "1.2",
+          "title": "Setting",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Setting is more than a backdrop. It tells people what they may do, and it often shows how they feel."
+        },
+        {
+          "id": "lit-1-3",
+          "courseId": "lit",
+          "unitId": "lit-1",
+          "order": 3,
+          "code": "1.3",
+          "title": "Plot and Structure",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "A plot is a set of choices about what comes first, what comes next, and what is left out."
+        }
+      ],
+      "firstTopic": {
+        "id": "lit-1-1",
+        "courseId": "lit",
+        "unitId": "lit-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Character",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Writers seldom tell you what a person is like. They let you catch the person in the act."
+      },
+      "indexPath": "lit/index.json",
+      "routesPath": "lit/routes.json",
+      "customPracticePath": "lit/custom-practice.json"
     }
   ]
 }
