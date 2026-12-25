@@ -68,4 +68,16 @@ export const sources = [
     url: "https://www.albert.io/blog/human-population-dynamics-ap-environmental-science-review/",
     note: "Checked for how the rule of 70 and Malthusian theory are taught.",
   },
+  {
+    id: "fiveable-4",
+    label: "Fiveable: AP Environmental Science Unit 4 overview",
+    url: "https://fiveable.me/ap-enviro/unit-4",
+    note: "Checked for common mistakes, such as reversing the effects of El Niño.",
+  },
+  {
+    id: "albert-4",
+    label: "Albert: AP Environmental Science Unit 4 cheat sheet",
+    url: "https://www.albert.io/blog/ap-environmental-science-unit-4-cheat-sheet/",
+    note: "Checked for coverage of the unit’s nine topics.",
+  },
 ];

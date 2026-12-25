@@ -26,6 +26,13 @@ const KEYS = {
   "3-8-q02": (24 - 9) / 10,
   "3-8-q04": (11 + 6 - 9 - 1) / 10,
   "3-8-q05": 70 / ((38 - 10 - 3) / 10),
+  "4-1-q06": (160 * 1e5) / 2e6,
+  "4-2-q04": 48 / 0.8,
+  "4-3-q06": ((250 - 50 - 75) / 250) * 100,
+  "4-4-q06": (14 + 50) / 10,
+  "4-6-q05": 2e7 * 0.05 * 0.6,
+  "4-8-q05": ((90 - 18) / 90) * 100,
+  "4-9-q05": ((8 - 2.2) / 8) * 100,
 };
 
 test("AP Environmental Science calculated keys agree with an independent calculation", async () => {
@@ -33,7 +40,7 @@ test("AP Environmental Science calculated keys agree with an independent calcula
     const bank = await generated(`apes/banks/apes-${id.replace(/-q\d+$/, "")}.json`);
     const question = bank.questions.find((entry) => entry.id === `apes-${id}`);
     const key = Number.parseFloat(
-      question.choices[question.correctAnswer].replaceAll(",", ""),
+      question.choices[question.correctAnswer].replaceAll(",", "").replace(/^\D+/, ""),
     );
     assert.ok(
       Math.abs(key - expected) / expected < 0.001,
@@ -48,6 +55,15 @@ test("AP Environmental Science Unit 1 has all 11 CED topics in order", async () 
     unit.topics.map((topic) => topic.code),
     Array.from({ length: 11 }, (_, index) => `1.${index + 1}`),
   );
+});
+
+test("AP Environmental Science Unit 4 has all nine CED topics in order", async () => {
+  const unit = await generated("apes/units/apes-4.json");
+  assert.deepEqual(
+    unit.topics.map((topic) => topic.code),
+    Array.from({ length: 9 }, (_, index) => `4.${index + 1}`),
+  );
+  assert.ok(unit.topics.every((topic) => topic.status === "ready"));
 });
 
 // Learning tools that every course built with course-kit.js promises.
