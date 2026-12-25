@@ -1,0 +1,624 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-3",
+    "courseId": "lang",
+    "number": 3,
+    "title": "Evidence and a Line of Reasoning",
+    "period": "Skills 3.A, 4.A, 5.A, 5.C, 6.A, and 6.C",
+    "status": "ready",
+    "description": "Follow an argument from step to step, find where one breaks, use other people’s work fairly, and write your first synthesis essay.",
+    "quizzes": [
+      {
+        "id": "lang-3-practice",
+        "courseId": "lang",
+        "unitId": "lang-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-3-1-quiz",
+        "title": "The Line of Reasoning topic quiz"
+      },
+      {
+        "id": "lang-3-2-quiz",
+        "title": "When Reasoning Breaks topic quiz"
+      },
+      {
+        "id": "lang-3-3-quiz",
+        "title": "Using and Crediting Sources topic quiz"
+      },
+      {
+        "id": "lang-3-4-quiz",
+        "title": "Cause and Effect, and Stories topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-3-1",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Line of Reasoning",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "An argument is a path. Can your reader follow it from the first step to the last?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-3-frq-1",
+        "title": "How much should a park be used?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-3-frq-2",
+        "title": "A scientist buys an apple",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-3-2",
+    "courseId": "lang",
+    "unitId": "lang-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "When Reasoning Breaks",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Some arguments feel right and are still broken. Learn to find the break and say what it is."
+  },
+  "framework": null,
+  "contentRevision": "0daccaefe77cecd3",
+  "questions": [
+    {
+      "id": "lang-3-2-q01",
+      "topicId": "lang-3-2",
+      "concept": "common-breaks",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "“I dropped my spoon, and then the lights went out. I must have broken something.” What is wrong with this reasoning?",
+      "choices": [
+        "It gives only two choices.",
+        "It treats what came first as the cause.",
+        "It attacks a person and not an idea.",
+        "It repeats the claim as its own reason."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The spoon fell before the lights went out, but nothing shows that it caused this.",
+      "choiceExplanations": [
+        "No choice is offered.",
+        "The spoon fell before the lights went out, but nothing shows that it caused this.",
+        "Nobody is attacked.",
+        "The spoon is given as the reason, and it is a poor one."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What links the two events apart from their order?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-2-q02",
+      "topicId": "lang-3-2",
+      "concept": "common-breaks",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "Which sentence is a false dilemma?",
+      "choices": [
+        "Either we buy this, or the company will fail.",
+        "The store is open on both Saturday and Sunday.",
+        "Some people like the plan, and others do not.",
+        "If it rains, the game will be moved indoors."
+      ],
+      "correctAnswer": 0,
+      "explanation": "There are surely other days, other software, and other ways to keep a company alive.",
+      "choiceExplanations": [
+        "There are surely other days, other software, and other ways to keep a company alive.",
+        "This is a statement of fact.",
+        "This describes two groups and forces no choice.",
+        "This is a plan with a reason."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for two choices with nothing allowed between them.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-2-q03",
+      "topicId": "lang-3-2",
+      "concept": "common-breaks",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "“This is the best song because no other song is better.” Which flaw does this show?",
+      "choices": [
+        "Straw man",
+        "Post hoc",
+        "Slippery slope",
+        "Circular reasoning"
+      ],
+      "correctAnswer": 3,
+      "explanation": "“No other song is better” means the same thing as “this is the best song.”",
+      "choiceExplanations": [
+        "No opposing view is described.",
+        "No two events are linked.",
+        "Nothing is said to lead to disaster.",
+        "“No other song is better” means the same thing as “this is the best song.”"
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Does the reason tell you anything new?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-2-q04",
+      "topicId": "lang-3-2",
+      "concept": "a-convenient-reason",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "What is the weakness in the argument “If you eat one another, I don’t see why we mayn’t eat you”?",
+      "choices": [
+        "Fish do not really eat other fish.",
+        "Franklin does not tell the reader what kind of fish it was.",
+        "What fish do does not decide what people should do.",
+        "It is based on something that he read in a book."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The reason is about fish, but the conclusion is about human conduct. A step is missing between them.",
+      "choiceExplanations": [
+        "Franklin saw the smaller fish himself.",
+        "It was cod, and it would not matter.",
+        "The reason is about fish, but the conclusion is about human conduct. A step is missing between them.",
+        "The book was the source of the first argument, against eating fish."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Try the same reasoning with another animal habit.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "franklin-autobiography-fish",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Autobiography",
+          "source": "CED Unit 3, skill 5.A: explain whether reasoning supports a claim",
+          "ced_review": "pending",
+          "attribution": "Benjamin Franklin, remembering a sea voyage that he made as a young man. He had given up eating animals, following a writer named Thomas Tryon.",
+          "citation": "Benjamin Franklin, The Autobiography of Benjamin Franklin (written 1771–1790). Project Gutenberg eBook #20203.",
+          "text": "Hitherto I had stuck to my resolution of not eating animal food, and on this occasion I consider'd, with my master Tryon, the taking every fish as a kind of unprovoked murder, since none of them had, or ever could do us any injury that might justify the slaughter. All this seemed very reasonable. But I had formerly been a great lover of fish, and, when this came hot out of the frying-pan, it smelt admirably well. I balanc'd some time between principle and inclination, till I recollected that, when the fish were opened, I saw smaller fish taken out of their stomachs; then thought I, \"If you eat one another, I don't see why we mayn't eat you.\" So I din'd upon cod very heartily, and continued to eat with other people, returning only now and then occasionally to a vegetable diet. So convenient a thing is it to be a reasonable creature, since it enables one to find or make a reason for everything one has a mind to do.",
+          "note": "“Inclination” means a wish or desire. “Din’d” means dined."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-2-q05",
+      "topicId": "lang-3-2",
+      "concept": "a-convenient-reason",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "Which detail best shows that Franklin’s wish came before his reason?",
+      "choices": [
+        "The fish “smelt admirably well” before he recalled what was in their stomachs.",
+        "He had followed the advice of “my master Tryon.”",
+        "He returned “now and then occasionally to a vegetable diet.”",
+        "The crew had caught “a great many” fish while the ship lay still near the island."
+      ],
+      "correctAnswer": 0,
+      "explanation": "He is tempted by the smell first. The useful fact about smaller fish comes to mind afterward.",
+      "choiceExplanations": [
+        "He is tempted by the smell first. The useful fact about smaller fish comes to mind afterward.",
+        "This explains the first position.",
+        "This tells what he did later.",
+        "This is not in the passage, and it says nothing about his reasoning."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Put the events in order.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "franklin-autobiography-fish",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Autobiography",
+          "source": "CED Unit 3, skill 5.A: explain whether reasoning supports a claim",
+          "ced_review": "pending",
+          "attribution": "Benjamin Franklin, remembering a sea voyage that he made as a young man. He had given up eating animals, following a writer named Thomas Tryon.",
+          "citation": "Benjamin Franklin, The Autobiography of Benjamin Franklin (written 1771–1790). Project Gutenberg eBook #20203.",
+          "text": "Hitherto I had stuck to my resolution of not eating animal food, and on this occasion I consider'd, with my master Tryon, the taking every fish as a kind of unprovoked murder, since none of them had, or ever could do us any injury that might justify the slaughter. All this seemed very reasonable. But I had formerly been a great lover of fish, and, when this came hot out of the frying-pan, it smelt admirably well. I balanc'd some time between principle and inclination, till I recollected that, when the fish were opened, I saw smaller fish taken out of their stomachs; then thought I, \"If you eat one another, I don't see why we mayn't eat you.\" So I din'd upon cod very heartily, and continued to eat with other people, returning only now and then occasionally to a vegetable diet. So convenient a thing is it to be a reasonable creature, since it enables one to find or make a reason for everything one has a mind to do.",
+          "note": "“Inclination” means a wish or desire. “Din’d” means dined."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-2-q06",
+      "topicId": "lang-3-2",
+      "concept": "a-convenient-reason",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "What is the point of the last sentence?",
+      "choices": [
+        "Reason always leads people to the truth.",
+        "Animals have the power to reason.",
+        "People should never change their minds.",
+        "People find reasons for what they want."
+      ],
+      "correctAnswer": 3,
+      "explanation": "“Convenient” is the joke. Reason served his appetite and did not guide it.",
+      "choiceExplanations": [
+        "The story shows the reverse.",
+        "The “reasonable creature” is a human being.",
+        "He does not regret the change. He smiles at how it came about.",
+        "“Convenient” is the joke. Reason served his appetite and did not guide it."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Listen to the tone of “so convenient a thing.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "franklin-autobiography-fish",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Autobiography",
+          "source": "CED Unit 3, skill 5.A: explain whether reasoning supports a claim",
+          "ced_review": "pending",
+          "attribution": "Benjamin Franklin, remembering a sea voyage that he made as a young man. He had given up eating animals, following a writer named Thomas Tryon.",
+          "citation": "Benjamin Franklin, The Autobiography of Benjamin Franklin (written 1771–1790). Project Gutenberg eBook #20203.",
+          "text": "Hitherto I had stuck to my resolution of not eating animal food, and on this occasion I consider'd, with my master Tryon, the taking every fish as a kind of unprovoked murder, since none of them had, or ever could do us any injury that might justify the slaughter. All this seemed very reasonable. But I had formerly been a great lover of fish, and, when this came hot out of the frying-pan, it smelt admirably well. I balanc'd some time between principle and inclination, till I recollected that, when the fish were opened, I saw smaller fish taken out of their stomachs; then thought I, \"If you eat one another, I don't see why we mayn't eat you.\" So I din'd upon cod very heartily, and continued to eat with other people, returning only now and then occasionally to a vegetable diet. So convenient a thing is it to be a reasonable creature, since it enables one to find or make a reason for everything one has a mind to do.",
+          "note": "“Inclination” means a wish or desire. “Din’d” means dined."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-2-q07",
+      "topicId": "lang-3-2",
+      "concept": "common-breaks",
+      "difficulty": "medium",
+      "skill": "reasoning-writing",
+      "prompt": "Which sentence of the draft has a false dilemma?",
+      "choices": [
+        "Sentence 2",
+        "Sentence 3",
+        "Sentence 4",
+        "Sentence 6"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A school can care about learning and still find another way to deal with phones.",
+      "choiceExplanations": [
+        "It reports two events.",
+        "It has a flaw, but the flaw is about cause.",
+        "A school can care about learning and still find another way to deal with phones.",
+        "This is a reasonable observation."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for “either.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-phones",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 3, skill 6.A: develop a line of reasoning",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who wants a high school to ban phones at lunch. The schools and the results are made up for practice.",
+          "text": "(1) Our school should ban phones at lunch. (2) Lincoln High banned them last fall, and its test scores went up in the spring. (3) The ban must have raised the scores. (4) Either we ban phones, or we give up on learning. (5) My cousin goes to Lincoln and likes the ban, so students everywhere would like it. (6) At lunch, people who are looking at screens are not talking to one another."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-3-2-q08",
+      "topicId": "lang-3-2",
+      "concept": "fix-it",
+      "difficulty": "medium",
+      "skill": "reasoning-writing",
+      "prompt": "Which fact would do the most to repair the reasoning in sentences 2 and 3?",
+      "choices": [
+        "Lincoln High has more students than the writer’s school.",
+        "Scores stayed the same at similar schools that did not ban phones.",
+        "Lincoln High also hired nine new teachers that fall.",
+        "Many parents at Lincoln High were pleased with the new test scores."
+      ],
+      "correctAnswer": 1,
+      "explanation": "If only the school with the ban improved, it is more likely that the ban made the difference.",
+      "choiceExplanations": [
+        "Size does not show what raised the scores.",
+        "If only the school with the ban improved, it is more likely that the ban made the difference.",
+        "This gives another possible cause and weakens the claim.",
+        "Being pleased does not show a cause."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What would you compare Lincoln High with?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-phones",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 3, skill 6.A: develop a line of reasoning",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who wants a high school to ban phones at lunch. The schools and the results are made up for practice.",
+          "text": "(1) Our school should ban phones at lunch. (2) Lincoln High banned them last fall, and its test scores went up in the spring. (3) The ban must have raised the scores. (4) Either we ban phones, or we give up on learning. (5) My cousin goes to Lincoln and likes the ban, so students everywhere would like it. (6) At lunch, people who are looking at screens are not talking to one another."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-3-2-q09",
+      "topicId": "lang-3-2",
+      "concept": "fix-it",
+      "difficulty": "hard",
+      "skill": "reasoning-writing",
+      "prompt": "Which revision of sentence 5 best fits the evidence that the writer has?",
+      "choices": [
+        "My cousin at Lincoln likes the ban, so it can win over at least some students.",
+        "My cousin at Lincoln likes the ban, which proves that it is popular.",
+        "Everyone at Lincoln likes the ban, as my cousin has told me many times.",
+        "Students everywhere would like the ban if they were as sensible as my cousin."
+      ],
+      "correctAnswer": 0,
+      "explanation": "One case can show that something is possible. It cannot show that it is general.",
+      "choiceExplanations": [
+        "One case can show that something is possible. It cannot show that it is general.",
+        "One person cannot show that something is popular.",
+        "She can speak for herself and not for everyone.",
+        "This insults anyone who disagrees."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Make the claim as small as the evidence.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-phones",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 3, skill 6.A: develop a line of reasoning",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who wants a high school to ban phones at lunch. The schools and the results are made up for practice.",
+          "text": "(1) Our school should ban phones at lunch. (2) Lincoln High banned them last fall, and its test scores went up in the spring. (3) The ban must have raised the scores. (4) Either we ban phones, or we give up on learning. (5) My cousin goes to Lincoln and likes the ban, so students everywhere would like it. (6) At lunch, people who are looking at screens are not talking to one another."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-3-2-q10",
+      "topicId": "lang-3-2",
+      "concept": "common-breaks",
+      "difficulty": "hard",
+      "skill": "reasoning-reading",
+      "prompt": "A mayor says, “My opponent wants to study the bridge before we repair it. She does not care if it falls down.” Which response best explains the flaw?",
+      "choices": [
+        "The mayor uses a fallacy, and so the bridge must be safe.",
+        "The mayor should have given the age of the bridge.",
+        "The mayor gives too few examples of bridges that have fallen.",
+        "He attacks a view that she does not hold."
+      ],
+      "correctAnswer": 3,
+      "explanation": "This is a straw man. The answer says exactly where the words of the opponent were changed.",
+      "choiceExplanations": [
+        "A bad argument does not prove the opposite.",
+        "This might help, but it is not what is wrong with the reasoning.",
+        "He is not generalizing about bridges.",
+        "This is a straw man. The answer says exactly where the words of the opponent were changed."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare what she said with what he says she thinks.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-3-2-quick",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "topicId": "lang-3-2",
+      "title": "Topic 3.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-3-2-q01",
+        "lang-3-2-q02",
+        "lang-3-2-q03"
+      ]
+    },
+    {
+      "id": "lang-3-2-quiz",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "topicId": "lang-3-2",
+      "title": "When Reasoning Breaks topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-3-2-q04",
+        "lang-3-2-q05",
+        "lang-3-2-q06",
+        "lang-3-2-q07",
+        "lang-3-2-q08",
+        "lang-3-2-q09",
+        "lang-3-2-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "common-breaks": {
+      "id": "common-breaks",
+      "title": "Six common breaks.",
+      "section": "common-breaks",
+      "topicId": "lang-3-2"
+    },
+    "a-convenient-reason": {
+      "id": "a-convenient-reason",
+      "title": "A reason for everything.",
+      "section": "a-convenient-reason",
+      "topicId": "lang-3-2"
+    },
+    "fix-it": {
+      "id": "fix-it",
+      "title": "Repair the step.",
+      "section": "fix-it",
+      "topicId": "lang-3-2"
+    }
+  },
+  "assets": {}
+}

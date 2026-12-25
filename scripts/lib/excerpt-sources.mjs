@@ -215,6 +215,46 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["washington-slavery.txt"],
     label: "Project Gutenberg #2376 (Booker T. Washington, Up from Slavery)",
   },
+  "huxley-method-": {
+    files: ["huxley-method.txt"],
+    label:
+      "Project Gutenberg #2923 (T. H. Huxley, lecture III to working men), file 2923.txt",
+  },
+  "franklin-autobiography-": {
+    files: ["franklin-autobiography.txt"],
+    label: "Project Gutenberg #20203 (The Autobiography of Benjamin Franklin)",
+  },
+  "keller-life-": {
+    files: ["keller-life.txt"],
+    label: "Project Gutenberg #2397 (Helen Keller, The Story of My Life)",
+  },
+  "darwin-origin-": {
+    files: ["darwin-origin.txt"],
+    label:
+      "Project Gutenberg #1228 (Charles Darwin, On the Origin of Species, first edition)",
+  },
+  "pinchot-fight-": {
+    files: ["pinchot-fight.txt"],
+    label: "Project Gutenberg #11238 (Gifford Pinchot, The Fight for Conservation)",
+  },
+  "muir-yosemite-": {
+    files: ["muir-yosemite.txt"],
+    label: "Project Gutenberg #7091 (John Muir, The Yosemite)",
+  },
+  "roosevelt-holidays-": {
+    files: ["roosevelt-holidays.txt"],
+    label:
+      "Project Gutenberg #34135 (Theodore Roosevelt, A Book-Lover's Holidays in the Open)",
+  },
+  "norris-guide-": {
+    files: ["norris-guide.txt"],
+    label:
+      "Project Gutenberg #66364 (George A. Algard, Guide to the Norris Geyser Basin)",
+  },
+  "organic-act-1916-": {
+    files: ["organic-act-1916.txt"],
+    label: "nps.gov, NPS Organic Act of 1916 (39 Stat. 535), section 1",
+  },
   "chesterton-": {
     files: ["chesterton-things.txt"],
     label: "Project Gutenberg #11505 (G. K. Chesterton, All Things Considered)",

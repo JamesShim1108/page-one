@@ -40,4 +40,16 @@ export const sources = [
     url: "https://www.albert.io/blog/?p=132117",
     note: "Checked for what makes a thesis defensible and for exam tips.",
   },
+  {
+    id: "fiveable-3",
+    label: "Fiveable: AP English Language Unit 3 review",
+    url: "https://fiveable.me/ap-lang/unit-3",
+    note: "Checked for coverage of reasoning, sources, and methods, and for common mistakes.",
+  },
+  {
+    id: "nps-visits",
+    label: "National Park Service: visitation numbers",
+    url: "https://www.nps.gov/aboutus/visitation-numbers.htm",
+    note: "Recreation visits by year, for the graph in the synthesis essay.",
+  },
 ];

@@ -136,4 +136,169 @@ export const excerpts = {
       "A draft of a paragraph by a student who is writing to the school board. The school and the numbers are made up for practice.",
     text: "(1) Our high school should start at 8:45 instead of 7:30. (2) In a survey of 412 students last fall, 71 percent said that they sleep less than seven hours on school nights. (3) Ms. Ortiz, who teaches first period, told me that “half the room is still asleep when the bell rings.” (4) Some students also have jobs after school. (5) A later start would give students more than an hour in which to sleep.",
   },
+  huxleyApple: {
+    id: "huxley-method-apple",
+    type: "source",
+    sourceType: "primary",
+    kind: "Lecture",
+    source: "CED Unit 3, skill 5.A: describe the line of reasoning",
+    ced_review: "pending",
+    attribution:
+      "T. H. Huxley, an English biologist, speaking to an audience of working men in London in the early 1860s. He wants to show them that scientists think in the same way as everyone else.",
+    citation:
+      "T. H. Huxley, “The Method by Which the Causes of the Present and Past Conditions of Organic Nature Are to Be Discovered” (lecture to working men, London, 1863). Project Gutenberg eBook #2923.",
+    text: 'Suppose you go into a fruiterer\'s shop, wanting an apple,--you take up one, and, on biting it, you find it is sour; you look at it, and see that it is hard and green. You take up another one, and that too is hard, green, and sour. The shopman offers you a third; but, before biting it, you examine it, and find that it is hard and green, and you immediately say that you will not have it, as it must be sour, like those that you have already tried.\n\nNothing can be more simple than that, you think; but if you will take the trouble to analyze and trace out into its logical elements what has been done by the mind, you will be greatly surprised. In the first place, you have performed the operation of Induction. You found that, in two experiences, hardness and greenness in apples go together with sourness. It was so in the first case, and it was confirmed by the second. True, it is a very small basis, but still it is enough to make an induction from; you generalize the facts, and you expect to find sourness in apples where you get hardness and greenness. You found upon that a general law, that all hard and green apples are sour; and that, so far as it goes, is a perfect induction. Well, having got your natural law in this way, when you are offered another apple which you find is hard and green, you say, "All hard and green apples are sour; this apple is hard and green, therefore this apple is sour."',
+    note: "A “fruiterer” sells fruit. “Induction” is reasoning from cases to a general rule.",
+  },
+  franklinFish: {
+    id: "franklin-autobiography-fish",
+    type: "source",
+    sourceType: "primary",
+    kind: "Autobiography",
+    source: "CED Unit 3, skill 5.A: explain whether reasoning supports a claim",
+    ced_review: "pending",
+    attribution:
+      "Benjamin Franklin, remembering a sea voyage that he made as a young man. He had given up eating animals, following a writer named Thomas Tryon.",
+    citation:
+      "Benjamin Franklin, The Autobiography of Benjamin Franklin (written 1771–1790). Project Gutenberg eBook #20203.",
+    text: "Hitherto I had stuck to my resolution of not eating animal food, and on this occasion I consider'd, with my master Tryon, the taking every fish as a kind of unprovoked murder, since none of them had, or ever could do us any injury that might justify the slaughter. All this seemed very reasonable. But I had formerly been a great lover of fish, and, when this came hot out of the frying-pan, it smelt admirably well. I balanc'd some time between principle and inclination, till I recollected that, when the fish were opened, I saw smaller fish taken out of their stomachs; then thought I, \"If you eat one another, I don't see why we mayn't eat you.\" So I din'd upon cod very heartily, and continued to eat with other people, returning only now and then occasionally to a vegetable diet. So convenient a thing is it to be a reasonable creature, since it enables one to find or make a reason for everything one has a mind to do.",
+    note: "“Inclination” means a wish or desire. “Din’d” means dined.",
+  },
+  kellerWater: {
+    id: "keller-life-water",
+    type: "source",
+    sourceType: "primary",
+    kind: "Autobiography",
+    source: "CED Unit 3, skill 5.C: methods of development (narration)",
+    ced_review: "pending",
+    attribution:
+      "Helen Keller, who could neither see nor hear, describing a day in 1887, when she was six. Her teacher, Anne Sullivan, had been spelling words into her hand for weeks. That morning, Keller had broken a doll in anger.",
+    citation:
+      "Helen Keller, The Story of My Life (New York, 1903). Project Gutenberg eBook #2397.",
+    text: 'As the cool stream gushed over one hand she spelled into the other the word water, first slowly, then rapidly. I stood still, my whole attention fixed upon the motions of her fingers. Suddenly I felt a misty consciousness as of something forgotten--a thrill of returning thought; and somehow the mystery of language was revealed to me. I knew then that "w-a-t-e-r" meant the wonderful cool something that was flowing over my hand. That living word awakened my soul, gave it light, hope, joy, set it free! . . .\n\nI left the well-house eager to learn. Everything had a name, and each name gave birth to a new thought. As we returned to the house every object which I touched seemed to quiver with life. That was because I saw everything with the strange, new sight that had come to me. On entering the door I remembered the doll I had broken. I felt my way to the hearth and picked up the pieces. I tried vainly to put them together. Then my eyes filled with tears; for I realized what I had done, and for the first time I felt repentance and sorrow.',
+    note: "“Repentance” means being sorry for what one has done.",
+  },
+  darwinCats: {
+    id: "darwin-origin-cats",
+    type: "source",
+    sourceType: "primary",
+    kind: "Book of science",
+    source: "CED Unit 3, skill 5.C: methods of development (cause and effect)",
+    ced_review: "pending",
+    attribution:
+      "Charles Darwin, explaining how living things in one place depend on one another",
+    citation:
+      "Charles Darwin, On the Origin of Species (London, 1859), chapter 3. Project Gutenberg eBook #1228.",
+    text: 'From experiments which I have tried, I have found that the visits of bees, if not indispensable, are at least highly beneficial to the fertilisation of our clovers; but humble-bees alone visit the common red clover (Trifolium pratense), as other bees cannot reach the nectar. Hence I have very little doubt, that if the whole genus of humble-bees became extinct or very rare in England, the heartsease and red clover would become very rare, or wholly disappear. The number of humble-bees in any district depends in a great degree on the number of field-mice, which destroy their combs and nests; and Mr. H. Newman, who has long attended to the habits of humble-bees, believes that "more than two thirds of them are thus destroyed all over England." Now the number of mice is largely dependent, as every one knows, on the number of cats; and Mr. Newman says, "Near villages and small towns I have found the nests of humble-bees more numerous than elsewhere, which I attribute to the number of cats that destroy the mice." Hence it is quite credible that the presence of a feline animal in large numbers in a district might determine, through the intervention first of mice and then of bees, the frequency of certain flowers in that district!',
+    note: "“Humble-bees” are bumblebees. “Feline” means of the cat family.",
+  },
+  parksAct: {
+    id: "organic-act-1916-purpose",
+    type: "source",
+    sourceType: "primary",
+    kind: "Source A · Law",
+    source: "CED Unit 3, skills 3.A and 4.A: integrate sources",
+    ced_review: "pending",
+    attribution:
+      "Congress of the United States, the act that created the National Park Service, August 25, 1916",
+    citation:
+      "An Act to Establish a National Park Service, and for Other Purposes (39 Stat. 535), section 1. Text from the National Park Service, nps.gov.",
+    text: "The service thus established shall promote and regulate the use of the Federal areas known as national parks, monuments, and reservations hereinafter specified by such means and measures as conform to the fundamental purpose of the said parks, monuments, and reservations, which purpose is to conserve the scenery and the natural and historic objects and the wild life therein and to provide for the enjoyment of the same in such manner and by such means as will leave them unimpaired for the enjoyment of future generations.",
+    note: "“Conform to” means agree with. “Unimpaired” means not damaged.",
+  },
+  parksPinchot: {
+    id: "pinchot-fight-development",
+    type: "source",
+    sourceType: "primary",
+    kind: "Source B · Book",
+    source: "CED Unit 3, skills 3.A and 4.A: integrate sources",
+    ced_review: "pending",
+    attribution:
+      "Gifford Pinchot, the first head of the U.S. Forest Service, in a book about how the nation should use its land, 1910",
+    citation:
+      "Gifford Pinchot, The Fight for Conservation (New York, 1910), chapter 4. Project Gutenberg eBook #11238.",
+    text: "The first great fact about conservation is that it stands for development. There has been a fundamental misconception that conservation means nothing but the husbanding of resources for future generations. There could be no more serious mistake. Conservation does mean provision for the future, but it means also and first of all the recognition of the right of the present generation to the fullest necessary use of all the resources with which this country is so abundantly blessed. Conservation demands the welfare of this generation first, and afterward the welfare of the generations to follow.",
+    note: "“Husbanding” means using with care, or saving.",
+  },
+  parksMuir: {
+    id: "muir-yosemite-dam",
+    type: "source",
+    sourceType: "primary",
+    kind: "Source C · Book",
+    source: "CED Unit 3, skills 3.A and 4.A: integrate sources",
+    ced_review: "pending",
+    attribution:
+      "John Muir, writer and founder of the Sierra Club, arguing against a plan to flood Hetch Hetchy, a valley in Yosemite National Park, to supply water to San Francisco, 1912. He begins by quoting the plan’s supporters.",
+    citation:
+      "John Muir, The Yosemite (New York, 1912), chapter 16. Project Gutenberg eBook #7091.",
+    text: '"Damming and submerging it 175 feet deep would enhance its beauty by forming a crystal-clear lake." Landscape gardens, places of recreation and worship, are never made beautiful by destroying and burying them. . . .\n\nDam Hetch Hetchy! As well dam for water-tanks the people\'s cathedrals and churches, for no holier temple has ever been consecrated by the heart of man.',
+    note: "The dam was built, and it was finished in 1923. “Consecrated” means made holy.",
+  },
+  parksRoosevelt: {
+    id: "roosevelt-holidays-parks",
+    type: "source",
+    sourceType: "primary",
+    kind: "Source D · Book",
+    source: "CED Unit 3, skills 3.A and 4.A: integrate sources",
+    ced_review: "pending",
+    attribution:
+      "Theodore Roosevelt, who had set aside large areas of public land as president, writing about a visit to Arizona, 1916",
+    citation:
+      "Theodore Roosevelt, A Book-Lover’s Holidays in the Open (New York, 1916), chapter 1. Project Gutenberg eBook #34135.",
+    text: "But the average man of small or moderate means can enjoy the vigorous pastime of the chase, and indeed can enjoy wild nature, only if there are good general laws, properly enforced, for the preservation of the game and wild life, and if, furthermore, there are big parks or reserves provided for the use of all our people, like those of the Yellowstone, the Yosemite, and the Colorado.",
+    note: "“The chase” means hunting. “Small or moderate means” means not much money.",
+  },
+  parksVisits: {
+    id: "nps-visits-graph",
+    type: "source",
+    sourceType: "primary",
+    medium: "image",
+    kind: "Source E · Graph",
+    source: "CED Unit 3, skills 3.A and 4.A: integrate sources",
+    ced_review: "pending",
+    attribution:
+      "Recreation visits to National Park Service sites in seven years, in millions. The years are not evenly spaced. Many parks closed for part of 2020, during the pandemic.",
+    citation:
+      "Data: National Park Service, “Visitation Numbers,” nps.gov. Graph drawn by Page One.",
+    assetId: "lang-park-visits",
+    alt: "Bar graph of visits in millions: 0.3 in 1916, 20 in 1941, 135 in 1967, 273 in 1993, 328 in 2019, 237 in 2020, and 332 in 2024.",
+    description:
+      "The bars rise from almost nothing in 1916 to 332 million in 2024, with one drop, in 2020.",
+  },
+  parksGeyser: {
+    id: "norris-guide-geyser",
+    type: "source",
+    sourceType: "primary",
+    kind: "Source F · Trail guide",
+    source: "CED Unit 3, skills 3.A and 4.A: integrate sources",
+    ced_review: "pending",
+    attribution:
+      "George A. Algard, a guide for visitors to the Norris Geyser Basin in Yellowstone National Park",
+    citation:
+      "George A. Algard, Guide to the Norris Geyser Basin (Yellowstone Library and Museum Association). Project Gutenberg eBook #66364.",
+    text: "The death of Ebony Geyser may have been hastened by objects thrown into its vent by thoughtless visitors. This debris is cemented into place by the silica deposited from the water, choking off the vent. Minute Geyser in the Back Basin may have suffered a similar fate.",
+    note: "Silica is a mineral. The hot water leaves it behind as it cools.",
+  },
+  draftPhones: {
+    id: "original-draft-phones",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 3, skill 6.A: develop a line of reasoning",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph by a student who wants a high school to ban phones at lunch. The schools and the results are made up for practice.",
+    text: "(1) Our school should ban phones at lunch. (2) Lincoln High banned them last fall, and its test scores went up in the spring. (3) The ban must have raised the scores. (4) Either we ban phones, or we give up on learning. (5) My cousin goes to Lincoln and likes the ban, so students everywhere would like it. (6) At lunch, people who are looking at screens are not talking to one another.",
+  },
+  draftTrees: {
+    id: "original-draft-trees",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 3, skills 3.A and 4.A: integrate and credit sources",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph for a synthesis essay. The student argues that towns should plant trees along their main streets. The sources and the numbers are made up for practice.",
+    text: "(1) Trees are an investment and not a decoration. (2) “Shaded sidewalks were nine degrees cooler on summer afternoons” (Source A). (3) People stay longer on a street that is shaded, and they spend more. (4) According to Source B, a group of store owners, sales rose by 6 percent in the two years after trees were planted. (5) A street that brings in more money can pay for its own trees. (6) Source C says that roots can crack a sidewalk.",
+  },
 };

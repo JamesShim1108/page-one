@@ -1,0 +1,316 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-3",
+    "courseId": "lang",
+    "number": 3,
+    "title": "Evidence and a Line of Reasoning",
+    "period": "Skills 3.A, 4.A, 5.A, 5.C, 6.A, and 6.C",
+    "status": "ready",
+    "description": "Follow an argument from step to step, find where one breaks, use other people’s work fairly, and write your first synthesis essay.",
+    "quizzes": [
+      {
+        "id": "lang-3-practice",
+        "courseId": "lang",
+        "unitId": "lang-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-3-1-quiz",
+        "title": "The Line of Reasoning topic quiz"
+      },
+      {
+        "id": "lang-3-2-quiz",
+        "title": "When Reasoning Breaks topic quiz"
+      },
+      {
+        "id": "lang-3-3-quiz",
+        "title": "Using and Crediting Sources topic quiz"
+      },
+      {
+        "id": "lang-3-4-quiz",
+        "title": "Cause and Effect, and Stories topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-3-1",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Line of Reasoning",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "An argument is a path. Can your reader follow it from the first step to the last?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-3-frq-1",
+        "title": "How much should a park be used?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-3-frq-2",
+        "title": "A scientist buys an apple",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "lang-3-frq-2",
+    "version": 1,
+    "courseId": "lang",
+    "unitId": "lang-3",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Rhetorical analysis · 6 points",
+    "instructions": "Allow about 40 minutes. Read the prompt twice, plan for five minutes, and then write. Your thesis goes in the first box and the rest of your essay in the second.",
+    "note": "Original practice question in the AP English Language free-response format (6 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "id": "huxley-method-apple",
+        "type": "source",
+        "sourceType": "primary",
+        "kind": "Lecture",
+        "source": "CED Unit 3, skill 5.A: describe the line of reasoning",
+        "ced_review": "pending",
+        "attribution": "T. H. Huxley, an English biologist, speaking to an audience of working men in London in the early 1860s. He wants to show them that scientists think in the same way as everyone else.",
+        "citation": "T. H. Huxley, “The Method by Which the Causes of the Present and Past Conditions of Organic Nature Are to Be Discovered” (lecture to working men, London, 1863). Project Gutenberg eBook #2923.",
+        "text": "Suppose you go into a fruiterer's shop, wanting an apple,--you take up one, and, on biting it, you find it is sour; you look at it, and see that it is hard and green. You take up another one, and that too is hard, green, and sour. The shopman offers you a third; but, before biting it, you examine it, and find that it is hard and green, and you immediately say that you will not have it, as it must be sour, like those that you have already tried.\n\nNothing can be more simple than that, you think; but if you will take the trouble to analyze and trace out into its logical elements what has been done by the mind, you will be greatly surprised. In the first place, you have performed the operation of Induction. You found that, in two experiences, hardness and greenness in apples go together with sourness. It was so in the first case, and it was confirmed by the second. True, it is a very small basis, but still it is enough to make an induction from; you generalize the facts, and you expect to find sourness in apples where you get hardness and greenness. You found upon that a general law, that all hard and green apples are sour; and that, so far as it goes, is a perfect induction. Well, having got your natural law in this way, when you are offered another apple which you find is hard and green, you say, \"All hard and green apples are sour; this apple is hard and green, therefore this apple is sour.\"",
+        "note": "A “fruiterer” sells fruit. “Induction” is reasoning from cases to a general rule."
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Answer the prompt",
+        "text": "Your thesis has to take a position. Repeating the prompt earns nothing."
+      },
+      {
+        "label": "Use short quotations",
+        "text": "A few well-chosen words are better than a long sentence. Then explain them."
+      },
+      {
+        "label": "Say how, and say why",
+        "text": "Most of the points are for commentary: the sentences that link the evidence to your thesis."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Write your thesis. Name what Huxley does and what it achieves with these listeners.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Make a point, show the words or facts, and say how they prove it.",
+        "review": [
+          {
+            "topicId": "lang-3-1",
+            "sectionId": "follow-one",
+            "label": "Follow one"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write the rest of your essay. Use at least two paragraphs, each with evidence and commentary.",
+        "required": true,
+        "rows": 12,
+        "placeholder": "Make a point, show the words or facts, and say how they prove it.",
+        "review": [
+          {
+            "topicId": "lang-3-1",
+            "sectionId": "commentary",
+            "label": "Commentary is the glue"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Thesis",
+        "points": 1,
+        "guidance": "Earn the point for a thesis that you can defend about Huxley’s choices. A list of devices, such as “he uses an example and repetition,” does not earn it."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Evidence",
+        "points": 1,
+        "guidance": "Earn the point if you give specific evidence from the lecture, such as quoted words."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Some commentary",
+        "points": 1,
+        "guidance": "Earn the point if you also explain how some of the evidence relates to your thesis."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) A line of reasoning",
+        "points": 1,
+        "guidance": "Earn the point if every claim has specific evidence and your paragraphs build one line of reasoning."
+      },
+      {
+        "id": "b-p4",
+        "field": "b",
+        "label": "(b) Consistent commentary",
+        "points": 1,
+        "guidance": "Earn the point if you explain throughout how the evidence supports the reasoning, and how more than one choice serves Huxley’s purpose."
+      },
+      {
+        "id": "b-p5",
+        "field": "b",
+        "label": "(b) Sophistication",
+        "points": 1,
+        "guidance": "Earn the point if the whole essay shows a deeper understanding, for example of what it meant to speak in this way to men who had been kept out of science."
+      }
+    ],
+    "modelResponse": "(a) By letting his listeners live through a small event before he explains it, Huxley turns the hard words of science into names for something that they have already done, and so gives them a place in a world that had seemed closed to them.\n\n(b) Huxley opens in a shop and not in a laboratory. “Suppose you go into a fruiterer’s shop, wanting an apple,” he says, and the word “you” does its work at once. Nobody in the hall has to be told what a sour apple tastes like. The sentences are short and move from bite to bite: “hard and green,” then “hard, green, and sour,” then “hard and green” again. The repetition is almost dull, and that is its use. By the third apple, the listeners have refused it in their own minds before Huxley says that they will. They have done the reasoning. He has only described the fruit.\n\nThen he stops and speaks for them. “Nothing can be more simple than that, you think.” He knows that an audience of laborers may expect to be talked down to, and so he says the doubtful thing first and turns it around: if they look closely, they “will be greatly surprised.” What will surprise them is themselves. The compliment is hidden inside a promise, and it gives them a reason to follow him into harder ground.\n\nOnly now does the vocabulary arrive. “You have performed the operation of Induction,” he tells them. The word is grand, but the verb is in the past tense. They are not being asked to learn induction. They are being told that they have finished it. The rest of the paragraph keeps to this pattern, with “you generalize,” “you found,” and “you say,” so that every step of logic belongs to the listener. When he builds the formal argument at the end, “All hard and green apples are sour; this apple is hard and green, therefore this apple is sour,” it has the shape of something from a university, and it is made entirely of apples.\n\nHe also takes care not to flatter too much. Two apples, he admits, are “a very small basis.” The remark makes him sound honest, and it treats the audience as people who can judge evidence. That respect is the deepest persuasion in the passage. Huxley does not bring science down to working men. He shows them that they were standing in it all along.",
+    "alternateModel": "You could organize the essay around the two halves of the passage: how the story wins agreement, and how the explanation spends it.",
+    "commonErrors": [
+      "Retelling the story of the apples. Say what each part does to the audience.",
+      "Calling the example “relatable” and stopping there. Say to whom, and what it allows Huxley to do next.",
+      "Explaining induction instead of explaining why he explains it.",
+      "Forgetting the audience. These listeners matter to almost every choice."
+    ],
+    "title": "A scientist buys an apple",
+    "headline": "Analyze how Huxley leads his listeners through an argument.",
+    "prompt": "In the early 1860s, the biologist T. H. Huxley gave evening lectures in London to an audience of working men. Many of them had left school as children. Read the passage carefully. Write an essay that analyzes the rhetorical choices Huxley makes to persuade his listeners that they already reason as scientists do."
+  }
+}

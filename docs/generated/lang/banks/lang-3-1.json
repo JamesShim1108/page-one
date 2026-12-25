@@ -1,0 +1,602 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-3",
+    "courseId": "lang",
+    "number": 3,
+    "title": "Evidence and a Line of Reasoning",
+    "period": "Skills 3.A, 4.A, 5.A, 5.C, 6.A, and 6.C",
+    "status": "ready",
+    "description": "Follow an argument from step to step, find where one breaks, use other people’s work fairly, and write your first synthesis essay.",
+    "quizzes": [
+      {
+        "id": "lang-3-practice",
+        "courseId": "lang",
+        "unitId": "lang-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-3-1-quiz",
+        "title": "The Line of Reasoning topic quiz"
+      },
+      {
+        "id": "lang-3-2-quiz",
+        "title": "When Reasoning Breaks topic quiz"
+      },
+      {
+        "id": "lang-3-3-quiz",
+        "title": "Using and Crediting Sources topic quiz"
+      },
+      {
+        "id": "lang-3-4-quiz",
+        "title": "Cause and Effect, and Stories topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-3-1",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Line of Reasoning",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "An argument is a path. Can your reader follow it from the first step to the last?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-3-frq-1",
+        "title": "How much should a park be used?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-3-frq-2",
+        "title": "A scientist buys an apple",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-3-1",
+    "courseId": "lang",
+    "unitId": "lang-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "The Line of Reasoning",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "An argument is a path. Can your reader follow it from the first step to the last?"
+  },
+  "framework": null,
+  "contentRevision": "7ba87e2bbf6fceae",
+  "questions": [
+    {
+      "id": "lang-3-1-q01",
+      "topicId": "lang-3-1",
+      "concept": "two-orders",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "What is a line of reasoning?",
+      "choices": [
+        "The sentence that states the writer’s main claim",
+        "The order in which claims and evidence lead to a thesis",
+        "The facts and quotations that a writer collects",
+        "The feeling that a text creates in its readers"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is the path from the first step of an argument to the last.",
+      "choiceExplanations": [
+        "This is the thesis statement.",
+        "It is the path from the first step of an argument to the last.",
+        "This is evidence before it is put to use.",
+        "This is closer to mood."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of a path and not of one point on it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-1-q02",
+      "topicId": "lang-3-1",
+      "concept": "commentary",
+      "difficulty": "easy",
+      "skill": "reasoning-writing",
+      "prompt": "What does commentary do in an essay?",
+      "choices": [
+        "It repeats the evidence in simpler words.",
+        "It gives the reader’s opinion of the writer.",
+        "It lists the sources that the writer used.",
+        "It says how evidence supports a claim."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It answers the reader who asks “so what?”",
+      "choiceExplanations": [
+        "This is summary, and it proves nothing new.",
+        "Commentary is about the argument.",
+        "This is citation.",
+        "It answers the reader who asks “so what?”"
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What does a reader need after a fact?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-3-1-q03",
+      "topicId": "lang-3-1",
+      "concept": "two-orders",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "A writer describes three towns that were flooded and only then says that nobody should build on low land. How is this argument ordered?",
+      "choices": [
+        "From evidence to thesis",
+        "From thesis to evidence",
+        "From problem to joke",
+        "From objection to answer"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The cases come first, and the claim that they support comes last.",
+      "choiceExplanations": [
+        "The cases come first, and the claim that they support comes last.",
+        "The claim comes after the three towns and not before them.",
+        "Nothing here is meant to be funny.",
+        "Nobody’s objection is raised."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Where does the claim appear?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-1-q04",
+      "topicId": "lang-3-1",
+      "concept": "follow-one",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "What is the purpose of the story of the apples in Huxley’s first paragraph?",
+      "choices": [
+        "To warn listeners about dishonest shops",
+        "To prove that green apples are always sour",
+        "To give listeners something to reason about",
+        "To show that listeners know too little science"
+      ],
+      "correctAnswer": 2,
+      "explanation": "He needs a case of reasoning that everyone has lived through, so that he can take it apart.",
+      "choiceExplanations": [
+        "The shopman does nothing wrong.",
+        "The apples are an example, and he calls two of them “a very small basis.”",
+        "He needs a case of reasoning that everyone has lived through, so that he can take it apart.",
+        "He wants to show how much they already do."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does he do with the story in the second paragraph?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "huxley-method-apple",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Lecture",
+          "source": "CED Unit 3, skill 5.A: describe the line of reasoning",
+          "ced_review": "pending",
+          "attribution": "T. H. Huxley, an English biologist, speaking to an audience of working men in London in the early 1860s. He wants to show them that scientists think in the same way as everyone else.",
+          "citation": "T. H. Huxley, “The Method by Which the Causes of the Present and Past Conditions of Organic Nature Are to Be Discovered” (lecture to working men, London, 1863). Project Gutenberg eBook #2923.",
+          "text": "Suppose you go into a fruiterer's shop, wanting an apple,--you take up one, and, on biting it, you find it is sour; you look at it, and see that it is hard and green. You take up another one, and that too is hard, green, and sour. The shopman offers you a third; but, before biting it, you examine it, and find that it is hard and green, and you immediately say that you will not have it, as it must be sour, like those that you have already tried.\n\nNothing can be more simple than that, you think; but if you will take the trouble to analyze and trace out into its logical elements what has been done by the mind, you will be greatly surprised. In the first place, you have performed the operation of Induction. You found that, in two experiences, hardness and greenness in apples go together with sourness. It was so in the first case, and it was confirmed by the second. True, it is a very small basis, but still it is enough to make an induction from; you generalize the facts, and you expect to find sourness in apples where you get hardness and greenness. You found upon that a general law, that all hard and green apples are sour; and that, so far as it goes, is a perfect induction. Well, having got your natural law in this way, when you are offered another apple which you find is hard and green, you say, \"All hard and green apples are sour; this apple is hard and green, therefore this apple is sour.\"",
+          "note": "A “fruiterer” sells fruit. “Induction” is reasoning from cases to a general rule."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-1-q05",
+      "topicId": "lang-3-1",
+      "concept": "follow-one",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "Which best describes how the second paragraph relates to the first?",
+      "choices": [
+        "It gives a second story to support the first.",
+        "It names and explains the steps hidden in the first.",
+        "It admits that the first was not true to life.",
+        "It raises an objection to the first and rejects it."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The first tells what happened in the shop. The second tells “what has been done by the mind.”",
+      "choiceExplanations": [
+        "It goes back over the same story.",
+        "The first tells what happened in the shop. The second tells “what has been done by the mind.”",
+        "He treats the story as something that could happen to anyone.",
+        "“Nothing can be more simple than that, you think” is quickly turned into praise."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The second paragraph uses words such as “In the first place.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "huxley-method-apple",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Lecture",
+          "source": "CED Unit 3, skill 5.A: describe the line of reasoning",
+          "ced_review": "pending",
+          "attribution": "T. H. Huxley, an English biologist, speaking to an audience of working men in London in the early 1860s. He wants to show them that scientists think in the same way as everyone else.",
+          "citation": "T. H. Huxley, “The Method by Which the Causes of the Present and Past Conditions of Organic Nature Are to Be Discovered” (lecture to working men, London, 1863). Project Gutenberg eBook #2923.",
+          "text": "Suppose you go into a fruiterer's shop, wanting an apple,--you take up one, and, on biting it, you find it is sour; you look at it, and see that it is hard and green. You take up another one, and that too is hard, green, and sour. The shopman offers you a third; but, before biting it, you examine it, and find that it is hard and green, and you immediately say that you will not have it, as it must be sour, like those that you have already tried.\n\nNothing can be more simple than that, you think; but if you will take the trouble to analyze and trace out into its logical elements what has been done by the mind, you will be greatly surprised. In the first place, you have performed the operation of Induction. You found that, in two experiences, hardness and greenness in apples go together with sourness. It was so in the first case, and it was confirmed by the second. True, it is a very small basis, but still it is enough to make an induction from; you generalize the facts, and you expect to find sourness in apples where you get hardness and greenness. You found upon that a general law, that all hard and green apples are sour; and that, so far as it goes, is a perfect induction. Well, having got your natural law in this way, when you are offered another apple which you find is hard and green, you say, \"All hard and green apples are sour; this apple is hard and green, therefore this apple is sour.\"",
+          "note": "A “fruiterer” sells fruit. “Induction” is reasoning from cases to a general rule."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-1-q06",
+      "topicId": "lang-3-1",
+      "concept": "follow-one",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "Huxley calls two apples “a very small basis.” What does this add to his line of reasoning?",
+      "choices": [
+        "It shows that the listeners reasoned badly.",
+        "It ends the comparison with science.",
+        "It proves that no rule about apples is possible.",
+        "It admits a limit and seems fair."
+      ],
+      "correctAnswer": 3,
+      "explanation": "By granting that two cases are few, he sounds honest, and he leaves room to talk later about checking a rule.",
+      "choiceExplanations": [
+        "He goes on to call it “a perfect induction,” so far as it goes.",
+        "The comparison has only begun.",
+        "He uses the rule in the next sentence.",
+        "By granting that two cases are few, he sounds honest, and he leaves room to talk later about checking a rule."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Why would a careful speaker point out a weakness?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "huxley-method-apple",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Lecture",
+          "source": "CED Unit 3, skill 5.A: describe the line of reasoning",
+          "ced_review": "pending",
+          "attribution": "T. H. Huxley, an English biologist, speaking to an audience of working men in London in the early 1860s. He wants to show them that scientists think in the same way as everyone else.",
+          "citation": "T. H. Huxley, “The Method by Which the Causes of the Present and Past Conditions of Organic Nature Are to Be Discovered” (lecture to working men, London, 1863). Project Gutenberg eBook #2923.",
+          "text": "Suppose you go into a fruiterer's shop, wanting an apple,--you take up one, and, on biting it, you find it is sour; you look at it, and see that it is hard and green. You take up another one, and that too is hard, green, and sour. The shopman offers you a third; but, before biting it, you examine it, and find that it is hard and green, and you immediately say that you will not have it, as it must be sour, like those that you have already tried.\n\nNothing can be more simple than that, you think; but if you will take the trouble to analyze and trace out into its logical elements what has been done by the mind, you will be greatly surprised. In the first place, you have performed the operation of Induction. You found that, in two experiences, hardness and greenness in apples go together with sourness. It was so in the first case, and it was confirmed by the second. True, it is a very small basis, but still it is enough to make an induction from; you generalize the facts, and you expect to find sourness in apples where you get hardness and greenness. You found upon that a general law, that all hard and green apples are sour; and that, so far as it goes, is a perfect induction. Well, having got your natural law in this way, when you are offered another apple which you find is hard and green, you say, \"All hard and green apples are sour; this apple is hard and green, therefore this apple is sour.\"",
+          "note": "A “fruiterer” sells fruit. “Induction” is reasoning from cases to a general rule."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-1-q07",
+      "topicId": "lang-3-1",
+      "concept": "commentary",
+      "difficulty": "medium",
+      "skill": "reasoning-writing",
+      "prompt": "A student writes, “The bus was late on 14 of 20 days.” Which sentence is the best commentary for an essay that asks for more buses?",
+      "choices": [
+        "The bus was late on more than half of the days.",
+        "Many cities around the world have buses.",
+        "Riders who cannot trust the bus will drive instead.",
+        "I counted the days myself, and it was often raining, so I got quite wet."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It says what lateness leads to, and this is the reason to act.",
+      "choiceExplanations": [
+        "This restates the number in other words.",
+        "This does not use the evidence.",
+        "It says what lateness leads to, and this is the reason to act.",
+        "This tells how the evidence was found."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which one answers “so what?”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-3-1-q08",
+      "topicId": "lang-3-1",
+      "concept": "commentary",
+      "difficulty": "medium",
+      "skill": "reasoning-writing",
+      "prompt": "Which change would most improve a paragraph that has four quotations and no commentary?",
+      "choices": [
+        "Keep two, and explain how each proves the claim.",
+        "Add a fifth quotation from a writer who is more famous.",
+        "Put the longest quotation first.",
+        "Define every difficult word in the four quotations."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Evidence earns little until the writer says how it supports the claim.",
+      "choiceExplanations": [
+        "Evidence earns little until the writer says how it supports the claim.",
+        "The paragraph does not lack evidence.",
+        "A new order does not say what they prove.",
+        "Definitions may help, but they do not connect evidence to a claim."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is missing: more evidence, or more explanation?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-3-1-q09",
+      "topicId": "lang-3-1",
+      "concept": "two-orders",
+      "difficulty": "hard",
+      "skill": "reasoning-writing",
+      "prompt": "A student’s readers are proud of their town’s parade, and she wants to move it to another street. Which plan gives her the best line of reasoning?",
+      "choices": [
+        "Open with the demand, and then list every complaint about the parade",
+        "Say why the parade matters, show whom the old street keeps away, and then propose the new one",
+        "Tell the history of the parade, and let readers guess what she wants",
+        "Describe the new street, describe the old street, and then describe the parade in detail"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each step makes the next one easier to accept: we love it, some are left out, and so let us move it.",
+      "choiceExplanations": [
+        "Complaints will make proud readers defend it.",
+        "Each step makes the next one easier to accept: we love it, some are left out, and so let us move it.",
+        "She never reaches a claim.",
+        "These parts do not lead to one another."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for steps that need one another.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-3-1-q10",
+      "topicId": "lang-3-1",
+      "concept": "follow-one",
+      "difficulty": "hard",
+      "skill": "reasoning-reading",
+      "prompt": "Huxley’s thesis is that scientists and ordinary people reason in the same way. How well does this passage support it?",
+      "choices": [
+        "Fully, because it describes what a scientist does in a laboratory",
+        "Not at all, because apples have nothing to do with science",
+        "Not at all, because the shopman does not agree with the buyer",
+        "In part, because it shows the steps in daily life but not yet in science"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The passage proves half of the comparison. To finish, he must show a scientist taking the same steps.",
+      "choiceExplanations": [
+        "No scientist or laboratory appears in this passage.",
+        "The steps, and not the apples, are what matters.",
+        "His opinion is not given, and it would not matter.",
+        "The passage proves half of the comparison. To finish, he must show a scientist taking the same steps."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A comparison has two sides. Which one is here?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "huxley-method-apple",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Lecture",
+          "source": "CED Unit 3, skill 5.A: describe the line of reasoning",
+          "ced_review": "pending",
+          "attribution": "T. H. Huxley, an English biologist, speaking to an audience of working men in London in the early 1860s. He wants to show them that scientists think in the same way as everyone else.",
+          "citation": "T. H. Huxley, “The Method by Which the Causes of the Present and Past Conditions of Organic Nature Are to Be Discovered” (lecture to working men, London, 1863). Project Gutenberg eBook #2923.",
+          "text": "Suppose you go into a fruiterer's shop, wanting an apple,--you take up one, and, on biting it, you find it is sour; you look at it, and see that it is hard and green. You take up another one, and that too is hard, green, and sour. The shopman offers you a third; but, before biting it, you examine it, and find that it is hard and green, and you immediately say that you will not have it, as it must be sour, like those that you have already tried.\n\nNothing can be more simple than that, you think; but if you will take the trouble to analyze and trace out into its logical elements what has been done by the mind, you will be greatly surprised. In the first place, you have performed the operation of Induction. You found that, in two experiences, hardness and greenness in apples go together with sourness. It was so in the first case, and it was confirmed by the second. True, it is a very small basis, but still it is enough to make an induction from; you generalize the facts, and you expect to find sourness in apples where you get hardness and greenness. You found upon that a general law, that all hard and green apples are sour; and that, so far as it goes, is a perfect induction. Well, having got your natural law in this way, when you are offered another apple which you find is hard and green, you say, \"All hard and green apples are sour; this apple is hard and green, therefore this apple is sour.\"",
+          "note": "A “fruiterer” sells fruit. “Induction” is reasoning from cases to a general rule."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-3-1-quick",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "topicId": "lang-3-1",
+      "title": "Topic 3.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-3-1-q01",
+        "lang-3-1-q02",
+        "lang-3-1-q03"
+      ]
+    },
+    {
+      "id": "lang-3-1-quiz",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "topicId": "lang-3-1",
+      "title": "The Line of Reasoning topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-3-1-q04",
+        "lang-3-1-q05",
+        "lang-3-1-q06",
+        "lang-3-1-q07",
+        "lang-3-1-q08",
+        "lang-3-1-q09",
+        "lang-3-1-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-orders": {
+      "id": "two-orders",
+      "title": "Two ways to walk the path.",
+      "section": "two-orders",
+      "topicId": "lang-3-1"
+    },
+    "follow-one": {
+      "id": "follow-one",
+      "title": "Follow one.",
+      "section": "follow-one",
+      "topicId": "lang-3-1"
+    },
+    "commentary": {
+      "id": "commentary",
+      "title": "Commentary is the glue.",
+      "section": "commentary",
+      "topicId": "lang-3-1"
+    }
+  },
+  "assets": {}
+}

@@ -16,6 +16,10 @@ const kit = courseKit({
     2.1: "Writing for What an Audience Believes",
     2.2: "Choosing Evidence with a Purpose",
     2.3: "The Thesis",
+    3.1: "The Line of Reasoning",
+    3.2: "When Reasoning Breaks",
+    3.3: "Using and Crediting Sources",
+    3.4: "Cause and Effect, and Stories",
   },
   frqStyle: {
     exam: "AP English Language",

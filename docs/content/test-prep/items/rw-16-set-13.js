@@ -415,8 +415,8 @@ export const items = [
         "The author calls for study and does not oppose the plants.",
       ],
       [
-        "Sea life in estuaries is more sensitive to salt than sea life elsewhere.",
-        "This is a detail that explains why study is needed.",
+        "New desalting plants will release large amounts of hot, salty water.",
+        "This is a detail, and it explains why more study is needed.",
       ],
       ["As desalting plants grow, their effects on the sea must be studied.", null],
       [
@@ -424,7 +424,7 @@ export const items = [
         "The water that they release is hot, but how they work is not explained.",
       ],
     ],
-    "The first and last sentences both say that research must go with the plants. The middle gives the reason: hot, salty water can affect sea life.",
+    "The first sentence says that new plants “will in itself require” more study of the ocean. The second gives the reason: the plants will send hot, salty water into it.",
   ),
 
   // ---------- Conventions ----------

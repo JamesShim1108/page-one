@@ -1,0 +1,686 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-3",
+    "courseId": "lang",
+    "number": 3,
+    "title": "Evidence and a Line of Reasoning",
+    "period": "Skills 3.A, 4.A, 5.A, 5.C, 6.A, and 6.C",
+    "status": "ready",
+    "description": "Follow an argument from step to step, find where one breaks, use other people’s work fairly, and write your first synthesis essay.",
+    "quizzes": [
+      {
+        "id": "lang-3-practice",
+        "courseId": "lang",
+        "unitId": "lang-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-3-1-quiz",
+        "title": "The Line of Reasoning topic quiz"
+      },
+      {
+        "id": "lang-3-2-quiz",
+        "title": "When Reasoning Breaks topic quiz"
+      },
+      {
+        "id": "lang-3-3-quiz",
+        "title": "Using and Crediting Sources topic quiz"
+      },
+      {
+        "id": "lang-3-4-quiz",
+        "title": "Cause and Effect, and Stories topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-3-1",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Line of Reasoning",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "An argument is a path. Can your reader follow it from the first step to the last?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-3-frq-1",
+        "title": "How much should a park be used?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-3-frq-2",
+        "title": "A scientist buys an apple",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-3-3",
+    "courseId": "lang",
+    "unitId": "lang-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Using and Crediting Sources",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Bring in a source, make it work for your claim, and say whose it is."
+  },
+  "framework": null,
+  "contentRevision": "0171fbf456828bcd",
+  "questions": [
+    {
+      "id": "lang-3-3-q01",
+      "topicId": "lang-3-3",
+      "concept": "credit",
+      "difficulty": "easy",
+      "skill": "claims-writing",
+      "prompt": "You put an idea from Source C into your own words. What should you do?",
+      "choices": [
+        "Nothing, because the words are yours",
+        "Put quotation marks around it",
+        "Name Source C",
+        "Leave it out, because only quotations count as evidence"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Credit is due for ideas as well as for words.",
+      "choiceExplanations": [
+        "The idea still belongs to the source.",
+        "These are only for the exact words of a source.",
+        "Credit is due for ideas as well as for words.",
+        "A paraphrase is good evidence if it is credited."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Whose idea is it?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-3-3-q02",
+      "topicId": "lang-3-3",
+      "concept": "sandwich",
+      "difficulty": "easy",
+      "skill": "claims-writing",
+      "prompt": "Which sentence introduces its source best?",
+      "choices": [
+        "“The river is dying” (Source B).",
+        "Dr. Lin, who has tested the water for 20 years, warns that “the river is dying” (Source B).",
+        "Source B is a source about the river, and it has a quotation, which is “the river is dying.”",
+        "The river is dying, and everyone agrees."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It says who is speaking and why we should listen.",
+      "choiceExplanations": [
+        "Nobody is named, and the quotation stands alone.",
+        "It says who is speaking and why we should listen.",
+        "This uses many words and does not say who is speaking.",
+        "This gives no credit, and it claims too much."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "After reading it, do you know whom to trust and why?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-3-3-q03",
+      "topicId": "lang-3-3",
+      "concept": "conversation",
+      "difficulty": "easy",
+      "skill": "claims-writing",
+      "prompt": "How should the paragraphs of a synthesis essay be organized?",
+      "choices": [
+        "One paragraph for each source, in order",
+        "The easiest source first and the hardest last",
+        "Quotations first and opinions last",
+        "Around the writer’s own claims"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The sources support your points, and so your points decide the order.",
+      "choiceExplanations": [
+        "This gives summaries and not an argument.",
+        "Difficulty has nothing to do with the argument.",
+        "Each paragraph needs both.",
+        "The sources support your points, and so your points decide the order."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Whose argument is it?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-3-3-q04",
+      "topicId": "lang-3-3",
+      "concept": "sandwich",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "What is the main problem with sentence 2 of the draft?",
+      "choices": [
+        "The quotation is not introduced or explained.",
+        "The quotation does not give its source.",
+        "The quotation is not about trees.",
+        "The quotation disagrees with the claim in sentence 1."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The reader does not know who found this or what it has to do with an investment.",
+      "choiceExplanations": [
+        "The reader does not know who found this or what it has to do with an investment.",
+        "It says “(Source A).”",
+        "“Shaded” refers to the trees.",
+        "It could support the claim if it were explained."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What comes just before and just after the quotation?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-trees",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate and credit sources",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph for a synthesis essay. The student argues that towns should plant trees along their main streets. The sources and the numbers are made up for practice.",
+          "text": "(1) Trees are an investment and not a decoration. (2) “Shaded sidewalks were nine degrees cooler on summer afternoons” (Source A). (3) People stay longer on a street that is shaded, and they spend more. (4) According to Source B, a group of store owners, sales rose by 6 percent in the two years after trees were planted. (5) A street that brings in more money can pay for its own trees. (6) Source C says that roots can crack a sidewalk."
+        }
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-3-3-q05",
+      "topicId": "lang-3-3",
+      "concept": "credit",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "Which sentence of the draft most needs a source?",
+      "choices": [
+        "Sentence 1",
+        "Sentence 3",
+        "Sentence 5",
+        "Sentence 6"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It says as a fact that people stay longer and spend more. A reader will ask how the writer knows.",
+      "choiceExplanations": [
+        "This is the writer’s own claim.",
+        "It says as a fact that people stay longer and spend more. A reader will ask how the writer knows.",
+        "This is commentary, the writer’s own reasoning.",
+        "It already names Source C."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which one states a fact that could be looked up?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-trees",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate and credit sources",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph for a synthesis essay. The student argues that towns should plant trees along their main streets. The sources and the numbers are made up for practice.",
+          "text": "(1) Trees are an investment and not a decoration. (2) “Shaded sidewalks were nine degrees cooler on summer afternoons” (Source A). (3) People stay longer on a street that is shaded, and they spend more. (4) According to Source B, a group of store owners, sales rose by 6 percent in the two years after trees were planted. (5) A street that brings in more money can pay for its own trees. (6) Source C says that roots can crack a sidewalk."
+        }
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-3-3-q06",
+      "topicId": "lang-3-3",
+      "concept": "conversation",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "Which sentence, added after sentence 6, would best serve the argument?",
+      "choices": [
+        "Source C is therefore wrong and should not be believed by anyone in the town.",
+        "Roots are the part of a tree that takes in water.",
+        "Fixing a sidewalk costs money, but the new sales bring in far more.",
+        "This shows that trees are a decoration after all."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It accepts the problem and shows that the claim still stands.",
+      "choiceExplanations": [
+        "This dismisses the source without a reason.",
+        "This is true and does not help.",
+        "It accepts the problem and shows that the claim still stands.",
+        "This gives up the claim in sentence 1."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Answer the objection, and come back to “investment.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-trees",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate and credit sources",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph for a synthesis essay. The student argues that towns should plant trees along their main streets. The sources and the numbers are made up for practice.",
+          "text": "(1) Trees are an investment and not a decoration. (2) “Shaded sidewalks were nine degrees cooler on summer afternoons” (Source A). (3) People stay longer on a street that is shaded, and they spend more. (4) According to Source B, a group of store owners, sales rose by 6 percent in the two years after trees were planted. (5) A street that brings in more money can pay for its own trees. (6) Source C says that roots can crack a sidewalk."
+        }
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-3-3-q07",
+      "topicId": "lang-3-3",
+      "concept": "conversation",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "On which point do Pinchot and Muir most clearly disagree?",
+      "choices": [
+        "Whether the United States has natural resources",
+        "Whether future generations matter at all",
+        "Whether a lake can be beautiful",
+        "Whether land should be used by people living now"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Pinchot wants “the fullest necessary use” for “this generation first.” For Muir, some places are too sacred to be put to use.",
+      "choiceExplanations": [
+        "Both take this for granted.",
+        "Pinchot puts them second, but he does not ignore them.",
+        "Muir rejects this lake, and Pinchot does not speak of lakes.",
+        "Pinchot wants “the fullest necessary use” for “this generation first.” For Muir, some places are too sacred to be put to use."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the main verb of each argument: to use, or to protect?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "pinchot-fight-development",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Source B · Book",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate sources",
+          "ced_review": "pending",
+          "attribution": "Gifford Pinchot, the first head of the U.S. Forest Service, in a book about how the nation should use its land, 1910",
+          "citation": "Gifford Pinchot, The Fight for Conservation (New York, 1910), chapter 4. Project Gutenberg eBook #11238.",
+          "text": "The first great fact about conservation is that it stands for development. There has been a fundamental misconception that conservation means nothing but the husbanding of resources for future generations. There could be no more serious mistake. Conservation does mean provision for the future, but it means also and first of all the recognition of the right of the present generation to the fullest necessary use of all the resources with which this country is so abundantly blessed. Conservation demands the welfare of this generation first, and afterward the welfare of the generations to follow.",
+          "note": "“Husbanding” means using with care, or saving."
+        },
+        {
+          "id": "muir-yosemite-dam",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Source C · Book",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate sources",
+          "ced_review": "pending",
+          "attribution": "John Muir, writer and founder of the Sierra Club, arguing against a plan to flood Hetch Hetchy, a valley in Yosemite National Park, to supply water to San Francisco, 1912. He begins by quoting the plan’s supporters.",
+          "citation": "John Muir, The Yosemite (New York, 1912), chapter 16. Project Gutenberg eBook #7091.",
+          "text": "\"Damming and submerging it 175 feet deep would enhance its beauty by forming a crystal-clear lake.\" Landscape gardens, places of recreation and worship, are never made beautiful by destroying and burying them. . . .\n\nDam Hetch Hetchy! As well dam for water-tanks the people's cathedrals and churches, for no holier temple has ever been consecrated by the heart of man.",
+          "note": "The dam was built, and it was finished in 1923. “Consecrated” means made holy."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-3-3-q08",
+      "topicId": "lang-3-3",
+      "concept": "conversation",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "Muir quotes the supporters of the dam. What does this let him do?",
+      "choices": [
+        "Answer their claim about beauty directly",
+        "Show that he has come to agree with them",
+        "Prove that the water of the valley is clean",
+        "Avoid giving any view of his own"
+      ],
+      "correctAnswer": 0,
+      "explanation": "He states their best point, that a lake would add beauty, and then says that beauty is never made “by destroying.”",
+      "choiceExplanations": [
+        "He states their best point, that a lake would add beauty, and then says that beauty is never made “by destroying.”",
+        "His next sentence rejects what they say.",
+        "Water quality is not discussed here.",
+        "He gives his view with great force."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look at what comes right after the quotation.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "pinchot-fight-development",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Source B · Book",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate sources",
+          "ced_review": "pending",
+          "attribution": "Gifford Pinchot, the first head of the U.S. Forest Service, in a book about how the nation should use its land, 1910",
+          "citation": "Gifford Pinchot, The Fight for Conservation (New York, 1910), chapter 4. Project Gutenberg eBook #11238.",
+          "text": "The first great fact about conservation is that it stands for development. There has been a fundamental misconception that conservation means nothing but the husbanding of resources for future generations. There could be no more serious mistake. Conservation does mean provision for the future, but it means also and first of all the recognition of the right of the present generation to the fullest necessary use of all the resources with which this country is so abundantly blessed. Conservation demands the welfare of this generation first, and afterward the welfare of the generations to follow.",
+          "note": "“Husbanding” means using with care, or saving."
+        },
+        {
+          "id": "muir-yosemite-dam",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Source C · Book",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate sources",
+          "ced_review": "pending",
+          "attribution": "John Muir, writer and founder of the Sierra Club, arguing against a plan to flood Hetch Hetchy, a valley in Yosemite National Park, to supply water to San Francisco, 1912. He begins by quoting the plan’s supporters.",
+          "citation": "John Muir, The Yosemite (New York, 1912), chapter 16. Project Gutenberg eBook #7091.",
+          "text": "\"Damming and submerging it 175 feet deep would enhance its beauty by forming a crystal-clear lake.\" Landscape gardens, places of recreation and worship, are never made beautiful by destroying and burying them. . . .\n\nDam Hetch Hetchy! As well dam for water-tanks the people's cathedrals and churches, for no holier temple has ever been consecrated by the heart of man.",
+          "note": "The dam was built, and it was finished in 1923. “Consecrated” means made holy."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-3-3-q09",
+      "topicId": "lang-3-3",
+      "concept": "conversation",
+      "difficulty": "hard",
+      "skill": "claims-writing",
+      "prompt": "Which sentence best puts the two sources into conversation?",
+      "choices": [
+        "Pinchot wrote a book in 1910, and Muir wrote one in 1912.",
+        "Pinchot is about conservation (Source B). Muir is about a dam (Source C).",
+        "When Pinchot asks for “the fullest necessary use” of land (Source B), Muir would ask who decides what is necessary (Source C).",
+        "Pinchot and Muir both make good points, and it is hard to say who is right about this difficult subject (Sources B and C)."
+      ],
+      "correctAnswer": 2,
+      "explanation": "One source answers a word in the other, and the writer shows where the dispute lies.",
+      "choiceExplanations": [
+        "The dates do not connect the ideas.",
+        "Two summaries side by side are not a conversation.",
+        "One source answers a word in the other, and the writer shows where the dispute lies.",
+        "This names no idea and takes no position."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "In a conversation, one speaker responds to another.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "pinchot-fight-development",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Source B · Book",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate sources",
+          "ced_review": "pending",
+          "attribution": "Gifford Pinchot, the first head of the U.S. Forest Service, in a book about how the nation should use its land, 1910",
+          "citation": "Gifford Pinchot, The Fight for Conservation (New York, 1910), chapter 4. Project Gutenberg eBook #11238.",
+          "text": "The first great fact about conservation is that it stands for development. There has been a fundamental misconception that conservation means nothing but the husbanding of resources for future generations. There could be no more serious mistake. Conservation does mean provision for the future, but it means also and first of all the recognition of the right of the present generation to the fullest necessary use of all the resources with which this country is so abundantly blessed. Conservation demands the welfare of this generation first, and afterward the welfare of the generations to follow.",
+          "note": "“Husbanding” means using with care, or saving."
+        },
+        {
+          "id": "muir-yosemite-dam",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Source C · Book",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate sources",
+          "ced_review": "pending",
+          "attribution": "John Muir, writer and founder of the Sierra Club, arguing against a plan to flood Hetch Hetchy, a valley in Yosemite National Park, to supply water to San Francisco, 1912. He begins by quoting the plan’s supporters.",
+          "citation": "John Muir, The Yosemite (New York, 1912), chapter 16. Project Gutenberg eBook #7091.",
+          "text": "\"Damming and submerging it 175 feet deep would enhance its beauty by forming a crystal-clear lake.\" Landscape gardens, places of recreation and worship, are never made beautiful by destroying and burying them. . . .\n\nDam Hetch Hetchy! As well dam for water-tanks the people's cathedrals and churches, for no holier temple has ever been consecrated by the heart of man.",
+          "note": "The dam was built, and it was finished in 1923. “Consecrated” means made holy."
+        }
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-3-3-q10",
+      "topicId": "lang-3-3",
+      "concept": "credit",
+      "difficulty": "hard",
+      "skill": "claims-writing",
+      "prompt": "A student writes, “Conservation is really about using resources for the people who are alive today.” Pinchot’s passage is Source B. What is the best judgment of this sentence?",
+      "choices": [
+        "It is fine, because it has no words from Pinchot.",
+        "It is Pinchot’s idea in new words, so it needs credit.",
+        "It is common knowledge, so it needs no credit.",
+        "It misreads Pinchot, who wants to save everything."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Without “Pinchot argues” or “(Source B),” the student seems to claim the idea.",
+      "choiceExplanations": [
+        "The idea is his main claim.",
+        "Without “Pinchot argues” or “(Source B),” the student seems to claim the idea.",
+        "Pinchot himself says that people have misunderstood this.",
+        "He calls that view a “serious mistake.”"
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare it with Pinchot’s first and last sentences.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "pinchot-fight-development",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Source B · Book",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate sources",
+          "ced_review": "pending",
+          "attribution": "Gifford Pinchot, the first head of the U.S. Forest Service, in a book about how the nation should use its land, 1910",
+          "citation": "Gifford Pinchot, The Fight for Conservation (New York, 1910), chapter 4. Project Gutenberg eBook #11238.",
+          "text": "The first great fact about conservation is that it stands for development. There has been a fundamental misconception that conservation means nothing but the husbanding of resources for future generations. There could be no more serious mistake. Conservation does mean provision for the future, but it means also and first of all the recognition of the right of the present generation to the fullest necessary use of all the resources with which this country is so abundantly blessed. Conservation demands the welfare of this generation first, and afterward the welfare of the generations to follow.",
+          "note": "“Husbanding” means using with care, or saving."
+        },
+        {
+          "id": "muir-yosemite-dam",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Source C · Book",
+          "source": "CED Unit 3, skills 3.A and 4.A: integrate sources",
+          "ced_review": "pending",
+          "attribution": "John Muir, writer and founder of the Sierra Club, arguing against a plan to flood Hetch Hetchy, a valley in Yosemite National Park, to supply water to San Francisco, 1912. He begins by quoting the plan’s supporters.",
+          "citation": "John Muir, The Yosemite (New York, 1912), chapter 16. Project Gutenberg eBook #7091.",
+          "text": "\"Damming and submerging it 175 feet deep would enhance its beauty by forming a crystal-clear lake.\" Landscape gardens, places of recreation and worship, are never made beautiful by destroying and burying them. . . .\n\nDam Hetch Hetchy! As well dam for water-tanks the people's cathedrals and churches, for no holier temple has ever been consecrated by the heart of man.",
+          "note": "The dam was built, and it was finished in 1923. “Consecrated” means made holy."
+        }
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-3-3-quick",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "topicId": "lang-3-3",
+      "title": "Topic 3.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-3-3-q01",
+        "lang-3-3-q02",
+        "lang-3-3-q03"
+      ]
+    },
+    {
+      "id": "lang-3-3-quiz",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "topicId": "lang-3-3",
+      "title": "Using and Crediting Sources topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-3-3-q04",
+        "lang-3-3-q05",
+        "lang-3-3-q06",
+        "lang-3-3-q07",
+        "lang-3-3-q08",
+        "lang-3-3-q09",
+        "lang-3-3-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "sandwich": {
+      "id": "sandwich",
+      "title": "Introduce, quote, explain.",
+      "section": "sandwich",
+      "topicId": "lang-3-3"
+    },
+    "credit": {
+      "id": "credit",
+      "title": "Credit every borrowed idea.",
+      "section": "credit",
+      "topicId": "lang-3-3"
+    },
+    "conversation": {
+      "id": "conversation",
+      "title": "Make the sources talk.",
+      "section": "conversation",
+      "topicId": "lang-3-3"
+    }
+  },
+  "assets": {}
+}

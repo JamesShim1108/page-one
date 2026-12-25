@@ -1,0 +1,630 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-3",
+    "courseId": "lang",
+    "number": 3,
+    "title": "Evidence and a Line of Reasoning",
+    "period": "Skills 3.A, 4.A, 5.A, 5.C, 6.A, and 6.C",
+    "status": "ready",
+    "description": "Follow an argument from step to step, find where one breaks, use other people’s work fairly, and write your first synthesis essay.",
+    "quizzes": [
+      {
+        "id": "lang-3-practice",
+        "courseId": "lang",
+        "unitId": "lang-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-3-4",
+            "questionIds": [
+              "lang-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "lang-3-2",
+            "questionIds": [
+              "lang-3-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-3-3",
+            "questionIds": [
+              "lang-3-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-3-1",
+            "questionIds": [
+              "lang-3-1-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-3-1-quiz",
+        "title": "The Line of Reasoning topic quiz"
+      },
+      {
+        "id": "lang-3-2-quiz",
+        "title": "When Reasoning Breaks topic quiz"
+      },
+      {
+        "id": "lang-3-3-quiz",
+        "title": "Using and Crediting Sources topic quiz"
+      },
+      {
+        "id": "lang-3-4-quiz",
+        "title": "Cause and Effect, and Stories topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-3-1",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Line of Reasoning",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "An argument is a path. Can your reader follow it from the first step to the last?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-3-frq-1",
+        "title": "How much should a park be used?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-3-frq-2",
+        "title": "A scientist buys an apple",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-3-4",
+    "courseId": "lang",
+    "unitId": "lang-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Cause and Effect, and Stories",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Two ways to build an argument: show what leads to what, or tell what happened and what it meant."
+  },
+  "framework": null,
+  "contentRevision": "3196db1ff57c203c",
+  "questions": [
+    {
+      "id": "lang-3-4-q01",
+      "topicId": "lang-3-4",
+      "concept": "methods",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "A writer traces how one closed factory led to empty shops, lower taxes, and a shorter school year. Which method is this?",
+      "choices": [
+        "Narration",
+        "Definition",
+        "Description",
+        "Cause and effect"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each loss is shown to bring about the next.",
+      "choiceExplanations": [
+        "The events are linked as causes and not told as one person’s story.",
+        "No term is explained.",
+        "The writer does not paint a picture of one thing.",
+        "Each loss is shown to bring about the next."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What do the words “led to” tell you?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-4-q02",
+      "topicId": "lang-3-4",
+      "concept": "story",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "What does narration in an argument need besides events?",
+      "choices": [
+        "Reflection on what the events mean",
+        "At least three characters",
+        "A surprise at the end",
+        "Events that nobody has heard of before"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Reflection links the story to the claim.",
+      "choiceExplanations": [
+        "Reflection links the story to the claim.",
+        "One person is enough.",
+        "This may be fun, but it is not required.",
+        "A common event can make a strong point."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What turns a story into evidence?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-4-q03",
+      "topicId": "lang-3-4",
+      "concept": "chain",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "In Darwin’s passage, what do the mice do to the bees?",
+      "choices": [
+        "They carry pollen to the bees’ flowers.",
+        "They keep cats away from the nests.",
+        "They destroy the bees’ combs and nests.",
+        "They eat the clover that the bees need."
+      ],
+      "correctAnswer": 2,
+      "explanation": "This is the middle link: with more mice, there are fewer bees.",
+      "choiceExplanations": [
+        "Bees carry the pollen.",
+        "Cats hunt the mice.",
+        "This is the middle link: with more mice, there are fewer bees.",
+        "The passage does not say that mice eat clover."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the sentence that begins “The number of humble-bees.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "darwin-origin-cats",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Book of science",
+          "source": "CED Unit 3, skill 5.C: methods of development (cause and effect)",
+          "ced_review": "pending",
+          "attribution": "Charles Darwin, explaining how living things in one place depend on one another",
+          "citation": "Charles Darwin, On the Origin of Species (London, 1859), chapter 3. Project Gutenberg eBook #1228.",
+          "text": "From experiments which I have tried, I have found that the visits of bees, if not indispensable, are at least highly beneficial to the fertilisation of our clovers; but humble-bees alone visit the common red clover (Trifolium pratense), as other bees cannot reach the nectar. Hence I have very little doubt, that if the whole genus of humble-bees became extinct or very rare in England, the heartsease and red clover would become very rare, or wholly disappear. The number of humble-bees in any district depends in a great degree on the number of field-mice, which destroy their combs and nests; and Mr. H. Newman, who has long attended to the habits of humble-bees, believes that \"more than two thirds of them are thus destroyed all over England.\" Now the number of mice is largely dependent, as every one knows, on the number of cats; and Mr. Newman says, \"Near villages and small towns I have found the nests of humble-bees more numerous than elsewhere, which I attribute to the number of cats that destroy the mice.\" Hence it is quite credible that the presence of a feline animal in large numbers in a district might determine, through the intervention first of mice and then of bees, the frequency of certain flowers in that district!",
+          "note": "“Humble-bees” are bumblebees. “Feline” means of the cat family."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-4-q04",
+      "topicId": "lang-3-4",
+      "concept": "chain",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "What is the effect of telling the chain from the flowers back to the cats?",
+      "choices": [
+        "It proves that flowers appeared on earth before cats.",
+        "It leads readers by steps to an unlikely conclusion.",
+        "It hides the weak evidence for the role of the bees.",
+        "It shows that Darwin was not sure where to begin."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Readers accept bees, then mice, and then cats. The odd claim comes only when it has support.",
+      "choiceExplanations": [
+        "The passage is not about which came first in history.",
+        "Readers accept bees, then mice, and then cats. The odd claim comes only when it has support.",
+        "He gives his own experiments on the bees at the start.",
+        "The order is clear, since each link depends on the next."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Imagine the passage with its last sentence first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "darwin-origin-cats",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Book of science",
+          "source": "CED Unit 3, skill 5.C: methods of development (cause and effect)",
+          "ced_review": "pending",
+          "attribution": "Charles Darwin, explaining how living things in one place depend on one another",
+          "citation": "Charles Darwin, On the Origin of Species (London, 1859), chapter 3. Project Gutenberg eBook #1228.",
+          "text": "From experiments which I have tried, I have found that the visits of bees, if not indispensable, are at least highly beneficial to the fertilisation of our clovers; but humble-bees alone visit the common red clover (Trifolium pratense), as other bees cannot reach the nectar. Hence I have very little doubt, that if the whole genus of humble-bees became extinct or very rare in England, the heartsease and red clover would become very rare, or wholly disappear. The number of humble-bees in any district depends in a great degree on the number of field-mice, which destroy their combs and nests; and Mr. H. Newman, who has long attended to the habits of humble-bees, believes that \"more than two thirds of them are thus destroyed all over England.\" Now the number of mice is largely dependent, as every one knows, on the number of cats; and Mr. Newman says, \"Near villages and small towns I have found the nests of humble-bees more numerous than elsewhere, which I attribute to the number of cats that destroy the mice.\" Hence it is quite credible that the presence of a feline animal in large numbers in a district might determine, through the intervention first of mice and then of bees, the frequency of certain flowers in that district!",
+          "note": "“Humble-bees” are bumblebees. “Feline” means of the cat family."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-4-q05",
+      "topicId": "lang-3-4",
+      "concept": "chain",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "Why does Darwin quote Mr. Newman?",
+      "choices": [
+        "To support links that he did not test",
+        "To show that experts disagree about bees",
+        "To make fun of people who study small animals",
+        "To describe the experiments on clover"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Darwin studied how bees visit flowers. Newman knew about mice and nests.",
+      "choiceExplanations": [
+        "Darwin studied how bees visit flowers. Newman knew about mice and nests.",
+        "Newman’s words support Darwin.",
+        "He says with respect that Newman “has long attended to” them.",
+        "Darwin did those himself."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which facts come from Darwin, and which from Newman?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "darwin-origin-cats",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Book of science",
+          "source": "CED Unit 3, skill 5.C: methods of development (cause and effect)",
+          "ced_review": "pending",
+          "attribution": "Charles Darwin, explaining how living things in one place depend on one another",
+          "citation": "Charles Darwin, On the Origin of Species (London, 1859), chapter 3. Project Gutenberg eBook #1228.",
+          "text": "From experiments which I have tried, I have found that the visits of bees, if not indispensable, are at least highly beneficial to the fertilisation of our clovers; but humble-bees alone visit the common red clover (Trifolium pratense), as other bees cannot reach the nectar. Hence I have very little doubt, that if the whole genus of humble-bees became extinct or very rare in England, the heartsease and red clover would become very rare, or wholly disappear. The number of humble-bees in any district depends in a great degree on the number of field-mice, which destroy their combs and nests; and Mr. H. Newman, who has long attended to the habits of humble-bees, believes that \"more than two thirds of them are thus destroyed all over England.\" Now the number of mice is largely dependent, as every one knows, on the number of cats; and Mr. Newman says, \"Near villages and small towns I have found the nests of humble-bees more numerous than elsewhere, which I attribute to the number of cats that destroy the mice.\" Hence it is quite credible that the presence of a feline animal in large numbers in a district might determine, through the intervention first of mice and then of bees, the frequency of certain flowers in that district!",
+          "note": "“Humble-bees” are bumblebees. “Feline” means of the cat family."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-4-q06",
+      "topicId": "lang-3-4",
+      "concept": "story",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "What is the main purpose of Keller’s story about the water?",
+      "choices": [
+        "To teach readers how to spell with their hands",
+        "To complain that her teacher was too strict",
+        "To describe a well-house on a summer day",
+        "To show when she first understood words"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Before this, spelling was a game for her fingers. Now “everything had a name.”",
+      "choiceExplanations": [
+        "She mentions the spelling but does not explain how it is done.",
+        "The teacher’s act brings her joy.",
+        "The place is only the setting.",
+        "Before this, spelling was a game for her fingers. Now “everything had a name.”"
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What does she know at the end that she did not know at the start?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "keller-life-water",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Autobiography",
+          "source": "CED Unit 3, skill 5.C: methods of development (narration)",
+          "ced_review": "pending",
+          "attribution": "Helen Keller, who could neither see nor hear, describing a day in 1887, when she was six. Her teacher, Anne Sullivan, had been spelling words into her hand for weeks. That morning, Keller had broken a doll in anger.",
+          "citation": "Helen Keller, The Story of My Life (New York, 1903). Project Gutenberg eBook #2397.",
+          "text": "As the cool stream gushed over one hand she spelled into the other the word water, first slowly, then rapidly. I stood still, my whole attention fixed upon the motions of her fingers. Suddenly I felt a misty consciousness as of something forgotten--a thrill of returning thought; and somehow the mystery of language was revealed to me. I knew then that \"w-a-t-e-r\" meant the wonderful cool something that was flowing over my hand. That living word awakened my soul, gave it light, hope, joy, set it free! . . .\n\nI left the well-house eager to learn. Everything had a name, and each name gave birth to a new thought. As we returned to the house every object which I touched seemed to quiver with life. That was because I saw everything with the strange, new sight that had come to me. On entering the door I remembered the doll I had broken. I felt my way to the hearth and picked up the pieces. I tried vainly to put them together. Then my eyes filled with tears; for I realized what I had done, and for the first time I felt repentance and sorrow.",
+          "note": "“Repentance” means being sorry for what one has done."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-4-q07",
+      "topicId": "lang-3-4",
+      "concept": "story",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "Why does Keller return to the broken doll at the end?",
+      "choices": [
+        "To show that the doll could easily be repaired",
+        "To show that language has changed what she can feel",
+        "To explain how the doll came to be broken",
+        "To suggest that her teacher should have hidden the doll"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The same broken doll now brings “repentance and sorrow” for the first time. She has changed, and the doll has not.",
+      "choiceExplanations": [
+        "She tries “vainly” to put it together.",
+        "The same broken doll now brings “repentance and sorrow” for the first time. She has changed, and the doll has not.",
+        "The note before the passage tells this, and she does not explain it here.",
+        "The teacher is not mentioned at the end."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Notice the words “for the first time.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "keller-life-water",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Autobiography",
+          "source": "CED Unit 3, skill 5.C: methods of development (narration)",
+          "ced_review": "pending",
+          "attribution": "Helen Keller, who could neither see nor hear, describing a day in 1887, when she was six. Her teacher, Anne Sullivan, had been spelling words into her hand for weeks. That morning, Keller had broken a doll in anger.",
+          "citation": "Helen Keller, The Story of My Life (New York, 1903). Project Gutenberg eBook #2397.",
+          "text": "As the cool stream gushed over one hand she spelled into the other the word water, first slowly, then rapidly. I stood still, my whole attention fixed upon the motions of her fingers. Suddenly I felt a misty consciousness as of something forgotten--a thrill of returning thought; and somehow the mystery of language was revealed to me. I knew then that \"w-a-t-e-r\" meant the wonderful cool something that was flowing over my hand. That living word awakened my soul, gave it light, hope, joy, set it free! . . .\n\nI left the well-house eager to learn. Everything had a name, and each name gave birth to a new thought. As we returned to the house every object which I touched seemed to quiver with life. That was because I saw everything with the strange, new sight that had come to me. On entering the door I remembered the doll I had broken. I felt my way to the hearth and picked up the pieces. I tried vainly to put them together. Then my eyes filled with tears; for I realized what I had done, and for the first time I felt repentance and sorrow.",
+          "note": "“Repentance” means being sorry for what one has done."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-4-q08",
+      "topicId": "lang-3-4",
+      "concept": "methods",
+      "difficulty": "medium",
+      "skill": "reasoning-writing",
+      "prompt": "A student wants to persuade the city that a new highway will harm a small neighborhood. Which plan uses cause and effect best?",
+      "choices": [
+        "Define “highway,” and then define “neighborhood.”",
+        "Describe the houses, the trees, and the corner store.",
+        "Show that the road will close the store, and that older residents will lose their only shop.",
+        "Tell about the day when the student’s own family moved into the neighborhood ten years ago."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Each step leads to the next, and the last one is a harm that the city should care about.",
+      "choiceExplanations": [
+        "This is definition.",
+        "This is description.",
+        "Each step leads to the next, and the last one is a harm that the city should care about.",
+        "This is narration, and it does not deal with the highway."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for steps joined by “and then, because of this.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-3-4-q09",
+      "topicId": "lang-3-4",
+      "concept": "chain",
+      "difficulty": "hard",
+      "skill": "reasoning-reading",
+      "prompt": "Darwin writes that it is “quite credible” that cats “might determine” the frequency of flowers. What does this wording do?",
+      "choices": [
+        "It admits that the whole chain is only a joke.",
+        "It claims that cats are the only cause.",
+        "It shows that he has no evidence at all.",
+        "It fits the claim to the evidence."
+      ],
+      "correctAnswer": 3,
+      "explanation": "He has support for each link but has not tested the whole chain, and his words say so.",
+      "choiceExplanations": [
+        "The tone has some humor, but the evidence is serious.",
+        "“Might” claims much less than this.",
+        "He has just given evidence for each link.",
+        "He has support for each link but has not tested the whole chain, and his words say so."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare “might determine” with “determines.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "darwin-origin-cats",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Book of science",
+          "source": "CED Unit 3, skill 5.C: methods of development (cause and effect)",
+          "ced_review": "pending",
+          "attribution": "Charles Darwin, explaining how living things in one place depend on one another",
+          "citation": "Charles Darwin, On the Origin of Species (London, 1859), chapter 3. Project Gutenberg eBook #1228.",
+          "text": "From experiments which I have tried, I have found that the visits of bees, if not indispensable, are at least highly beneficial to the fertilisation of our clovers; but humble-bees alone visit the common red clover (Trifolium pratense), as other bees cannot reach the nectar. Hence I have very little doubt, that if the whole genus of humble-bees became extinct or very rare in England, the heartsease and red clover would become very rare, or wholly disappear. The number of humble-bees in any district depends in a great degree on the number of field-mice, which destroy their combs and nests; and Mr. H. Newman, who has long attended to the habits of humble-bees, believes that \"more than two thirds of them are thus destroyed all over England.\" Now the number of mice is largely dependent, as every one knows, on the number of cats; and Mr. Newman says, \"Near villages and small towns I have found the nests of humble-bees more numerous than elsewhere, which I attribute to the number of cats that destroy the mice.\" Hence it is quite credible that the presence of a feline animal in large numbers in a district might determine, through the intervention first of mice and then of bees, the frequency of certain flowers in that district!",
+          "note": "“Humble-bees” are bumblebees. “Feline” means of the cat family."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-3-4-q10",
+      "topicId": "lang-3-4",
+      "concept": "story",
+      "difficulty": "hard",
+      "skill": "reasoning-writing",
+      "prompt": "A student ends a paragraph with, “I finally finished the race, and everyone cheered.” Her thesis is that failure teaches more than success. Which sentence should come next?",
+      "choices": [
+        "It was the best day of my life, and I will always remember it.",
+        "The race was five kilometers long, and it began at eight.",
+        "But I learned more from the two races that I did not finish.",
+        "Everyone should run a race at least once, because running is good for the heart and for the mind."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It reflects on the story and ties it to the thesis about failure.",
+      "choiceExplanations": [
+        "This is a feeling with no link to failure.",
+        "This adds facts that the argument does not need.",
+        "It reflects on the story and ties it to the thesis about failure.",
+        "This is a different claim."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which one could begin with “This shows that failure…”?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-3-4-quick",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "topicId": "lang-3-4",
+      "title": "Topic 3.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-3-4-q01",
+        "lang-3-4-q02",
+        "lang-3-4-q03"
+      ]
+    },
+    {
+      "id": "lang-3-4-quiz",
+      "courseId": "lang",
+      "unitId": "lang-3",
+      "topicId": "lang-3-4",
+      "title": "Cause and Effect, and Stories topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-3-4-q04",
+        "lang-3-4-q05",
+        "lang-3-4-q06",
+        "lang-3-4-q07",
+        "lang-3-4-q08",
+        "lang-3-4-q09",
+        "lang-3-4-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "methods": {
+      "id": "methods",
+      "title": "Methods of development.",
+      "section": "methods",
+      "topicId": "lang-3-4"
+    },
+    "chain": {
+      "id": "chain",
+      "title": "A chain of causes.",
+      "section": "chain",
+      "topicId": "lang-3-4"
+    },
+    "story": {
+      "id": "story",
+      "title": "A story with a point.",
+      "section": "story",
+      "topicId": "lang-3-4"
+    }
+  },
+  "assets": {}
+}

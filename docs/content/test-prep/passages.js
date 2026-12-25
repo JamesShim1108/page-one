@@ -1932,7 +1932,7 @@ export const passages = [
   },
   {
     id: "tp-p-usgs-missouri-after",
-    text: "The advancing ice front blocked one after another of the northward-flowing streams of the region, diverting them eastward along the ice front. Shonkin Sag, north of the Highwood Mountains near Great Falls, Mont., is an abandoned diversion channel of the Missouri River, occupied when the ice front stood close to the north slopes of the Highwoods. Much of the present course of the Missouri River from Great Falls, Mont., to Kansas City, Mo., was established as an ice-marginal channel, and the east-flowing part of the Little Missouri River in North Dakota was formed in the same way.",
+    text: "The advancing ice front blocked one after another of the northward-flowing streams of the region, diverting them eastward along the ice front. Shonkin Sag, north of the Highwood Mountains near Great Falls, Mont., is an abandoned diversion channel of the Missouri River, occupied when the ice front stood close to the north slopes of the Highwoods.",
     source: trimble,
   },
   {
@@ -1987,7 +1987,7 @@ export const passages = [
   },
   {
     id: "tp-p-aec-desalting",
-    text: "The installation of new and larger desalting plants will in itself require extensive additional oceanographic research. By the nature of their operation these plants will be discharging considerable volumes of heated water with a salt content higher than that of the sea. Throughout the ocean, but particularly in the estuaries, sea life is sensitive to the concentration of ocean salts and temperature. Studies of the effect of such discharges will be an essential part of any large-scale desalination program.",
+    text: "The installation of new and larger desalting plants will in itself require extensive additional oceanographic research. By the nature of their operation these plants will be discharging considerable volumes of heated water with a salt content higher than that of the sea.",
     source: hull,
   },
   {
