@@ -23,6 +23,7 @@ import {
 } from "../docs/app/test-prep/engine.js";
 import {
   itemView,
+  keepShortMath,
   testPrepIndexPage,
   testPrepTestPage,
 } from "../docs/app/test-prep/views.js";
@@ -1206,4 +1207,13 @@ test("test pages link to the full-length test only when it can be built", async 
     })),
   };
   assert.doesNotMatch(testPrepTestPage({ testPrep: index, test: notReady }), /mode=full/);
+});
+
+test("a short math statement does not break across lines", () => {
+  const shown = (text) => keepShortMath(text).replaceAll("\u00a0", "_");
+  assert.equal(shown("40x + 65y ≥ 1,800 and y ≥ 10"), "40x + 65y ≥ 1,800 and y_≥_10");
+  assert.equal(shown("If g(3) = 14, find"), "If g(3)_=_14, find");
+  // Longer expressions keep ordinary spaces so that they can still wrap.
+  for (const text of ["y = 7x − 2", "x = 3 + y", "2x + y = 17"])
+    assert.equal(shown(text), text);
 });

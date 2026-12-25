@@ -5654,6 +5654,2104 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-math-s11-001",
+      "skillId": "math-statistical-claims",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "All residents of the library’s town"
+        },
+        {
+          "id": "B",
+          "text": "All 2,600 of the library’s cardholders"
+        },
+        {
+          "id": "C",
+          "text": "Only the 80 cardholders who were asked"
+        },
+        {
+          "id": "D",
+          "text": "All people who have a card at any library"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "Residents without a card had no chance of being chosen.",
+        "C": "A random sample lets the results reach beyond the sample.",
+        "D": "People with cards at other libraries were not in the group sampled."
+      },
+      "stem": "A librarian chose 80 of a library’s 2,600 cardholders at random and asked each one how many books they had borrowed in the past month. To which group can the results best be applied?",
+      "explanation": "The sample was chosen at random from the 2,600 cardholders, so that is the group that it represents.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-002",
+      "skillId": "math-statistical-claims",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Straw will increase the bean harvest on any farm in the world."
+        },
+        {
+          "id": "B",
+          "text": "The plots with straw had better soil before the study began."
+        },
+        {
+          "id": "C",
+          "text": "Straw caused an increase in the bean harvest in this field."
+        },
+        {
+          "id": "D",
+          "text": "Straw and a larger harvest are related, but nothing can be said about cause."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "Other farms may differ in soil and weather, and they were not sampled.",
+        "B": "Random assignment makes such a difference unlikely.",
+        "D": "The plots were assigned at random, so a conclusion about cause is allowed."
+      },
+      "stem": "A farmer divided a field into 48 equal plots. She chose 24 of the plots at random and covered their soil with straw, and she left the other 24 bare. All of the plots were watered in the same way. At harvest, the plots with straw produced significantly more beans. Which conclusion is best supported?",
+      "explanation": "Random assignment supports a claim about cause, and it holds for the plots that were studied.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-003",
+      "skillId": "math-statistical-claims",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ask the 60 students who come to the library after school on Monday."
+        },
+        {
+          "id": "B",
+          "text": "Send a survey to all students and use the first 60 that are returned."
+        },
+        {
+          "id": "C",
+          "text": "Ask 60 students chosen at random from those in advanced classes."
+        },
+        {
+          "id": "D",
+          "text": "Ask 60 students chosen at random from a list of all students."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "Students who stay to study may do more homework than most.",
+        "B": "Students who answer quickly may differ from those who do not.",
+        "C": "This is random, but only within one group of students."
+      },
+      "stem": "A school wants to estimate the mean number of hours that its 1,200 students spend on homework each week. Which method is most likely to give a sample that represents all of the students?",
+      "explanation": "Every student has the same chance of being chosen, so no kind of student is favored.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-004",
+      "skillId": "math-statistical-claims",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Randomly assigning the adults to own a dog or not to own one"
+        },
+        {
+          "id": "B",
+          "text": "Choosing a larger random sample of adults in the country"
+        },
+        {
+          "id": "C",
+          "text": "Choosing the adults at random from more than one country"
+        },
+        {
+          "id": "D",
+          "text": "Measuring the minutes walked with a device and not a survey"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "A larger sample gives a better estimate, but it is still not an experiment.",
+        "C": "This widens the group and still does not deal with cause.",
+        "D": "Better measurement does not remove other differences between the groups."
+      },
+      "stem": "In a study, 1,500 adults were chosen at random from all adults in a country. Each was asked whether they own a dog and how many minutes they walk on a typical day. Dog owners walked 22 more minutes, on average, than the others did. Which change to the study would be needed in order to conclude that owning a dog causes people to walk more?",
+      "explanation": "People who choose to own a dog may already like to walk, and only random assignment would rule this out.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-005",
+      "skillId": "math-statistical-claims",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The course caused faster typing for people like these volunteers."
+        },
+        {
+          "id": "B",
+          "text": "The course would cause faster typing for all adults."
+        },
+        {
+          "id": "C",
+          "text": "The course has no effect, because the people were volunteers."
+        },
+        {
+          "id": "D",
+          "text": "The first group typed faster than the second before the course."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "The volunteers were not a random sample of all adults.",
+        "C": "Volunteers limit who the result applies to, and not whether there was an effect.",
+        "D": "Random assignment makes the groups similar at the start."
+      },
+      "stem": "To test an online typing course, a company advertised for volunteers, and 90 people signed up. The company randomly assigned 45 of them to take the course and 45 to receive no training. After a month, the first group typed significantly faster, on average. Which statement is best supported?",
+      "explanation": "Random assignment supports cause, but volunteers do not represent all adults.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-006",
+      "skillId": "math-inference",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "In a random sample of 120 trees in a park, 18 have a certain disease. The park has 3,000 trees. Based on the sample, how many trees in the park would be expected to have the disease?",
+      "acceptedAnswers": [
+        "450"
+      ],
+      "explanation": "In the sample, 18/120 = 0.15 of the trees have the disease, and 0.15(3,000) = 450.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-007",
+      "skillId": "math-inference",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Every employee’s trip takes between 25 and 31 minutes."
+        },
+        {
+          "id": "B",
+          "text": "It is plausible that the mean trip for all employees is between 25 and 31 minutes."
+        },
+        {
+          "id": "C",
+          "text": "The mean trip for all employees is exactly 28 minutes."
+        },
+        {
+          "id": "D",
+          "text": "The mean trip for all employees cannot be more than 28 minutes."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The margin of error is about the mean and not about each person.",
+        "C": "An estimate from a sample is not exact.",
+        "D": "Values up to 31 are plausible."
+      },
+      "stem": "From a random sample of a company’s 6,000 employees, the mean one-way trip to work is estimated to be 28 minutes, with a margin of error of 3 minutes. Which is the most appropriate conclusion?",
+      "explanation": "The margin of error gives a range of plausible values for the mean of the whole group: 28 − 3 to 28 + 3.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-008",
+      "skillId": "math-inference",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A random sample of 160 of the 2,400 seats in a stadium was inspected. Of those inspected, 7.5% needed repair. Based on the sample, what is the best estimate of the number of seats in the stadium that do not need repair?",
+      "acceptedAnswers": [
+        "2220"
+      ],
+      "explanation": "If 7.5% need repair, then 92.5% do not, and 0.925(2,400) = 2,220.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-009",
+      "skillId": "math-inference",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Using a random sample of 300 voters from the same city"
+        },
+        {
+          "id": "B",
+          "text": "Using 2,500 voters who volunteer on a website"
+        },
+        {
+          "id": "C",
+          "text": "Using a random sample of 2,500 voters from the same city"
+        },
+        {
+          "id": "D",
+          "text": "Using a random sample of 625 voters from a smaller city"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "A smaller sample gives a larger margin of error.",
+        "B": "Volunteers are not a random sample, so the margin of error would not be meaningful.",
+        "D": "The size of the sample matters, and it has not changed."
+      },
+      "stem": "A pollster used a random sample of 625 voters to estimate the percentage of a city’s voters who support a plan. The margin of error was 4 percentage points. She wants a smaller margin of error for her next estimate. Which change is most likely to produce one?",
+      "explanation": "A larger random sample gives a more precise estimate, so its margin of error is smaller.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-010",
+      "skillId": "math-one-variable-data",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "2.15"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "Only 7 of the 20 games had 1 goal or fewer, so the middle games come later.",
+        "C": "This is the mean.",
+        "D": "This is the mode, the number of goals that occurs most often."
+      },
+      "stem": "The bar graph shows the number of goals that a hockey team scored in each of 20 games. What is the median number of goals per game?",
+      "figure": {
+        "type": "bars",
+        "alt": "Bar graph of the number of games by goals scored: 0 goals, 2 games; 1 goal, 5 games; 2 goals, 4 games; 3 goals, 6 games; 4 goals, 3 games.",
+        "y": {
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "label": "Number of games"
+        },
+        "categories": [
+          "0 goals",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "series": [
+          {
+            "name": "Games",
+            "values": [
+              2,
+              5,
+              4,
+              6,
+              3
+            ]
+          }
+        ]
+      },
+      "explanation": "The median is the mean of the 10th and 11th values. The first 2 + 5 = 7 values are 0 or 1, and values 8 through 11 are all 2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-011",
+      "skillId": "math-one-variable-data",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "Data set P has 8 numbers with a mean of 15. Data set Q has 12 numbers with a mean of 20. What is the mean of all 20 numbers?",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "explanation": "The sums are 8(15) = 120 and 12(20) = 240, so the mean is 360/20 = 18.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-012",
+      "skillId": "math-one-variable-data",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The mean"
+        },
+        {
+          "id": "B",
+          "text": "The range"
+        },
+        {
+          "id": "C",
+          "text": "The standard deviation"
+        },
+        {
+          "id": "D",
+          "text": "The median"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The sum rises by 100, so the mean rises by 4.",
+        "B": "The greatest value rises and the least value does not, so the range rises.",
+        "C": "One value is now much farther from the rest, so the spread is greater."
+      },
+      "stem": "A list of 25 different positive integers has a greatest value of 90. The greatest value is replaced by 190. Which of the following must be the same for the new list as for the original list?",
+      "explanation": "The median is the 13th value in order, and changing the 25th value to a greater one does not move it.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-013",
+      "skillId": "math-one-variable-data",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This subtracts the first value from the last one.",
+        "C": "This is the median.",
+        "D": "This is the greatest value, and the least has not been subtracted."
+      },
+      "stem": "The table shows the low temperature, in degrees Fahrenheit, on each of 6 nights. What is the range of the temperatures?",
+      "table": {
+        "title": "Low temperatures",
+        "data": "illustrative",
+        "columns": [
+          "Night",
+          "Low (°F)"
+        ],
+        "rows": [
+          [
+            "1",
+            "31"
+          ],
+          [
+            "2",
+            "28"
+          ],
+          [
+            "3",
+            "40"
+          ],
+          [
+            "4",
+            "35"
+          ],
+          [
+            "5",
+            "26"
+          ],
+          [
+            "6",
+            "33"
+          ]
+        ]
+      },
+      "explanation": "The range is the greatest value minus the least: 40 − 26 = 14.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-014",
+      "skillId": "math-one-variable-data",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The mean of 4 consecutive even integers is 31. What is the greatest of the integers?",
+      "acceptedAnswers": [
+        "34"
+      ],
+      "explanation": "The integers are spaced evenly around the mean: 28, 30, 32, 34. Their sum is 124, and 124/4 = 31.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-015",
+      "skillId": "math-two-variable-data",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This is close to the prediction for 300 pages.",
+        "B": "This is the weight of the book with 350 pages.",
+        "D": "This is the weight of the book with 450 pages."
+      },
+      "stem": "The scatterplot shows the number of pages and the weight, in ounces, of 7 paperback books, along with a line of best fit. Which is closest to the weight, in ounces, that the line predicts for a book with 400 pages?",
+      "figure": {
+        "type": "plot",
+        "alt": "Scatterplot of weight against pages, with a line of best fit from (0, 2) to (500, 17). The points are (100, 5.5), (150, 6), (200, 8.5), (250, 9), (300, 11.5), (350, 12), and (450, 16).",
+        "x": {
+          "min": 0,
+          "max": 500,
+          "step": 100,
+          "label": "Pages"
+        },
+        "y": {
+          "min": 0,
+          "max": 18,
+          "step": 2,
+          "label": "Weight (ounces)"
+        },
+        "points": [
+          [
+            100,
+            5.5
+          ],
+          [
+            150,
+            6
+          ],
+          [
+            200,
+            8.5
+          ],
+          [
+            250,
+            9
+          ],
+          [
+            300,
+            11.5
+          ],
+          [
+            350,
+            12
+          ],
+          [
+            450,
+            16
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                500,
+                17
+              ]
+            ]
+          }
+        ]
+      },
+      "explanation": "At 400 on the horizontal axis, the line is at a height of 14.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-016",
+      "skillId": "math-two-variable-data",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Decreasing exponential"
+        },
+        {
+          "id": "B",
+          "text": "Decreasing linear"
+        },
+        {
+          "id": "C",
+          "text": "Increasing exponential"
+        },
+        {
+          "id": "D",
+          "text": "Increasing linear"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "The dollars lost each year would have to be the same, and here they get smaller.",
+        "C": "The value falls each year.",
+        "D": "The value falls each year, and by different amounts."
+      },
+      "stem": "The value of a machine is $20,000 when it is new. At the end of each year, its value is 15% less than it was at the end of the year before. Which type of function best models the value of the machine as a function of the number of years since it was new?",
+      "explanation": "The value is multiplied by the same number, 0.85, each year, which is exponential, and 0.85 is less than 1.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-017",
+      "skillId": "math-two-variable-data",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A line of best fit for the relationship between the age of a tree, x, in years, and its height, y, in feet, passes through (4, 13) and (12, 31). A certain tree is 10 years old, and its height is 3 feet less than the height that the line predicts. What is the height, in feet, of this tree?",
+      "acceptedAnswers": [
+        "23.5",
+        "47/2"
+      ],
+      "explanation": "The slope is 18/8 = 2.25. At x = 10, the line predicts 13 + 2.25(6) = 26.5, and 26.5 − 3 = 23.5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-018",
+      "skillId": "math-percentages",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "A bakery sold 240 rolls on Friday. On Saturday, it sold 35% more rolls than on Friday. How many rolls did it sell on Saturday?",
+      "acceptedAnswers": [
+        "324"
+      ],
+      "explanation": "Selling 35% more means 1.35 times as many, and 1.35(240) = 324.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-019",
+      "skillId": "math-percentages",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "b = 1.80a"
+        },
+        {
+          "id": "B",
+          "text": "b = 0.20a"
+        },
+        {
+          "id": "C",
+          "text": "b = a/0.80"
+        },
+        {
+          "id": "D",
+          "text": "b = a/1.80"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This gives a in terms of b with the letters switched.",
+        "B": "This treats 180% as 80% less.",
+        "C": "This divides by 0.80 and not by 1.80."
+      },
+      "stem": "The positive number a is 180% of the number b. Which equation gives b in terms of a?",
+      "explanation": "a = 1.80b, so dividing both sides by 1.80 gives b = a/1.80.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-020",
+      "skillId": "math-percentages",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In a group of students, 60% play a sport, and 45% of those who play a sport also play an instrument. If 81 students in the group play both, how many students are in the group?",
+      "acceptedAnswers": [
+        "300"
+      ],
+      "explanation": "The share who do both is 0.60(0.45) = 0.27 of the group. If 0.27n = 81, then n = 300.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-021",
+      "skillId": "math-ratios-rates",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "120"
+        },
+        {
+          "id": "D",
+          "text": "360"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the number of pages in 1 minute.",
+        "B": "This adds 5 to 45, as if each extra minute gave 1 page.",
+        "D": "This multiplies 45 by 8 without dividing by 3."
+      },
+      "stem": "A printer prints 45 pages in 3 minutes. At this rate, how many pages does it print in 8 minutes?",
+      "explanation": "The rate is 45/3 = 15 pages per minute, and 15(8) = 120.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-022",
+      "skillId": "math-ratios-rates",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A tank already holds 140 liters of water. One hose adds 12 liters per minute, and a second hose adds 8 liters per minute. If both hoses are opened at the same time, how many minutes will it take for the tank to hold 500 liters?",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "explanation": "The tank needs 500 − 140 = 360 more liters. Together, the hoses add 20 liters per minute, and 360/20 = 18.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-023",
+      "skillId": "math-ratios-rates",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The density of a type of wood is 0.6 gram per cubic centimeter. A block of this wood is a rectangular prism that is 20 centimeters long and 5 centimeters wide, and its mass is 0.9 kilogram. What is the height, in centimeters, of the block? (1 kilogram = 1,000 grams)",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "The mass is 900 grams, so the volume is 900/0.6 = 1,500 cubic centimeters. The height is 1,500/(20 × 5) = 15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-024",
+      "skillId": "math-probability",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0.36"
+        },
+        {
+          "id": "B",
+          "text": "0.45"
+        },
+        {
+          "id": "C",
+          "text": "0.60"
+        },
+        {
+          "id": "D",
+          "text": "0.80"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This divides 72 by all 200 people, but only the 120 in the city could be chosen.",
+        "B": "This is the share of all people who take the bus.",
+        "D": "This divides 72 by the 90 people who take the bus."
+      },
+      "stem": "The table shows the results of a survey of 200 people about how they usually travel to work. If one of the people who live in the city is chosen at random, what is the probability that this person takes the bus?",
+      "table": {
+        "title": "Travel to work",
+        "data": "illustrative",
+        "columns": [
+          "Home",
+          "Bus",
+          "Car",
+          "Total"
+        ],
+        "rows": [
+          [
+            "City",
+            "72",
+            "48",
+            "120"
+          ],
+          [
+            "Suburb",
+            "18",
+            "62",
+            "80"
+          ],
+          [
+            "Total",
+            "90",
+            "110",
+            "200"
+          ]
+        ]
+      },
+      "explanation": "The person is chosen from the 120 who live in the city, and 72 of them take the bus: 72/120 = 0.60.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-025",
+      "skillId": "math-probability",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A greenhouse has 50 ferns and some other plants. If one of the ferns is chosen at random, the probability that it has spots is 0.3. If one of the plants with spots is chosen at random, the probability that it is a fern is 0.6. How many plants with spots are not ferns?",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "There are 0.3(50) = 15 ferns with spots. They are 0.6 of all the plants with spots, so there are 15/0.6 = 25 of those, and 25 − 15 = 10 are not ferns.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-026",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "40x + 65y ≤ 1,800 and y ≥ 10"
+        },
+        {
+          "id": "B",
+          "text": "40x + 65y ≥ 1,800 and y ≥ 10"
+        },
+        {
+          "id": "C",
+          "text": "40x + 65y ≤ 1,800 and y ≤ 10"
+        },
+        {
+          "id": "D",
+          "text": "65x + 40y ≤ 1,800 and x ≥ 10"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "rationales": {
+        "B": "“At most” means that the weight is less than or equal to 1,800.",
+        "C": "“At least 10” means 10 or more.",
+        "D": "This switches the weights of the two kinds of crates."
+      },
+      "stem": "A truck can carry at most 1,800 pounds. It will carry x crates of apples that weigh 40 pounds each and y crates of melons that weigh 65 pounds each. There must be at least 10 crates of melons. Which system of inequalities represents this situation?",
+      "explanation": "The total weight is 40x + 65y, and it can be no more than 1,800. “At least 10” melon crates means y ≥ 10.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-027",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "Ana has scored 82, 91, 77, and 88 on four tests. What is the least whole-number score that she can earn on the fifth test so that the mean of all five scores is at least 85?",
+      "acceptedAnswers": [
+        "87"
+      ],
+      "explanation": "The five scores must add to at least 5(85) = 425. The first four add to 338, and 425 − 338 = 87.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-028",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "If (3/4)x − 5 = (1/2)x + 4, what is the value of x?",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "explanation": "Subtract (1/2)x from both sides and add 5: (1/4)x = 9, so x = 36.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-029",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "−18"
+        },
+        {
+          "id": "B",
+          "text": "−6"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "rationales": {
+        "B": "This leaves out the multiplication by a.",
+        "C": "This is the value of a.",
+        "D": "Distributing a to −6 gives a negative number."
+      },
+      "stem": "The equation a(x − 6) = 3x + b is true for every value of x, where a and b are constants. What is the value of b?",
+      "explanation": "The left side is ax − 6a. To match 3x + b for every x, a must be 3, and b must be −6(3) = −18.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-030",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "−8"
+        },
+        {
+          "id": "B",
+          "text": "−5"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This uses 6 steps of −3 from x = 1, and there are only 5.",
+        "C": "This subtracts 9 again, although x rises by 5 and not by 3.",
+        "D": "This moves only one step of −3 from 10."
+      },
+      "stem": "The table shows three values of x and the corresponding values of y, where k is a constant. There is a linear relationship between x and y. What is the value of k?",
+      "table": {
+        "title": "Values of x and y",
+        "data": "illustrative",
+        "columns": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "−2",
+            "19"
+          ],
+          [
+            "1",
+            "10"
+          ],
+          [
+            "6",
+            "k"
+          ]
+        ]
+      },
+      "explanation": "From x = −2 to x = 1, y falls by 9, so the slope is −3. From x = 1 to x = 6, y falls by 15, to −5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-031",
+      "skillId": "math-linear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The cost rises by $135 for every 4 hours."
+        },
+        {
+          "id": "B",
+          "text": "Renting the hall for 135 hours costs $4."
+        },
+        {
+          "id": "C",
+          "text": "The cleaning fee for a rental of 4 hours is $135."
+        },
+        {
+          "id": "D",
+          "text": "Renting the hall for 4 hours costs $135 in all."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The 135 includes the fee, and the cost rises by only $50 for every 4 hours.",
+        "B": "This switches the input and the output.",
+        "C": "The fee is the part that does not depend on n, which is $85."
+      },
+      "stem": "The function C(n) = 85 + 12.50n gives the cost, in dollars, of renting a hall for n hours, including a cleaning fee. Which is the best interpretation of C(4) = 135 in this context?",
+      "explanation": "The input 4 is the number of hours, and the output 135 is the total cost in dollars.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-032",
+      "skillId": "math-linear-functions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "For the linear function g, g(3) = 14 and g(x + 4) = g(x) + 10 for every value of x. What is the value of g(9)?",
+      "acceptedAnswers": [
+        "29"
+      ],
+      "explanation": "When x rises by 4, the value rises by 10, so the slope is 2.5. Then g(9) = 14 + 6(2.5) = 29.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-033",
+      "skillId": "math-linear-systems",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "At a school fair, 3 hot dogs and 2 drinks cost $17, and 5 hot dogs and 2 drinks cost $25. All hot dogs have the same price, and so do all drinks. What is the price, in dollars, of one drink?",
+      "acceptedAnswers": [
+        "2.5",
+        "2.50",
+        "5/2"
+      ],
+      "explanation": "Subtracting the first total from the second gives 2 hot dogs for $8, so each costs $4. Then 2 drinks cost 17 − 12 = $5, or $2.50 each.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-034",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The product of two consecutive positive odd integers is 195. What is the greater of the two integers?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "If n is the lesser integer, then n(n + 2) = 195, so n² + 2n − 195 = 0 and (n − 13)(n + 15) = 0. The positive solution is 13, so the greater integer is 15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-035",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "y = x² − 6x + 14\ny = 2x + k\n\nIn the given system of equations, k is a constant. The graphs of the equations meet at exactly one point in the xy-plane. What is the value of k?",
+      "acceptedAnswers": [
+        "-2"
+      ],
+      "explanation": "Setting the expressions equal gives x² − 8x + (14 − k) = 0. There is one solution when 64 − 4(14 − k) = 0, so 14 − k = 16 and k = −2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-036",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(5, 5)"
+        },
+        {
+          "id": "B",
+          "text": "(−1, 7)"
+        },
+        {
+          "id": "C",
+          "text": "(5, 7)"
+        },
+        {
+          "id": "D",
+          "text": "(−1, 5)"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "Replacing x with x + 3 moves a graph to the left and not to the right.",
+        "B": "Subtracting 1 moves the graph down and not up.",
+        "C": "Both moves are in the wrong direction."
+      },
+      "stem": "The graph of y = f(x) is a parabola with its vertex at the marked point. What is the vertex of the graph of y = f(x + 3) − 1?",
+      "figure": {
+        "type": "plot",
+        "alt": "A parabola that opens downward, with its vertex marked at (2, 6). It passes through (0, 2) and (4, 2).",
+        "x": {
+          "min": -4,
+          "max": 7,
+          "step": 1,
+          "label": "x"
+        },
+        "y": {
+          "min": -4,
+          "max": 8,
+          "step": 1,
+          "label": "y"
+        },
+        "points": [
+          [
+            2,
+            6
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                -1.1,
+                -3.61
+              ],
+              [
+                -1.0483,
+                -3.2923
+              ],
+              [
+                -0.9967,
+                -2.98
+              ],
+              [
+                -0.945,
+                -2.673
+              ],
+              [
+                -0.8933,
+                -2.3714
+              ],
+              [
+                -0.8417,
+                -2.0751
+              ],
+              [
+                -0.79,
+                -1.7841
+              ],
+              [
+                -0.7383,
+                -1.4985
+              ],
+              [
+                -0.6867,
+                -1.2182
+              ],
+              [
+                -0.635,
+                -0.9432
+              ],
+              [
+                -0.5833,
+                -0.6736
+              ],
+              [
+                -0.5317,
+                -0.4093
+              ],
+              [
+                -0.48,
+                -0.1504
+              ],
+              [
+                -0.4283,
+                0.1032
+              ],
+              [
+                -0.3767,
+                0.3515
+              ],
+              [
+                -0.325,
+                0.5944
+              ],
+              [
+                -0.2733,
+                0.832
+              ],
+              [
+                -0.2217,
+                1.0642
+              ],
+              [
+                -0.17,
+                1.2911
+              ],
+              [
+                -0.1183,
+                1.5127
+              ],
+              [
+                -0.0667,
+                1.7289
+              ],
+              [
+                -0.015,
+                1.9398
+              ],
+              [
+                0.0367,
+                2.1453
+              ],
+              [
+                0.0883,
+                2.3455
+              ],
+              [
+                0.14,
+                2.5404
+              ],
+              [
+                0.1917,
+                2.7299
+              ],
+              [
+                0.2433,
+                2.9141
+              ],
+              [
+                0.295,
+                3.093
+              ],
+              [
+                0.3467,
+                3.2665
+              ],
+              [
+                0.3983,
+                3.4347
+              ],
+              [
+                0.45,
+                3.5975
+              ],
+              [
+                0.5017,
+                3.755
+              ],
+              [
+                0.5533,
+                3.9072
+              ],
+              [
+                0.605,
+                4.054
+              ],
+              [
+                0.6567,
+                4.1955
+              ],
+              [
+                0.7083,
+                4.3316
+              ],
+              [
+                0.76,
+                4.4624
+              ],
+              [
+                0.8117,
+                4.5879
+              ],
+              [
+                0.8633,
+                4.708
+              ],
+              [
+                0.915,
+                4.8228
+              ],
+              [
+                0.9667,
+                4.9322
+              ],
+              [
+                1.0183,
+                5.0363
+              ],
+              [
+                1.07,
+                5.1351
+              ],
+              [
+                1.1217,
+                5.2285
+              ],
+              [
+                1.1733,
+                5.3166
+              ],
+              [
+                1.225,
+                5.3994
+              ],
+              [
+                1.2767,
+                5.4768
+              ],
+              [
+                1.3283,
+                5.5489
+              ],
+              [
+                1.38,
+                5.6156
+              ],
+              [
+                1.4317,
+                5.677
+              ],
+              [
+                1.4833,
+                5.7331
+              ],
+              [
+                1.535,
+                5.7838
+              ],
+              [
+                1.5867,
+                5.8292
+              ],
+              [
+                1.6383,
+                5.8692
+              ],
+              [
+                1.69,
+                5.9039
+              ],
+              [
+                1.7417,
+                5.9333
+              ],
+              [
+                1.7933,
+                5.9573
+              ],
+              [
+                1.845,
+                5.976
+              ],
+              [
+                1.8967,
+                5.9893
+              ],
+              [
+                1.9483,
+                5.9973
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2.0517,
+                5.9973
+              ],
+              [
+                2.1033,
+                5.9893
+              ],
+              [
+                2.155,
+                5.976
+              ],
+              [
+                2.2067,
+                5.9573
+              ],
+              [
+                2.2583,
+                5.9333
+              ],
+              [
+                2.31,
+                5.9039
+              ],
+              [
+                2.3617,
+                5.8692
+              ],
+              [
+                2.4133,
+                5.8292
+              ],
+              [
+                2.465,
+                5.7838
+              ],
+              [
+                2.5167,
+                5.7331
+              ],
+              [
+                2.5683,
+                5.677
+              ],
+              [
+                2.62,
+                5.6156
+              ],
+              [
+                2.6717,
+                5.5489
+              ],
+              [
+                2.7233,
+                5.4768
+              ],
+              [
+                2.775,
+                5.3994
+              ],
+              [
+                2.8267,
+                5.3166
+              ],
+              [
+                2.8783,
+                5.2285
+              ],
+              [
+                2.93,
+                5.1351
+              ],
+              [
+                2.9817,
+                5.0363
+              ],
+              [
+                3.0333,
+                4.9322
+              ],
+              [
+                3.085,
+                4.8228
+              ],
+              [
+                3.1367,
+                4.708
+              ],
+              [
+                3.1883,
+                4.5879
+              ],
+              [
+                3.24,
+                4.4624
+              ],
+              [
+                3.2917,
+                4.3316
+              ],
+              [
+                3.3433,
+                4.1955
+              ],
+              [
+                3.395,
+                4.054
+              ],
+              [
+                3.4467,
+                3.9072
+              ],
+              [
+                3.4983,
+                3.755
+              ],
+              [
+                3.55,
+                3.5975
+              ],
+              [
+                3.6017,
+                3.4347
+              ],
+              [
+                3.6533,
+                3.2665
+              ],
+              [
+                3.705,
+                3.093
+              ],
+              [
+                3.7567,
+                2.9141
+              ],
+              [
+                3.8083,
+                2.7299
+              ],
+              [
+                3.86,
+                2.5404
+              ],
+              [
+                3.9117,
+                2.3455
+              ],
+              [
+                3.9633,
+                2.1453
+              ],
+              [
+                4.015,
+                1.9398
+              ],
+              [
+                4.0667,
+                1.7289
+              ],
+              [
+                4.1183,
+                1.5127
+              ],
+              [
+                4.17,
+                1.2911
+              ],
+              [
+                4.2217,
+                1.0642
+              ],
+              [
+                4.2733,
+                0.832
+              ],
+              [
+                4.325,
+                0.5944
+              ],
+              [
+                4.3767,
+                0.3515
+              ],
+              [
+                4.4283,
+                0.1032
+              ],
+              [
+                4.48,
+                -0.1504
+              ],
+              [
+                4.5317,
+                -0.4093
+              ],
+              [
+                4.5833,
+                -0.6736
+              ],
+              [
+                4.635,
+                -0.9432
+              ],
+              [
+                4.6867,
+                -1.2182
+              ],
+              [
+                4.7383,
+                -1.4985
+              ],
+              [
+                4.79,
+                -1.7841
+              ],
+              [
+                4.8417,
+                -2.0751
+              ],
+              [
+                4.8933,
+                -2.3714
+              ],
+              [
+                4.945,
+                -2.673
+              ],
+              [
+                4.9967,
+                -2.98
+              ],
+              [
+                5.0483,
+                -3.2923
+              ],
+              [
+                5.1,
+                -3.61
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "explanation": "The vertex of the given graph is (2, 6), and the change moves every point 3 units left and 1 unit down.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-037",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(x + 3)/(x + 2)"
+        },
+        {
+          "id": "B",
+          "text": "(x − 3)/(x + 2)"
+        },
+        {
+          "id": "C",
+          "text": "−9/(5x + 6)"
+        },
+        {
+          "id": "D",
+          "text": "(x − 3)/(x + 3)"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The factor x + 3 cancels, and x − 3 is what stays.",
+        "C": "The x² terms are not factors of the whole numerator and denominator, so they do not cancel.",
+        "D": "This cancels x + 3 on top and x + 2 on the bottom."
+      },
+      "stem": "Which expression is equivalent to (x² − 9)/(x² + 5x + 6), where x > 0?",
+      "explanation": "The numerator is (x − 3)(x + 3), and the denominator is (x + 2)(x + 3). The factor x + 3 cancels.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-038",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "The expression 5(2x + 3) − 4x is equivalent to ax + 15, where a is a constant. What is the value of a?",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "5(2x + 3) − 4x = 10x + 15 − 4x = 6x + 15, so a = 6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-039",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The measures of the angles of a triangle are in the ratio 2 to 3 to 7. What is the measure, in degrees, of the greatest angle?",
+      "acceptedAnswers": [
+        "105"
+      ],
+      "explanation": "The parts add to 12, so each part is 180°/12 = 15°, and the greatest angle is 7(15°) = 105°.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-040",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "Triangle ABC is similar to triangle DEF, where A, B, and C correspond to D, E, and F. In triangle ABC, AB = 8, BC = 12, and AC = 10. The perimeter of triangle DEF is 75. What is the length of side EF?",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "explanation": "The perimeter of ABC is 30, so the scale factor is 75/30 = 2.5. EF corresponds to BC, and 12(2.5) = 30.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-041",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3/5"
+        },
+        {
+          "id": "B",
+          "text": "3/4"
+        },
+        {
+          "id": "C",
+          "text": "4/5"
+        },
+        {
+          "id": "D",
+          "text": "4/3"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This is cos J, the side next to J over the hypotenuse.",
+        "B": "This is tan K, because the two legs are switched.",
+        "C": "This is sin J, the side opposite J over the hypotenuse."
+      },
+      "stem": "In right triangle JKL, angle L is a right angle, JL = 9, and JK = 15. What is the value of tan J?",
+      "explanation": "The other leg is KL = √(15² − 9²) = 12. It is opposite J, and JL is next to J, so tan J = 12/9 = 4/3.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-042",
+      "skillId": "math-circles",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In a circle with center O, arc AB has a length of 6π, and angle AOB has a measure of 120°. What is the area of the circle divided by π?",
+      "acceptedAnswers": [
+        "81"
+      ],
+      "explanation": "The arc is 120/360 = 1/3 of the circle, so the circumference is 18π and the radius is 9. The area is 81π, and 81π/π = 81.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-043",
+      "skillId": "math-area-volume",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The doubling would cancel the halving only if the radius were not squared.",
+        "B": "This leaves out the change in height.",
+        "D": "This cubes the 2, and only the radius is doubled."
+      },
+      "stem": "A cylinder has a radius of r and a height of h. A second cylinder has twice the radius and half the height. The volume of the second cylinder is how many times the volume of the first?",
+      "explanation": "V = πr²h, so the new volume is π(2r)²(h/2) = 2πr²h.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s11-044",
+      "skillId": "math-area-volume",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "A square has the same perimeter as a rectangle that is 5 feet wide and 13 feet long. What is the area, in square feet, of the square?",
+      "acceptedAnswers": [
+        "81"
+      ],
+      "explanation": "The perimeter is 2(5 + 13) = 36, so each side of the square is 9 feet long, and its area is 81.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-math-s2-001",
       "skillId": "math-linear-functions",
       "difficulty": "medium",

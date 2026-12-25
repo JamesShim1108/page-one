@@ -651,6 +651,13 @@ function shapesSvg(figure) {
   return `<svg class="tp-figure-svg tp-figure-shapes" viewBox="0 0 ${fmt(width)} ${fmt(height)}" role="img" aria-label="${esc(figure.alt)}">${polygons}${segments}${circles}${marks}${points}${labels}</svg>`;
 }
 
+// Short statements such as "y ≥ 10" and "f(2) = 5" stay on one line.
+export const keepShortMath = (text) =>
+  String(text).replace(
+    /(?<![/+−·×-] ?)\b([a-z]|[a-zA-Z]\([^\s()]{1,3}\)) ([=<>≤≥]) (−?[\d.,/]*\d)(?!\d|[(²³a-z]| ?[+−/·×])/g,
+    "$1\u00a0$2\u00a0$3",
+  );
+
 export function figureView(figure) {
   if (!figure) return "";
   const svg =
@@ -693,7 +700,7 @@ function choicesView(item, state, locked, { eliminator = false, eliminated = [] 
         return `<div class="choice-row ${out ? "is-eliminated" : ""}"><label class="choice ${correct ? "correct" : wrong ? "incorrect" : ""}">
         <input type="radio" name="${esc(name)}" value="${esc(choice.id)}" data-tp-choice ${selected ? "checked" : ""} ${locked ? "disabled" : ""}>
         <span class="choice-letter" aria-hidden="true">${esc(choice.id)}</span>
-        <span><span class="visually-hidden">${esc(choice.id)}. ${out ? "Crossed out. " : ""}</span>${esc(choice.text)}</span>
+        <span><span class="visually-hidden">${esc(choice.id)}. ${out ? "Crossed out. " : ""}</span>${esc(keepShortMath(choice.text))}</span>
         ${mark ? `<span class="answer-mark">${mark}</span>` : ""}
       </label>${control}</div>`;
       })
@@ -809,7 +816,7 @@ export function itemView(
   return `<form class="question-card tp-item" id="${esc(itemDomId(item))}" data-tp-item="${esc(item.id)}" data-tp-mode="${esc(mode)}" data-tp-section="${esc(item.sectionId || "")}" novalidate>
     <p class="question-meta">${esc(meta)}${tag ? ` <span class="tp-tag">${esc(tag)}</span>` : ""}</p>
     ${passageView(item)}${tableView(item.table)}${figureView(item.figure)}
-    <${heading} id="${esc(itemDomId(item))}-stem" class="tp-stem">${esc(item.stem)}</${heading}>
+    <${heading} id="${esc(itemDomId(item))}-stem" class="tp-stem">${esc(keepShortMath(item.stem))}</${heading}>
     ${item.format === "grid-in" ? gridInView(item, state, locked, mode) : choicesView(item, state, locked, { eliminator, eliminated })}
     ${mode === "test" ? "" : feedbackView(item, state)}${checked ? after : before}
     <div class="question-actions"><p>${instruction}</p>
