@@ -1,0 +1,474 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-4",
+    "courseId": "calcab",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcab-4-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcab-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcab-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcab-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcab-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcab-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcab-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-4-1",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-4-6",
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "order": 6,
+    "code": "4.6",
+    "title": "Approximating Values of a Function Using Local Linearity and Linearization",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to estimate a function’s value with a tangent line, and tell if the estimate is high or low."
+  },
+  "framework": null,
+  "contentRevision": "159151b1dda34377",
+  "questions": [
+    {
+      "id": "calcab-4-6-q01",
+      "topicId": "calcab-4-6",
+      "concept": "the-estimate",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If f(2) = 5 and f′(2) = 3, what is the tangent-line estimate of f(2.1)?",
+      "choices": [
+        "8",
+        "5.1",
+        "5.3",
+        "6.3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f(2.1) ≈ f(2) + f′(2)(0.1) = 5 + 0.3 = 5.3.",
+      "choiceExplanations": [
+        "This adds the whole slope. Multiply it by the distance, 0.1.",
+        "This adds the distance, but leaves out the slope.",
+        "f(2.1) ≈ f(2) + f′(2)(0.1) = 5 + 0.3 = 5.3.",
+        "This uses 3(2.1). The distance is 2.1 − 2 = 0.1."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Start at 5 and move by the slope times the distance.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-6-q02",
+      "topicId": "calcab-4-6",
+      "concept": "the-estimate",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the linearization of f(x) = eˣ at x = 0?",
+      "choices": [
+        "L(x) = 1 + x",
+        "L(x) = x",
+        "L(x) = 1 + eˣ · x",
+        "L(x) = e + x"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f(0) = 1 and f′(0) = 1, so L(x) = 1 + 1(x − 0) = 1 + x.",
+      "choiceExplanations": [
+        "f(0) = 1 and f′(0) = 1, so L(x) = 1 + 1(x − 0) = 1 + x.",
+        "The line must pass through (0, 1).",
+        "The slope is the number f′(0) = 1 and not a function.",
+        "e⁰ is 1 and not e."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A linearization is a line, so its slope must be a constant.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-6-q03",
+      "topicId": "calcab-4-6",
+      "concept": "high-or-low",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "A function f has f″(x) > 0 for all x. A tangent line is used to estimate a nearby value of f. What is true of the estimate?",
+      "choices": [
+        "It is too high, because f is increasing.",
+        "It is too low, because the tangent line is below the graph.",
+        "It is too high, because the line is above the graph.",
+        "It is exact, because the slopes are equal."
+      ],
+      "correctAnswer": 1,
+      "explanation": "When f″ > 0 the graph bends upward, away from its tangent lines. So the lines are below the graph.",
+      "choiceExplanations": [
+        "f″ says nothing about whether f is increasing.",
+        "When f″ > 0 the graph bends upward, away from its tangent lines. So the lines are below the graph.",
+        "This would be true if f″ were negative.",
+        "The slopes are equal only at the point of tangency."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Sketch a curve like x² and draw a tangent line. It lies under the curve.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-4-6-q04",
+      "topicId": "calcab-4-6",
+      "concept": "the-estimate",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What estimate of √9.06 does the tangent line to f(x) = √x at x = 9 give?",
+      "choices": [
+        "3.06",
+        "3.03",
+        "3.02",
+        "3.01"
+      ],
+      "correctAnswer": 3,
+      "explanation": "L(9.06) = 3 + (1/6)(0.06) = 3.01.",
+      "choiceExplanations": [
+        "This adds the distance without multiplying by the slope.",
+        "The slope is 1/(2√9) = 1/6 and not 1/2.",
+        "The slope is 1/(2√9) = 1/6 and not 1/3.",
+        "L(9.06) = 3 + (1/6)(0.06) = 3.01."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The derivative of √x is 1/(2√x). The 2 on the bottom is easy to forget.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-6-q05",
+      "topicId": "calcab-4-6",
+      "concept": "the-estimate",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If f(4) = 2 and f′(4) = 1/4, what is the tangent-line estimate of f(3.8)?",
+      "choices": [
+        "1.95",
+        "2.05",
+        "1.8",
+        "2.95"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f(3.8) ≈ 2 + (1/4)(−0.2) = 1.95.",
+      "choiceExplanations": [
+        "f(3.8) ≈ 2 + (1/4)(−0.2) = 1.95.",
+        "3.8 is to the left of 4, so x − a is −0.2.",
+        "This subtracts the distance without multiplying by the slope.",
+        "This uses (1/4)(3.8). The distance is 3.8 − 4."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The distance x − a can be negative. An increasing function has a smaller value to the left.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-6-q06",
+      "topicId": "calcab-4-6",
+      "concept": "high-or-low",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "The tangent line to f(x) = ln x at x = 1 is used to estimate ln 1.2. Which statement is true?",
+      "choices": [
+        "The estimate is 1.2, and it is too high.",
+        "The estimate is 0.2, and it is too low.",
+        "The estimate is 0.2, and it is too high.",
+        "The estimate is 1.2, and it is too low."
+      ],
+      "correctAnswer": 2,
+      "explanation": "L(x) = 0 + 1(x − 1), so L(1.2) = 0.2. Since f″(x) = −1/x² < 0, the tangent line lies above the graph.",
+      "choiceExplanations": [
+        "ln 1 = 0, so the line is L(x) = x − 1.",
+        "f″(x) = −1/x² is negative, so the line is above the graph.",
+        "L(x) = 0 + 1(x − 1), so L(1.2) = 0.2. Since f″(x) = −1/x² < 0, the tangent line lies above the graph.",
+        "ln 1 = 0, so the line is L(x) = x − 1."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the sign of f″. A negative second derivative means that the estimate is too high.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-4-6-q07",
+      "topicId": "calcab-4-6",
+      "concept": "the-estimate",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "The curve y² = x³ + 1 passes through (2, 3). What does the tangent line at that point give as an estimate of y when x = 2.1?",
+      "choices": [
+        "3.1",
+        "3.2",
+        "4.2",
+        "5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "2y · dy/dx = 3x², so the slope at (2, 3) is 12/6 = 2. Then y ≈ 3 + 2(0.1) = 3.2.",
+      "choiceExplanations": [
+        "This moves up by the distance 0.1. The slope is not 1.",
+        "2y · dy/dx = 3x², so the slope at (2, 3) is 12/6 = 2. Then y ≈ 3 + 2(0.1) = 3.2.",
+        "This multiplies the slope by 0.6 and not by 0.1.",
+        "This adds the whole slope, 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use implicit differentiation to find the slope, and then multiply it by 0.1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-6-q08",
+      "topicId": "calcab-4-6",
+      "concept": "the-estimate",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "A differentiable function has f(3) = −2 and f′(3) = 4. Based on the tangent line at x = 3, near which value of x does f have a zero?",
+      "choices": [
+        "2.5",
+        "5",
+        "0",
+        "3.5"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Solve −2 + 4(x − 3) = 0: x − 3 = 1/2, so x = 3.5.",
+      "choiceExplanations": [
+        "The slope is positive and f(3) is negative, so the line reaches 0 to the right of 3.",
+        "This moves right by 2. The line rises 4 for each unit, so half a unit is enough.",
+        "This is an input of 0. The question asks where the output is 0.",
+        "Solve −2 + 4(x − 3) = 0: x − 3 = 1/2, so x = 3.5."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Set L(x) equal to 0 and solve, and check that the direction makes sense.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-4-6-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "topicId": "calcab-4-6",
+      "title": "Topic 4.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-4-6-q01",
+        "calcab-4-6-q02",
+        "calcab-4-6-q03"
+      ]
+    },
+    {
+      "id": "calcab-4-6-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "topicId": "calcab-4-6",
+      "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-4-6-q04",
+        "calcab-4-6-q05",
+        "calcab-4-6-q06",
+        "calcab-4-6-q07",
+        "calcab-4-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-estimate": {
+      "id": "the-estimate",
+      "title": "Use the tangent line in place of the curve.",
+      "section": "the-estimate",
+      "topicId": "calcab-4-6"
+    },
+    "high-or-low": {
+      "id": "high-or-low",
+      "title": "Is the estimate too high or too low?",
+      "section": "high-or-low",
+      "topicId": "calcab-4-6"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,411 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 4 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-4",
+    "courseId": "calcbc",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcbc-4-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcbc-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcbc-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcbc-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcbc-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcbc-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcbc-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcbc-4-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-4-6",
+    "courseId": "calcbc",
+    "unitId": "calcbc-4",
+    "order": 6,
+    "code": "4.6",
+    "title": "Approximating Values of a Function Using Local Linearity and Linearization",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to estimate a function’s value with a tangent line, and tell if the estimate is high or low."
+  },
+  "framework": null,
+  "contentRevision": "8f089ee84e0669f1",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-4-6",
+    "courseId": "calcbc",
+    "unitId": "calcbc-4",
+    "order": 6,
+    "code": "4.6",
+    "title": "Approximating Values of a Function Using Local Linearity and Linearization",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-4-6-linearization",
+        "topicId": "calcbc-4-6",
+        "term": "Linearization",
+        "definition": "The tangent line to a function at a point, used to estimate nearby values."
+      },
+      {
+        "id": "calcbc-4-6-local-linearity",
+        "topicId": "calcbc-4-6",
+        "term": "Local linearity",
+        "definition": "The way a differentiable function looks more and more like a line as you zoom in on a point."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-estimate",
+        "title": "Use the tangent line in place of the curve.",
+        "conceptTitle": "Use the tangent line in place of the curve.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The tangent line to f at x = a is L(x) = f(a) + f′(a)(x − a). This function is called the linearization of f at a. For x near a, f(x) ≈ L(x)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Read it as a sentence: start at the value you know, and then add the slope times the distance you move."
+          },
+          {
+            "type": "order",
+            "title": "Estimate √9.06 without a calculator",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Choose a nearby input with an easy value: a = 9, where √9 = 3",
+              "Find the slope there: f′(x) = 1/(2√x), so f′(9) = 1/6",
+              "Write the linearization: L(x) = 3 + (1/6)(x − 9)",
+              "Substitute: L(9.06) = 3 + (1/6)(0.06) = 3.01"
+            ],
+            "why": "A calculator gives √9.06 = 3.00998…, so the estimate is off by less than 0.0001."
+          },
+          {
+            "type": "graph",
+            "caption": "Move the point of tangency along f(x) = √x",
+            "alt": "The square root curve with a dashed tangent line that touches it at x = 4. The line stays above the curve on both sides, and the gap grows with distance.",
+            "window": {
+              "x": [
+                -1,
+                12
+              ],
+              "y": [
+                -1,
+                5
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "sliders": [
+              {
+                "name": "a",
+                "label": "Point of tangency",
+                "min": 1,
+                "max": 9,
+                "step": 0.5,
+                "value": 4
+              }
+            ],
+            "functions": [
+              {
+                "expr": "sqrt(x)",
+                "label": "f",
+                "labelAt": 10,
+                "labelPosition": "se"
+              },
+              {
+                "expr": "sqrt(a) + (x - a)/(2sqrt(a))",
+                "color": 2,
+                "dashed": true,
+                "label": "L",
+                "labelAt": 1,
+                "labelPosition": "nw"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "a",
+                  "sqrt(a)"
+                ]
+              }
+            ]
+          }
+        ],
+        "takeaway": "L(x) = f(a) + f′(a)(x − a). It works best when x is close to a."
+      },
+      {
+        "id": "high-or-low",
+        "title": "Is the estimate too high or too low?",
+        "conceptTitle": "Is the estimate too high or too low?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "It depends on which side of the curve the tangent line is on. If f″ > 0 near a, the curve bends up and away from the line. The line is below the curve, so the estimate is too low."
+          },
+          {
+            "type": "paragraph",
+            "text": "If f″ < 0, the curve bends down. The line is above it, so the estimate is too high. This is the case for √x, whose tangent lines all lie above the graph."
+          },
+          {
+            "type": "sort",
+            "title": "Too high or too low?",
+            "prompt": "Decide whether the tangent-line estimate is an overestimate or an underestimate.",
+            "bins": [
+              "Overestimate",
+              "Underestimate"
+            ],
+            "items": [
+              {
+                "text": "f″ > 0 near the point",
+                "bin": 1,
+                "why": "The tangent line lies below the curve."
+              },
+              {
+                "text": "f″ < 0 near the point",
+                "bin": 0,
+                "why": "The tangent line lies above the curve."
+              },
+              {
+                "text": "Estimating e^0.1 from a = 0",
+                "bin": 1,
+                "why": "The second derivative of eˣ is eˣ, which is positive."
+              },
+              {
+                "text": "Estimating ln 1.2 from a = 1",
+                "bin": 0,
+                "why": "The second derivative of ln x is −1/x², which is negative."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Look at f″ and not at f′",
+            "text": "An increasing function can have an estimate that is too high or too low. Only the bending matters."
+          }
+        ],
+        "takeaway": "f″ > 0: underestimate. f″ < 0: overestimate."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "An estimate with a reason",
+        "body": "Free-response questions often ask for a tangent-line estimate and then whether it is too high or too low. Name the sign of the second derivative on the interval in your reason.",
+        "transferQuestion": "f(2) = 5, f′(2) = 3, and f″(x) > 0 for all x. Estimate f(2.1) and say if the estimate is too high or too low.",
+        "feedback": "f(2.1) ≈ 5 + 3(0.1) = 5.3. It is an underestimate, because f″ > 0 means that the tangent line lies below the graph."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4",
+      "albert-linear"
+    ],
+    "summary": "How to estimate a function’s value with a tangent line, and tell if the estimate is high or low.",
+    "minutes": 9,
+    "learningGoals": [
+      "CHA-3.F Approximate a value on a curve using the equation of a tangent line."
+    ],
+    "bigIdea": "Close to the point of tangency, a curve and its tangent line are almost the same. The line is much easier to evaluate.",
+    "context": "Zoom in on a differentiable function and it looks straight. This topic uses that straight line to estimate values that are hard to find by hand."
+  },
+  "bankPath": "calcbc/banks/calcbc-4-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Calculus Unit 4 overview",
+      "url": "https://fiveable.me/ap-calc/unit-4",
+      "note": "Checked for common mistakes, such as leaving out units or substituting before differentiating."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Calculus AB Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of all seven topics."
+    },
+    {
+      "id": "albert-linear",
+      "label": "Albert: Linearization and approximating function values",
+      "url": "https://www.albert.io/blog/linearization-and-approximating-function-values-ap-calculus-ab-bc-review/",
+      "note": "Checked for how the linearization formula is stated."
+    }
+  ],
+  "assets": {}
+}

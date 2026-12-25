@@ -37,6 +37,11 @@ const LIMITS = {
   "1-15-q03": [(x) => x ** 5 / exp(x), 200],
   "1-15-q04": [(x) => sqrt(9 * x * x + 2) / x, -Infinity],
   "1-15-q07": [(x) => (3 * exp(x) + x * x) / (2 * exp(x) - 7), 200],
+  "4-7-q01": [(x) => (exp(x) - 1) / x, 0],
+  "4-7-q03": [(x) => sin(3 * x) / (5 * x), 0],
+  "4-7-q04": [(x) => Math.log(x) / x, Infinity],
+  "4-7-q05": [(x) => (1 - cos(x)) / (x * x), 0],
+  "4-7-q07": [(x) => (x * x + 4) / (x + 2), 2],
 };
 
 // Units 2 and 3 numeric keys, checked with a symmetric difference quotient. Each entry: question
@@ -81,6 +86,17 @@ const DERIVATIVES = {
   "3-5-q08": [(x) => root((y) => x ** 3 + y ** 3 - 6 * x * y, 2.6, 3.4), 3],
   "3-6-q05": [(x) => 1 / x, 3],
   "3-6-q07": [(x) => -x / sqrt(25 - x * x), 3],
+  // Unit 4: each quantity is written as a function of time (or of its input).
+  "4-1-q08": [(t) => 5 * t * t, 3],
+  "4-2-q01": [(t) => t * t - 4 * t + 3, 3],
+  "4-2-q05": [(t) => 3 * t * t - 6 * t, 2],
+  "4-3-q03": [(t) => 200 + 10 * t * t, 3],
+  "4-4-q04": [(t) => (2 + 5 * t) ** 3, 0],
+  "4-4-q07": [(t) => 100 / (5 + t), 0],
+  "4-5-q02": [(t) => sqrt(169 - (5 + 2 * t) ** 2), 0],
+  "4-5-q04": [(t) => Math.hypot(40 * t, 30 * t), 2],
+  "4-5-q07": [(t) => (2 / 3) * 5 * t, 1],
+  "4-5-q08": [(t) => Math.atan((5 * t) / 100), 20],
 };
 // Keys that are formulas, checked at two inputs: the key as code, and the function.
 const FORMULAS = {

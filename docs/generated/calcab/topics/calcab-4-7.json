@@ -1,0 +1,399 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-4",
+    "courseId": "calcab",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcab-4-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcab-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcab-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcab-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcab-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcab-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcab-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-4-1",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-4-7",
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "order": 7,
+    "code": "4.7",
+    "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to use derivatives to find limits of the forms 0/0 and ∞/∞."
+  },
+  "framework": null,
+  "contentRevision": "4e501542b921d320",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-4-7",
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "order": 7,
+    "code": "4.7",
+    "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-4-7-indeterminate-form",
+        "topicId": "calcab-4-7",
+        "term": "Indeterminate form",
+        "definition": "A form such as 0/0 or ∞/∞ that does not tell you the limit by itself."
+      },
+      {
+        "id": "calcab-4-7-l-hospital-s-rule",
+        "topicId": "calcab-4-7",
+        "term": "L’Hospital’s Rule",
+        "definition": "For the forms 0/0 and ∞/∞, the limit of f(x)/g(x) equals the limit of f′(x)/g′(x), if that limit exists."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-rule",
+        "title": "Check the form, and then compare the derivatives.",
+        "conceptTitle": "Check the form, and then compare the derivatives.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose that f(x) and g(x) both approach 0, or both approach ±∞, as x approaches a. Then the limit of f(x)/g(x) equals the limit of f′(x)/g′(x), if that second limit exists. The same is true as x approaches ±∞."
+          },
+          {
+            "type": "graph",
+            "caption": "Near 0, eˣ − 1 and x are almost the same line",
+            "alt": "The curve y = eˣ − 1 and the line y = x. They touch at the origin, where both have slope 1, and separate slowly on either side.",
+            "window": {
+              "x": [
+                -3,
+                3
+              ],
+              "y": [
+                -2,
+                4
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "functions": [
+              {
+                "expr": "e^x - 1",
+                "label": "eˣ − 1",
+                "labelAt": 1.3,
+                "labelPosition": "nw"
+              },
+              {
+                "expr": "x",
+                "label": "x",
+                "labelAt": 2,
+                "labelPosition": "se",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Here is why it works for 0/0. Near a, each function is close to its tangent line. So f(x)/g(x) is close to f′(a)(x − a) divided by g′(a)(x − a), and the factor x − a cancels."
+          },
+          {
+            "type": "paragraph",
+            "text": "For (eˣ − 1)/x at 0, both parts approach 0. The derivatives are eˣ and 1, so the limit is e⁰/1 = 1."
+          },
+          {
+            "type": "callout",
+            "title": "This is not the quotient rule",
+            "text": "Differentiate the top and the bottom separately. The quotient rule gives the derivative of a quotient, which is a different question."
+          }
+        ],
+        "takeaway": "Confirm 0/0 or ∞/∞ first. Then take the limit of f′(x)/g′(x)."
+      },
+      {
+        "id": "when-to-use-it",
+        "title": "When the rule applies, and when it does not.",
+        "conceptTitle": "When the rule applies, and when it does not.",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Does L’Hospital’s Rule apply?",
+            "prompt": "Substitute first and look at the form.",
+            "bins": [
+              "Yes",
+              "No"
+            ],
+            "items": [
+              {
+                "text": "(sin 3x)/x as x → 0",
+                "bin": 0,
+                "why": "The form is 0/0. The limit is 3."
+              },
+              {
+                "text": "(x² + 1)/(x + 3) as x → 2",
+                "bin": 1,
+                "why": "Substitution gives 5/5 = 1. The limit is already known."
+              },
+              {
+                "text": "(ln x)/x as x → ∞",
+                "bin": 0,
+                "why": "The form is ∞/∞. The limit is 0."
+              },
+              {
+                "text": "(cos x)/x as x → 0⁺",
+                "bin": 1,
+                "why": "The form is 1/0, which is not indeterminate. The limit is ∞."
+              },
+              {
+                "text": "(1 − cos x)/x² as x → 0",
+                "bin": 0,
+                "why": "The form is 0/0. You need to use the rule twice."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If the new limit is again 0/0 or ∞/∞, you can use the rule again. For (1 − cos x)/x², one step gives (sin x)/(2x), still 0/0. A second step gives (cos x)/2, so the limit is 1/2."
+          },
+          {
+            "type": "callout",
+            "title": "What the exam covers",
+            "text": "The AP Exam uses the forms 0/0 and ∞/∞. Other indeterminate forms, such as 0 · ∞, are not assessed."
+          }
+        ],
+        "takeaway": "Check the form before every use, including the second one."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Show the two limits separately",
+        "body": "On a free-response question, first write that the limit of the top is 0 and that the limit of the bottom is 0, as two statements. Then use the rule. Do not write that the limit “equals 0/0,” because 0/0 is not a number.",
+        "transferQuestion": "Find the limit of (x³ − 1)/(ln x) as x approaches 1.",
+        "feedback": "The top and the bottom both approach 0. The derivatives are 3x² and 1/x, so the limit is 3/1 = 3."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4",
+      "albert-lhospital"
+    ],
+    "summary": "How to use derivatives to find limits of the forms 0/0 and ∞/∞.",
+    "minutes": 10,
+    "learningGoals": [
+      "LIM-4.A Determine limits of functions that result in indeterminate forms."
+    ],
+    "bigIdea": "When the top and the bottom both go to 0, or both go to infinity, compare how fast they get there. That is a job for derivatives.",
+    "context": "In Unit 1 you got past 0/0 by factoring or rewriting. Some limits, such as (eˣ − 1)/x at 0, cannot be factored. Now you have another tool."
+  },
+  "bankPath": "calcab/banks/calcab-4-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Calculus Unit 4 overview",
+      "url": "https://fiveable.me/ap-calc/unit-4",
+      "note": "Checked for common mistakes, such as leaving out units or substituting before differentiating."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Calculus AB Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of all seven topics."
+    },
+    {
+      "id": "albert-lhospital",
+      "label": "Albert: L’Hospital’s Rule and indeterminate forms",
+      "url": "https://www.albert.io/blog/lhospitals-rule-and-indeterminate-forms-ap-calculus-ab-bc-review/",
+      "note": "Checked for when the rule applies."
+    }
+  ],
+  "assets": {}
+}

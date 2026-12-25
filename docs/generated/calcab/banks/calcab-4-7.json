@@ -1,0 +1,474 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-4",
+    "courseId": "calcab",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcab-4-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcab-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcab-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcab-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcab-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcab-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcab-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-4-1",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-4-7",
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "order": 7,
+    "code": "4.7",
+    "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to use derivatives to find limits of the forms 0/0 and ∞/∞."
+  },
+  "framework": null,
+  "contentRevision": "4e501542b921d320",
+  "questions": [
+    {
+      "id": "calcab-4-7-q01",
+      "topicId": "calcab-4-7",
+      "concept": "the-rule",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the limit of (eˣ − 1)/x as x approaches 0?",
+      "choices": [
+        "0",
+        "1",
+        "e",
+        "The limit does not exist."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The form is 0/0. The derivatives are eˣ and 1, so the limit is e⁰/1 = 1.",
+      "choiceExplanations": [
+        "The top approaches 0, but so does the bottom.",
+        "The form is 0/0. The derivatives are eˣ and 1, so the limit is e⁰/1 = 1.",
+        "The derivative of the top is eˣ, and e⁰ = 1.",
+        "0/0 means that more work is needed. It does not mean that there is no limit."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "0/0 is indeterminate, so it does not settle the question either way.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-7-q02",
+      "topicId": "calcab-4-7",
+      "concept": "when-to-use-it",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "For which limit can L’Hospital’s Rule be used directly?",
+      "choices": [
+        "(x² + 1)/(x + 3) as x → 2",
+        "(cos x)/x as x → 0⁺",
+        "(x + 1)/x² as x → 0",
+        "(x² − 9)/(x − 3) as x → 3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The top and the bottom both approach 0 as x approaches 3. In the other choices, the form is not 0/0 or ∞/∞.",
+      "choiceExplanations": [
+        "Substitution gives 5/5, which is a number.",
+        "The top approaches 1, so the form is 1/0.",
+        "The top approaches 1, so the form is 1/0.",
+        "The top and the bottom both approach 0 as x approaches 3. In the other choices, the form is not 0/0 or ∞/∞."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A 0 in the denominator is not enough. The top must approach 0 as well.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-4-7-q03",
+      "topicId": "calcab-4-7",
+      "concept": "the-rule",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the limit of (sin 3x)/(5x) as x approaches 0?",
+      "choices": [
+        "3/5",
+        "1/5",
+        "0",
+        "5/3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The form is 0/0. The derivatives are 3 cos 3x and 5, so the limit is 3/5.",
+      "choiceExplanations": [
+        "The form is 0/0. The derivatives are 3 cos 3x and 5, so the limit is 3/5.",
+        "The chain rule gives 3 cos 3x on top.",
+        "The top approaches 0, but so does the bottom.",
+        "This turns the fraction over."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Do not forget the inside function when you differentiate sin 3x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-7-q04",
+      "topicId": "calcab-4-7",
+      "concept": "the-rule",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the limit of (ln x)/x as x approaches infinity?",
+      "choices": [
+        "1",
+        "∞",
+        "0",
+        "e"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The form is ∞/∞. The derivatives are 1/x and 1, and (1/x)/1 approaches 0.",
+      "choiceExplanations": [
+        "The derivatives are 1/x and 1, and their quotient approaches 0.",
+        "ln x grows without bound, but much more slowly than x.",
+        "The form is ∞/∞. The derivatives are 1/x and 1, and (1/x)/1 approaches 0.",
+        "This is where (ln x)/x has its largest value, and not the limit."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Both parts grow, so compare how fast. ln x is far slower than x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-7-q05",
+      "topicId": "calcab-4-7",
+      "concept": "when-to-use-it",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the limit of (1 − cos x)/x² as x approaches 0?",
+      "choices": [
+        "0",
+        "1/2",
+        "1",
+        "∞"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The form is 0/0. One step gives (sin x)/(2x), again 0/0. The second gives (cos x)/2, which approaches 1/2.",
+      "choiceExplanations": [
+        "After one step the form is (sin x)/(2x), which is still 0/0.",
+        "The form is 0/0. One step gives (sin x)/(2x), again 0/0. The second gives (cos x)/2, which approaches 1/2.",
+        "The derivative of x² is 2x, so a factor of 2 stays on the bottom.",
+        "Both parts approach 0, so the bottom alone does not decide the limit."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check the form again after each step. The first step is not enough here.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-7-q06",
+      "topicId": "calcab-4-7",
+      "concept": "the-rule",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Differentiable functions f and g have f(3) = 0, g(3) = 0, f′(3) = 6, and g′(3) = −2. Both derivatives are continuous. What is the limit of f(x)/g(x) as x approaches 3?",
+      "choices": [
+        "0",
+        "−1/3",
+        "3",
+        "−3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The form is 0/0, so the limit is f′(3)/g′(3) = 6/(−2) = −3.",
+      "choiceExplanations": [
+        "f(3) = 0, but g(3) = 0 as well.",
+        "This is g′(3)/f′(3). The derivative of the top goes on top.",
+        "Check the sign of g′(3).",
+        "The form is 0/0, so the limit is f′(3)/g′(3) = 6/(−2) = −3."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Keep the signs of both derivatives.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-4-7-q07",
+      "topicId": "calcab-4-7",
+      "concept": "when-to-use-it",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the limit of (x² + 4)/(x + 2) as x approaches 2?",
+      "choices": [
+        "4",
+        "0",
+        "2",
+        "1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Substitution gives 8/4 = 2. The limit is not indeterminate, so nothing else is needed.",
+      "choiceExplanations": [
+        "This is 2x/1 at x = 2. The rule does not apply, because the form is 8/4.",
+        "The top approaches 8 and not 0.",
+        "Substitution gives 8/4 = 2. The limit is not indeterminate, so nothing else is needed.",
+        "Neither substitution nor cancelling gives this value."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Substitute first. Using the rule on a limit that is not 0/0 or ∞/∞ gives a wrong answer.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-7-q08",
+      "topicId": "calcab-4-7",
+      "concept": "the-rule",
+      "difficulty": "hard",
+      "skill": "notation",
+      "prompt": "A student wants to use L’Hospital’s Rule to find the limit of (x³ − 1)/(ln x) as x approaches 1. Which statement best shows that the rule applies?",
+      "choices": [
+        "As x → 1, x³ − 1 → 0 and ln x → 0.",
+        "The limit equals 0/0.",
+        "The derivatives 3x² and 1/x both exist at x = 1.",
+        "As x → 1, (x³ − 1)/(ln x) → 3."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The rule needs both limits to be 0, or both to be infinite. State the two limits separately.",
+      "choiceExplanations": [
+        "The rule needs both limits to be 0, or both to be infinite. State the two limits separately.",
+        "0/0 is not a number, so a limit cannot equal it.",
+        "This is needed as well, but it does not show that the form is indeterminate.",
+        "This is the answer, and it does not give a reason for using the rule."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Write the limit of the top and the limit of the bottom as two statements.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-4-7-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "topicId": "calcab-4-7",
+      "title": "Topic 4.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-4-7-q01",
+        "calcab-4-7-q02",
+        "calcab-4-7-q03"
+      ]
+    },
+    {
+      "id": "calcab-4-7-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "topicId": "calcab-4-7",
+      "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-4-7-q04",
+        "calcab-4-7-q05",
+        "calcab-4-7-q06",
+        "calcab-4-7-q07",
+        "calcab-4-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-rule": {
+      "id": "the-rule",
+      "title": "Check the form, and then compare the derivatives.",
+      "section": "the-rule",
+      "topicId": "calcab-4-7"
+    },
+    "when-to-use-it": {
+      "id": "when-to-use-it",
+      "title": "When the rule applies, and when it does not.",
+      "section": "when-to-use-it",
+      "topicId": "calcab-4-7"
+    }
+  },
+  "assets": {}
+}

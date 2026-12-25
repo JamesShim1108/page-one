@@ -1,0 +1,383 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-4",
+    "courseId": "calcab",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcab-4-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcab-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcab-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcab-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcab-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcab-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcab-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-4-1",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-4-1",
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Interpreting the Meaning of the Derivative in Context",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to say what a derivative means in a real situation, with units."
+  },
+  "framework": null,
+  "contentRevision": "899b4cff0e488da3",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-4-1",
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Interpreting the Meaning of the Derivative in Context",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-4-1-units-of-a-derivative",
+        "topicId": "calcab-4-1",
+        "term": "Units of a derivative",
+        "definition": "The units of the function divided by the units of its input, such as gallons per minute."
+      },
+      {
+        "id": "calcab-4-1-instantaneous-rate-of-change-in-context",
+        "topicId": "calcab-4-1",
+        "term": "Instantaneous rate of change in context",
+        "definition": "How fast a real quantity is changing at one input, given with units of the quantity per unit of the input."
+      }
+    ],
+    "sections": [
+      {
+        "id": "units",
+        "title": "The units tell you what f′ measures.",
+        "conceptTitle": "The units tell you what f′ measures.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "f′(x) is a limit of (change in f)/(change in x). So its units are the units of f divided by the units of x."
+          },
+          {
+            "type": "table",
+            "caption": "Units of a derivative",
+            "columns": [
+              "Function",
+              "Input",
+              "Units of the derivative"
+            ],
+            "rows": [
+              [
+                "Water in a tank, in gallons",
+                "Time, in minutes",
+                "Gallons per minute"
+              ],
+              [
+                "Cost of cable, in dollars",
+                "Length, in meters",
+                "Dollars per meter"
+              ],
+              [
+                "Temperature, in °C",
+                "Altitude, in kilometers",
+                "°C per kilometer"
+              ],
+              [
+                "Velocity, in meters per second",
+                "Time, in seconds",
+                "Meters per second, per second"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The input does not have to be time. In the third row, the derivative says how fast the temperature changes as you climb."
+          }
+        ],
+        "takeaway": "Units of f′: units of the output per one unit of the input."
+      },
+      {
+        "id": "the-sentence",
+        "title": "A complete interpretation has four parts.",
+        "conceptTitle": "A complete interpretation has four parts.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Let C(t) be the temperature of a cup of coffee, in °C, t minutes after it is poured. Suppose that C′(5) = −3."
+          },
+          {
+            "type": "order",
+            "title": "Build the interpretation",
+            "prompt": "Put the parts of the sentence in order.",
+            "steps": [
+              "When: 5 minutes after the coffee is poured,",
+              "What: the temperature of the coffee",
+              "Direction: is decreasing",
+              "How fast: at a rate of 3°C per minute"
+            ],
+            "why": "The word “decreasing” already carries the negative sign, so the rate is written as 3 and not as −3."
+          },
+          {
+            "type": "sort",
+            "title": "Does the sentence say what C′(5) = −3 means?",
+            "prompt": "Decide whether each sentence is a correct interpretation.",
+            "bins": [
+              "Correct",
+              "Not correct"
+            ],
+            "items": [
+              {
+                "text": "At t = 5 minutes, the coffee is cooling at 3°C per minute.",
+                "bin": 0,
+                "why": "It gives the time, the quantity, the direction, and the rate."
+              },
+              {
+                "text": "The coffee is −3°C after 5 minutes.",
+                "bin": 1,
+                "why": "This describes C(5), the temperature, and not its rate of change."
+              },
+              {
+                "text": "The coffee cooled by 3°C in the first 5 minutes.",
+                "bin": 1,
+                "why": "This describes a change over an interval, C(5) − C(0)."
+              },
+              {
+                "text": "The coffee is cooling at 3°C per minute.",
+                "bin": 1,
+                "why": "The rate holds at t = 5, and this sentence does not say when."
+              },
+              {
+                "text": "Five minutes after pouring, the coffee’s temperature is changing at −3°C per minute.",
+                "bin": 0,
+                "why": "“Changing at −3” is correct. “Decreasing at −3” would count the sign twice."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "At an instant, and not over an interval",
+            "text": "C′(5) = −3 does not promise that the coffee will lose 3°C in the next minute. The rate itself is changing. It describes the moment t = 5."
+          }
+        ],
+        "takeaway": "Say when, what, which direction, and how fast, with units."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "“Using correct units, interpret…”",
+        "body": "This wording appears often in free-response questions. An answer without the time, or without units, is incomplete even if the number is right.",
+        "transferQuestion": "H(t) is the height of a plant in centimeters after t days. Interpret H′(10) = 2.",
+        "feedback": "When the plant is 10 days old, its height is increasing at a rate of 2 centimeters per day."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "How to say what a derivative means in a real situation, with units.",
+    "minutes": 8,
+    "learningGoals": [
+      "CHA-3.A Interpret the meaning of a derivative in context."
+    ],
+    "bigIdea": "A derivative is a rate at one instant. Its units are the units of the function per unit of the input.",
+    "context": "You can now differentiate almost anything. Unit 4 asks what the answer tells you about a tank, a moving particle, or a balloon."
+  },
+  "bankPath": "calcab/banks/calcab-4-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Calculus Unit 4 overview",
+      "url": "https://fiveable.me/ap-calc/unit-4",
+      "note": "Checked for common mistakes, such as leaving out units or substituting before differentiating."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Calculus AB Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of all seven topics."
+    }
+  ],
+  "assets": {}
+}

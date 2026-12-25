@@ -1,0 +1,474 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 4 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-4",
+    "courseId": "calcbc",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcbc-4-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcbc-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcbc-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcbc-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcbc-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcbc-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcbc-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcbc-4-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-4-5",
+    "courseId": "calcbc",
+    "unitId": "calcbc-4",
+    "order": 5,
+    "code": "4.5",
+    "title": "Solving Related Rates Problems",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "A five-step method for ladders, cones, shadows, and other related rates problems."
+  },
+  "framework": null,
+  "contentRevision": "1308407088837c3e",
+  "questions": [
+    {
+      "id": "calcbc-4-5-q01",
+      "topicId": "calcbc-4-5",
+      "concept": "the-method",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "The radius of a circular ripple grows at 3 centimeters per second. How fast is its area growing when the radius is 10 centimeters, in square centimeters per second?",
+      "choices": [
+        "20π",
+        "30π",
+        "60π",
+        "100π"
+      ],
+      "correctAnswer": 2,
+      "explanation": "dA/dt = 2πr · dr/dt = 2π(10)(3) = 60π.",
+      "choiceExplanations": [
+        "This is dA/dr. Multiply it by dr/dt = 3.",
+        "The derivative of r² is 2r.",
+        "dA/dt = 2πr · dr/dt = 2π(10)(3) = 60π.",
+        "This is the area at that moment and not its rate."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "2πr is only part of the answer. The chain rule also brings in the rate of the radius.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-5-q02",
+      "topicId": "calcbc-4-5",
+      "concept": "the-method",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A 13-foot ladder leans against a wall. Its foot slides away from the wall at 2 feet per second. What is the rate of change of the height of the top when the foot is 5 feet from the wall, in feet per second?",
+      "choices": [
+        "−5/6",
+        "5/6",
+        "−24/5",
+        "−2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When x = 5, y = 12. 2(5)(2) + 2(12) · dy/dt = 0, so dy/dt = −20/24 = −5/6.",
+      "choiceExplanations": [
+        "When x = 5, y = 12. 2(5)(2) + 2(12) · dy/dt = 0, so dy/dt = −20/24 = −5/6.",
+        "The top is moving down, so its height has a negative rate.",
+        "This switches x and y. Solve for dy/dt = −(x/y) · dx/dt.",
+        "The top and the foot move at different speeds."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The question asks for the rate of change of the height, so the sign matters.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-5-q03",
+      "topicId": "calcbc-4-5",
+      "concept": "the-method",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "For a sliding ladder with x² + y² = 100, a student substitutes x = 6 before differentiating. Why is this a mistake?",
+      "choices": [
+        "The value of y should be substituted instead.",
+        "The value of x is changing, so x = 6 holds at only one moment.",
+        "The Pythagorean theorem does not apply when x = 6.",
+        "The number 6 is not given in feet per second."
+      ],
+      "correctAnswer": 1,
+      "explanation": "With x = 6 fixed, the equation says that y is constant, so its derivative is 0. The motion is lost.",
+      "choiceExplanations": [
+        "Neither value may be used before differentiating.",
+        "With x = 6 fixed, the equation says that y is constant, so its derivative is 0. The motion is lost.",
+        "It applies at every moment as the ladder slides.",
+        "Units are not the problem here. x is a distance, in feet."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Only values that never change can go in before you differentiate.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-4-5-q04",
+      "topicId": "calcbc-4-5",
+      "concept": "the-method",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Two cars leave the same intersection at the same time. One drives north at 40 miles per hour and the other east at 30 miles per hour. How fast is the distance between them growing after 2 hours, in miles per hour?",
+      "choices": [
+        "70",
+        "10",
+        "100",
+        "50"
+      ],
+      "correctAnswer": 3,
+      "explanation": "After 2 hours, x = 60, y = 80, and z = 100. 2(60)(30) + 2(80)(40) = 2(100) · dz/dt, so dz/dt = 50.",
+      "choiceExplanations": [
+        "The speeds do not add, because the roads are perpendicular.",
+        "This is the difference of the speeds.",
+        "This is the distance between the cars after 2 hours, in miles.",
+        "After 2 hours, x = 60, y = 80, and z = 100. 2(60)(30) + 2(80)(40) = 2(100) · dz/dt, so dz/dt = 50."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use x² + y² = z² and differentiate. Adding speeds works only for motion along one line.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-5-q05",
+      "topicId": "calcbc-4-5",
+      "concept": "finding-the-equation",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "A conical tank is 10 feet tall, with its point at the bottom, and has a radius of 5 feet at the top. When the water is h feet deep, what is its volume in terms of h? For a cone, V = (1/3)πr²h.",
+      "choices": [
+        "(25π/3)h",
+        "(π/3)h³",
+        "(π/12)h³",
+        "(4π/3)h³"
+      ],
+      "correctAnswer": 2,
+      "explanation": "By similar triangles r/h = 5/10, so r = h/2. Then V = (1/3)π(h/2)²h = (π/12)h³.",
+      "choiceExplanations": [
+        "The radius of the water is 5 only when the tank is full.",
+        "This uses r = h. The ratio is 5 to 10.",
+        "By similar triangles r/h = 5/10, so r = h/2. Then V = (1/3)π(h/2)²h = (π/12)h³.",
+        "This uses r = 2h. The radius is half of the height."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The water makes a smaller cone. Its radius changes as the water rises.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-4-5-q06",
+      "topicId": "calcbc-4-5",
+      "concept": "finding-the-equation",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Water fills a conical tank at 8 cubic feet per minute, and the volume at depth h is V = (π/12)h³. How fast is the water rising when it is 4 feet deep, in feet per minute?",
+      "choices": [
+        "4π",
+        "2/π",
+        "1/(2π)",
+        "π/2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "dV/dt = (π/4)h² · dh/dt. At h = 4, 8 = 4π · dh/dt, so dh/dt = 2/π.",
+      "choiceExplanations": [
+        "This is dV/dh at h = 4. Divide dV/dt by it.",
+        "dV/dt = (π/4)h² · dh/dt. At h = 4, 8 = 4π · dh/dt, so dh/dt = 2/π.",
+        "This leaves out the 8 cubic feet per minute at the end: 8/(4π).",
+        "This divides by the wrong number. Solve 8 = 4π · dh/dt."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Reduce 8/(4π) carefully. The 8 is on top.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-5-q07",
+      "topicId": "calcbc-4-5",
+      "concept": "finding-the-equation",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "A person 6 feet tall walks away from a 15-foot lamppost at 5 feet per second. How fast is the person’s shadow getting longer, in feet per second?",
+      "choices": [
+        "25/3",
+        "2",
+        "5",
+        "10/3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Similar triangles give s/6 = (x + s)/15, so 15s = 6x + 6s and s = (2/3)x. Then ds/dt = (2/3)(5) = 10/3.",
+      "choiceExplanations": [
+        "This is the speed of the tip of the shadow, which includes the walking speed.",
+        "This uses the ratio 6/15 with the person’s distance. The base of the large triangle is x + s.",
+        "The shadow grows more slowly than the person walks.",
+        "Similar triangles give s/6 = (x + s)/15, so 15s = 6x + 6s and s = (2/3)x. Then ds/dt = (2/3)(5) = 10/3."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The length of the shadow is measured from the person’s feet, and not from the lamppost.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-5-q08",
+      "topicId": "calcbc-4-5",
+      "concept": "finding-the-equation",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "A balloon rises straight up at 5 meters per second from a point 100 meters away from an observer on level ground. How fast is the observer’s angle of sight θ increasing when the balloon is 100 meters high, in radians per second?",
+      "choices": [
+        "1/40",
+        "1/20",
+        "1/10",
+        "π/4"
+      ],
+      "correctAnswer": 0,
+      "explanation": "tan θ = h/100, so sec²θ · dθ/dt = (1/100)(5). At h = 100, θ = π/4 and sec²θ = 2, so dθ/dt = 1/40.",
+      "choiceExplanations": [
+        "tan θ = h/100, so sec²θ · dθ/dt = (1/100)(5). At h = 100, θ = π/4 and sec²θ = 2, so dθ/dt = 1/40.",
+        "This leaves out sec²θ, which is 2 when θ = π/4.",
+        "Divide by sec²θ = 2 and do not multiply by it.",
+        "This is the angle at that moment, in radians, and not its rate."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The derivative of tan θ with respect to t is sec²θ · dθ/dt.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-4-5-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "topicId": "calcbc-4-5",
+      "title": "Topic 4.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-4-5-q01",
+        "calcbc-4-5-q02",
+        "calcbc-4-5-q03"
+      ]
+    },
+    {
+      "id": "calcbc-4-5-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "topicId": "calcbc-4-5",
+      "title": "Solving Related Rates Problems topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-4-5-q04",
+        "calcbc-4-5-q05",
+        "calcbc-4-5-q06",
+        "calcbc-4-5-q07",
+        "calcbc-4-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-method": {
+      "id": "the-method",
+      "title": "The ladder, step by step.",
+      "section": "the-method",
+      "topicId": "calcbc-4-5"
+    },
+    "finding-the-equation": {
+      "id": "finding-the-equation",
+      "title": "Where the equation comes from.",
+      "section": "finding-the-equation",
+      "topicId": "calcbc-4-5"
+    }
+  },
+  "assets": {}
+}

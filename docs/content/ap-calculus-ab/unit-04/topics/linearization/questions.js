@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("4.6", [
+  question(
+    "the-estimate",
+    1,
+    "easy",
+    "If f(2) = 5 and f′(2) = 3, what is the tangent-line estimate of f(2.1)?",
+    [
+      ["8", "This adds the whole slope. Multiply it by the distance, 0.1."],
+      ["5.1", "This adds the distance, but leaves out the slope."],
+      ["5.3", null],
+      ["6.3", "This uses 3(2.1). The distance is 2.1 − 2 = 0.1."],
+    ],
+    "B",
+    "f(2.1) ≈ f(2) + f′(2)(0.1) = 5 + 0.3 = 5.3.",
+    "Start at 5 and move by the slope times the distance.",
+  ),
+  question(
+    "the-estimate",
+    1,
+    "easy",
+    "What is the linearization of f(x) = eˣ at x = 0?",
+    [
+      ["L(x) = 1 + x", null],
+      ["L(x) = x", "The line must pass through (0, 1)."],
+      ["L(x) = 1 + eˣ · x", "The slope is the number f′(0) = 1 and not a function."],
+      ["L(x) = e + x", "e⁰ is 1 and not e."],
+    ],
+    "C",
+    "f(0) = 1 and f′(0) = 1, so L(x) = 1 + 1(x − 0) = 1 + x.",
+    "A linearization is a line, so its slope must be a constant.",
+  ),
+  question(
+    "high-or-low",
+    3,
+    "easy",
+    "A function f has f″(x) > 0 for all x. A tangent line is used to estimate a nearby value of f. What is true of the estimate?",
+    [
+      [
+        "It is too high, because f is increasing.",
+        "f″ says nothing about whether f is increasing.",
+      ],
+      ["It is too low, because the tangent line is below the graph.", null],
+      [
+        "It is too high, because the line is above the graph.",
+        "This would be true if f″ were negative.",
+      ],
+      [
+        "It is exact, because the slopes are equal.",
+        "The slopes are equal only at the point of tangency.",
+      ],
+    ],
+    "C",
+    "When f″ > 0 the graph bends upward, away from its tangent lines. So the lines are below the graph.",
+    "Sketch a curve like x² and draw a tangent line. It lies under the curve.",
+  ),
+  question(
+    "the-estimate",
+    1,
+    "medium",
+    "What estimate of √9.06 does the tangent line to f(x) = √x at x = 9 give?",
+    [
+      ["3.06", "This adds the distance without multiplying by the slope."],
+      ["3.03", "The slope is 1/(2√9) = 1/6 and not 1/2."],
+      ["3.02", "The slope is 1/(2√9) = 1/6 and not 1/3."],
+      ["3.01", null],
+    ],
+    "C",
+    "L(9.06) = 3 + (1/6)(0.06) = 3.01.",
+    "The derivative of √x is 1/(2√x). The 2 on the bottom is easy to forget.",
+  ),
+  question(
+    "the-estimate",
+    1,
+    "medium",
+    "If f(4) = 2 and f′(4) = 1/4, what is the tangent-line estimate of f(3.8)?",
+    [
+      ["1.95", null],
+      ["2.05", "3.8 is to the left of 4, so x − a is −0.2."],
+      ["1.8", "This subtracts the distance without multiplying by the slope."],
+      ["2.95", "This uses (1/4)(3.8). The distance is 3.8 − 4."],
+    ],
+    "B",
+    "f(3.8) ≈ 2 + (1/4)(−0.2) = 1.95.",
+    "The distance x − a can be negative. An increasing function has a smaller value to the left.",
+  ),
+  question(
+    "high-or-low",
+    3,
+    "medium",
+    "The tangent line to f(x) = ln x at x = 1 is used to estimate ln 1.2. Which statement is true?",
+    [
+      [
+        "The estimate is 1.2, and it is too high.",
+        "ln 1 = 0, so the line is L(x) = x − 1.",
+      ],
+      [
+        "The estimate is 0.2, and it is too low.",
+        "f″(x) = −1/x² is negative, so the line is above the graph.",
+      ],
+      ["The estimate is 0.2, and it is too high.", null],
+      [
+        "The estimate is 1.2, and it is too low.",
+        "ln 1 = 0, so the line is L(x) = x − 1.",
+      ],
+    ],
+    "B",
+    "L(x) = 0 + 1(x − 1), so L(1.2) = 0.2. Since f″(x) = −1/x² < 0, the tangent line lies above the graph.",
+    "Find the sign of f″. A negative second derivative means that the estimate is too high.",
+  ),
+  question(
+    "the-estimate",
+    1,
+    "hard",
+    "The curve y² = x³ + 1 passes through (2, 3). What does the tangent line at that point give as an estimate of y when x = 2.1?",
+    [
+      ["3.1", "This moves up by the distance 0.1. The slope is not 1."],
+      ["3.2", null],
+      ["4.2", "This multiplies the slope by 0.6 and not by 0.1."],
+      ["5", "This adds the whole slope, 2."],
+    ],
+    "A",
+    "2y · dy/dx = 3x², so the slope at (2, 3) is 12/6 = 2. Then y ≈ 3 + 2(0.1) = 3.2.",
+    "Use implicit differentiation to find the slope, and then multiply it by 0.1.",
+  ),
+  question(
+    "the-estimate",
+    2,
+    "hard",
+    "A differentiable function has f(3) = −2 and f′(3) = 4. Based on the tangent line at x = 3, near which value of x does f have a zero?",
+    [
+      [
+        "2.5",
+        "The slope is positive and f(3) is negative, so the line reaches 0 to the right of 3.",
+      ],
+      [
+        "5",
+        "This moves right by 2. The line rises 4 for each unit, so half a unit is enough.",
+      ],
+      ["0", "This is an input of 0. The question asks where the output is 0."],
+      ["3.5", null],
+    ],
+    "A",
+    "Solve −2 + 4(x − 3) = 0: x − 3 = 1/2, so x = 3.5.",
+    "Set L(x) equal to 0 and solve, and check that the direction makes sense.",
+  ),
+]);

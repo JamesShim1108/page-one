@@ -1,0 +1,474 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-4",
+    "courseId": "calcab",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcab-4-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcab-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcab-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcab-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcab-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcab-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcab-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-4-1",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-4-3",
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Rates of Change in Applied Contexts Other Than Motion",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to use derivatives for tanks, crowds, costs, and other changing amounts."
+  },
+  "framework": null,
+  "contentRevision": "910d4404371dcd63",
+  "questions": [
+    {
+      "id": "calcab-4-3-q01",
+      "topicId": "calcab-4-3",
+      "concept": "amount-or-rate",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "Water flows into a tank at a rate of R(t) gallons per hour, where t is measured in hours. What are the units of R′(t)?",
+      "choices": [
+        "Gallons",
+        "Gallons per hour",
+        "Hours per gallon",
+        "Gallons per hour per hour"
+      ],
+      "correctAnswer": 3,
+      "explanation": "R is measured in gallons per hour, and its derivative divides by hours again.",
+      "choiceExplanations": [
+        "These are the units of the amount of water.",
+        "These are the units of R(t).",
+        "The units of the output go on top.",
+        "R is measured in gallons per hour, and its derivative divides by hours again."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "R is already a rate, so its derivative says how fast the rate is changing.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-4-3-q02",
+      "topicId": "calcab-4-3",
+      "concept": "in-and-out",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "At t = 4, water enters a tank at 12 gallons per hour and leaves at 15 gallons per hour. How is the amount of water changing at t = 4?",
+      "choices": [
+        "It is increasing at 12 gallons per hour.",
+        "It is decreasing at 3 gallons per hour.",
+        "It is increasing at 27 gallons per hour.",
+        "It is decreasing at 15 gallons per hour."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The net rate is 12 − 15 = −3 gallons per hour.",
+      "choiceExplanations": [
+        "This leaves out the water that is leaving.",
+        "The net rate is 12 − 15 = −3 gallons per hour.",
+        "The rate out is subtracted and not added.",
+        "This leaves out the water that is entering."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Use both rates: rate in minus rate out.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-3-q03",
+      "topicId": "calcab-4-3",
+      "concept": "amount-or-rate",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "The number of visitors to a website after t days is N(t) = 200 + 10t². At what rate is the number of visitors growing at t = 3, in visitors per day?",
+      "choices": [
+        "60",
+        "290",
+        "30",
+        "260"
+      ],
+      "correctAnswer": 0,
+      "explanation": "N′(t) = 20t, so N′(3) = 60.",
+      "choiceExplanations": [
+        "N′(t) = 20t, so N′(3) = 60.",
+        "This is N(3), the number of visitors.",
+        "This is the average rate from t = 0 to t = 3.",
+        "The derivative of the constant 200 is 0."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "“At t = 3” asks for N′(3). Dividing the total growth by 3 gives an average rate.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-3-q04",
+      "topicId": "calcab-4-3",
+      "concept": "amount-or-rate",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the rate of change of the volume of a sphere with respect to its radius when the radius is 3 centimeters? The volume is V = (4/3)πr³.",
+      "choices": [
+        "12π cubic centimeters per centimeter",
+        "36π cubic centimeters per second",
+        "36π cubic centimeters per centimeter",
+        "108π cubic centimeters per centimeter"
+      ],
+      "correctAnswer": 2,
+      "explanation": "dV/dr = 4πr², which is 36π at r = 3. The units are cubic centimeters per centimeter of radius.",
+      "choiceExplanations": [
+        "This uses 4πr. The derivative of r³ is 3r².",
+        "The rate is with respect to the radius, and no time is involved.",
+        "dV/dr = 4πr², which is 36π at r = 3. The units are cubic centimeters per centimeter of radius.",
+        "The factor 1/3 cancels the 3 from the power rule."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“With respect to its radius” makes r the input, so the units are per centimeter.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-4-3-q05",
+      "topicId": "calcab-4-3",
+      "concept": "in-and-out",
+      "difficulty": "medium",
+      "skill": "notation",
+      "prompt": "The cost of making x lamps is C(x) = 500 + 8x + 0.01x² dollars. Which statement best interprets C′(100)?",
+      "choices": [
+        "Making 100 lamps costs $1,400.",
+        "After 100 lamps, one more lamp costs about $10.",
+        "The 100 lamps cost an average of $14 each.",
+        "After 100 lamps, one more lamp costs about $8."
+      ],
+      "correctAnswer": 1,
+      "explanation": "C′(x) = 8 + 0.02x, so C′(100) = 10. The cost is rising at $10 per lamp, which is about the cost of the next one.",
+      "choiceExplanations": [
+        "This is C(100).",
+        "C′(x) = 8 + 0.02x, so C′(100) = 10. The cost is rising at $10 per lamp, which is about the cost of the next one.",
+        "This is C(100)/100, the average cost.",
+        "The term 0.01x² adds 0.02(100) = 2 to the rate."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Differentiate every term that contains x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-4-3-q06",
+      "topicId": "calcab-4-3",
+      "concept": "amount-or-rate",
+      "difficulty": "medium",
+      "skill": "notation",
+      "prompt": "People enter a museum at a rate of R(t) people per hour. At t = 2, R(2) = 300 and R′(2) = −40. What is happening at t = 2?",
+      "choices": [
+        "People are entering, but the rate of entry is falling.",
+        "People are leaving the museum at 40 people per hour.",
+        "There are 300 people in the museum, and 40 are leaving.",
+        "People are entering at 260 people per hour."
+      ],
+      "correctAnswer": 0,
+      "explanation": "R(2) = 300 means that 300 people per hour are entering. R′(2) = −40 means that this rate is going down.",
+      "choiceExplanations": [
+        "R(2) = 300 means that 300 people per hour are entering. R′(2) = −40 means that this rate is going down.",
+        "R is the rate of entry, and it is positive.",
+        "R(2) is a rate, in people per hour, and not a number of people.",
+        "R(2) and R′(2) have different units, so they cannot be added."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A negative R′ describes the rate. The number of people inside depends on R itself.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-4-3-q07",
+      "topicId": "calcab-4-3",
+      "concept": "amount-or-rate",
+      "difficulty": "medium",
+      "skill": "notation",
+      "prompt": "The air temperature at altitude h kilometers is T(h) degrees Celsius, and T′(h) = −6.5 at every altitude up to 10 kilometers. What does this mean?",
+      "choices": [
+        "The air cools by 6.5°C each hour.",
+        "The air at 1 kilometer is −6.5°C.",
+        "The air is 6.5°C cooler for each kilometer gained.",
+        "The air is 6.5°C cooler at 10 kilometers than at the ground."
+      ],
+      "correctAnswer": 2,
+      "explanation": "T′ is measured in °C per kilometer. Since it is constant, each kilometer of altitude lowers the temperature by 6.5°C.",
+      "choiceExplanations": [
+        "The input is altitude and not time.",
+        "This describes a temperature. T′ is a rate.",
+        "T′ is measured in °C per kilometer. Since it is constant, each kilometer of altitude lowers the temperature by 6.5°C.",
+        "The rate is per kilometer, so over 10 kilometers the change is 65°C."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Attach “per kilometer” to the number before you interpret it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-4-3-q08",
+      "topicId": "calcab-4-3",
+      "concept": "in-and-out",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Water enters a tank at I(t) = 10 + 2t gallons per hour and leaves at O(t) = t² + 2 gallons per hour, for 0 ≤ t ≤ 6. At what time does the amount of water change from increasing to decreasing?",
+      "choices": [
+        "t = 1",
+        "t = 2",
+        "t = 6",
+        "t = 4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Solve 10 + 2t = t² + 2: t² − 2t − 8 = 0, so t = 4. Before then I > O, and after then I < O.",
+      "choiceExplanations": [
+        "This is where I − O is greatest, so the tank is filling fastest.",
+        "At this time, 14 gallons per hour enter and 6 leave, so the amount is increasing.",
+        "The amount is already decreasing, since I(6) = 22 and O(6) = 38.",
+        "Solve 10 + 2t = t² + 2: t² − 2t − 8 = 0, so t = 4. Before then I > O, and after then I < O."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The amount stops increasing where the net rate is 0, and not where the net rate is greatest.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-4-3-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "topicId": "calcab-4-3",
+      "title": "Topic 4.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-4-3-q01",
+        "calcab-4-3-q02",
+        "calcab-4-3-q03"
+      ]
+    },
+    {
+      "id": "calcab-4-3-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "topicId": "calcab-4-3",
+      "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-4-3-q04",
+        "calcab-4-3-q05",
+        "calcab-4-3-q06",
+        "calcab-4-3-q07",
+        "calcab-4-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "amount-or-rate": {
+      "id": "amount-or-rate",
+      "title": "Is the function an amount or already a rate?",
+      "section": "amount-or-rate",
+      "topicId": "calcab-4-3"
+    },
+    "in-and-out": {
+      "id": "in-and-out",
+      "title": "When something flows in and out.",
+      "section": "in-and-out",
+      "topicId": "calcab-4-3"
+    }
+  },
+  "assets": {}
+}

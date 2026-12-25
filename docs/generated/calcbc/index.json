@@ -4,13 +4,13 @@
     "id": "calcbc",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 3 are ready, and seven more units are on the way.",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 4 are ready, and six more units are on the way.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
     "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks.",
-    "readyTopicCount": 32,
+    "readyTopicCount": 39,
     "previewTopics": [
       {
         "id": "calcbc-1-1",
@@ -638,17 +638,163 @@
       "number": 4,
       "title": "Contextual Applications of Differentiation",
       "period": "AP Exam weighting 5–10%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+      "quizzes": [
+        {
+          "id": "calcbc-4-practice",
+          "courseId": "calcbc",
+          "unitId": "calcbc-4",
+          "title": "Unit 4 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "calcbc-4-1",
+              "questionIds": [
+                "calcbc-4-1-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-4",
+              "questionIds": [
+                "calcbc-4-4-q05"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-2",
+              "questionIds": [
+                "calcbc-4-2-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-7",
+              "questionIds": [
+                "calcbc-4-7-q05"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-3",
+              "questionIds": [
+                "calcbc-4-3-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-5",
+              "questionIds": [
+                "calcbc-4-5-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-6",
+              "questionIds": [
+                "calcbc-4-6-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-2",
+              "questionIds": [
+                "calcbc-4-2-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-7",
+              "questionIds": [
+                "calcbc-4-7-q07"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-1",
+              "questionIds": [
+                "calcbc-4-1-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-4",
+              "questionIds": [
+                "calcbc-4-4-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-3",
+              "questionIds": [
+                "calcbc-4-3-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-6",
+              "questionIds": [
+                "calcbc-4-6-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-5",
+              "questionIds": [
+                "calcbc-4-5-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-2",
+              "questionIds": [
+                "calcbc-4-2-q07"
+              ]
+            },
+            {
+              "topicId": "calcbc-4-5",
+              "questionIds": [
+                "calcbc-4-5-q07"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "calcbc-4-1-quiz",
+          "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+        },
+        {
+          "id": "calcbc-4-2-quiz",
+          "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+        },
+        {
+          "id": "calcbc-4-3-quiz",
+          "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+        },
+        {
+          "id": "calcbc-4-4-quiz",
+          "title": "Introduction to Related Rates topic quiz"
+        },
+        {
+          "id": "calcbc-4-5-quiz",
+          "title": "Solving Related Rates Problems topic quiz"
+        },
+        {
+          "id": "calcbc-4-6-quiz",
+          "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+        },
+        {
+          "id": "calcbc-4-7-quiz",
+          "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+        }
+      ],
+      "topicCount": 7,
+      "firstTopic": {
+        "id": "calcbc-4-1",
+        "courseId": "calcbc",
+        "unitId": "calcbc-4",
+        "order": 1,
+        "code": "4.1",
+        "title": "Interpreting the Meaning of the Derivative in Context",
+        "period": "Unit 4",
+        "status": "ready",
+        "summary": "How to say what a derivative means in a real situation, with units."
+      },
       "hasGuide": false,
       "writingQuizzes": []
     },

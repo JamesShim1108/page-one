@@ -7,7 +7,7 @@ export const course = {
   title: "AP Calculus BC",
   shortTitle: "AP Calculus BC",
   description:
-    "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 3 are ready, and seven more units are on the way.",
+    "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 4 are ready, and six more units are on the way.",
   status: "ready",
   period: "Limits, derivatives, integrals, and series",
   subject: "Math",

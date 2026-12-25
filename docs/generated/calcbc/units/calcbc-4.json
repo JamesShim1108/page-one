@@ -4,7 +4,7 @@
     "id": "calcbc",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 3 are ready, and seven more units are on the way.",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 4 are ready, and six more units are on the way.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
@@ -18,19 +18,243 @@
     "number": 4,
     "title": "Contextual Applications of Differentiation",
     "period": "AP Exam weighting 5–10%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcbc-4-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "calcbc-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcbc-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcbc-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcbc-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcbc-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcbc-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcbc-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcbc-4-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
     "hasGuide": false,
     "writingQuizzes": []
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "calcbc-4-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    {
+      "id": "calcbc-4-2",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 2,
+      "code": "4.2",
+      "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How position, velocity, and acceleration describe a particle on a line."
+    },
+    {
+      "id": "calcbc-4-3",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 3,
+      "code": "4.3",
+      "title": "Rates of Change in Applied Contexts Other Than Motion",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to use derivatives for tanks, crowds, costs, and other changing amounts."
+    },
+    {
+      "id": "calcbc-4-4",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 4,
+      "code": "4.4",
+      "title": "Introduction to Related Rates",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How an equation between two quantities becomes an equation between their rates."
+    },
+    {
+      "id": "calcbc-4-5",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 5,
+      "code": "4.5",
+      "title": "Solving Related Rates Problems",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "A five-step method for ladders, cones, shadows, and other related rates problems."
+    },
+    {
+      "id": "calcbc-4-6",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 6,
+      "code": "4.6",
+      "title": "Approximating Values of a Function Using Local Linearity and Linearization",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to estimate a function’s value with a tangent line, and tell if the estimate is high or low."
+    },
+    {
+      "id": "calcbc-4-7",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 7,
+      "code": "4.7",
+      "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to use derivatives to find limits of the forms 0/0 and ∞/∞."
+    }
+  ]
 }

@@ -62,4 +62,34 @@ export const sources = [
     url: "https://www.albert.io/blog/derivatives-inverse-functions-ap-calculus-crash-course/",
     note: "Checked for the forms that the exam uses, such as tables and tangent lines.",
   },
+  {
+    id: "fiveable-4",
+    label: "Fiveable: AP Calculus Unit 4 overview",
+    url: "https://fiveable.me/ap-calc/unit-4",
+    note: "Checked for common mistakes, such as leaving out units or substituting before differentiating.",
+  },
+  {
+    id: "albert-4",
+    label: "Albert: AP Calculus AB Unit 4 cheat sheet",
+    url: "https://www.albert.io/blog/ap-calculus-ab-unit-4-cheat-sheet/",
+    note: "Checked for coverage of all seven topics.",
+  },
+  {
+    id: "albert-related",
+    label: "Albert: Related rates, an introduction",
+    url: "https://www.albert.io/blog/related-rates-calculus-an-introduction-ap-calculus-ab-bc-review/",
+    note: "Checked for how the chain rule links two rates.",
+  },
+  {
+    id: "albert-linear",
+    label: "Albert: Linearization and approximating function values",
+    url: "https://www.albert.io/blog/linearization-and-approximating-function-values-ap-calculus-ab-bc-review/",
+    note: "Checked for how the linearization formula is stated.",
+  },
+  {
+    id: "albert-lhospital",
+    label: "Albert: L’Hospital’s Rule and indeterminate forms",
+    url: "https://www.albert.io/blog/lhospitals-rule-and-indeterminate-forms-ap-calculus-ab-bc-review/",
+    note: "Checked for when the rule applies.",
+  },
 ];

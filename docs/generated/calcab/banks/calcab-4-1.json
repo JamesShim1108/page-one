@@ -1,0 +1,474 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-4",
+    "courseId": "calcab",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcab-4-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcab-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcab-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcab-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcab-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcab-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcab-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-4-1",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-4-1",
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Interpreting the Meaning of the Derivative in Context",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to say what a derivative means in a real situation, with units."
+  },
+  "framework": null,
+  "contentRevision": "899b4cff0e488da3",
+  "questions": [
+    {
+      "id": "calcab-4-1-q01",
+      "topicId": "calcab-4-1",
+      "concept": "units",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "The amount of water in a tank is W(t) gallons, where t is measured in minutes. What are the units of W′(t)?",
+      "choices": [
+        "Gallons",
+        "Minutes per gallon",
+        "Gallons per minute",
+        "Gallon-minutes"
+      ],
+      "correctAnswer": 2,
+      "explanation": "W′ is a limit of (change in gallons)/(change in minutes), so it is measured in gallons per minute.",
+      "choiceExplanations": [
+        "These are the units of W(t) itself.",
+        "The units of the output go on top.",
+        "W′ is a limit of (change in gallons)/(change in minutes), so it is measured in gallons per minute.",
+        "A derivative divides the units and does not multiply them."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The function’s units come first, and then “per” one unit of the input.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-4-1-q02",
+      "topicId": "calcab-4-1",
+      "concept": "the-sentence",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "The temperature of a cup of coffee is C(t) degrees Celsius, t minutes after it is poured. If C′(5) = −3, which statement is the best interpretation?",
+      "choices": [
+        "At t = 5, the coffee’s temperature is −3°C.",
+        "At t = 5, the temperature is falling at 3°C per minute.",
+        "From t = 0 to t = 5, the temperature fell by 3°C.",
+        "At t = 5, the temperature is falling at −3°C per minute."
+      ],
+      "correctAnswer": 1,
+      "explanation": "C′(5) is the rate of change at t = 5. The negative sign means that the temperature is falling.",
+      "choiceExplanations": [
+        "This would be C(5) = −3.",
+        "C′(5) is the rate of change at t = 5. The negative sign means that the temperature is falling.",
+        "This describes a change over an interval and not a rate at an instant.",
+        "“Falling at −3” counts the negative sign twice."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Use the sign for the direction, and then give the size of the rate as a positive number.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-4-1-q03",
+      "topicId": "calcab-4-1",
+      "concept": "the-sentence",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "The height of a plant is H(t) centimeters after t days. Which equation says that the plant is growing at 2 centimeters per day when it is 10 days old?",
+      "choices": [
+        "H′(10) = 2",
+        "H(10) = 2",
+        "H′(2) = 10",
+        "H(2) = 10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The time, 10 days, is the input, and the rate, 2 centimeters per day, is the value of the derivative.",
+      "choiceExplanations": [
+        "The time, 10 days, is the input, and the rate, 2 centimeters per day, is the value of the derivative.",
+        "This says that the plant is 2 centimeters tall on day 10.",
+        "This switches the input and the rate.",
+        "This gives a height, and on day 2."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The input goes inside the parentheses. Here that is the age of the plant.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-4-1-q04",
+      "topicId": "calcab-4-1",
+      "concept": "the-sentence",
+      "difficulty": "medium",
+      "skill": "notation",
+      "prompt": "The population of a bacteria culture is P(t) thousand cells after t hours. What does P′(2) = 1.5 mean?",
+      "choices": [
+        "After 2 hours, there are 1,500 cells in the culture.",
+        "After 2 hours, the culture is growing at 1.5 cells per hour.",
+        "In the first 2 hours, the culture grew by 1,500 cells.",
+        "After 2 hours, the culture is growing at 1,500 cells per hour."
+      ],
+      "correctAnswer": 3,
+      "explanation": "P′ is measured in thousands of cells per hour, so 1.5 means 1,500 cells per hour.",
+      "choiceExplanations": [
+        "This would be P(2) = 1.5.",
+        "P is measured in thousands of cells.",
+        "This describes a total change from t = 0 to t = 2.",
+        "P′ is measured in thousands of cells per hour, so 1.5 means 1,500 cells per hour."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Read the units of the function carefully. “Thousand” belongs to the rate as well.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-4-1-q05",
+      "topicId": "calcab-4-1",
+      "concept": "units",
+      "difficulty": "medium",
+      "skill": "notation",
+      "prompt": "A car’s fuel efficiency is E(v) miles per gallon when its speed is v miles per hour. What are the units of E′(v)?",
+      "choices": [
+        "Miles per gallon, per hour",
+        "Miles per gallon, per mile per hour",
+        "Miles per hour, per gallon",
+        "Miles per gallon"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Divide the units of E by the units of v: (miles per gallon) per (mile per hour).",
+      "choiceExplanations": [
+        "The input is a speed, in miles per hour, and not a time.",
+        "Divide the units of E by the units of v: (miles per gallon) per (mile per hour).",
+        "The output of E is miles per gallon, and those units go first.",
+        "These are the units of E(v)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check what the input measures. It is not always time.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-4-1-q06",
+      "topicId": "calcab-4-1",
+      "concept": "units",
+      "difficulty": "medium",
+      "skill": "notation",
+      "prompt": "The depth of water in a harbor is D(t) feet, t hours after midnight. What does D″(t) measure?",
+      "choices": [
+        "The depth of the water, in feet",
+        "How fast the depth is changing, in feet per hour",
+        "How fast the rate D′(t) is changing, in feet per hour per hour",
+        "The total change in depth, in feet, since midnight at time t"
+      ],
+      "correctAnswer": 2,
+      "explanation": "D″ is the derivative of D′, so it says how fast the rate is changing. Its units are the units of D′ per hour.",
+      "choiceExplanations": [
+        "This is D(t).",
+        "This is D′(t).",
+        "D″ is the derivative of D′, so it says how fast the rate is changing. Its units are the units of D′ per hour.",
+        "This is D(t) − D(0)."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Each derivative adds one more “per hour.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-4-1-q07",
+      "topicId": "calcab-4-1",
+      "concept": "the-sentence",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "The cost of making x meters of cable is C(x) dollars, and C′(100) = 4.2. Which conclusion does this support?",
+      "choices": [
+        "It costs $4.20 to make 100 meters of cable.",
+        "Each of the first 100 meters costs $4.20 to make.",
+        "The average cost of 100 meters is $4.20 per meter.",
+        "At 100 meters, cost is rising at $4.20 per meter."
+      ],
+      "correctAnswer": 3,
+      "explanation": "C′(100) is the rate at which cost is changing with length at the moment when 100 meters have been made.",
+      "choiceExplanations": [
+        "This would be C(100) = 4.2.",
+        "The rate holds at x = 100 and may be different at other lengths.",
+        "The average cost is C(100)/100, which is a different quantity.",
+        "C′(100) is the rate at which cost is changing with length at the moment when 100 meters have been made."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Average cost divides the total cost by the length. The derivative looks only at the change at x = 100.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-4-1-q08",
+      "topicId": "calcab-4-1",
+      "concept": "the-sentence",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "The volume of water in a tank is V(t) = 200 − 5t² liters, where t is measured in minutes. How fast is the tank losing water at t = 3, in liters per minute?",
+      "choices": [
+        "30",
+        "15",
+        "45",
+        "155"
+      ],
+      "correctAnswer": 0,
+      "explanation": "V′(t) = −10t, so V′(3) = −30. The tank is losing 30 liters per minute.",
+      "choiceExplanations": [
+        "V′(t) = −10t, so V′(3) = −30. The tank is losing 30 liters per minute.",
+        "This is the average rate of loss from t = 0 to t = 3.",
+        "This is the total amount lost by t = 3, in liters.",
+        "This is V(3), the amount left, in liters."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“At t = 3” asks for the derivative. An average rate would need an interval.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-4-1-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "topicId": "calcab-4-1",
+      "title": "Topic 4.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-4-1-q01",
+        "calcab-4-1-q02",
+        "calcab-4-1-q03"
+      ]
+    },
+    {
+      "id": "calcab-4-1-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "topicId": "calcab-4-1",
+      "title": "Interpreting the Meaning of the Derivative in Context topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-4-1-q04",
+        "calcab-4-1-q05",
+        "calcab-4-1-q06",
+        "calcab-4-1-q07",
+        "calcab-4-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "units": {
+      "id": "units",
+      "title": "The units tell you what f′ measures.",
+      "section": "units",
+      "topicId": "calcab-4-1"
+    },
+    "the-sentence": {
+      "id": "the-sentence",
+      "title": "A complete interpretation has four parts.",
+      "section": "the-sentence",
+      "topicId": "calcab-4-1"
+    }
+  },
+  "assets": {}
+}

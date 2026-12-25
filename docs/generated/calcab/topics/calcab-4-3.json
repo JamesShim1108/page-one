@@ -1,0 +1,406 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-4",
+    "courseId": "calcab",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcab-4-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcab-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcab-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcab-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcab-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcab-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcab-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-4-1",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-4-3",
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Rates of Change in Applied Contexts Other Than Motion",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to use derivatives for tanks, crowds, costs, and other changing amounts."
+  },
+  "framework": null,
+  "contentRevision": "910d4404371dcd63",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-4-3",
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Rates of Change in Applied Contexts Other Than Motion",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-4-3-net-rate-of-change",
+        "topicId": "calcab-4-3",
+        "term": "Net rate of change",
+        "definition": "The rate in minus the rate out."
+      },
+      {
+        "id": "calcab-4-3-marginal-cost",
+        "topicId": "calcab-4-3",
+        "term": "Marginal cost",
+        "definition": "The derivative of a cost function, which is about the cost of one more item."
+      }
+    ],
+    "sections": [
+      {
+        "id": "amount-or-rate",
+        "title": "Is the function an amount or already a rate?",
+        "conceptTitle": "Is the function an amount or already a rate?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose that people enter a museum at a rate of R(t) people per hour. R is already a rate. So R′(t) is the rate of change of a rate, in people per hour per hour."
+          },
+          {
+            "type": "paragraph",
+            "text": "If R(2) = 300 and R′(2) = −40, people are still coming in at t = 2, at 300 per hour. The flow is getting slower, but the museum is not emptying."
+          },
+          {
+            "type": "sort",
+            "title": "What does it describe?",
+            "prompt": "W(t) is the water in a tank, in liters. R(t) is the rate at which water flows in, in liters per hour. No water leaves.",
+            "bins": [
+              "An amount",
+              "A rate",
+              "How a rate is changing"
+            ],
+            "items": [
+              {
+                "text": "W(3)",
+                "bin": 0,
+                "why": "Liters in the tank at t = 3."
+              },
+              {
+                "text": "W′(3)",
+                "bin": 1,
+                "why": "Liters per hour, the same as R(3)."
+              },
+              {
+                "text": "R(3)",
+                "bin": 1,
+                "why": "R is given as a rate, in liters per hour."
+              },
+              {
+                "text": "R′(3)",
+                "bin": 2,
+                "why": "Liters per hour per hour."
+              },
+              {
+                "text": "W″(3)",
+                "bin": 2,
+                "why": "The derivative of W′, so it is the same as R′(3)."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "A falling rate is not a falling amount",
+            "text": "The amount falls only when the rate itself is negative. While R is positive, the tank keeps filling, even if R′ is negative."
+          }
+        ],
+        "takeaway": "Check the units given. If they already say “per,” the function is a rate."
+      },
+      {
+        "id": "in-and-out",
+        "title": "When something flows in and out.",
+        "conceptTitle": "When something flows in and out.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If water enters at rate I(t) and leaves at rate O(t), the amount changes at the rate I(t) − O(t). The amount increases while I(t) > O(t)."
+          },
+          {
+            "type": "graph",
+            "caption": "Water in at I(t) = 10 + 2t and out at O(t) = t² + 2",
+            "alt": "A rising line that starts at 10 and a parabola that starts at 2. They cross at t = 4, where both are 18. Before t = 4 the line is higher.",
+            "window": {
+              "x": [
+                -0.5,
+                6
+              ],
+              "y": [
+                -2,
+                28
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 5
+            },
+            "axisLabels": {
+              "x": "t",
+              "y": "gal/h"
+            },
+            "functions": [
+              {
+                "expr": "10 + 2t",
+                "variable": "t",
+                "domain": [
+                  0,
+                  6
+                ],
+                "label": "I",
+                "labelAt": 2,
+                "labelPosition": "n"
+              },
+              {
+                "expr": "t^2 + 2",
+                "variable": "t",
+                "domain": [
+                  0,
+                  5
+                ],
+                "label": "O",
+                "labelAt": 2.4,
+                "labelPosition": "se",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  4,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Up to t = 4, more water comes in than goes out, so the tank gains water. After t = 4, it loses water. The tank is fullest at the crossing, and not where either curve is highest."
+          },
+          {
+            "type": "paragraph",
+            "text": "The same idea gives the marginal cost in economics. If C(x) is the cost of making x items, C′(x) is about the cost of making one more."
+          }
+        ],
+        "takeaway": "Amount in the tank: compare the two rates. Net rate = rate in − rate out."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "The rate-in, rate-out question",
+        "body": "Many exams include a free-response question with two rates. To say whether the amount is increasing at a time, compute both rates at that time and compare them in a sentence.",
+        "transferQuestion": "Sand arrives at a pile at 12 tons per hour and is removed at 15 tons per hour at t = 4. Is the amount increasing or decreasing, and how fast?",
+        "feedback": "It is decreasing at 3 tons per hour, because the rate removed is greater than the rate added."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "How to use derivatives for tanks, crowds, costs, and other changing amounts.",
+    "minutes": 9,
+    "learningGoals": [
+      "CHA-3.C Interpret rates of change in applied contexts."
+    ],
+    "bigIdea": "First decide whether a function gives an amount or a rate. Its derivative means something different in each case.",
+    "context": "The derivative works the same way for a tank as for a particle. What changes is the story, and the exam checks whether you can follow it."
+  },
+  "bankPath": "calcab/banks/calcab-4-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Calculus Unit 4 overview",
+      "url": "https://fiveable.me/ap-calc/unit-4",
+      "note": "Checked for common mistakes, such as leaving out units or substituting before differentiating."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Calculus AB Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of all seven topics."
+    }
+  ],
+  "assets": {}
+}

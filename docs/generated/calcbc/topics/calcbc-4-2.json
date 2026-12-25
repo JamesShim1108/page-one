@@ -1,0 +1,460 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 4 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-4",
+    "courseId": "calcbc",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcbc-4-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcbc-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcbc-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcbc-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcbc-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcbc-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcbc-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcbc-4-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-4-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-4",
+    "order": 2,
+    "code": "4.2",
+    "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How position, velocity, and acceleration describe a particle on a line."
+  },
+  "framework": null,
+  "contentRevision": "8f2234eef51480fa",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-4-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-4",
+    "order": 2,
+    "code": "4.2",
+    "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-4-2-velocity",
+        "topicId": "calcbc-4-2",
+        "term": "Velocity",
+        "definition": "The derivative of position. Its sign gives the direction of motion."
+      },
+      {
+        "id": "calcbc-4-2-acceleration",
+        "topicId": "calcbc-4-2",
+        "term": "Acceleration",
+        "definition": "The derivative of velocity and the second derivative of position."
+      },
+      {
+        "id": "calcbc-4-2-speed",
+        "topicId": "calcbc-4-2",
+        "term": "Speed",
+        "definition": "The absolute value of velocity."
+      },
+      {
+        "id": "calcbc-4-2-at-rest",
+        "topicId": "calcbc-4-2",
+        "term": "At rest",
+        "definition": "Having a velocity of 0 at an instant."
+      }
+    ],
+    "sections": [
+      {
+        "id": "three-functions",
+        "title": "Position, velocity, and acceleration.",
+        "conceptTitle": "Position, velocity, and acceleration.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "One particle, three functions",
+            "columns": [
+              "Function",
+              "Meaning",
+              "What its sign tells you"
+            ],
+            "rows": [
+              [
+                "x(t)",
+                "Position",
+                "Which side of the origin the particle is on"
+              ],
+              [
+                "v(t) = x′(t)",
+                "Velocity",
+                "Which way it is moving: positive is right, negative is left"
+              ],
+              [
+                "a(t) = v′(t) = x″(t)",
+                "Acceleration",
+                "Whether the velocity is increasing or decreasing"
+              ],
+              [
+                "|v(t)|",
+                "Speed",
+                "Never negative, because speed has no direction"
+              ]
+            ]
+          },
+          {
+            "type": "graph",
+            "caption": "Drag the time to move a particle with x(t) = t³ − 6t² + 9t",
+            "alt": "A particle on a horizontal line, with an arrow above it that shows its velocity. It moves right from 0 to 4, turns at t = 1, moves left to 0, turns at t = 3, and moves right again.",
+            "window": {
+              "x": [
+                -1,
+                7
+              ],
+              "y": [
+                -1,
+                1.4
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": []
+            },
+            "axisLabels": {
+              "x": "position",
+              "y": " "
+            },
+            "grid": false,
+            "height": 200,
+            "sliders": [
+              {
+                "name": "t",
+                "label": "Time t",
+                "min": 0,
+                "max": 4,
+                "step": 0.1,
+                "value": 0.4
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "t^3 - 6t^2 + 9t",
+                  0
+                ],
+                "label": "v = {3t^2 - 12t + 9}",
+                "position": "s"
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  "t^3 - 6t^2 + 9t",
+                  0.6
+                ],
+                "to": [
+                  "t^3 - 6t^2 + 9t + (3t^2 - 12t + 9)/5",
+                  0.6
+                ]
+              },
+              {
+                "from": [
+                  "t^3 - 6t^2 + 9t + (3t^2 - 12t + 9)/5",
+                  0.6
+                ],
+                "to": [
+                  "t^3 - 6t^2 + 9t + (3t^2 - 12t + 9)/5 - 0.2(3t^2 - 12t + 9)/(abs(3t^2 - 12t + 9) + 0.01)",
+                  "0.6 + 0.15abs(3t^2 - 12t + 9)/(abs(3t^2 - 12t + 9) + 0.01)"
+                ]
+              },
+              {
+                "from": [
+                  "t^3 - 6t^2 + 9t + (3t^2 - 12t + 9)/5",
+                  0.6
+                ],
+                "to": [
+                  "t^3 - 6t^2 + 9t + (3t^2 - 12t + 9)/5 - 0.2(3t^2 - 12t + 9)/(abs(3t^2 - 12t + 9) + 0.01)",
+                  "0.6 - 0.15abs(3t^2 - 12t + 9)/(abs(3t^2 - 12t + 9) + 0.01)"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Watch the arrow. It shrinks to nothing at t = 1 and t = 3, and then it points the other way. Those are the moments when the particle turns around."
+          },
+          {
+            "type": "callout",
+            "title": "Stopping is not the same as turning",
+            "text": "A particle is at rest when v(t) = 0. It changes direction only if v changes sign there. For v(t) = (t − 2)², the particle stops at t = 2 and then goes on the same way."
+          }
+        ],
+        "takeaway": "At rest: v = 0. Changes direction: v changes sign."
+      },
+      {
+        "id": "speeding-up",
+        "title": "Compare the signs of v and a.",
+        "conceptTitle": "Compare the signs of v and a.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Speed is the size of the velocity. If v and a have the same sign, acceleration pushes the way that the particle is already going, and it speeds up. If the signs are opposite, it slows down."
+          },
+          {
+            "type": "sort",
+            "title": "Speeding up or slowing down?",
+            "prompt": "Compare the signs of velocity and acceleration.",
+            "bins": [
+              "Speeding up",
+              "Slowing down"
+            ],
+            "items": [
+              {
+                "text": "v = 4 and a = 2",
+                "bin": 0,
+                "why": "Both are positive."
+              },
+              {
+                "text": "v = 4 and a = −2",
+                "bin": 1,
+                "why": "The signs are opposite. The velocity falls from 4 toward 0."
+              },
+              {
+                "text": "v = −4 and a = −2",
+                "bin": 0,
+                "why": "Both are negative. The velocity goes from −4 to −5 and beyond, so the speed grows."
+              },
+              {
+                "text": "v = −4 and a = 2",
+                "bin": 1,
+                "why": "The signs are opposite. The velocity rises from −4 toward 0."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "For x(t) = t³ − 6t² + 9t, v(t) = 3(t − 1)(t − 3) and a(t) = 6(t − 2). At t = 1.5, v = −2.25 and a = −3. Both are negative, so the particle is moving left and speeding up."
+          },
+          {
+            "type": "callout",
+            "title": "Negative acceleration does not mean slowing down",
+            "text": "It means that the velocity is decreasing. If the velocity is already negative, a decreasing velocity is a growing speed."
+          }
+        ],
+        "takeaway": "Same signs: speeding up. Opposite signs: slowing down. Always use both."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Give the reason with both signs",
+        "body": "When a question asks whether speed is increasing, find v and a at that time. Then write a sentence that names both signs. A conclusion based on acceleration alone does not earn the point.",
+        "transferQuestion": "A particle has v(3) = −2 and a(3) = −6. Is its speed increasing at t = 3? Give a reason.",
+        "feedback": "Yes. v(3) and a(3) are both negative, so they have the same sign and the speed is increasing."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "How position, velocity, and acceleration describe a particle on a line.",
+    "minutes": 12,
+    "learningGoals": [
+      "CHA-3.B Calculate rates of change in applied contexts."
+    ],
+    "bigIdea": "Velocity is the derivative of position, and acceleration is the derivative of velocity. The signs of the two together tell you whether the particle is speeding up.",
+    "context": "Motion along a line is the most common setting on the AP Exam. It uses one function and its first two derivatives."
+  },
+  "bankPath": "calcbc/banks/calcbc-4-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Calculus Unit 4 overview",
+      "url": "https://fiveable.me/ap-calc/unit-4",
+      "note": "Checked for common mistakes, such as leaving out units or substituting before differentiating."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Calculus AB Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of all seven topics."
+    }
+  ],
+  "assets": {}
+}

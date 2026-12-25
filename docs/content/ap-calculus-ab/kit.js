@@ -40,6 +40,13 @@ const kit = courseKit({
     3.4: "Differentiating Inverse Trigonometric Functions",
     3.5: "Selecting Procedures for Calculating Derivatives",
     3.6: "Calculating Higher-Order Derivatives",
+    4.1: "Interpreting the Meaning of the Derivative in Context",
+    4.2: "Straight-Line Motion: Connecting Position, Velocity, and Acceleration",
+    4.3: "Rates of Change in Applied Contexts Other Than Motion",
+    4.4: "Introduction to Related Rates",
+    4.5: "Solving Related Rates Problems",
+    4.6: "Approximating Values of a Function Using Local Linearity and Linearization",
+    4.7: "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms",
   },
   skills: {
     1: "procedures",

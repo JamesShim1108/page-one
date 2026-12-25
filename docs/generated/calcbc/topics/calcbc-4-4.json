@@ -1,0 +1,360 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 4 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-4",
+    "courseId": "calcbc",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcbc-4-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcbc-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcbc-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcbc-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcbc-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcbc-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcbc-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcbc-4-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-4-4",
+    "courseId": "calcbc",
+    "unitId": "calcbc-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Introduction to Related Rates",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How an equation between two quantities becomes an equation between their rates."
+  },
+  "framework": null,
+  "contentRevision": "e083dbe39c8d1a3a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-4-4",
+    "courseId": "calcbc",
+    "unitId": "calcbc-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Introduction to Related Rates",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-4-4-differentiate-with-respect-to-t",
+        "topicId": "calcbc-4-4",
+        "term": "Differentiate with respect to t",
+        "definition": "To find how each side of an equation changes with time, with a rate such as dr/dt for every quantity that changes."
+      },
+      {
+        "id": "calcbc-4-4-related-rates",
+        "topicId": "calcbc-4-4",
+        "term": "Related rates",
+        "definition": "Rates of change of quantities that are linked by an equation, so that one rate determines another."
+      }
+    ],
+    "sections": [
+      {
+        "id": "with-respect-to-t",
+        "title": "Differentiate both sides with respect to t.",
+        "conceptTitle": "Differentiate both sides with respect to t.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The area of a circle is A = πr². If the circle is growing, both A and r depend on time. The chain rule gives dA/dt = 2πr · dr/dt."
+          },
+          {
+            "type": "paragraph",
+            "text": "The factor dr/dt is there because r is a function of t. Leaving it out is the most common mistake in this topic."
+          },
+          {
+            "type": "sort",
+            "title": "Differentiate with respect to t",
+            "prompt": "All of the letters except π stand for quantities that change with time. Which rule do you need?",
+            "bins": [
+              "Chain rule only",
+              "Product rule as well"
+            ],
+            "items": [
+              {
+                "text": "V = s³",
+                "bin": 0,
+                "why": "dV/dt = 3s² · ds/dt."
+              },
+              {
+                "text": "A = lw",
+                "bin": 1,
+                "why": "dA/dt = (dl/dt)w + l(dw/dt)."
+              },
+              {
+                "text": "x² + y² = z²",
+                "bin": 0,
+                "why": "2x · dx/dt + 2y · dy/dt = 2z · dz/dt."
+              },
+              {
+                "text": "V = πr²h",
+                "bin": 1,
+                "why": "dV/dt = 2πrh · dr/dt + πr² · dh/dt."
+              },
+              {
+                "text": "V = (4/3)πr³",
+                "bin": 0,
+                "why": "dV/dt = 4πr² · dr/dt."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "If a quantity never changes, it is a constant",
+            "text": "In a pipe with a fixed radius of 2, V = πr²h becomes V = 4πh, and dV/dt = 4π · dh/dt. You may put in a value that stays the same the whole time."
+          }
+        ],
+        "takeaway": "Every variable that changes brings its own rate: dr/dt, dh/dt, dx/dt."
+      },
+      {
+        "id": "words-to-symbols",
+        "title": "Turn the words into rates.",
+        "conceptTitle": "Turn the words into rates.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Before you calculate, write what you are given and what you want in symbols. A quantity that is growing has a positive rate, and one that is shrinking has a negative rate."
+          },
+          {
+            "type": "order",
+            "title": "Air is pumped into a ball at 36π cubic centimeters per second. How fast is the radius growing when it is 3 centimeters?",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Write what is given: dV/dt = 36π, and r = 3 at the moment in question",
+              "Write what is wanted: dr/dt",
+              "Write an equation that links the two quantities: V = (4/3)πr³",
+              "Differentiate with respect to t: dV/dt = 4πr² · dr/dt",
+              "Substitute and solve: 36π = 36π · dr/dt, so dr/dt = 1 centimeter per second"
+            ],
+            "why": "The value r = 3 goes in only after differentiating, because r is changing."
+          }
+        ],
+        "takeaway": "Given, wanted, equation, differentiate, substitute."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "The same rule as dy/dx",
+        "body": "In Topic 3.2, d/dx [y²] = 2y · dy/dx because y depends on x. Here d/dt [y²] = 2y · dy/dt because y depends on t. Now x² also needs a factor: d/dt [x²] = 2x · dx/dt.",
+        "transferQuestion": "If y = x² and dx/dt = 4, what is dy/dt when x = 3?",
+        "feedback": "dy/dt = 2x · dx/dt = 2(3)(4) = 24."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4",
+      "albert-related"
+    ],
+    "summary": "How an equation between two quantities becomes an equation between their rates.",
+    "minutes": 9,
+    "learningGoals": [
+      "CHA-3.D Calculate related rates in applied contexts."
+    ],
+    "bigIdea": "If two changing quantities are tied together by an equation, their rates are tied together too. Differentiate the equation with respect to time to find out how.",
+    "context": "This is implicit differentiation with a new variable. In Topic 3.2 you treated y as a function of x. Here every quantity is a function of t."
+  },
+  "bankPath": "calcbc/banks/calcbc-4-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Calculus Unit 4 overview",
+      "url": "https://fiveable.me/ap-calc/unit-4",
+      "note": "Checked for common mistakes, such as leaving out units or substituting before differentiating."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Calculus AB Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of all seven topics."
+    },
+    {
+      "id": "albert-related",
+      "label": "Albert: Related rates, an introduction",
+      "url": "https://www.albert.io/blog/related-rates-calculus-an-introduction-ap-calculus-ab-bc-review/",
+      "note": "Checked for how the chain rule links two rates."
+    }
+  ],
+  "assets": {}
+}

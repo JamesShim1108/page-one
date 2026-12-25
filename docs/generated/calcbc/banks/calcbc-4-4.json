@@ -1,0 +1,474 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 4 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-4",
+    "courseId": "calcbc",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcbc-4-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcbc-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcbc-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcbc-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcbc-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcbc-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcbc-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcbc-4-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-4-4",
+    "courseId": "calcbc",
+    "unitId": "calcbc-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Introduction to Related Rates",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How an equation between two quantities becomes an equation between their rates."
+  },
+  "framework": null,
+  "contentRevision": "e083dbe39c8d1a3a",
+  "questions": [
+    {
+      "id": "calcbc-4-4-q01",
+      "topicId": "calcbc-4-4",
+      "concept": "with-respect-to-t",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "The radius r of a circle changes with time t. If A = πr², what is dA/dt?",
+      "choices": [
+        "2πr",
+        "2πr · dr/dt",
+        "2π · dr/dt",
+        "πr² · dr/dt"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Differentiate πr² with the chain rule: 2πr times dr/dt.",
+      "choiceExplanations": [
+        "This is dA/dr. The question asks for the rate with respect to t.",
+        "Differentiate πr² with the chain rule: 2πr times dr/dt.",
+        "The derivative of r² keeps a factor of r.",
+        "The power rule must be applied to r²."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what the variable of differentiation is. Since r depends on t, a factor of dr/dt appears.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-4-q02",
+      "topicId": "calcbc-4-4",
+      "concept": "words-to-symbols",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "The radius r of a balloon is shrinking at 2 centimeters per second. Which equation says this?",
+      "choices": [
+        "r = −2",
+        "dr/dt = 2",
+        "dt/dr = −2",
+        "dr/dt = −2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A rate of change of r with respect to time is dr/dt, and shrinking makes it negative.",
+      "choiceExplanations": [
+        "This gives a radius and not a rate.",
+        "This says that the radius is growing.",
+        "The changing quantity goes on top and time goes on the bottom.",
+        "A rate of change of r with respect to time is dr/dt, and shrinking makes it negative."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Shrinking, falling, and draining all give negative rates.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-4-4-q03",
+      "topicId": "calcbc-4-4",
+      "concept": "with-respect-to-t",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If x and y are both functions of t and x² + y² = 25, which equation is true?",
+      "choices": [
+        "2x · dx/dt + 2y · dy/dt = 0",
+        "2x + 2y · dy/dt = 0",
+        "2x · dx/dt + 2y · dy/dt = 25",
+        "2x + 2y = 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Both x and y depend on t, so each term gets its own rate. The constant 25 becomes 0.",
+      "choiceExplanations": [
+        "Both x and y depend on t, so each term gets its own rate. The constant 25 becomes 0.",
+        "This would be right for d/dx. Here x also depends on t.",
+        "The derivative of the constant 25 is 0.",
+        "Both terms need the chain rule."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "With respect to t, x² gives 2x · dx/dt and not only 2x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-4-q04",
+      "topicId": "calcbc-4-4",
+      "concept": "with-respect-to-t",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Each edge s of a cube grows at 5 centimeters per second. How fast is the volume V = s³ growing when s = 2, in cubic centimeters per second?",
+      "choices": [
+        "12",
+        "40",
+        "60",
+        "125"
+      ],
+      "correctAnswer": 2,
+      "explanation": "dV/dt = 3s² · ds/dt = 3(4)(5) = 60.",
+      "choiceExplanations": [
+        "This is 3s². Multiply it by ds/dt.",
+        "This is s³ times 5. Differentiate s³ first.",
+        "dV/dt = 3s² · ds/dt = 3(4)(5) = 60.",
+        "This is 5³. The rate is not cubed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The chain rule brings in the rate of the edge, 5.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-4-q05",
+      "topicId": "calcbc-4-4",
+      "concept": "with-respect-to-t",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The length of a rectangle increases at 3 inches per second while its width decreases at 2 inches per second. When the length is 10 and the width is 6, how is the area changing, in square inches per second?",
+      "choices": [
+        "It is increasing at 38.",
+        "It is decreasing at 2.",
+        "It is decreasing at 6.",
+        "It is increasing at 18."
+      ],
+      "correctAnswer": 1,
+      "explanation": "dA/dt = (dl/dt)w + l(dw/dt) = 3(6) + 10(−2) = −2.",
+      "choiceExplanations": [
+        "The width is decreasing, so its rate is −2.",
+        "dA/dt = (dl/dt)w + l(dw/dt) = 3(6) + 10(−2) = −2.",
+        "This multiplies the two rates. The product rule has two terms.",
+        "This is only the first term, 3 · 6."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Give a quantity that shrinks a negative rate before you substitute.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-4-q06",
+      "topicId": "calcbc-4-4",
+      "concept": "with-respect-to-t",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A cylinder has volume V = πr²h, and both r and h change with time. Which expression equals dV/dt?",
+      "choices": [
+        "2πr · dr/dt · dh/dt",
+        "2πrh · dr/dt",
+        "πr² · dh/dt",
+        "2πrh · dr/dt + πr² · dh/dt"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Use the product rule on r² and h: the derivative of r² is 2r · dr/dt, and the derivative of h is dh/dt.",
+      "choiceExplanations": [
+        "This multiplies the two derivatives. Use the product rule.",
+        "This treats h as a constant.",
+        "This treats r as a constant.",
+        "Use the product rule on r² and h: the derivative of r² is 2r · dr/dt, and the derivative of h is dh/dt."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A product of two changing quantities gives two terms.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-4-q07",
+      "topicId": "calcbc-4-4",
+      "concept": "with-respect-to-t",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "The pressure P and volume V of a gas satisfy PV = 100. When V = 5, the volume is increasing at 1 unit per second. What is dP/dt at that moment?",
+      "choices": [
+        "−4",
+        "4",
+        "−20",
+        "100"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When V = 5, P = 20. (dP/dt)V + P(dV/dt) = 0 gives 5 · dP/dt + 20(1) = 0, so dP/dt = −4.",
+      "choiceExplanations": [
+        "When V = 5, P = 20. (dP/dt)V + P(dV/dt) = 0 gives 5 · dP/dt + 20(1) = 0, so dP/dt = −4.",
+        "As the volume grows, the pressure must fall to keep the product at 100.",
+        "This leaves out the division by V.",
+        "The derivative of the constant 100 is 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check the sign with common sense. If the product is fixed, one factor falls when the other grows.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-4-4-q08",
+      "topicId": "calcbc-4-4",
+      "concept": "words-to-symbols",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "Water fills a cylinder whose radius is always 3 centimeters. A student writes V = 9πh and then dV/dt = 9π · dh/dt. Is the work correct?",
+      "choices": [
+        "No, because values should never be substituted before differentiating.",
+        "No, because the term with dr/dt is missing.",
+        "Yes, because the radius does not change with time.",
+        "Yes, because the radius may always be substituted first."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The radius is the same at every moment, so it is a constant and can be put in at the start.",
+      "choiceExplanations": [
+        "That rule is for quantities that are changing. This radius is constant.",
+        "The radius does not change, so dr/dt = 0 and the term disappears.",
+        "The radius is the same at every moment, so it is a constant and can be put in at the start.",
+        "This would be wrong for a balloon, whose radius changes."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the quantity changes. A value that holds for only one moment must wait.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-4-4-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "topicId": "calcbc-4-4",
+      "title": "Topic 4.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-4-4-q01",
+        "calcbc-4-4-q02",
+        "calcbc-4-4-q03"
+      ]
+    },
+    {
+      "id": "calcbc-4-4-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "topicId": "calcbc-4-4",
+      "title": "Introduction to Related Rates topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-4-4-q04",
+        "calcbc-4-4-q05",
+        "calcbc-4-4-q06",
+        "calcbc-4-4-q07",
+        "calcbc-4-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "with-respect-to-t": {
+      "id": "with-respect-to-t",
+      "title": "Differentiate both sides with respect to t.",
+      "section": "with-respect-to-t",
+      "topicId": "calcbc-4-4"
+    },
+    "words-to-symbols": {
+      "id": "words-to-symbols",
+      "title": "Turn the words into rates.",
+      "section": "words-to-symbols",
+      "topicId": "calcbc-4-4"
+    }
+  },
+  "assets": {}
+}
