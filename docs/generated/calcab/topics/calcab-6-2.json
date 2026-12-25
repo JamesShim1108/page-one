@@ -1,0 +1,587 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-6-2",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 2,
+    "code": "6.2",
+    "title": "Approximating Areas with Riemann Sums",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How to estimate the area under a curve with rectangles and trapezoids."
+  },
+  "framework": null,
+  "contentRevision": "34a8270dddc6844b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-6-2",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 2,
+    "code": "6.2",
+    "title": "Approximating Areas with Riemann Sums",
+    "period": "Unit 6",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-6-2-riemann-sum",
+        "topicId": "calcab-6-2",
+        "term": "Riemann sum",
+        "definition": "An estimate of the area under a graph, made by adding the areas of rectangles whose heights are values of the function."
+      },
+      {
+        "id": "calcab-6-2-partition",
+        "topicId": "calcab-6-2",
+        "term": "Partition",
+        "definition": "The points that cut an interval into subintervals."
+      },
+      {
+        "id": "calcab-6-2-trapezoidal-sum",
+        "topicId": "calcab-6-2",
+        "term": "Trapezoidal sum",
+        "definition": "An estimate that uses a trapezoid on each subinterval. It equals the average of the left and right sums."
+      }
+    ],
+    "sections": [
+      {
+        "id": "rectangles",
+        "title": "Each rectangle takes its height from the curve.",
+        "conceptTitle": "Each rectangle takes its height from the curve.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To estimate the area under a graph, cut the interval into subintervals. On each one, draw a rectangle. In a left Riemann sum, the height is the value of the function at the left end of the subinterval. In a right sum, it is the value at the right end. In a midpoint sum, it is the value in the middle."
+          },
+          {
+            "type": "graph",
+            "caption": "A left Riemann sum for y = x² on [0, 3]",
+            "alt": "The curve y = x² from 0 to 3 with three rectangles under it. The left end of each rectangle’s top touches the curve, so the rectangles leave gaps below the curve.",
+            "window": {
+              "x": [
+                -0.3,
+                3.5
+              ],
+              "y": [
+                -0.8,
+                10
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "functions": [
+              {
+                "expr": "x^2",
+                "domain": [
+                  0,
+                  3
+                ],
+                "label": "y = x²",
+                "labelAt": 2.4,
+                "labelPosition": "nw"
+              }
+            ],
+            "sliders": [
+              {
+                "name": "n",
+                "label": "Number of rectangles",
+                "min": 1,
+                "max": 30,
+                "step": 1,
+                "value": 3
+              }
+            ],
+            "rectangles": [
+              {
+                "expr": "x^2",
+                "from": 0,
+                "to": 3,
+                "count": "n",
+                "rule": "left"
+              }
+            ],
+            "points": [
+              {
+                "mark": false,
+                "at": [
+                  0.1,
+                  8.4
+                ],
+                "label": "sum ≈ {27(n - 1)(2n - 1)/(6n^2)}",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The exact area is 9. Move the slider and watch the sum climb toward it. With 3 rectangles, the heights are 0, 1, and 4, so the sum is 1 · 0 + 1 · 1 + 1 · 4 = 5. With 30, it is already above 8.5."
+          },
+          {
+            "type": "paragraph",
+            "text": "The strips do not need the same width. When you work from a table, find each width by subtracting, and multiply each width by its own height."
+          },
+          {
+            "type": "table",
+            "caption": "Speed of a runner (made up for practice)",
+            "columns": [
+              "t (seconds)",
+              "0",
+              "2",
+              "5",
+              "6"
+            ],
+            "rows": [
+              [
+                "v(t) (meters per second)",
+                "4",
+                "6",
+                "7",
+                "5"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A right sum uses the widths 2, 3, and 1 and the heights 6, 7, and 5. The estimate is 2 · 6 + 3 · 7 + 1 · 5 = 38 meters."
+          }
+        ],
+        "takeaway": "Riemann sum = width × height, added over every subinterval."
+      },
+      {
+        "id": "trapezoids",
+        "title": "A trapezoid uses both ends.",
+        "conceptTitle": "A trapezoid uses both ends.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Join the two ends of each strip with a straight line, and the strip becomes a trapezoid. Its area is the width times the average of the two heights: (1/2)(width)(left height + right height)."
+          },
+          {
+            "type": "graph",
+            "caption": "A trapezoidal sum for y = x² on [0, 3]",
+            "alt": "The curve y = x² from 0 to 3 with two trapezoids. The slanted top of each trapezoid joins two points on the curve and lies slightly above it.",
+            "window": {
+              "x": [
+                -0.3,
+                3.5
+              ],
+              "y": [
+                -0.8,
+                10
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "functions": [
+              {
+                "expr": "x^2",
+                "domain": [
+                  0,
+                  3
+                ],
+                "label": "y = x²",
+                "labelAt": 2.4,
+                "labelPosition": "nw"
+              }
+            ],
+            "sliders": [
+              {
+                "name": "n",
+                "label": "Number of trapezoids",
+                "min": 1,
+                "max": 12,
+                "step": 1,
+                "value": 2
+              }
+            ],
+            "rectangles": [
+              {
+                "expr": "x^2",
+                "from": 0,
+                "to": 3,
+                "count": "n",
+                "rule": "trapezoid"
+              }
+            ],
+            "points": [
+              {
+                "mark": false,
+                "at": [
+                  0.1,
+                  8.4
+                ],
+                "label": "sum ≈ {9 + 9/(2n^2)}",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "For the runner, the trapezoidal sum is (1/2)(2)(4 + 6) + (1/2)(3)(6 + 7) + (1/2)(1)(7 + 5) = 10 + 19.5 + 6 = 35.5 meters. That is the average of the left sum, 33, and the right sum, 38."
+          }
+        ],
+        "takeaway": "Trapezoid = width × the average of the two heights."
+      },
+      {
+        "id": "too-big-or-small",
+        "title": "The shape of the graph tells you which way you missed.",
+        "conceptTitle": "The shape of the graph tells you which way you missed.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If f is increasing, the left end is the lowest point of each strip. So a left sum is too small, and a right sum is too big. If f is decreasing, it is the other way around."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trapezoids depend on concavity instead. When the graph is concave up, the straight top lies above the curve, so the sum is too big. When it is concave down, the sum is too small."
+          },
+          {
+            "type": "table",
+            "caption": "Over or under",
+            "columns": [
+              "Sum",
+              "Too small when",
+              "Too big when"
+            ],
+            "rows": [
+              [
+                "Left",
+                "f is increasing",
+                "f is decreasing"
+              ],
+              [
+                "Right",
+                "f is decreasing",
+                "f is increasing"
+              ],
+              [
+                "Trapezoidal",
+                "f is concave down",
+                "f is concave up"
+              ],
+              [
+                "Midpoint",
+                "f is concave up",
+                "f is concave down"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Too big or too small?",
+            "prompt": "Decide what you know about each estimate of the area.",
+            "bins": [
+              "Underestimate",
+              "Overestimate"
+            ],
+            "items": [
+              {
+                "text": "A left sum when f is increasing",
+                "bin": 0,
+                "why": "Each rectangle uses the lowest height."
+              },
+              {
+                "text": "A right sum when f is increasing",
+                "bin": 1,
+                "why": "Each rectangle uses the highest height."
+              },
+              {
+                "text": "A trapezoidal sum when f is concave down",
+                "bin": 0,
+                "why": "The straight tops cut below the curve."
+              },
+              {
+                "text": "A left sum when f is decreasing",
+                "bin": 1,
+                "why": "On a falling graph, the left end is the highest point."
+              },
+              {
+                "text": "A trapezoidal sum when f is concave up",
+                "bin": 1,
+                "why": "The straight tops pass above the curve."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Left and right: look at increasing or decreasing. Trapezoid and midpoint: look at concavity."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Show the products",
+        "body": "Table questions appear on the free-response section almost every year. Write out every width times every height, as in 2 · 6 + 3 · 7 + 1 · 5. The setup earns credit even if you slip in the arithmetic.",
+        "transferQuestion": "Use the runner’s table again. What is the left Riemann sum with the same three subintervals?",
+        "feedback": "2 · 4 + 3 · 6 + 1 · 7 = 8 + 18 + 7 = 33 meters."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-6",
+      "albert-6"
+    ],
+    "summary": "How to estimate the area under a curve with rectangles and trapezoids.",
+    "minutes": 13,
+    "learningGoals": [
+      "LIM-5.A Approximate a definite integral using geometric and numerical methods."
+    ],
+    "bigIdea": "Cut the region into thin strips, replace each strip with a shape you can measure, and add.",
+    "context": "Geometry handles triangles and rectangles. The region under a curve has a curved top, so there is no simple formula. A good estimate is the first step, and it is all you can get when the data come from a table."
+  },
+  "bankPath": "calcab/banks/calcab-6-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-6",
+      "label": "Fiveable: AP Calculus Unit 6 overview",
+      "url": "https://fiveable.me/ap-calc/unit-6",
+      "note": "Checked for common mistakes, such as keeping the old limits after a substitution."
+    },
+    {
+      "id": "albert-6",
+      "label": "Albert: AP Calculus AB Unit 6 review",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-6-progress-check-review/",
+      "note": "Checked for coverage of the eleven AB topics and for how each rule is stated."
+    }
+  ],
+  "assets": {}
+}

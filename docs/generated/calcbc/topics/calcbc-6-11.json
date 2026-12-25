@@ -1,0 +1,600 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 6 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-6",
+    "courseId": "calcbc",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcbc-6-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-6-1",
+            "questionIds": [
+              "calcbc-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-9",
+            "questionIds": [
+              "calcbc-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-4",
+            "questionIds": [
+              "calcbc-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-2",
+            "questionIds": [
+              "calcbc-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-8",
+            "questionIds": [
+              "calcbc-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-6",
+            "questionIds": [
+              "calcbc-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-3",
+            "questionIds": [
+              "calcbc-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-10",
+            "questionIds": [
+              "calcbc-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-5",
+            "questionIds": [
+              "calcbc-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-7",
+            "questionIds": [
+              "calcbc-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-14",
+            "questionIds": [
+              "calcbc-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-2",
+            "questionIds": [
+              "calcbc-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-9",
+            "questionIds": [
+              "calcbc-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-5",
+            "questionIds": [
+              "calcbc-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-4",
+            "questionIds": [
+              "calcbc-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-14",
+            "questionIds": [
+              "calcbc-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-6",
+            "questionIds": [
+              "calcbc-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-10",
+            "questionIds": [
+              "calcbc-6-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-13",
+            "questionIds": [
+              "calcbc-6-13-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-11",
+            "questionIds": [
+              "calcbc-6-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-12",
+            "questionIds": [
+              "calcbc-6-12-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-13",
+            "questionIds": [
+              "calcbc-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-11",
+            "questionIds": [
+              "calcbc-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-12",
+            "questionIds": [
+              "calcbc-6-12-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcbc-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcbc-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcbc-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcbc-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcbc-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcbc-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcbc-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcbc-6-11-quiz",
+        "title": "Integrating Using Integration by Parts topic quiz"
+      },
+      {
+        "id": "calcbc-6-12-quiz",
+        "title": "Using Linear Partial Fractions topic quiz"
+      },
+      {
+        "id": "calcbc-6-13-quiz",
+        "title": "Evaluating Improper Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 14,
+    "firstTopic": {
+      "id": "calcbc-6-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-6-frq-3",
+        "title": "Three methods, one page",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-6-11",
+    "courseId": "calcbc",
+    "unitId": "calcbc-6",
+    "order": 11,
+    "code": "6.11",
+    "title": "Integrating Using Integration by Parts",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How to undo the product rule. This topic is on the BC Exam only."
+  },
+  "framework": null,
+  "contentRevision": "3ac78405678f3598",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-6-11",
+    "courseId": "calcbc",
+    "unitId": "calcbc-6",
+    "order": 11,
+    "code": "6.11",
+    "title": "Integrating Using Integration by Parts",
+    "period": "Unit 6",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-6-11-integration-by-parts",
+        "topicId": "calcbc-6-11",
+        "term": "Integration by parts",
+        "definition": "The rule ∫ u dv = uv − ∫ v du. It undoes the product rule."
+      },
+      {
+        "id": "calcbc-6-11-liate",
+        "topicId": "calcbc-6-11",
+        "term": "LIATE",
+        "definition": "An order for choosing u: logarithmic, inverse trigonometric, algebraic, trigonometric, exponential."
+      }
+    ],
+    "sections": [
+      {
+        "id": "formula",
+        "title": "The formula is the product rule, rearranged.",
+        "conceptTitle": "The formula is the product rule, rearranged.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The product rule says that the derivative of uv is u v′ + v u′. Integrate both sides and move one term over: ∫ u dv = uv − ∫ v du."
+          },
+          {
+            "type": "paragraph",
+            "text": "To use it, split the integrand into two pieces. Call one piece u, and take its derivative to get du. Call the rest dv, and integrate it to get v."
+          },
+          {
+            "type": "order",
+            "title": "Find ∫ x eˣ dx",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Choose u = x and dv = eˣ dx.",
+              "Find du = dx and v = eˣ.",
+              "Put them in the formula: x eˣ − ∫ eˣ dx.",
+              "Do the new integral: x eˣ − eˣ + C.",
+              "Check: the derivative is eˣ + x eˣ − eˣ = x eˣ."
+            ],
+            "why": "du and v come from u and dv, so the choice is always first."
+          },
+          {
+            "type": "callout",
+            "title": "What if you choose the other way?",
+            "text": "With u = eˣ and dv = x dx, the new integral is ∫ (x²/2)eˣ dx. It is worse than the one you started with. That is a sign to switch."
+          }
+        ],
+        "takeaway": "∫ u dv = uv − ∫ v du."
+      },
+      {
+        "id": "choosing",
+        "title": "Let u be the piece that gets simpler.",
+        "conceptTitle": "Let u be the piece that gets simpler.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The derivative of x is 1, and the derivative of ln x is 1/x. Both are simpler than what you started with, so they make a good u. eˣ, sin x, and cos x do not get simpler, but they are easy to integrate, so they make a good dv."
+          },
+          {
+            "type": "table",
+            "caption": "Choose u from the top of this list",
+            "columns": [
+              "Kind of function",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Logarithm",
+                "ln x"
+              ],
+              [
+                "Inverse trigonometric",
+                "arctan x"
+              ],
+              [
+                "Algebraic",
+                "x, x²"
+              ],
+              [
+                "Trigonometric",
+                "sin x, cos x"
+              ],
+              [
+                "Exponential",
+                "eˣ"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The first letters spell LIATE. For ∫ x² ln x dx, ln x is above x² in the list, so u = ln x and dv = x² dx."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sometimes there is only one factor. For ∫ ln x dx, let u = ln x and dv = dx. Then v = x, and the integral is x ln x − ∫ x · (1/x) dx = x ln x − x + C."
+          },
+          {
+            "type": "graph",
+            "caption": "The area under y = ln x from 1 to e is exactly 1",
+            "alt": "The curve y = ln x rises from (1, 0) to (e, 1). The region under the curve from x = 1 to x = e is shaded in one color. The region to the left of the curve, inside the rectangle that is e wide and 1 high, is shaded in another.",
+            "window": {
+              "x": [
+                -0.3,
+                3.4
+              ],
+              "y": [
+                -0.3,
+                1.4
+              ]
+            },
+            "height": 250,
+            "ticks": {
+              "x": [
+                {
+                  "at": 1
+                },
+                {
+                  "at": 2
+                },
+                {
+                  "at": 2.7183,
+                  "label": "e"
+                }
+              ],
+              "y": 0.5
+            },
+            "regions": [
+              {
+                "expr": "ln(x)",
+                "from": 1,
+                "to": 2.7183
+              },
+              {
+                "expr": "1",
+                "from": 0,
+                "to": 1,
+                "color": 2
+              },
+              {
+                "expr": "1",
+                "base": "ln(x)",
+                "from": 1,
+                "to": 2.7183,
+                "color": 2
+              }
+            ],
+            "functions": [
+              {
+                "expr": "ln(x)",
+                "domain": [
+                  0.7,
+                  3.2
+                ],
+                "label": "y = ln x",
+                "labelAt": 3,
+                "labelPosition": "nw"
+              }
+            ],
+            "points": [
+              {
+                "mark": false,
+                "at": [
+                  2.1,
+                  0.25
+                ],
+                "label": "∫ u dv",
+                "position": "n"
+              },
+              {
+                "mark": false,
+                "at": [
+                  0.8,
+                  0.5
+                ],
+                "label": "∫ v du",
+                "position": "n"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "This picture is the formula. The whole rectangle has area uv = 1 · e. Take away the part on the left, ∫[0, 1] eʸ dy = e − 1, and the area under the curve is e − (e − 1) = 1."
+          },
+          {
+            "type": "sort",
+            "title": "What should u be?",
+            "prompt": "Pick the better choice of u for each integral.",
+            "bins": [
+              "u is the power of x",
+              "u is the other function"
+            ],
+            "items": [
+              {
+                "text": "∫ x cos x dx",
+                "bin": 0,
+                "why": "The derivative of x is 1."
+              },
+              {
+                "text": "∫ x³ ln x dx",
+                "bin": 1,
+                "why": "ln x is hard to integrate and easy to differentiate."
+              },
+              {
+                "text": "∫ x² eˣ dx",
+                "bin": 0,
+                "why": "Each step lowers the power of x."
+              },
+              {
+                "text": "∫ x arctan x dx",
+                "bin": 1,
+                "why": "The derivative of arctan x is 1/(1 + x²)."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Logs and inverse trig functions make the best u, and then powers of x."
+      },
+      {
+        "id": "more",
+        "title": "Limits, repeats, and loops.",
+        "conceptTitle": "Limits, repeats, and loops.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a definite integral, the uv part has limits too: ∫[a, b] u dv = u(b)v(b) − u(a)v(a) − ∫[a, b] v du."
+          },
+          {
+            "type": "paragraph",
+            "text": "This also works when you have only a table. If f(0) = 2, f(3) = 5, and ∫[0, 3] f(x) dx = 8, then ∫[0, 3] x f′(x) dx = 3 · 5 − 0 · 2 − 8 = 7. Here u = x and dv = f′(x) dx."
+          },
+          {
+            "type": "paragraph",
+            "text": "A power such as x² takes two rounds. For ∫ x² eˣ dx, the first round gives x² eˣ − ∫ 2x eˣ dx, and the second round finishes it: x² eˣ − 2x eˣ + 2eˣ + C."
+          },
+          {
+            "type": "paragraph",
+            "text": "For ∫ eˣ cos x dx, two rounds bring back the integral you started with. Call it I. You get I = eˣ sin x + eˣ cos x − I. Solve for I: I = (1/2)eˣ(sin x + cos x) + C."
+          }
+        ],
+        "takeaway": "Use parts again if the new integral is simpler but not finished."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Watch the second minus sign",
+        "body": "In a second round, the whole result is subtracted. Put it in brackets before you remove the minus sign: x² eˣ − [2x eˣ − 2eˣ]. Many lost points come from the last term.",
+        "transferQuestion": "What is ∫ x cos x dx?",
+        "feedback": "With u = x and dv = cos x dx, it is x sin x − ∫ sin x dx = x sin x + cos x + C."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-6",
+      "albert-6bc"
+    ],
+    "summary": "How to undo the product rule. This topic is on the BC Exam only.",
+    "minutes": 14,
+    "learningGoals": [
+      "FUN-6.E.a Determine indefinite integrals that require integration by parts.",
+      "FUN-6.E.b Evaluate definite integrals that require integration by parts."
+    ],
+    "bigIdea": "Integration by parts trades one integral for another. You win if the new one is easier.",
+    "context": "Substitution undoes the chain rule. It does not help with a product such as x eˣ, where neither factor is the derivative of the other’s inside. For products, undo the product rule."
+  },
+  "bankPath": "calcbc/banks/calcbc-6-11.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-6",
+      "label": "Fiveable: AP Calculus Unit 6 overview",
+      "url": "https://fiveable.me/ap-calc/unit-6",
+      "note": "Checked for common mistakes, such as keeping the old limits after a substitution."
+    },
+    {
+      "id": "albert-6bc",
+      "label": "Albert: AP Calculus BC Unit 6 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-6-cheat-sheet/",
+      "note": "Checked for integration by parts, partial fractions, and improper integrals."
+    }
+  ],
+  "assets": {}
+}

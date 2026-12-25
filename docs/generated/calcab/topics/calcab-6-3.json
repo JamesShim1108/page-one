@@ -1,0 +1,472 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-6-3",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 3,
+    "code": "6.3",
+    "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How a sum of thinner and thinner rectangles becomes a definite integral."
+  },
+  "framework": null,
+  "contentRevision": "1b4b33683fab8c52",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-6-3",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 3,
+    "code": "6.3",
+    "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
+    "period": "Unit 6",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-6-3-definite-integral",
+        "topicId": "calcab-6-3",
+        "term": "Definite integral",
+        "definition": "The limit of Riemann sums as the widths of the subintervals approach 0. It is a number."
+      },
+      {
+        "id": "calcab-6-3-limits-of-integration",
+        "topicId": "calcab-6-3",
+        "term": "Limits of integration",
+        "definition": "The two ends of the interval, written at the ∫ sign."
+      },
+      {
+        "id": "calcab-6-3-integrand",
+        "topicId": "calcab-6-3",
+        "term": "Integrand",
+        "definition": "The function being integrated. In ∫[0, 3] x² dx, it is x²."
+      },
+      {
+        "id": "calcab-6-3-sigma-notation",
+        "topicId": "calcab-6-3",
+        "term": "Sigma notation",
+        "definition": "A short way to write a sum, with the sign Σ and a counter such as k."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-limit",
+        "title": "Left and right sums close in on one number.",
+        "conceptTitle": "Left and right sums close in on one number.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Here are left and right sums for y = x² on [0, 3]. The left sums are too small, and the right sums are too big. As the number of rectangles n grows, the two get closer to each other and to 9."
+          },
+          {
+            "type": "table",
+            "caption": "Riemann sums for y = x² on [0, 3]",
+            "columns": [
+              "n",
+              "Left sum",
+              "Right sum",
+              "Gap"
+            ],
+            "rows": [
+              [
+                "4",
+                "5.906",
+                "12.656",
+                "6.75"
+              ],
+              [
+                "10",
+                "7.695",
+                "10.395",
+                "2.7"
+              ],
+              [
+                "100",
+                "8.865",
+                "9.135",
+                "0.27"
+              ],
+              [
+                "1000",
+                "8.987",
+                "9.014",
+                "0.027"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "That number is called the definite integral of x² from 0 to 3, written ∫[0, 3] x² dx = 9. The sign ∫ is a stretched letter S, for “sum.” The numbers 0 and 3 are the limits of integration. The dx stands for the tiny width of a strip."
+          },
+          {
+            "type": "callout",
+            "title": "What the notation says",
+            "text": "∫[a, b] f(x) dx reads as “add up height f(x) times width dx, from x = a to x = b.”"
+          }
+        ],
+        "takeaway": "Definite integral = the limit of Riemann sums as the widest strip shrinks to 0."
+      },
+      {
+        "id": "sigma",
+        "title": "Sigma notation packs the sum into one line.",
+        "conceptTitle": "Sigma notation packs the sum into one line.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Greek letter Σ means “add these up.” Under the sign is the first value of the counter k, and above it is the last one. So Σ[k = 1, 4] k² means 1 + 4 + 9 + 16 = 30."
+          },
+          {
+            "type": "paragraph",
+            "text": "To write a right sum for f on [a, b] with n equal subintervals, you need two pieces. The width of each strip is Δx = (b − a)/n. The right end of strip number k is x = a + kΔx."
+          },
+          {
+            "type": "paragraph",
+            "text": "Then the sum is Σ[k = 1, n] f(a + kΔx) Δx. Let n go to infinity, and you get the integral."
+          },
+          {
+            "type": "order",
+            "title": "Build the sum",
+            "prompt": "Put the steps in order to write ∫[2, 5] x³ dx as a limit of right Riemann sums.",
+            "steps": [
+              "Find the width: Δx = (5 − 2)/n = 3/n.",
+              "Find the right end of strip k: x = 2 + 3k/n.",
+              "Find the height there: (2 + 3k/n)³.",
+              "Multiply height by width: (2 + 3k/n)³ · 3/n.",
+              "Add from k = 1 to n, and take the limit as n → ∞."
+            ],
+            "why": "The right end needs the width, and the height needs the right end."
+          }
+        ],
+        "takeaway": "∫[a, b] f(x) dx = lim[n → ∞] Σ[k = 1, n] f(a + kΔx) Δx, where Δx = (b − a)/n."
+      },
+      {
+        "id": "translate",
+        "title": "To go from the limit to the integral, find the width first.",
+        "conceptTitle": "To go from the limit to the integral, find the width first.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose you see lim[n → ∞] Σ[k = 1, n] √(1 + 4k/n) · 4/n. The factor outside the function is the width, 4/n. So b − a = 4."
+          },
+          {
+            "type": "paragraph",
+            "text": "Next, look inside. The expression 1 + 4k/n has the form a + kΔx, so a = 1 and b = 1 + 4 = 5. Replace the whole expression with x, and the function is √x. The integral is ∫[1, 5] √x dx."
+          },
+          {
+            "type": "paragraph",
+            "text": "There is another correct answer. If you let x be only 4k/n, then x runs from 0 to 4, and the function is √(1 + x). So ∫[0, 4] √(1 + x) dx has the same value. Shifting a graph sideways does not change the area under it."
+          },
+          {
+            "type": "sort",
+            "title": "What does each piece tell you?",
+            "prompt": "Look at Σ[k = 1, n] cos(2 + 6k/n) · 6/n. Match each piece to its job.",
+            "bins": [
+              "Width of a strip",
+              "Starting point a",
+              "Function",
+              "Length b − a"
+            ],
+            "items": [
+              {
+                "text": "6/n",
+                "bin": 0,
+                "why": "It multiplies the height, so it is Δx."
+              },
+              {
+                "text": "2",
+                "bin": 1,
+                "why": "It is the value of x when k = 0."
+              },
+              {
+                "text": "cos",
+                "bin": 2,
+                "why": "It is applied to a + kΔx."
+              },
+              {
+                "text": "6",
+                "bin": 3,
+                "why": "It is n times the width. So b = 2 + 6 = 8."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Width → length of the interval → starting point → function."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "A recognition question",
+        "body": "Multiple-choice questions show a limit of a sum and ask for the matching integral. You never need to compute the limit. Find Δx, then a, then b, and then f.",
+        "transferQuestion": "Which integral equals lim[n → ∞] Σ[k = 1, n] (3k/n)² · 3/n?",
+        "feedback": "The width is 3/n, and x = 3k/n starts at 0. So it is ∫[0, 3] x² dx, which the table shows is 9."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-6",
+      "albert-6"
+    ],
+    "summary": "How a sum of thinner and thinner rectangles becomes a definite integral.",
+    "minutes": 12,
+    "learningGoals": [
+      "LIM-5.B Interpret the limiting case of the Riemann sum as a definite integral.",
+      "LIM-5.C Represent the limiting case of the Riemann sum as a definite integral."
+    ],
+    "bigIdea": "The definite integral is the number that Riemann sums approach as the widths shrink to 0.",
+    "context": "More rectangles give a better estimate. A limit is how calculus gets from “better and better” to “exact,” and it worked for slopes in the same way."
+  },
+  "bankPath": "calcab/banks/calcab-6-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-6",
+      "label": "Fiveable: AP Calculus Unit 6 overview",
+      "url": "https://fiveable.me/ap-calc/unit-6",
+      "note": "Checked for common mistakes, such as keeping the old limits after a substitution."
+    },
+    {
+      "id": "albert-6",
+      "label": "Albert: AP Calculus AB Unit 6 review",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-6-progress-check-review/",
+      "note": "Checked for coverage of the eleven AB topics and for how each rule is stated."
+    }
+  ],
+  "assets": {}
+}

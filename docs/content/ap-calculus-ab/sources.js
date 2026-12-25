@@ -104,4 +104,22 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-calculus-ab-unit-5-cheat-sheet/",
     note: "Checked for coverage of all twelve topics and for how each test is stated.",
   },
+  {
+    id: "fiveable-6",
+    label: "Fiveable: AP Calculus Unit 6 overview",
+    url: "https://fiveable.me/ap-calc/unit-6",
+    note: "Checked for common mistakes, such as keeping the old limits after a substitution.",
+  },
+  {
+    id: "albert-6",
+    label: "Albert: AP Calculus AB Unit 6 review",
+    url: "https://www.albert.io/blog/ap-calculus-ab-unit-6-progress-check-review/",
+    note: "Checked for coverage of the eleven AB topics and for how each rule is stated.",
+  },
+  {
+    id: "albert-6bc",
+    label: "Albert: AP Calculus BC Unit 6 cheat sheet",
+    url: "https://www.albert.io/blog/ap-calculus-bc-unit-6-cheat-sheet/",
+    note: "Checked for integration by parts, partial fractions, and improper integrals.",
+  },
 ];

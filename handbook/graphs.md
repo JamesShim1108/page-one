@@ -140,6 +140,19 @@ A slider gives a one-letter name a value the reader can change. Use the name in 
 
 Segments take `label`, `labelAt` (an x-value), and `labelPosition`, like functions: `{ from: [0, -3], to: [4, 13], label: "slope 4", labelAt: 2 }`.
 
+### Shaded regions and Riemann sums
+
+```js
+regions: [{ expr: "4 - x^2", base: "x + 2", from: -2, to: 1, color: 2 }],
+rectangles: [{ expr: "x^2", from: 0, to: 2, count: "n", rule: "left" }],
+```
+
+- A region is shaded between `expr` and `base`. `base` is the x-axis when it is left out. Use one region above the axis and another, in a second color, below it.
+- `rule` is `left`, `right`, `midpoint`, or `trapezoid`. `count` is a number or a slider name, from 1 to 60.
+- `from` and `to` can use slider names, so a slider can sweep out an area.
+- To write a label inside a region, use a point with `mark: false`, which leaves out the dot.
+- Shading helps readers who can see color, so the caption or label should also say which part is which.
+
 ## Checklist for a question graph
 
 1. Choose the window so every feature the question asks about is visible, including both branches near an asymptote.

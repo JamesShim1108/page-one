@@ -1,0 +1,525 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-6-7",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 7,
+    "code": "6.7",
+    "title": "The Fundamental Theorem of Calculus and Definite Integrals",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How to find an exact integral by subtracting two values of an antiderivative."
+  },
+  "framework": null,
+  "contentRevision": "3fdbac7a7863df6e",
+  "questions": [
+    {
+      "id": "calcab-6-7-q01",
+      "topicId": "calcab-6-7",
+      "concept": "the-theorem",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is ∫[1, 3] (2x + 1) dx?",
+      "choices": [
+        "4",
+        "12",
+        "10",
+        "14"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An antiderivative is F(x) = x² + x. F(3) − F(1) = 12 − 2 = 10.",
+      "choiceExplanations": [
+        "This is f(3) − f(1). Use an antiderivative instead of 2x + 1.",
+        "This is F(3). Subtract F(1) = 2.",
+        "An antiderivative is F(x) = x² + x. F(3) − F(1) = 12 − 2 = 10.",
+        "This adds F(1) when it should be subtracted."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The value at the lower limit is 0 only by luck. Here it is 2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-7-q02",
+      "topicId": "calcab-6-7",
+      "concept": "net-change",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If f(1) = 4 and ∫[1, 5] f′(x) dx = 9, what is f(5)?",
+      "choices": [
+        "13",
+        "9",
+        "5",
+        "36"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f(5) = f(1) + ∫[1, 5] f′(x) dx = 4 + 9 = 13.",
+      "choiceExplanations": [
+        "f(5) = f(1) + ∫[1, 5] f′(x) dx = 4 + 9 = 13.",
+        "This is the change in f, and f did not start at 0.",
+        "This subtracts the starting value from the change.",
+        "This multiplies the two numbers."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The integral of f′ gives the change. Add it to the starting value.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-7-q03",
+      "topicId": "calcab-6-7",
+      "concept": "steps",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is ∫[0, π/2] cos x dx?",
+      "choices": [
+        "−1",
+        "0",
+        "π/2",
+        "1"
+      ],
+      "correctAnswer": 3,
+      "explanation": "An antiderivative of cos x is sin x, and sin(π/2) − sin 0 = 1.",
+      "choiceExplanations": [
+        "This uses −sin x. The derivative of sin x is cos x, with no minus sign.",
+        "This finds sin 0 but not sin(π/2).",
+        "This is the width of the interval.",
+        "An antiderivative of cos x is sin x, and sin(π/2) − sin 0 = 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Take the derivative of your antiderivative to check its sign.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-7-q04",
+      "topicId": "calcab-6-7",
+      "concept": "steps",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫[1, 4] 1/√x dx?",
+      "choices": [
+        "−1/2",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "1/√x = x^(−1/2), and an antiderivative is 2x^(1/2). So the integral is 2(2) − 2(1) = 2.",
+      "choiceExplanations": [
+        "This is 1/√4 − 1/√1, a difference of values of f.",
+        "This uses √x as the antiderivative. Its derivative is 1/(2√x).",
+        "1/√x = x^(−1/2), and an antiderivative is 2x^(1/2). So the integral is 2(2) − 2(1) = 2.",
+        "This is the value at 4. The value at 1 has to be subtracted."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Dividing by the new exponent, 1/2, multiplies by 2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-7-q05",
+      "topicId": "calcab-6-7",
+      "concept": "steps",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫[1, e²] 3/x dx?",
+      "choices": [
+        "3",
+        "6",
+        "3e² − 3",
+        "2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An antiderivative is 3 ln x, and 3 ln(e²) − 3 ln 1 = 3 · 2 − 0 = 6.",
+      "choiceExplanations": [
+        "ln(e²) is 2, not 1.",
+        "An antiderivative is 3 ln x, and 3 ln(e²) − 3 ln 1 = 3 · 2 − 0 = 6.",
+        "This treats 3/x as if it were the constant 3.",
+        "This leaves out the constant factor 3."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "ln and e undo each other, which leaves the exponent.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-7-q06",
+      "topicId": "calcab-6-7",
+      "concept": "net-change",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Which integral cannot be evaluated by finding an antiderivative F and computing F(b) − F(a)?",
+      "choices": [
+        "∫[1, 3] 1/x² dx",
+        "∫[0, 4] √x dx",
+        "∫[−1, 1] x² dx",
+        "∫[−1, 1] 1/x² dx"
+      ],
+      "correctAnswer": 3,
+      "explanation": "1/x² has a vertical asymptote at x = 0, which is inside [−1, 1], so the theorem does not apply.",
+      "choiceExplanations": [
+        "1/x² is continuous on [1, 3], because 0 is outside the interval.",
+        "√x is continuous on [0, 4].",
+        "x² is continuous everywhere.",
+        "1/x² has a vertical asymptote at x = 0, which is inside [−1, 1], so the theorem does not apply."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The same function can be fine on one interval and not on another. Check the interval.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-6-7-q07",
+      "topicId": "calcab-6-7",
+      "concept": "the-theorem",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "If k > 1 and ∫[1, k] 2x dx = 15, what is k?",
+      "choices": [
+        "√15",
+        "7.5",
+        "4",
+        "16"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An antiderivative is x², so k² − 1 = 15. Then k² = 16, and k = 4 because k > 1.",
+      "choiceExplanations": [
+        "This solves k² = 15 and forgets the value at the lower limit, 1.",
+        "This solves 2k = 15, which uses f instead of an antiderivative.",
+        "An antiderivative is x², so k² − 1 = 15. Then k² = 16, and k = 4 because k > 1.",
+        "This is k². Take the square root."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Write F(k) − F(1) in full before you solve.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-7-q08",
+      "topicId": "calcab-6-7",
+      "concept": "steps",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Let f(x) = 2x for x ≤ 1 and f(x) = 3x² − 1 for x > 1. What is ∫[0, 2] f(x) dx?",
+      "choices": [
+        "7",
+        "6",
+        "4",
+        "1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "∫[0, 1] 2x dx = 1. ∫[1, 2] (3x² − 1) dx = (8 − 2) − (1 − 1) = 6. The total is 7.",
+      "choiceExplanations": [
+        "∫[0, 1] 2x dx = 1. ∫[1, 2] (3x² − 1) dx = (8 − 2) − (1 − 1) = 6. The total is 7.",
+        "This is only the part from 1 to 2.",
+        "This uses 2x on the whole interval.",
+        "This is only the part from 0 to 1."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Each rule needs its own integral with its own limits.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-6-7-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-7",
+      "title": "Topic 6.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-6-7-q01",
+        "calcab-6-7-q02",
+        "calcab-6-7-q03"
+      ]
+    },
+    {
+      "id": "calcab-6-7-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-7",
+      "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-6-7-q04",
+        "calcab-6-7-q05",
+        "calcab-6-7-q06",
+        "calcab-6-7-q07",
+        "calcab-6-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-theorem": {
+      "id": "the-theorem",
+      "title": "Subtract the values at the ends.",
+      "section": "the-theorem",
+      "topicId": "calcab-6-7"
+    },
+    "steps": {
+      "id": "steps",
+      "title": "Keep F(a) in parentheses.",
+      "section": "steps",
+      "topicId": "calcab-6-7"
+    },
+    "net-change": {
+      "id": "net-change",
+      "title": "Read it backward: the integral of a rate is a change.",
+      "section": "net-change",
+      "topicId": "calcab-6-7"
+    }
+  },
+  "assets": {}
+}

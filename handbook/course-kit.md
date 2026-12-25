@@ -7,8 +7,8 @@ AP Psychology, Calculus AB, Calculus BC, Chemistry, Biology, Environmental Scien
 | Course                | ID       | Folder                     | Ready units | Notes                                                                                                                                            |
 | --------------------- | -------- | -------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Psychology            | `psych`  | `ap-psychology`            | All 5       | See [AP Psychology](psychology.md).                                                                                                              |
-| Calculus AB           | `calcab` | `ap-calculus-ab`           | 1 to 5      | `kit.js` also exports `graph(caption, alt, x, y, drawing)`.                                                                                      |
-| Calculus BC           | `calcbc` | `ap-calculus-bc`           | 1 to 5      | Reuses AB topics (below).                                                                                                                        |
+| Calculus AB           | `calcab` | `ap-calculus-ab`           | 1 to 6      | `kit.js` also exports `graph(caption, alt, x, y, drawing)`.                                                                                      |
+| Calculus BC           | `calcbc` | `ap-calculus-bc`           | 1 to 6      | Reuses AB topics (below).                                                                                                                        |
 | Chemistry             | `chem`   | `ap-chemistry`             | 1 to 4      | `kit.js` adds `massSpectrum` and `pes` graphs and `well` for energy curves.                                                                      |
 | Biology               | `bio`    | `ap-biology`               | 1 to 3      | Drawings are made with one shared look; see `assets.js`.                                                                                         |
 | U.S. Government       | `gov`    | `ap-us-government`         | 1 to 3      | `quote(text, attribution)` in `kit.js` shows a source above a question. Keep both sides of a debate fair.                                        |
@@ -46,6 +46,10 @@ The first three questions make the quick check, and the rest make the topic quiz
 ## Calculus AB and BC
 
 The CED gives the two courses the same topics in Units 1 to 8 except for a few that are BC only. Write a shared topic once in `ap-calculus-ab`. Its BC copy is two short files that pass the AB record through `fromAB()`, which changes the course ID so that results and review stay separate. Edit only the AB files. `tests/calculus.test.mjs` compares numeric and formula answers with numerical limits and derivatives, so add each new answer that has a number to its lists.
+
+Topics that only BC has, such as 6.11 to 6.13, use `ap-calculus-bc/kit.js`. Topic 6.14 shows how a BC topic can add a section and questions to the AB version.
+
+Write limits in brackets after the sign: `∫[0, 2] 3x² dx`, `Σ[k = 1, n] k²`, and `lim[b → ∞] (1 − 1/b)`. `docs/app/math/notation.js` sets them the way a textbook does, on every page, and gives screen readers a spoken form.
 
 ## On the home page
 

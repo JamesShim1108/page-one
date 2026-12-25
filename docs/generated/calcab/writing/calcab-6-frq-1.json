@@ -1,0 +1,416 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcab-6-frq-1",
+    "version": 1,
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Rate in and rate out, from a table · 9 points",
+    "instructions": "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
+    "note": "Original practice question in the AP Calculus free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Rate at which water leaks out",
+        "columns": [
+          "t (hours)",
+          "0",
+          "2",
+          "5",
+          "9",
+          "12"
+        ],
+        "rows": [
+          [
+            "R(t) (liters per hour)",
+            "12",
+            "10",
+            "7",
+            "4",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Set up",
+        "text": "Write the equation, limit, or derivative that you need before you put in numbers."
+      },
+      {
+        "label": "Check conditions",
+        "text": "Before you use a theorem, say why it applies."
+      },
+      {
+        "label": "Finish the sentence",
+        "text": "Give units when there is a context, and a reason when the part asks you to justify."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Use the data to approximate R′(3.5). Show the computation, and give units.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-6-2",
+            "sectionId": "rectangles",
+            "label": "Working from a table"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Use a right Riemann sum with the four subintervals in the table to approximate ∫[0, 12] R(t) dt. Is your answer an overestimate or an underestimate? Give a reason.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-6-2",
+            "sectionId": "too-big-or-small",
+            "label": "Over and under"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Interpret the meaning of ∫[0, 12] R(t) dt in the context of the problem.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-6-1",
+            "sectionId": "sign-and-units",
+            "label": "What an area means"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) At t = 0 the tank holds 100 liters. While the tank leaks, water is pumped in at a rate of E(t) = t²/24 + 1 liters per hour. Use your answer from part (b) to approximate the number of liters in the tank at t = 12.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-6-7",
+            "sectionId": "net-change",
+            "label": "Start value plus change"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Approximation",
+        "points": 1,
+        "guidance": "Earn the point for (7 − 10)/(5 − 2) = −1."
+      },
+      {
+        "id": "a-p2",
+        "field": "a",
+        "label": "(a) Units",
+        "points": 1,
+        "guidance": "Earn the point for liters per hour per hour, or liters per hour²."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Sum",
+        "points": 1,
+        "guidance": "Earn the point for 2 · 10 + 3 · 7 + 4 · 4 + 3 · 3."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Value",
+        "points": 1,
+        "guidance": "Earn the point for 66."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) Underestimate, with a reason",
+        "points": 1,
+        "guidance": "Earn the point for “underestimate, because R is decreasing.”"
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Meaning",
+        "points": 1,
+        "guidance": "Earn the point for the amount of water, in liters, that leaks out from t = 0 to t = 12 hours. All of these parts are needed."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Setup",
+        "points": 1,
+        "guidance": "Earn the point for 100 + ∫[0, 12] E(t) dt − ∫[0, 12] R(t) dt, or the same thing with numbers."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Antiderivative",
+        "points": 1,
+        "guidance": "Earn the point for t³/72 + t."
+      },
+      {
+        "id": "d-p3",
+        "field": "d",
+        "label": "(d) Answer",
+        "points": 1,
+        "guidance": "Earn the point for 70, or for an answer that follows from your value in part (b)."
+      }
+    ],
+    "modelResponse": "(a) R′(3.5) ≈ (R(5) − R(2))/(5 − 2) = (7 − 10)/3 = −1 liter per hour per hour.\n\n(b) ∫[0, 12] R(t) dt ≈ 2 · 10 + 3 · 7 + 4 · 4 + 3 · 3 = 20 + 21 + 16 + 9 = 66. This is an underestimate, because R is strictly decreasing and the right end of each subinterval gives the smallest value.\n\n(c) It is the total amount of water, in liters, that leaks out of the tank from t = 0 to t = 12 hours.\n\n(d) The amount is 100 + ∫[0, 12] (t²/24 + 1) dt − ∫[0, 12] R(t) dt. An antiderivative of E is t³/72 + t, and its value goes from 0 to 24 + 12 = 36. So the amount is about 100 + 36 − 66 = 70 liters.",
+    "alternateModel": "In (b), you can also say that every rectangle of a right sum lies below the graph of a decreasing function.",
+    "commonErrors": [
+      "Using a width of 3 for every subinterval. The widths are 2, 3, 4, and 3.",
+      "Saying “underestimate, because it is decreasing” without saying that R is what decreases.",
+      "Leaving the units or the time interval out of the interpretation in part (c).",
+      "Forgetting the 100 liters that were in the tank at the start."
+    ],
+    "title": "A leaking tank",
+    "headline": "Use a table of rates to estimate an integral, and say what it means.",
+    "prompt": "Water leaks out of a tank at a rate of R(t) liters per hour, where t is measured in hours. R is differentiable and strictly decreasing for 0 ≤ t ≤ 12. Selected values of R are in the table. The data were made up for practice."
+  }
+}

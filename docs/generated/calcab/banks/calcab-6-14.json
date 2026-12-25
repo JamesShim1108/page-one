@@ -1,0 +1,525 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-6-14",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 14,
+    "code": "6.14",
+    "title": "Selecting Techniques for Antidifferentiation",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "A short list of questions to ask before you start an integral."
+  },
+  "framework": null,
+  "contentRevision": "13fd89579b8845d5",
+  "questions": [
+    {
+      "id": "calcab-6-14-q01",
+      "topicId": "calcab-6-14",
+      "concept": "questions",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which method fits ∫ x²/(x³ + 8) dx best?",
+      "choices": [
+        "Substitution with u = x³ + 8",
+        "Long division of x² by x³ + 8",
+        "Completing the square",
+        "The basic rule for arctan x"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The derivative of x³ + 8 is 3x², and x² is on top. Only the constant 3 is missing.",
+      "choiceExplanations": [
+        "The derivative of x³ + 8 is 3x², and x² is on top. Only the constant 3 is missing.",
+        "The top has the lower degree, so there is nothing to divide.",
+        "The bottom is a cubic, not a quadratic.",
+        "That needs the form 1/(1 + x²)."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the degrees. Division is for a top that is at least as big as the bottom.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-14-q02",
+      "topicId": "calcab-6-14",
+      "concept": "questions",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the best first step for ∫ (x + 1)²/x dx?",
+      "choices": [
+        "Let u = x + 1",
+        "Integrate (x + 1)² and ln x and multiply",
+        "Complete the square in the numerator",
+        "Expand the top, and divide each term by x"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(x² + 2x + 1)/x = x + 2 + 1/x, and each term has a basic rule.",
+      "choiceExplanations": [
+        "Then x in the bottom becomes u − 1, and the fraction is no simpler.",
+        "The integral of a product is not a product of integrals.",
+        "The numerator is already a square.",
+        "(x² + 2x + 1)/x = x + 2 + 1/x, and each term has a basic rule."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "With one term on the bottom, splitting the fraction is quicker than a substitution.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-14-q03",
+      "topicId": "calcab-6-14",
+      "concept": "lookalikes",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Which integral can be found by completing the square and using an arctangent?",
+      "choices": [
+        "∫ (2x + 8)/(x² + 8x + 17) dx",
+        "∫ 1/(x² + 8x + 16) dx",
+        "∫ 1/(x² + 8x + 17) dx",
+        "∫ 1/(8x + 17) dx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "x² + 8x + 17 = (x + 4)² + 1, which gives arctan(x + 4) + C.",
+      "choiceExplanations": [
+        "The top is the derivative of the bottom, so this is a logarithm.",
+        "The bottom is (x + 4)², so the power rule works.",
+        "x² + 8x + 17 = (x + 4)² + 1, which gives arctan(x + 4) + C.",
+        "The bottom is linear, so this is a logarithm."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "For an arctangent, something positive has to be left over after the square.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-14-q04",
+      "topicId": "calcab-6-14",
+      "concept": "questions",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ (x³ + x)/(x² + 1) dx?",
+      "choices": [
+        "(1/2) ln(x² + 1) + C",
+        "x²/2 + C",
+        "x²/2 + arctan x + C",
+        "(x⁴/4 + x²/2) arctan x + C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The top factors as x(x² + 1), so the fraction is just x.",
+      "choiceExplanations": [
+        "This would need x on top. The top is x(x² + 1).",
+        "The top factors as x(x² + 1), so the fraction is just x.",
+        "The division has no remainder, so there is no arctangent.",
+        "This multiplies the integrals of two factors."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for something that cancels before you choose a method.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-14-q05",
+      "topicId": "calcab-6-14",
+      "concept": "identities",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ tan² x dx?",
+      "choices": [
+        "tan³ x/3 + C",
+        "2 tan x sec² x + C",
+        "sec² x − x + C",
+        "tan x − x + C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "tan² x = sec² x − 1. The integral of sec² x is tan x, and the integral of 1 is x.",
+      "choiceExplanations": [
+        "The derivative of tan³ x/3 is tan² x sec² x.",
+        "This is the derivative of tan² x.",
+        "sec² x should become tan x when you integrate it.",
+        "tan² x = sec² x − 1. The integral of sec² x is tan x, and the integral of 1 is x."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The power rule needs a factor of du. For u = tan x, that would be sec² x dx.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-14-q06",
+      "topicId": "calcab-6-14",
+      "concept": "questions",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ (eˣ + 1)² dx?",
+      "choices": [
+        "(eˣ + 1)³/3 + C",
+        "e^(2x) + 2eˣ + x + C",
+        "e^(2x)/2 + 2eˣ + x + C",
+        "e^(2x)/2 + x + C"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Expand to e^(2x) + 2eˣ + 1, and integrate each term.",
+      "choiceExplanations": [
+        "The derivative of this has an extra factor of eˣ.",
+        "The derivative of e^(2x) is 2e^(2x), so divide by 2.",
+        "Expand to e^(2x) + 2eˣ + 1, and integrate each term.",
+        "This leaves out the middle term, 2eˣ."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Substitution with u = eˣ + 1 needs a factor of eˣ dx, and it is not there.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-14-q07",
+      "topicId": "calcab-6-14",
+      "concept": "identities",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is ∫ (2x + 3)/(x² + 1) dx?",
+      "choices": [
+        "ln(x² + 1) + 3 arctan x + C",
+        "(x² + 3x) arctan x + C",
+        "ln(x² + 1) + 3 ln|x| + C",
+        "(2x + 3) ln(x² + 1) + C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Split the fraction. 2x/(x² + 1) gives ln(x² + 1), and 3/(x² + 1) gives 3 arctan x.",
+      "choiceExplanations": [
+        "Split the fraction. 2x/(x² + 1) gives ln(x² + 1), and 3/(x² + 1) gives 3 arctan x.",
+        "This multiplies two integrals.",
+        "3/(x² + 1) gives an arctangent.",
+        "The top cannot move outside the integral, because it has an x."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "One piece has the derivative of the bottom on top. The other has only a constant.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-14-q08",
+      "topicId": "calcab-6-14",
+      "concept": "lookalikes",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "Three integrands are x/(x² + 4), 1/(x² + 4), and x²/(x² + 4). In that order, which methods fit?",
+      "choices": [
+        "Substitution, long division, arctangent form",
+        "Substitution, arctangent form, long division",
+        "Arctangent form, substitution, long division",
+        "Long division, arctangent form, substitution"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An x on top gives du. A constant on top gives an arctangent. Equal degrees call for division.",
+      "choiceExplanations": [
+        "The second has a constant on top, and the third has equal degrees.",
+        "An x on top gives du. A constant on top gives an arctangent. Equal degrees call for division.",
+        "The first has x on top, which is part of the derivative of the bottom.",
+        "The first has the smaller degree on top, so there is nothing to divide."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The bottom is the same each time, so the top decides.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-6-14-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-14",
+      "title": "Topic 6.14 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-6-14-q01",
+        "calcab-6-14-q02",
+        "calcab-6-14-q03"
+      ]
+    },
+    {
+      "id": "calcab-6-14-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-14",
+      "title": "Selecting Techniques for Antidifferentiation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-6-14-q04",
+        "calcab-6-14-q05",
+        "calcab-6-14-q06",
+        "calcab-6-14-q07",
+        "calcab-6-14-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "questions": {
+      "id": "questions",
+      "title": "Ask the easy questions first.",
+      "section": "questions",
+      "topicId": "calcab-6-14"
+    },
+    "lookalikes": {
+      "id": "lookalikes",
+      "title": "A small change can need a different method.",
+      "section": "lookalikes",
+      "topicId": "calcab-6-14"
+    },
+    "identities": {
+      "id": "identities",
+      "title": "Trigonometric identities are also algebra.",
+      "section": "identities",
+      "topicId": "calcab-6-14"
+    }
+  },
+  "assets": {}
+}

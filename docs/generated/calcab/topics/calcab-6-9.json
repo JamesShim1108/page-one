@@ -1,0 +1,562 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-6-9",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 9,
+    "code": "6.9",
+    "title": "Integrating Using Substitution",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How to undo the chain rule by renaming part of the integrand."
+  },
+  "framework": null,
+  "contentRevision": "aeebdb0d78fb79ca",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-6-9",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 9,
+    "code": "6.9",
+    "title": "Integrating Using Substitution",
+    "period": "Unit 6",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-6-9-u-substitution",
+        "topicId": "calcab-6-9",
+        "term": "u-substitution",
+        "definition": "A method that replaces an inside function with u and its derivative times dx with du. It undoes the chain rule."
+      },
+      {
+        "id": "calcab-6-9-differential",
+        "topicId": "calcab-6-9",
+        "term": "Differential",
+        "definition": "An expression such as du = 2x dx, which connects a small change in x to one in u."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-method",
+        "title": "Name the inside, and replace everything.",
+        "conceptTitle": "Name the inside, and replace everything.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Look at ∫ 2x cos(x²) dx. The inside of the cosine is x², and its derivative, 2x, is also there. Let u = x². Then du/dx = 2x, which we write as du = 2x dx."
+          },
+          {
+            "type": "paragraph",
+            "text": "Now trade every x for a u. cos(x²) becomes cos u, and 2x dx becomes du. The integral is ∫ cos u du = sin u + C. Put x back: sin(x²) + C."
+          },
+          {
+            "type": "order",
+            "title": "Work through one",
+            "prompt": "Put the steps for ∫ x²(x³ + 5)⁴ dx in order.",
+            "steps": [
+              "Choose the inside: u = x³ + 5.",
+              "Take its derivative: du = 3x² dx, so x² dx = (1/3) du.",
+              "Replace everything: (1/3) ∫ u⁴ du.",
+              "Integrate: (1/15)u⁵ + C.",
+              "Put x back: (1/15)(x³ + 5)⁵ + C."
+            ],
+            "why": "You can integrate only after no x is left."
+          },
+          {
+            "type": "callout",
+            "title": "Only constants can be adjusted",
+            "text": "If you need 3x² and have x², a factor of 1/3 fixes it, because constants can move outside the integral. A missing x cannot be fixed that way."
+          }
+        ],
+        "takeaway": "Choose u, find du, replace everything, integrate, and put x back."
+      },
+      {
+        "id": "choosing-u",
+        "title": "Good choices for u.",
+        "conceptTitle": "Good choices for u.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Where to look",
+            "columns": [
+              "Integrand",
+              "Try",
+              "Because"
+            ],
+            "rows": [
+              [
+                "x e^(x²)",
+                "u = x²",
+                "It is the exponent, and x is its derivative up to a constant."
+              ],
+              [
+                "(ln x)/x",
+                "u = ln x",
+                "Its derivative is 1/x."
+              ],
+              [
+                "x/(x² + 9)",
+                "u = x² + 9",
+                "The top is half of its derivative."
+              ],
+              [
+                "cos x · sin³ x",
+                "u = sin x",
+                "Its derivative is cos x."
+              ],
+              [
+                "cos(5x)",
+                "u = 5x",
+                "Its derivative is the constant 5."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "When the inside is linear, as in cos(5x) or e^(3x + 1), you can skip the writing. Integrate as usual, and divide by the coefficient of x. So ∫ cos(5x) dx = (1/5) sin(5x) + C."
+          },
+          {
+            "type": "paragraph",
+            "text": "A useful pattern is a fraction whose top is the derivative of its bottom. Its integral is ln|bottom| + C. For example, tan x = sin x/cos x, so ∫ tan x dx = −ln|cos x| + C."
+          },
+          {
+            "type": "sort",
+            "title": "Will substitution work?",
+            "prompt": "Check whether the derivative of the inside is there, up to a constant.",
+            "bins": [
+              "Substitution works",
+              "Something is missing"
+            ],
+            "items": [
+              {
+                "text": "x sin(x²)",
+                "bin": 0,
+                "why": "Let u = x². Then x dx = (1/2) du."
+              },
+              {
+                "text": "sin(x²)",
+                "bin": 1,
+                "why": "There is no x to go with the dx."
+              },
+              {
+                "text": "x²√(x³ + 1)",
+                "bin": 0,
+                "why": "Let u = x³ + 1. Then x² dx = (1/3) du."
+              },
+              {
+                "text": "1/(x ln x)",
+                "bin": 0,
+                "why": "Let u = ln x. Then (1/x) dx = du."
+              },
+              {
+                "text": "e^(x³)",
+                "bin": 1,
+                "why": "You would need a factor of x²."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Pick a u whose derivative is already in the integral, apart from a constant."
+      },
+      {
+        "id": "definite",
+        "title": "In a definite integral, change the limits too.",
+        "conceptTitle": "In a definite integral, change the limits too.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The limits in ∫[0, 1] 2x√(x² + 1) dx are values of x. With u = x² + 1, the integral runs over values of u instead. When x = 0, u = 1. When x = 1, u = 2. So the integral becomes ∫[1, 2] √u du."
+          },
+          {
+            "type": "graph",
+            "caption": "Before: y = 2x√(x² + 1) from x = 0 to x = 1",
+            "alt": "A curve that rises from (0, 0) to about (1, 2.83). The region under it from 0 to 1 is shaded, with area about 1.22.",
+            "window": {
+              "x": [
+                -0.3,
+                2.4
+              ],
+              "y": [
+                -0.4,
+                3.2
+              ]
+            },
+            "height": 220,
+            "ticks": {
+              "x": 0.5,
+              "y": 1
+            },
+            "regions": [
+              {
+                "expr": "2x*sqrt(x^2 + 1)",
+                "from": 0,
+                "to": 1
+              }
+            ],
+            "functions": [
+              {
+                "expr": "2x*sqrt(x^2 + 1)",
+                "domain": [
+                  0,
+                  1.1
+                ]
+              }
+            ],
+            "points": [
+              {
+                "mark": false,
+                "at": [
+                  1.2,
+                  1
+                ],
+                "label": "area ≈ 1.22",
+                "position": "e"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "graph",
+            "caption": "After: y = √u from u = 1 to u = 2",
+            "alt": "The square root curve. The region under it from u = 1 to u = 2 is shaded, with the same area, about 1.22.",
+            "window": {
+              "x": [
+                -0.3,
+                2.4
+              ],
+              "y": [
+                -0.4,
+                3.2
+              ]
+            },
+            "height": 220,
+            "ticks": {
+              "x": 0.5,
+              "y": 1
+            },
+            "axisLabels": {
+              "x": "u",
+              "y": "y"
+            },
+            "regions": [
+              {
+                "expr": "sqrt(x)",
+                "from": 1,
+                "to": 2,
+                "color": 2
+              }
+            ],
+            "functions": [
+              {
+                "expr": "sqrt(x)",
+                "domain": [
+                  0,
+                  2.3
+                ],
+                "color": 2
+              }
+            ],
+            "points": [
+              {
+                "mark": false,
+                "at": [
+                  1.5,
+                  1.7
+                ],
+                "label": "area ≈ 1.22",
+                "position": "n"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "The two regions have different shapes and the same area. After you change the limits, you never go back to x: ∫[1, 2] √u du = (2/3)(2√2 − 1)."
+          },
+          {
+            "type": "callout",
+            "title": "Do not mix the two",
+            "text": "Writing ∫[0, 1] √u du is wrong, because 0 and 1 are values of x. Either change the limits, or go back to x before you use the old ones."
+          }
+        ],
+        "takeaway": "New variable, new limits."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "When only f is given",
+        "body": "Some questions give ∫[1, 9] f(x) dx = 10 and ask for something like ∫[0, 2] f(4x + 1) dx. You cannot find a formula for f. Substitute u = 4x + 1, change the limits to 1 and 9, and use the number you were given.",
+        "transferQuestion": "What is the answer to that example?",
+        "feedback": "du = 4 dx, so dx = (1/4) du. The integral is (1/4) ∫[1, 9] f(u) du = 10/4 = 2.5."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-6",
+      "albert-6"
+    ],
+    "summary": "How to undo the chain rule by renaming part of the integrand.",
+    "minutes": 14,
+    "learningGoals": [
+      "FUN-6.D.a Determine indefinite integrals that require substitution or rearrangement into equivalent forms.",
+      "FUN-6.D.b Evaluate definite integrals that require substitution or rearrangement into equivalent forms."
+    ],
+    "bigIdea": "If you see a function together with the derivative of its inside, call the inside u. The integral gets simpler.",
+    "context": "The derivative of sin(x²) is cos(x²) · 2x. So ∫ 2x cos(x²) dx must be sin(x²) + C. Substitution is a way to find that answer without guessing."
+  },
+  "bankPath": "calcab/banks/calcab-6-9.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-6",
+      "label": "Fiveable: AP Calculus Unit 6 overview",
+      "url": "https://fiveable.me/ap-calc/unit-6",
+      "note": "Checked for common mistakes, such as keeping the old limits after a substitution."
+    },
+    {
+      "id": "albert-6",
+      "label": "Albert: AP Calculus AB Unit 6 review",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-6-progress-check-review/",
+      "note": "Checked for coverage of the eleven AB topics and for how each rule is stated."
+    }
+  ],
+  "assets": {}
+}

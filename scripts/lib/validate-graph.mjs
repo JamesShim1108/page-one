@@ -25,6 +25,8 @@ const ALLOWED = new Set([
   "functions",
   "curves",
   "polar",
+  "regions",
+  "rectangles",
   "segments",
   "asymptotes",
   "points",
@@ -265,6 +267,33 @@ export function validateGraph(block, location) {
     checkPlaceholders(segment.label, at);
   });
 
+  for (const kind of ["regions", "rectangles"])
+    (block[kind] || []).forEach((item, index) => {
+      const at = `${location} ${kind}[${index}]`;
+      checkStyle(item, at);
+      let f;
+      try {
+        f = compileExpression(item.expr, { variable: "x", parameters });
+        if (item.base !== undefined)
+          compileExpression(item.base, { variable: "x", parameters });
+      } catch (error) {
+        fail(at, error.message);
+      }
+      if (!isCoord(item.from) || !isCoord(item.to)) fail(at, "needs from and to");
+      const [from, to] = [item.from, item.to].map(resolve);
+      if (!(from <= to)) fail(at, "from must be less than to");
+      // A piece may end at an asymptote, but it must be drawn in the middle.
+      if (!Number.isFinite(f((from + to) / 2))) fail(at, "has no value in the middle");
+      if (kind === "regions") return;
+      if (!["left", "right", "midpoint", "trapezoid"].includes(item.rule))
+        fail(at, "rule must be left, right, midpoint, or trapezoid");
+      if (
+        !isCoord(item.count) ||
+        !(resolve(item.count) >= 1 && resolve(item.count) <= 60)
+      )
+        fail(at, "count must be from 1 to 60");
+    });
+
   (block.asymptotes || []).forEach((line, index) => {
     const at = `${location} asymptotes[${index}]`;
     const vertical = line.x !== undefined && isCoord(line.x);
@@ -286,6 +315,8 @@ export function validateGraph(block, location) {
       fail(at, `(${x}, ${y}) is outside the window`);
     if (point.open !== undefined && typeof point.open !== "boolean")
       fail(at, "open must be true or false");
+    if (point.mark !== undefined && (typeof point.mark !== "boolean" || !point.label))
+      fail(at, "mark must be true or false, and an unmarked point needs a label");
     if (point.label !== undefined && typeof point.label !== "string")
       fail(at, "label must be text");
     checkPlaceholders(point.label, at);

@@ -1,0 +1,581 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 6 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-6",
+    "courseId": "calcbc",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcbc-6-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-6-1",
+            "questionIds": [
+              "calcbc-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-9",
+            "questionIds": [
+              "calcbc-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-4",
+            "questionIds": [
+              "calcbc-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-2",
+            "questionIds": [
+              "calcbc-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-8",
+            "questionIds": [
+              "calcbc-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-6",
+            "questionIds": [
+              "calcbc-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-3",
+            "questionIds": [
+              "calcbc-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-10",
+            "questionIds": [
+              "calcbc-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-5",
+            "questionIds": [
+              "calcbc-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-7",
+            "questionIds": [
+              "calcbc-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-14",
+            "questionIds": [
+              "calcbc-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-2",
+            "questionIds": [
+              "calcbc-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-9",
+            "questionIds": [
+              "calcbc-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-5",
+            "questionIds": [
+              "calcbc-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-4",
+            "questionIds": [
+              "calcbc-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-14",
+            "questionIds": [
+              "calcbc-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-6",
+            "questionIds": [
+              "calcbc-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-10",
+            "questionIds": [
+              "calcbc-6-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-13",
+            "questionIds": [
+              "calcbc-6-13-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-11",
+            "questionIds": [
+              "calcbc-6-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-12",
+            "questionIds": [
+              "calcbc-6-12-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-13",
+            "questionIds": [
+              "calcbc-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-11",
+            "questionIds": [
+              "calcbc-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-12",
+            "questionIds": [
+              "calcbc-6-12-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcbc-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcbc-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcbc-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcbc-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcbc-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcbc-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcbc-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcbc-6-11-quiz",
+        "title": "Integrating Using Integration by Parts topic quiz"
+      },
+      {
+        "id": "calcbc-6-12-quiz",
+        "title": "Using Linear Partial Fractions topic quiz"
+      },
+      {
+        "id": "calcbc-6-13-quiz",
+        "title": "Evaluating Improper Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 14,
+    "firstTopic": {
+      "id": "calcbc-6-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-6-frq-3",
+        "title": "Three methods, one page",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-6-12",
+    "courseId": "calcbc",
+    "unitId": "calcbc-6",
+    "order": 12,
+    "code": "6.12",
+    "title": "Using Linear Partial Fractions",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How to split a fraction into simpler ones. This topic is on the BC Exam only."
+  },
+  "framework": null,
+  "contentRevision": "1a2e6769236065f7",
+  "questions": [
+    {
+      "id": "calcbc-6-12-q01",
+      "topicId": "calcbc-6-12",
+      "concept": "split",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which form should you use to split (3x + 1)/((x − 2)(x + 5))?",
+      "choices": [
+        "A/(x − 2) + B/(x + 5)",
+        "A/(x − 2) · B/(x + 5)",
+        "Ax/(x − 2) + B/(x + 5)",
+        "(3x)/(x − 2) + 1/(x + 5)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each linear factor gets its own fraction with a constant on top.",
+      "choiceExplanations": [
+        "Each linear factor gets its own fraction with a constant on top.",
+        "The pieces are added. Multiplying them gives AB on top.",
+        "Over a linear factor, the top is a constant.",
+        "The top cannot be handed out term by term."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The degree on top is always one less than the degree of the factor below it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-12-q02",
+      "topicId": "calcbc-6-12",
+      "concept": "split",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If (x + 7)/((x − 1)(x + 3)) = A/(x − 1) + B/(x + 3), what is A?",
+      "choices": [
+        "8",
+        "−1",
+        "2",
+        "1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "x + 7 = A(x + 3) + B(x − 1). Let x = 1: 8 = 4A, so A = 2.",
+      "choiceExplanations": [
+        "This is 1 + 7. Divide it by 1 + 3.",
+        "This is B, which you find with x = −3.",
+        "x + 7 = A(x + 3) + B(x − 1). Let x = 1: 8 = 4A, so A = 2.",
+        "This is the value of x to use. It is not A."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "When x = 1, A is multiplied by x + 3 = 4.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-12-q03",
+      "topicId": "calcbc-6-12",
+      "concept": "integrate",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is ∫ (1/x − 1/(x + 1)) dx?",
+      "choices": [
+        "ln|x(x + 1)| + C",
+        "ln|x/(x + 1)| + C",
+        "1/(x² + x) + C",
+        "ln|x|/ln|x + 1| + C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The integral is ln|x| − ln|x + 1| + C, and a difference of logarithms is the logarithm of a quotient.",
+      "choiceExplanations": [
+        "Subtracting logarithms gives a quotient.",
+        "The integral is ln|x| − ln|x + 1| + C, and a difference of logarithms is the logarithm of a quotient.",
+        "This combines the fractions but does not integrate.",
+        "ln a − ln b is ln(a/b), not (ln a)/(ln b)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The minus sign between the fractions puts x + 1 on the bottom.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-12-q04",
+      "topicId": "calcbc-6-12",
+      "concept": "integrate",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ 6/(x² − 9) dx?",
+      "choices": [
+        "ln|x² − 9| + C",
+        "2 arctan(x/3) + C",
+        "ln|x + 3| − ln|x − 3| + C",
+        "ln|x − 3| − ln|x + 3| + C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "6/((x − 3)(x + 3)) = 1/(x − 3) − 1/(x + 3).",
+      "choiceExplanations": [
+        "The top would have to be 2x.",
+        "This is the integral of 6/(x² + 9).",
+        "A goes with x − 3, and it is +1.",
+        "6/((x − 3)(x + 3)) = 1/(x − 3) − 1/(x + 3)."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check a value. At x = 4, 1/1 − 1/7 = 6/7, which matches 6/(16 − 9).",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-12-q05",
+      "topicId": "calcbc-6-12",
+      "concept": "integrate",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫[3, 4] 2/(x² − 1) dx?",
+      "choices": [
+        "ln(6/5)",
+        "ln(3/10)",
+        "ln(3/5)",
+        "ln(15/8)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "2/(x² − 1) = 1/(x − 1) − 1/(x + 1), so an antiderivative is ln((x − 1)/(x + 1)). The integral is ln(3/5) − ln(1/2) = ln(6/5).",
+      "choiceExplanations": [
+        "2/(x² − 1) = 1/(x − 1) − 1/(x + 1), so an antiderivative is ln((x − 1)/(x + 1)). The integral is ln(3/5) − ln(1/2) = ln(6/5).",
+        "This multiplies 3/5 by 1/2 instead of dividing.",
+        "This is the value at 4. Subtract the value at 3.",
+        "This is the integral of 2x/(x² − 1)."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Subtracting logarithms divides: (3/5) ÷ (1/2) = 6/5.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-12-q06",
+      "topicId": "calcbc-6-12",
+      "concept": "when",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Which integral is best found with partial fractions?",
+      "choices": [
+        "∫ (2x − 1)/(x² − x − 6) dx",
+        "∫ 5/(x² + 9) dx",
+        "∫ 5/(x² − x − 6) dx",
+        "∫ 5/(x − 6)² dx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The bottom factors as (x − 3)(x + 2), the top is a constant, and there is no substitution.",
+      "choiceExplanations": [
+        "The top is the derivative of the bottom. Use substitution.",
+        "x² + 9 does not factor. Use the arctangent form.",
+        "The bottom factors as (x − 3)(x + 2), the top is a constant, and there is no substitution.",
+        "The factor repeats. Use u = x − 6 and the power rule."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Take the derivative of the bottom first. If it is on top, you do not need to split.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-12-q07",
+      "topicId": "calcbc-6-12",
+      "concept": "when",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is ∫ (x² + 1)/(x² − 1) dx?",
+      "choices": [
+        "ln|x − 1| − ln|x + 1| + C",
+        "x + ln|x − 1| − ln|x + 1| + C",
+        "x + ln|x² − 1| + C",
+        "x + 2 ln|x − 1| + C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Divide first: 1 + 2/(x² − 1). Then 2/(x² − 1) = 1/(x − 1) − 1/(x + 1).",
+      "choiceExplanations": [
+        "Equal degrees leave a whole part, 1, whose integral is x.",
+        "Divide first: 1 + 2/(x² − 1). Then 2/(x² − 1) = 1/(x − 1) − 1/(x + 1).",
+        "The remainder is 2, not 2x.",
+        "2/(x² − 1) has two factors on the bottom, so it gives two logarithms."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Factor x² − 1 before you integrate. Each factor gets its own logarithm.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-12-q08",
+      "topicId": "calcbc-6-12",
+      "concept": "integrate",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is ∫ 1/(P(10 − P)) dP for 0 < P < 10?",
+      "choices": [
+        "(1/10) ln(P(10 − P)) + C",
+        "ln(P/(10 − P)) + C",
+        "(1/10) ln((10 − P)/P) + C",
+        "(1/10) ln(P/(10 − P)) + C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "1/(P(10 − P)) = (1/10)(1/P + 1/(10 − P)). The integral is (1/10)(ln P − ln(10 − P)) + C.",
+      "choiceExplanations": [
+        "The integral of 1/(10 − P) is −ln(10 − P).",
+        "A and B are each 1/10.",
+        "This has the opposite sign.",
+        "1/(P(10 − P)) = (1/10)(1/P + 1/(10 − P)). The integral is (1/10)(ln P − ln(10 − P)) + C."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The coefficient of P in 10 − P is −1, so that logarithm is subtracted.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-6-12-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-6",
+      "topicId": "calcbc-6-12",
+      "title": "Topic 6.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-6-12-q01",
+        "calcbc-6-12-q02",
+        "calcbc-6-12-q03"
+      ]
+    },
+    {
+      "id": "calcbc-6-12-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-6",
+      "topicId": "calcbc-6-12",
+      "title": "Using Linear Partial Fractions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-6-12-q04",
+        "calcbc-6-12-q05",
+        "calcbc-6-12-q06",
+        "calcbc-6-12-q07",
+        "calcbc-6-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "split": {
+      "id": "split",
+      "title": "Undo a common denominator.",
+      "section": "split",
+      "topicId": "calcbc-6-12"
+    },
+    "integrate": {
+      "id": "integrate",
+      "title": "Each piece becomes a logarithm.",
+      "section": "integrate",
+      "topicId": "calcbc-6-12"
+    },
+    "when": {
+      "id": "when",
+      "title": "Check two things before you split.",
+      "section": "when",
+      "topicId": "calcbc-6-12"
+    }
+  },
+  "assets": {}
+}

@@ -3,6 +3,31 @@ import { courseKit } from "../course-kit.js";
 
 export { order, question, section, sort, stimulus, table } from "../course-kit.js";
 
+export const frqStyle = {
+  exam: "AP Calculus",
+  instructions:
+    "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
+  placeholder: "Write the setup, and then the answer.",
+  scaffold: [
+    [
+      "Set up",
+      "Write the equation, limit, or derivative that you need before you put in numbers.",
+    ],
+    ["Check conditions", "Before you use a theorem, say why it applies."],
+    [
+      "Finish the sentence",
+      "Give units when there is a context, and a reason when the part asks you to justify.",
+    ],
+  ],
+};
+
+export const skills = {
+  1: "procedures",
+  2: "representations",
+  3: "justification",
+  4: "notation",
+};
+
 const kit = courseKit({
   courseId: "calcab",
   learn: "Understand the mathematics.",
@@ -59,30 +84,20 @@ const kit = courseKit({
     "5.10": "Introduction to Optimization Problems",
     5.11: "Solving Optimization Problems",
     5.12: "Exploring Behaviors of Implicit Relations",
+    6.1: "Exploring Accumulations of Change",
+    6.2: "Approximating Areas with Riemann Sums",
+    6.3: "Riemann Sums, Summation Notation, and Definite Integral Notation",
+    6.4: "The Fundamental Theorem of Calculus and Accumulation Functions",
+    6.5: "Interpreting the Behavior of Accumulation Functions Involving Area",
+    6.6: "Applying Properties of Definite Integrals",
+    6.7: "The Fundamental Theorem of Calculus and Definite Integrals",
+    6.8: "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation",
+    6.9: "Integrating Using Substitution",
+    "6.10": "Integrating Functions Using Long Division and Completing the Square",
+    6.14: "Selecting Techniques for Antidifferentiation",
   },
-  frqStyle: {
-    exam: "AP Calculus",
-    instructions:
-      "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
-    placeholder: "Write the setup, and then the answer.",
-    scaffold: [
-      [
-        "Set up",
-        "Write the equation, limit, or derivative that you need before you put in numbers.",
-      ],
-      ["Check conditions", "Before you use a theorem, say why it applies."],
-      [
-        "Finish the sentence",
-        "Give units when there is a context, and a reason when the part asks you to justify.",
-      ],
-    ],
-  },
-  skills: {
-    1: "procedures",
-    2: "representations",
-    3: "justification",
-    4: "notation",
-  },
+  frqStyle,
+  skills,
 });
 export const { lesson, bank, mix, frq } = kit;
 

@@ -627,3 +627,17 @@
     font-size: var(--text-sm);
   }
 }
+
+/* A graph shrinks with the screen, and its text would shrink with it. */
+@media (max-width: 560px) {
+  .graph-tick {
+    font-size: 15px;
+  }
+  .graph-point-label {
+    font-size: 15px;
+  }
+  .graph-axis-label,
+  .graph-label {
+    font-size: 18px;
+  }
+}

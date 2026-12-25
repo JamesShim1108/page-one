@@ -1,0 +1,525 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-6-10",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 10,
+    "code": "6.10",
+    "title": "Integrating Functions Using Long Division and Completing the Square",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Two algebra moves that turn a hard fraction into one you can integrate."
+  },
+  "framework": null,
+  "contentRevision": "6ca2ea34ee95d43d",
+  "questions": [
+    {
+      "id": "calcab-6-10-q01",
+      "topicId": "calcab-6-10",
+      "concept": "which",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the best first step for ∫ (x³ + 2)/(x − 1) dx?",
+      "choices": [
+        "Complete the square",
+        "Let u = x³ + 2",
+        "Integrate the top and bottom separately",
+        "Use long division"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The top has degree 3 and the bottom has degree 1, so divide to get a polynomial plus a simple fraction.",
+      "choiceExplanations": [
+        "The bottom is linear, so there is no square to complete.",
+        "Then du = 3x² dx, and there is no factor of x².",
+        "Integrals do not work that way for quotients.",
+        "The top has degree 3 and the bottom has degree 1, so divide to get a polynomial plus a simple fraction."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare degrees. When the top is at least as big, division comes first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-10-q02",
+      "topicId": "calcab-6-10",
+      "concept": "divide",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is ∫ (x + 3)/(x + 1) dx?",
+      "choices": [
+        "x + 2 ln|x + 1| + C",
+        "x + 3 ln|x + 1| + C",
+        "ln|x + 1| + C",
+        "(x²/2 + 3x)/(x²/2 + x) + C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(x + 3)/(x + 1) = 1 + 2/(x + 1). The integral of 1 is x, and the integral of 2/(x + 1) is 2 ln|x + 1|.",
+      "choiceExplanations": [
+        "(x + 3)/(x + 1) = 1 + 2/(x + 1). The integral of 1 is x, and the integral of 2/(x + 1) is 2 ln|x + 1|.",
+        "The remainder is 3 − 1 = 2.",
+        "The top would have to be 1 for this answer.",
+        "This integrates the top and bottom separately."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Write the top as (x + 1) + 2 to see the remainder.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-10-q03",
+      "topicId": "calcab-6-10",
+      "concept": "square",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which expression equals x² − 6x + 10?",
+      "choices": [
+        "(x − 3)² + 10",
+        "(x − 6)² − 26",
+        "(x − 3)² + 1",
+        "(x + 3)² + 1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Half of −6 is −3, and (x − 3)² = x² − 6x + 9. Adding 1 gives x² − 6x + 10.",
+      "choiceExplanations": [
+        "Expanding the square already adds 9.",
+        "Use half of 6 inside the parentheses.",
+        "Half of −6 is −3, and (x − 3)² = x² − 6x + 9. Adding 1 gives x² − 6x + 10.",
+        "This gives +6x in the middle."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Subtract the 9 that the square brings in: 10 − 9 = 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-10-q04",
+      "topicId": "calcab-6-10",
+      "concept": "square",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ 1/(x² + 2x + 2) dx?",
+      "choices": [
+        "ln|x² + 2x + 2| + C",
+        "arctan(x + 1) + C",
+        "arctan(x² + 2x + 1) + C",
+        "−1/(x + 1) + C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "x² + 2x + 2 = (x + 1)² + 1, which matches 1/(u² + 1) with u = x + 1.",
+      "choiceExplanations": [
+        "The top would have to be 2x + 2.",
+        "x² + 2x + 2 = (x + 1)² + 1, which matches 1/(u² + 1) with u = x + 1.",
+        "The square belongs to u. The input of arctan is x + 1.",
+        "This is the integral of 1/(x + 1)². The + 1 was lost."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A constant on top of a quadratic that does not factor leads to arctan.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-10-q05",
+      "topicId": "calcab-6-10",
+      "concept": "divide",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ (x² + 1)/(x − 1) dx?",
+      "choices": [
+        "x²/2 + x + ln|x − 1| + C",
+        "x²/2 + 2 ln|x − 1| + C",
+        "(x³/3 + x) ln|x − 1| + C",
+        "x²/2 + x + 2 ln|x − 1| + C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Long division gives x + 1 + 2/(x − 1). Integrate each term.",
+      "choiceExplanations": [
+        "The remainder is 2, because (x + 1)(x − 1) = x² − 1.",
+        "The quotient is x + 1, so its integral also has the term x.",
+        "This multiplies the integrals of two factors.",
+        "Long division gives x + 1 + 2/(x − 1). Integrate each term."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check the division: (x + 1)(x − 1) + 2 = x² + 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-10-q06",
+      "topicId": "calcab-6-10",
+      "concept": "square",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ 1/(x² + 4x + 13) dx?",
+      "choices": [
+        "arctan((x + 2)/3) + C",
+        "(1/9) arctan((x + 2)/9) + C",
+        "(1/3) arctan((x + 2)/3) + C",
+        "(1/3) arcsin((x + 2)/3) + C"
+      ],
+      "correctAnswer": 2,
+      "explanation": "x² + 4x + 13 = (x + 2)² + 9, so u = x + 2 and a = 3 in (1/a) arctan(u/a).",
+      "choiceExplanations": [
+        "Substitution also brings out a factor of 1/3.",
+        "a² is 9, so a is 3.",
+        "x² + 4x + 13 = (x + 2)² + 9, so u = x + 2 and a = 3 in (1/a) arctan(u/a).",
+        "arcsin goes with a square root in the bottom."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The arctangent form has a factor of 1/a in front.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-10-q07",
+      "topicId": "calcab-6-10",
+      "concept": "divide",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is ∫[0, 1] x²/(x² + 1) dx?",
+      "choices": [
+        "1 − π/4",
+        "π/4",
+        "1 − ln 2",
+        "1/4"
+      ],
+      "correctAnswer": 0,
+      "explanation": "x²/(x² + 1) = 1 − 1/(x² + 1). The integral is 1 − (arctan 1 − arctan 0) = 1 − π/4.",
+      "choiceExplanations": [
+        "x²/(x² + 1) = 1 − 1/(x² + 1). The integral is 1 − (arctan 1 − arctan 0) = 1 − π/4.",
+        "This is the integral of 1/(x² + 1), one of the two pieces.",
+        "The second piece is an arctangent, not a logarithm.",
+        "This is (1/3) ÷ (4/3), which integrates the top and bottom separately."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "1/(x² + 1) has no x on top, so it does not give a logarithm.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-10-q08",
+      "topicId": "calcab-6-10",
+      "concept": "square",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is ∫ 1/√(8 + 2x − x²) dx?",
+      "choices": [
+        "arcsin((x + 1)/3) + C",
+        "arcsin((x − 1)/3) + C",
+        "(1/3) arcsin((x − 1)/3) + C",
+        "2√(8 + 2x − x²) + C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "8 + 2x − x² = 9 − (x − 1)², so u = x − 1 and a = 3 in arcsin(u/a).",
+      "choiceExplanations": [
+        "Expanding 9 − (x + 1)² gives −2x in the middle.",
+        "8 + 2x − x² = 9 − (x − 1)², so u = x − 1 and a = 3 in arcsin(u/a).",
+        "The factor 1/a belongs to the arctangent form only.",
+        "This would need a factor of 2 − 2x on top."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "In the arcsine form, the 1/a cancels when you factor 9 out of the root.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-6-10-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-10",
+      "title": "Topic 6.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-6-10-q01",
+        "calcab-6-10-q02",
+        "calcab-6-10-q03"
+      ]
+    },
+    {
+      "id": "calcab-6-10-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-10",
+      "title": "Integrating Functions Using Long Division and Completing the Square topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-6-10-q04",
+        "calcab-6-10-q05",
+        "calcab-6-10-q06",
+        "calcab-6-10-q07",
+        "calcab-6-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "divide": {
+      "id": "divide",
+      "title": "If the top is at least as big as the bottom, divide.",
+      "section": "divide",
+      "topicId": "calcab-6-10"
+    },
+    "square": {
+      "id": "square",
+      "title": "If the bottom is a quadratic that does not factor, complete the square.",
+      "section": "square",
+      "topicId": "calcab-6-10"
+    },
+    "which": {
+      "id": "which",
+      "title": "Check for substitution before you do either one.",
+      "section": "which",
+      "topicId": "calcab-6-10"
+    }
+  },
+  "assets": {}
+}

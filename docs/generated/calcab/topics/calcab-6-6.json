@@ -1,0 +1,499 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-6-6",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 6,
+    "code": "6.6",
+    "title": "Applying Properties of Definite Integrals",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How to find integrals from shapes and from other integrals."
+  },
+  "framework": null,
+  "contentRevision": "f3248d8177fd6e39",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-6-6",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 6,
+    "code": "6.6",
+    "title": "Applying Properties of Definite Integrals",
+    "period": "Unit 6",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-6-6-additivity-over-intervals",
+        "topicId": "calcab-6-6",
+        "term": "Additivity over intervals",
+        "definition": "The rule that the integrals from a to b and from b to c add up to the integral from a to c."
+      },
+      {
+        "id": "calcab-6-6-even-function",
+        "topicId": "calcab-6-6",
+        "term": "Even function",
+        "definition": "A function with f(−x) = f(x). Its graph is symmetric about the y-axis."
+      },
+      {
+        "id": "calcab-6-6-odd-function",
+        "topicId": "calcab-6-6",
+        "term": "Odd function",
+        "definition": "A function with f(−x) = −f(x). Its integral over [−a, a] is 0 when it is continuous there."
+      }
+    ],
+    "sections": [
+      {
+        "id": "geometry",
+        "title": "Look for a shape before you do any calculus.",
+        "conceptTitle": "Look for a shape before you do any calculus.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The graph of y = √(4 − x²) is the top half of the circle x² + y² = 4. So ∫[−2, 2] √(4 − x²) dx is half the area of a circle with radius 2: (1/2)π(2)² = 2π."
+          },
+          {
+            "type": "graph",
+            "caption": "y = √(4 − x²), the top half of a circle",
+            "alt": "A semicircle of radius 2 centered at the origin, from (−2, 0) over the top at (0, 2) to (2, 0). The region under it is shaded.",
+            "window": {
+              "x": [
+                -3,
+                3
+              ],
+              "y": [
+                -0.6,
+                2.6
+              ]
+            },
+            "height": 240,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "regions": [
+              {
+                "expr": "sqrt(4 - x^2)",
+                "from": -2,
+                "to": 2
+              }
+            ],
+            "functions": [
+              {
+                "expr": "sqrt(4 - x^2)",
+                "domain": [
+                  -2,
+                  2
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  2
+                ],
+                "label": "radius 2",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  -2,
+                  0
+                ]
+              },
+              {
+                "at": [
+                  2,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "For a straight line or an absolute value, use triangles and rectangles. Remember that regions below the axis count as negative."
+          },
+          {
+            "type": "callout",
+            "title": "A jump is fine",
+            "text": "A function with a jump or a hole can still be integrated. Split the interval at the break, and add the pieces. One missing or moved point has no width, so it adds no area."
+          }
+        ],
+        "takeaway": "Line → triangles and rectangles. √(r² − x²) → part of a circle."
+      },
+      {
+        "id": "rules",
+        "title": "Four rules do most of the work.",
+        "conceptTitle": "Four rules do most of the work.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Properties of definite integrals",
+            "columns": [
+              "Property",
+              "In words"
+            ],
+            "rows": [
+              [
+                "∫[a, b] c · f(x) dx = c ∫[a, b] f(x) dx",
+                "A constant factor comes out."
+              ],
+              [
+                "∫[a, b] (f(x) + g(x)) dx = ∫[a, b] f(x) dx + ∫[a, b] g(x) dx",
+                "A sum splits into two integrals."
+              ],
+              [
+                "∫[b, a] f(x) dx = −∫[a, b] f(x) dx",
+                "Switching the limits changes the sign."
+              ],
+              [
+                "∫[a, b] f(x) dx + ∫[b, c] f(x) dx = ∫[a, c] f(x) dx",
+                "Integrals that meet can be joined."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Suppose ∫[1, 4] f(x) dx = 5 and ∫[4, 6] f(x) dx = −2. Then ∫[1, 6] f(x) dx = 5 + (−2) = 3, and ∫[6, 4] f(x) dx = 2."
+          },
+          {
+            "type": "paragraph",
+            "text": "A constant that is added is different from a constant factor. For ∫[1, 4] (f(x) + 2) dx, the 2 makes a rectangle with height 2 and width 3. The answer is 5 + 6 = 11."
+          },
+          {
+            "type": "sort",
+            "title": "Can you find it?",
+            "prompt": "You know only that ∫[0, 5] f(x) dx = 8 and ∫[0, 2] f(x) dx = 3. Sort each integral.",
+            "bins": [
+              "You can find it",
+              "Not enough information"
+            ],
+            "items": [
+              {
+                "text": "∫[2, 5] f(x) dx",
+                "bin": 0,
+                "why": "It is 8 − 3 = 5."
+              },
+              {
+                "text": "∫[5, 0] f(x) dx",
+                "bin": 0,
+                "why": "Switching the limits gives −8."
+              },
+              {
+                "text": "∫[0, 5] (f(x))² dx",
+                "bin": 1,
+                "why": "The integral of a square is not the square of the integral."
+              },
+              {
+                "text": "∫[0, 5] (2f(x) − 1) dx",
+                "bin": 0,
+                "why": "It is 2 · 8 − 1 · 5 = 11."
+              },
+              {
+                "text": "∫[0, 1] f(x) dx",
+                "bin": 1,
+                "why": "Nothing tells you how the 3 is split between 0 and 2."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Pull out constant factors, split sums, flip limits with a minus sign, and join integrals that meet."
+      },
+      {
+        "id": "symmetry",
+        "title": "Symmetry can cut the work in half or to nothing.",
+        "conceptTitle": "Symmetry can cut the work in half or to nothing.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On an interval such as [−3, 3], an even function has the same area on both sides, so ∫[−3, 3] x² dx = 2 ∫[0, 3] x² dx."
+          },
+          {
+            "type": "paragraph",
+            "text": "An odd function has opposite areas on the two sides, and they cancel. So ∫[−3, 3] x³ dx = 0, and ∫[−3, 3] sin x dx = 0."
+          },
+          {
+            "type": "paragraph",
+            "text": "This works only when the interval is balanced around 0. It does not help with ∫[−3, 5] x³ dx."
+          }
+        ],
+        "takeaway": "On [−a, a]: even functions double, and odd functions give 0."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Draw a number line",
+        "body": "When a problem gives you two or three integrals, mark the limits on a number line and write each value above its piece. The missing piece is then a sum or a difference that you can see.",
+        "transferQuestion": "∫[2, 9] f(x) dx = 4 and ∫[5, 9] f(x) dx = 10. What is ∫[2, 5] f(x) dx?",
+        "feedback": "It is 4 − 10 = −6. The two pieces have to add up to 4, so the piece from 2 to 5 is negative."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-6",
+      "albert-6"
+    ],
+    "summary": "How to find integrals from shapes and from other integrals.",
+    "minutes": 11,
+    "learningGoals": [
+      "FUN-6.A Calculate a definite integral using areas and properties of definite integrals."
+    ],
+    "bigIdea": "An integral is a sum, so it follows the rules of sums. You can split it, scale it, and join it to another one.",
+    "context": "Some integrals never need an antiderivative. If the graph is a triangle or part of a circle, you already know its area. If you are told the value of one integral, you can often find another."
+  },
+  "bankPath": "calcab/banks/calcab-6-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-6",
+      "label": "Fiveable: AP Calculus Unit 6 overview",
+      "url": "https://fiveable.me/ap-calc/unit-6",
+      "note": "Checked for common mistakes, such as keeping the old limits after a substitution."
+    },
+    {
+      "id": "albert-6",
+      "label": "Albert: AP Calculus AB Unit 6 review",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-6-progress-check-review/",
+      "note": "Checked for coverage of the eleven AB topics and for how each rule is stated."
+    }
+  ],
+  "assets": {}
+}

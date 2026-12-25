@@ -303,3 +303,297 @@ test("AP Calculus AB and BC Unit 5 have all 12 CED topics in order", async () =>
     assert.ok(unit.topics.every((topic) => topic.status === "ready"));
   }
 });
+
+// Unit 6 keys, checked with Simpson's rule and numerical derivatives instead of
+// antiderivatives. Each NUMBER entry: course, question ID, the key's exact text, its
+// value, and the integral worked out numerically.
+const simpson = (f, a, b, steps = 2000) => {
+  const h = (b - a) / steps;
+  let sum = f(a) + f(b);
+  for (let k = 1; k < steps; k += 1) sum += f(a + k * h) * (k % 2 ? 4 : 2);
+  return (sum * h) / 3;
+};
+const { PI, E } = Math;
+const pump = (t) => (t < 2 ? 2 * t : t < 5 ? 4 : 14 - 2 * t);
+const falls = (x) => (x < 4 ? x - 2 : x < 6 ? 2 : x < 8 ? 14 - 2 * x : -2);
+const riemann = (f, points, pick) =>
+  points.slice(1).reduce((sum, b, i) => sum + (b - points[i]) * pick(f, points[i], b), 0);
+const NUMBERS = [
+  ["calcab", "6-1-q03", "6 inches", 6, simpson((t) => (4 / 3) * t, 0, 3)],
+  ["calcab", "6-1-q04", "20", 20, simpson(pump, 0, 7, 7000)],
+  ["calcab", "6-1-q05", "It increases by 5 gallons.", 5, simpson((t) => 6 - 2 * t, 0, 5)],
+  [
+    "calcab",
+    "6-2-q01",
+    "46",
+    46,
+    riemann(
+      (x) => x * x + 1,
+      [0, 2, 4, 6],
+      (f, a) => f(a),
+    ),
+  ],
+  ["calcab", "6-3-q01", "15", 15, [1, 2, 3].reduce((sum, k) => sum + 2 * k + 1, 0)],
+  ["calcab", "6-4-q03", "5", 5, near((x) => simpson((t) => sqrt(9 + t * t), 0, x), 4)],
+  ["calcab", "6-5-q03", "4", 4, simpson(falls, 0, 6, 6000)],
+  [
+    "calcab",
+    "6-5-q07",
+    "−2",
+    -2,
+    Math.min(
+      ...Array.from({ length: 101 }, (_, k) => simpson(falls, 0, k / 10 || 1e-9, 400)),
+    ),
+  ],
+  ["calcab", "6-6-q03", "9π/4", (9 * PI) / 4, simpson((x) => sqrt(9 - x * x), 0, 3, 2e5)],
+  ["calcab", "6-6-q05", "10", 10, simpson(abs, -2, 4, 6000)],
+  ["calcab", "6-6-q08", "12", 12, simpson(() => 3, 0, 2) + simpson((x) => x, 2, 4)],
+  ["calcab", "6-7-q01", "10", 10, simpson((x) => 2 * x + 1, 1, 3)],
+  ["calcab", "6-7-q03", "1", 1, simpson(cos, 0, PI / 2)],
+  ["calcab", "6-7-q04", "2", 2, simpson((x) => 1 / sqrt(x), 1, 4)],
+  ["calcab", "6-7-q05", "6", 6, simpson((x) => 3 / x, 1, E * E)],
+  ["calcab", "6-7-q07", "4", 4, root((k) => simpson((x) => 2 * x, 1, k) - 15, 1, 9)],
+  [
+    "calcab",
+    "6-7-q08",
+    "7",
+    7,
+    simpson((x) => 2 * x, 0, 1) + simpson((x) => 3 * x * x - 1, 1, 2),
+  ],
+  ["calcab", "6-9-q06", "2", 2, simpson((x) => x / sqrt(x * x + 9), 0, 4)],
+  [
+    "calcab",
+    "6-10-q07",
+    "1 − π/4",
+    1 - PI / 4,
+    simpson((x) => (x * x) / (x * x + 1), 0, 1),
+  ],
+  [
+    "calcbc",
+    "6-11-q06",
+    "(2e³ + 1)/9",
+    (2 * E ** 3 + 1) / 9,
+    simpson((x) => x * x * log(x), 1, E),
+  ],
+  ["calcbc", "6-12-q05", "ln(6/5)", log(6 / 5), simpson((x) => 2 / (x * x - 1), 3, 4)],
+  // Improper integrals: a long interval, or one that starts just past the asymptote.
+  ["calcbc", "6-13-q02", "1/3", 1 / 3, simpson((x) => x ** -4, 1, 200, 2e5)],
+  ["calcbc", "6-13-q04", "1/3", 1 / 3, simpson((x) => exp(-3 * x), 0, 30, 2e4)],
+  ["calcbc", "6-13-q05", "4", 4, simpson((u) => 2 * u ** 0, 0, 2)],
+  ["calcbc", "6-13-q07", "π/2", PI / 2, simpson((x) => 1 / (1 + x * x), 0, 5000, 1e6)],
+  ["calcbc", "6-13-q08", "1", 1, simpson((x) => x * exp(-x), 0, 60, 2e4)],
+];
+// Antiderivative keys: the key's exact text, the same function in code, and the integrand.
+const ANTIDERIVATIVES = [
+  [
+    "calcab",
+    "6-8-q01",
+    "2x³ − 2x² + x + C",
+    (x) => 2 * x ** 3 - 2 * x * x + x,
+    (x) => 6 * x * x - 4 * x + 1,
+  ],
+  [
+    "calcab",
+    "6-8-q02",
+    "−cos x + eˣ + C",
+    (x) => -cos(x) + exp(x),
+    (x) => sin(x) + exp(x),
+  ],
+  [
+    "calcab",
+    "6-8-q04",
+    "x²/2 + ln x + C",
+    (x) => (x * x) / 2 + log(x),
+    (x) => (x * x + 1) / x,
+  ],
+  [
+    "calcab",
+    "6-8-q05",
+    "3 arctan x − tan x + C",
+    (x) => 3 * Math.atan(x) - tan(x),
+    (x) => 3 / (1 + x * x) - 1 / cos(x) ** 2,
+  ],
+  [
+    "calcab",
+    "6-8-q06",
+    "(2/5)x^(5/2) + 2x^(3/2) + C",
+    (x) => 0.4 * x ** 2.5 + 2 * x ** 1.5,
+    (x) => sqrt(x) * (x + 3),
+  ],
+  [
+    "calcab",
+    "6-8-q07",
+    "2ˣ/ln 2 + x³/3 + C",
+    (x) => 2 ** x / log(2) + x ** 3 / 3,
+    (x) => 2 ** x + x * x,
+  ],
+  [
+    "calcab",
+    "6-9-q01",
+    "(x³ + 1)⁵/5 + C",
+    (x) => (x ** 3 + 1) ** 5 / 5,
+    (x) => 3 * x * x * (x ** 3 + 1) ** 4,
+  ],
+  ["calcab", "6-9-q03", "(1/5) sin(5x) + C", (x) => sin(5 * x) / 5, (x) => cos(5 * x)],
+  ["calcab", "6-9-q05", "(ln x)²/2 + C", (x) => log(x) ** 2 / 2, (x) => log(x) / x],
+  ["calcab", "6-9-q07", "−ln|cos x| + C", (x) => -log(abs(cos(x))), tan],
+  [
+    "calcab",
+    "6-10-q02",
+    "x + 2 ln|x + 1| + C",
+    (x) => x + 2 * log(x + 1),
+    (x) => (x + 3) / (x + 1),
+  ],
+  [
+    "calcab",
+    "6-10-q04",
+    "arctan(x + 1) + C",
+    (x) => Math.atan(x + 1),
+    (x) => 1 / (x * x + 2 * x + 2),
+  ],
+  [
+    "calcab",
+    "6-10-q05",
+    "x²/2 + x + 2 ln|x − 1| + C",
+    (x) => (x * x) / 2 + x + 2 * log(abs(x - 1)),
+    (x) => (x * x + 1) / (x - 1),
+  ],
+  [
+    "calcab",
+    "6-10-q06",
+    "(1/3) arctan((x + 2)/3) + C",
+    (x) => Math.atan((x + 2) / 3) / 3,
+    (x) => 1 / (x * x + 4 * x + 13),
+  ],
+  [
+    "calcab",
+    "6-10-q08",
+    "arcsin((x − 1)/3) + C",
+    (x) => Math.asin((x - 1) / 3),
+    (x) => 1 / sqrt(8 + 2 * x - x * x),
+  ],
+  [
+    "calcab",
+    "6-14-q04",
+    "x²/2 + C",
+    (x) => (x * x) / 2,
+    (x) => (x ** 3 + x) / (x * x + 1),
+  ],
+  ["calcab", "6-14-q05", "tan x − x + C", (x) => tan(x) - x, (x) => tan(x) ** 2],
+  [
+    "calcab",
+    "6-14-q06",
+    "e^(2x)/2 + 2eˣ + x + C",
+    (x) => exp(2 * x) / 2 + 2 * exp(x) + x,
+    (x) => (exp(x) + 1) ** 2,
+  ],
+  [
+    "calcab",
+    "6-14-q07",
+    "ln(x² + 1) + 3 arctan x + C",
+    (x) => log(x * x + 1) + 3 * Math.atan(x),
+    (x) => (2 * x + 3) / (x * x + 1),
+  ],
+  ["calcbc", "6-11-q01", "x eˣ − eˣ + C", (x) => (x - 1) * exp(x), (x) => x * exp(x)],
+  ["calcbc", "6-11-q03", "x ln x − x + C", (x) => x * log(x) - x, log],
+  [
+    "calcbc",
+    "6-11-q04",
+    "−x cos x + sin x + C",
+    (x) => sin(x) - x * cos(x),
+    (x) => x * sin(x),
+  ],
+  [
+    "calcbc",
+    "6-11-q07",
+    "eˣ(x² − 2x + 2) + C",
+    (x) => exp(x) * (x * x - 2 * x + 2),
+    (x) => x * x * exp(x),
+  ],
+  [
+    "calcbc",
+    "6-11-q08",
+    "(1/2)eˣ(sin x − cos x) + C",
+    (x) => (exp(x) * (sin(x) - cos(x))) / 2,
+    (x) => exp(x) * sin(x),
+  ],
+  [
+    "calcbc",
+    "6-12-q03",
+    "ln|x/(x + 1)| + C",
+    (x) => log(x / (x + 1)),
+    (x) => 1 / x - 1 / (x + 1),
+  ],
+  [
+    "calcbc",
+    "6-12-q04",
+    "ln|x − 3| − ln|x + 3| + C",
+    (x) => log(abs(x - 3)) - log(x + 3),
+    (x) => 6 / (x * x - 9),
+  ],
+  [
+    "calcbc",
+    "6-12-q07",
+    "x + ln|x − 1| − ln|x + 1| + C",
+    (x) => x + log(abs(x - 1)) - log(x + 1),
+    (x) => (x * x + 1) / (x * x - 1),
+  ],
+  [
+    "calcbc",
+    "6-12-q08",
+    "(1/10) ln(P/(10 − P)) + C",
+    (x) => log(x / (10 - x)) / 10,
+    (x) => 1 / (x * (10 - x)),
+  ],
+];
+const keyIn = async (course, id) => {
+  const bank = await generated(
+    `${course}/banks/${course}-${id.replace(/-q\d+$/, "")}.json`,
+  );
+  const found = bank.questions.find((entry) => entry.id === `${course}-${id}`);
+  return found.choices[found.correctAnswer];
+};
+
+test("AP Calculus Unit 6 numbers match Simpson's rule", async () => {
+  for (const [course, id, text, exact, measured] of NUMBERS) {
+    assert.equal(await keyIn(course, id), text);
+    assert.ok(abs(exact - measured) < 2e-3, `${id}: ${exact} and ${measured}`);
+  }
+});
+
+test("AP Calculus Unit 6 antiderivatives have the integrand as their derivative", async () => {
+  for (const [course, id, text, antiderivative, integrand] of ANTIDERIVATIVES) {
+    assert.equal(await keyIn(course, id), text);
+    for (const x of [0.6, 1.3])
+      assert.ok(abs(near(antiderivative, x) - integrand(x)) < 1e-3, `${id} at ${x}`);
+  }
+});
+
+test("AP Calculus Unit 6 free-response keys match numerical integrals", () => {
+  assert.equal(2 * 10 + 3 * 7 + 4 * 4 + 3 * 3, 66);
+  assert.ok(abs(simpson((t) => (t * t) / 24 + 1, 0, 12) - 36) < 1e-9);
+  const f = (x) => (x < 0 ? x + 2 : x < 2 ? 2 - x : -sqrt(max0(4 - (x - 4) ** 2)));
+  const g = (x) => (x < 0 ? -simpson(f, x, 0) : simpson(f, 0, x, 2e5));
+  assert.ok(abs(g(6) - (2 - 2 * PI)) < 1e-3);
+  assert.ok(abs(g(-2) + 2) < 1e-9);
+  assert.ok(abs(near((x) => g(x * x), 1, 1e-3) - 2) < 1e-2);
+  // 4/(x² + 4x + 3) from 1 to infinity, with x = 1/u.
+  assert.ok(abs(simpson((u) => 4 / (1 + 4 * u + 3 * u * u), 0, 1) - 2 * log(2)) < 1e-6);
+  assert.ok(abs(simpson((x) => x * exp(2 * x), 0, 1) - (E * E + 1) / 4) < 1e-6);
+});
+function max0(value) {
+  return Math.max(0, value);
+}
+
+test("AP Calculus Unit 6 has 11 topics in AB and 14 in BC, in CED order", async () => {
+  const codes = async (course) =>
+    (await generated(`${course}/units/${course}-6.json`)).topics.map(
+      (topic) => topic.code,
+    );
+  const all = Array.from({ length: 14 }, (_, index) => `6.${index + 1}`);
+  assert.deepEqual(await codes("calcbc"), all);
+  assert.deepEqual(
+    await codes("calcab"),
+    all.filter((code) => !["6.11", "6.12", "6.13"].includes(code)),
+  );
+});

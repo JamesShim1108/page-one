@@ -1,0 +1,653 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-6-1",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 1,
+    "code": "6.1",
+    "title": "Exploring Accumulations of Change",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Why the area under a rate graph tells you how much something changed."
+  },
+  "framework": null,
+  "contentRevision": "50820957974783d4",
+  "questions": [
+    {
+      "id": "calcab-6-1-q01",
+      "topicId": "calcab-6-1",
+      "concept": "area-as-change",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Water flows into a tank at a rate of r(t) gallons per minute, where t is in minutes. What does the area under the graph of r from t = 0 to t = 10 represent?",
+      "choices": [
+        "The rate at which water flows in at t = 10",
+        "The number of gallons added from t = 0 to t = 10",
+        "The number of gallons in the tank at t = 10",
+        "The average rate of flow over the 10 minutes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Gallons per minute times minutes is gallons, so the area is the amount that entered during the interval.",
+      "choiceExplanations": [
+        "That is r(10), a height on the graph.",
+        "Gallons per minute times minutes is gallons, so the area is the amount that entered during the interval.",
+        "The tank may have held water at t = 0, and the area does not count it.",
+        "You would divide the area by 10 to get the average rate."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The area is a change. The final amount also includes what was there at the start.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-1-q02",
+      "topicId": "calcab-6-1",
+      "concept": "sign-and-units",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "P(t) is the power used by a house, in kilowatts, and t is in hours. What are the units of the area under the graph of P?",
+      "choices": [
+        "kilowatts per hour",
+        "kilowatts",
+        "hours",
+        "kilowatt-hours"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Area is height times width, so its units are kilowatts times hours.",
+      "choiceExplanations": [
+        "The units are multiplied. This choice divides them.",
+        "This is the unit of the height alone.",
+        "This is the unit of the width alone.",
+        "Area is height times width, so its units are kilowatts times hours."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Slope divides units, and area multiplies them.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-6-1-q03",
+      "topicId": "calcab-6-1",
+      "concept": "area-as-change",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "The rate of snowfall rises steadily from 0 to 4 inches per hour over 3 hours. How much snow falls in the 3 hours?",
+      "choices": [
+        "6 inches",
+        "12 inches",
+        "4/3 inches",
+        "7 inches"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The region under the rate graph is a triangle with base 3 and height 4, and its area is 6.",
+      "choiceExplanations": [
+        "The region under the rate graph is a triangle with base 3 and height 4, and its area is 6.",
+        "This is 4 × 3, as if the rate were 4 the whole time.",
+        "This is the slope of the rate graph.",
+        "This adds the rate and the time."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A rate that starts at 0 and rises makes a triangle, which is half of the rectangle.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-1-q04",
+      "topicId": "calcab-6-1",
+      "concept": "area-as-change",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The graph shows R. How many liters of water enter the tank from t = 0 to t = 7?",
+      "choices": [
+        "28",
+        "24",
+        "20",
+        "12"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The two triangles have area 4 each, and the rectangle has area 12, for a total of 20.",
+      "choiceExplanations": [
+        "This is 7 × 4, the area of a full rectangle.",
+        "Each slanted piece is a triangle, so its area is half of 2 × 4.",
+        "The two triangles have area 4 each, and the rectangle has area 12, for a total of 20.",
+        "This counts only the level part, from t = 2 to t = 5."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Split the region into shapes before you multiply.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Rate at which water enters a tank, in liters per minute",
+          "alt": "Three connected line segments: from (0, 0) up to (2, 4), level from (2, 4) to (5, 4), and down from (5, 4) to (7, 0).",
+          "window": {
+            "x": [
+              -0.5,
+              8
+            ],
+            "y": [
+              -1,
+              6
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "t",
+            "y": "R(t)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                2,
+                4
+              ]
+            },
+            {
+              "from": [
+                2,
+                4
+              ],
+              "to": [
+                5,
+                4
+              ]
+            },
+            {
+              "from": [
+                5,
+                4
+              ],
+              "to": [
+                7,
+                0
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                2,
+                4
+              ]
+            },
+            {
+              "at": [
+                5,
+                4
+              ]
+            },
+            {
+              "at": [
+                7,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-1-q05",
+      "topicId": "calcab-6-1",
+      "concept": "sign-and-units",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The graph shows r. By how much does the amount in the tank change from t = 0 to t = 5?",
+      "choices": [
+        "It increases by 13 gallons.",
+        "It increases by 5 gallons.",
+        "It decreases by 4 gallons.",
+        "It increases by 9 gallons."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The triangle above the axis has area 9. The triangle below it has base 2 and height 4, so its area is 4. The net change is 9 − 4 = 5.",
+      "choiceExplanations": [
+        "This adds the 4 gallons that left, and they should be subtracted.",
+        "The triangle above the axis has area 9. The triangle below it has base 2 and height 4, so its area is 4. The net change is 9 − 4 = 5.",
+        "This is only the part below the axis, from t = 3 to t = 5.",
+        "This is only the part above the axis, from t = 0 to t = 3."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Area below the axis is a loss, so it is subtracted.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Rate at which the amount in a tank changes, in gallons per hour",
+          "alt": "A straight line that falls from (0, 6), crosses the t-axis at t = 3, and ends at (6, −6).",
+          "window": {
+            "x": [
+              -0.5,
+              7
+            ],
+            "y": [
+              -7,
+              7
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 2
+          },
+          "axisLabels": {
+            "x": "t",
+            "y": "r(t)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                6
+              ],
+              "to": [
+                6,
+                -6
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                0,
+                6
+              ]
+            },
+            {
+              "at": [
+                3,
+                0
+              ]
+            },
+            {
+              "at": [
+                6,
+                -6
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-1-q06",
+      "topicId": "calcab-6-1",
+      "concept": "sign-and-units",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "The graph of a rate of change lies below the horizontal axis on the interval from t = 2 to t = 6. What must be true?",
+      "choices": [
+        "The rate is decreasing from t = 2 to t = 6.",
+        "The amount is negative at t = 6.",
+        "The amount does not change at all.",
+        "The amount is less at t = 6 than at t = 2."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A negative rate means that the amount goes down for the whole interval.",
+      "choiceExplanations": [
+        "A graph can rise and still be below the axis.",
+        "The amount could start at a large positive number and still be positive.",
+        "Only a rate of 0 leaves the amount unchanged.",
+        "A negative rate means that the amount goes down for the whole interval."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A negative rate tells you the direction of change and nothing about the size of the amount.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-6-1-q07",
+      "topicId": "calcab-6-1",
+      "concept": "sign-and-units",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A tank holds 30 liters at t = 0. The graph of the rate of change of the volume encloses an area of 18 above the axis and then an area of 7 below it. How many liters are in the tank at the end?",
+      "choices": [
+        "41",
+        "11",
+        "55",
+        "19"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The net change is 18 − 7 = 11, and 30 + 11 = 41.",
+      "choiceExplanations": [
+        "The net change is 18 − 7 = 11, and 30 + 11 = 41.",
+        "This is the net change. The tank did not start empty.",
+        "This adds the 7 liters that were lost.",
+        "This subtracts the net change of 11 when it should be added."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Add the net change to the starting amount.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-1-q08",
+      "topicId": "calcab-6-1",
+      "concept": "sign-and-units",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "The density of a thin rod is d(x) grams per centimeter at a distance of x centimeters from its left end. What does the area under the graph of d from x = 5 to x = 20 represent?",
+      "choices": [
+        "The density of the rod 15 centimeters from its left end",
+        "The length of the rod between 5 and 20 centimeters",
+        "The mass of the part of the rod between those two points",
+        "The change in the density of the rod between those points"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Grams per centimeter times centimeters is grams, so the area is a mass. The input does not have to be time.",
+      "choiceExplanations": [
+        "That is the height d(15), in grams per centimeter.",
+        "That length is 15 centimeters, which is the width of the region.",
+        "Grams per centimeter times centimeters is grams, so the area is a mass. The input does not have to be time.",
+        "That is d(20) − d(5), a difference of two heights."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Check the units: a density has “per centimeter,” and an area does not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-6-1-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-1",
+      "title": "Topic 6.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-6-1-q01",
+        "calcab-6-1-q02",
+        "calcab-6-1-q03"
+      ]
+    },
+    {
+      "id": "calcab-6-1-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-1",
+      "title": "Exploring Accumulations of Change topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-6-1-q04",
+        "calcab-6-1-q05",
+        "calcab-6-1-q06",
+        "calcab-6-1-q07",
+        "calcab-6-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "area-as-change": {
+      "id": "area-as-change",
+      "title": "Rate times time is an amount, and it is also an area.",
+      "section": "area-as-change",
+      "topicId": "calcab-6-1"
+    },
+    "sign-and-units": {
+      "id": "sign-and-units",
+      "title": "Area below the axis counts as a loss.",
+      "section": "sign-and-units",
+      "topicId": "calcab-6-1"
+    }
+  },
+  "assets": {}
+}

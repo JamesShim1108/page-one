@@ -1,0 +1,1072 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-6-5",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 5,
+    "code": "6.5",
+    "title": "Interpreting the Behavior of Accumulation Functions Involving Area",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How to describe an area function by looking at the graph of f."
+  },
+  "framework": null,
+  "contentRevision": "08c08e6726145afb",
+  "questions": [
+    {
+      "id": "calcab-6-5-q01",
+      "topicId": "calcab-6-5",
+      "concept": "same-rules",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Let g(x) = ∫[0, x] f(t) dt, where f is continuous. If f(x) < 0 for 3 < x < 5, what must be true of g on that interval?",
+      "choices": [
+        "g is decreasing.",
+        "g is negative.",
+        "g is concave down.",
+        "g is constant."
+      ],
+      "correctAnswer": 0,
+      "explanation": "g′ = f, and a negative derivative means that g goes down.",
+      "choiceExplanations": [
+        "g′ = f, and a negative derivative means that g goes down.",
+        "g may have collected enough positive area before x = 3.",
+        "That depends on whether f is decreasing.",
+        "That would need f to be 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The sign of f gives the direction of g. It does not give the sign of g.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-6-5-q02",
+      "topicId": "calcab-6-5",
+      "concept": "same-rules",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The graph shows f. At what value of x does g have a relative maximum in the interval 0 < x < 10?",
+      "choices": [
+        "x = 2",
+        "x = 6",
+        "x = 7",
+        "x = 8"
+      ],
+      "correctAnswer": 2,
+      "explanation": "g′ = f changes from positive to negative at x = 7.",
+      "choiceExplanations": [
+        "f changes from negative to positive here, so g has a relative minimum.",
+        "f is at its highest here, but it is still positive and g is still rising.",
+        "g′ = f changes from positive to negative at x = 7.",
+        "f has been negative since x = 7, so g is already falling."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for the place where f crosses the axis going down. The top of the graph of f is something else.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graph of f. Let g(x) = ∫[0, x] f(t) dt for 0 ≤ x ≤ 10.",
+          "alt": "Four connected line segments: from (0, −2) up to (4, 2), level to (6, 2), down to (8, −2), and level to (10, −2). The graph crosses the x-axis at x = 2 and x = 7.",
+          "window": {
+            "x": [
+              -0.5,
+              11
+            ],
+            "y": [
+              -3,
+              3
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "x",
+            "y": "f(x)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                -2
+              ],
+              "to": [
+                4,
+                2
+              ]
+            },
+            {
+              "from": [
+                4,
+                2
+              ],
+              "to": [
+                6,
+                2
+              ]
+            },
+            {
+              "from": [
+                6,
+                2
+              ],
+              "to": [
+                8,
+                -2
+              ]
+            },
+            {
+              "from": [
+                8,
+                -2
+              ],
+              "to": [
+                10,
+                -2
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                0,
+                -2
+              ]
+            },
+            {
+              "at": [
+                4,
+                2
+              ]
+            },
+            {
+              "at": [
+                6,
+                2
+              ]
+            },
+            {
+              "at": [
+                8,
+                -2
+              ]
+            },
+            {
+              "at": [
+                10,
+                -2
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-6-5-q03",
+      "topicId": "calcab-6-5",
+      "concept": "values",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The graph shows f. What is g(6)?",
+      "choices": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "From 0 to 2 the net area is −2. From 2 to 4 it is 2, and from 4 to 6 it is 4. The total is 4.",
+      "choiceExplanations": [
+        "This is f(6), the height of the graph.",
+        "From 0 to 2 the net area is −2. From 2 to 4 it is 2, and from 4 to 6 it is 4. The total is 4.",
+        "This leaves out the area below the axis from x = 0 to x = 2.",
+        "This adds the area below the axis when it should be subtracted."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "g starts collecting at x = 0, so the part below the axis counts too.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graph of f. Let g(x) = ∫[0, x] f(t) dt for 0 ≤ x ≤ 10.",
+          "alt": "Four connected line segments: from (0, −2) up to (4, 2), level to (6, 2), down to (8, −2), and level to (10, −2). The graph crosses the x-axis at x = 2 and x = 7.",
+          "window": {
+            "x": [
+              -0.5,
+              11
+            ],
+            "y": [
+              -3,
+              3
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "x",
+            "y": "f(x)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                -2
+              ],
+              "to": [
+                4,
+                2
+              ]
+            },
+            {
+              "from": [
+                4,
+                2
+              ],
+              "to": [
+                6,
+                2
+              ]
+            },
+            {
+              "from": [
+                6,
+                2
+              ],
+              "to": [
+                8,
+                -2
+              ]
+            },
+            {
+              "from": [
+                8,
+                -2
+              ],
+              "to": [
+                10,
+                -2
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                0,
+                -2
+              ]
+            },
+            {
+              "at": [
+                4,
+                2
+              ]
+            },
+            {
+              "at": [
+                6,
+                2
+              ]
+            },
+            {
+              "at": [
+                8,
+                -2
+              ]
+            },
+            {
+              "at": [
+                10,
+                -2
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-5-q04",
+      "topicId": "calcab-6-5",
+      "concept": "same-rules",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The graph shows f. On which open interval is the graph of g concave up?",
+      "choices": [
+        "2 < x < 7",
+        "4 < x < 6",
+        "6 < x < 8",
+        "0 < x < 4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "g″ = f′, and f is increasing from x = 0 to x = 4.",
+      "choiceExplanations": [
+        "This is where f is positive, so g is increasing here.",
+        "f is constant here, so the graph of g is a straight line.",
+        "f is decreasing here, so g is concave down.",
+        "g″ = f′, and f is increasing from x = 0 to x = 4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Concavity comes from the direction of f, and direction comes from the sign of f.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graph of f. Let g(x) = ∫[0, x] f(t) dt for 0 ≤ x ≤ 10.",
+          "alt": "Four connected line segments: from (0, −2) up to (4, 2), level to (6, 2), down to (8, −2), and level to (10, −2). The graph crosses the x-axis at x = 2 and x = 7.",
+          "window": {
+            "x": [
+              -0.5,
+              11
+            ],
+            "y": [
+              -3,
+              3
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "x",
+            "y": "f(x)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                -2
+              ],
+              "to": [
+                4,
+                2
+              ]
+            },
+            {
+              "from": [
+                4,
+                2
+              ],
+              "to": [
+                6,
+                2
+              ]
+            },
+            {
+              "from": [
+                6,
+                2
+              ],
+              "to": [
+                8,
+                -2
+              ]
+            },
+            {
+              "from": [
+                8,
+                -2
+              ],
+              "to": [
+                10,
+                -2
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                0,
+                -2
+              ]
+            },
+            {
+              "at": [
+                4,
+                2
+              ]
+            },
+            {
+              "at": [
+                6,
+                2
+              ]
+            },
+            {
+              "at": [
+                8,
+                -2
+              ]
+            },
+            {
+              "at": [
+                10,
+                -2
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-6-5-q05",
+      "topicId": "calcab-6-5",
+      "concept": "reasons",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "The graph shows f. Which reason best justifies that g has a relative minimum at x = 2?",
+      "choices": [
+        "g′ = f, and f changes from negative to positive at x = 2.",
+        "g′ = f, and f(2) = 0, so g stops changing at x = 2.",
+        "f is increasing at x = 2, so g is increasing at x = 2.",
+        "The graph of f has its lowest point before x = 2."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The sign change of g′ from negative to positive is what the First Derivative Test needs.",
+      "choiceExplanations": [
+        "The sign change of g′ from negative to positive is what the First Derivative Test needs.",
+        "This also fits a relative maximum, or a point where g only pauses.",
+        "If g were increasing there, it could not have a minimum.",
+        "The lowest point of f is about how fast g falls."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A zero of f marks a place to check. The sign change is the reason.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graph of f. Let g(x) = ∫[0, x] f(t) dt for 0 ≤ x ≤ 10.",
+          "alt": "Four connected line segments: from (0, −2) up to (4, 2), level to (6, 2), down to (8, −2), and level to (10, −2). The graph crosses the x-axis at x = 2 and x = 7.",
+          "window": {
+            "x": [
+              -0.5,
+              11
+            ],
+            "y": [
+              -3,
+              3
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "x",
+            "y": "f(x)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                -2
+              ],
+              "to": [
+                4,
+                2
+              ]
+            },
+            {
+              "from": [
+                4,
+                2
+              ],
+              "to": [
+                6,
+                2
+              ]
+            },
+            {
+              "from": [
+                6,
+                2
+              ],
+              "to": [
+                8,
+                -2
+              ]
+            },
+            {
+              "from": [
+                8,
+                -2
+              ],
+              "to": [
+                10,
+                -2
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                0,
+                -2
+              ]
+            },
+            {
+              "at": [
+                4,
+                2
+              ]
+            },
+            {
+              "at": [
+                6,
+                2
+              ]
+            },
+            {
+              "at": [
+                8,
+                -2
+              ]
+            },
+            {
+              "at": [
+                10,
+                -2
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-6-5-q06",
+      "topicId": "calcab-6-5",
+      "concept": "same-rules",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Let g(x) = ∫[1, x] f(t) dt. On 1 < x < 5, f is positive and decreasing. Which statement describes the graph of g on this interval?",
+      "choices": [
+        "It is falling and concave down.",
+        "It is falling and concave up.",
+        "It is rising and concave up.",
+        "It is rising and concave down."
+      ],
+      "correctAnswer": 3,
+      "explanation": "g′ = f is positive, so g rises. g′ is decreasing, so the graph bends down.",
+      "choiceExplanations": [
+        "f is positive, so g is rising.",
+        "Both parts are reversed.",
+        "Concave up would need f to be increasing.",
+        "g′ = f is positive, so g rises. g′ is decreasing, so the graph bends down."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Use the two facts one at a time: the sign for direction, and the trend for bend.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-6-5-q07",
+      "topicId": "calcab-6-5",
+      "concept": "values",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "The graph shows f. What is the absolute minimum value of g on the closed interval [0, 10]?",
+      "choices": [
+        "0",
+        "−2",
+        "2",
+        "−5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The candidates are x = 0, 2, 7, and 10. The values are g(0) = 0, g(2) = −2, g(7) = 5, and g(10) = 0.",
+      "choiceExplanations": [
+        "This is g(0) and also g(10), but g drops below 0 in between.",
+        "The candidates are x = 0, 2, 7, and 10. The values are g(0) = 0, g(2) = −2, g(7) = 5, and g(10) = 0.",
+        "This is the value of x where the minimum occurs.",
+        "g(7) = 5 is the absolute maximum value."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check the endpoints and every place where f changes sign.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graph of f. Let g(x) = ∫[0, x] f(t) dt for 0 ≤ x ≤ 10.",
+          "alt": "Four connected line segments: from (0, −2) up to (4, 2), level to (6, 2), down to (8, −2), and level to (10, −2). The graph crosses the x-axis at x = 2 and x = 7.",
+          "window": {
+            "x": [
+              -0.5,
+              11
+            ],
+            "y": [
+              -3,
+              3
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "x",
+            "y": "f(x)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                -2
+              ],
+              "to": [
+                4,
+                2
+              ]
+            },
+            {
+              "from": [
+                4,
+                2
+              ],
+              "to": [
+                6,
+                2
+              ]
+            },
+            {
+              "from": [
+                6,
+                2
+              ],
+              "to": [
+                8,
+                -2
+              ]
+            },
+            {
+              "from": [
+                8,
+                -2
+              ],
+              "to": [
+                10,
+                -2
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                0,
+                -2
+              ]
+            },
+            {
+              "at": [
+                4,
+                2
+              ]
+            },
+            {
+              "at": [
+                6,
+                2
+              ]
+            },
+            {
+              "at": [
+                8,
+                -2
+              ]
+            },
+            {
+              "at": [
+                10,
+                -2
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-5-q08",
+      "topicId": "calcab-6-5",
+      "concept": "same-rules",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "The graph shows f. At which values of x in the interval 0 < x < 4 does the graph of g have a point of inflection?",
+      "choices": [
+        "Only at x = 2",
+        "Where the graph of f crosses the x-axis",
+        "At x = 1 and x = 3",
+        "At no value of x, because f is smooth"
+      ],
+      "correctAnswer": 2,
+      "explanation": "g changes concavity where g′ = f changes between increasing and decreasing. That happens at the peak and at the low point of f.",
+      "choiceExplanations": [
+        "That is where the graph of f changes its bend, which involves g‴.",
+        "Those are the relative extrema of g.",
+        "g changes concavity where g′ = f changes between increasing and decreasing. That happens at the peak and at the low point of f.",
+        "f changes from increasing to decreasing, so g does change concavity."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Peaks and valleys of f give inflection points of g. Zeros of f give extrema of g.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graph of f. Let g(x) = ∫[0, x] f(t) dt for 0 ≤ x ≤ 4.",
+          "alt": "A smooth curve from (0, −1) up to a peak at (1, 1), down to a low point at (3, −1), and up to (4, 1).",
+          "window": {
+            "x": [
+              -0.4,
+              4.6
+            ],
+            "y": [
+              -2,
+              2
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "x",
+            "y": "f(x)"
+          },
+          "functions": [
+            {
+              "expr": "x(x - 3)^2/2 - 1",
+              "domain": [
+                0,
+                4
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                1,
+                1
+              ],
+              "label": "(1, 1)",
+              "position": "n"
+            },
+            {
+              "at": [
+                3,
+                -1
+              ],
+              "label": "(3, −1)",
+              "position": "s"
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-6-5-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-5",
+      "title": "Topic 6.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-6-5-q01",
+        "calcab-6-5-q02",
+        "calcab-6-5-q03"
+      ]
+    },
+    {
+      "id": "calcab-6-5-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-5",
+      "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-6-5-q04",
+        "calcab-6-5-q05",
+        "calcab-6-5-q06",
+        "calcab-6-5-q07",
+        "calcab-6-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "same-rules": {
+      "id": "same-rules",
+      "title": "Read the graph of f as if its label said g′.",
+      "section": "same-rules",
+      "topicId": "calcab-6-5"
+    },
+    "values": {
+      "id": "values",
+      "title": "Values of g come from counting area.",
+      "section": "values",
+      "topicId": "calcab-6-5"
+    },
+    "reasons": {
+      "id": "reasons",
+      "title": "On the exam, name f in your reason.",
+      "section": "reasons",
+      "topicId": "calcab-6-5"
+    }
+  },
+  "assets": {}
+}

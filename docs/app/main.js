@@ -30,6 +30,7 @@ import { installMaps } from "./map.js";
 import { installActivities } from "./activities.js";
 import { installSpotChecks } from "./views/spot-check.js";
 import { installGraphInteractions } from "./graph/interact.js";
+import { installNotation } from "./math/notation.js";
 import { installMathKeys, refreshMathKeys } from "./mathkeys/keys.js";
 import {
   installCalculator,
@@ -1108,6 +1109,7 @@ installMaps(main);
 installActivities(main);
 installGraphInteractions();
 installMathKeys();
+installNotation();
 installCalculator();
 
 // Phone-width menu: the header collapses its links behind one toggle button.

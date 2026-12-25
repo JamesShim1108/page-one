@@ -19,9 +19,14 @@
 //   polar: [{ expr: "2 + 2cos(θ)", domain: [0, "2pi"], label: "r", labelAt: 1.2 }],
 //                                                 r = f(θ), labelAt is an angle
 //   grid: "polar",                                circles and rays instead of squares
+//   regions: [{ expr: "x^2", base: "0", from: 0, to: 2, color: 1 }],
+//                                                 shades between expr and base (default 0)
+//   rectangles: [{ expr: "x^2", from: 0, to: 2, count: "n", rule: "left" }],
+//                                                 left, right, midpoint, or trapezoid sum
 //   segments: [{ from: [1, 1], to: [3, 9], dashed: true, label: "slope 4", labelAt: 2 }],
 //   asymptotes: [{ x: 2 }, { y: 1 }, { slope: 2, intercept: 0 }],
 //   points: [{ at: [2, 4], open: true, label: "(2, 4)", position: "ne" }],
+//                                                 mark: false shows the label alone
 //   sliders: [{ name: "h", min: -4, max: 4, step: 1, value: 3, label: "Shift" }],
 //   interactive: false,                           keep a lesson graph still
 // }
@@ -286,6 +291,20 @@ export function graphModel(block, values = sliderValues(block)) {
       slope: line.slope === undefined ? undefined : at(line.slope),
       intercept: line.intercept === undefined ? undefined : at(line.intercept),
     })),
+    regions: (block.regions || []).map((region) => ({
+      source: region,
+      top: compileExpression(region.expr, { variable: "x", parameters }),
+      base: compileExpression(region.base ?? "0", { variable: "x", parameters }),
+      from: at(region.from),
+      to: at(region.to),
+    })),
+    rectangles: (block.rectangles || []).map((sum) => ({
+      source: sum,
+      f: compileExpression(sum.expr, { variable: "x", parameters }),
+      from: at(sum.from),
+      to: at(sum.to),
+      count: Math.round(at(sum.count)),
+    })),
     points: (block.points || []).map((point) => ({
       source: point,
       x: at(point.at[0]),
@@ -293,6 +312,26 @@ export function graphModel(block, values = sliderValues(block)) {
       label: point.label ? fillLabel(point.label, values) : "",
     })),
   };
+}
+
+// The corners of each piece of a Riemann or trapezoidal sum, in graph units.
+export function sumShapes({ f, from, to, count, source }) {
+  const width = (to - from) / count;
+  const where = { left: 0, right: 1, midpoint: 0.5 }[source.rule];
+  return Array.from({ length: count }, (_, k) => {
+    const a = from + k * width;
+    const b = a + width;
+    const [ya, yb] =
+      source.rule === "trapezoid"
+        ? [f(a), f(b)]
+        : [f(a + where * width), f(a + where * width)];
+    return [
+      [a, 0],
+      [a, ya],
+      [b, yb],
+      [b, 0],
+    ];
+  });
 }
 
 const LABEL_OFFSETS = {
@@ -410,6 +449,24 @@ export function drawGraphSvg(block, { values, view, interactive = false } = {}) 
   const plotted = [];
   const overlays = [];
 
+  const closed = (points) => `${pathFrom(points, layout)}Z`;
+  const fillClass = (item) => `graph-fill-${item.color || 1}`;
+  for (const region of model.regions) {
+    const { from, to, top, base } = region;
+    if (!(to > from)) continue;
+    const xs = Array.from({ length: 121 }, (_, k) => from + ((to - from) * k) / 120);
+    const edge = (f) => xs.map((x) => [x, f(x)]).filter(([, y]) => Number.isFinite(y));
+    plotted.push(
+      `<path class="graph-region ${fillClass(region.source)}" d="${closed([...edge(top), ...edge(base).reverse()])}"/>`,
+    );
+  }
+  for (const sum of model.rectangles)
+    if (sum.count >= 1)
+      for (const shape of sumShapes(sum))
+        plotted.push(
+          `<path class="graph-region graph-region--piece ${fillClass(sum.source)}" d="${closed(shape)}"/>`,
+        );
+
   for (const asymptote of model.asymptotes) {
     let d;
     if (asymptote.x !== undefined)
@@ -513,9 +570,10 @@ export function drawGraphSvg(block, { values, view, interactive = false } = {}) 
   for (const point of model.points) {
     const { x, y } = point;
     if (!Number.isFinite(x) || !Number.isFinite(y) || !inside(x, y)) continue;
-    overlays.push(
-      `<circle class="graph-point${point.source.open ? " graph-point--open" : ""}" cx="${r2(px(x))}" cy="${r2(py(y))}" r="4.5"/>`,
-    );
+    if (point.source.mark !== false)
+      overlays.push(
+        `<circle class="graph-point${point.source.open ? " graph-point--open" : ""}" cx="${r2(px(x))}" cy="${r2(py(y))}" r="4.5"/>`,
+      );
     if (point.label)
       overlays.push(
         labelText(

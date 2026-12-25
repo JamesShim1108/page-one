@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("6.3", [
+  question(
+    "sigma",
+    1,
+    "easy",
+    "What is the value of Σ[k = 1, 3] (2k + 1)?",
+    [
+      ["7", "This is only the last term, from k = 3."],
+      ["13", "This doubles 1 + 2 + 3 but adds 1 only once."],
+      ["15", null],
+      ["10", "This leaves out the last term. The top number, 3, is included."],
+    ],
+    "B",
+    "The terms are 3, 5, and 7, and their sum is 15.",
+    "The +1 is inside the parentheses, so it is added for every k.",
+  ),
+  question(
+    "the-limit",
+    4,
+    "easy",
+    "What does the definite integral ∫[a, b] f(x) dx equal?",
+    [
+      ["The limit of Riemann sums for f as the widths approach 0", null],
+      [
+        "The Riemann sum for f with the largest possible widths",
+        "Wide strips give the poorest estimates.",
+      ],
+      [
+        "The average of the left and right sums with one strip",
+        "That is a trapezoidal sum with one trapezoid.",
+      ],
+      [
+        "The slope of the line from (a, f(a)) to (b, f(b))",
+        "That is the average rate of change.",
+      ],
+    ],
+    "C",
+    "The definite integral is defined as this limit. For a continuous function, every kind of Riemann sum approaches it.",
+    "A single sum is an estimate, and the integral is what the estimates approach.",
+  ),
+  question(
+    "sigma",
+    4,
+    "easy",
+    "A right Riemann sum for a function on [1, 9] uses n subintervals of equal width. What is the width of each one?",
+    [
+      ["9/n", "The interval starts at 1, so it is 8 long."],
+      ["10/n", "This adds the endpoints when they should be subtracted."],
+      ["n/8", "More subintervals should make the width smaller."],
+      ["8/n", null],
+    ],
+    "A",
+    "The interval has length 9 − 1 = 8, and it is cut into n equal parts.",
+    "Use the length of the interval, b − a. The right endpoint alone is not enough.",
+  ),
+  question(
+    "translate",
+    2,
+    "medium",
+    "Which definite integral equals lim[n → ∞] Σ[k = 1, n] (2 + 5k/n)³ · 5/n?",
+    [
+      ["∫[2, 5] x³ dx", "The 5 is the length of the interval, so b = 2 + 5."],
+      ["∫[2, 7] x³ dx", null],
+      ["∫[0, 5] x³ dx", "If the interval starts at 0, the function has to be (2 + x)³."],
+      ["∫[2, 7] 5x³ dx", "The 5 in 5/n is already used up by the width."],
+    ],
+    "A",
+    "The width is 5/n, so b − a = 5. The input 2 + 5k/n starts at a = 2, so b = 7, and the function cubes its input.",
+    "The number over n in the width is b − a. It is not b.",
+  ),
+  question(
+    "translate",
+    2,
+    "medium",
+    "Which limit equals ∫[0, 4] eˣ dx?",
+    [
+      [
+        "lim[n → ∞] Σ[k = 1, n] e^(k/n) · 4/n",
+        "The inputs k/n stop at 1, and they should reach 4.",
+      ],
+      [
+        "lim[n → ∞] Σ[k = 1, n] e^(4k/n) · 1/n",
+        "The width is 4/n, because the interval is 4 long.",
+      ],
+      ["lim[n → ∞] Σ[k = 1, n] e^(4k/n) · 4/n", null],
+      [
+        "lim[n → ∞] Σ[k = 1, n] e^(4 + k/n) · 4/n",
+        "These inputs start at 4 instead of 0.",
+      ],
+    ],
+    "B",
+    "Δx = 4/n, and the right end of strip k is 0 + 4k/n.",
+    "The length 4 appears twice: once in the input and once in the width.",
+  ),
+  question(
+    "the-limit",
+    1,
+    "medium",
+    "For a certain function on [0, 6], the right Riemann sum with n equal subintervals is 20 + 30/n − 4/n². What is the value of ∫[0, 6] f(x) dx?",
+    [
+      ["20", null],
+      ["46", "This is the sum with n = 1."],
+      ["50", "30/n goes to 0 as n grows. It does not become 30."],
+      ["120", "The sum already includes the widths, so do not multiply by 6."],
+    ],
+    "B",
+    "As n → ∞, both 30/n and 4/n² approach 0, which leaves 20.",
+    "The integral is the limit as n grows, and one strip is the crudest estimate.",
+  ),
+  question(
+    "translate",
+    2,
+    "hard",
+    "Which definite integral equals lim[n → ∞] Σ[k = 1, n] 1/(3 + 2k/n) · 2/n?",
+    [
+      ["∫[0, 2] 1/x dx", "With x from 0 to 2, the function has to be 1/(3 + x)."],
+      ["∫[3, 2] 1/x dx", "The right endpoint is 3 + 2, not 2."],
+      [
+        "∫[3, 5] 1/(3 + x) dx",
+        "The 3 is counted twice here: in the interval and in the function.",
+      ],
+      ["∫[0, 2] 1/(3 + x) dx", null],
+    ],
+    "C",
+    "The width 2/n gives an interval of length 2. If x = 2k/n, then x runs from 0 to 2 and the function is 1/(3 + x). This equals ∫[3, 5] 1/x dx.",
+    "You can put the 3 in the interval or in the function, but not in both.",
+  ),
+  question(
+    "translate",
+    2,
+    "hard",
+    "Which expression is a left Riemann sum for ∫[1, 4] ln x dx with n subintervals of equal width?",
+    [
+      [
+        "Σ[k = 1, n] ln(1 + 3k/n) · 3/n",
+        "When k = 1, the input is 1 + 3/n, the right end of the first strip.",
+      ],
+      ["Σ[k = 1, n] ln(1 + 3(k − 1)/n) · 3/n", null],
+      ["Σ[k = 1, n] ln(1 + 4(k − 1)/n) · 4/n", "The interval from 1 to 4 is 3 long."],
+      [
+        "Σ[k = 1, n] ln(3(k − 1)/n) · 3/n",
+        "The first input is 0, but the interval starts at 1.",
+      ],
+    ],
+    "A",
+    "The width is 3/n. The left end of strip k is 1 + (k − 1) · 3/n, which gives 1 when k = 1.",
+    "Test k = 1. A left sum should start at x = 1.",
+  ),
+]);

@@ -740,3 +740,43 @@ body:has(.question-actions) .calc-launcher {
     display: none !important;
   }
 }
+
+/* Integrals, sums, and limits, set by app/math/notation.js. */
+.math-op {
+  white-space: nowrap;
+}
+.math-op-drawn {
+  display: inline-flex;
+  align-items: center;
+  margin-inline: 0.08em 0.18em;
+  vertical-align: middle;
+  line-height: 1;
+}
+.math-op-sign {
+  font-family: var(--serif);
+  font-size: 1.5em;
+  font-style: normal;
+  font-weight: 400;
+}
+.math-op-limits {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-self: stretch;
+  margin-left: 0.1em;
+  font-size: max(0.72em, 11px);
+}
+.math-op-limits > :last-child {
+  margin-left: -0.25em;
+}
+.math-op--sum .math-op-drawn,
+.math-op--limit .math-op-drawn {
+  flex-direction: column;
+}
+.math-op--limit .math-op-sign {
+  font-family: inherit;
+  font-size: 1em;
+}
+.math-op-small {
+  font-size: max(0.68em, 11px);
+}

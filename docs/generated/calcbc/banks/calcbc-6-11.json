@@ -1,0 +1,581 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 6 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-6",
+    "courseId": "calcbc",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcbc-6-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-6-1",
+            "questionIds": [
+              "calcbc-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-9",
+            "questionIds": [
+              "calcbc-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-4",
+            "questionIds": [
+              "calcbc-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-2",
+            "questionIds": [
+              "calcbc-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-8",
+            "questionIds": [
+              "calcbc-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-6",
+            "questionIds": [
+              "calcbc-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-3",
+            "questionIds": [
+              "calcbc-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-10",
+            "questionIds": [
+              "calcbc-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-5",
+            "questionIds": [
+              "calcbc-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-7",
+            "questionIds": [
+              "calcbc-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-14",
+            "questionIds": [
+              "calcbc-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-2",
+            "questionIds": [
+              "calcbc-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-9",
+            "questionIds": [
+              "calcbc-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-5",
+            "questionIds": [
+              "calcbc-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-4",
+            "questionIds": [
+              "calcbc-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-14",
+            "questionIds": [
+              "calcbc-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-6",
+            "questionIds": [
+              "calcbc-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-10",
+            "questionIds": [
+              "calcbc-6-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-13",
+            "questionIds": [
+              "calcbc-6-13-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-11",
+            "questionIds": [
+              "calcbc-6-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-12",
+            "questionIds": [
+              "calcbc-6-12-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-13",
+            "questionIds": [
+              "calcbc-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-11",
+            "questionIds": [
+              "calcbc-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-6-12",
+            "questionIds": [
+              "calcbc-6-12-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcbc-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcbc-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcbc-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcbc-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcbc-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcbc-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcbc-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcbc-6-11-quiz",
+        "title": "Integrating Using Integration by Parts topic quiz"
+      },
+      {
+        "id": "calcbc-6-12-quiz",
+        "title": "Using Linear Partial Fractions topic quiz"
+      },
+      {
+        "id": "calcbc-6-13-quiz",
+        "title": "Evaluating Improper Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 14,
+    "firstTopic": {
+      "id": "calcbc-6-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-6-frq-3",
+        "title": "Three methods, one page",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-6-11",
+    "courseId": "calcbc",
+    "unitId": "calcbc-6",
+    "order": 11,
+    "code": "6.11",
+    "title": "Integrating Using Integration by Parts",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How to undo the product rule. This topic is on the BC Exam only."
+  },
+  "framework": null,
+  "contentRevision": "3ac78405678f3598",
+  "questions": [
+    {
+      "id": "calcbc-6-11-q01",
+      "topicId": "calcbc-6-11",
+      "concept": "formula",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is ∫ x eˣ dx?",
+      "choices": [
+        "x eˣ + eˣ + C",
+        "x eˣ − eˣ + C",
+        "(x²/2)eˣ + C",
+        "x eˣ + C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "With u = x and dv = eˣ dx, the integral is x eˣ − ∫ eˣ dx.",
+      "choiceExplanations": [
+        "The formula subtracts the new integral.",
+        "With u = x and dv = eˣ dx, the integral is x eˣ − ∫ eˣ dx.",
+        "This integrates each factor on its own.",
+        "The derivative of this is eˣ + x eˣ."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Remember the minus sign in uv − ∫ v du.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-11-q02",
+      "topicId": "calcbc-6-11",
+      "concept": "choosing",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "To find ∫ x² ln x dx by parts, what are the best choices?",
+      "choices": [
+        "u = x² and dv = ln x dx",
+        "u = x² ln x and dv = dx",
+        "u = ln x and dv = x² dx",
+        "u = 1/x and dv = x² dx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The derivative of ln x is 1/x, which cancels a power of x. v = x³/3 is easy to find.",
+      "choiceExplanations": [
+        "To find v, you would have to integrate ln x first.",
+        "The derivative of u is a sum with ln x still in it.",
+        "The derivative of ln x is 1/x, which cancels a power of x. v = x³/3 is easy to find.",
+        "1/x is du, up to dx. It is not a factor of the integrand."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "With logarithms, the power of x goes into dv, even though it often makes a good u.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-11-q03",
+      "topicId": "calcbc-6-11",
+      "concept": "choosing",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is ∫ ln x dx for x > 0?",
+      "choices": [
+        "x ln x − x + C",
+        "1/x + C",
+        "x ln x + C",
+        "(ln x)²/2 + C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "With u = ln x and dv = dx, the integral is x ln x − ∫ 1 dx.",
+      "choiceExplanations": [
+        "With u = ln x and dv = dx, the integral is x ln x − ∫ 1 dx.",
+        "This is the derivative of ln x.",
+        "The derivative of this is ln x + 1.",
+        "This is the integral of (ln x)/x."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The product rule leaves an extra 1, and subtracting x removes it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-11-q04",
+      "topicId": "calcbc-6-11",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ x sin x dx?",
+      "choices": [
+        "−x cos x − sin x + C",
+        "x cos x − sin x + C",
+        "−(x²/2) cos x + C",
+        "−x cos x + sin x + C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "With u = x and v = −cos x, the integral is −x cos x + ∫ cos x dx.",
+      "choiceExplanations": [
+        "−∫ v du is −∫ (−cos x) dx, which is +sin x.",
+        "v is the antiderivative of sin x, which is −cos x.",
+        "A product is not integrated one factor at a time.",
+        "With u = x and v = −cos x, the integral is −x cos x + ∫ cos x dx."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "There are two minus signs, and together they make a plus.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-11-q05",
+      "topicId": "calcbc-6-11",
+      "concept": "more",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A differentiable function f has f(0) = 4 and f(2) = 9, and ∫[0, 2] f(x) dx = 11. What is ∫[0, 2] x f′(x) dx?",
+      "choices": [
+        "7",
+        "18",
+        "29",
+        "3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "With u = x and dv = f′(x) dx, the integral is 2 · f(2) − 0 · f(0) − 11 = 18 − 11 = 7.",
+      "choiceExplanations": [
+        "With u = x and dv = f′(x) dx, the integral is 2 · f(2) − 0 · f(0) − 11 = 18 − 11 = 7.",
+        "This is x f(x) from 0 to 2. Subtract the integral of f.",
+        "This adds the integral of f when it should be subtracted.",
+        "This subtracts f(0) = 4 as well, but at x = 0 the product x f(x) is 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "uv is x f(x), so f(0) is multiplied by 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-11-q06",
+      "topicId": "calcbc-6-11",
+      "concept": "more",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫[1, e] x² ln x dx?",
+      "choices": [
+        "e³/3",
+        "(2e³ − 1)/9",
+        "(2e³ + 1)/9",
+        "(e³ − 1)/3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An antiderivative is (x³/3) ln x − x³/9. At e it is e³/3 − e³/9 = 2e³/9, and at 1 it is −1/9.",
+      "choiceExplanations": [
+        "This is the uv part alone.",
+        "At x = 1, −x³/9 is −1/9, and subtracting it adds 1/9.",
+        "An antiderivative is (x³/3) ln x − x³/9. At e it is e³/3 − e³/9 = 2e³/9, and at 1 it is −1/9.",
+        "This is the integral of x², without ln x."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Put the value at the lower limit in parentheses: 2e³/9 − (−1/9).",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-11-q07",
+      "topicId": "calcbc-6-11",
+      "concept": "more",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is ∫ x² eˣ dx?",
+      "choices": [
+        "eˣ(x² − 2x − 2) + C",
+        "eˣ(x² − 2x + 2) + C",
+        "eˣ(x² − 2x) + C",
+        "eˣ(x² + 2x + 2) + C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The first round gives x² eˣ − ∫ 2x eˣ dx. The second gives x² eˣ − (2x eˣ − 2eˣ) + C.",
+      "choiceExplanations": [
+        "The last term comes from subtracting −2eˣ, so it is positive.",
+        "The first round gives x² eˣ − ∫ 2x eˣ dx. The second gives x² eˣ − (2x eˣ − 2eˣ) + C.",
+        "This stops before the last integral, ∫ 2eˣ dx.",
+        "The signs should alternate."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Keep the result of the second round in parentheses until you subtract it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-11-q08",
+      "topicId": "calcbc-6-11",
+      "concept": "more",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Let I = ∫ eˣ sin x dx. After integrating by parts twice, you get I = −eˣ cos x + eˣ sin x − I. What is I?",
+      "choices": [
+        "eˣ(sin x − cos x) + C",
+        "(1/2)eˣ(cos x − sin x) + C",
+        "It cannot be found, because I appears twice",
+        "(1/2)eˣ(sin x − cos x) + C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Adding I to both sides gives 2I = eˣ(sin x − cos x). Then divide by 2.",
+      "choiceExplanations": [
+        "Add I to both sides. That makes 2I, so divide by 2.",
+        "This has the opposite sign on both terms.",
+        "You can solve for I as in any equation.",
+        "Adding I to both sides gives 2I = eˣ(sin x − cos x). Then divide by 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Treat I as an unknown number, and finish the algebra.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-6-11-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-6",
+      "topicId": "calcbc-6-11",
+      "title": "Topic 6.11 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-6-11-q01",
+        "calcbc-6-11-q02",
+        "calcbc-6-11-q03"
+      ]
+    },
+    {
+      "id": "calcbc-6-11-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-6",
+      "topicId": "calcbc-6-11",
+      "title": "Integrating Using Integration by Parts topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-6-11-q04",
+        "calcbc-6-11-q05",
+        "calcbc-6-11-q06",
+        "calcbc-6-11-q07",
+        "calcbc-6-11-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "formula": {
+      "id": "formula",
+      "title": "The formula is the product rule, rearranged.",
+      "section": "formula",
+      "topicId": "calcbc-6-11"
+    },
+    "choosing": {
+      "id": "choosing",
+      "title": "Let u be the piece that gets simpler.",
+      "section": "choosing",
+      "topicId": "calcbc-6-11"
+    },
+    "more": {
+      "id": "more",
+      "title": "Limits, repeats, and loops.",
+      "section": "more",
+      "topicId": "calcbc-6-11"
+    }
+  },
+  "assets": {}
+}

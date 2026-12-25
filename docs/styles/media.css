@@ -152,6 +152,31 @@
 .graph-point.graph-ink-4 {
   stroke: var(--focus);
 }
+.graph-region {
+  fill-opacity: 0.2;
+}
+.graph-region--piece {
+  stroke-width: 1.2;
+}
+.graph-fill-1 {
+  fill: var(--green);
+  stroke: var(--green);
+}
+.graph-fill-2 {
+  fill: var(--amber);
+  stroke: var(--amber);
+}
+.graph-fill-3 {
+  fill: var(--red);
+  stroke: var(--red);
+}
+.graph-fill-4 {
+  fill: var(--focus);
+  stroke: var(--focus);
+}
+.graph-region:not(.graph-region--piece) {
+  stroke: none;
+}
 .graph-dashed {
   stroke-dasharray: 8 6;
 }

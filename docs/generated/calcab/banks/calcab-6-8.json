@@ -1,0 +1,525 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-6",
+    "courseId": "calcab",
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "quizzes": [
+      {
+        "id": "calcab-6-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-6-1",
+            "questionIds": [
+              "calcab-6-1-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-8",
+            "questionIds": [
+              "calcab-6-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-3",
+            "questionIds": [
+              "calcab-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-6-7",
+            "questionIds": [
+              "calcab-6-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-2",
+            "questionIds": [
+              "calcab-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-6-9",
+            "questionIds": [
+              "calcab-6-9-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-6-5",
+            "questionIds": [
+              "calcab-6-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-6-4",
+            "questionIds": [
+              "calcab-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-14",
+            "questionIds": [
+              "calcab-6-14-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-6",
+            "questionIds": [
+              "calcab-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-6-10",
+            "questionIds": [
+              "calcab-6-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-6-1-quiz",
+        "title": "Exploring Accumulations of Change topic quiz"
+      },
+      {
+        "id": "calcab-6-2-quiz",
+        "title": "Approximating Areas with Riemann Sums topic quiz"
+      },
+      {
+        "id": "calcab-6-3-quiz",
+        "title": "Riemann Sums, Summation Notation, and Definite Integral Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-4-quiz",
+        "title": "The Fundamental Theorem of Calculus and Accumulation Functions topic quiz"
+      },
+      {
+        "id": "calcab-6-5-quiz",
+        "title": "Interpreting the Behavior of Accumulation Functions Involving Area topic quiz"
+      },
+      {
+        "id": "calcab-6-6-quiz",
+        "title": "Applying Properties of Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-7-quiz",
+        "title": "The Fundamental Theorem of Calculus and Definite Integrals topic quiz"
+      },
+      {
+        "id": "calcab-6-8-quiz",
+        "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz"
+      },
+      {
+        "id": "calcab-6-9-quiz",
+        "title": "Integrating Using Substitution topic quiz"
+      },
+      {
+        "id": "calcab-6-10-quiz",
+        "title": "Integrating Functions Using Long Division and Completing the Square topic quiz"
+      },
+      {
+        "id": "calcab-6-14-quiz",
+        "title": "Selecting Techniques for Antidifferentiation topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "calcab-6-1",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Why the area under a rate graph tells you how much something changed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-6-frq-1",
+        "title": "A leaking tank",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-6-frq-2",
+        "title": "An area function from a graph",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-6-8",
+    "courseId": "calcab",
+    "unitId": "calcab-6",
+    "order": 8,
+    "code": "6.8",
+    "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How to run the derivative rules backward, and why + C is there."
+  },
+  "framework": null,
+  "contentRevision": "a6dd59a2a1aed978",
+  "questions": [
+    {
+      "id": "calcab-6-8-q01",
+      "topicId": "calcab-6-8",
+      "concept": "rules",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is ∫ (6x² − 4x + 1) dx?",
+      "choices": [
+        "12x − 4 + C",
+        "2x³ − 2x² + x + C",
+        "6x³ − 4x² + x + C",
+        "2x³ − 2x² + C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Raise each exponent by 1 and divide by the new one: 6x³/3 − 4x²/2 + x + C.",
+      "choiceExplanations": [
+        "This is the derivative of the function, with + C.",
+        "Raise each exponent by 1 and divide by the new one: 6x³/3 − 4x²/2 + x + C.",
+        "Each power has to be divided by its new exponent.",
+        "The antiderivative of the constant 1 is x."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The new exponents are 3 and 2, so 6 becomes 2 and 4 becomes 2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-8-q02",
+      "topicId": "calcab-6-8",
+      "concept": "rules",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is ∫ (sin x + eˣ) dx?",
+      "choices": [
+        "cos x + eˣ + C",
+        "−cos x + eˣ⁺¹ + C",
+        "cos x + eˣ/x + C",
+        "−cos x + eˣ + C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The derivative of −cos x is sin x, and the derivative of eˣ is eˣ.",
+      "choiceExplanations": [
+        "The derivative of cos x is −sin x, so a minus sign is missing.",
+        "The power rule does not apply when x is in the exponent.",
+        "eˣ is its own antiderivative.",
+        "The derivative of −cos x is sin x, and the derivative of eˣ is eˣ."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Take the derivative of your answer, and check the sign of the first term.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-8-q03",
+      "topicId": "calcab-6-8",
+      "concept": "family",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If f′(x) = 2x + 3 and f(1) = 9, what is f(x)?",
+      "choices": [
+        "x² + 3x + 5",
+        "x² + 3x + 9",
+        "x² + 3x",
+        "2x + 7"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f(x) = x² + 3x + C, and f(1) = 4 + C = 9, so C = 5.",
+      "choiceExplanations": [
+        "f(x) = x² + 3x + C, and f(1) = 4 + C = 9, so C = 5.",
+        "This makes f(0) = 9. The given value is at x = 1.",
+        "This gives f(1) = 4.",
+        "This has f(1) = 9, but its derivative is 2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "C is the known value only when the known point is at x = 0 and every other term is 0 there.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-8-q04",
+      "topicId": "calcab-6-8",
+      "concept": "rewrite",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ (x² + 1)/x dx for x > 0?",
+      "choices": [
+        "x³/3 + x + C",
+        "x²/2 + x + C",
+        "x²/2 + ln x + C",
+        "1 − 1/x² + C"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Divide first: (x² + 1)/x = x + 1/x. Then integrate each term.",
+      "choiceExplanations": [
+        "This integrates the top alone and ignores the x on the bottom.",
+        "1/x became 1 here. Its antiderivative is ln x.",
+        "Divide first: (x² + 1)/x = x + 1/x. Then integrate each term.",
+        "This takes a derivative instead of an antiderivative."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "There is no quotient rule for integrals. Split the fraction.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-8-q05",
+      "topicId": "calcab-6-8",
+      "concept": "rules",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ (3/(1 + x²) − sec² x) dx?",
+      "choices": [
+        "3 ln(1 + x²) − tan x + C",
+        "3 arctan x − tan x + C",
+        "3 arcsin x − tan x + C",
+        "3 arctan x − sec x tan x + C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The derivative of arctan x is 1/(1 + x²), and the derivative of tan x is sec² x.",
+      "choiceExplanations": [
+        "The derivative of ln(1 + x²) has an extra factor of 2x.",
+        "The derivative of arctan x is 1/(1 + x²), and the derivative of tan x is sec² x.",
+        "arcsin goes with 1/√(1 − x²).",
+        "This is the derivative of sec x. The derivative of tan x is sec² x."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A fraction does not always lead to a logarithm. The top would have to be a multiple of 2x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-8-q06",
+      "topicId": "calcab-6-8",
+      "concept": "rewrite",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is ∫ √x (x + 3) dx?",
+      "choices": [
+        "(2/3)x^(3/2)(x²/2 + 3x) + C",
+        "x^(5/2) + 3x^(3/2) + C",
+        "(3/2)x^(1/2) + (3/2)x^(−1/2) + C",
+        "(2/5)x^(5/2) + 2x^(3/2) + C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Multiply first: x^(3/2) + 3x^(1/2). Dividing by 5/2 and by 3/2 gives 2/5 and 3 · 2/3 = 2.",
+      "choiceExplanations": [
+        "This integrates each factor on its own and multiplies.",
+        "The new exponents were not divided out.",
+        "This is the derivative of the function.",
+        "Multiply first: x^(3/2) + 3x^(1/2). Dividing by 5/2 and by 3/2 gives 2/5 and 3 · 2/3 = 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The integral of a product is not the product of the integrals.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-8-q07",
+      "topicId": "calcab-6-8",
+      "concept": "rules",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is ∫ (2ˣ + x²) dx?",
+      "choices": [
+        "2ˣ/ln 2 + x³/3 + C",
+        "2ˣ ln 2 + x³/3 + C",
+        "2ˣ⁺¹/(x + 1) + x³/3 + C",
+        "2ˣ + x³/3 + C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The derivative of 2ˣ is 2ˣ ln 2, so divide by ln 2 to undo it.",
+      "choiceExplanations": [
+        "The derivative of 2ˣ is 2ˣ ln 2, so divide by ln 2 to undo it.",
+        "Multiplying by ln 2 gives the derivative of 2ˣ.",
+        "The power rule is for a variable base, such as x².",
+        "Only eˣ is its own antiderivative."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Derivatives multiply by ln 2, and antiderivatives divide by it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-8-q08",
+      "topicId": "calcab-6-8",
+      "concept": "family",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "Two functions F and G have the same derivative on an interval, and F(2) = 5 and G(2) = 8. What is G(6) − F(6)?",
+      "choices": [
+        "It depends on the derivative",
+        "0",
+        "3",
+        "12"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Functions with the same derivative differ by a constant. Here G − F = 8 − 5 = 3 at every x in the interval.",
+      "choiceExplanations": [
+        "Whatever the derivative is, the difference stays the same.",
+        "The functions have equal slopes, and their values are different.",
+        "Functions with the same derivative differ by a constant. Here G − F = 8 − 5 = 3 at every x in the interval.",
+        "The gap does not grow as x grows."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The graphs are vertical shifts of each other, so the gap between them never changes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-6-8-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-8",
+      "title": "Topic 6.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-6-8-q01",
+        "calcab-6-8-q02",
+        "calcab-6-8-q03"
+      ]
+    },
+    {
+      "id": "calcab-6-8-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-6",
+      "topicId": "calcab-6-8",
+      "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-6-8-q04",
+        "calcab-6-8-q05",
+        "calcab-6-8-q06",
+        "calcab-6-8-q07",
+        "calcab-6-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "family": {
+      "id": "family",
+      "title": "One function has many antiderivatives.",
+      "section": "family",
+      "topicId": "calcab-6-8"
+    },
+    "rules": {
+      "id": "rules",
+      "title": "Learn these pairs in both directions.",
+      "section": "rules",
+      "topicId": "calcab-6-8"
+    },
+    "rewrite": {
+      "id": "rewrite",
+      "title": "Rewrite first, and then integrate.",
+      "section": "rewrite",
+      "topicId": "calcab-6-8"
+    }
+  },
+  "assets": {}
+}
