@@ -1,0 +1,512 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-1",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Types of Chemical Bonds",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+  },
+  "framework": null,
+  "contentRevision": "c8b66f2fdaecb864",
+  "questions": [
+    {
+      "id": "chem-2-1-q01",
+      "topicId": "chem-2-1",
+      "concept": "sharing",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which bond is polar covalent?",
+      "choices": [
+        "Cl–Cl",
+        "O–H",
+        "Na–Cl in NaCl",
+        "C–H"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Oxygen (3.4) attracts the shared electrons more strongly than hydrogen (2.2) does.",
+      "choiceExplanations": [
+        "The atoms are identical, so they share equally.",
+        "Oxygen (3.4) attracts the shared electrons more strongly than hydrogen (2.2) does.",
+        "This is a bond between a metal and a nonmetal, so it is ionic.",
+        "The difference is so small that this bond is treated as nonpolar."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Any two different atoms differ a little. For C–H, the difference is too small to count.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-1-q02",
+      "topicId": "chem-2-1",
+      "concept": "electronegativity",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which element is the most electronegative?",
+      "choices": [
+        "Cesium",
+        "Iodine",
+        "Lithium",
+        "Fluorine"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Electronegativity increases up a group and to the right across a period.",
+      "choiceExplanations": [
+        "It is at the lower left, where electronegativity is lowest.",
+        "It is a halogen, but it has more shells than fluorine.",
+        "It is in the same period as fluorine but on the far left.",
+        "Electronegativity increases up a group and to the right across a period."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Both are halogens. The one with fewer shells attracts shared electrons more strongly.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-1-q03",
+      "topicId": "chem-2-1",
+      "concept": "electronegativity",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why is oxygen more electronegative than sulfur?",
+      "choices": [
+        "Oxygen’s valence electrons are closer to its nucleus.",
+        "Oxygen has more protons than sulfur does.",
+        "Oxygen has more valence electrons than sulfur does.",
+        "Oxygen has more shells of electrons than sulfur does."
+      ],
+      "correctAnswer": 0,
+      "explanation": "By Coulomb’s law, a shorter distance means a stronger attraction between the nucleus and shared electrons.",
+      "choiceExplanations": [
+        "By Coulomb’s law, a shorter distance means a stronger attraction between the nucleus and shared electrons.",
+        "Oxygen has 8 protons, and sulfur has 16.",
+        "Both have 6.",
+        "Oxygen has 2 shells, and sulfur has 3."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Down a group, the number of protons grows, but the extra distance and shielding matter more.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-1-q04",
+      "topicId": "chem-2-1",
+      "concept": "sharing",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "The electronegativities are H 2.2, C 2.6, N 3.0, O 3.4, and F 4.0. Which bond has the largest dipole?",
+      "choices": [
+        "C–N",
+        "C–F",
+        "H–F",
+        "O–F"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The difference for H–F is 4.0 − 2.2 = 1.8, the largest of the four.",
+      "choiceExplanations": [
+        "The difference is 0.4.",
+        "The difference is 1.4.",
+        "The difference for H–F is 4.0 − 2.2 = 1.8, the largest of the four.",
+        "The difference is 0.6."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Fluorine is in three of these bonds. What matters is how far the other atom is from it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-2-1-q05",
+      "topicId": "chem-2-1",
+      "concept": "metallic",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the table, which kind of bonding does each solid most likely have?",
+      "choices": [
+        "X is metallic, Y is covalent, and Z is ionic",
+        "X is covalent, Y is metallic, and Z is ionic",
+        "X is ionic, Y is covalent, and Z is metallic",
+        "X is covalent, Y is ionic, and Z is metallic"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Z conducts as a solid, so its electrons are mobile. Y conducts only when melted, so it has ions. X never conducts and melts easily.",
+      "choiceExplanations": [
+        "A metal conducts as a solid, but X does not.",
+        "Y does not conduct as a solid, so it is not a metal.",
+        "An ionic solid has a high melting point and conducts when it is melted.",
+        "Z conducts as a solid, so its electrons are mobile. Y conducts only when melted, so it has ions. X never conducts and melts easily."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "To tell Y from Z, look at the solid. Only a metal has mobile charges before it melts.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Properties of three solids (invented data for practice)",
+          "columns": [
+            "Solid",
+            "Melting point (°C)",
+            "Conducts as a solid?",
+            "Conducts when melted?"
+          ],
+          "rows": [
+            [
+              "X",
+              "80",
+              "No",
+              "No"
+            ],
+            [
+              "Y",
+              "860",
+              "No",
+              "Yes"
+            ],
+            [
+              "Z",
+              "1,080",
+              "Yes",
+              "Yes"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-2-1-q06",
+      "topicId": "chem-2-1",
+      "concept": "sharing",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "In the molecule BrCl, which statement about the partial charges is correct?",
+      "choices": [
+        "Chlorine is δ−, because it attracts the shared electrons more strongly.",
+        "Bromine is δ−, because it has more electrons.",
+        "Both atoms are neutral, because both are halogens.",
+        "Chlorine is δ+, because it is the smaller atom."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chlorine is above bromine in group 17, so it is more electronegative.",
+      "choiceExplanations": [
+        "Chlorine is above bromine in group 17, so it is more electronegative.",
+        "The total number of electrons does not decide which atom attracts the shared pair more.",
+        "Elements in the same group have different electronegativities.",
+        "The smaller atom attracts the shared electrons more strongly, so it is δ−."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "More electrons in the atom does not mean a stronger pull on the shared pair.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-1-q07",
+      "topicId": "chem-2-1",
+      "concept": "sharing",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "AlF₃ melts at about 1,290°C, and AlCl₃ melts at about 190°C. Which claim do these data support best?",
+      "choices": [
+        "The bonds in AlCl₃ are entirely ionic, and those in AlF₃ are covalent.",
+        "Both compounds are purely ionic, because each contains a metal.",
+        "The bonding in AlF₃ has more ionic character than the bonding in AlCl₃.",
+        "Aluminum is more electronegative than fluorine."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Fluorine is more electronegative than chlorine, so the Al–F bond is more ionic. The high melting point agrees.",
+      "choiceExplanations": [
+        "The compound with the higher melting point is the more ionic one.",
+        "The difference in melting points shows that the bonding is not the same.",
+        "Fluorine is more electronegative than chlorine, so the Al–F bond is more ionic. The high melting point agrees.",
+        "Fluorine is the most electronegative element."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Metal and nonmetal” is a guide. Properties are better evidence of the type of bonding.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-1-q08",
+      "topicId": "chem-2-1",
+      "concept": "metallic",
+      "difficulty": "hard",
+      "skill": "models",
+      "prompt": "Which statement correctly describes where the valence electrons are?",
+      "choices": [
+        "In solid NaCl, they move freely among all of the ions.",
+        "In solid copper, they are shared among all of the copper ions.",
+        "In Cl₂, they have been transferred from one atom to the other.",
+        "In solid potassium, each one stays with its own nucleus."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Metallic bonding is the attraction between positive ions and delocalized electrons that belong to the whole solid.",
+      "choiceExplanations": [
+        "The electrons are held on the chloride ions.",
+        "Metallic bonding is the attraction between positive ions and delocalized electrons that belong to the whole solid.",
+        "Identical atoms share equally.",
+        "Potassium is a metal, so its valence electrons are delocalized."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Potassium and copper are both metals, so the same description has to fit both.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-2-1-quick",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-1",
+      "title": "Topic 2.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-2-1-q01",
+        "chem-2-1-q02",
+        "chem-2-1-q03"
+      ]
+    },
+    {
+      "id": "chem-2-1-quiz",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-1",
+      "title": "Types of Chemical Bonds topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-2-1-q04",
+        "chem-2-1-q05",
+        "chem-2-1-q06",
+        "chem-2-1-q07",
+        "chem-2-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "electronegativity": {
+      "id": "electronegativity",
+      "title": "Electronegativity is the pull on shared electrons.",
+      "section": "electronegativity",
+      "topicId": "chem-2-1"
+    },
+    "sharing": {
+      "id": "sharing",
+      "title": "From equal sharing to transfer.",
+      "section": "sharing",
+      "topicId": "chem-2-1"
+    },
+    "metallic": {
+      "id": "metallic",
+      "title": "Metals share with everyone.",
+      "section": "metallic",
+      "topicId": "chem-2-1"
+    }
+  },
+  "assets": {}
+}

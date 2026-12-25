@@ -1,0 +1,498 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-2",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Intramolecular Force and Potential Energy",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "What a potential energy curve says about the length and strength of a bond."
+  },
+  "framework": null,
+  "contentRevision": "15f93d70d0011a96",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-2-2",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Intramolecular Force and Potential Energy",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-2-2-bond-length",
+        "topicId": "chem-2-2",
+        "term": "Bond length",
+        "definition": "The distance between two nuclei at the lowest potential energy."
+      },
+      {
+        "id": "chem-2-2-bond-energy",
+        "topicId": "chem-2-2",
+        "term": "Bond energy",
+        "definition": "The energy needed to break a bond, equal to the depth of the potential energy well."
+      },
+      {
+        "id": "chem-2-2-bond-order",
+        "topicId": "chem-2-2",
+        "term": "Bond order",
+        "definition": "The number of electron pairs shared between two atoms."
+      },
+      {
+        "id": "chem-2-2-internuclear-distance",
+        "topicId": "chem-2-2",
+        "term": "Internuclear distance",
+        "definition": "The distance between the centers of two atoms."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-curve",
+        "title": "Read the curve from right to left.",
+        "conceptTitle": "Read the curve from right to left.",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Potential energy of two hydrogen atoms",
+            "alt": "A curve that is near 0 at large distances, falls to a minimum of −436 kilojoules per mole at 74 picometers, and rises steeply at shorter distances.",
+            "window": {
+              "x": [
+                0,
+                350
+              ],
+              "y": [
+                -500,
+                400
+              ]
+            },
+            "axisLabels": {
+              "x": "pm",
+              "y": "kJ/mol"
+            },
+            "ticks": {
+              "x": 50,
+              "y": 100
+            },
+            "functions": [
+              {
+                "expr": "436*((1 - exp(-0.0195*(x - 74)))^2 - 1)"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  74,
+                  -436
+                ],
+                "label": "(74, −436)",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Three parts of the curve",
+            "columns": [
+              "Distance",
+              "What happens"
+            ],
+            "rows": [
+              [
+                "Far apart",
+                "The atoms hardly affect each other, so the potential energy is close to 0."
+              ],
+              [
+                "At the minimum",
+                "Attraction and repulsion balance. This distance is the bond length."
+              ],
+              [
+                "Too close",
+                "The nuclei repel each other strongly, and the energy rises steeply."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "For H₂ the bond length is 74 pm. The bond energy is the energy needed to separate the atoms completely, from −436 up to 0, so it is 436 kJ/mol."
+          },
+          {
+            "type": "callout",
+            "title": "Bond energy is positive",
+            "text": "The potential energy at the minimum is negative, −436 kJ/mol. Breaking the bond takes energy, so the bond energy is +436 kJ/mol. It is the depth of the well and not the height of the steep part."
+          }
+        ],
+        "takeaway": "The lowest point gives the bond length across and the bond energy down."
+      },
+      {
+        "id": "covalent-bonds",
+        "title": "Atomic size and bond order set the length.",
+        "conceptTitle": "Atomic size and bond order set the length.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Larger atoms form longer bonds, because their nuclei cannot get as close. That is why H–I is longer than H–Cl."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bond order is the number of shared pairs. A higher bond order means a shorter and stronger bond, because more electrons attract the two nuclei."
+          },
+          {
+            "type": "table",
+            "caption": "Bonds between carbon atoms",
+            "columns": [
+              "Bond",
+              "Bond order",
+              "Length (pm)",
+              "Energy (kJ/mol)"
+            ],
+            "rows": [
+              [
+                "C–C",
+                "1",
+                "154",
+                "347"
+              ],
+              [
+                "C=C",
+                "2",
+                "134",
+                "614"
+              ],
+              [
+                "C≡C",
+                "3",
+                "120",
+                "839"
+              ]
+            ]
+          },
+          {
+            "type": "graph",
+            "caption": "Change the bond order between two nitrogen atoms",
+            "alt": "A potential energy curve. A slider changes the bond order from 1 to 3. As it increases, the minimum moves left and gets deeper.",
+            "window": {
+              "x": [
+                60,
+                300
+              ],
+              "y": [
+                -1000,
+                300
+              ]
+            },
+            "axisLabels": {
+              "x": "pm",
+              "y": "kJ/mol"
+            },
+            "ticks": {
+              "x": 40,
+              "y": 200
+            },
+            "sliders": [
+              {
+                "name": "n",
+                "label": "Bond order",
+                "min": 1,
+                "max": 3,
+                "step": 1,
+                "value": 1
+              }
+            ],
+            "functions": [
+              {
+                "expr": "(391*n - 231)*((1 - exp(-0.022*(x - 163 + 18*n)))^2 - 1)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The slider uses simplified values. The pattern is what matters: a higher order gives a shorter bond and a deeper well."
+          }
+        ],
+        "takeaway": "Higher bond order: shorter and stronger. Larger atoms: longer, and usually weaker."
+      },
+      {
+        "id": "ionic-attraction",
+        "title": "For ions, use Coulomb’s law.",
+        "conceptTitle": "For ions, use Coulomb’s law.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The attraction between a cation and an anion grows with the size of their charges and shrinks as the distance between their centers grows. Compare charges first, and then compare the sizes of the ions."
+          },
+          {
+            "type": "sort",
+            "title": "Which attraction is stronger?",
+            "prompt": "Choose the pair of ions with the stronger attraction.",
+            "bins": [
+              "The first pair",
+              "The second pair"
+            ],
+            "items": [
+              {
+                "text": "Mg²⁺ and O²⁻, or Na⁺ and F⁻",
+                "bin": 0,
+                "why": "The charges are 2+ and 2−, compared with 1+ and 1−."
+              },
+              {
+                "text": "K⁺ and Br⁻, or Na⁺ and Cl⁻",
+                "bin": 1,
+                "why": "The charges are equal, and the ions in NaCl are smaller."
+              },
+              {
+                "text": "Li⁺ and F⁻, or Cs⁺ and I⁻",
+                "bin": 0,
+                "why": "The charges are equal, and Li⁺ and F⁻ are much smaller."
+              },
+              {
+                "text": "Na⁺ and Cl⁻, or Ca²⁺ and Cl⁻",
+                "bin": 1,
+                "why": "Ca²⁺ has twice the charge of Na⁺ and about the same size."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Greater charge or smaller ions: stronger attraction. Check charge first."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Sketch a second curve",
+        "body": "A question may give the curve for one bond and ask you to add another. Decide whether the minimum moves left or right (length) and up or down (energy). For Br₂ compared with Cl₂, bromine atoms are larger and the bond is weaker, so the minimum is farther right and not as deep.",
+        "transferQuestion": "A bond has its minimum at (127, −431). What are the bond length and the bond energy, in pm and kJ/mol?",
+        "feedback": "The bond length is 127 pm, and the bond energy is 431 kJ/mol."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2",
+      "princeton"
+    ],
+    "summary": "What a potential energy curve says about the length and strength of a bond.",
+    "minutes": 11,
+    "learningGoals": [
+      "2.2.A Represent the relationship between potential energy and distance between atoms, based on factors that influence the interaction strength."
+    ],
+    "bigIdea": "Two atoms settle at the distance where their potential energy is lowest. The distance is the bond length, and the depth is the bond energy.",
+    "context": "Topic 2.1 described how electrons are shared. This topic gives numbers for how long and how strong a bond is."
+  },
+  "bankPath": "chem/banks/chem-2-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Chemistry Unit 2 overview",
+      "url": "https://fiveable.me/ap-chem/unit-2",
+      "note": "Checked for common mistakes, such as reading bond energy from the steep side of the curve."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Chemistry Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic lists of Units 1 and 2."
+    }
+  ],
+  "assets": {}
+}

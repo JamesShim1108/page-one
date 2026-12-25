@@ -1,0 +1,556 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-7",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 7,
+    "code": "2.7",
+    "title": "VSEPR and Hybridization",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How to go from a Lewis diagram to a shape, a bond angle, a hybridization, and a polarity."
+  },
+  "framework": null,
+  "contentRevision": "bb1225d4a2c8cdeb",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-2-7",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 7,
+    "code": "2.7",
+    "title": "VSEPR and Hybridization",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-2-7-vsepr",
+        "topicId": "chem-2-7",
+        "term": "VSEPR",
+        "definition": "A model in which electron domains around an atom repel and spread as far apart as possible."
+      },
+      {
+        "id": "chem-2-7-electron-domain",
+        "topicId": "chem-2-7",
+        "term": "Electron domain",
+        "definition": "A lone pair, or a single, double, or triple bond, around a central atom."
+      },
+      {
+        "id": "chem-2-7-molecular-geometry",
+        "topicId": "chem-2-7",
+        "term": "Molecular geometry",
+        "definition": "The shape formed by the atoms, not counting lone pairs."
+      },
+      {
+        "id": "chem-2-7-dipole-moment",
+        "topicId": "chem-2-7",
+        "term": "Dipole moment",
+        "definition": "A measure of the separation of charge in a molecule."
+      },
+      {
+        "id": "chem-2-7-hybridization",
+        "topicId": "chem-2-7",
+        "term": "Hybridization",
+        "definition": "The mixing of s and p orbitals to form equal orbitals, such as sp³."
+      },
+      {
+        "id": "chem-2-7-sigma-bond",
+        "topicId": "chem-2-7",
+        "term": "Sigma bond",
+        "definition": "A bond formed by end-to-end overlap of orbitals."
+      },
+      {
+        "id": "chem-2-7-pi-bond",
+        "topicId": "chem-2-7",
+        "term": "Pi bond",
+        "definition": "A bond formed by side-to-side overlap of p orbitals, which prevents rotation."
+      },
+      {
+        "id": "chem-2-7-geometric-isomers",
+        "topicId": "chem-2-7",
+        "term": "Geometric isomers",
+        "definition": "Molecules with the same bonds but different arrangements around a bond that cannot rotate."
+      }
+    ],
+    "sections": [
+      {
+        "id": "shapes",
+        "title": "Count the regions around the center.",
+        "conceptTitle": "Count the regions around the center.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "VSEPR stands for valence shell electron pair repulsion. Count the electron domains around the central atom. A single, double, or triple bond counts as one domain, and so does each lone pair."
+          },
+          {
+            "type": "table",
+            "caption": "Up to four domains",
+            "columns": [
+              "Domains",
+              "Lone pairs",
+              "Molecular shape",
+              "Ideal angle",
+              "Example"
+            ],
+            "rows": [
+              [
+                "2",
+                "0",
+                "Linear",
+                "180°",
+                "CO₂"
+              ],
+              [
+                "3",
+                "0",
+                "Trigonal planar",
+                "120°",
+                "BF₃"
+              ],
+              [
+                "3",
+                "1",
+                "Bent",
+                "Less than 120°",
+                "SO₂"
+              ],
+              [
+                "4",
+                "0",
+                "Tetrahedral",
+                "109.5°",
+                "CH₄"
+              ],
+              [
+                "4",
+                "1",
+                "Trigonal pyramidal",
+                "Less than 109.5°",
+                "NH₃"
+              ],
+              [
+                "4",
+                "2",
+                "Bent",
+                "Less than 109.5°",
+                "H₂O"
+              ]
+            ]
+          },
+          {
+            "type": "image",
+            "assetId": "chem-shapes",
+            "alt": "Six molecules. 1: carbon dioxide, straight, 180 degrees. 2: boron trifluoride, a flat triangle, 120 degrees. 3: sulfur dioxide, bent, with one lone pair, less than 120 degrees. 4: methane, 109.5 degrees. 5: ammonia, with one lone pair on top, 107 degrees. 6: water, bent, with two lone pairs, 104.5 degrees.",
+            "caption": "Six shapes with their measured or ideal angles, drawn flat by Page One.",
+            "look": {
+              "ask": "Compare 4, 5, and 6. What happens to the angle as lone pairs are added?",
+              "answer": "It gets smaller: 109.5°, 107°, and 104.5°. A lone pair takes up more room than a bond, so it pushes the bonds together."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The name of the shape describes the atoms only. Ammonia has four domains, but its shape is trigonal pyramidal and not tetrahedral."
+          },
+          {
+            "type": "paragraph",
+            "text": "With five or six domains, you need to know the molecular shapes."
+          },
+          {
+            "type": "table",
+            "caption": "Five and six domains",
+            "columns": [
+              "Domains",
+              "0 lone pairs",
+              "1 lone pair",
+              "2 lone pairs",
+              "3 lone pairs"
+            ],
+            "rows": [
+              [
+                "5",
+                "Trigonal bipyramidal (PCl₅)",
+                "Seesaw (SF₄)",
+                "T-shaped (ClF₃)",
+                "Linear (XeF₂)"
+              ],
+              [
+                "6",
+                "Octahedral (SF₆)",
+                "Square pyramidal (BrF₅)",
+                "Square planar (XeF₄)",
+                "—"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Domains set the arrangement. Lone pairs are counted but not named in the shape."
+      },
+      {
+        "id": "polarity",
+        "title": "Do the bond dipoles cancel?",
+        "conceptTitle": "Do the bond dipoles cancel?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A molecule is polar if its bond dipoles do not cancel. You need two things: at least one polar bond, and a shape that is not symmetrical."
+          },
+          {
+            "type": "order",
+            "title": "Is a molecule polar?",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Draw the Lewis diagram",
+              "Find the molecular shape",
+              "Decide which bonds are polar",
+              "Check whether the dipoles cancel by symmetry",
+              "Polar if they do not cancel, and nonpolar if they do"
+            ],
+            "why": "Shape comes before polarity. CO₂ has two polar bonds, but they point in opposite directions and cancel."
+          },
+          {
+            "type": "sort",
+            "title": "Polar or nonpolar?",
+            "prompt": "Think about the shape.",
+            "bins": [
+              "Polar",
+              "Nonpolar"
+            ],
+            "items": [
+              {
+                "text": "H₂O",
+                "bin": 0,
+                "why": "Bent, so the two dipoles do not cancel."
+              },
+              {
+                "text": "CO₂",
+                "bin": 1,
+                "why": "Linear, with equal dipoles in opposite directions."
+              },
+              {
+                "text": "CCl₄",
+                "bin": 1,
+                "why": "Tetrahedral, with four equal dipoles that cancel."
+              },
+              {
+                "text": "NH₃",
+                "bin": 0,
+                "why": "Pyramidal, with a lone pair on one side."
+              },
+              {
+                "text": "CHCl₃",
+                "bin": 0,
+                "why": "Tetrahedral, but the four bonds are not all the same."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Polar bonds in an uneven arrangement make a polar molecule."
+      },
+      {
+        "id": "hybridization",
+        "title": "Hybridization, sigma, and pi.",
+        "conceptTitle": "Hybridization, sigma, and pi.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Match the domains to the hybridization",
+            "columns": [
+              "Domains",
+              "Hybridization",
+              "Ideal angle"
+            ],
+            "rows": [
+              [
+                "2",
+                "sp",
+                "180°"
+              ],
+              [
+                "3",
+                "sp²",
+                "120°"
+              ],
+              [
+                "4",
+                "sp³",
+                "109.5°"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A sigma (σ) bond forms when orbitals overlap end to end, along the line between the nuclei. A pi (π) bond forms when p orbitals overlap side by side. Sigma overlap is better, so a sigma bond is stronger than a pi bond."
+          },
+          {
+            "type": "paragraph",
+            "text": "A single bond is one σ. A double bond is one σ and one π. A triple bond is one σ and two π."
+          },
+          {
+            "type": "paragraph",
+            "text": "A pi bond keeps the atoms from rotating, because rotation would break the overlap. So molecules such as C₂H₂Cl₂ can have geometric isomers: the chlorine atoms are on the same side (cis) or on opposite sides (trans)."
+          },
+          {
+            "type": "callout",
+            "title": "Exam scope",
+            "text": "Hybridization with d orbitals, drawings of hybrid orbitals, and molecular orbital diagrams are not assessed."
+          }
+        ],
+        "takeaway": "Every bond has one sigma. Double and triple bonds add pi bonds."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Explain an angle",
+        "body": "To explain why the angle in NH₃ is smaller than the angle in CH₄, write: “Both have four electron domains, but one domain in NH₃ is a lone pair. A lone pair repels more strongly than a bonding pair, so it pushes the N–H bonds closer together.”",
+        "transferQuestion": "What are the shape and hybridization of the central atom in H₂CO, with a double bond from C to O?",
+        "feedback": "Carbon has three domains and no lone pairs. The shape is trigonal planar, and the hybridization is sp²."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2",
+      "princeton"
+    ],
+    "summary": "How to go from a Lewis diagram to a shape, a bond angle, a hybridization, and a polarity.",
+    "minutes": 14,
+    "learningGoals": [
+      "2.7.A Based on the relationship between Lewis diagrams, VSEPR theory, bond orders, and bond polarities, explain structural and electron properties of molecules."
+    ],
+    "bigIdea": "Electron pairs repel, so they spread out as far as they can. The positions of the atoms that remain give the shape.",
+    "context": "Lewis diagrams are flat. Molecules are not. Shape decides whether a molecule is polar, and polarity will decide much of Unit 3."
+  },
+  "bankPath": "chem/banks/chem-2-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Chemistry Unit 2 overview",
+      "url": "https://fiveable.me/ap-chem/unit-2",
+      "note": "Checked for common mistakes, such as reading bond energy from the steep side of the curve."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Chemistry Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic lists of Units 1 and 2."
+    }
+  ],
+  "assets": {
+    "chem-shapes": {
+      "id": "chem-shapes",
+      "title": "Six molecular shapes",
+      "file": "content/ap-chemistry/assets/shapes-1100.webp",
+      "width": 1100,
+      "height": 636,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/shapes-640.webp",
+          "width": 640,
+          "height": 370
+        }
+      ]
+    }
+  }
+}

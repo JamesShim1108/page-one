@@ -1,0 +1,620 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-2",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Intramolecular Force and Potential Energy",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "What a potential energy curve says about the length and strength of a bond."
+  },
+  "framework": null,
+  "contentRevision": "15f93d70d0011a96",
+  "questions": [
+    {
+      "id": "chem-2-2-q01",
+      "topicId": "chem-2-2",
+      "concept": "the-curve",
+      "difficulty": "easy",
+      "skill": "representing-data",
+      "prompt": "What is the bond length of P?",
+      "choices": [
+        "180 pm",
+        "About 100 pm",
+        "130 pm",
+        "600 pm"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The bond length is the distance at the lowest point of the curve, 130 pm.",
+      "choiceExplanations": [
+        "This is the bond length of Q.",
+        "This is where the curve crosses zero energy and not where it is lowest.",
+        "The bond length is the distance at the lowest point of the curve, 130 pm.",
+        "The number 600 is the bond energy in kJ/mol."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The curve crosses zero on its steep side. The bond forms at the bottom of the well.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Potential energy for two bonds, P and Q",
+          "alt": "Two curves. Curve P has a minimum of about −600 kilojoules per mole at 130 picometers. Curve Q, dashed, has a minimum of about −300 kilojoules per mole at 180 picometers. Both approach 0 at large distances.",
+          "window": {
+            "x": [
+              60,
+              400
+            ],
+            "y": [
+              -700,
+              300
+            ]
+          },
+          "axisLabels": {
+            "x": "pm",
+            "y": "kJ/mol"
+          },
+          "ticks": {
+            "x": 50,
+            "y": 100
+          },
+          "functions": [
+            {
+              "expr": "600*((1 - exp(-0.022*(x - 130)))^2 - 1)",
+              "label": "P",
+              "labelAt": 160,
+              "labelPosition": "se"
+            },
+            {
+              "expr": "300*((1 - exp(-0.02*(x - 180)))^2 - 1)",
+              "color": 2,
+              "dashed": true,
+              "label": "Q",
+              "labelAt": 152,
+              "labelPosition": "ne"
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                130,
+                -600
+              ]
+            },
+            {
+              "at": [
+                180,
+                -300
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-2-2-q02",
+      "topicId": "chem-2-2",
+      "concept": "the-curve",
+      "difficulty": "easy",
+      "skill": "representing-data",
+      "prompt": "Which statement about the bond energies of P and Q is correct?",
+      "choices": [
+        "The bond energy of P is about 600 kJ/mol, and that of Q is about 300 kJ/mol.",
+        "The bond energy of P is about 130 kJ/mol, and that of Q is about 180 kJ/mol.",
+        "The two bond energies are equal, because both curves approach 0.",
+        "Q has the greater bond energy, because its minimum is higher on the graph."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Bond energy is the depth of the well, measured from 0 down to the minimum.",
+      "choiceExplanations": [
+        "Bond energy is the depth of the well, measured from 0 down to the minimum.",
+        "These are the bond lengths in picometers.",
+        "The depth of the well differs.",
+        "A higher minimum means a shallower well and a weaker bond."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Higher on the graph is closer to 0, so less energy is needed to separate the atoms.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Potential energy for two bonds, P and Q",
+          "alt": "Two curves. Curve P has a minimum of about −600 kilojoules per mole at 130 picometers. Curve Q, dashed, has a minimum of about −300 kilojoules per mole at 180 picometers. Both approach 0 at large distances.",
+          "window": {
+            "x": [
+              60,
+              400
+            ],
+            "y": [
+              -700,
+              300
+            ]
+          },
+          "axisLabels": {
+            "x": "pm",
+            "y": "kJ/mol"
+          },
+          "ticks": {
+            "x": 50,
+            "y": 100
+          },
+          "functions": [
+            {
+              "expr": "600*((1 - exp(-0.022*(x - 130)))^2 - 1)",
+              "label": "P",
+              "labelAt": 160,
+              "labelPosition": "se"
+            },
+            {
+              "expr": "300*((1 - exp(-0.02*(x - 180)))^2 - 1)",
+              "color": 2,
+              "dashed": true,
+              "label": "Q",
+              "labelAt": 152,
+              "labelPosition": "ne"
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                130,
+                -600
+              ]
+            },
+            {
+              "at": [
+                180,
+                -300
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-2-2-q03",
+      "topicId": "chem-2-2",
+      "concept": "covalent-bonds",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Which list gives the bonds in order from longest to shortest?",
+      "choices": [
+        "C≡C, C=C, C–C",
+        "C=C, C–C, C≡C",
+        "C–C, C≡C, C=C",
+        "C–C, C=C, C≡C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A higher bond order puts more electrons between the nuclei, which pulls them closer.",
+      "choiceExplanations": [
+        "This is from shortest to longest.",
+        "The bond order should increase steadily along the list.",
+        "The triple bond is the shortest of the three.",
+        "A higher bond order puts more electrons between the nuclei, which pulls them closer."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check the direction. The question asks for the longest first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-2-q04",
+      "topicId": "chem-2-2",
+      "concept": "covalent-bonds",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "The H–Br bond is longer than the H–Cl bond. What is the best explanation?",
+      "choices": [
+        "Bromine is more electronegative than chlorine.",
+        "Bromine atoms are larger than chlorine atoms.",
+        "H–Br has a higher bond order than H–Cl.",
+        "Bromine has more valence electrons than chlorine."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Bromine has one more shell, so its nucleus cannot get as close to the hydrogen nucleus.",
+      "choiceExplanations": [
+        "Chlorine is more electronegative.",
+        "Bromine has one more shell, so its nucleus cannot get as close to the hydrogen nucleus.",
+        "Both are single bonds.",
+        "Both have 7."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Between bonds of the same order, compare the sizes of the atoms.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-2-q05",
+      "topicId": "chem-2-2",
+      "concept": "the-curve",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Why does the potential energy rise steeply when two atoms are very close together?",
+      "choices": [
+        "The attraction between the atoms becomes stronger",
+        "The atoms lose their valence electrons",
+        "The two nuclei and the two electron clouds repel each other",
+        "The bond order of the molecule increases"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At short distances, the repulsion between like charges is greater than the attraction.",
+      "choiceExplanations": [
+        "Attraction lowers the potential energy.",
+        "Atoms that are close together do not lose their electrons.",
+        "At short distances, the repulsion between like charges is greater than the attraction.",
+        "The bond order does not depend on squeezing the atoms together."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Rising energy means that something is pushing the atoms apart.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-2-q06",
+      "topicId": "chem-2-2",
+      "concept": "ionic-attraction",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Which pair of ions has the strongest attraction?",
+      "choices": [
+        "Mg²⁺ and O²⁻",
+        "Na⁺ and F⁻",
+        "Li⁺ and F⁻",
+        "K⁺ and I⁻"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The product of the charges is 4 for MgO and 1 for the others, and Mg²⁺ and O²⁻ are fairly small.",
+      "choiceExplanations": [
+        "The product of the charges is 4 for MgO and 1 for the others, and Mg²⁺ and O²⁻ are fairly small.",
+        "The charges are only 1+ and 1−.",
+        "These ions are small, but the charges are only 1+ and 1−.",
+        "The charges are small, and the ions are large."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare charge before size. Small ions cannot make up for a charge that is four times as great.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-2-q07",
+      "topicId": "chem-2-2",
+      "concept": "covalent-bonds",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Based on the table, which statement is supported?",
+      "choices": [
+        "Doubling the bond order doubles the bond energy.",
+        "The longest bond is the strongest.",
+        "Each added pair shortens the bond by the same amount.",
+        "The second pair adds less energy than the first pair does."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The first pair gives 347 kJ/mol. The second adds 614 − 347 = 267 kJ/mol.",
+      "choiceExplanations": [
+        "From C–C to C=C, the energy goes from 347 to 614, which is less than double.",
+        "The longest bond, C–C, has the lowest energy.",
+        "The bond shortens by 20 pm and then by 14 pm.",
+        "The first pair gives 347 kJ/mol. The second adds 614 − 347 = 267 kJ/mol."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare 614 with 2 × 347 = 694.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Bonds between carbon atoms",
+          "columns": [
+            "Bond",
+            "Length (pm)",
+            "Energy (kJ/mol)"
+          ],
+          "rows": [
+            [
+              "C–C",
+              "154",
+              "347"
+            ],
+            [
+              "C=C",
+              "134",
+              "614"
+            ],
+            [
+              "C≡C",
+              "120",
+              "839"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-2-2-q08",
+      "topicId": "chem-2-2",
+      "concept": "the-curve",
+      "difficulty": "hard",
+      "skill": "representing-data",
+      "prompt": "The curve for Cl₂ has its minimum at (199, −243). How would the curve for F₂ differ, if F₂ has a bond length of 142 pm and a bond energy of 155 kJ/mol?",
+      "choices": [
+        "Its minimum would be farther left and deeper.",
+        "Its minimum would be farther left and not as deep.",
+        "Its minimum would be farther right and not as deep.",
+        "Its minimum would be farther right and deeper."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A shorter bond moves the minimum left, and a smaller bond energy makes the well shallower.",
+      "choiceExplanations": [
+        "155 is less than 243, so the well is not as deep.",
+        "A shorter bond moves the minimum left, and a smaller bond energy makes the well shallower.",
+        "142 is less than 199, so the minimum moves to the left.",
+        "Both parts are reversed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Shorter bonds are usually stronger, but F₂ is an exception. Use the numbers that you are given.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-2-2-quick",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-2",
+      "title": "Topic 2.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-2-2-q01",
+        "chem-2-2-q02",
+        "chem-2-2-q03"
+      ]
+    },
+    {
+      "id": "chem-2-2-quiz",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-2",
+      "title": "Intramolecular Force and Potential Energy topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-2-2-q04",
+        "chem-2-2-q05",
+        "chem-2-2-q06",
+        "chem-2-2-q07",
+        "chem-2-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-curve": {
+      "id": "the-curve",
+      "title": "Read the curve from right to left.",
+      "section": "the-curve",
+      "topicId": "chem-2-2"
+    },
+    "covalent-bonds": {
+      "id": "covalent-bonds",
+      "title": "Atomic size and bond order set the length.",
+      "section": "covalent-bonds",
+      "topicId": "chem-2-2"
+    },
+    "ionic-attraction": {
+      "id": "ionic-attraction",
+      "title": "For ions, use Coulomb’s law.",
+      "section": "ionic-attraction",
+      "topicId": "chem-2-2"
+    }
+  },
+  "assets": {}
+}

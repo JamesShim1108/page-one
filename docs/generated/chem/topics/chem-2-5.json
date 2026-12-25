@@ -1,0 +1,428 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-5",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 5,
+    "code": "2.5",
+    "title": "Lewis Diagrams",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "A reliable method for drawing Lewis diagrams, with the exceptions that matter."
+  },
+  "framework": null,
+  "contentRevision": "0713c3fc6401346c",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-2-5",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 5,
+    "code": "2.5",
+    "title": "Lewis Diagrams",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-2-5-lewis-diagram",
+        "topicId": "chem-2-5",
+        "term": "Lewis diagram",
+        "definition": "A drawing that shows the valence electrons of a species as bonds and lone pairs."
+      },
+      {
+        "id": "chem-2-5-octet-rule",
+        "topicId": "chem-2-5",
+        "term": "Octet rule",
+        "definition": "The tendency of atoms to have eight valence electrons, counting shared ones."
+      },
+      {
+        "id": "chem-2-5-lone-pair",
+        "topicId": "chem-2-5",
+        "term": "Lone pair",
+        "definition": "A pair of valence electrons that is not shared."
+      },
+      {
+        "id": "chem-2-5-expanded-octet",
+        "topicId": "chem-2-5",
+        "term": "Expanded octet",
+        "definition": "More than eight electrons around a central atom from period 3 or below."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-method",
+        "title": "Count, connect, complete, check.",
+        "conceptTitle": "Count, connect, complete, check.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Valence electrons come from the group number. For groups 13 to 18, subtract 10: carbon in group 14 has 4, nitrogen has 5, oxygen has 6, and the halogens have 7. Hydrogen has 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "For an ion, add one electron for each negative charge, and subtract one for each positive charge."
+          },
+          {
+            "type": "order",
+            "title": "Draw CO₂",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Count valence electrons: 4 + 2(6) = 16",
+              "Put carbon, the less electronegative atom, in the center and connect it with single bonds",
+              "Give the outer atoms octets: 16 electrons are now used",
+              "Check the center: carbon has only 4 electrons",
+              "Turn a lone pair from each oxygen into a bond: O=C=O"
+            ],
+            "why": "The count tells you when to stop. If the electrons run out before the center has an octet, make multiple bonds."
+          },
+          {
+            "type": "image",
+            "assetId": "chem-lewis",
+            "alt": "Three Lewis diagrams. A: carbon dioxide, with two double bonds and two lone pairs on each oxygen. B: ammonia, with three single bonds and one lone pair on nitrogen. C: hydrogen cyanide, with a single bond from H to C, a triple bond from C to N, and one lone pair on nitrogen.",
+            "caption": "Lewis diagrams of CO₂, NH₃, and HCN, drawn by Page One.",
+            "look": {
+              "ask": "Count the valence electrons in panel C. Does the total match H, C, and N?",
+              "answer": "One single bond (2), one triple bond (6), and one lone pair (2) make 10. The atoms supply 1 + 4 + 5 = 10."
+            }
+          },
+          {
+            "type": "callout",
+            "title": "Hydrogen is never in the center",
+            "text": "It forms one bond and holds two electrons."
+          }
+        ],
+        "takeaway": "Bonds and lone pairs must add up to the valence electrons that you counted."
+      },
+      {
+        "id": "exceptions",
+        "title": "Some atoms do not follow the octet rule.",
+        "conceptTitle": "Some atoms do not follow the octet rule.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Exceptions to know",
+            "columns": [
+              "Case",
+              "Example",
+              "Around the central atom"
+            ],
+            "rows": [
+              [
+                "Too few electrons",
+                "BF₃, BeCl₂",
+                "6 for B, 4 for Be"
+              ],
+              [
+                "Expanded octet, period 3 or below",
+                "PCl₅, SF₆",
+                "10 for P, 12 for S"
+              ],
+              [
+                "Odd number of electrons",
+                "NO, NO₂",
+                "One electron is unpaired"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Only elements in period 3 or below can have more than eight. Carbon, nitrogen, oxygen, and fluorine never do."
+          },
+          {
+            "type": "sort",
+            "title": "How many valence electrons?",
+            "prompt": "Find the total for each species.",
+            "bins": [
+              "8",
+              "24",
+              "26",
+              "32"
+            ],
+            "items": [
+              {
+                "text": "NH₄⁺",
+                "bin": 0,
+                "why": "5 + 4(1) − 1 = 8. A positive charge means one electron fewer."
+              },
+              {
+                "text": "CO₃²⁻",
+                "bin": 1,
+                "why": "4 + 3(6) + 2 = 24. Add two for the charge."
+              },
+              {
+                "text": "PCl₃",
+                "bin": 2,
+                "why": "5 + 3(7) = 26."
+              },
+              {
+                "text": "SO₄²⁻",
+                "bin": 3,
+                "why": "6 + 4(6) + 2 = 32."
+              },
+              {
+                "text": "H₂O",
+                "bin": 0,
+                "why": "2(1) + 6 = 8."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Boron can have six, period 3 can go past eight, and period 2 never does."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Draw every electron",
+        "body": "On free-response questions, include all lone pairs, on the outer atoms too. For an ion, use brackets and write the charge. A diagram with missing lone pairs is incomplete.",
+        "transferQuestion": "How many lone pairs are on the central atom in SF₄? (S has 6 valence electrons, and F has 7.)",
+        "feedback": "One. The total is 6 + 4(7) = 34. Four bonds use 8, and three lone pairs on each F use 24. The 2 that remain go on sulfur."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2",
+      "princeton"
+    ],
+    "summary": "A reliable method for drawing Lewis diagrams, with the exceptions that matter.",
+    "minutes": 11,
+    "learningGoals": [
+      "2.5.A Represent a molecule with a Lewis diagram."
+    ],
+    "bigIdea": "A Lewis diagram accounts for every valence electron as a bond or a lone pair. Shape, polarity, and reactivity all start from it.",
+    "context": "The rest of this unit depends on this skill. An error here carries over to everything that follows."
+  },
+  "bankPath": "chem/banks/chem-2-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Chemistry Unit 2 overview",
+      "url": "https://fiveable.me/ap-chem/unit-2",
+      "note": "Checked for common mistakes, such as reading bond energy from the steep side of the curve."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Chemistry Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic lists of Units 1 and 2."
+    }
+  ],
+  "assets": {
+    "chem-lewis": {
+      "id": "chem-lewis",
+      "title": "Lewis diagrams of three molecules",
+      "file": "content/ap-chemistry/assets/lewis-1100.webp",
+      "width": 1100,
+      "height": 314,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/lewis-640.webp",
+          "width": 640,
+          "height": 183
+        }
+      ]
+    }
+  }
+}

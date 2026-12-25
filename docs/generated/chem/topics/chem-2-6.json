@@ -1,0 +1,433 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-6",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Resonance and Formal Charge",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "What to do when more than one Lewis diagram is possible."
+  },
+  "framework": null,
+  "contentRevision": "02fd2c1febceac46",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-2-6",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Resonance and Formal Charge",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-2-6-resonance",
+        "topicId": "chem-2-6",
+        "term": "Resonance",
+        "definition": "The use of two or more equivalent Lewis diagrams to describe one species."
+      },
+      {
+        "id": "chem-2-6-resonance-hybrid",
+        "topicId": "chem-2-6",
+        "term": "Resonance hybrid",
+        "definition": "The actual structure, a blend of the resonance structures."
+      },
+      {
+        "id": "chem-2-6-formal-charge",
+        "topicId": "chem-2-6",
+        "term": "Formal charge",
+        "definition": "Valence electrons minus lone pair electrons minus half of the bonding electrons."
+      }
+    ],
+    "sections": [
+      {
+        "id": "resonance",
+        "title": "Equivalent diagrams: resonance.",
+        "conceptTitle": "Equivalent diagrams: resonance.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "chem-nitrate",
+            "alt": "Three Lewis diagrams of the nitrate ion in brackets, joined by double-headed arrows. In each one, the double bond from nitrogen goes to a different oxygen.",
+            "caption": "Three resonance structures of the nitrate ion, NO₃⁻, drawn by Page One.",
+            "look": {
+              "ask": "What moves from one structure to the next? What stays in place?",
+              "answer": "Only electrons move: the double bond and some lone pairs. The atoms stay in place."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "Experiments show that all three N–O bonds in nitrate have the same length, between the lengths of a single and a double bond. No one diagram shows that. The real ion is a resonance hybrid, a blend of all three."
+          },
+          {
+            "type": "paragraph",
+            "text": "To find the average bond order, divide the number of bonds by the number of positions. Nitrate has 4 bonds in 3 positions, so each N–O bond has an order of 4/3."
+          },
+          {
+            "type": "callout",
+            "title": "It does not switch back and forth",
+            "text": "The ion does not flip among three forms. It is one structure all the time, with electrons spread over all three bonds."
+          }
+        ],
+        "takeaway": "Bonds in a resonance hybrid are identical, with a fractional bond order."
+      },
+      {
+        "id": "formal-charge",
+        "title": "Different diagrams: formal charge.",
+        "conceptTitle": "Different diagrams: formal charge.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Formal charge is a way of counting. For each atom: formal charge = valence electrons − lone pair electrons − (bonding electrons ÷ 2). It is the same as valence electrons − dots − lines."
+          },
+          {
+            "type": "table",
+            "caption": "How to choose the best diagram",
+            "columns": [
+              "Order",
+              "Rule"
+            ],
+            "rows": [
+              [
+                "1",
+                "Formal charges should be as close to 0 as possible."
+              ],
+              [
+                "2",
+                "Any negative formal charge should be on the more electronegative atom."
+              ],
+              [
+                "3",
+                "The formal charges must add up to the charge of the species."
+              ]
+            ]
+          },
+          {
+            "type": "order",
+            "title": "Find the formal charge on each atom in O=C=O",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Oxygen has 6 valence electrons",
+              "Each oxygen has 4 dots and 2 lines: 6 − 4 − 2 = 0",
+              "Carbon has 4 valence electrons",
+              "Carbon has 0 dots and 4 lines: 4 − 0 − 4 = 0",
+              "Check the total: 0 + 0 + 0 = 0, the charge of CO₂"
+            ],
+            "why": "Adding the charges at the end catches most counting errors."
+          },
+          {
+            "type": "paragraph",
+            "text": "Compare :O≡C–O: with three lone pairs on the second oxygen. Its formal charges are +1, 0, and −1. The diagram with two double bonds has only zeros, so it is the better one."
+          },
+          {
+            "type": "sort",
+            "title": "Formal charge",
+            "prompt": "Find the formal charge of the atom described.",
+            "bins": [
+              "−1",
+              "0",
+              "+1"
+            ],
+            "items": [
+              {
+                "text": "O with 1 line and 6 dots",
+                "bin": 0,
+                "why": "6 − 6 − 1 = −1."
+              },
+              {
+                "text": "N with 4 lines and 0 dots",
+                "bin": 2,
+                "why": "5 − 0 − 4 = +1. This is N in NH₄⁺."
+              },
+              {
+                "text": "N with 3 lines and 2 dots",
+                "bin": 1,
+                "why": "5 − 2 − 3 = 0. This is N in NH₃."
+              },
+              {
+                "text": "O with 3 lines and 2 dots",
+                "bin": 2,
+                "why": "6 − 2 − 3 = +1."
+              },
+              {
+                "text": "C with 4 lines and 0 dots",
+                "bin": 1,
+                "why": "4 − 0 − 4 = 0."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Valence − dots − lines. Choose the diagram whose values are closest to 0."
+      },
+      {
+        "id": "limits",
+        "title": "The model has limits.",
+        "conceptTitle": "The model has limits.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A Lewis diagram cannot give an octet to every atom when the number of valence electrons is odd. NO has 11. One electron must be unpaired, and no diagram fits the measured properties perfectly."
+          }
+        ],
+        "takeaway": "An odd number of electrons is a sign that the Lewis model is only approximate."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Compare bond lengths",
+        "body": "A higher average bond order means a shorter bond. In nitrite, NO₂⁻, there are 3 bonds in 2 positions, an order of 1.5. In nitrate the order is 1.33. So the N–O bonds in nitrite are shorter.",
+        "transferQuestion": "Carbonate, CO₃²⁻, has three resonance structures, each with one double bond. What is the average C–O bond order?",
+        "feedback": "4 bonds in 3 positions gives 4/3, about 1.33."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2",
+      "princeton"
+    ],
+    "summary": "What to do when more than one Lewis diagram is possible.",
+    "minutes": 10,
+    "learningGoals": [
+      "2.6.A Represent a molecule with a Lewis diagram that accounts for resonance between equivalent structures or that uses formal charge to select between nonequivalent structures."
+    ],
+    "bigIdea": "If the diagrams are equivalent, the real molecule is a blend of them. If they are not, formal charge shows which one describes it best.",
+    "context": "The method of Topic 2.5 sometimes gives more than one answer. This topic tells you how to handle that."
+  },
+  "bankPath": "chem/banks/chem-2-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Chemistry Unit 2 overview",
+      "url": "https://fiveable.me/ap-chem/unit-2",
+      "note": "Checked for common mistakes, such as reading bond energy from the steep side of the curve."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Chemistry Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic lists of Units 1 and 2."
+    }
+  ],
+  "assets": {
+    "chem-nitrate": {
+      "id": "chem-nitrate",
+      "title": "Resonance structures of the nitrate ion",
+      "file": "content/ap-chemistry/assets/nitrate-1100.webp",
+      "width": 1100,
+      "height": 285,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/nitrate-640.webp",
+          "width": 640,
+          "height": 166
+        }
+      ]
+    }
+  }
+}

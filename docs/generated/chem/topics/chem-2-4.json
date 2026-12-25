@@ -1,0 +1,436 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-4",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 4,
+    "code": "2.4",
+    "title": "Structure of Metals and Alloys",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The electron sea model of metals, and two ways to make an alloy."
+  },
+  "framework": null,
+  "contentRevision": "f585e2baab819182",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-2-4",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 4,
+    "code": "2.4",
+    "title": "Structure of Metals and Alloys",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-2-4-electron-sea-model",
+        "topicId": "chem-2-4",
+        "term": "Electron sea model",
+        "definition": "A model of a metal as positive ions surrounded by delocalized valence electrons."
+      },
+      {
+        "id": "chem-2-4-alloy",
+        "topicId": "chem-2-4",
+        "term": "Alloy",
+        "definition": "A mixture of a metal with at least one other element that keeps metallic properties."
+      },
+      {
+        "id": "chem-2-4-interstitial-alloy",
+        "topicId": "chem-2-4",
+        "term": "Interstitial alloy",
+        "definition": "An alloy in which small atoms fill the gaps between larger atoms."
+      },
+      {
+        "id": "chem-2-4-substitutional-alloy",
+        "topicId": "chem-2-4",
+        "term": "Substitutional alloy",
+        "definition": "An alloy in which atoms of similar size replace some of the atoms of the metal."
+      },
+      {
+        "id": "chem-2-4-malleable",
+        "topicId": "chem-2-4",
+        "term": "Malleable",
+        "definition": "Able to be hammered or pressed into shape without breaking."
+      }
+    ],
+    "sections": [
+      {
+        "id": "electron-sea",
+        "title": "Positive ions in a sea of electrons.",
+        "conceptTitle": "Positive ions in a sea of electrons.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Metal atoms give up their valence electrons to the whole solid. What remains is an array of positive ions, surrounded by delocalized electrons that attract all of them."
+          },
+          {
+            "type": "table",
+            "caption": "What the model explains",
+            "columns": [
+              "Property",
+              "Reason"
+            ],
+            "rows": [
+              [
+                "Conducts electricity",
+                "Delocalized electrons can move when a voltage is applied"
+              ],
+              [
+                "Conducts heat",
+                "Moving electrons carry energy through the solid"
+              ],
+              [
+                "Malleable and ductile",
+                "Layers of ions can slide, and the electrons still hold them together"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Ions and electrons, not atoms",
+            "text": "In a drawing of magnesium, label the ions Mg²⁺ and show two electrons for each ion, so that the metal is neutral."
+          }
+        ],
+        "takeaway": "Mobile electrons explain why metals conduct and bend."
+      },
+      {
+        "id": "alloys",
+        "title": "Alloys: in the gaps, or in place.",
+        "conceptTitle": "Alloys: in the gaps, or in place.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An alloy is a mixture that contains a metal and at least one other element, and that keeps metallic properties."
+          },
+          {
+            "type": "image",
+            "assetId": "chem-solids",
+            "alt": "Four panels. A: an ionic lattice. B: a pure metal, with positive ions and scattered electrons. C: a grid of large atoms with much smaller atoms in some of the gaps. D: a grid in which some atoms are replaced by others of the same size.",
+            "caption": "Panel B is a pure metal. Panels C and D are alloys, drawn without their electrons. Drawn by Page One.",
+            "look": {
+              "ask": "Which panel could be steel, which is iron with a little carbon? Which could be brass, which is copper and zinc?",
+              "answer": "C is steel. Carbon atoms are much smaller than iron atoms and fit in the gaps. D is brass. Zinc atoms are about the size of copper atoms and take their places."
+            }
+          },
+          {
+            "type": "table",
+            "caption": "Two types of alloys",
+            "columns": [
+              "Feature",
+              "Interstitial",
+              "Substitutional"
+            ],
+            "rows": [
+              [
+                "Added atoms",
+                "Much smaller",
+                "About the same size"
+              ],
+              [
+                "Where they go",
+                "In the gaps",
+                "In place of some atoms"
+              ],
+              [
+                "Example",
+                "Steel: carbon in iron",
+                "Brass: zinc in copper"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The small atoms in an interstitial alloy keep the layers from sliding, so the alloy is harder and less malleable than the pure metal."
+          },
+          {
+            "type": "sort",
+            "title": "Interstitial or substitutional?",
+            "prompt": "Compare the atomic radii.",
+            "bins": [
+              "Interstitial",
+              "Substitutional"
+            ],
+            "items": [
+              {
+                "text": "Boron (85 pm) in iron (126 pm)",
+                "bin": 0,
+                "why": "Boron atoms are much smaller, so they fit in the gaps."
+              },
+              {
+                "text": "Nickel (124 pm) in copper (128 pm)",
+                "bin": 1,
+                "why": "The radii are nearly equal."
+              },
+              {
+                "text": "Tin (139 pm) in copper (128 pm)",
+                "bin": 1,
+                "why": "The radii are close enough for tin to replace copper."
+              },
+              {
+                "text": "Carbon (77 pm) in titanium (147 pm)",
+                "bin": 0,
+                "why": "Carbon is about half the size of titanium."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Much smaller atoms fill gaps. Atoms of similar size take the place of others."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Use the radii as evidence",
+        "body": "When a question gives atomic radii, your reason should use them: “Chromium (128 pm) and iron (126 pm) have similar radii, so chromium atoms can replace iron atoms in the lattice.”",
+        "transferQuestion": "Why is steel harder than pure iron?",
+        "feedback": "Carbon atoms in the gaps make it harder for the layers of iron atoms to slide past one another."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2",
+      "princeton"
+    ],
+    "summary": "The electron sea model of metals, and two ways to make an alloy.",
+    "minutes": 8,
+    "learningGoals": [
+      "2.4.A Represent a metallic solid and/or alloy using a model to show essential characteristics of the structure and interactions present in the substance."
+    ],
+    "bigIdea": "A metal is a lattice of positive ions in a sea of electrons that can move. Adding a second element changes how easily the layers slide.",
+    "context": "Metals bend, and salts crack. The difference comes from where the electrons are."
+  },
+  "bankPath": "chem/banks/chem-2-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Chemistry Unit 2 overview",
+      "url": "https://fiveable.me/ap-chem/unit-2",
+      "note": "Checked for common mistakes, such as reading bond energy from the steep side of the curve."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Chemistry Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic lists of Units 1 and 2."
+    }
+  ],
+  "assets": {
+    "chem-solids": {
+      "id": "chem-solids",
+      "title": "Models of an ionic solid, a metal, and two alloys",
+      "file": "content/ap-chemistry/assets/solids-1100.webp",
+      "width": 1100,
+      "height": 705,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/solids-640.webp",
+          "width": 640,
+          "height": 410
+        }
+      ]
+    }
+  }
+}

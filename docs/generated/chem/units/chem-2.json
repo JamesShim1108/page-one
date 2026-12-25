@@ -4,7 +4,7 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
@@ -18,19 +18,243 @@
     "number": 2,
     "title": "Compound Structure and Properties",
     "period": "AP Exam weighting 7–9%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
     "hasGuide": false,
     "writingQuizzes": []
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    {
+      "id": "chem-2-2",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 2,
+      "code": "2.2",
+      "title": "Intramolecular Force and Potential Energy",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "What a potential energy curve says about the length and strength of a bond."
+    },
+    {
+      "id": "chem-2-3",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 3,
+      "code": "2.3",
+      "title": "Structure of Ionic Solids",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How ions pack into a solid, and how that structure explains the properties of salts."
+    },
+    {
+      "id": "chem-2-4",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 4,
+      "code": "2.4",
+      "title": "Structure of Metals and Alloys",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The electron sea model of metals, and two ways to make an alloy."
+    },
+    {
+      "id": "chem-2-5",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 5,
+      "code": "2.5",
+      "title": "Lewis Diagrams",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "A reliable method for drawing Lewis diagrams, with the exceptions that matter."
+    },
+    {
+      "id": "chem-2-6",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 6,
+      "code": "2.6",
+      "title": "Resonance and Formal Charge",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "What to do when more than one Lewis diagram is possible."
+    },
+    {
+      "id": "chem-2-7",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 7,
+      "code": "2.7",
+      "title": "VSEPR and Hybridization",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to go from a Lewis diagram to a shape, a bond angle, a hybridization, and a polarity."
+    }
+  ]
 }

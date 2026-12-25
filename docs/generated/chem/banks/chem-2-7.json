@@ -1,0 +1,480 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-7",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 7,
+    "code": "2.7",
+    "title": "VSEPR and Hybridization",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How to go from a Lewis diagram to a shape, a bond angle, a hybridization, and a polarity."
+  },
+  "framework": null,
+  "contentRevision": "bb1225d4a2c8cdeb",
+  "questions": [
+    {
+      "id": "chem-2-7-q01",
+      "topicId": "chem-2-7",
+      "concept": "shapes",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is the molecular shape of NH₃?",
+      "choices": [
+        "Trigonal planar",
+        "Tetrahedral",
+        "Trigonal pyramidal",
+        "Bent"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Nitrogen has three bonds and one lone pair. The atoms form a pyramid with a triangular base.",
+      "choiceExplanations": [
+        "This shape has no lone pair on the central atom.",
+        "The four domains are arranged this way, but the shape counts only atoms.",
+        "Nitrogen has three bonds and one lone pair. The atoms form a pyramid with a triangular base.",
+        "This shape has only two atoms attached to the central atom."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Name the shape from the atoms. The lone pair affects it but is not part of the name.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-7-q02",
+      "topicId": "chem-2-7",
+      "concept": "shapes",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is the ideal bond angle around a central atom with three electron domains?",
+      "choices": [
+        "120°",
+        "90°",
+        "109.5°",
+        "180°"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Three domains spread out in a flat triangle, 360° ÷ 3 = 120°.",
+      "choiceExplanations": [
+        "Three domains spread out in a flat triangle, 360° ÷ 3 = 120°.",
+        "This is found with five or six domains.",
+        "This is for four domains.",
+        "This is for two domains."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Fewer domains can spread farther apart.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-7-q03",
+      "topicId": "chem-2-7",
+      "concept": "polarity",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "CO₂ has polar bonds, but the molecule is nonpolar. Why?",
+      "choices": [
+        "Carbon and oxygen have the same electronegativity.",
+        "The double bonds share electrons equally.",
+        "The molecule has no lone pairs on any atom.",
+        "The molecule is linear, so the two bond dipoles cancel."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The two C=O dipoles are equal and point in opposite directions.",
+      "choiceExplanations": [
+        "Oxygen is more electronegative, so the bonds are polar.",
+        "A double bond between different atoms can be polar.",
+        "Each oxygen has two lone pairs.",
+        "The two C=O dipoles are equal and point in opposite directions."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The lone pairs on carbon matter for the shape, and carbon has none. Those on oxygen do not bend the molecule.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-7-q04",
+      "topicId": "chem-2-7",
+      "concept": "shapes",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why is the H–O–H angle in water smaller than the H–C–H angle in methane?",
+      "choices": [
+        "Oxygen has three electron domains, and carbon has four.",
+        "Lone pairs on oxygen repel more strongly than bonding pairs do.",
+        "Hydrogen atoms in water attract each other.",
+        "O–H bonds are longer than C–H bonds."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Two lone pairs push the O–H bonds closer together, to about 104.5°. Methane has no lone pairs, and its angle is 109.5°.",
+      "choiceExplanations": [
+        "Both atoms have four domains.",
+        "Two lone pairs push the O–H bonds closer together, to about 104.5°. Methane has no lone pairs, and its angle is 109.5°.",
+        "The angle is explained by repulsion between electron pairs.",
+        "O–H bonds are shorter, and length does not explain the angle."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The number of domains is the same. What differs is how many of them are lone pairs.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-7-q05",
+      "topicId": "chem-2-7",
+      "concept": "hybridization",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "What is the hybridization of each carbon atom in C₂H₄, which has a double bond between the carbon atoms?",
+      "choices": [
+        "sp",
+        "sp³",
+        "sp²",
+        "s²p²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Each carbon has three domains: two C–H bonds and one C=C bond.",
+      "choiceExplanations": [
+        "This is for two domains, as in C₂H₂.",
+        "This is for four domains. A double bond counts as one.",
+        "Each carbon has three domains: two C–H bonds and one C=C bond.",
+        "This is an electron configuration and not a hybridization."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count domains and not electron pairs. The double bond is one domain.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-7-q06",
+      "topicId": "chem-2-7",
+      "concept": "hybridization",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "How many sigma and pi bonds are in a molecule of HCN, which has a triple bond between C and N?",
+      "choices": [
+        "2 sigma and 2 pi",
+        "1 sigma and 3 pi",
+        "4 sigma and 0 pi",
+        "3 sigma and 1 pi"
+      ],
+      "correctAnswer": 0,
+      "explanation": "H–C is one sigma. C≡N is one sigma and two pi.",
+      "choiceExplanations": [
+        "H–C is one sigma. C≡N is one sigma and two pi.",
+        "A triple bond has one sigma and two pi bonds.",
+        "Only one of the bonds in a triple bond is a sigma bond.",
+        "The triple bond contributes only one sigma bond."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Every connection between two atoms has exactly one sigma bond, and there are two connections.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-7-q07",
+      "topicId": "chem-2-7",
+      "concept": "shapes",
+      "difficulty": "hard",
+      "skill": "models",
+      "prompt": "SF₄ has four bonds and one lone pair on sulfur. What is its molecular shape?",
+      "choices": [
+        "Tetrahedral",
+        "Square planar",
+        "Trigonal bipyramidal",
+        "Seesaw"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Five domains with one lone pair give a seesaw shape.",
+      "choiceExplanations": [
+        "This has four domains and no lone pair.",
+        "This has six domains, two of them lone pairs.",
+        "This is the arrangement of the five domains, but one of them is a lone pair.",
+        "Five domains with one lone pair give a seesaw shape."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Four atoms around the center can make three different shapes. Count the lone pairs.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-7-q08",
+      "topicId": "chem-2-7",
+      "concept": "polarity",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Two isomers of C₂H₂Cl₂ have a C=C bond and one chlorine atom on each carbon. One isomer is polar and the other is nonpolar. Which explanation is correct?",
+      "choices": [
+        "The polar isomer has polar bonds, and the nonpolar one does not.",
+        "In the cis isomer, the C–Cl dipoles are on the same side and do not cancel.",
+        "In the trans isomer, the C–Cl dipoles are on the same side and add together.",
+        "The isomers change into each other as the C=C bond rotates."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The pi bond holds the atoms in place. In cis, both dipoles point toward the same side. In trans, they cancel.",
+      "choiceExplanations": [
+        "Both isomers have the same bonds.",
+        "The pi bond holds the atoms in place. In cis, both dipoles point toward the same side. In trans, they cancel.",
+        "In the trans isomer, the chlorine atoms are on opposite sides, so the dipoles cancel.",
+        "The pi bond prevents rotation, which is why there are two isomers."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Draw both isomers. “Trans” means across.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-2-7-quick",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-7",
+      "title": "Topic 2.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-2-7-q01",
+        "chem-2-7-q02",
+        "chem-2-7-q03"
+      ]
+    },
+    {
+      "id": "chem-2-7-quiz",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-7",
+      "title": "VSEPR and Hybridization topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-2-7-q04",
+        "chem-2-7-q05",
+        "chem-2-7-q06",
+        "chem-2-7-q07",
+        "chem-2-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "shapes": {
+      "id": "shapes",
+      "title": "Count the regions around the center.",
+      "section": "shapes",
+      "topicId": "chem-2-7"
+    },
+    "polarity": {
+      "id": "polarity",
+      "title": "Do the bond dipoles cancel?",
+      "section": "polarity",
+      "topicId": "chem-2-7"
+    },
+    "hybridization": {
+      "id": "hybridization",
+      "title": "Hybridization, sigma, and pi.",
+      "section": "hybridization",
+      "topicId": "chem-2-7"
+    }
+  },
+  "assets": {}
+}

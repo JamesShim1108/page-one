@@ -1,0 +1,522 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-3",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Structure of Ionic Solids",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How ions pack into a solid, and how that structure explains the properties of salts."
+  },
+  "framework": null,
+  "contentRevision": "40b7c9818c33c615",
+  "questions": [
+    {
+      "id": "chem-2-3-q01",
+      "topicId": "chem-2-3",
+      "concept": "the-lattice",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which describes the arrangement of ions in solid NaCl?",
+      "choices": [
+        "Pairs of Na⁺ and Cl⁻ that are separate from other pairs",
+        "Layers of only Na⁺ between layers of only Cl⁻ with large gaps",
+        "Na⁺ ions surrounded by electrons that move freely",
+        "A repeating pattern of alternating positive and negative ions"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The lattice brings opposite charges close together and keeps like charges apart.",
+      "choiceExplanations": [
+        "There are no separate molecules of NaCl in the solid.",
+        "Each layer contains both ions.",
+        "This describes a metal.",
+        "The lattice brings opposite charges close together and keeps like charges apart."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The formula NaCl gives the ratio of ions and not a molecule.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-3-q02",
+      "topicId": "chem-2-3",
+      "concept": "properties",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Why does solid potassium bromide not conduct electricity?",
+      "choices": [
+        "It contains no charged particles",
+        "Its ions are held in fixed positions",
+        "Its electrons are delocalized",
+        "Its bonds are nonpolar covalent"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A current needs charged particles that can move. In the solid, the ions cannot.",
+      "choiceExplanations": [
+        "It is made of K⁺ and Br⁻ ions.",
+        "A current needs charged particles that can move. In the solid, the ions cannot.",
+        "This would make it conduct.",
+        "It is a compound of a metal and a nonmetal, and its bonds are ionic."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The charges are there, but they are locked in place.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-3-q03",
+      "topicId": "chem-2-3",
+      "concept": "properties",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Based on the table, why does MgO have a much higher melting point than NaF?",
+      "choices": [
+        "The ions in MgO have greater charges.",
+        "The ions in MgO are much larger.",
+        "MgO has covalent bonds, and NaF has ionic bonds.",
+        "MgO has more ions in each formula unit."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The charges are 2+ and 2− in MgO, so the attraction is about four times as strong.",
+      "choiceExplanations": [
+        "The charges are 2+ and 2− in MgO, so the attraction is about four times as strong.",
+        "Larger ions would weaken the attraction.",
+        "Both compounds are ionic.",
+        "Each formula unit has two ions."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look at the charges first. The ions in the two compounds are of similar size.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Melting points of three ionic compounds",
+          "columns": [
+            "Compound",
+            "Melting point (°C)"
+          ],
+          "rows": [
+            [
+              "NaF",
+              "993"
+            ],
+            [
+              "NaCl",
+              "801"
+            ],
+            [
+              "MgO",
+              "about 2,850"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-3-q04",
+      "topicId": "chem-2-3",
+      "concept": "properties",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Based on the table, why does NaF have a higher melting point than NaCl?",
+      "choices": [
+        "Na⁺ has a greater charge in NaF.",
+        "F⁻ has a greater charge than Cl⁻.",
+        "F⁻ is smaller, so the ions are closer.",
+        "NaCl is a molecule, so it melts more easily."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The charges are the same, so the difference comes from distance. F⁻ is smaller, so the attraction is stronger.",
+      "choiceExplanations": [
+        "The charge of Na⁺ is 1+ in both.",
+        "Both have a charge of 1−.",
+        "The charges are the same, so the difference comes from distance. F⁻ is smaller, so the attraction is stronger.",
+        "NaCl is an ionic solid."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When charges are equal, compare the sizes of the ions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Melting points of three ionic compounds",
+          "columns": [
+            "Compound",
+            "Melting point (°C)"
+          ],
+          "rows": [
+            [
+              "NaF",
+              "993"
+            ],
+            [
+              "NaCl",
+              "801"
+            ],
+            [
+              "MgO",
+              "about 2,850"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-3-q05",
+      "topicId": "chem-2-3",
+      "concept": "the-lattice",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "A student draws a particulate model of solid CaCl₂ with 6 calcium ions. How many chloride ions should it show?",
+      "choices": [
+        "3",
+        "12",
+        "6",
+        "2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The ratio is 1 Ca²⁺ to 2 Cl⁻, so 6 calcium ions need 12 chloride ions.",
+      "choiceExplanations": [
+        "This reverses the ratio.",
+        "The ratio is 1 Ca²⁺ to 2 Cl⁻, so 6 calcium ions need 12 chloride ions.",
+        "The formula shows two chloride ions for each calcium ion.",
+        "This is the subscript in the formula and not the number for six formula units."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check that the charges add to 0: 6(2+) + 12(1−) = 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-3-q06",
+      "topicId": "chem-2-3",
+      "concept": "properties",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "What happens when a force shifts one layer of an ionic crystal by the width of one ion?",
+      "choices": [
+        "The electrons flow to hold the two layers together",
+        "The ions change their charges to match",
+        "The layers slide easily, and the crystal bends",
+        "Like charges line up, and the crystal cracks"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The shift puts cations next to cations and anions next to anions. The repulsion splits the crystal.",
+      "choiceExplanations": [
+        "This describes a metal.",
+        "A force does not change the charge of an ion.",
+        "This describes a malleable metal.",
+        "The shift puts cations next to cations and anions next to anions. The repulsion splits the crystal."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Metals can bend because mobile electrons still attract the ions after they move.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-3-q07",
+      "topicId": "chem-2-3",
+      "concept": "the-lattice",
+      "difficulty": "hard",
+      "skill": "model-analysis",
+      "prompt": "Which is the best criticism of a drawing of solid LiBr that shows equal-sized ions alternating in a grid?",
+      "choices": [
+        "Bromide ions should be drawn larger than lithium ions.",
+        "The ions should be grouped in pairs with gaps between them.",
+        "There should be two lithium ions for each bromide ion.",
+        "Delocalized electrons should be shown among the ions."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Br⁻ has four shells and Li⁺ has one, so Br⁻ is much larger. The alternating pattern and the ratio are correct.",
+      "choiceExplanations": [
+        "Br⁻ has four shells and Li⁺ has one, so Br⁻ is much larger. The alternating pattern and the ratio are correct.",
+        "The ions form a continuous lattice.",
+        "The charges are 1+ and 1−, so the ratio is 1 to 1.",
+        "These belong in a drawing of a metal."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check pattern, ratio, and size. Two of the three are right in this drawing.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-2-3-q08",
+      "topicId": "chem-2-3",
+      "concept": "properties",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Which list ranks the compounds from lowest to highest lattice energy?",
+      "choices": [
+        "CaO, KCl, KI",
+        "KCl, KI, CaO",
+        "KI, KCl, CaO",
+        "KI, CaO, KCl"
+      ],
+      "correctAnswer": 2,
+      "explanation": "CaO has the greatest charges. KI and KCl have the same charges, and I⁻ is the larger ion, so KI is the lowest.",
+      "choiceExplanations": [
+        "This is from highest to lowest.",
+        "I⁻ is larger than Cl⁻, so KI is lower than KCl.",
+        "CaO has the greatest charges. KI and KCl have the same charges, and I⁻ is the larger ion, so KI is the lowest.",
+        "CaO has charges of 2+ and 2−, so it is the highest."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Use charge to find the highest, and then use size to order the other two.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-2-3-quick",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-3",
+      "title": "Topic 2.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-2-3-q01",
+        "chem-2-3-q02",
+        "chem-2-3-q03"
+      ]
+    },
+    {
+      "id": "chem-2-3-quiz",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-3",
+      "title": "Structure of Ionic Solids topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-2-3-q04",
+        "chem-2-3-q05",
+        "chem-2-3-q06",
+        "chem-2-3-q07",
+        "chem-2-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-lattice": {
+      "id": "the-lattice",
+      "title": "Opposites next to each other, in all directions.",
+      "section": "the-lattice",
+      "topicId": "chem-2-3"
+    },
+    "properties": {
+      "id": "properties",
+      "title": "Structure explains properties.",
+      "section": "properties",
+      "topicId": "chem-2-3"
+    }
+  },
+  "assets": {}
+}

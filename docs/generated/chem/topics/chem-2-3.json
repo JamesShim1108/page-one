@@ -1,0 +1,425 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-3",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Structure of Ionic Solids",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How ions pack into a solid, and how that structure explains the properties of salts."
+  },
+  "framework": null,
+  "contentRevision": "40b7c9818c33c615",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-2-3",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Structure of Ionic Solids",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-2-3-crystal-lattice",
+        "topicId": "chem-2-3",
+        "term": "Crystal lattice",
+        "definition": "The repeating three-dimensional arrangement of particles in a solid."
+      },
+      {
+        "id": "chem-2-3-lattice-energy",
+        "topicId": "chem-2-3",
+        "term": "Lattice energy",
+        "definition": "A measure of how strongly the ions in an ionic solid are held together."
+      },
+      {
+        "id": "chem-2-3-particulate-model",
+        "topicId": "chem-2-3",
+        "term": "Particulate model",
+        "definition": "A drawing that shows the individual particles of a substance."
+      },
+      {
+        "id": "chem-2-3-brittle",
+        "topicId": "chem-2-3",
+        "term": "Brittle",
+        "definition": "Likely to break and not to bend when a force is applied."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-lattice",
+        "title": "Opposites next to each other, in all directions.",
+        "conceptTitle": "Opposites next to each other, in all directions.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "chem-solids",
+            "alt": "Four panels. A: large negative and small positive ions alternate in a grid. B: a grid of positive ions with small electrons scattered between them. C: a grid of atoms with much smaller atoms in some of the gaps. D: a grid in which some atoms are replaced by atoms of another color and the same size.",
+            "caption": "Panel A is an ionic solid. Panels B to D belong to the next topic. Drawn by Page One.",
+            "look": {
+              "ask": "Look at panel A. What are the nearest neighbors of each positive ion?",
+              "answer": "Negative ions. The pattern keeps opposite charges close and like charges farther apart."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The ions form a periodic three-dimensional array called a crystal lattice. There are no separate molecules of NaCl. The formula gives only the ratio of ions, 1 to 1."
+          },
+          {
+            "type": "table",
+            "caption": "Checklist for drawing a particulate model",
+            "columns": [
+              "Feature",
+              "What to show"
+            ],
+            "rows": [
+              [
+                "Pattern",
+                "Cations and anions alternate"
+              ],
+              [
+                "Ratio",
+                "Matches the formula: MgCl₂ has two Cl⁻ for each Mg²⁺"
+              ],
+              [
+                "Size",
+                "Matches the ions: Cl⁻ is larger than Na⁺"
+              ],
+              [
+                "Labels",
+                "Charges on the ions, or a key"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Exam scope",
+            "text": "You do not have to know the names of particular crystal structures."
+          }
+        ],
+        "takeaway": "Alternate the charges, match the ratio, and draw the sizes correctly."
+      },
+      {
+        "id": "properties",
+        "title": "Structure explains properties.",
+        "conceptTitle": "Structure explains properties.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Lattice energy measures how strongly the ions in a solid are held together. It follows Coulomb’s law: higher charges and smaller ions give a larger lattice energy, and usually a higher melting point."
+          },
+          {
+            "type": "table",
+            "caption": "Charge and size at work",
+            "columns": [
+              "Compound",
+              "Charges",
+              "Melting point (°C)"
+            ],
+            "rows": [
+              [
+                "NaF",
+                "1+ and 1−",
+                "993"
+              ],
+              [
+                "NaCl",
+                "1+ and 1−",
+                "801"
+              ],
+              [
+                "KCl",
+                "1+ and 1−",
+                "770"
+              ],
+              [
+                "MgO",
+                "2+ and 2−",
+                "about 2,850"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Ionic solids are brittle. A push can slide one layer over by one ion. Then like charges line up and repel, and the crystal splits."
+          },
+          {
+            "type": "paragraph",
+            "text": "They do not conduct electricity as solids, because the ions cannot move. When the solid melts or dissolves, the ions are free to move and carry charge."
+          },
+          {
+            "type": "order",
+            "title": "Why a salt crystal cracks",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Opposite charges are next to each other in the crystal",
+              "A force pushes one layer sideways",
+              "Ions with the same charge come next to each other",
+              "The like charges repel",
+              "The crystal splits along the layer"
+            ],
+            "why": "Metals do not split in this way, because their electrons keep attracting the ions wherever they move."
+          }
+        ],
+        "takeaway": "Hard, brittle, high melting, and conducting only when the ions can move."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Common mistake",
+        "title": "Charge before size",
+        "body": "MgO melts far above NaF, although the ions are of similar size, because the product of the charges is four times as large. Compare charges first. Use size only when the charges are the same.",
+        "transferQuestion": "Which has the greater lattice energy, CaO or KCl? Explain.",
+        "feedback": "CaO. Its ions have charges of 2+ and 2−, and those of KCl have 1+ and 1−. Ca²⁺ and O²⁻ are also smaller than K⁺ and Cl⁻."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2",
+      "princeton"
+    ],
+    "summary": "How ions pack into a solid, and how that structure explains the properties of salts.",
+    "minutes": 9,
+    "learningGoals": [
+      "2.3.A Represent an ionic solid with a particulate model that is consistent with Coulomb’s law and the properties of the constituent ions."
+    ],
+    "bigIdea": "An ionic solid is a repeating pattern of cations and anions, arranged so that opposite charges are close and like charges are apart.",
+    "context": "You know how strongly two ions attract. A crystal has an enormous number of ions, all attracting and repelling at once."
+  },
+  "bankPath": "chem/banks/chem-2-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Chemistry Unit 2 overview",
+      "url": "https://fiveable.me/ap-chem/unit-2",
+      "note": "Checked for common mistakes, such as reading bond energy from the steep side of the curve."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Chemistry Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic lists of Units 1 and 2."
+    }
+  ],
+  "assets": {
+    "chem-solids": {
+      "id": "chem-solids",
+      "title": "Models of an ionic solid, a metal, and two alloys",
+      "file": "content/ap-chemistry/assets/solids-1100.webp",
+      "width": 1100,
+      "height": 705,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/solids-640.webp",
+          "width": 640,
+          "height": 410
+        }
+      ]
+    }
+  }
+}

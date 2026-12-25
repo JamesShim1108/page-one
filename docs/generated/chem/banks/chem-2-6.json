@@ -1,0 +1,540 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-6",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Resonance and Formal Charge",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "What to do when more than one Lewis diagram is possible."
+  },
+  "framework": null,
+  "contentRevision": "02fd2c1febceac46",
+  "questions": [
+    {
+      "id": "chem-2-6-q01",
+      "topicId": "chem-2-6",
+      "concept": "resonance",
+      "difficulty": "easy",
+      "skill": "representing-data",
+      "prompt": "Which statement about the bonds in the nitrate ion is correct?",
+      "choices": [
+        "One N–O bond is shorter than the other two.",
+        "The double bond moves quickly from one oxygen to another.",
+        "All three N–O bonds are single bonds.",
+        "All three N–O bonds have the same length."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The real ion is a blend of the three structures, so the bonds are identical.",
+      "choiceExplanations": [
+        "This would be true of a single diagram and not of the real ion.",
+        "The ion has one structure all of the time.",
+        "The average bond order is greater than 1.",
+        "The real ion is a blend of the three structures, so the bonds are identical."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Resonance is not motion. The diagrams are three descriptions of one ion.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "image",
+          "assetId": "chem-nitrate",
+          "alt": "Three Lewis diagrams of the nitrate ion in brackets, joined by double-headed arrows. In each one, the double bond from nitrogen goes to a different oxygen.",
+          "caption": "Resonance structures of the nitrate ion, drawn by Page One."
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-2-6-q02",
+      "topicId": "chem-2-6",
+      "concept": "formal-charge",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "In NH₄⁺, nitrogen has four bonds and no lone pairs. What is its formal charge?",
+      "choices": [
+        "0",
+        "+1",
+        "−1",
+        "+4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "5 valence electrons − 0 dots − 4 lines = +1.",
+      "choiceExplanations": [
+        "5 − 0 − 4 is not 0.",
+        "5 valence electrons − 0 dots − 4 lines = +1.",
+        "This is 4 − 5. Begin with the valence electrons.",
+        "Four is the number of bonds."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Subtract the dots and the lines from the number of valence electrons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-2-6-q03",
+      "topicId": "chem-2-6",
+      "concept": "resonance",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the average N–O bond order in the nitrate ion?",
+      "choices": [
+        "4/3",
+        "3/2",
+        "2",
+        "1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each diagram has 4 bonds (one double and two single) in 3 positions: 4/3.",
+      "choiceExplanations": [
+        "Each diagram has 4 bonds (one double and two single) in 3 positions: 4/3.",
+        "This would be 3 bonds in 2 positions, as in nitrite.",
+        "Only one of the three positions has a double bond in each diagram.",
+        "Each diagram also contains a double bond."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count the bonds and the positions. Nitrate has three oxygen atoms.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "image",
+          "assetId": "chem-nitrate",
+          "alt": "Three Lewis diagrams of the nitrate ion in brackets, joined by double-headed arrows. In each one, the double bond from nitrogen goes to a different oxygen.",
+          "caption": "Resonance structures of the nitrate ion, drawn by Page One."
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-2-6-q04",
+      "topicId": "chem-2-6",
+      "concept": "formal-charge",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "In one Lewis diagram, an oxygen atom has one bond and three lone pairs. What is its formal charge?",
+      "choices": [
+        "+1",
+        "0",
+        "−1",
+        "+2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "6 valence electrons − 6 dots − 1 line = −1.",
+      "choiceExplanations": [
+        "This would be an oxygen with three bonds and one lone pair.",
+        "This would be an oxygen with two bonds and two lone pairs.",
+        "6 valence electrons − 6 dots − 1 line = −1.",
+        "Three lone pairs are 6 electrons, not 3."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Count dots and not pairs: three lone pairs are six dots.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-2-6-q05",
+      "topicId": "chem-2-6",
+      "concept": "formal-charge",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "The table gives the formal charges in two valid diagrams of the same molecule. Which diagram is better, and why?",
+      "choices": [
+        "Diagram 2, because its charges add up to 0",
+        "Diagram 2, because it has more kinds of charge",
+        "Neither, because formal charges cannot be compared",
+        "Diagram 1, because all of its formal charges are 0"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both diagrams have the right total. Diagram 1 has formal charges that are closer to 0.",
+      "choiceExplanations": [
+        "Both sets add up to 0.",
+        "Formal charges should be as close to 0 as possible.",
+        "Comparing them is exactly how the better diagram is chosen.",
+        "Both diagrams have the right total. Diagram 1 has formal charges that are closer to 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A total of 0 is required of every valid diagram of a neutral molecule, so it cannot decide between them.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Formal charges in two diagrams of CO₂",
+          "columns": [
+            "Diagram",
+            "O",
+            "C",
+            "O"
+          ],
+          "rows": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "2",
+              "+1",
+              "0",
+              "−1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-6-q06",
+      "topicId": "chem-2-6",
+      "concept": "formal-charge",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Three diagrams of the cyanate ion, OCN⁻, all have complete octets. Their formal charges (O, C, N) are (−1, 0, 0), (0, 0, −1), and (+1, 0, −2). Which is best?",
+      "choices": [
+        "(0, 0, −1), because nitrogen is in group 15",
+        "(+1, 0, −2), because the charges add up to −1",
+        "(−1, 0, 0), because the −1 is on oxygen",
+        "They are equally good, because all have octets"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The first two have equally small charges. The first puts the −1 on oxygen, which is more electronegative.",
+      "choiceExplanations": [
+        "The group number is not the reason to choose. Oxygen is more electronegative than nitrogen.",
+        "All three add up to −1, and these charges are the largest.",
+        "The first two have equally small charges. The first puts the −1 on oxygen, which is more electronegative.",
+        "Formal charge is used to choose when more than one diagram has octets."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "When the sizes of the charges tie, look at which atom has the negative one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-6-q07",
+      "topicId": "chem-2-6",
+      "concept": "resonance",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "The S–O bonds in SO₃ are described by three equivalent structures, each with one double bond. In SO₂ there are two equivalent structures, each with one double bond. If only these structures are considered, which molecule has the shorter S–O bonds?",
+      "choices": [
+        "SO₂, because its average bond order is 1.5",
+        "SO₃, because it has more oxygen atoms",
+        "SO₃, because its average bond order is 3",
+        "They are equal, because each has one double bond"
+      ],
+      "correctAnswer": 0,
+      "explanation": "SO₂ has 3 bonds in 2 positions, 1.5. SO₃ has 4 bonds in 3 positions, 1.33. A higher order means a shorter bond.",
+      "choiceExplanations": [
+        "SO₂ has 3 bonds in 2 positions, 1.5. SO₃ has 4 bonds in 3 positions, 1.33. A higher order means a shorter bond.",
+        "More positions share the one extra bond, so the average order is lower.",
+        "Each S–O bond has an average order of 4/3.",
+        "The double bond is shared among a different number of positions."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the average for each molecule before you compare them.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-6-q08",
+      "topicId": "chem-2-6",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Why is it impossible to draw a Lewis diagram of NO₂ in which every atom has an octet?",
+      "choices": [
+        "Nitrogen can never have an octet.",
+        "It has an odd number of valence electrons.",
+        "Oxygen cannot form double bonds.",
+        "It has too many valence electrons."
+      ],
+      "correctAnswer": 1,
+      "explanation": "NO₂ has 5 + 2(6) = 17 valence electrons. One must be unpaired.",
+      "choiceExplanations": [
+        "Nitrogen has an octet in NH₃ and in many other molecules.",
+        "NO₂ has 5 + 2(6) = 17 valence electrons. One must be unpaired.",
+        "Oxygen forms a double bond in CO₂.",
+        "Ozone, O₃, has 18, which is more, and it has complete octets."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Octets are made of pairs. With an odd total, at least one electron is left without a partner.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-2-6-quick",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-6",
+      "title": "Topic 2.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-2-6-q01",
+        "chem-2-6-q02",
+        "chem-2-6-q03"
+      ]
+    },
+    {
+      "id": "chem-2-6-quiz",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-6",
+      "title": "Resonance and Formal Charge topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-2-6-q04",
+        "chem-2-6-q05",
+        "chem-2-6-q06",
+        "chem-2-6-q07",
+        "chem-2-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "resonance": {
+      "id": "resonance",
+      "title": "Equivalent diagrams: resonance.",
+      "section": "resonance",
+      "topicId": "chem-2-6"
+    },
+    "formal-charge": {
+      "id": "formal-charge",
+      "title": "Different diagrams: formal charge.",
+      "section": "formal-charge",
+      "topicId": "chem-2-6"
+    },
+    "limits": {
+      "id": "limits",
+      "title": "The model has limits.",
+      "section": "limits",
+      "topicId": "chem-2-6"
+    }
+  },
+  "assets": {
+    "chem-nitrate": {
+      "id": "chem-nitrate",
+      "title": "Resonance structures of the nitrate ion",
+      "file": "content/ap-chemistry/assets/nitrate-1100.webp",
+      "width": 1100,
+      "height": 285,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/nitrate-640.webp",
+          "width": 640,
+          "height": 166
+        }
+      ]
+    }
+  }
+}

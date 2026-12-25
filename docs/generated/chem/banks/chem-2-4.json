@@ -1,0 +1,532 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-4",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 4,
+    "code": "2.4",
+    "title": "Structure of Metals and Alloys",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The electron sea model of metals, and two ways to make an alloy."
+  },
+  "framework": null,
+  "contentRevision": "f585e2baab819182",
+  "questions": [
+    {
+      "id": "chem-2-4-q01",
+      "topicId": "chem-2-4",
+      "concept": "electron-sea",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which model best describes a pure metal?",
+      "choices": [
+        "Molecules held together by weak attractions",
+        "Positive and negative ions in a repeating pattern",
+        "Positive ions surrounded by delocalized electrons",
+        "Atoms joined by shared pairs in fixed directions"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The valence electrons belong to the whole solid and attract all of the positive ions.",
+      "choiceExplanations": [
+        "Metals are not made of molecules.",
+        "This describes an ionic solid.",
+        "The valence electrons belong to the whole solid and attract all of the positive ions.",
+        "This describes covalent bonding."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Both kinds of solids contain ions. In a metal, the negative charge is in the mobile electrons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-4-q02",
+      "topicId": "chem-2-4",
+      "concept": "electron-sea",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Why do metals conduct electricity as solids?",
+      "choices": [
+        "Their valence electrons can move through the solid",
+        "Their positive ions can move through the solid",
+        "They contain dissolved salts",
+        "They have very high melting points"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When a voltage is applied, the delocalized electrons flow.",
+      "choiceExplanations": [
+        "When a voltage is applied, the delocalized electrons flow.",
+        "The ions stay in the lattice.",
+        "Pure metals do not contain dissolved salts.",
+        "Some metals melt easily and still conduct. Mercury is a liquid at room temperature."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Something has to carry the charge. In a metal it is the electrons and not the ions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-4-q03",
+      "topicId": "chem-2-4",
+      "concept": "alloys",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Which panel shows a substitutional alloy?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In panel D, atoms of similar size take the places of some of the original atoms.",
+      "choiceExplanations": [
+        "This shows alternating ions in an ionic solid.",
+        "This shows a pure metal with its delocalized electrons.",
+        "Small atoms fill the gaps, so this is an interstitial alloy.",
+        "In panel D, atoms of similar size take the places of some of the original atoms."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look at where the added atoms are: in the gaps, or in the lattice positions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "image",
+          "assetId": "chem-solids",
+          "alt": "Four panels. A: large negative and small positive ions alternate in a grid. B: a grid of positive ions with small particles scattered between them. C: a grid of large atoms with much smaller atoms in some of the gaps. D: a grid in which some atoms are replaced by others of the same size.",
+          "caption": "Particulate models of four solids, drawn by Page One."
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-2-4-q04",
+      "topicId": "chem-2-4",
+      "concept": "alloys",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Based on the table, which alloy would be interstitial, and why?",
+      "choices": [
+        "Zinc in copper, because the radii are similar",
+        "Carbon in iron, because carbon atoms are much smaller",
+        "Iron in copper, because iron is a metal",
+        "Copper in zinc, because copper conducts electricity"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Carbon (77 pm) is small enough to fit between iron atoms (126 pm).",
+      "choiceExplanations": [
+        "Similar radii lead to a substitutional alloy.",
+        "Carbon (77 pm) is small enough to fit between iron atoms (126 pm).",
+        "Whether an alloy is interstitial depends on size.",
+        "Conductivity does not decide where the atoms go."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Similar” means replace. “Much smaller” means fill the gaps.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Atomic radii",
+          "columns": [
+            "Element",
+            "Radius (pm)"
+          ],
+          "rows": [
+            [
+              "Copper",
+              "128"
+            ],
+            [
+              "Zinc",
+              "134"
+            ],
+            [
+              "Iron",
+              "126"
+            ],
+            [
+              "Carbon",
+              "77"
+            ],
+            [
+              "Hydrogen",
+              "37"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-4-q05",
+      "topicId": "chem-2-4",
+      "concept": "alloys",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Why is an interstitial alloy such as steel usually harder than the pure metal?",
+      "choices": [
+        "The added atoms remove the delocalized electrons",
+        "The added atoms turn the metal into an ionic solid",
+        "The added atoms make it harder for layers to slide",
+        "The added atoms increase the space between all of the layers equally"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Atoms in the gaps get in the way of moving layers, so more force is needed to change the shape.",
+      "choiceExplanations": [
+        "Steel still has delocalized electrons and still conducts.",
+        "Steel keeps its metallic bonding.",
+        "Atoms in the gaps get in the way of moving layers, so more force is needed to change the shape.",
+        "The added atoms are in scattered gaps and do not separate whole layers."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Hardness is about how easily the layers move past each other.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-4-q06",
+      "topicId": "chem-2-4",
+      "concept": "electron-sea",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "A student draws solid magnesium as a grid of Mg²⁺ ions with 12 ions and 12 free electrons. What is wrong with the drawing?",
+      "choices": [
+        "It should show 24 electrons, to be neutral.",
+        "It should show Mg²⁻ ions, because metals gain electrons.",
+        "It should show the electrons attached to single ions.",
+        "It should show 6 electrons, one for every two ions."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each magnesium atom gives up 2 valence electrons, so 12 ions need 24 electrons.",
+      "choiceExplanations": [
+        "Each magnesium atom gives up 2 valence electrons, so 12 ions need 24 electrons.",
+        "Metals lose electrons and form positive ions.",
+        "The electrons are delocalized.",
+        "Each atom gives up two electrons."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Add up the charges: 12(2+) is 24+, which needs 24 electrons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-2-4-q07",
+      "topicId": "chem-2-4",
+      "concept": "electron-sea",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A hammer flattens a piece of copper but shatters a crystal of salt. Which explanation is best?",
+      "choices": [
+        "Copper atoms are softer than sodium and chloride ions.",
+        "Copper has no charged particles, so nothing repels.",
+        "Salt has weaker attractions than copper, so it breaks more easily.",
+        "In copper, mobile electrons still hold the layers after they shift."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both solids have layers that can be forced to shift. Only in the metal does the attraction remain afterward.",
+      "choiceExplanations": [
+        "Single particles are not soft or hard.",
+        "Copper contains positive ions and electrons.",
+        "The attractions in salt are strong. The difference is what happens when the layers shift.",
+        "Both solids have layers that can be forced to shift. Only in the metal does the attraction remain afterward."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Strength of attraction is not the whole story. Salt has a higher melting point than many metals.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-2-4-q08",
+      "topicId": "chem-2-4",
+      "concept": "alloys",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 50.0 g sample of an alloy contains 35.0 g of copper and the rest is zinc. What is the percent by mass of zinc?",
+      "choices": [
+        "70.0%",
+        "30.0%",
+        "15.0%",
+        "42.9%"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The mass of zinc is 50.0 − 35.0 = 15.0 g, and 15.0/50.0 = 30.0%.",
+      "choiceExplanations": [
+        "This is the percent of copper.",
+        "The mass of zinc is 50.0 − 35.0 = 15.0 g, and 15.0/50.0 = 30.0%.",
+        "This is the mass of zinc in grams and not a percent.",
+        "This divides the mass of zinc by the mass of copper."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Divide by the mass of the whole sample.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-2-4-quick",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-4",
+      "title": "Topic 2.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-2-4-q01",
+        "chem-2-4-q02",
+        "chem-2-4-q03"
+      ]
+    },
+    {
+      "id": "chem-2-4-quiz",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-4",
+      "title": "Structure of Metals and Alloys topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-2-4-q04",
+        "chem-2-4-q05",
+        "chem-2-4-q06",
+        "chem-2-4-q07",
+        "chem-2-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "electron-sea": {
+      "id": "electron-sea",
+      "title": "Positive ions in a sea of electrons.",
+      "section": "electron-sea",
+      "topicId": "chem-2-4"
+    },
+    "alloys": {
+      "id": "alloys",
+      "title": "Alloys: in the gaps, or in place.",
+      "section": "alloys",
+      "topicId": "chem-2-4"
+    }
+  },
+  "assets": {
+    "chem-solids": {
+      "id": "chem-solids",
+      "title": "Models of an ionic solid, a metal, and two alloys",
+      "file": "content/ap-chemistry/assets/solids-1100.webp",
+      "width": 1100,
+      "height": 705,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/solids-640.webp",
+          "width": 640,
+          "height": 410
+        }
+      ]
+    }
+  }
+}

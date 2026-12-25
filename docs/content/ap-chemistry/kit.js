@@ -15,6 +15,13 @@ const kit = courseKit({
     1.6: "Photoelectron Spectroscopy",
     1.7: "Periodic Trends",
     1.8: "Valence Electrons and Ionic Compounds",
+    2.1: "Types of Chemical Bonds",
+    2.2: "Intramolecular Force and Potential Energy",
+    2.3: "Structure of Ionic Solids",
+    2.4: "Structure of Metals and Alloys",
+    2.5: "Lewis Diagrams",
+    2.6: "Resonance and Formal Charge",
+    2.7: "VSEPR and Hybridization",
   },
   skills: {
     1: "models",
@@ -84,3 +91,18 @@ export const pes = (caption, alt, peaks) => {
     interactive: false,
   };
 };
+
+export const image = (assetId, alt, caption, look) => ({
+  type: "image",
+  assetId: `chem-${assetId}`,
+  alt,
+  caption,
+  ...(look ? { look: { ask: look[0], answer: look[1] } } : {}),
+});
+
+/**
+ * Potential energy against distance for a bond, as a Morse curve.
+ *   depth: bond energy in kJ/mol; length: bond length in pm; width: how narrow the well is
+ */
+export const well = (depth, length, width) =>
+  `${depth}*((1 - exp(-${width}*(x - ${length})))^2 - 1)`;

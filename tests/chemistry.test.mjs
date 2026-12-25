@@ -6,7 +6,7 @@ const generated = async (path) =>
   JSON.parse(await readFile(new URL(`../docs/generated/${path}`, import.meta.url)));
 const N = 6.022e23;
 
-// Calculated keys in Unit 1, worked again from the numbers in each question. Values are
+// Calculated keys, worked again from the numbers in each question. Values are
 // compared to the first number in the keyed choice, within 1%.
 const KEYS = {
   "1-1-q01": 36 / 12,
@@ -22,6 +22,12 @@ const KEYS = {
   "1-4-q07": ((57.4 - 47.6) / (60.7 - 47.6)) * 100,
   "1-4-q08": 1.8 / ((9 * 12.01) / 180.16),
   "1-6-q08": 120 - 36,
+  "2-3-q05": 6 * 2,
+  "2-4-q08": ((50 - 35) / 50) * 100,
+  "2-5-q01": 5 + 3 * 7,
+  "2-5-q03": 6 + 4 * 6 + 2,
+  "2-5-q08": (8 + 4 * 7 - 4 * 2 - 4 * 6) / 2,
+  "2-6-q02": 5 - 0 - 4,
 };
 const SUPERSCRIPTS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 
@@ -31,7 +37,7 @@ function firstNumber(text) {
   return power ? Number(power[1]) * 10 ** Number(power[2]) : Number.parseFloat(plain);
 }
 
-test("AP Chemistry Unit 1 calculated keys agree with an independent calculation", async () => {
+test("AP Chemistry calculated keys agree with an independent calculation", async () => {
   for (const [id, expected] of Object.entries(KEYS)) {
     const bank = await generated(`chem/banks/chem-${id.replace(/-q\d+$/, "")}.json`);
     const question = bank.questions.find((entry) => entry.id === `chem-${id}`);

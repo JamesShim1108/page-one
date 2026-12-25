@@ -30,6 +30,18 @@ export const sources = [
     id: "princeton",
     label: "The Princeton Review: Guide to the AP Chemistry Exam",
     url: "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
-    note: "Checked for the topic list of Unit 1.",
+    note: "Checked for the topic lists of Units 1 and 2.",
+  },
+  {
+    id: "fiveable-2",
+    label: "Fiveable: AP Chemistry Unit 2 overview",
+    url: "https://fiveable.me/ap-chem/unit-2",
+    note: "Checked for common mistakes, such as reading bond energy from the steep side of the curve.",
+  },
+  {
+    id: "albert-2",
+    label: "Albert: AP Chemistry Unit 2 cheat sheet",
+    url: "https://www.albert.io/blog/ap-chemistry-unit-2-cheat-sheet/",
+    note: "Checked for coverage of the unit’s seven topics.",
   },
 ];

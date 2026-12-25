@@ -1,0 +1,451 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-1",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Types of Chemical Bonds",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+  },
+  "framework": null,
+  "contentRevision": "c8b66f2fdaecb864",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-2-1",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Types of Chemical Bonds",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-2-1-electronegativity",
+        "topicId": "chem-2-1",
+        "term": "Electronegativity",
+        "definition": "The ability of an atom in a bond to attract the shared electrons."
+      },
+      {
+        "id": "chem-2-1-nonpolar-covalent-bond",
+        "topicId": "chem-2-1",
+        "term": "Nonpolar covalent bond",
+        "definition": "A bond in which electrons are shared equally or nearly equally."
+      },
+      {
+        "id": "chem-2-1-polar-covalent-bond",
+        "topicId": "chem-2-1",
+        "term": "Polar covalent bond",
+        "definition": "A bond in which electrons are shared unequally, giving partial charges."
+      },
+      {
+        "id": "chem-2-1-ionic-bond",
+        "topicId": "chem-2-1",
+        "term": "Ionic bond",
+        "definition": "The attraction between oppositely charged ions."
+      },
+      {
+        "id": "chem-2-1-bond-dipole",
+        "topicId": "chem-2-1",
+        "term": "Bond dipole",
+        "definition": "The separation of partial charges in a polar bond."
+      },
+      {
+        "id": "chem-2-1-delocalized-electrons",
+        "topicId": "chem-2-1",
+        "term": "Delocalized electrons",
+        "definition": "Electrons that are not tied to one atom or bond."
+      }
+    ],
+    "sections": [
+      {
+        "id": "electronegativity",
+        "title": "Electronegativity is the pull on shared electrons.",
+        "conceptTitle": "Electronegativity is the pull on shared electrons.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Electronegativity is the ability of an atom in a bond to attract the shared electrons. It increases from left to right across a period and decreases down a group."
+          },
+          {
+            "type": "paragraph",
+            "text": "Coulomb’s law explains both trends. Across a period, the nuclear charge increases while the electrons are in the same shell, so the pull is stronger. Down a group, the bonding electrons are in shells farther from the nucleus, so the pull is weaker. Fluorine is the most electronegative element."
+          },
+          {
+            "type": "table",
+            "caption": "Electronegativities of some elements",
+            "columns": [
+              "H",
+              "C",
+              "N",
+              "O",
+              "F",
+              "Na",
+              "Cl"
+            ],
+            "rows": [
+              [
+                "2.2",
+                "2.6",
+                "3.0",
+                "3.4",
+                "4.0",
+                "0.9",
+                "3.2"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "You do not need to memorize values",
+            "text": "Know the trends. If a question needs numbers, it gives them."
+          }
+        ],
+        "takeaway": "Up and to the right means more electronegative."
+      },
+      {
+        "id": "sharing",
+        "title": "From equal sharing to transfer.",
+        "conceptTitle": "From equal sharing to transfer.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Three kinds of bonds between two atoms",
+            "columns": [
+              "Bond",
+              "Electronegativities",
+              "Electrons",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Nonpolar covalent",
+                "The same or close",
+                "Shared equally",
+                "Cl–Cl, C–H"
+              ],
+              [
+                "Polar covalent",
+                "Different",
+                "Shared unequally",
+                "O–H, C–F"
+              ],
+              [
+                "Ionic",
+                "Very different, usually a metal and a nonmetal",
+                "Transferred",
+                "NaCl"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In a polar covalent bond, the more electronegative atom has a partial negative charge, δ−, and the other atom has a partial positive charge, δ+. In H–Cl, chlorine is δ−. The larger the difference, the larger the bond dipole."
+          },
+          {
+            "type": "paragraph",
+            "text": "C–H bonds are treated as nonpolar, although carbon and hydrogen differ slightly."
+          },
+          {
+            "type": "paragraph",
+            "text": "There is no sharp line between polar covalent and ionic bonds. Every polar bond has some ionic character. To classify a compound, look at its properties too: a high melting point, and conductivity when melted or dissolved, are signs of ionic bonding."
+          },
+          {
+            "type": "sort",
+            "title": "Which kind of bond?",
+            "prompt": "Use positions in the periodic table.",
+            "bins": [
+              "Nonpolar covalent",
+              "Polar covalent",
+              "Ionic",
+              "Metallic"
+            ],
+            "items": [
+              {
+                "text": "N–N in N₂",
+                "bin": 0,
+                "why": "The atoms are identical, so they share equally."
+              },
+              {
+                "text": "H–F",
+                "bin": 1,
+                "why": "Two nonmetals with quite different electronegativities."
+              },
+              {
+                "text": "K and Br in KBr",
+                "bin": 2,
+                "why": "A metal and a nonmetal."
+              },
+              {
+                "text": "Cu and Cu in copper wire",
+                "bin": 3,
+                "why": "All of the atoms are metals."
+              },
+              {
+                "text": "C–H in CH₄",
+                "bin": 0,
+                "why": "The difference is so small that it is treated as nonpolar."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Compare the pull of the two atoms. Equal is nonpolar, unequal is polar, and a transfer is ionic."
+      },
+      {
+        "id": "metallic",
+        "title": "Metals share with everyone.",
+        "conceptTitle": "Metals share with everyone.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a metallic solid, the valence electrons are delocalized. They are not held by any one atom and can move through the whole solid. Topic 2.4 uses this idea to explain the properties of metals."
+          },
+          {
+            "type": "paragraph",
+            "text": "So bonding can be described by where the valence electrons are: between two atoms (covalent), on one ion (ionic), or spread over the whole sample (metallic)."
+          }
+        ],
+        "takeaway": "In a metal, the valence electrons are delocalized."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Explain with Coulomb’s law",
+        "body": "“Oxygen is more electronegative because it is farther right” gives the trend and not the reason. Write: “Oxygen has more protons than carbon, and its valence electrons are in the same shell, so its nucleus attracts the shared electrons more strongly.”",
+        "transferQuestion": "Which bond is more polar, C–O or C–F? Give the reason.",
+        "feedback": "C–F. Fluorine is more electronegative than oxygen, so the difference from carbon is larger (1.4 compared with 0.8)."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2",
+      "princeton"
+    ],
+    "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds.",
+    "minutes": 11,
+    "learningGoals": [
+      "2.1.A Explain the relationship between the type of bonding and the properties of the elements participating in the bond."
+    ],
+    "bigIdea": "A bond is an attraction between nuclei and electrons. What changes from one bond to another is how evenly the electrons are shared.",
+    "context": "Unit 1 ended with atoms gaining and losing valence electrons. Here you look at what holds the atoms together afterward."
+  },
+  "bankPath": "chem/banks/chem-2-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Chemistry Unit 2 overview",
+      "url": "https://fiveable.me/ap-chem/unit-2",
+      "note": "Checked for common mistakes, such as reading bond energy from the steep side of the curve."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Chemistry Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic lists of Units 1 and 2."
+    }
+  ],
+  "assets": {}
+}

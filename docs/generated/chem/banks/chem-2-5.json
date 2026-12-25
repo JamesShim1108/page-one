@@ -1,0 +1,474 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-2",
+    "courseId": "chem",
+    "number": 2,
+    "title": "Compound Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "quizzes": [
+      {
+        "id": "chem-2-practice",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-2",
+            "questionIds": [
+              "chem-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-3",
+            "questionIds": [
+              "chem-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-2-6",
+            "questionIds": [
+              "chem-2-6-q03"
+            ]
+          },
+          {
+            "topicId": "chem-2-1",
+            "questionIds": [
+              "chem-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-4",
+            "questionIds": [
+              "chem-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-2-7",
+            "questionIds": [
+              "chem-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-2-5",
+            "questionIds": [
+              "chem-2-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-2-1-quiz",
+        "title": "Types of Chemical Bonds topic quiz"
+      },
+      {
+        "id": "chem-2-2-quiz",
+        "title": "Intramolecular Force and Potential Energy topic quiz"
+      },
+      {
+        "id": "chem-2-3-quiz",
+        "title": "Structure of Ionic Solids topic quiz"
+      },
+      {
+        "id": "chem-2-4-quiz",
+        "title": "Structure of Metals and Alloys topic quiz"
+      },
+      {
+        "id": "chem-2-5-quiz",
+        "title": "Lewis Diagrams topic quiz"
+      },
+      {
+        "id": "chem-2-6-quiz",
+        "title": "Resonance and Formal Charge topic quiz"
+      },
+      {
+        "id": "chem-2-7-quiz",
+        "title": "VSEPR and Hybridization topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "chem-2-1",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Types of Chemical Bonds",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-2-5",
+    "courseId": "chem",
+    "unitId": "chem-2",
+    "order": 5,
+    "code": "2.5",
+    "title": "Lewis Diagrams",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "A reliable method for drawing Lewis diagrams, with the exceptions that matter."
+  },
+  "framework": null,
+  "contentRevision": "0713c3fc6401346c",
+  "questions": [
+    {
+      "id": "chem-2-5-q01",
+      "topicId": "chem-2-5",
+      "concept": "the-method",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "How many valence electrons are in a molecule of PCl₃?",
+      "choices": [
+        "26",
+        "12",
+        "66",
+        "24"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Phosphorus has 5 and each chlorine has 7, so the total is 5 + 3(7) = 26.",
+      "choiceExplanations": [
+        "Phosphorus has 5 and each chlorine has 7, so the total is 5 + 3(7) = 26.",
+        "This adds one chlorine atom only: 5 + 7.",
+        "This adds the atomic numbers. Only valence electrons are counted.",
+        "Phosphorus has 5 valence electrons and not 3."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Multiply by the subscript. There are three chlorine atoms.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-2-5-q02",
+      "topicId": "chem-2-5",
+      "concept": "the-method",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "In the Lewis diagram of NH₃, how many lone pairs are on nitrogen?",
+      "choices": [
+        "0",
+        "2",
+        "1",
+        "3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "There are 5 + 3 = 8 valence electrons. Three bonds use 6, and the other 2 form one lone pair.",
+      "choiceExplanations": [
+        "Three bonds use 6 of the 8 electrons, so 2 remain.",
+        "Two electrons remain, and they make one pair.",
+        "There are 5 + 3 = 8 valence electrons. Three bonds use 6, and the other 2 form one lone pair.",
+        "This is the number of bonds."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Two electrons are one pair.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-5-q03",
+      "topicId": "chem-2-5",
+      "concept": "the-method",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "How many valence electrons are in the sulfate ion, SO₄²⁻?",
+      "choices": [
+        "30",
+        "28",
+        "48",
+        "32"
+      ],
+      "correctAnswer": 3,
+      "explanation": "6 + 4(6) + 2 = 32.",
+      "choiceExplanations": [
+        "This leaves out the two electrons from the charge.",
+        "The charge is negative, so electrons are added and not removed.",
+        "This adds the atomic numbers of S and four O atoms. Count only valence electrons.",
+        "6 + 4(6) + 2 = 32."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A 2− charge means two more electrons than the neutral atoms supply.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-2-5-q04",
+      "topicId": "chem-2-5",
+      "concept": "the-method",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Which describes the bonds in the Lewis diagram of N₂?",
+      "choices": [
+        "One single bond, with three lone pairs on each atom",
+        "One triple bond, with one lone pair on each atom",
+        "One double bond, with two lone pairs on each atom",
+        "One triple bond, with no lone pairs"
+      ],
+      "correctAnswer": 1,
+      "explanation": "There are 10 valence electrons. A triple bond uses 6, and one lone pair on each atom uses 4.",
+      "choiceExplanations": [
+        "This uses 14 electrons. N₂ has 10.",
+        "There are 10 valence electrons. A triple bond uses 6, and one lone pair on each atom uses 4.",
+        "This uses 12 electrons. N₂ has 10.",
+        "This uses only 6 of the 10 electrons."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check both the total and the octets. Only one choice passes both tests.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-5-q05",
+      "topicId": "chem-2-5",
+      "concept": "exceptions",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "In which molecule does the central atom have fewer than eight valence electrons?",
+      "choices": [
+        "BF₃",
+        "NF₃",
+        "CF₄",
+        "PF₅"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Boron has 3 valence electrons and forms three bonds, so it has only 6 electrons around it.",
+      "choiceExplanations": [
+        "Boron has 3 valence electrons and forms three bonds, so it has only 6 electrons around it.",
+        "Nitrogen has three bonds and one lone pair, which is an octet.",
+        "Carbon has four bonds, which is an octet.",
+        "Phosphorus has five bonds, which is ten electrons."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "BF₃ and NF₃ look alike, but nitrogen has two more valence electrons than boron.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-5-q06",
+      "topicId": "chem-2-5",
+      "concept": "exceptions",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Why can sulfur form SF₆ while oxygen cannot form OF₆?",
+      "choices": [
+        "Sulfur is more electronegative than oxygen.",
+        "Sulfur has more valence electrons than oxygen.",
+        "Oxygen can have only six electrons around it.",
+        "Sulfur is in period 3, so it can have more than eight electrons."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Elements in period 2, such as oxygen, cannot have more than eight valence electrons.",
+      "choiceExplanations": [
+        "Oxygen is more electronegative.",
+        "Both have 6.",
+        "Oxygen usually has eight.",
+        "Elements in period 2, such as oxygen, cannot have more than eight valence electrons."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The two elements are in the same group. The difference between them is the period.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-2-5-q07",
+      "topicId": "chem-2-5",
+      "concept": "the-method",
+      "difficulty": "hard",
+      "skill": "model-analysis",
+      "prompt": "A student draws CO with one double bond and two lone pairs on each atom. What is the best evaluation?",
+      "choices": [
+        "Correct, because each atom has an octet",
+        "Incorrect, because carbon cannot form a double bond",
+        "Incorrect, because it shows 12 valence electrons and CO has 10",
+        "Correct, because oxygen forms two bonds in most molecules"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Carbon supplies 4 and oxygen 6. The correct diagram has a triple bond and one lone pair on each atom.",
+      "choiceExplanations": [
+        "Each atom has 8, but the drawing uses 12 electrons and CO has 10.",
+        "Carbon forms double bonds in many molecules.",
+        "Carbon supplies 4 and oxygen 6. The correct diagram has a triple bond and one lone pair on each atom.",
+        "The total number of electrons must match first."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Octets alone are not enough. Always count the electrons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-2-5-q08",
+      "topicId": "chem-2-5",
+      "concept": "exceptions",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "How many lone pairs are on the central atom in the Lewis diagram of XeF₄?",
+      "choices": [
+        "0",
+        "2",
+        "4",
+        "12"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The total is 8 + 4(7) = 36. Bonds use 8, and lone pairs on fluorine use 24. The remaining 4 make 2 pairs on xenon.",
+      "choiceExplanations": [
+        "The four bonds and the lone pairs on fluorine use 32 of the 36 electrons.",
+        "The total is 8 + 4(7) = 36. Bonds use 8, and lone pairs on fluorine use 24. The remaining 4 make 2 pairs on xenon.",
+        "Four electrons remain, which make two pairs.",
+        "This is the number of lone pairs on all of the fluorine atoms."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "After the outer atoms are complete, all of the electrons that remain go on the central atom.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-2-5-quick",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-5",
+      "title": "Topic 2.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-2-5-q01",
+        "chem-2-5-q02",
+        "chem-2-5-q03"
+      ]
+    },
+    {
+      "id": "chem-2-5-quiz",
+      "courseId": "chem",
+      "unitId": "chem-2",
+      "topicId": "chem-2-5",
+      "title": "Lewis Diagrams topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-2-5-q04",
+        "chem-2-5-q05",
+        "chem-2-5-q06",
+        "chem-2-5-q07",
+        "chem-2-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-method": {
+      "id": "the-method",
+      "title": "Count, connect, complete, check.",
+      "section": "the-method",
+      "topicId": "chem-2-5"
+    },
+    "exceptions": {
+      "id": "exceptions",
+      "title": "Some atoms do not follow the octet rule.",
+      "section": "exceptions",
+      "topicId": "chem-2-5"
+    }
+  },
+  "assets": {}
+}
