@@ -1,0 +1,534 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-3",
+    "courseId": "apes",
+    "number": 3,
+    "title": "Populations",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "quizzes": [
+      {
+        "id": "apes-3-practice",
+        "courseId": "apes",
+        "unitId": "apes-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-3-1-quiz",
+        "title": "Generalist and Specialist Species topic quiz"
+      },
+      {
+        "id": "apes-3-2-quiz",
+        "title": "K-Selected r-Selected Species topic quiz"
+      },
+      {
+        "id": "apes-3-3-quiz",
+        "title": "Survivorship Curves topic quiz"
+      },
+      {
+        "id": "apes-3-4-quiz",
+        "title": "Carrying Capacity topic quiz"
+      },
+      {
+        "id": "apes-3-5-quiz",
+        "title": "Population Growth and Resource Availability topic quiz"
+      },
+      {
+        "id": "apes-3-6-quiz",
+        "title": "Age Structure Diagrams topic quiz"
+      },
+      {
+        "id": "apes-3-7-quiz",
+        "title": "Total Fertility Rate topic quiz"
+      },
+      {
+        "id": "apes-3-8-quiz",
+        "title": "Human Population Dynamics topic quiz"
+      },
+      {
+        "id": "apes-3-9-quiz",
+        "title": "Demographic Transition topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "apes-3-1",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Generalist and Specialist Species",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Why raccoons are everywhere and giant pandas are not."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-3-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-3-3",
+    "courseId": "apes",
+    "unitId": "apes-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Survivorship Curves",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Three curves that show when the members of a species usually die."
+  },
+  "framework": null,
+  "contentRevision": "22b04ce6d2222d87",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "apes-3-3",
+    "courseId": "apes",
+    "unitId": "apes-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Survivorship Curves",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "apes-3-3-cohort",
+        "topicId": "apes-3-3",
+        "term": "Cohort",
+        "definition": "A group of individuals born at the same time."
+      },
+      {
+        "id": "apes-3-3-survivorship-curve",
+        "topicId": "apes-3-3",
+        "term": "Survivorship curve",
+        "definition": "A graph of how many members of a cohort are alive at each age."
+      },
+      {
+        "id": "apes-3-3-type-i-curve",
+        "topicId": "apes-3-3",
+        "term": "Type I curve",
+        "definition": "A curve that shows most deaths in old age."
+      },
+      {
+        "id": "apes-3-3-type-ii-curve",
+        "topicId": "apes-3-3",
+        "term": "Type II curve",
+        "definition": "A curve that shows a steady death rate at every age."
+      },
+      {
+        "id": "apes-3-3-type-iii-curve",
+        "topicId": "apes-3-3",
+        "term": "Type III curve",
+        "definition": "A curve that shows most deaths very early in life."
+      }
+    ],
+    "sections": [
+      {
+        "id": "three-types",
+        "title": "Type I, Type II, and Type III.",
+        "conceptTitle": "Type I, Type II, and Type III.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A cohort is a group of individuals born at the same time. A survivorship curve shows how many of them are still alive at each age. The vertical axis uses a scale of 10, 100, 1,000, because the numbers change so much."
+          },
+          {
+            "type": "graph",
+            "caption": "Three survivorship curves",
+            "alt": "Three lines that begin at 1,000 survivors. Type I stays high and falls steeply at the end. Type II is a straight line that slopes down. Type III falls steeply at first and then levels off.",
+            "window": {
+              "x": [
+                0,
+                125
+              ],
+              "y": [
+                0,
+                3.3
+              ]
+            },
+            "axisLabels": {
+              "x": "age (%)",
+              "y": "survivors"
+            },
+            "ticks": {
+              "x": 20,
+              "y": [
+                {
+                  "at": 0,
+                  "label": "1"
+                },
+                {
+                  "at": 1,
+                  "label": "10"
+                },
+                {
+                  "at": 2,
+                  "label": "100"
+                },
+                {
+                  "at": 3,
+                  "label": "1,000"
+                }
+              ]
+            },
+            "curves": [
+              {
+                "through": [
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    30,
+                    2.97
+                  ],
+                  [
+                    60,
+                    2.88
+                  ],
+                  [
+                    80,
+                    2.55
+                  ],
+                  [
+                    92,
+                    1.6
+                  ],
+                  [
+                    100,
+                    0
+                  ]
+                ],
+                "label": "Type I",
+                "labelAt": 62,
+                "labelPosition": "ne"
+              },
+              {
+                "through": [
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    50,
+                    1.5
+                  ],
+                  [
+                    100,
+                    0
+                  ]
+                ],
+                "color": 2,
+                "label": "Type II",
+                "labelAt": 50,
+                "labelPosition": "ne"
+              },
+              {
+                "through": [
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    5,
+                    1.4
+                  ],
+                  [
+                    15,
+                    0.8
+                  ],
+                  [
+                    40,
+                    0.4
+                  ],
+                  [
+                    70,
+                    0.2
+                  ],
+                  [
+                    100,
+                    0
+                  ]
+                ],
+                "color": 3,
+                "label": "Type III",
+                "labelAt": 20,
+                "labelPosition": "ne"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "What each curve means",
+            "columns": [
+              "Type",
+              "When most die",
+              "Examples"
+            ],
+            "rows": [
+              [
+                "I",
+                "In old age",
+                "Humans, elephants. Often K-selected"
+              ],
+              [
+                "II",
+                "At a steady rate, at every age",
+                "Many birds, some rodents and lizards"
+              ],
+              [
+                "III",
+                "Very young. The few that survive may live a long time",
+                "Oysters, trees, most fish. Often r-selected"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "A flat part means that few are dying",
+            "text": "A steep part means that many are dying. On a Type I curve, the flat part comes first. On a Type III curve, it comes last."
+          }
+        ],
+        "takeaway": "Type I: die old. Type II: steady. Type III: die young."
+      },
+      {
+        "id": "explain-the-shape",
+        "title": "Explain the shape.",
+        "conceptTitle": "Explain the shape.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Care explains much of the difference. Parents of a Type I species protect and feed their young, so most of them survive childhood. Type III parents give little or no care, and predators eat most of the young."
+          },
+          {
+            "type": "paragraph",
+            "text": "In a Type II species, the chance of dying is about the same at any age. A robin may be caught by a cat in its first year or in its fifth."
+          },
+          {
+            "type": "sort",
+            "title": "Which type of curve?",
+            "prompt": "Match each description with a curve.",
+            "bins": [
+              "Type I",
+              "Type II",
+              "Type III"
+            ],
+            "items": [
+              {
+                "text": "An oak drops 10,000 acorns, and one becomes a tree.",
+                "bin": 2,
+                "why": "Nearly all of the losses come at the start."
+              },
+              {
+                "text": "Most calves in a herd live to old age.",
+                "bin": 0,
+                "why": "Losses are low until late in life."
+              },
+              {
+                "text": "About 40 percent of a bird population dies each year, at every age.",
+                "bin": 1,
+                "why": "The rate is constant."
+              },
+              {
+                "text": "A salmon lays 4,000 eggs, and two become adults.",
+                "bin": 2,
+                "why": "Most of the young die."
+              }
+            ]
+          }
+        ],
+        "takeaway": "More care for the young pushes the curve up at the start."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "Two topics, one story",
+        "body": "K-selected species usually have Type I or Type II curves, because parents care for a few young. r-selected species usually have Type III curves, because they have many young and give little care.",
+        "transferQuestion": "Better health care for infants spreads through a country. How would the start of its survivorship curve change?",
+        "feedback": "The first part would become flatter and stay higher, because fewer children would die. The curve would look more like Type I."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Three curves that show when the members of a species usually die.",
+    "minutes": 7,
+    "learningGoals": [
+      "ERT-3.C Explain survivorship curves."
+    ],
+    "bigIdea": "Follow a group that was born at the same time. The shape of the curve shows whether most of them die young, die old, or die at a steady rate.",
+    "context": "K-selected and r-selected species reproduce in different ways. Survivorship curves show what happens to the offspring."
+  },
+  "bankPath": "apes/banks/apes-3-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Environmental Science Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-environmental-science-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, and essential knowledge."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Environmental Science Unit 3 overview",
+      "url": "https://fiveable.me/ap-enviro/unit-3",
+      "note": "Checked for common mistakes, such as using a decimal in the rule of 70."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Environmental Science Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-environmental-science-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s nine topics."
+    }
+  ],
+  "assets": {}
+}

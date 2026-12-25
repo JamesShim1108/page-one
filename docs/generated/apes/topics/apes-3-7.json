@@ -1,0 +1,410 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-3",
+    "courseId": "apes",
+    "number": 3,
+    "title": "Populations",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "quizzes": [
+      {
+        "id": "apes-3-practice",
+        "courseId": "apes",
+        "unitId": "apes-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-3-1-quiz",
+        "title": "Generalist and Specialist Species topic quiz"
+      },
+      {
+        "id": "apes-3-2-quiz",
+        "title": "K-Selected r-Selected Species topic quiz"
+      },
+      {
+        "id": "apes-3-3-quiz",
+        "title": "Survivorship Curves topic quiz"
+      },
+      {
+        "id": "apes-3-4-quiz",
+        "title": "Carrying Capacity topic quiz"
+      },
+      {
+        "id": "apes-3-5-quiz",
+        "title": "Population Growth and Resource Availability topic quiz"
+      },
+      {
+        "id": "apes-3-6-quiz",
+        "title": "Age Structure Diagrams topic quiz"
+      },
+      {
+        "id": "apes-3-7-quiz",
+        "title": "Total Fertility Rate topic quiz"
+      },
+      {
+        "id": "apes-3-8-quiz",
+        "title": "Human Population Dynamics topic quiz"
+      },
+      {
+        "id": "apes-3-9-quiz",
+        "title": "Demographic Transition topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "apes-3-1",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Generalist and Specialist Species",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Why raccoons are everywhere and giant pandas are not."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-3-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-3-7",
+    "courseId": "apes",
+    "unitId": "apes-3",
+    "order": 7,
+    "code": "3.7",
+    "title": "Total Fertility Rate",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "The average number of children per woman, and what raises or lowers it."
+  },
+  "framework": null,
+  "contentRevision": "58736f0cf1cc44ae",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "apes-3-7",
+    "courseId": "apes",
+    "unitId": "apes-3",
+    "order": 7,
+    "code": "3.7",
+    "title": "Total Fertility Rate",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "apes-3-7-total-fertility-rate",
+        "topicId": "apes-3-7",
+        "term": "Total fertility rate",
+        "definition": "The average number of children that a woman has during her reproductive years."
+      },
+      {
+        "id": "apes-3-7-replacement-level-fertility",
+        "topicId": "apes-3-7",
+        "term": "Replacement level fertility",
+        "definition": "The TFR at which a population just replaces itself, about 2.1 in more developed countries."
+      },
+      {
+        "id": "apes-3-7-infant-mortality-rate",
+        "topicId": "apes-3-7",
+        "term": "Infant mortality rate",
+        "definition": "Deaths of babies under age 1 for every 1,000 live births."
+      }
+    ],
+    "sections": [
+      {
+        "id": "tfr",
+        "title": "What TFR measures.",
+        "conceptTitle": "What TFR measures.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Total fertility rate, or TFR, is the average number of children that a woman has during her reproductive years."
+          },
+          {
+            "type": "paragraph",
+            "text": "Replacement level is the TFR at which a population just replaces itself. In more developed countries it is about 2.1 children per woman. Two children replace the two parents, and the extra 0.1 makes up for children who die before they can have children of their own."
+          },
+          {
+            "type": "paragraph",
+            "text": "Where more children die young, replacement level is higher than 2.1."
+          },
+          {
+            "type": "table",
+            "caption": "What TFR predicts, without migration",
+            "columns": [
+              "TFR",
+              "Over time, the population will"
+            ],
+            "rows": [
+              [
+                "Above replacement level",
+                "Grow"
+              ],
+              [
+                "At replacement level",
+                "Become stable"
+              ],
+              [
+                "Below replacement level",
+                "Shrink"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "TFR and birth rate are different",
+            "text": "TFR counts children per woman over her life. Birth rate counts births per 1,000 people in one year. A country with few young women can have a low birth rate and a high TFR."
+          }
+        ],
+        "takeaway": "Above 2.1, a population grows over time. Below 2.1, it shrinks."
+      },
+      {
+        "id": "what-changes-it",
+        "title": "What raises or lowers TFR.",
+        "conceptTitle": "What raises or lowers TFR.",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Raises TFR, or lowers it?",
+            "prompt": "Decide how each change usually affects total fertility rate.",
+            "bins": [
+              "Raises TFR",
+              "Lowers TFR"
+            ],
+            "items": [
+              {
+                "text": "More girls finish secondary school.",
+                "bin": 1,
+                "why": "Women who stay in school longer usually have their first child later and have fewer children."
+              },
+              {
+                "text": "Family planning becomes easy to get.",
+                "bin": 1,
+                "why": "People can choose when to have children and how many to have."
+              },
+              {
+                "text": "Women usually marry at 16.",
+                "bin": 0,
+                "why": "There are more years in which to have children."
+              },
+              {
+                "text": "More babies survive their first year.",
+                "bin": 1,
+                "why": "Parents have fewer children when they expect them to live."
+              },
+              {
+                "text": "Families need children to work on farms and to care for them in old age.",
+                "bin": 0,
+                "why": "Children help to support the family."
+              },
+              {
+                "text": "The government pays families for each new child.",
+                "bin": 0,
+                "why": "This is a policy that encourages births."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Infant mortality rate is the number of babies who die before age 1 for every 1,000 live births. It falls when mothers and babies have clean water, good food, and health care. When it falls, TFR usually falls some years later."
+          },
+          {
+            "type": "paragraph",
+            "text": "Governments can influence TFR. Some encourage larger families with payments, child care, or paid leave. Others have encouraged smaller families through education, health services, or limits."
+          }
+        ],
+        "takeaway": "Education and health care for women and children are the strongest forces that lower TFR."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Explain the link, step by step",
+        "body": "“Education lowers TFR” is only a claim. Add the reason: women who stay in school longer often start work and have their first child later, so they have fewer years in which to have children.",
+        "transferQuestion": "How can better health care for babies lead to a lower TFR?",
+        "feedback": "When more babies survive, parents do not need to have extra children to be sure that some will live, so they choose to have fewer."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "The average number of children per woman, and what raises or lowers it.",
+    "minutes": 7,
+    "learningGoals": [
+      "EIN-1.B Explain factors that affect total fertility rate in human populations."
+    ],
+    "bigIdea": "The number of children that families have depends largely on education, health care, and opportunity.",
+    "context": "Topic 3.6 showed what a wide base means. This topic explains why some countries have one."
+  },
+  "bankPath": "apes/banks/apes-3-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Environmental Science Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-environmental-science-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, and essential knowledge."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Environmental Science Unit 3 overview",
+      "url": "https://fiveable.me/ap-enviro/unit-3",
+      "note": "Checked for common mistakes, such as using a decimal in the rule of 70."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Environmental Science Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-environmental-science-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s nine topics."
+    }
+  ],
+  "assets": {}
+}

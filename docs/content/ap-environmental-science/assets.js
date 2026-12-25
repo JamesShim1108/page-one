@@ -90,4 +90,15 @@ export const assets = [
       },
     ],
   },
+  {
+    id: "apes-age-structure",
+    title: "Three age structure diagrams",
+    file: "./assets/age-structure-1100.webp",
+    width: 1100,
+    height: 570,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/age-structure-640.webp", width: 640, height: 332 }],
+  },
 ];

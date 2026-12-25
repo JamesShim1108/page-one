@@ -1,0 +1,434 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-3",
+    "courseId": "apes",
+    "number": 3,
+    "title": "Populations",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "quizzes": [
+      {
+        "id": "apes-3-practice",
+        "courseId": "apes",
+        "unitId": "apes-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-3-1-quiz",
+        "title": "Generalist and Specialist Species topic quiz"
+      },
+      {
+        "id": "apes-3-2-quiz",
+        "title": "K-Selected r-Selected Species topic quiz"
+      },
+      {
+        "id": "apes-3-3-quiz",
+        "title": "Survivorship Curves topic quiz"
+      },
+      {
+        "id": "apes-3-4-quiz",
+        "title": "Carrying Capacity topic quiz"
+      },
+      {
+        "id": "apes-3-5-quiz",
+        "title": "Population Growth and Resource Availability topic quiz"
+      },
+      {
+        "id": "apes-3-6-quiz",
+        "title": "Age Structure Diagrams topic quiz"
+      },
+      {
+        "id": "apes-3-7-quiz",
+        "title": "Total Fertility Rate topic quiz"
+      },
+      {
+        "id": "apes-3-8-quiz",
+        "title": "Human Population Dynamics topic quiz"
+      },
+      {
+        "id": "apes-3-9-quiz",
+        "title": "Demographic Transition topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "apes-3-1",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Generalist and Specialist Species",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Why raccoons are everywhere and giant pandas are not."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-3-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-3-4",
+    "courseId": "apes",
+    "unitId": "apes-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Carrying Capacity",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How many individuals a place can support, and what happens when there are more."
+  },
+  "framework": null,
+  "contentRevision": "a88246872a1232c0",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "apes-3-4",
+    "courseId": "apes",
+    "unitId": "apes-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Carrying Capacity",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "apes-3-4-carrying-capacity",
+        "topicId": "apes-3-4",
+        "term": "Carrying capacity",
+        "definition": "The largest population that an environment can support over a long time."
+      },
+      {
+        "id": "apes-3-4-overshoot",
+        "topicId": "apes-3-4",
+        "term": "Overshoot",
+        "definition": "The state of a population that is above its carrying capacity."
+      },
+      {
+        "id": "apes-3-4-dieback",
+        "topicId": "apes-3-4",
+        "term": "Dieback",
+        "definition": "A sharp fall in a population after overshoot."
+      },
+      {
+        "id": "apes-3-4-limiting-resource",
+        "topicId": "apes-3-4",
+        "term": "Limiting resource",
+        "definition": "The resource that runs out first and limits a population."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-limit",
+        "title": "K is a limit set by resources.",
+        "conceptTitle": "K is a limit set by resources.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Carrying capacity, or K, is the largest population that an environment can support over a long time. It is set by the resource that runs out first, such as food, water, shelter, or space."
+          },
+          {
+            "type": "paragraph",
+            "text": "K is not the size of the population. The population may be above or below it. K can also change: a drought lowers it, and a wet year may raise it."
+          },
+          {
+            "type": "graph",
+            "caption": "Change the carrying capacity",
+            "alt": "An S-shaped curve that rises slowly, then quickly, and then levels off at a dashed horizontal line that marks the carrying capacity. A slider raises or lowers the line.",
+            "window": {
+              "x": [
+                0,
+                20
+              ],
+              "y": [
+                0,
+                1100
+              ]
+            },
+            "axisLabels": {
+              "x": "years",
+              "y": "deer"
+            },
+            "ticks": {
+              "x": 5,
+              "y": 200
+            },
+            "sliders": [
+              {
+                "name": "K",
+                "label": "Carrying capacity",
+                "min": 300,
+                "max": 1000,
+                "step": 100,
+                "value": 800
+              }
+            ],
+            "functions": [
+              {
+                "expr": "K/(1 + (K/20 - 1)*exp(-0.7*x))"
+              }
+            ],
+            "asymptotes": [
+              {
+                "y": "K"
+              }
+            ]
+          }
+        ],
+        "takeaway": "K depends on the environment. It is the number that the resources can support."
+      },
+      {
+        "id": "overshoot",
+        "title": "Overshoot, and then dieback.",
+        "conceptTitle": "Overshoot, and then dieback.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When a population goes above K, it is in overshoot. This often happens when it grows quickly, because births go on for a while after food becomes short. Then many individuals starve or get sick, and numbers fall sharply. This fall is a dieback."
+          },
+          {
+            "type": "order",
+            "title": "Reindeer on a small island",
+            "prompt": "Put the events in order.",
+            "steps": [
+              "A few reindeer are brought to an island with thick lichen and no predators",
+              "Food is plentiful, and the herd grows quickly",
+              "The herd grows past the carrying capacity",
+              "The reindeer eat the lichen faster than it can grow back",
+              "Most of the herd starves in a hard winter"
+            ],
+            "why": "This happened on St. Matthew Island in Alaska. A herd of 29 in 1944 grew to about 6,000 by 1963, and only 42 were alive in 1966."
+          },
+          {
+            "type": "callout",
+            "title": "Overshoot can lower K",
+            "text": "When animals eat plants down to the roots, less food grows the next year. So the carrying capacity after a dieback may be lower than it was before."
+          },
+          {
+            "type": "sort",
+            "title": "What does it do to the carrying capacity?",
+            "prompt": "Decide how each change affects K for deer in a forest.",
+            "bins": [
+              "Raises K",
+              "Lowers K",
+              "Does not change K"
+            ],
+            "items": [
+              {
+                "text": "A fire kills most of the plants that deer eat.",
+                "bin": 1,
+                "why": "There is less food."
+              },
+              {
+                "text": "A mild, wet spring makes more plants grow.",
+                "bin": 0,
+                "why": "There is more food."
+              },
+              {
+                "text": "Hunters remove 50 deer.",
+                "bin": 2,
+                "why": "The population is smaller, but the resources are the same."
+              },
+              {
+                "text": "Half of the forest is paved.",
+                "bin": 1,
+                "why": "There is less habitat."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Overshoot means above K. Dieback is the crash that follows."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Tell the whole story of a crash",
+        "body": "To explain a dieback, connect three steps: the population went above K, a named resource was used up, and deaths rose or births fell. Leaving out the resource can cost the point.",
+        "transferQuestion": "Fish in a pond increase from 100 to 900, and then fall to 200. What probably happened?",
+        "feedback": "The population overshot its carrying capacity. The fish used up food or oxygen, and many died."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How many individuals a place can support, and what happens when there are more.",
+    "minutes": 8,
+    "learningGoals": [
+      "ERT-3.D Describe carrying capacity.",
+      "ERT-3.E Describe the impact of carrying capacity on ecosystems."
+    ],
+    "bigIdea": "A place has only so much food, water, and space. A population can go past that limit for a while, but not for long.",
+    "context": "K-selected species are named for K, the carrying capacity. This topic explains what K is."
+  },
+  "bankPath": "apes/banks/apes-3-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Environmental Science Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-environmental-science-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, and essential knowledge."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Environmental Science Unit 3 overview",
+      "url": "https://fiveable.me/ap-enviro/unit-3",
+      "note": "Checked for common mistakes, such as using a decimal in the rule of 70."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Environmental Science Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-environmental-science-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s nine topics."
+    }
+  ],
+  "assets": {}
+}

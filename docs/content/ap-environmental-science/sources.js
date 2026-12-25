@@ -50,4 +50,22 @@ export const sources = [
     url: "https://www.albert.io/blog/ecological-succession-ap-environmental-science-review/",
     note: "Checked for how the two types of succession are compared.",
   },
+  {
+    id: "fiveable-3",
+    label: "Fiveable: AP Environmental Science Unit 3 overview",
+    url: "https://fiveable.me/ap-enviro/unit-3",
+    note: "Checked for common mistakes, such as using a decimal in the rule of 70.",
+  },
+  {
+    id: "albert-3",
+    label: "Albert: AP Environmental Science Unit 3 cheat sheet",
+    url: "https://www.albert.io/blog/ap-environmental-science-unit-3-cheat-sheet/",
+    note: "Checked for coverage of the unit’s nine topics.",
+  },
+  {
+    id: "albert-population",
+    label: "Albert: Human population dynamics, AP Environmental Science review",
+    url: "https://www.albert.io/blog/human-population-dynamics-ap-environmental-science-review/",
+    note: "Checked for how the rule of 70 and Malthusian theory are taught.",
+  },
 ];

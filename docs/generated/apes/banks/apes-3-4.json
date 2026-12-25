@@ -1,0 +1,581 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-3",
+    "courseId": "apes",
+    "number": 3,
+    "title": "Populations",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "quizzes": [
+      {
+        "id": "apes-3-practice",
+        "courseId": "apes",
+        "unitId": "apes-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-3-1-quiz",
+        "title": "Generalist and Specialist Species topic quiz"
+      },
+      {
+        "id": "apes-3-2-quiz",
+        "title": "K-Selected r-Selected Species topic quiz"
+      },
+      {
+        "id": "apes-3-3-quiz",
+        "title": "Survivorship Curves topic quiz"
+      },
+      {
+        "id": "apes-3-4-quiz",
+        "title": "Carrying Capacity topic quiz"
+      },
+      {
+        "id": "apes-3-5-quiz",
+        "title": "Population Growth and Resource Availability topic quiz"
+      },
+      {
+        "id": "apes-3-6-quiz",
+        "title": "Age Structure Diagrams topic quiz"
+      },
+      {
+        "id": "apes-3-7-quiz",
+        "title": "Total Fertility Rate topic quiz"
+      },
+      {
+        "id": "apes-3-8-quiz",
+        "title": "Human Population Dynamics topic quiz"
+      },
+      {
+        "id": "apes-3-9-quiz",
+        "title": "Demographic Transition topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "apes-3-1",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Generalist and Specialist Species",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Why raccoons are everywhere and giant pandas are not."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-3-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-3-4",
+    "courseId": "apes",
+    "unitId": "apes-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Carrying Capacity",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How many individuals a place can support, and what happens when there are more."
+  },
+  "framework": null,
+  "contentRevision": "a88246872a1232c0",
+  "questions": [
+    {
+      "id": "apes-3-4-q01",
+      "topicId": "apes-3-4",
+      "concept": "the-limit",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What does the carrying capacity of a habitat describe?",
+      "choices": [
+        "The size of the population right now",
+        "The largest population it can support over time",
+        "The number of species that live there",
+        "The fastest rate at which a population can grow"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Carrying capacity depends on the resources that a habitat provides year after year.",
+      "choiceExplanations": [
+        "The population may be above or below the carrying capacity.",
+        "Carrying capacity depends on the resources that a habitat provides year after year.",
+        "This is species richness.",
+        "This is biotic potential."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "K is a property of the environment. The population moves around it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-4-q02",
+      "topicId": "apes-3-4",
+      "concept": "overshoot",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "A population is larger than its carrying capacity. What is this called?",
+      "choices": [
+        "Overshoot",
+        "Dieback",
+        "Logistic growth",
+        "Succession"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The population has gone past the number that its resources can support.",
+      "choiceExplanations": [
+        "The population has gone past the number that its resources can support.",
+        "This is the fall that comes after.",
+        "This describes growth that slows as it nears K.",
+        "This is a change in the species of a community over time."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "First comes the overshoot, and then comes the dieback.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-4-q03",
+      "topicId": "apes-3-4",
+      "concept": "the-limit",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which change would raise the carrying capacity for rabbits in a meadow?",
+      "choices": [
+        "More foxes move into the meadow.",
+        "A road is built through the meadow.",
+        "A drought lasts all summer.",
+        "More of the grasses that rabbits eat grow there."
+      ],
+      "correctAnswer": 3,
+      "explanation": "More food can support more rabbits over time.",
+      "choiceExplanations": [
+        "Predators make the population smaller, but they do not add resources.",
+        "This removes habitat.",
+        "This reduces the plants that rabbits eat.",
+        "More food can support more rabbits over time."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a change in resources and not in the number of rabbits.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-4-q04",
+      "topicId": "apes-3-4",
+      "concept": "overshoot",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Based on the table, what most likely happened between 2016 and 2018?",
+      "choices": [
+        "The carrying capacity rose above 720.",
+        "The deer began to reproduce more quickly.",
+        "Many deer died because the herd had passed its carrying capacity.",
+        "The herd grew at a steady rate."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The herd grew quickly to 720 and then lost more than half of its members, which is overshoot and dieback.",
+      "choiceExplanations": [
+        "Then the herd would not have crashed.",
+        "Faster reproduction would not cause a fall in numbers.",
+        "The herd grew quickly to 720 and then lost more than half of its members, which is overshoot and dieback.",
+        "It fell from 720 to 310."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Name the event that comes just before a crash. It is overshoot.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Deer on an island (data made up for practice)",
+          "columns": [
+            "Year",
+            "2010",
+            "2012",
+            "2014",
+            "2016",
+            "2018",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Deer",
+              "40",
+              "130",
+              "390",
+              "720",
+              "310",
+              "330"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-3-4-q05",
+      "topicId": "apes-3-4",
+      "concept": "overshoot",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Based on the table, what was the percent decrease in the number of deer from 2016 to 2018?",
+      "choices": [
+        "43%",
+        "57%",
+        "132%",
+        "410%"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(720 − 310)/720 × 100% = 410/720 × 100% = 57%.",
+      "choiceExplanations": [
+        "This is the percent that was left. The question asks for the decrease.",
+        "(720 − 310)/720 × 100% = 410/720 × 100% = 57%.",
+        "This divides by the new value. Divide by the original, 720.",
+        "This is the number of deer that were lost and not a percent."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Divide the change by the starting value.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Deer on an island (data made up for practice)",
+          "columns": [
+            "Year",
+            "2010",
+            "2012",
+            "2014",
+            "2016",
+            "2018",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Deer",
+              "40",
+              "130",
+              "390",
+              "720",
+              "310",
+              "330"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-3-4-q06",
+      "topicId": "apes-3-4",
+      "concept": "the-limit",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Based on the table, which is the best estimate of the carrying capacity of the island after 2018?",
+      "choices": [
+        "About 720 deer",
+        "About 40 deer",
+        "About 1,900 deer",
+        "About 320 deer"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The herd is steady at 310 to 330, which suggests that the island can support about that many.",
+      "choiceExplanations": [
+        "The herd could not stay at this size.",
+        "This is the size of the herd at the start, when resources were plentiful.",
+        "This is close to the sum of all of the counts.",
+        "The herd is steady at 310 to 330, which suggests that the island can support about that many."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Carrying capacity is where a population levels off, and not where it peaks.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Deer on an island (data made up for practice)",
+          "columns": [
+            "Year",
+            "2010",
+            "2012",
+            "2014",
+            "2016",
+            "2018",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Deer",
+              "40",
+              "130",
+              "390",
+              "720",
+              "310",
+              "330"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-3-4-q07",
+      "topicId": "apes-3-4",
+      "concept": "overshoot",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "After a dieback, a habitat’s carrying capacity is often lower than it was before the overshoot. Why?",
+      "choices": [
+        "The animals damaged the resources that they depend on.",
+        "Fewer animals are left, so K must be smaller.",
+        "The surviving animals eat more than before.",
+        "Carrying capacity falls every year in all habitats."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Overgrazed plants grow back slowly, so there is less food each year for some time.",
+      "choiceExplanations": [
+        "Overgrazed plants grow back slowly, so there is less food each year for some time.",
+        "K depends on resources and not on the number of animals.",
+        "The number that can be supported depends on how much food grows.",
+        "It rises and falls with resources."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Keep the two ideas apart: how many animals there are, and how many can be supported.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-4-q08",
+      "topicId": "apes-3-4",
+      "concept": "the-limit",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "A park has 900 elk and a carrying capacity of 600. Which plan would bring the population close to K while protecting the habitat?",
+      "choices": [
+        "Bring in food each winter so that all 900 survive.",
+        "Move 300 elk into a fenced corner of the park.",
+        "Allow a limited hunt until about 600 remain.",
+        "Remove the wolves so that more calves survive."
+      ],
+      "correctAnswer": 2,
+      "explanation": "With about 600 elk, the plants can grow back as fast as they are eaten.",
+      "choiceExplanations": [
+        "More elk would go on overgrazing the plants.",
+        "They would still depend on the resources of the park.",
+        "With about 600 elk, the plants can grow back as fast as they are eaten.",
+        "This would make the population even larger."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the choice that lowers the number of elk and does not add pressure on the plants.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-3-4-quick",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "topicId": "apes-3-4",
+      "title": "Topic 3.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-3-4-q01",
+        "apes-3-4-q02",
+        "apes-3-4-q03"
+      ]
+    },
+    {
+      "id": "apes-3-4-quiz",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "topicId": "apes-3-4",
+      "title": "Carrying Capacity topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-3-4-q04",
+        "apes-3-4-q05",
+        "apes-3-4-q06",
+        "apes-3-4-q07",
+        "apes-3-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-limit": {
+      "id": "the-limit",
+      "title": "K is a limit set by resources.",
+      "section": "the-limit",
+      "topicId": "apes-3-4"
+    },
+    "overshoot": {
+      "id": "overshoot",
+      "title": "Overshoot, and then dieback.",
+      "section": "overshoot",
+      "topicId": "apes-3-4"
+    }
+  },
+  "assets": {}
+}

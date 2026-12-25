@@ -1,0 +1,583 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-3",
+    "courseId": "apes",
+    "number": 3,
+    "title": "Populations",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "quizzes": [
+      {
+        "id": "apes-3-practice",
+        "courseId": "apes",
+        "unitId": "apes-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-3-1-quiz",
+        "title": "Generalist and Specialist Species topic quiz"
+      },
+      {
+        "id": "apes-3-2-quiz",
+        "title": "K-Selected r-Selected Species topic quiz"
+      },
+      {
+        "id": "apes-3-3-quiz",
+        "title": "Survivorship Curves topic quiz"
+      },
+      {
+        "id": "apes-3-4-quiz",
+        "title": "Carrying Capacity topic quiz"
+      },
+      {
+        "id": "apes-3-5-quiz",
+        "title": "Population Growth and Resource Availability topic quiz"
+      },
+      {
+        "id": "apes-3-6-quiz",
+        "title": "Age Structure Diagrams topic quiz"
+      },
+      {
+        "id": "apes-3-7-quiz",
+        "title": "Total Fertility Rate topic quiz"
+      },
+      {
+        "id": "apes-3-8-quiz",
+        "title": "Human Population Dynamics topic quiz"
+      },
+      {
+        "id": "apes-3-9-quiz",
+        "title": "Demographic Transition topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "apes-3-1",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Generalist and Specialist Species",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Why raccoons are everywhere and giant pandas are not."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-3-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-3-3",
+    "courseId": "apes",
+    "unitId": "apes-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Survivorship Curves",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Three curves that show when the members of a species usually die."
+  },
+  "framework": null,
+  "contentRevision": "22b04ce6d2222d87",
+  "questions": [
+    {
+      "id": "apes-3-3-q01",
+      "topicId": "apes-3-3",
+      "concept": "three-types",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "On which type of survivorship curve do most individuals die very young?",
+      "choices": [
+        "Type I",
+        "Type II",
+        "Type III",
+        "All three types"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Type III curve falls steeply at the start and then levels off.",
+      "choiceExplanations": [
+        "On this curve, most deaths come in old age.",
+        "On this curve, the death rate is steady.",
+        "A Type III curve falls steeply at the start and then levels off.",
+        "The three types differ in exactly this way."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "I is for the old, and III is for the young.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "apes-3-3-q02",
+      "topicId": "apes-3-3",
+      "concept": "three-types",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which organism most likely has a Type I survivorship curve?",
+      "choices": [
+        "An oyster",
+        "An elephant",
+        "A dandelion",
+        "A cod"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Elephants care for a few young, and most of them live to old age.",
+      "choiceExplanations": [
+        "Most young oysters die, which is Type III.",
+        "Elephants care for a few young, and most of them live to old age.",
+        "Most of its seeds die, which is Type III.",
+        "Most of its eggs and young die, which is Type III."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for a species with few young and a lot of care.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-3-q03",
+      "topicId": "apes-3-3",
+      "concept": "three-types",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "A survivorship curve is a straight line that slopes down on a scale of 1, 10, 100, and 1,000. What does this show?",
+      "choices": [
+        "No members die until old age.",
+        "Most members die in their first weeks.",
+        "The population is not changing in size.",
+        "The chance of dying is about the same at every age."
+      ],
+      "correctAnswer": 3,
+      "explanation": "This is a Type II curve. The same fraction of the survivors dies in each time period.",
+      "choiceExplanations": [
+        "This would be a flat line at first, as in Type I.",
+        "This would be a steep drop at first, as in Type III.",
+        "The curve follows one cohort and not the whole population.",
+        "This is a Type II curve. The same fraction of the survivors dies in each time period."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Straight means steady. Look for “the same at every age.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "apes-3-3-q04",
+      "topicId": "apes-3-3",
+      "concept": "three-types",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Based on the table, which species has a Type III curve?",
+      "choices": [
+        "Species C",
+        "Species A",
+        "Species B",
+        "None of the three"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Only 9 of 1,000 are alive after the first quarter of the life span, and few of those die later.",
+      "choiceExplanations": [
+        "Only 9 of 1,000 are alive after the first quarter of the life span, and few of those die later.",
+        "Most of its members are alive at 75 percent of the life span.",
+        "Its numbers fall by about the same fraction in each period.",
+        "One of them loses almost all of its members at the start."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look at the first drop. In a Type III species, it is by far the largest.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Survivors from three cohorts of 1,000 (data made up for practice)",
+          "columns": [
+            "Age (% of life span)",
+            "0",
+            "25",
+            "50",
+            "75",
+            "100"
+          ],
+          "rows": [
+            [
+              "Species A",
+              "1,000",
+              "975",
+              "940",
+              "790",
+              "0"
+            ],
+            [
+              "Species B",
+              "1,000",
+              "178",
+              "32",
+              "6",
+              "1"
+            ],
+            [
+              "Species C",
+              "1,000",
+              "9",
+              "6",
+              "4",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-3-3-q05",
+      "topicId": "apes-3-3",
+      "concept": "explain-the-shape",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Based on the table, what percent of species A dies in the last quarter of the life span?",
+      "choices": [
+        "21%",
+        "0%",
+        "79%",
+        "15%"
+      ],
+      "correctAnswer": 2,
+      "explanation": "790 of the original 1,000 die between 75 and 100 percent of the life span, which is 79%.",
+      "choiceExplanations": [
+        "This is the percent that has died by the 75 percent point.",
+        "The numbers fall from 790 to 0.",
+        "790 of the original 1,000 die between 75 and 100 percent of the life span, which is 79%.",
+        "This is the percent that dies in the third quarter."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the two values at the ends of the last quarter, and subtract.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Survivors from three cohorts of 1,000 (data made up for practice)",
+          "columns": [
+            "Age (% of life span)",
+            "0",
+            "25",
+            "50",
+            "75",
+            "100"
+          ],
+          "rows": [
+            [
+              "Species A",
+              "1,000",
+              "975",
+              "940",
+              "790",
+              "0"
+            ],
+            [
+              "Species B",
+              "1,000",
+              "178",
+              "32",
+              "6",
+              "1"
+            ],
+            [
+              "Species C",
+              "1,000",
+              "9",
+              "6",
+              "4",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-3-3-q06",
+      "topicId": "apes-3-3",
+      "concept": "explain-the-shape",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Which explanation best accounts for a Type III curve?",
+      "choices": [
+        "Parents protect a small number of young.",
+        "Many young are produced, and they receive little care.",
+        "Adults are more likely to die than young are.",
+        "Predators attack all ages equally."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Without care, most of the young are eaten or starve, and only a few become adults.",
+      "choiceExplanations": [
+        "This leads to a Type I curve.",
+        "Without care, most of the young are eaten or starve, and only a few become adults.",
+        "On a Type III curve, the young are much more likely to die.",
+        "This leads to a Type II curve."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The steep part of the curve is at the start, so the explanation must be about the young.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-3-q07",
+      "topicId": "apes-3-3",
+      "concept": "three-types",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "A species has a Type III curve. Which statement about an individual that has survived its early life is most accurate?",
+      "choices": [
+        "It will probably die within days.",
+        "It has the same chance of dying as a newborn.",
+        "It must belong to a different species.",
+        "It has a good chance of living for a long time."
+      ],
+      "correctAnswer": 3,
+      "explanation": "After the steep drop, the curve levels off, so few of the survivors die in each later period.",
+      "choiceExplanations": [
+        "The curve is almost flat after the early losses.",
+        "Newborns are much more likely to die.",
+        "Every species has some survivors.",
+        "After the steep drop, the curve levels off, so few of the survivors die in each later period."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Read the part of the curve that matches the age in the question.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-3-q08",
+      "topicId": "apes-3-3",
+      "concept": "explain-the-shape",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "Sea turtles have a Type III curve. A group can protect nests on beaches or can reduce the number of adults caught in fishing nets. Which argument for protecting adults is the strongest?",
+      "choices": [
+        "Few turtles reach adulthood, so each adult lost is hard to replace.",
+        "Adults are more likely to die of natural causes than hatchlings are.",
+        "Protecting nests has no effect on the number of hatchlings.",
+        "Adults need protection because parents care for the hatchlings."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Perhaps one hatchling in a thousand becomes an adult, and that adult may reproduce for decades.",
+      "choiceExplanations": [
+        "Perhaps one hatchling in a thousand becomes an adult, and that adult may reproduce for decades.",
+        "On a Type III curve, the young are much more likely to die.",
+        "It does increase the number of hatchlings.",
+        "Sea turtles give no care after the eggs are laid."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Use the shape of the curve. It says how rare adults are.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-3-3-quick",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "topicId": "apes-3-3",
+      "title": "Topic 3.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-3-3-q01",
+        "apes-3-3-q02",
+        "apes-3-3-q03"
+      ]
+    },
+    {
+      "id": "apes-3-3-quiz",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "topicId": "apes-3-3",
+      "title": "Survivorship Curves topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-3-3-q04",
+        "apes-3-3-q05",
+        "apes-3-3-q06",
+        "apes-3-3-q07",
+        "apes-3-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "three-types": {
+      "id": "three-types",
+      "title": "Type I, Type II, and Type III.",
+      "section": "three-types",
+      "topicId": "apes-3-3"
+    },
+    "explain-the-shape": {
+      "id": "explain-the-shape",
+      "title": "Explain the shape.",
+      "section": "explain-the-shape",
+      "topicId": "apes-3-3"
+    }
+  },
+  "assets": {}
+}

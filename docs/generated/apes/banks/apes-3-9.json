@@ -1,0 +1,561 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-3",
+    "courseId": "apes",
+    "number": 3,
+    "title": "Populations",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "quizzes": [
+      {
+        "id": "apes-3-practice",
+        "courseId": "apes",
+        "unitId": "apes-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-3-1-quiz",
+        "title": "Generalist and Specialist Species topic quiz"
+      },
+      {
+        "id": "apes-3-2-quiz",
+        "title": "K-Selected r-Selected Species topic quiz"
+      },
+      {
+        "id": "apes-3-3-quiz",
+        "title": "Survivorship Curves topic quiz"
+      },
+      {
+        "id": "apes-3-4-quiz",
+        "title": "Carrying Capacity topic quiz"
+      },
+      {
+        "id": "apes-3-5-quiz",
+        "title": "Population Growth and Resource Availability topic quiz"
+      },
+      {
+        "id": "apes-3-6-quiz",
+        "title": "Age Structure Diagrams topic quiz"
+      },
+      {
+        "id": "apes-3-7-quiz",
+        "title": "Total Fertility Rate topic quiz"
+      },
+      {
+        "id": "apes-3-8-quiz",
+        "title": "Human Population Dynamics topic quiz"
+      },
+      {
+        "id": "apes-3-9-quiz",
+        "title": "Demographic Transition topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "apes-3-1",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Generalist and Specialist Species",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Why raccoons are everywhere and giant pandas are not."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-3-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-3-9",
+    "courseId": "apes",
+    "unitId": "apes-3",
+    "order": 9,
+    "code": "3.9",
+    "title": "Demographic Transition",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Why populations grow quickly as countries industrialize, and why the growth slows."
+  },
+  "framework": null,
+  "contentRevision": "5ff284420300f38e",
+  "questions": [
+    {
+      "id": "apes-3-9-q01",
+      "topicId": "apes-3-9",
+      "concept": "four-stages",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "In which stage of the demographic transition are birth and death rates both high?",
+      "choices": [
+        "Stage 2",
+        "Stage 3",
+        "Stage 1",
+        "Stage 4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In a preindustrial society, many children are born, and many people die young.",
+      "choiceExplanations": [
+        "In stage 2, the death rate falls.",
+        "In stage 3, the birth rate falls.",
+        "In a preindustrial society, many children are born, and many people die young.",
+        "In stage 4, both rates are low."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The story starts with both high and ends with both low.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-9-q02",
+      "topicId": "apes-3-9",
+      "concept": "four-stages",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Why does the population grow so quickly in stage 2?",
+      "choices": [
+        "The death rate falls while the birth rate stays high.",
+        "The birth rate rises to a new high.",
+        "Both rates fall at the same time.",
+        "Families decide to have fewer children."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Growth depends on the gap between births and deaths, and the gap widens when deaths fall.",
+      "choiceExplanations": [
+        "Growth depends on the gap between births and deaths, and the gap widens when deaths fall.",
+        "The birth rate stays about the same as in stage 1.",
+        "Then the gap between them would not grow.",
+        "This happens in stage 3, and it slows growth."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "It is a change in deaths, and not in births, that starts the rapid growth.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-9-q03",
+      "topicId": "apes-3-9",
+      "concept": "four-stages",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which change usually causes the death rate to fall in stage 2?",
+      "choices": [
+        "Women have careers and marry later.",
+        "Many people move out of the country.",
+        "Most of the population is elderly.",
+        "Clean water, food, and medicine improve."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Fewer people die of infections and hunger, especially children.",
+      "choiceExplanations": [
+        "This helps to lower the birth rate in stage 3.",
+        "Moving away does not lower the death rate.",
+        "This is more typical of stage 4, and it raises the death rate.",
+        "Fewer people die of infections and hunger, especially children."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what keeps people alive. Later marriage affects births.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-9-q04",
+      "topicId": "apes-3-9",
+      "concept": "using-the-model",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Based on the table, in which year was the country growing the fastest?",
+      "choices": [
+        "1850",
+        "1900",
+        "1950",
+        "2000"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In 1900 the gap was 41 − 19 = 22 per 1,000, or 2.2% per year.",
+      "choiceExplanations": [
+        "The gap between births and deaths was 3.",
+        "In 1900 the gap was 41 − 19 = 22 per 1,000, or 2.2% per year.",
+        "The gap was 14.",
+        "The gap was 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Subtract deaths from births for each year. The highest birth rate was in 1850, but so was the highest death rate.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "One country over time, per 1,000 people (data made up for practice)",
+          "columns": [
+            "Year",
+            "1850",
+            "1900",
+            "1950",
+            "2000"
+          ],
+          "rows": [
+            [
+              "Births",
+              "42",
+              "41",
+              "24",
+              "11"
+            ],
+            [
+              "Deaths",
+              "39",
+              "19",
+              "10",
+              "10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-3-9-q05",
+      "topicId": "apes-3-9",
+      "concept": "using-the-model",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Based on the table, which stage was the country in during 2000?",
+      "choices": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3",
+        "Stage 4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both rates were low and nearly equal, so the population was almost stable.",
+      "choiceExplanations": [
+        "Both rates would be high.",
+        "The birth rate would be high.",
+        "The birth rate would still be well above the death rate.",
+        "Both rates were low and nearly equal, so the population was almost stable."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "In stage 3 there is still a clear gap between births and deaths.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "One country over time, per 1,000 people (data made up for practice)",
+          "columns": [
+            "Year",
+            "1850",
+            "1900",
+            "1950",
+            "2000"
+          ],
+          "rows": [
+            [
+              "Births",
+              "42",
+              "41",
+              "24",
+              "11"
+            ],
+            [
+              "Deaths",
+              "39",
+              "19",
+              "10",
+              "10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-3-9-q06",
+      "topicId": "apes-3-9",
+      "concept": "four-stages",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "Which age structure diagram would you expect for a country in stage 2?",
+      "choices": [
+        "A narrow base and a wide top",
+        "Sides that are nearly straight",
+        "A wide base that narrows toward the top",
+        "A wide middle with few children"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Many children are born, and more of them survive, so the youngest groups are the largest.",
+      "choiceExplanations": [
+        "This fits a country in stage 4 with a shrinking population.",
+        "This fits a country with little growth.",
+        "Many children are born, and more of them survive, so the youngest groups are the largest.",
+        "This fits a country where births have fallen."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Fast growth goes with a wide base.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "apes-3-9-q07",
+      "topicId": "apes-3-9",
+      "concept": "using-the-model",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "A stage 2 country wants to reach stage 3 sooner. Which action addresses the rate that must change?",
+      "choices": [
+        "Expanding education and careers for women",
+        "Building more hospitals for older people",
+        "Encouraging people to marry earlier",
+        "Lowering the number of deaths from disease"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Stage 3 begins when the birth rate falls, and education for women is one of the strongest reasons that it does.",
+      "choiceExplanations": [
+        "Stage 3 begins when the birth rate falls, and education for women is one of the strongest reasons that it does.",
+        "This lowers the death rate, which has already fallen.",
+        "This would keep the birth rate high.",
+        "Fewer deaths would widen the gap even more."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Decide which rate has to fall, and then choose the action.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    },
+    {
+      "id": "apes-3-9-q08",
+      "topicId": "apes-3-9",
+      "concept": "using-the-model",
+      "difficulty": "hard",
+      "skill": "data-analysis",
+      "prompt": "A student claims, “In stage 4, birth rates always stay above death rates.” Which evidence would show that this claim is wrong?",
+      "choices": [
+        "A stage 4 country with 12 births and 9 deaths per 1,000",
+        "A stage 2 country with 39 births and 14 deaths per 1,000",
+        "A stage 4 country with 7 births and 12 deaths per 1,000",
+        "A stage 1 country with 40 births and 41 deaths per 1,000"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Here deaths are greater than births in a stage 4 country, so the population shrinks without immigration.",
+      "choiceExplanations": [
+        "This fits the claim.",
+        "The claim is about stage 4.",
+        "Here deaths are greater than births in a stage 4 country, so the population shrinks without immigration.",
+        "The claim is about stage 4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "One example that breaks the rule is enough, but it must be from stage 4.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-3-9-quick",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "topicId": "apes-3-9",
+      "title": "Topic 3.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-3-9-q01",
+        "apes-3-9-q02",
+        "apes-3-9-q03"
+      ]
+    },
+    {
+      "id": "apes-3-9-quiz",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "topicId": "apes-3-9",
+      "title": "Demographic Transition topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-3-9-q04",
+        "apes-3-9-q05",
+        "apes-3-9-q06",
+        "apes-3-9-q07",
+        "apes-3-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "four-stages": {
+      "id": "four-stages",
+      "title": "Four stages.",
+      "section": "four-stages",
+      "topicId": "apes-3-9"
+    },
+    "using-the-model": {
+      "id": "using-the-model",
+      "title": "Place a country in the model.",
+      "section": "using-the-model",
+      "topicId": "apes-3-9"
+    }
+  },
+  "assets": {}
+}

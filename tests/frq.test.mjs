@@ -20,7 +20,7 @@ const COURSES = {
   "ap-calculus-ab": [1, 2, 3, 4],
   "ap-calculus-bc": [1, 2, 3, 4],
   "ap-chemistry": [1, 2, 3],
-  "ap-environmental-science": [1, 2],
+  "ap-environmental-science": [1, 2, 3],
   "ap-psychology": [1, 2, 3],
 };
 
@@ -139,4 +139,10 @@ test("Chemistry and Environmental Science calculations are correct", async () =>
   says(forest, "c1", `= ${1200 - 36 * 10} hectares`);
   says(forest, "c2", `= ${840 / 3.5} pairs`);
   says(forest, "c3", `= ${(360 / 1200) * 100}%`);
+  const [people] = await load("ap-environmental-science", 3);
+  const rate = (36 - 8) / 10;
+  says(people, "b1", `= ${rate}% per year`);
+  says(people, "b2", `= ${70 / rate} years`);
+  says(people, "b3", `= ${12 * 2 ** (50 / (70 / rate))} million`);
+  near(12 * 1.028 ** 50, 47.7, "compound growth", 0.05);
 });

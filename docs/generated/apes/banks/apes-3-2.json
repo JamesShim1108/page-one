@@ -1,0 +1,567 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-3",
+    "courseId": "apes",
+    "number": 3,
+    "title": "Populations",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "quizzes": [
+      {
+        "id": "apes-3-practice",
+        "courseId": "apes",
+        "unitId": "apes-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-3-8",
+            "questionIds": [
+              "apes-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "apes-3-2",
+            "questionIds": [
+              "apes-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-6",
+            "questionIds": [
+              "apes-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-4",
+            "questionIds": [
+              "apes-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-9",
+            "questionIds": [
+              "apes-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-3",
+            "questionIds": [
+              "apes-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-3-1",
+            "questionIds": [
+              "apes-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "apes-3-5",
+            "questionIds": [
+              "apes-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "apes-3-7",
+            "questionIds": [
+              "apes-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-3-1-quiz",
+        "title": "Generalist and Specialist Species topic quiz"
+      },
+      {
+        "id": "apes-3-2-quiz",
+        "title": "K-Selected r-Selected Species topic quiz"
+      },
+      {
+        "id": "apes-3-3-quiz",
+        "title": "Survivorship Curves topic quiz"
+      },
+      {
+        "id": "apes-3-4-quiz",
+        "title": "Carrying Capacity topic quiz"
+      },
+      {
+        "id": "apes-3-5-quiz",
+        "title": "Population Growth and Resource Availability topic quiz"
+      },
+      {
+        "id": "apes-3-6-quiz",
+        "title": "Age Structure Diagrams topic quiz"
+      },
+      {
+        "id": "apes-3-7-quiz",
+        "title": "Total Fertility Rate topic quiz"
+      },
+      {
+        "id": "apes-3-8-quiz",
+        "title": "Human Population Dynamics topic quiz"
+      },
+      {
+        "id": "apes-3-9-quiz",
+        "title": "Demographic Transition topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "apes-3-1",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Generalist and Specialist Species",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Why raccoons are everywhere and giant pandas are not."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-3-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-3-2",
+    "courseId": "apes",
+    "unitId": "apes-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "K-Selected r-Selected Species",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Many offspring with little care, or a few with a lot of care."
+  },
+  "framework": null,
+  "contentRevision": "faed58f46258956c",
+  "questions": [
+    {
+      "id": "apes-3-2-q01",
+      "topicId": "apes-3-2",
+      "concept": "two-strategies",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which trait is typical of an r-selected species?",
+      "choices": [
+        "Many offspring at one time",
+        "A long life span",
+        "A great deal of care for the young",
+        "Reproducing late in life"
+      ],
+      "correctAnswer": 0,
+      "explanation": "r-selected species put their energy into numbers and not into care.",
+      "choiceExplanations": [
+        "r-selected species put their energy into numbers and not into care.",
+        "A long life goes with K-selected species.",
+        "This is typical of K-selected species.",
+        "r-selected species reproduce early."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Remember that r reproduces rapidly.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-2-q02",
+      "topicId": "apes-3-2",
+      "concept": "two-strategies",
+      "difficulty": "easy",
+      "skill": "data-analysis",
+      "prompt": "Based on the table, which species is the most strongly K-selected?",
+      "choices": [
+        "Y",
+        "Z",
+        "Y and Z equally",
+        "X"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Species X has very few offspring, first reproduces at 12, and lives for 60 years.",
+      "choiceExplanations": [
+        "It has 400 offspring a year and lives for one year.",
+        "It is between the other two.",
+        "They are very different from each other.",
+        "Species X has very few offspring, first reproduces at 12, and lives for 60 years."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for the fewest offspring together with the longest life.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Traits of three species (data made up for practice)",
+          "columns": [
+            "Species",
+            "Offspring per year",
+            "Age at first reproduction",
+            "Life span"
+          ],
+          "rows": [
+            [
+              "X",
+              "0.3",
+              "12 years",
+              "60 years"
+            ],
+            [
+              "Y",
+              "400",
+              "2 months",
+              "1 year"
+            ],
+            [
+              "Z",
+              "6",
+              "1 year",
+              "9 years"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-3-2-q03",
+      "topicId": "apes-3-2",
+      "concept": "two-strategies",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which animal is the best example of a K-selected species?",
+      "choices": [
+        "A mosquito",
+        "A mouse",
+        "A blue whale",
+        "A cod"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A blue whale has one calf every few years, nurses it, and lives for many decades.",
+      "choiceExplanations": [
+        "It lays many eggs and gives no care.",
+        "It has many young and a short life.",
+        "A blue whale has one calf every few years, nurses it, and lives for many decades.",
+        "It releases millions of eggs."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for one offspring at a time and a long life.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-2-q04",
+      "topicId": "apes-3-2",
+      "concept": "why-it-matters",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "A disease kills 80 percent of each population in the table. Which is likely to return to its earlier size first, and why?",
+      "choices": [
+        "X, because its members live the longest",
+        "Y, because it reproduces early and in large numbers",
+        "X, because its young receive the most care",
+        "Z, because its traits are in the middle"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Species Y has 400 offspring a year and can reproduce at 2 months, so its numbers rise quickly.",
+      "choiceExplanations": [
+        "A long life does not replace the lost animals quickly.",
+        "Species Y has 400 offspring a year and can reproduce at 2 months, so its numbers rise quickly.",
+        "Few young are born, so the population grows slowly.",
+        "Y has far more offspring and reproduces sooner."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Recovery depends on how fast new individuals are born and begin to reproduce.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Traits of three species (data made up for practice)",
+          "columns": [
+            "Species",
+            "Offspring per year",
+            "Age at first reproduction",
+            "Life span"
+          ],
+          "rows": [
+            [
+              "X",
+              "0.3",
+              "12 years",
+              "60 years"
+            ],
+            [
+              "Y",
+              "400",
+              "2 months",
+              "1 year"
+            ],
+            [
+              "Z",
+              "6",
+              "1 year",
+              "9 years"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-3-2-q05",
+      "topicId": "apes-3-2",
+      "concept": "why-it-matters",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why are many invasive species r-selected?",
+      "choices": [
+        "They give a great deal of care to each offspring.",
+        "They need a stable habitat with little change.",
+        "They reproduce late, after they learn about the new habitat.",
+        "A few individuals can produce a large population quickly."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Early reproduction and many offspring let a small group spread before other species can respond.",
+      "choiceExplanations": [
+        "This is typical of K-selected species.",
+        "r-selected species do well in places that change.",
+        "r-selected species reproduce early.",
+        "Early reproduction and many offspring let a small group spread before other species can respond."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think about how few individuals arrive at first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-2-q06",
+      "topicId": "apes-3-2",
+      "concept": "two-strategies",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why do r-selected populations often rise and fall sharply?",
+      "choices": [
+        "They grow so fast that they use up their resources.",
+        "They always stay close to the carrying capacity.",
+        "Their adults protect the young from every danger.",
+        "Their members live through many changes in conditions."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Rapid growth can carry the population past what the habitat supports, and then many die.",
+      "choiceExplanations": [
+        "Rapid growth can carry the population past what the habitat supports, and then many die.",
+        "This is typical of K-selected populations.",
+        "r-selected species give little or no care.",
+        "Most of them have short lives."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Link two facts: fast growth, and limited resources.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-3-2-q07",
+      "topicId": "apes-3-2",
+      "concept": "why-it-matters",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "A government wants to limit fishing for a shark that has two pups every two years and first reproduces at age 15. Which rule would best protect the population?",
+      "choices": [
+        "Allow only young sharks to be caught.",
+        "Allow any number to be caught for one year, and then none for one year.",
+        "Set a very low limit on the number caught each year.",
+        "Allow as many to be caught as are born each year in other fish species."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The shark is K-selected. It replaces lost members so slowly that only a small catch can be sustained.",
+      "choiceExplanations": [
+        "Few young sharks would then live to reproduce.",
+        "One year is far too short for this species to recover.",
+        "The shark is K-selected. It replaces lost members so slowly that only a small catch can be sustained.",
+        "Other fish may have millions of young. This shark has very few."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the catch with how many young are born and how long they take to mature.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    },
+    {
+      "id": "apes-3-2-q08",
+      "topicId": "apes-3-2",
+      "concept": "two-strategies",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "Sea turtles live for many decades and first reproduce at about 20 to 30 years. They lay about 100 eggs in a nest and give them no care. Which statement is most accurate?",
+      "choices": [
+        "They are clearly r-selected, because they lay many eggs.",
+        "They have traits of both strategies.",
+        "They are clearly K-selected, because they live a long time.",
+        "They cannot be described with these terms at all."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A long life and late reproduction are K-selected traits, and many eggs with no care are r-selected ones.",
+      "choiceExplanations": [
+        "Their long life and late reproduction are K-selected traits.",
+        "A long life and late reproduction are K-selected traits, and many eggs with no care are r-selected ones.",
+        "Many eggs and no care are r-selected traits.",
+        "The terms help to describe each trait."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check each trait by itself. A species may not fit one column completely.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-3-2-quick",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "topicId": "apes-3-2",
+      "title": "Topic 3.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-3-2-q01",
+        "apes-3-2-q02",
+        "apes-3-2-q03"
+      ]
+    },
+    {
+      "id": "apes-3-2-quiz",
+      "courseId": "apes",
+      "unitId": "apes-3",
+      "topicId": "apes-3-2",
+      "title": "K-Selected r-Selected Species topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-3-2-q04",
+        "apes-3-2-q05",
+        "apes-3-2-q06",
+        "apes-3-2-q07",
+        "apes-3-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-strategies": {
+      "id": "two-strategies",
+      "title": "Elephants and mosquitoes.",
+      "section": "two-strategies",
+      "topicId": "apes-3-2"
+    },
+    "why-it-matters": {
+      "id": "why-it-matters",
+      "title": "Who recovers, and who invades.",
+      "section": "why-it-matters",
+      "topicId": "apes-3-2"
+    }
+  },
+  "assets": {}
+}
