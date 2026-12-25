@@ -226,6 +226,49 @@ const maeterlinck = source(
   4511,
 );
 const whitman = source("Walt Whitman", "Leaves of Grass", 1892, "David McKay", 1322);
+const bacon = source(
+  "Francis Bacon",
+  "The Essays or Counsels, Civil and Moral",
+  1625,
+  "John Haviland",
+  575,
+);
+const emerson = source(
+  "Ralph Waldo Emerson",
+  "Essays: First Series",
+  1841,
+  "James Munroe and Company",
+  2944,
+);
+const franklin = source(
+  "Benjamin Franklin",
+  "Autobiography of Benjamin Franklin",
+  1791,
+  "Henry Holt and Company, 1916",
+  20203,
+);
+const jerome = source(
+  "Jerome K. Jerome",
+  "The Idle Thoughts of an Idle Fellow",
+  1886,
+  "Field & Tuer",
+  849,
+);
+const chesterton = source(
+  "G. K. Chesterton",
+  "All Things Considered",
+  1908,
+  "Methuen",
+  11505,
+);
+const forster = source("E. M. Forster", "Howards End", 1910, "Edward Arnold", 2891);
+const catherPioneers = source(
+  "Willa Cather",
+  "O Pioneers!",
+  1913,
+  "Houghton Mifflin",
+  24,
+);
 const dickinson = source("Emily Dickinson", "Poems", 1890, "Roberts Brothers", 2678);
 
 export const passages = [
@@ -1275,5 +1318,100 @@ export const passages = [
     text: "[If] the stone presents a large enough surface--a condition easily fulfilled--the Mason-bee has no reason to leave the support on which she began her laying and go in search of another whereon to deposit the rest of her eggs. She is too thrifty of her time and of her mortar to involve herself in such expenditure except for grave reasons. Consequently, each nest, at least when it is new, when the Bee herself has laid the first foundations, contains the entire laying.",
     source: fabreBees,
     edits: [{ original: "if", replacement: "If" }],
+  },
+  {
+    id: "tp-p-dubois-josie",
+    intro:
+      "The following text is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. Du Bois, a college student, is looking for a school in the hills of Tennessee where he can teach for the summer.",
+    text: "The gaunt farmer made me welcome, and Josie, hearing my errand, told me anxiously that they wanted a school over the hill; that but once since the war had a teacher been there; that she herself longed to learn,--and thus she ran on, talking fast and loud, with much earnestness and energy.",
+    source: dubois,
+  },
+  {
+    id: "tp-p-washington-paradise",
+    intro:
+      "The following text is from Booker T. Washington's 1901 autobiography Up from Slavery. Washington was born into slavery in Virginia.",
+    text: "I had no schooling whatever while I was a slave, though I remember on several occasions I went as far as the schoolhouse door with one of my young mistresses to carry her books. The picture of several dozen boys and girls in a schoolroom engaged in study made a deep impression upon me, and I had the feeling that to get into a schoolhouse and study in this way would be about the same as getting into paradise.",
+    source: washington,
+  },
+  {
+    id: "tp-p-emerson-crowd",
+    intro: "The following text is from Ralph Waldo Emerson's 1841 essay “Self-Reliance.”",
+    text: "What I must do is all that concerns me, not what the people think. . . . It is the harder because you will always find those who think they know what is your duty better than you know it. It is easy in the world to live after the world's opinion; it is easy in solitude to live after our own; but the great man is he who in the midst of the crowd keeps with perfect sweetness the independence of solitude.",
+    source: emerson,
+  },
+  {
+    id: "tp-p-bacon-crowd",
+    intro:
+      "The following text is from Francis Bacon's 1625 essay “Of Friendship.” Here, “to want” means to lack.",
+    text: "But little do men perceive what solitude is, and how far it extendeth. For a crowd is not company; and faces are but a gallery of pictures; and talk but a tinkling cymbal, where there is no love. . . . But we may go further, and affirm most truly, that it is a mere and miserable solitude to want true friends; without which the world is but a wilderness; and even in this sense also of solitude, whosoever in the frame of his nature and affections, is unfit for friendship, he taketh it of the beast, and not from humanity.",
+    source: bacon,
+  },
+  {
+    id: "tp-p-thoreau-margin",
+    intro:
+      "The following text is from Henry David Thoreau's 1854 book Walden. A revery is a daydream.",
+    text: "I love a broad margin to my life. Sometimes, in a summer morning, having taken my accustomed bath, I sat in my sunny doorway from sunrise till noon, rapt in a revery, amidst the pines and hickories and sumachs, in undisturbed solitude and stillness . . . . I grew in those seasons like corn in the night, and they were far better than any work of the hands would have been. They were not time subtracted from my life, but so much over and above my usual allowance.",
+    source: thoreau,
+  },
+  {
+    id: "tp-p-jerome-idling",
+    intro:
+      "The following text is from Jerome K. Jerome's 1886 book The Idle Thoughts of an Idle Fellow.",
+    text: "It is impossible to enjoy idling thoroughly unless one has plenty of work to do. There is no fun in doing nothing when you have nothing to do. Wasting time is merely an occupation then, and a most exhausting one.",
+    source: jerome,
+  },
+  {
+    id: "tp-p-washington-happiest",
+    intro:
+      "The following text is from Booker T. Washington's 1901 autobiography Up from Slavery. Washington is describing his years as a student at the Hampton Institute.",
+    text: "One of the things that impressed itself upon me deeply, the second year, was the unselfishness of the teachers. It was hard for me to understand how any individuals could bring themselves to the point where they could be so happy in working for others. Before the end of the year, I think I began learning that those who are happiest are those who do the most for others.",
+    source: washington,
+  },
+  {
+    id: "tp-p-twain-cutoff",
+    intro:
+      "The following text is from Mark Twain's 1883 book Life on the Mississippi. A cut-off is a new, shorter channel that a river makes for itself across a bend.",
+    text: "A cut-off plays havoc with boundary lines and jurisdictions: for instance, a man is living in the State of Mississippi to-day, a cut-off occurs to-night, and to-morrow the man finds himself and his land over on the other side of the river, within the boundaries and subject to the laws of the State of Louisiana!",
+    source: twain,
+  },
+  {
+    id: "tp-p-forster-sister",
+    intro:
+      "The following text is from E. M. Forster's 1910 novel Howards End. Margaret's younger sister, Helen, has just written to say that she is in love. Margaret's aunt is offering to visit Helen in Margaret's place.",
+    text: 'If her aunt could not see why she must go down, she was not going to tell her. She was not going to say "I love my dear sister; I must be near her at this crisis of her life." The affections are more reticent than the passions, and their expression more subtle. If she herself should ever fall in love with a man, she, like Helen, would proclaim it from the house-tops, but as she only loved a sister she used the voiceless language of sympathy.',
+    source: forster,
+  },
+  {
+    id: "tp-p-twain-delta",
+    intro: "The following text is from Mark Twain's 1883 book Life on the Mississippi.",
+    text: "The mud deposit gradually extends the land--but only gradually; it has extended it not quite a third of a mile in the two hundred years which have elapsed since the river took its place in history. The belief of the scientific people is, that the mouth used to be at Baton Rouge, where the hills cease, and that the two hundred miles of land between there and the Gulf was built by the river.",
+    source: twain,
+  },
+  {
+    id: "tp-p-twain-narrower",
+    intro: "The following text is from Mark Twain's 1883 book Life on the Mississippi.",
+    text: "It is a remarkable river in this: that instead of widening toward its mouth, it grows narrower; grows narrower and deeper. From the junction of the Ohio to a point half way down to the sea, the width averages a mile in high water: thence to the sea the width steadily diminishes, until, at the 'Passes,' above the mouth, it is but little over half a mile.",
+    source: twain,
+  },
+  {
+    id: "tp-p-cather-enigma",
+    intro:
+      "The following text is from Willa Cather's 1913 novel O Pioneers! John Bergson came from Sweden to farm on the Nebraska prairie.",
+    text: "John Bergson had the Old-World belief that land, in itself, is desirable. But this land was an enigma. It was like a horse that no one knows how to break to harness, that runs wild and kicks things to pieces. He had an idea that no one understood how to farm it properly, and this he often discussed with Alexandra. Their neighbors, certainly, knew even less about farming than he did.",
+    source: catherPioneers,
+  },
+  {
+    id: "tp-p-franklin-governor",
+    intro:
+      "The following text is from Benjamin Franklin's autobiography, first published in 1791. As a young man, Franklin sailed to London because the governor of Pennsylvania had promised him letters of credit. The letters were never sent.",
+    text: "But what shall we think of a governor's playing such pitiful tricks, and imposing so grossly on a poor ignorant boy! It was a habit he had acquired. He wish'd to please everybody; and, having little to give, he gave expectations.",
+    source: franklin,
+  },
+  {
+    id: "tp-p-chesterton-inconvenience",
+    intro:
+      "The following text is from G. K. Chesterton's 1908 book All Things Considered. Parts of London have been flooded.",
+    text: "Nothing beyond inconvenience seems really to have been caused by them; and inconvenience, as I have said, is only one aspect, and that the most unimaginative and accidental aspect of a really romantic situation. An adventure is only an inconvenience rightly considered. An inconvenience is only an adventure wrongly considered.",
+    source: chesterton,
   },
 ];
