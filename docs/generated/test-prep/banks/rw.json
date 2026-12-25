@@ -8605,6 +8605,1412 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s13-001",
+      "skillId": "rw-cross-text",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-aec-turbidity",
+        "tp-p-aec-tsunami"
+      ],
+      "stem": "Based on the texts, what do the motions described in Text 1 and Text 2 have in common?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "They are caused by earthquakes under the sea."
+        },
+        {
+          "id": "B",
+          "text": "They spread mud over the deep sea floor."
+        },
+        {
+          "id": "C",
+          "text": "They grow taller as they come near a coast."
+        },
+        {
+          "id": "D",
+          "text": "They are fast and can do great damage."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The landslides move “a mile a minute” and “destroy everything in their paths.” The waves travel at 500 miles an hour and can destroy “harbor and coastal installations.”",
+      "rationales": {
+        "A": "Only Text 2 names earthquakes as a cause.",
+        "B": "Only Text 1 describes mud and debris.",
+        "C": "This is true of the waves in Text 2 and not of the landslides."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-aec-turbidity",
+          "text": "Among other motions of the sea there are landslides, or turbidity currents, which are great boiling mixes of mud, rock, sand, and water rushing down submarine mountainsides at speeds of a mile a minute. They destroy everything in their paths and spread clouds of debris over the abyssal plains like a sandstorm, producing fanlike deposits radiating far out from the base of the slope.",
+          "source": {
+            "author": "E. W. Seabrook Hull",
+            "title": "The Atom and the Ocean",
+            "year": 1968,
+            "publication": "U.S. Atomic Energy Commission",
+            "url": "https://www.gutenberg.org/ebooks/66268",
+            "basis": "us-government-work",
+            "gutenberg": 66268
+          }
+        },
+        {
+          "id": "tp-p-aec-tsunami",
+          "text": "And there are tsunamis, or seismic sea waves—popularly misnamed “tidal waves”—that transmit energy from undersea earthquakes or volcanic eruptions. At sea, these waves are only a few inches high, but they may travel great distances at 500 miles an hour. As they approach the shoaling waters of a coast, they are slowed to about 30 miles an hour and build up great surface waves capable of destroying harbor and coastal installations.",
+          "source": {
+            "author": "E. W. Seabrook Hull",
+            "title": "The Atom and the Ocean",
+            "year": 1968,
+            "publication": "U.S. Atomic Energy Commission",
+            "url": "https://www.gutenberg.org/ebooks/66268",
+            "basis": "us-government-work",
+            "gutenberg": 66268
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-002",
+      "skillId": "rw-cross-text",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-usgs-missouri-before",
+        "tp-p-usgs-missouri-after"
+      ],
+      "stem": "Based on the texts, what best explains why the Missouri River no longer follows the course described in Text 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ice blocked its path and turned it east."
+        },
+        {
+          "id": "B",
+          "text": "Its water was used up by farms and cities."
+        },
+        {
+          "id": "C",
+          "text": "An earthquake raised the land in Montana."
+        },
+        {
+          "id": "D",
+          "text": "Its major tributaries stopped flowing into it."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "Text 1 says that the river once flowed to Hudson Bay. Text 2 says that the ice front blocked such streams, “diverting them eastward.”",
+      "rationales": {
+        "B": "Neither text mentions farms or cities.",
+        "C": "Neither text mentions an earthquake or rising land.",
+        "D": "Text 1 names the tributaries but does not say that they stopped."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-usgs-missouri-before",
+          "text": "Before the initial advance of the continental ice sheets, the Missouri River flowed northeastward into Canada and to Hudson Bay. Its major tributaries, the Yellowstone and the Little Missouri joined the Missouri in northwestern North Dakota. The east-flowing Knife, Heart, and Cannonball Rivers in North Dakota also joined a stream that flowed northward to Hudson Bay.",
+          "source": {
+            "author": "Donald E. Trimble",
+            "title": "The Geologic Story of the Great Plains",
+            "year": 1980,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/63396",
+            "basis": "us-government-work",
+            "gutenberg": 63396
+          }
+        },
+        {
+          "id": "tp-p-usgs-missouri-after",
+          "text": "The advancing ice front blocked one after another of the northward-flowing streams of the region, diverting them eastward along the ice front. Shonkin Sag, north of the Highwood Mountains near Great Falls, Mont., is an abandoned diversion channel of the Missouri River, occupied when the ice front stood close to the north slopes of the Highwoods. Much of the present course of the Missouri River from Great Falls, Mont., to Kansas City, Mo., was established as an ice-marginal channel, and the east-flowing part of the Little Missouri River in North Dakota was formed in the same way.",
+          "source": {
+            "author": "Donald E. Trimble",
+            "title": "The Geologic Story of the Great Plains",
+            "year": 1980,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/63396",
+            "basis": "us-government-work",
+            "gutenberg": 63396
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-003",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-usgs-young-land",
+        "tp-p-usgs-old-surface"
+      ],
+      "stem": "Based on the texts, how does the surface of the High Plains (Text 2) compare with most of the landforms of the Great Plains (Text 1)?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It has been cut more deeply by streams."
+        },
+        {
+          "id": "B",
+          "text": "It was formed by the same streams at the same time."
+        },
+        {
+          "id": "C",
+          "text": "It is older and has changed less."
+        },
+        {
+          "id": "D",
+          "text": "It is younger, because wind is still covering it with sand."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "Most landforms in Text 1 date from “the last 2 million years.” The surface in Text 2 is 5 million years old and “little modified by streams.”",
+      "rationales": {
+        "A": "Text 2 says that streams have changed it very little.",
+        "B": "Text 2 puts it before the last 2 million years, when most landforms were made.",
+        "D": "Wind has added sand, but the surface beneath is 5 million years old."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-usgs-young-land",
+          "text": "This downcutting and excavation by streams, then, which began between 5 and 10 million years ago, roughed out the landscape of the Great Plains and created the sections we call the Missouri Plateau, the Colorado Piedmont, the Pecos Valley, the Edwards Plateau, and the Plains Border Section. Nearly all the individual landforms that now attract the eye have been created by geologic processes during the last 2 million years. It truly is a young landscape.",
+          "source": {
+            "author": "Donald E. Trimble",
+            "title": "The Geologic Story of the Great Plains",
+            "year": 1980,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/63396",
+            "basis": "us-government-work",
+            "gutenberg": 63396
+          }
+        },
+        {
+          "id": "tp-p-usgs-old-surface",
+          "text": "The surface of the High Plains, then, has been little modified by streams since the end of Ogallala deposition. It has been raised by regional uplift and pitted by solution and deflation, and large parts of it have been covered by wind-blown sand and silt. It has been drilled for oil and gas and extensively farmed, but it is still a geological rarity—a preserved land surface that is 5 million years old.",
+          "source": {
+            "author": "Donald E. Trimble",
+            "title": "The Geologic Story of the Great Plains",
+            "year": 1980,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/63396",
+            "basis": "us-government-work",
+            "gutenberg": 63396
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-004",
+      "skillId": "rw-cross-text",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-aec-turning-over",
+        "tp-p-aec-greenland"
+      ],
+      "stem": "Based on the texts, how does the study described in Text 2 bear on the cycle described in Text 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It shows that oxygen does not reach the deep sea."
+        },
+        {
+          "id": "B",
+          "text": "It fits with the idea that the cycle is slow."
+        },
+        {
+          "id": "C",
+          "text": "It shows that tiny sea plants drive the cycle."
+        },
+        {
+          "id": "D",
+          "text": "It suggests that the cycle takes only a year or two."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "Text 1 says that the cycle “may take hundreds of years.” In Text 2, deep water held much less fallout, a sign that surface water and deep water trade places slowly.",
+      "rationales": {
+        "A": "The study measured strontium-90, and Text 1 says that oxygen is carried down slowly.",
+        "C": "The study did not deal with plants.",
+        "D": "The fast mixing was only in the top 800 meters, and little reached the deeper layer."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-aec-turning-over",
+          "text": "The water masses are constantly “turning over” in a cycle that may take hundreds of years, yet is essential to bring oxygen down to the creatures of the deeps, and nutrients (fertilizers) up from the sea floor to the surface. Here the floating phytoplankton (the plants of the sea) build through photosynthesis the organic material that will start the nutrient cycle all over again.",
+          "source": {
+            "author": "E. W. Seabrook Hull",
+            "title": "The Atom and the Ocean",
+            "year": 1968,
+            "publication": "U.S. Atomic Energy Commission",
+            "url": "https://www.gutenberg.org/ebooks/66268",
+            "basis": "us-government-work",
+            "gutenberg": 66268
+          }
+        },
+        {
+          "id": "tp-p-aec-greenland",
+          "text": "In February 1962, when fallout from 1961 nuclear tests was high, tests south of Greenland showed that mixing of fallout was fairly rapid through the top 800 meters of water. At greater depths a colder, saltier layer of water contained only about half as much strontium-90, confirming other evidence that interchange between water masses of different physical and chemical properties is comparatively low.",
+          "source": {
+            "author": "E. W. Seabrook Hull",
+            "title": "The Atom and the Ocean",
+            "year": 1968,
+            "publication": "U.S. Atomic Energy Commission",
+            "url": "https://www.gutenberg.org/ebooks/66268",
+            "basis": "us-government-work",
+            "gutenberg": 66268
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-005",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "easy",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-usgs-llano",
+      "stem": "Which finding, if true, would most directly support the suggestion about how the Llano Estacado got its name?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Many places in Texas and New Mexico have names that come from Spanish."
+        },
+        {
+          "id": "B",
+          "text": "An old map shows several rivers and hills on the Llano Estacado."
+        },
+        {
+          "id": "C",
+          "text": "Ranchers there used wooden stakes to hold up fences in the 1880s."
+        },
+        {
+          "id": "D",
+          "text": "An early traveler’s diary tells of setting stakes to mark the way."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The suggestion is that travelers “set lines of stakes” to find their way back. A diary that describes someone doing so is direct evidence.",
+      "rationales": {
+        "A": "This does not explain why the word for “staked” was chosen.",
+        "B": "This would weaken the idea that the land has no landmarks.",
+        "C": "These stakes came later and had nothing to do with finding the way."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-usgs-llano",
+        "text": "That part of the High Plains south of the Canadian River is called the Southern High Plains, or the Llano Estacado (staked plain). The origin of this name is uncertain, but it has been suggested that the term Llano Estacado was applied by early travelers because this part of the High Plains is so nearly flat and devoid of landmarks that it was necessary for those pioneers to set lines of stakes to permit them to retrace their routes.",
+        "source": {
+          "author": "Donald E. Trimble",
+          "title": "The Geologic Story of the Great Plains",
+          "year": 1980,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/63396",
+          "basis": "us-government-work",
+          "gutenberg": 63396
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-006",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "easy",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-usgs-spruce",
+      "stem": "Which finding, if true, would most directly support the author’s claim about forests in Kansas?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kansas receives less rain today than the states to its east."
+        },
+        {
+          "id": "B",
+          "text": "Spruce trees grow well in parts of Canada today."
+        },
+        {
+          "id": "C",
+          "text": "Spruce pollen was found in 13,000-year-old mud in Kansas."
+        },
+        {
+          "id": "D",
+          "text": "Tools made by people 9,000 years ago were found under the grass in Kansas."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "The claim is that spruce forest reached Kansas 12,000 to 14,000 years ago. Spruce pollen of that age in Kansas is what the claim predicts.",
+      "rationales": {
+        "A": "This is about today and not about the time of the glacier.",
+        "B": "This tells where spruce grows now and not where it once grew.",
+        "D": "Tools do not show what kinds of trees grew there."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-usgs-spruce",
+        "text": "When the last continental glacier stood near its maximum extent, some 12,000-14,000 years ago, spruce forest reached southward as far as Kansas, and the Great Plains farther south was covered by deciduous forest. The trees retreated northward as the ice front receded, and the Great Plains has been a treeless grassland for the last 8,000-10,000 years.",
+        "source": {
+          "author": "Donald E. Trimble",
+          "title": "The Geologic Story of the Great Plains",
+          "year": 1980,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/63396",
+          "basis": "us-government-work",
+          "gutenberg": 63396
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-007",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-aec-crabs",
+      "stem": "Which finding, if true, would most directly support the author’s conclusion about adult crabs?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Traps set in deep water usually catch many more crabs in summer than in winter."
+        },
+        {
+          "id": "B",
+          "text": "Female crabs of this species are usually smaller than male crabs."
+        },
+        {
+          "id": "C",
+          "text": "Young crabs of both sexes are found together near the shore."
+        },
+        {
+          "id": "D",
+          "text": "In most months, males are caught at one depth, and females at another."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The conclusion is that males and females “lead separate lives” for most of the year. Finding them at different depths in most months supports it.",
+      "rationales": {
+        "A": "This shows a change with the season but says nothing about male and female crabs.",
+        "B": "A difference in size does not show that they live apart.",
+        "C": "The author makes an exception for young crabs, so this does not test the conclusion."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-aec-crabs",
+        "text": "Other findings indicate that crab populations may have seasonal up-and-down migrations that vary according to sex. It appears, in fact, that, except while mating and as juveniles, the male and female crab populations lead separate lives.",
+        "source": {
+          "author": "E. W. Seabrook Hull",
+          "title": "The Atom and the Ocean",
+          "year": 1968,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66268",
+          "basis": "us-government-work",
+          "gutenberg": 66268
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-008",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-aec-seafood",
+      "stem": "Which finding, if true, would most directly weaken the author’s claim about commercial fishermen?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Untreated seafood spoils in a few days, even under refrigeration."
+        },
+        {
+          "id": "B",
+          "text": "Few shoppers will buy seafood treated with radiation."
+        },
+        {
+          "id": "C",
+          "text": "The treatment works better on shrimp than on some kinds of fish."
+        },
+        {
+          "id": "D",
+          "text": "Small accelerators have become cheaper to build and run."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The claim is that the fishermen’s “markets would be much expanded.” If few people will buy the treated seafood, the markets will not grow.",
+      "rationales": {
+        "A": "This would make the treatment more useful and not less.",
+        "C": "Fishermen could still gain from the kinds that it works on.",
+        "D": "This would make the treatment easier to use."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-aec-seafood",
+        "text": "Many types of seafood, however, when exposed to radiation from radioisotopes or small accelerators, can be stored under normal refrigeration for up to four weeks without deterioration. The process does not alter the appearance or taste of the seafood; it merely destroys bacteria that cause spoilage. This fact holds promise not only for the world’s protein-starved populations, but also for the economic well-being of commercial fishermen, whose markets would be much expanded.",
+        "source": {
+          "author": "E. W. Seabrook Hull",
+          "title": "The Atom and the Ocean",
+          "year": 1968,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66268",
+          "basis": "us-government-work",
+          "gutenberg": 66268
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-009",
+      "skillId": "rw-inferences",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-aec-coins",
+      "blank": "decide if the doubtful pieces were real or fake.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "find out who had given the coins to the museum."
+        },
+        {
+          "id": "B",
+          "text": "raise the price of the coins that were real."
+        },
+        {
+          "id": "C",
+          "text": "learn how forgers melted their gold."
+        },
+        {
+          "id": "D",
+          "text": "decide if the doubtful pieces were real or fake."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "The forger’s mix of metals is not likely to match the real one. So finding out the mix would separate the real coins from the fakes.",
+      "rationales": {
+        "A": "The metals in a coin do not show who owned it.",
+        "B": "The text is about telling coins apart and not about prices.",
+        "C": "The analysis shows which metals are present and not how they were melted."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-aec-coins",
+        "text": "You know that both genuine minters and forgers often tried to save money by diluting their gold with less expensive metals such as silver and copper. Since the chances are slim that the forger’s product has the same concentration of gold, silver, and copper as the genuine coins, you realize that a chemical analysis would help you decide if the doubtful pieces were real or fake.",
+        "source": {
+          "author": "Bernard Keisch",
+          "title": "The Atomic Fingerprint: Neutron Activation Analysis",
+          "year": 1972,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/48406",
+          "basis": "us-government-work",
+          "gutenberg": 48406
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-010",
+      "skillId": "rw-inferences",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-narrow-valley",
+      "blank": "little modified, except by huge landslides that have affected both walls of the valley.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "wide and flat, and its walls have worn away."
+        },
+        {
+          "id": "B",
+          "text": "just like the valley of the north-flowing river."
+        },
+        {
+          "id": "C",
+          "text": "little modified, except by huge landslides that have affected both walls of the valley."
+        },
+        {
+          "id": "D",
+          "text": "covered by ice for most of every year."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "A young valley has had less time to change. This fits with walls that are still steep.",
+      "rationales": {
+        "A": "The text says that it is “much narrower and has steeper walls.”",
+        "B": "The first sentence says that the two are “markedly different.”",
+        "D": "The ice sheets are long gone, and the text says nothing about ice today."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-usgs-narrow-valley",
+        "text": "The valley of the east-flowing, glacially diverted part of the Little Missouri River, however, is markedly different from that of the north-flowing preglacial river. It is much narrower and has steeper walls than the old valley. Because it is younger, it is little modified, except by huge landslides that have affected both walls of the valley.",
+        "source": {
+          "author": "Donald E. Trimble",
+          "title": "The Geologic Story of the Great Plains",
+          "year": 1980,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/63396",
+          "basis": "us-government-work",
+          "gutenberg": 63396
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-011",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-aec-red-dye",
+      "blank": "the greater ease with which it is detected.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the greater ease with which it is detected."
+        },
+        {
+          "id": "B",
+          "text": "the harm that it does to fish and plants."
+        },
+        {
+          "id": "C",
+          "text": "the fact that it cannot be seen in small amounts."
+        },
+        {
+          "id": "D",
+          "text": "the speed with which it sinks to the bottom."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The text has just said that the dye can be found at “one-tenth part per billion.” Being easy to find is what makes a tracer good.",
+      "rationales": {
+        "B": "Harm would make it a worse tracer, and the text does not mention any.",
+        "C": "The first sentence says that very small amounts can be found.",
+        "D": "A tracer has to move with the water, and sinking would spoil it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-aec-red-dye",
+        "text": "Some years ago under the joint sponsorship of the AEC Division of Reactor Development and Technology and the Division of Biology and Medicine, the Waterlift Division of Cleveland Pneumatic Tool Company developed instrumentation and techniques for detecting the presence of the red dye, rhodamine-B, in concentrations as low as one-tenth part per billion. This method is now widely used both for groundwater studies and in the study of currents, diffusion, and pollution in rivers, lakes, and the ocean. In many cases, rhodamine-B is a better tracer in water than radioisotopes, due to the greater ease with which it is detected.",
+        "source": {
+          "author": "E. W. Seabrook Hull",
+          "title": "The Atom and the Ocean",
+          "year": 1968,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66268",
+          "basis": "us-government-work",
+          "gutenberg": 66268
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-012",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-aec-salmon",
+      "stem": "As used in the text, what does the word “untold” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "secret"
+        },
+        {
+          "id": "B",
+          "text": "equal"
+        },
+        {
+          "id": "C",
+          "text": "great"
+        },
+        {
+          "id": "D",
+          "text": "shrinking"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "The fish “concentrate” in streams in these numbers. There are too many to count.",
+      "rationales": {
+        "A": "The word can mean this of a story, but here it describes numbers of fish.",
+        "B": "Nothing in the text compares the numbers.",
+        "D": "The text does not say that the numbers are going down."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-aec-salmon",
+        "text": "The anadromous (river-ascending) fishes, such as salmon, herring, sturgeon, and shad, concentrate in freshwater streams in untold numbers to spawn. After hatching, the young seek the ocean and scatter widely until they, too, feel the urge to return to the rivers and lakes whence they came, to spawn and die there as did their ancestors.",
+        "source": {
+          "author": "E. W. Seabrook Hull",
+          "title": "The Atom and the Ocean",
+          "year": 1968,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66268",
+          "basis": "us-government-work",
+          "gutenberg": 66268
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-013",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-skyline",
+      "stem": "As used in the text, what does the word “etched” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "clearly outlined"
+        },
+        {
+          "id": "B",
+          "text": "carved by acid"
+        },
+        {
+          "id": "C",
+          "text": "slowly erased"
+        },
+        {
+          "id": "D",
+          "text": "carefully painted"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The traveler sees flat surfaces on the skyline. They stand out sharply “against the sky.”",
+      "rationales": {
+        "B": "This is how a metal plate is etched, but these lines are hills seen from far away.",
+        "C": "This is nearly the opposite, since the lines “stand” where the traveler can see them.",
+        "D": "Nobody made these lines, and the text describes real land."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-usgs-skyline",
+        "text": "Suddenly, near Salina, Kans., the observant traveler senses a difference in the landscape. Instead of rounded hills, widely or closely spaced, he sees on the skyline flat surfaces, or remnants of flat surfaces. As he climbs gently westward these broken horizontal lines stand etched against the sky.",
+        "source": {
+          "author": "Donald E. Trimble",
+          "title": "The Geologic Story of the Great Plains",
+          "year": 1980,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/63396",
+          "basis": "us-government-work",
+          "gutenberg": 63396
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-014",
+      "skillId": "rw-text-structure",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-aec-el-nino",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To explain why warm water rises in some years"
+        },
+        {
+          "id": "B",
+          "text": "To argue that fishing on the coast should be limited by law"
+        },
+        {
+          "id": "C",
+          "text": "To describe how the people of the coast prepare for heavy rains"
+        },
+        {
+          "id": "D",
+          "text": "To show how a change in the sea can harm both wildlife and people"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The text lists the damage: dead fish and birds, closed fisheries, and heavy rain. Then it says what this shows about “dependence on the sea.”",
+      "rationales": {
+        "A": "The text describes what happens and does not give the cause.",
+        "B": "The fisheries close because of the warm water, and no law is proposed.",
+        "C": "The rain is mentioned, but no one is shown preparing for it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-aec-el-nino",
+        "text": "Every few years, however, the Humboldt disappears. It moves out from shore or simply sinks, and a flow of warm, exhausted surface water known as El Niño takes its place. Simultaneously, torrential rains assault the coast. Fishes and birds die by the millions. Commercial fisheries are closed. The beaches reek with death. El Niño is a stark demonstration of man’s dependence on the sea and why he must learn more about it.",
+        "source": {
+          "author": "E. W. Seabrook Hull",
+          "title": "The Atom and the Ocean",
+          "year": 1968,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66268",
+          "basis": "us-government-work",
+          "gutenberg": 66268
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-015",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-rock-clock",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To compare the ages of several kinds of rock"
+        },
+        {
+          "id": "B",
+          "text": "To explain how scientists can find the age of some rocks"
+        },
+        {
+          "id": "C",
+          "text": "To warn that some rocks are dangerous because they are radioactive"
+        },
+        {
+          "id": "D",
+          "text": "To describe how melted rock becomes solid"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "The text names an “atomic clock,” tells how it runs, and ends by saying that the age “can be calculated.”",
+      "rationales": {
+        "A": "No rocks are compared, and no ages are given.",
+        "C": "Radioactive elements are described as a tool and not as a danger.",
+        "D": "The text says that the rocks were “once molten” and does not explain the change."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usgs-rock-clock",
+        "text": "Also contained in rocks once molten are radioactive elements whose isotopes provide Earth scientists with an atomic clock. Within these rocks, “parent” isotopes decay at a predictable rate to form “daughter” isotopes. By determining the relative amounts of parent and daughter isotopes, the age of these rocks can be calculated.",
+        "source": {
+          "author": "Donald E. Trimble",
+          "title": "The Geologic Story of the Great Plains",
+          "year": 1980,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/63396",
+          "basis": "us-government-work",
+          "gutenberg": 63396
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-016",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-aec-drifting",
+      "stem": "According to the text, what happens to waste from sea life as it sinks?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It is carried back to the surface by currents."
+        },
+        {
+          "id": "B",
+          "text": "It trades material with the water around it."
+        },
+        {
+          "id": "C",
+          "text": "It turns into rock before it reaches the bottom."
+        },
+        {
+          "id": "D",
+          "text": "It is eaten by sea birds."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "“As it sinks there is a constant exchange of matter between it and the surrounding water.”",
+      "rationales": {
+        "A": "The text says that it drifts downward, and it names no currents.",
+        "C": "It adds to the sediments at the bottom, and no rock is mentioned.",
+        "D": "Animals of the sea floor are mentioned, and birds are not."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-aec-drifting",
+        "text": "Constantly drifting downward is a great volume of material—the dead bodies, skeletons, excrement, and other waste from sea life at all depths. As it sinks there is a constant exchange of matter between it and the surrounding water through chemical, physical, and biological processes. Eventually, the molecules of material added to the bottom sediments may be returned to the water mass by bacteriological action or the eating and living habits of sea floor animals.",
+        "source": {
+          "author": "E. W. Seabrook Hull",
+          "title": "The Atom and the Ocean",
+          "year": 1968,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66268",
+          "basis": "us-government-work",
+          "gutenberg": 66268
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-017",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-aec-desalting",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Desalting plants should not be built near the ocean."
+        },
+        {
+          "id": "B",
+          "text": "Sea life in estuaries is more sensitive to salt than sea life elsewhere."
+        },
+        {
+          "id": "C",
+          "text": "As desalting plants grow, their effects on the sea must be studied."
+        },
+        {
+          "id": "D",
+          "text": "Desalting plants use heat to take the salt out of seawater."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "The first and last sentences both say that research must go with the plants. The middle gives the reason: hot, salty water can affect sea life.",
+      "rationales": {
+        "A": "The author calls for study and does not oppose the plants.",
+        "B": "This is a detail that explains why study is needed.",
+        "D": "The water that they release is hot, but how they work is not explained."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-aec-desalting",
+        "text": "The installation of new and larger desalting plants will in itself require extensive additional oceanographic research. By the nature of their operation these plants will be discharging considerable volumes of heated water with a salt content higher than that of the sea. Throughout the ocean, but particularly in the estuaries, sea life is sensitive to the concentration of ocean salts and temperature. Studies of the effect of such discharges will be an essential part of any large-scale desalination program.",
+        "source": {
+          "author": "E. W. Seabrook Hull",
+          "title": "The Atom and the Ocean",
+          "year": 1968,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66268",
+          "basis": "us-government-work",
+          "gutenberg": 66268
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-018",
+      "skillId": "rw-boundaries",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The wood frog spends the winter under leaves on the forest floor. Its body can freeze, and when spring comes, it thaws and hops away.",
+      "blank": "floor. Its",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "floor. Its"
+        },
+        {
+          "id": "B",
+          "text": "floor, its"
+        },
+        {
+          "id": "C",
+          "text": "floor its"
+        },
+        {
+          "id": "D",
+          "text": "floor: and its"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "What comes before the blank is a complete sentence, and so is what comes after. A period separates them.",
+      "rationales": {
+        "B": "Two complete sentences cannot be joined by a comma alone.",
+        "C": "Nothing marks where the first sentence ends.",
+        "D": "A colon does not go before “and.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-019",
+      "skillId": "rw-boundaries",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "The poet Phillis Wheatley, whose first book was printed in London in 1773, had been brought to Boston as a child and enslaved there; she learned to read English within two years.",
+      "blank": "1773,",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1773"
+        },
+        {
+          "id": "B",
+          "text": "1773,"
+        },
+        {
+          "id": "C",
+          "text": "1773;"
+        },
+        {
+          "id": "D",
+          "text": "1773 and"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "“Whose first book was printed in London in 1773” is extra information. It needs a comma on each side.",
+      "rationales": {
+        "A": "The phrase that begins with “whose” opens with a comma, and it has to close with one.",
+        "C": "A semicolon would cut the subject, “Wheatley,” off from its verb, “had been brought.”",
+        "D": "This would join two verbs, but “was printed” belongs to the book and not to the poet."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-020",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "By the time the first explorers reached the South Pole in 1911, people had wondered about what lay at the bottom of the world for hundreds of years.",
+      "blank": "had wondered",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "had wondered"
+        },
+        {
+          "id": "B",
+          "text": "have wondered"
+        },
+        {
+          "id": "C",
+          "text": "wonder"
+        },
+        {
+          "id": "D",
+          "text": "will wonder"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The wondering came before another past event. “By the time” calls for the past perfect.",
+      "rationales": {
+        "B": "This tense reaches up to now, and the sentence is about a time before 1911.",
+        "C": "The present tense does not fit with 1911.",
+        "D": "The wondering came before the explorers arrived."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-021",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Each of the paintings in the caves at Lascaux was made by people who worked by the light of small lamps that burned animal fat.",
+      "blank": "was",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "were"
+        },
+        {
+          "id": "B",
+          "text": "have been"
+        },
+        {
+          "id": "C",
+          "text": "was"
+        },
+        {
+          "id": "D",
+          "text": "are being"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "The subject is “each,” and it is always singular.",
+      "rationales": {
+        "A": "This agrees with “paintings,” which is not the subject.",
+        "B": "This form is plural, and the subject is “each.”",
+        "D": "The painting was done many thousands of years ago."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-022",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The first computer programs were stored on paper cards with holes in them. A large program could fill a whole box of cards. Today, a program thousands of times as large fits on a chip smaller than a fingernail.",
+      "blank": "Today,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "For example,"
+        },
+        {
+          "id": "B",
+          "text": "In other words,"
+        },
+        {
+          "id": "C",
+          "text": "Therefore,"
+        },
+        {
+          "id": "D",
+          "text": "Today,"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The first sentences describe the past, and the last describes the present. A word about time marks the change.",
+      "rationales": {
+        "A": "A chip is not an example of a box of cards.",
+        "B": "The last sentence says something new and does not repeat.",
+        "C": "The size of the box of cards did not cause chips to be small."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-023",
+      "skillId": "rw-transitions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Many people believe that a goldfish forgets everything after a few seconds. In fact, goldfish in one kind of experiment learn to press a lever for food, and they still know how weeks later.",
+      "blank": "In fact,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Similarly,"
+        },
+        {
+          "id": "B",
+          "text": "In fact,"
+        },
+        {
+          "id": "C",
+          "text": "As a result,"
+        },
+        {
+          "id": "D",
+          "text": "Afterward,"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The first sentence gives a common belief. The second gives evidence that it is wrong.",
+      "rationales": {
+        "A": "The experiment does not agree with the belief but contradicts it.",
+        "C": "The belief did not cause the fish to learn.",
+        "D": "The two sentences are about a belief and a test of it and not about one event after another."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-024",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• The piano and the harpsichord are both keyboard instruments.\n• Both make sound with strings inside a wooden case.\n• In a harpsichord, the strings are plucked.\n• In a piano, the strings are struck by small hammers.\n• A piano can play loudly or softly, depending on how hard the keys are pressed.",
+      "stem": "The student wants to emphasize a similarity between the two instruments. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Like the harpsichord, the piano is a keyboard instrument that makes sound with strings inside a wooden case."
+        },
+        {
+          "id": "B",
+          "text": "The strings of a harpsichord are plucked, but the strings of a piano are struck by small hammers."
+        },
+        {
+          "id": "C",
+          "text": "A piano can play loudly or softly, depending on how hard its keys are pressed."
+        },
+        {
+          "id": "D",
+          "text": "Small hammers strike the strings of a piano, which is inside a wooden case."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The goal is a similarity. Keyboards, strings, and wooden cases belong to both.",
+      "rationales": {
+        "B": "This is a difference.",
+        "C": "This is about only one of the two.",
+        "D": "The harpsichord is missing."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s13-025",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Erasto Mpemba was a student in Tanzania in the 1960s.\n• He noticed that hot ice cream mix seemed to freeze sooner than cold mix.\n• He and the physicist Denis Osborne published a paper about it in 1969.\n• Some later experiments found the same effect with hot water.\n• A 2016 study found no clear evidence for the effect.",
+      "stem": "The student wants to use the example of the Mpemba study to show that a famous claim is still uncertain. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Erasto Mpemba, a student in Tanzania in the 1960s, noticed that hot ice cream mix seemed to freeze sooner than cold mix."
+        },
+        {
+          "id": "B",
+          "text": "Although Mpemba and Osborne reported in 1969 that hot liquid could freeze sooner than cold, later experiments have disagreed about the effect."
+        },
+        {
+          "id": "C",
+          "text": "In 1969, the physicist Denis Osborne published a paper with a student who had noticed something about ice cream."
+        },
+        {
+          "id": "D",
+          "text": "Some later experiments found, as Mpemba had, that hot water can freeze sooner than cold water."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "To show that a claim is uncertain, a sentence has to give the claim and say that the evidence is divided.",
+      "rationales": {
+        "A": "This tells the story and gives no sign of doubt.",
+        "C": "The claim itself is left out.",
+        "D": "This gives only the results on one side."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-wic-001",
       "skillId": "rw-words-in-context",
       "difficulty": "medium",

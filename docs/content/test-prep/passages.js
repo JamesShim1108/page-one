@@ -322,6 +322,27 @@ const cotter = government(
   "National Park Service",
   16277,
 );
+const trimble = government(
+  "Donald E. Trimble",
+  "The Geologic Story of the Great Plains",
+  1980,
+  "U.S. Geological Survey",
+  63396,
+);
+const hull = government(
+  "E. W. Seabrook Hull",
+  "The Atom and the Ocean",
+  1968,
+  "U.S. Atomic Energy Commission",
+  66268,
+);
+const keisch = government(
+  "Bernard Keisch",
+  "The Atomic Fingerprint: Neutron Activation Analysis",
+  1972,
+  "U.S. Atomic Energy Commission",
+  48406,
+);
 const montezuma = government(
   "National Park Service",
   "Montezuma Castle National Monument",
@@ -1873,5 +1894,110 @@ export const passages = [
     id: "tp-p-usgs-present",
     text: "Geologists believe that “the present is the key to the past.” After observing lava erupting from a present-day volcano or limestone forming in marine waters, we infer that similar types of ancient lavas or ancient limestones formed in virtually the same ways. This kind of reasoning is used to interpret the origins of all types of ancient rocks, for all the known geological processes that form rocks seem to have been operating since the earth’s beginning.",
     source: keefer,
+  },
+  {
+    id: "tp-p-usgs-llano",
+    text: "That part of the High Plains south of the Canadian River is called the Southern High Plains, or the Llano Estacado (staked plain). The origin of this name is uncertain, but it has been suggested that the term Llano Estacado was applied by early travelers because this part of the High Plains is so nearly flat and devoid of landmarks that it was necessary for those pioneers to set lines of stakes to permit them to retrace their routes.",
+    source: trimble,
+  },
+  {
+    id: "tp-p-usgs-spruce",
+    text: "When the last continental glacier stood near its maximum extent, some 12,000-14,000 years ago, spruce forest reached southward as far as Kansas, and the Great Plains farther south was covered by deciduous forest. The trees retreated northward as the ice front receded, and the Great Plains has been a treeless grassland for the last 8,000-10,000 years.",
+    source: trimble,
+  },
+  {
+    id: "tp-p-usgs-skyline",
+    text: "Suddenly, near Salina, Kans., the observant traveler senses a difference in the landscape. Instead of rounded hills, widely or closely spaced, he sees on the skyline flat surfaces, or remnants of flat surfaces. As he climbs gently westward these broken horizontal lines stand etched against the sky.",
+    source: trimble,
+  },
+  {
+    id: "tp-p-usgs-young-land",
+    text: "This downcutting and excavation by streams, then, which began between 5 and 10 million years ago, roughed out the landscape of the Great Plains and created the sections we call the Missouri Plateau, the Colorado Piedmont, the Pecos Valley, the Edwards Plateau, and the Plains Border Section. Nearly all the individual landforms that now attract the eye have been created by geologic processes during the last 2 million years. It truly is a young landscape.",
+    source: trimble,
+  },
+  {
+    id: "tp-p-usgs-old-surface",
+    text: "The surface of the High Plains, then, has been little modified by streams since the end of Ogallala deposition. It has been raised by regional uplift and pitted by solution and deflation, and large parts of it have been covered by wind-blown sand and silt. It has been drilled for oil and gas and extensively farmed, but it is still a geological rarity—a preserved land surface that is 5 million years old.",
+    source: trimble,
+  },
+  {
+    id: "tp-p-usgs-narrow-valley",
+    text: "The valley of the east-flowing, glacially diverted part of the Little Missouri River, however, is markedly different from that of the north-flowing preglacial river. It is much narrower and has steeper walls than the old valley. Because it is younger, it is little modified, except by huge landslides that have affected both walls of the valley.",
+    source: trimble,
+  },
+  {
+    id: "tp-p-usgs-missouri-before",
+    text: "Before the initial advance of the continental ice sheets, the Missouri River flowed northeastward into Canada and to Hudson Bay. Its major tributaries, the Yellowstone and the Little Missouri joined the Missouri in northwestern North Dakota. The east-flowing Knife, Heart, and Cannonball Rivers in North Dakota also joined a stream that flowed northward to Hudson Bay.",
+    source: trimble,
+  },
+  {
+    id: "tp-p-usgs-missouri-after",
+    text: "The advancing ice front blocked one after another of the northward-flowing streams of the region, diverting them eastward along the ice front. Shonkin Sag, north of the Highwood Mountains near Great Falls, Mont., is an abandoned diversion channel of the Missouri River, occupied when the ice front stood close to the north slopes of the Highwoods. Much of the present course of the Missouri River from Great Falls, Mont., to Kansas City, Mo., was established as an ice-marginal channel, and the east-flowing part of the Little Missouri River in North Dakota was formed in the same way.",
+    source: trimble,
+  },
+  {
+    id: "tp-p-usgs-rock-clock",
+    text: "Also contained in rocks once molten are radioactive elements whose isotopes provide Earth scientists with an atomic clock. Within these rocks, “parent” isotopes decay at a predictable rate to form “daughter” isotopes. By determining the relative amounts of parent and daughter isotopes, the age of these rocks can be calculated.",
+    source: trimble,
+  },
+  {
+    id: "tp-p-aec-el-nino",
+    text: "Every few years, however, the Humboldt disappears. It moves out from shore or simply sinks, and a flow of warm, exhausted surface water known as El Niño takes its place. Simultaneously, torrential rains assault the coast. Fishes and birds die by the millions. Commercial fisheries are closed. The beaches reek with death. El Niño is a stark demonstration of man’s dependence on the sea and why he must learn more about it.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-turning-over",
+    text: "The water masses are constantly “turning over” in a cycle that may take hundreds of years, yet is essential to bring oxygen down to the creatures of the deeps, and nutrients (fertilizers) up from the sea floor to the surface. Here the floating phytoplankton (the plants of the sea) build through photosynthesis the organic material that will start the nutrient cycle all over again.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-greenland",
+    text: "In February 1962, when fallout from 1961 nuclear tests was high, tests south of Greenland showed that mixing of fallout was fairly rapid through the top 800 meters of water. At greater depths a colder, saltier layer of water contained only about half as much strontium-90, confirming other evidence that interchange between water masses of different physical and chemical properties is comparatively low.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-turbidity",
+    text: "Among other motions of the sea there are landslides, or turbidity currents, which are great boiling mixes of mud, rock, sand, and water rushing down submarine mountainsides at speeds of a mile a minute. They destroy everything in their paths and spread clouds of debris over the abyssal plains like a sandstorm, producing fanlike deposits radiating far out from the base of the slope.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-tsunami",
+    text: "And there are tsunamis, or seismic sea waves—popularly misnamed “tidal waves”—that transmit energy from undersea earthquakes or volcanic eruptions. At sea, these waves are only a few inches high, but they may travel great distances at 500 miles an hour. As they approach the shoaling waters of a coast, they are slowed to about 30 miles an hour and build up great surface waves capable of destroying harbor and coastal installations.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-crabs",
+    text: "Other findings indicate that crab populations may have seasonal up-and-down migrations that vary according to sex. It appears, in fact, that, except while mating and as juveniles, the male and female crab populations lead separate lives.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-seafood",
+    text: "Many types of seafood, however, when exposed to radiation from radioisotopes or small accelerators, can be stored under normal refrigeration for up to four weeks without deterioration. The process does not alter the appearance or taste of the seafood; it merely destroys bacteria that cause spoilage. This fact holds promise not only for the world’s protein-starved populations, but also for the economic well-being of commercial fishermen, whose markets would be much expanded.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-salmon",
+    text: "The anadromous (river-ascending) fishes, such as salmon, herring, sturgeon, and shad, concentrate in freshwater streams in untold numbers to spawn. After hatching, the young seek the ocean and scatter widely until they, too, feel the urge to return to the rivers and lakes whence they came, to spawn and die there as did their ancestors.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-drifting",
+    text: "Constantly drifting downward is a great volume of material—the dead bodies, skeletons, excrement, and other waste from sea life at all depths. As it sinks there is a constant exchange of matter between it and the surrounding water through chemical, physical, and biological processes. Eventually, the molecules of material added to the bottom sediments may be returned to the water mass by bacteriological action or the eating and living habits of sea floor animals.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-desalting",
+    text: "The installation of new and larger desalting plants will in itself require extensive additional oceanographic research. By the nature of their operation these plants will be discharging considerable volumes of heated water with a salt content higher than that of the sea. Throughout the ocean, but particularly in the estuaries, sea life is sensitive to the concentration of ocean salts and temperature. Studies of the effect of such discharges will be an essential part of any large-scale desalination program.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-red-dye",
+    text: "Some years ago under the joint sponsorship of the AEC Division of Reactor Development and Technology and the Division of Biology and Medicine, the Waterlift Division of Cleveland Pneumatic Tool Company developed instrumentation and techniques for detecting the presence of the red dye, rhodamine-B, in concentrations as low as one-tenth part per billion. This method is now widely used both for groundwater studies and in the study of currents, diffusion, and pollution in rivers, lakes, and the ocean. In many cases, rhodamine-B is a better tracer in water than radioisotopes, due to the greater ease with which it is detected.",
+    source: hull,
+  },
+  {
+    id: "tp-p-aec-coins",
+    text: "You know that both genuine minters and forgers often tried to save money by diluting their gold with less expensive metals such as silver and copper. Since the chances are slim that the forger’s product has the same concentration of gold, silver, and copper as the genuine coins, you realize that a chemical analysis would help you decide if the doubtful pieces were real or fake.",
+    source: keisch,
   },
 ];
