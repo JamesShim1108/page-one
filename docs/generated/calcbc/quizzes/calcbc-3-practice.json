@@ -1,0 +1,309 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 3 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-3",
+    "courseId": "calcbc",
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "quizzes": [
+      {
+        "id": "calcbc-3-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-4",
+            "questionIds": [
+              "calcbc-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-6",
+            "questionIds": [
+              "calcbc-3-6-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-6",
+            "questionIds": [
+              "calcbc-3-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-4",
+            "questionIds": [
+              "calcbc-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-3-1-quiz",
+        "title": "The Chain Rule topic quiz"
+      },
+      {
+        "id": "calcbc-3-2-quiz",
+        "title": "Implicit Differentiation topic quiz"
+      },
+      {
+        "id": "calcbc-3-3-quiz",
+        "title": "Differentiating Inverse Functions topic quiz"
+      },
+      {
+        "id": "calcbc-3-4-quiz",
+        "title": "Differentiating Inverse Trigonometric Functions topic quiz"
+      },
+      {
+        "id": "calcbc-3-5-quiz",
+        "title": "Selecting Procedures for Calculating Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-3-6-quiz",
+        "title": "Calculating Higher-Order Derivatives topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "calcbc-3-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcbc-3-practice",
+    "courseId": "calcbc",
+    "unitId": "calcbc-3",
+    "title": "Unit 3 mixed practice",
+    "quizType": "unit",
+    "selections": [
+      {
+        "topicId": "calcbc-3-5",
+        "questionIds": [
+          "calcbc-3-5-q03"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-1",
+        "questionIds": [
+          "calcbc-3-1-q08"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-3",
+        "questionIds": [
+          "calcbc-3-3-q03"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-2",
+        "questionIds": [
+          "calcbc-3-2-q06"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-4",
+        "questionIds": [
+          "calcbc-3-4-q06"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-6",
+        "questionIds": [
+          "calcbc-3-6-q03"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-1",
+        "questionIds": [
+          "calcbc-3-1-q03"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-5",
+        "questionIds": [
+          "calcbc-3-5-q07"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-2",
+        "questionIds": [
+          "calcbc-3-2-q08"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-3",
+        "questionIds": [
+          "calcbc-3-3-q07"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-6",
+        "questionIds": [
+          "calcbc-3-6-q07"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-4",
+        "questionIds": [
+          "calcbc-3-4-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-1",
+        "questionIds": [
+          "calcbc-3-1-q07"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-2",
+        "questionIds": [
+          "calcbc-3-2-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-5",
+        "questionIds": [
+          "calcbc-3-5-q05"
+        ]
+      },
+      {
+        "topicId": "calcbc-3-3",
+        "questionIds": [
+          "calcbc-3-3-q08"
+        ]
+      }
+    ],
+    "questionIds": [
+      "calcbc-3-5-q03",
+      "calcbc-3-1-q08",
+      "calcbc-3-3-q03",
+      "calcbc-3-2-q06",
+      "calcbc-3-4-q06",
+      "calcbc-3-6-q03",
+      "calcbc-3-1-q03",
+      "calcbc-3-5-q07",
+      "calcbc-3-2-q08",
+      "calcbc-3-3-q07",
+      "calcbc-3-6-q07",
+      "calcbc-3-4-q04",
+      "calcbc-3-1-q07",
+      "calcbc-3-2-q04",
+      "calcbc-3-5-q05",
+      "calcbc-3-3-q08"
+    ]
+  },
+  "bankPaths": [
+    "calcbc/banks/calcbc-3-5.json",
+    "calcbc/banks/calcbc-3-1.json",
+    "calcbc/banks/calcbc-3-3.json",
+    "calcbc/banks/calcbc-3-2.json",
+    "calcbc/banks/calcbc-3-4.json",
+    "calcbc/banks/calcbc-3-6.json"
+  ]
+}

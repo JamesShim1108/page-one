@@ -44,4 +44,22 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-calculus-ab-unit-2-cheat-sheet/",
     note: "Checked for coverage of all 10 topics.",
   },
+  {
+    id: "fiveable-3",
+    label: "Fiveable: AP Calculus Unit 3 overview",
+    url: "https://fiveable.me/ap-calc/unit-3",
+    note: "Checked for common mistakes, such as dropping the derivative of the inside function.",
+  },
+  {
+    id: "albert-3",
+    label: "Albert: AP Calculus AB Unit 3 cheat sheet",
+    url: "https://www.albert.io/blog/ap-calculus-ab-unit-3-cheat-sheet/",
+    note: "Checked for coverage of all six topics.",
+  },
+  {
+    id: "albert-inverse",
+    label: "Albert: Derivatives of inverse functions",
+    url: "https://www.albert.io/blog/derivatives-inverse-functions-ap-calculus-crash-course/",
+    note: "Checked for the forms that the exam uses, such as tables and tangent lines.",
+  },
 ];

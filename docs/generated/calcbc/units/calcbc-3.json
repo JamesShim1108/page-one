@@ -4,7 +4,7 @@
     "id": "calcbc",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 and 2 are ready, and eight more units are on the way.",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 3 are ready, and seven more units are on the way.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
@@ -18,19 +18,228 @@
     "number": 3,
     "title": "Differentiation: Composite, Implicit, and Inverse Functions",
     "period": "AP Exam weighting 5–10%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "quizzes": [
+      {
+        "id": "calcbc-3-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-4",
+            "questionIds": [
+              "calcbc-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-6",
+            "questionIds": [
+              "calcbc-3-6-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-6",
+            "questionIds": [
+              "calcbc-3-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-4",
+            "questionIds": [
+              "calcbc-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q08"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "calcbc-3-1-quiz",
+        "title": "The Chain Rule topic quiz"
+      },
+      {
+        "id": "calcbc-3-2-quiz",
+        "title": "Implicit Differentiation topic quiz"
+      },
+      {
+        "id": "calcbc-3-3-quiz",
+        "title": "Differentiating Inverse Functions topic quiz"
+      },
+      {
+        "id": "calcbc-3-4-quiz",
+        "title": "Differentiating Inverse Trigonometric Functions topic quiz"
+      },
+      {
+        "id": "calcbc-3-5-quiz",
+        "title": "Selecting Procedures for Calculating Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-3-6-quiz",
+        "title": "Calculating Higher-Order Derivatives topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "calcbc-3-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
     "hasGuide": false,
     "writingQuizzes": []
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "calcbc-3-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
+    {
+      "id": "calcbc-3-2",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "order": 2,
+      "code": "3.2",
+      "title": "Implicit Differentiation",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to find dy/dx when x and y are mixed together in one equation."
+    },
+    {
+      "id": "calcbc-3-3",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "order": 3,
+      "code": "3.3",
+      "title": "Differentiating Inverse Functions",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How the slope of an inverse function comes from the slope of the original."
+    },
+    {
+      "id": "calcbc-3-4",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "order": 4,
+      "code": "3.4",
+      "title": "Differentiating Inverse Trigonometric Functions",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The derivatives of arcsine, arctangent, and the rest, and where they come from."
+    },
+    {
+      "id": "calcbc-3-5",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "order": 5,
+      "code": "3.5",
+      "title": "Selecting Procedures for Calculating Derivatives",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to look at a function, decide which rule comes first, and avoid extra work."
+    },
+    {
+      "id": "calcbc-3-6",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "order": 6,
+      "code": "3.6",
+      "title": "Calculating Higher-Order Derivatives",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "What you get when you differentiate a derivative, and how to write it."
+    }
+  ]
 }

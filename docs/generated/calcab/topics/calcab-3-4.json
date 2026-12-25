@@ -1,0 +1,434 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-3",
+    "courseId": "calcab",
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "quizzes": [
+      {
+        "id": "calcab-3-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-3-1-quiz",
+        "title": "The Chain Rule topic quiz"
+      },
+      {
+        "id": "calcab-3-2-quiz",
+        "title": "Implicit Differentiation topic quiz"
+      },
+      {
+        "id": "calcab-3-3-quiz",
+        "title": "Differentiating Inverse Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-4-quiz",
+        "title": "Differentiating Inverse Trigonometric Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-5-quiz",
+        "title": "Selecting Procedures for Calculating Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-3-6-quiz",
+        "title": "Calculating Higher-Order Derivatives topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "calcab-3-1",
+      "courseId": "calcab",
+      "unitId": "calcab-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-3-4",
+    "courseId": "calcab",
+    "unitId": "calcab-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Differentiating Inverse Trigonometric Functions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "The derivatives of arcsine, arctangent, and the rest, and where they come from."
+  },
+  "framework": null,
+  "contentRevision": "1e86ac90d5e6fb80",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-3-4",
+    "courseId": "calcab",
+    "unitId": "calcab-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Differentiating Inverse Trigonometric Functions",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-3-4-arcsine",
+        "topicId": "calcab-3-4",
+        "term": "Arcsine",
+        "definition": "The inverse of sine on [−π/2, π/2], written arcsin x or sin⁻¹ x."
+      },
+      {
+        "id": "calcab-3-4-arctangent",
+        "topicId": "calcab-3-4",
+        "term": "Arctangent",
+        "definition": "The inverse of tangent on (−π/2, π/2), written arctan x or tan⁻¹ x."
+      }
+    ],
+    "sections": [
+      {
+        "id": "derive-arcsine",
+        "title": "Start from sin y = x.",
+        "conceptTitle": "Start from sin y = x.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "arcsin x, also written sin⁻¹ x, is the angle between −π/2 and π/2 whose sine is x."
+          },
+          {
+            "type": "order",
+            "title": "Find the derivative of y = arcsin x",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Rewrite: sin y = x",
+              "Differentiate both sides: cos y · dy/dx = 1",
+              "Solve: dy/dx = 1/cos y",
+              "Use cos y = √(1 − sin² y) = √(1 − x²)",
+              "Result: dy/dx = 1/√(1 − x²)"
+            ],
+            "why": "The positive square root is correct because cos y ≥ 0 for angles from −π/2 to π/2."
+          },
+          {
+            "type": "table",
+            "caption": "The six derivatives",
+            "columns": [
+              "Function",
+              "Derivative",
+              "Its co- partner"
+            ],
+            "rows": [
+              [
+                "arcsin x",
+                "1/√(1 − x²)",
+                "arccos x: the same, with a minus sign"
+              ],
+              [
+                "arctan x",
+                "1/(1 + x²)",
+                "arccot x: the same, with a minus sign"
+              ],
+              [
+                "arcsec x",
+                "1/(|x|√(x² − 1))",
+                "arccsc x: the same, with a minus sign"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "arcsin and arctan appear most often. The minus signs make sense: arcsin x + arccos x = π/2 is constant, so the two derivatives must add to 0."
+          }
+        ],
+        "takeaway": "(arcsin x)′ = 1/√(1 − x²) and (arctan x)′ = 1/(1 + x²)."
+      },
+      {
+        "id": "with-the-chain-rule",
+        "title": "Combine them with the chain rule.",
+        "conceptTitle": "Combine them with the chain rule.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When the inside is not just x, square the whole inside and multiply by its derivative. For y = arctan(3x), y′ = 1/(1 + (3x)²) · 3 = 3/(1 + 9x²)."
+          },
+          {
+            "type": "graph",
+            "caption": "The slope of arctan x fades",
+            "alt": "The curve y = arctan x rises from the asymptote y = −π/2 to the asymptote y = π/2. Its tangent line at x = a gets flatter as a slider moves a away from 0.",
+            "window": {
+              "x": [
+                -6,
+                6
+              ],
+              "y": [
+                -2.5,
+                2.5
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": [
+                {
+                  "at": -1.5708,
+                  "label": "−π/2"
+                },
+                {
+                  "at": 1.5708,
+                  "label": "π/2"
+                }
+              ]
+            },
+            "sliders": [
+              {
+                "name": "a",
+                "label": "a",
+                "min": -4,
+                "max": 4,
+                "step": 1,
+                "value": 1
+              }
+            ],
+            "functions": [
+              {
+                "expr": "atan(x)"
+              },
+              {
+                "expr": "(x - a)/(1 + a^2) + atan(a)",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "a",
+                  "atan(a)"
+                ]
+              }
+            ],
+            "asymptotes": [
+              {
+                "y": 1.5708
+              },
+              {
+                "y": -1.5708
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The slope is 1 at x = 0 and 1/2 at x = 1. It approaches 0 as x grows, which matches the horizontal asymptotes."
+          },
+          {
+            "type": "sort",
+            "title": "Which derivative is it?",
+            "prompt": "Match each expression with the function that it comes from.",
+            "bins": [
+              "arcsin",
+              "arctan",
+              "ln"
+            ],
+            "items": [
+              {
+                "text": "1/(1 + x²)",
+                "bin": 1,
+                "why": "A sum with a square, and no root."
+              },
+              {
+                "text": "1/√(1 − x²)",
+                "bin": 0,
+                "why": "A square root of 1 minus a square."
+              },
+              {
+                "text": "2x/(1 + x²)",
+                "bin": 2,
+                "why": "The numerator is the derivative of the denominator, so this is ln(1 + x²)."
+              },
+              {
+                "text": "2/√(1 − 4x²)",
+                "bin": 0,
+                "why": "This is the derivative of arcsin(2x)."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Square the whole inside, and multiply by its derivative."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "You will read these backward in Unit 6",
+        "body": "An integral such as ∫ 1/(1 + x²) dx looks hard until you recognize the derivative of arctan x. Learning the forms now pays off twice.",
+        "transferQuestion": "Differentiate y = arcsin(x²).",
+        "feedback": "y′ = 2x/√(1 − x⁴), because (x²)² = x⁴."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "The derivatives of arcsine, arctangent, and the rest, and where they come from.",
+    "minutes": 9,
+    "learningGoals": [
+      "FUN-3.E Calculate derivatives of inverse and inverse trigonometric functions."
+    ],
+    "bigIdea": "The derivatives of the inverse trigonometric functions are algebraic. No trigonometry is left in the answer.",
+    "context": "These functions are inverses, so Topic 3.3 gives their slopes. Implicit differentiation makes the work short."
+  },
+  "bankPath": "calcab/banks/calcab-3-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Calculus Unit 3 overview",
+      "url": "https://fiveable.me/ap-calc/unit-3",
+      "note": "Checked for common mistakes, such as dropping the derivative of the inside function."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Calculus AB Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of all six topics."
+    }
+  ],
+  "assets": {}
+}

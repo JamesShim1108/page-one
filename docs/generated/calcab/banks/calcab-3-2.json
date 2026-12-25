@@ -1,0 +1,470 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-3",
+    "courseId": "calcab",
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "quizzes": [
+      {
+        "id": "calcab-3-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-3-1-quiz",
+        "title": "The Chain Rule topic quiz"
+      },
+      {
+        "id": "calcab-3-2-quiz",
+        "title": "Implicit Differentiation topic quiz"
+      },
+      {
+        "id": "calcab-3-3-quiz",
+        "title": "Differentiating Inverse Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-4-quiz",
+        "title": "Differentiating Inverse Trigonometric Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-5-quiz",
+        "title": "Selecting Procedures for Calculating Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-3-6-quiz",
+        "title": "Calculating Higher-Order Derivatives topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "calcab-3-1",
+      "courseId": "calcab",
+      "unitId": "calcab-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-3-2",
+    "courseId": "calcab",
+    "unitId": "calcab-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Implicit Differentiation",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to find dy/dx when x and y are mixed together in one equation."
+  },
+  "framework": null,
+  "contentRevision": "1c2ae9d87655c901",
+  "questions": [
+    {
+      "id": "calcab-3-2-q01",
+      "topicId": "calcab-3-2",
+      "concept": "the-method",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If y is a function of x, what is d/dx [y³]?",
+      "choices": [
+        "3y²",
+        "3x² · dy/dx",
+        "3y² · dy/dx",
+        "y³ · dy/dx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The outside is a cube and the inside is y, so the derivative is 3y² · dy/dx.",
+      "choiceExplanations": [
+        "y depends on x, so the chain rule adds a factor of dy/dx.",
+        "The base is y, and it does not turn into x.",
+        "The outside is a cube and the inside is y, so the derivative is 3y² · dy/dx.",
+        "The power rule must be applied to y³."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "3y² is the derivative with respect to y. The question asks for the derivative with respect to x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-3-2-q02",
+      "topicId": "calcab-3-2",
+      "concept": "the-method",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is dy/dx at the point (3, 4) on the circle x² + y² = 25?",
+      "choices": [
+        "−3/4",
+        "3/4",
+        "−4/3",
+        "4/3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "2x + 2y · dy/dx = 0, so dy/dx = −x/y = −3/4.",
+      "choiceExplanations": [
+        "2x + 2y · dy/dx = 0, so dy/dx = −x/y = −3/4.",
+        "Moving 2x to the other side changes its sign.",
+        "dy/dx = −x/y, with x on top.",
+        "This is the slope of the radius to (3, 4). The tangent line is perpendicular to it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check the picture. In the first quadrant the circle falls, and at (3, 4) it is not very steep.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-3-2-q03",
+      "topicId": "calcab-3-2",
+      "concept": "the-method",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If y is a function of x, what is d/dx [xy]?",
+      "choices": [
+        "1 · dy/dx",
+        "y + x · dy/dx",
+        "x · dy/dx",
+        "y · dy/dx"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By the product rule, the derivative is 1 · y + x · dy/dx.",
+      "choiceExplanations": [
+        "This multiplies the derivatives of x and y.",
+        "By the product rule, the derivative is 1 · y + x · dy/dx.",
+        "The other term of the product rule, 1 · y, is missing.",
+        "Differentiate one factor at a time, and keep the other."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "xy is a product of two functions of x, so expect two terms.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-3-2-q04",
+      "topicId": "calcab-3-2",
+      "concept": "the-method",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is dy/dx at the point (1, 2) on the curve x² + xy + y² = 7?",
+      "choices": [
+        "−1/2",
+        "4/5",
+        "−5/4",
+        "−4/5"
+      ],
+      "correctAnswer": 3,
+      "explanation": "2x + y + x · dy/dx + 2y · dy/dx = 0. At (1, 2): 4 + 5 · dy/dx = 0.",
+      "choiceExplanations": [
+        "The derivative of xy also includes the term y.",
+        "Check the sign when you move 2x + y to the other side.",
+        "This is the reciprocal. Divide by the coefficient of dy/dx.",
+        "2x + y + x · dy/dx + 2y · dy/dx = 0. At (1, 2): 4 + 5 · dy/dx = 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Collect the dy/dx terms: (x + 2y) · dy/dx = −(2x + y).",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-3-2-q05",
+      "topicId": "calcab-3-2",
+      "concept": "tangent-lines",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Which equation describes the line tangent to y² = x³ + 1 at the point (2, 3)?",
+      "choices": [
+        "y − 3 = 2(x − 2)",
+        "y − 3 = 12(x − 2)",
+        "y − 2 = 2(x − 3)",
+        "y − 3 = (1/2)(x − 2)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "2y · dy/dx = 3x², so at (2, 3) the slope is 12/6 = 2.",
+      "choiceExplanations": [
+        "2y · dy/dx = 3x², so at (2, 3) the slope is 12/6 = 2.",
+        "This leaves out the factor 2y = 6 from the left side.",
+        "The coordinates are switched.",
+        "2y · dy/dx = 3x² gives 6 · dy/dx = 12."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Differentiating y² gives 2y · dy/dx, so you still have to divide by 6.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-3-2-q06",
+      "topicId": "calcab-3-2",
+      "concept": "tangent-lines",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "At which points does the curve x² + 4y² = 16 have a horizontal tangent line?",
+      "choices": [
+        "(4, 0) and (−4, 0)",
+        "(0, 0) only",
+        "(0, 2) and (0, −2)",
+        "(0, 4) and (0, −4)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "dy/dx = −x/(4y), which is 0 when x = 0. The curve then gives 4y² = 16, so y = 2 or y = −2.",
+      "choiceExplanations": [
+        "The denominator of dy/dx is 0 here, so the tangent lines are vertical.",
+        "This point is not on the curve.",
+        "dy/dx = −x/(4y), which is 0 when x = 0. The curve then gives 4y² = 16, so y = 2 or y = −2.",
+        "At x = 0, 4y² = 16, so y² = 4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Horizontal means that the numerator is 0. Vertical means that the denominator is 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-3-2-q07",
+      "topicId": "calcab-3-2",
+      "concept": "tangent-lines",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "At which point does the curve x = y² − 2y have a vertical tangent line?",
+      "choices": [
+        "(0, 0)",
+        "(−1, 1)",
+        "(1, −1)",
+        "(0, 2)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "1 = (2y − 2) · dy/dx, so dy/dx = 1/(2y − 2). It is undefined at y = 1, where x = 1 − 2 = −1.",
+      "choiceExplanations": [
+        "dy/dx = 1/(2y − 2) is −1/2 here.",
+        "1 = (2y − 2) · dy/dx, so dy/dx = 1/(2y − 2). It is undefined at y = 1, where x = 1 − 2 = −1.",
+        "This point is not on the curve, since (−1)² − 2(−1) = 3.",
+        "dy/dx = 1/(2y − 2) is 1/2 here."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find y from the denominator, and then find x from the curve.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-3-2-q08",
+      "topicId": "calcab-3-2",
+      "concept": "the-method",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is dy/dx at the point (0, 1) on the curve e^y + xy = e?",
+      "choices": [
+        "−1",
+        "1/e",
+        "−e",
+        "−1/e"
+      ],
+      "correctAnswer": 3,
+      "explanation": "e^y · dy/dx + y + x · dy/dx = 0. At (0, 1): e · dy/dx + 1 = 0.",
+      "choiceExplanations": [
+        "The derivative of e^y is e^y · dy/dx, and at y = 1 its coefficient is e.",
+        "Moving y to the other side changes its sign.",
+        "This is the reciprocal. Divide 1 by e, and do not divide e by 1.",
+        "e^y · dy/dx + y + x · dy/dx = 0. At (0, 1): e · dy/dx + 1 = 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The e on the right is a constant, so its derivative is 0. The e on the left comes from e^y at y = 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-3-2-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-3",
+      "topicId": "calcab-3-2",
+      "title": "Topic 3.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-3-2-q01",
+        "calcab-3-2-q02",
+        "calcab-3-2-q03"
+      ]
+    },
+    {
+      "id": "calcab-3-2-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-3",
+      "topicId": "calcab-3-2",
+      "title": "Implicit Differentiation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-3-2-q04",
+        "calcab-3-2-q05",
+        "calcab-3-2-q06",
+        "calcab-3-2-q07",
+        "calcab-3-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-method": {
+      "id": "the-method",
+      "title": "Differentiate both sides, and then solve for dy/dx.",
+      "section": "the-method",
+      "topicId": "calcab-3-2"
+    },
+    "tangent-lines": {
+      "id": "tangent-lines",
+      "title": "Horizontal and vertical tangents.",
+      "section": "tangent-lines",
+      "topicId": "calcab-3-2"
+    }
+  },
+  "assets": {}
+}

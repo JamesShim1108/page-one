@@ -34,6 +34,12 @@ const kit = courseKit({
     2.9: "The Quotient Rule",
     "2.10":
       "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions",
+    3.1: "The Chain Rule",
+    3.2: "Implicit Differentiation",
+    3.3: "Differentiating Inverse Functions",
+    3.4: "Differentiating Inverse Trigonometric Functions",
+    3.5: "Selecting Procedures for Calculating Derivatives",
+    3.6: "Calculating Higher-Order Derivatives",
   },
   skills: {
     1: "procedures",

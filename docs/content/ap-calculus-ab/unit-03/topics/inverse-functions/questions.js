@@ -1,0 +1,152 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+export const bank = build("3.3", [
+  question(
+    "reciprocal-slopes",
+    1,
+    "easy",
+    "Let g be the inverse of f. If f(2) = 5 and f′(2) = 3, what is g′(5)?",
+    [
+      ["3", "The slopes at matching points are reciprocals."],
+      ["1/5", "This is the reciprocal of f(2) and not of f′(2)."],
+      ["−3", "An inverse changes a slope to its reciprocal and not to its opposite."],
+      ["1/3", null],
+    ],
+    "A",
+    "Since f(2) = 5, g′(5) = 1/f′(2) = 1/3.",
+    "Rise and run trade places in an inverse, so 3/1 becomes 1/3.",
+  ),
+  question(
+    "reciprocal-slopes",
+    2,
+    "easy",
+    "The graph of f passes through (1, 3) with slope 4. Which statement is true of the graph of f⁻¹?",
+    [
+      ["It passes through (3, 1) with slope 1/4.", null],
+      [
+        "It passes through (1, 3) with slope 1/4.",
+        "The coordinates of the point trade places too.",
+      ],
+      [
+        "It passes through (3, 1) with slope −1/4.",
+        "This would be the slope of a perpendicular line.",
+      ],
+      ["It passes through (3, 1) with slope 4.", "The slope becomes its reciprocal."],
+    ],
+    "D",
+    "An inverse swaps inputs and outputs, so the point is (3, 1) and the slope is 1/4.",
+    "Both the point and the slope change.",
+  ),
+  question(
+    "find-the-match",
+    2,
+    "medium",
+    "The table gives values of f and f′. If g is the inverse of f, what is g′(3)?",
+    [
+      ["1/7", "This is 1/f′(3). The 3 in g′(3) is an output of f."],
+      ["1/6", null],
+      ["6", "This is f′(2). Take its reciprocal."],
+      ["1/3", "This is 1/f(2) and does not use a derivative."],
+    ],
+    "A",
+    "f(2) = 3, so g′(3) = 1/f′(2) = 1/6.",
+    "Look for 3 in the f(x) row and not in the x row.",
+    stimulus(
+      table(
+        "Values of f and f′ (practice data)",
+        ["x", "1", "2", "3"],
+        [
+          ["f(x)", "2", "3", "5"],
+          ["f′(x)", "4", "6", "7"],
+        ],
+      ),
+    ),
+  ),
+  question(
+    "find-the-match",
+    1,
+    "medium",
+    "Let f(x) = x³ + x, and let g be the inverse of f. What is g′(10)?",
+    [
+      ["1/301", "This is 1/f′(10). First find the input where f equals 10."],
+      ["13", "This is f′(2). Take its reciprocal."],
+      ["1/13", null],
+      ["1/10", "This is 1/f(2) and not 1/f′(2)."],
+    ],
+    "A",
+    "f(2) = 10 and f′(x) = 3x² + 1, so g′(10) = 1/f′(2) = 1/13.",
+    "10 is an output of f. Its matching input is 2.",
+  ),
+  question(
+    "reciprocal-slopes",
+    1,
+    "medium",
+    "If f(g(x)) = x for all x, which equation comes from differentiating both sides?",
+    [
+      ["f′(g(x)) · g′(x) = 1", null],
+      ["f′(x) · g′(x) = 1", "The outside derivative is evaluated at the inside, g(x)."],
+      ["f′(g(x)) = 1", "The chain rule also requires a factor of g′(x)."],
+      ["f′(g(x)) · g′(x) = 0", "The derivative of x is 1."],
+    ],
+    "B",
+    "The chain rule on the left gives f′(g(x)) · g′(x), and the derivative of x is 1.",
+    "f and g are evaluated at different inputs, because their graphs match at different points.",
+  ),
+  question(
+    "find-the-match",
+    1,
+    "hard",
+    "Let f(x) = 2x + ln x for x > 0. Which equation describes the line tangent to the graph of f⁻¹ at x = 2?",
+    [
+      ["y − 2 = 3(x − 1)", "This is the tangent line to f at (1, 2)."],
+      [
+        "y − 1 = 3(x − 2)",
+        "The point is right, but the slope must be the reciprocal of 3.",
+      ],
+      [
+        "y = (1/3)x − 2",
+        "The slope is right, but this line passes through (0, −2) and not (2, 1).",
+      ],
+      ["y − 1 = (1/3)(x − 2)", null],
+    ],
+    "B",
+    "f(1) = 2, so f⁻¹(2) = 1. f′(x) = 2 + 1/x gives f′(1) = 3, so the slope is 1/3.",
+    "Swap the point, and then take the reciprocal of the slope.",
+  ),
+  question(
+    "find-the-match",
+    3,
+    "medium",
+    "f is one-to-one, f(4) = 9, and f′(4) = 0. What is true of the graph of f⁻¹ at (9, 4)?",
+    [
+      ["It has a horizontal tangent line.", "This describes the graph of f at (4, 9)."],
+      [
+        "It has a tangent line with slope 1/9.",
+        "The slope comes from f′(4) and not from f(4).",
+      ],
+      ["It has a vertical tangent line.", null],
+      [
+        "It is not continuous there.",
+        "A slope of 0 on f does not make a break in the inverse.",
+      ],
+    ],
+    "A",
+    "The slope would be 1/0, which is undefined. Reflecting a horizontal line across y = x makes a vertical line.",
+    "Picture the reflection. Flat becomes upright.",
+  ),
+  question(
+    "find-the-match",
+    1,
+    "hard",
+    "Let g be the inverse of f, with f(2) = 5 and f′(2) = 3. If h(x) = (g(x))², what is h′(5)?",
+    [
+      ["1/9", "This squares g′(5). The chain rule gives 2 · g(5) · g′(5)."],
+      ["4/3", null],
+      ["2/3", "This is 2 · g′(5). The factor g(5) = 2 is missing."],
+      ["10/3", "This uses 5 in place of g(5)."],
+    ],
+    "C",
+    "h′(5) = 2 · g(5) · g′(5) = 2 · 2 · (1/3) = 4/3.",
+    "The chain rule keeps the inside, g(5), as a factor.",
+  ),
+]);

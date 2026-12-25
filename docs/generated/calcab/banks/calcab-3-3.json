@@ -1,0 +1,496 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-3",
+    "courseId": "calcab",
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "quizzes": [
+      {
+        "id": "calcab-3-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-3-1-quiz",
+        "title": "The Chain Rule topic quiz"
+      },
+      {
+        "id": "calcab-3-2-quiz",
+        "title": "Implicit Differentiation topic quiz"
+      },
+      {
+        "id": "calcab-3-3-quiz",
+        "title": "Differentiating Inverse Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-4-quiz",
+        "title": "Differentiating Inverse Trigonometric Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-5-quiz",
+        "title": "Selecting Procedures for Calculating Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-3-6-quiz",
+        "title": "Calculating Higher-Order Derivatives topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "calcab-3-1",
+      "courseId": "calcab",
+      "unitId": "calcab-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-3-3",
+    "courseId": "calcab",
+    "unitId": "calcab-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Differentiating Inverse Functions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How the slope of an inverse function comes from the slope of the original."
+  },
+  "framework": null,
+  "contentRevision": "b3bed200d61e8fcb",
+  "questions": [
+    {
+      "id": "calcab-3-3-q01",
+      "topicId": "calcab-3-3",
+      "concept": "reciprocal-slopes",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Let g be the inverse of f. If f(2) = 5 and f′(2) = 3, what is g′(5)?",
+      "choices": [
+        "3",
+        "1/5",
+        "−3",
+        "1/3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Since f(2) = 5, g′(5) = 1/f′(2) = 1/3.",
+      "choiceExplanations": [
+        "The slopes at matching points are reciprocals.",
+        "This is the reciprocal of f(2) and not of f′(2).",
+        "An inverse changes a slope to its reciprocal and not to its opposite.",
+        "Since f(2) = 5, g′(5) = 1/f′(2) = 1/3."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Rise and run trade places in an inverse, so 3/1 becomes 1/3.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-3-3-q02",
+      "topicId": "calcab-3-3",
+      "concept": "reciprocal-slopes",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The graph of f passes through (1, 3) with slope 4. Which statement is true of the graph of f⁻¹?",
+      "choices": [
+        "It passes through (3, 1) with slope 1/4.",
+        "It passes through (1, 3) with slope 1/4.",
+        "It passes through (3, 1) with slope −1/4.",
+        "It passes through (3, 1) with slope 4."
+      ],
+      "correctAnswer": 0,
+      "explanation": "An inverse swaps inputs and outputs, so the point is (3, 1) and the slope is 1/4.",
+      "choiceExplanations": [
+        "An inverse swaps inputs and outputs, so the point is (3, 1) and the slope is 1/4.",
+        "The coordinates of the point trade places too.",
+        "This would be the slope of a perpendicular line.",
+        "The slope becomes its reciprocal."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Both the point and the slope change.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-3-3-q03",
+      "topicId": "calcab-3-3",
+      "concept": "find-the-match",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The table gives values of f and f′. If g is the inverse of f, what is g′(3)?",
+      "choices": [
+        "1/7",
+        "1/6",
+        "6",
+        "1/3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f(2) = 3, so g′(3) = 1/f′(2) = 1/6.",
+      "choiceExplanations": [
+        "This is 1/f′(3). The 3 in g′(3) is an output of f.",
+        "f(2) = 3, so g′(3) = 1/f′(2) = 1/6.",
+        "This is f′(2). Take its reciprocal.",
+        "This is 1/f(2) and does not use a derivative."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for 3 in the f(x) row and not in the x row.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Values of f and f′ (practice data)",
+          "columns": [
+            "x",
+            "1",
+            "2",
+            "3"
+          ],
+          "rows": [
+            [
+              "f(x)",
+              "2",
+              "3",
+              "5"
+            ],
+            [
+              "f′(x)",
+              "4",
+              "6",
+              "7"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-3-3-q04",
+      "topicId": "calcab-3-3",
+      "concept": "find-the-match",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Let f(x) = x³ + x, and let g be the inverse of f. What is g′(10)?",
+      "choices": [
+        "1/301",
+        "13",
+        "1/13",
+        "1/10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f(2) = 10 and f′(x) = 3x² + 1, so g′(10) = 1/f′(2) = 1/13.",
+      "choiceExplanations": [
+        "This is 1/f′(10). First find the input where f equals 10.",
+        "This is f′(2). Take its reciprocal.",
+        "f(2) = 10 and f′(x) = 3x² + 1, so g′(10) = 1/f′(2) = 1/13.",
+        "This is 1/f(2) and not 1/f′(2)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "10 is an output of f. Its matching input is 2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-3-3-q05",
+      "topicId": "calcab-3-3",
+      "concept": "reciprocal-slopes",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If f(g(x)) = x for all x, which equation comes from differentiating both sides?",
+      "choices": [
+        "f′(g(x)) · g′(x) = 1",
+        "f′(x) · g′(x) = 1",
+        "f′(g(x)) = 1",
+        "f′(g(x)) · g′(x) = 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The chain rule on the left gives f′(g(x)) · g′(x), and the derivative of x is 1.",
+      "choiceExplanations": [
+        "The chain rule on the left gives f′(g(x)) · g′(x), and the derivative of x is 1.",
+        "The outside derivative is evaluated at the inside, g(x).",
+        "The chain rule also requires a factor of g′(x).",
+        "The derivative of x is 1."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "f and g are evaluated at different inputs, because their graphs match at different points.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-3-3-q06",
+      "topicId": "calcab-3-3",
+      "concept": "find-the-match",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Let f(x) = 2x + ln x for x > 0. Which equation describes the line tangent to the graph of f⁻¹ at x = 2?",
+      "choices": [
+        "y − 2 = 3(x − 1)",
+        "y − 1 = 3(x − 2)",
+        "y = (1/3)x − 2",
+        "y − 1 = (1/3)(x − 2)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "f(1) = 2, so f⁻¹(2) = 1. f′(x) = 2 + 1/x gives f′(1) = 3, so the slope is 1/3.",
+      "choiceExplanations": [
+        "This is the tangent line to f at (1, 2).",
+        "The point is right, but the slope must be the reciprocal of 3.",
+        "The slope is right, but this line passes through (0, −2) and not (2, 1).",
+        "f(1) = 2, so f⁻¹(2) = 1. f′(x) = 2 + 1/x gives f′(1) = 3, so the slope is 1/3."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Swap the point, and then take the reciprocal of the slope.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-3-3-q07",
+      "topicId": "calcab-3-3",
+      "concept": "find-the-match",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "f is one-to-one, f(4) = 9, and f′(4) = 0. What is true of the graph of f⁻¹ at (9, 4)?",
+      "choices": [
+        "It has a horizontal tangent line.",
+        "It has a tangent line with slope 1/9.",
+        "It has a vertical tangent line.",
+        "It is not continuous there."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The slope would be 1/0, which is undefined. Reflecting a horizontal line across y = x makes a vertical line.",
+      "choiceExplanations": [
+        "This describes the graph of f at (4, 9).",
+        "The slope comes from f′(4) and not from f(4).",
+        "The slope would be 1/0, which is undefined. Reflecting a horizontal line across y = x makes a vertical line.",
+        "A slope of 0 on f does not make a break in the inverse."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Picture the reflection. Flat becomes upright.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-3-3-q08",
+      "topicId": "calcab-3-3",
+      "concept": "find-the-match",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Let g be the inverse of f, with f(2) = 5 and f′(2) = 3. If h(x) = (g(x))², what is h′(5)?",
+      "choices": [
+        "1/9",
+        "4/3",
+        "2/3",
+        "10/3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "h′(5) = 2 · g(5) · g′(5) = 2 · 2 · (1/3) = 4/3.",
+      "choiceExplanations": [
+        "This squares g′(5). The chain rule gives 2 · g(5) · g′(5).",
+        "h′(5) = 2 · g(5) · g′(5) = 2 · 2 · (1/3) = 4/3.",
+        "This is 2 · g′(5). The factor g(5) = 2 is missing.",
+        "This uses 5 in place of g(5)."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The chain rule keeps the inside, g(5), as a factor.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-3-3-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-3",
+      "topicId": "calcab-3-3",
+      "title": "Topic 3.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-3-3-q01",
+        "calcab-3-3-q02",
+        "calcab-3-3-q03"
+      ]
+    },
+    {
+      "id": "calcab-3-3-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-3",
+      "topicId": "calcab-3-3",
+      "title": "Differentiating Inverse Functions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-3-3-q04",
+        "calcab-3-3-q05",
+        "calcab-3-3-q06",
+        "calcab-3-3-q07",
+        "calcab-3-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "reciprocal-slopes": {
+      "id": "reciprocal-slopes",
+      "title": "Matching points have reciprocal slopes.",
+      "section": "reciprocal-slopes",
+      "topicId": "calcab-3-3"
+    },
+    "find-the-match": {
+      "id": "find-the-match",
+      "title": "Find the matching input first.",
+      "section": "find-the-match",
+      "topicId": "calcab-3-3"
+    }
+  },
+  "assets": {}
+}

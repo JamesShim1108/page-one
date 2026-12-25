@@ -1,11 +1,5 @@
-// Title and weighting follow the CED. Topics are added as they are written.
+// Unit 3 is the same in AB and BC, and so is its weight on the exam.
+import { unit as shared } from "../../ap-calculus-ab/unit-03/unit.js";
+import { fromAB } from "../from-ab.js";
 
-export const unit = {
-  schemaVersion: 1,
-  id: "calcbc-3",
-  courseId: "calcbc",
-  number: 3,
-  title: "Differentiation: Composite, Implicit, and Inverse Functions",
-  period: "AP Exam weighting 5–10%",
-  status: "soon",
-};
+export const unit = fromAB(shared);

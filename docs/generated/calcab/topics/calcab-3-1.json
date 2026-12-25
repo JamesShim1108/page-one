@@ -1,0 +1,446 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-3",
+    "courseId": "calcab",
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "quizzes": [
+      {
+        "id": "calcab-3-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-3-1-quiz",
+        "title": "The Chain Rule topic quiz"
+      },
+      {
+        "id": "calcab-3-2-quiz",
+        "title": "Implicit Differentiation topic quiz"
+      },
+      {
+        "id": "calcab-3-3-quiz",
+        "title": "Differentiating Inverse Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-4-quiz",
+        "title": "Differentiating Inverse Trigonometric Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-5-quiz",
+        "title": "Selecting Procedures for Calculating Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-3-6-quiz",
+        "title": "Calculating Higher-Order Derivatives topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "calcab-3-1",
+      "courseId": "calcab",
+      "unitId": "calcab-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-3-1",
+    "courseId": "calcab",
+    "unitId": "calcab-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "The Chain Rule",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to differentiate a function inside another function."
+  },
+  "framework": null,
+  "contentRevision": "8e7ee0608d172508",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-3-1",
+    "courseId": "calcab",
+    "unitId": "calcab-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "The Chain Rule",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-3-1-chain-rule",
+        "topicId": "calcab-3-1",
+        "term": "Chain rule",
+        "definition": "d/dx [f(g(x))] = f′(g(x)) · g′(x)."
+      },
+      {
+        "id": "calcab-3-1-composite-function",
+        "topicId": "calcab-3-1",
+        "term": "Composite function",
+        "definition": "A function inside another function, written f(g(x))."
+      },
+      {
+        "id": "calcab-3-1-inside-function",
+        "topicId": "calcab-3-1",
+        "term": "Inside function",
+        "definition": "In f(g(x)), the function g, which is applied first."
+      },
+      {
+        "id": "calcab-3-1-outside-function",
+        "topicId": "calcab-3-1",
+        "term": "Outside function",
+        "definition": "In f(g(x)), the function f, which is applied last."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-rule",
+        "title": "Outside derivative, times inside derivative.",
+        "conceptTitle": "Outside derivative, times inside derivative.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If gear A turns 3 times for each turn of gear B, and gear B turns 2 times for each turn of gear C, then A turns 6 times for each turn of C. Rates in a chain multiply."
+          },
+          {
+            "type": "paragraph",
+            "text": "For functions, d/dx [f(g(x))] = f′(g(x)) · g′(x). Differentiate the outside function, leave the inside alone, and then multiply by the derivative of the inside."
+          },
+          {
+            "type": "paragraph",
+            "text": "In Leibniz notation, with y = f(u) and u = g(x), it is dy/dx = (dy/du)(du/dx)."
+          },
+          {
+            "type": "order",
+            "title": "Differentiate y = (3x + 1)⁵",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Name the inside: u = 3x + 1",
+              "Name the outside: y = u⁵",
+              "Differentiate the outside: 5u⁴",
+              "Put the inside back: 5(3x + 1)⁴",
+              "Multiply by du/dx = 3: 15(3x + 1)⁴"
+            ],
+            "why": "The last step is the one that people forget. The inside changes 3 times as fast as x does."
+          },
+          {
+            "type": "graph",
+            "caption": "The inside speeds up the outside",
+            "alt": "The curve y = sin(kx) with its tangent line at the origin. A slider changes k. The tangent line’s slope is k.",
+            "window": {
+              "x": [
+                -3.5,
+                3.5
+              ],
+              "y": [
+                -2,
+                2
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "sliders": [
+              {
+                "name": "k",
+                "label": "k in sin(kx)",
+                "min": 1,
+                "max": 5,
+                "step": 1,
+                "value": 2
+              }
+            ],
+            "functions": [
+              {
+                "expr": "sin(k*x)"
+              },
+              {
+                "expr": "k*x",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "label": "slope {k}",
+                "position": "se"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Common patterns, where u is a function of x",
+            "columns": [
+              "Function",
+              "Derivative"
+            ],
+            "rows": [
+              [
+                "uⁿ",
+                "n·uⁿ⁻¹ · u′"
+              ],
+              [
+                "sin u",
+                "cos u · u′"
+              ],
+              [
+                "eᵘ",
+                "eᵘ · u′"
+              ],
+              [
+                "ln u",
+                "u′/u"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Keep the inside the same",
+            "text": "The derivative of sin(x²) is cos(x²) · 2x. It is not cos(2x). The inside is differentiated in its own factor."
+          }
+        ],
+        "takeaway": "d/dx [f(g(x))] = f′(g(x)) · g′(x)."
+      },
+      {
+        "id": "tables-and-layers",
+        "title": "Tables, and more than two layers.",
+        "conceptTitle": "Tables, and more than two layers.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Let h(x) = f(g(x)), with g(1) = 3, g′(1) = 2, f′(1) = 4, and f′(3) = 5. Then h′(1) = f′(g(1)) · g′(1) = f′(3) · 2 = 10. The value f′(1) = 4 is there to tempt you."
+          },
+          {
+            "type": "paragraph",
+            "text": "With three layers, work from the outside in and multiply three factors. For y = sin³(2x), which means (sin(2x))³, y′ = 3 sin²(2x) · cos(2x) · 2 = 6 sin²(2x) cos(2x)."
+          },
+          {
+            "type": "sort",
+            "title": "What is the outside function?",
+            "prompt": "Look for the operation that you would do last.",
+            "bins": [
+              "A power",
+              "Sine",
+              "Natural log",
+              "An exponential"
+            ],
+            "items": [
+              {
+                "text": "(x² + 1)⁴",
+                "bin": 0,
+                "why": "Add first, and raise to the fourth power last."
+              },
+              {
+                "text": "sin(x⁴)",
+                "bin": 1,
+                "why": "Raise x to a power first, and take the sine last."
+              },
+              {
+                "text": "sin⁴ x",
+                "bin": 0,
+                "why": "This means (sin x)⁴, so the power comes last."
+              },
+              {
+                "text": "ln(cos x)",
+                "bin": 2,
+                "why": "Take the cosine first, and the log last."
+              },
+              {
+                "text": "e^(sin x)",
+                "bin": 3,
+                "why": "The sine is in the exponent, so the exponential comes last."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Evaluate f′ at g(x), not at x."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Chain rule inside other rules",
+        "body": "The chain rule is often one step of a longer problem. For y = x·e^(2x), use the product rule, and use the chain rule on e^(2x): y′ = e^(2x) + 2x·e^(2x).",
+        "transferQuestion": "Differentiate y = √(x² + 9).",
+        "feedback": "y = (x² + 9)^(1/2), so y′ = (1/2)(x² + 9)^(−1/2) · 2x = x/√(x² + 9)."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How to differentiate a function inside another function.",
+    "minutes": 11,
+    "learningGoals": [
+      "FUN-3.C Calculate derivatives of compositions of differentiable functions."
+    ],
+    "bigIdea": "When one change drives another, the rates multiply. The derivative of f(g(x)) is the outside rate times the inside rate.",
+    "context": "The rules of Unit 2 handle x² and sin x, but not sin(x²). The chain rule covers compositions, and you will use it in almost every topic that follows."
+  },
+  "bankPath": "calcab/banks/calcab-3-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Calculus Unit 3 overview",
+      "url": "https://fiveable.me/ap-calc/unit-3",
+      "note": "Checked for common mistakes, such as dropping the derivative of the inside function."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Calculus AB Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of all six topics."
+    }
+  ],
+  "assets": {}
+}

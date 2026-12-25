@@ -1,0 +1,398 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-3",
+    "courseId": "calcab",
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "quizzes": [
+      {
+        "id": "calcab-3-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-3-1-quiz",
+        "title": "The Chain Rule topic quiz"
+      },
+      {
+        "id": "calcab-3-2-quiz",
+        "title": "Implicit Differentiation topic quiz"
+      },
+      {
+        "id": "calcab-3-3-quiz",
+        "title": "Differentiating Inverse Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-4-quiz",
+        "title": "Differentiating Inverse Trigonometric Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-5-quiz",
+        "title": "Selecting Procedures for Calculating Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-3-6-quiz",
+        "title": "Calculating Higher-Order Derivatives topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "calcab-3-1",
+      "courseId": "calcab",
+      "unitId": "calcab-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-3-5",
+    "courseId": "calcab",
+    "unitId": "calcab-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Selecting Procedures for Calculating Derivatives",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to look at a function, decide which rule comes first, and avoid extra work."
+  },
+  "framework": null,
+  "contentRevision": "1f40fdbf8f3fc0fb",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-3-5",
+    "courseId": "calcab",
+    "unitId": "calcab-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Selecting Procedures for Calculating Derivatives",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-3-5-outermost-operation",
+        "topicId": "calcab-3-5",
+        "term": "Outermost operation",
+        "definition": "The operation done last when you evaluate an expression."
+      }
+    ],
+    "sections": [
+      {
+        "id": "read-the-structure",
+        "title": "Ask what happens last.",
+        "conceptTitle": "Ask what happens last.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imagine evaluating the function at a number. The last operation that you perform is the outermost one."
+          },
+          {
+            "type": "table",
+            "caption": "The last operation picks the first rule",
+            "columns": [
+              "Last operation",
+              "First rule",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Add or subtract",
+                "Sum rule",
+                "x³ + sin x"
+              ],
+              [
+                "Multiply",
+                "Product rule",
+                "x²·e^(3x)"
+              ],
+              [
+                "Divide",
+                "Quotient rule",
+                "sin x/(1 + cos x)"
+              ],
+              [
+                "Apply an outer function",
+                "Chain rule",
+                "cos(x² + 1)"
+              ],
+              [
+                "None: x and y are mixed",
+                "Implicit differentiation",
+                "x³ + y³ = 6xy"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Which rule comes first?",
+            "prompt": "Choose the first rule for each function.",
+            "bins": [
+              "Product",
+              "Quotient",
+              "Chain",
+              "Implicit"
+            ],
+            "items": [
+              {
+                "text": "y = x²·e^(3x)",
+                "bin": 0,
+                "why": "The last step is to multiply x² by e^(3x). The chain rule comes later, for e^(3x)."
+              },
+              {
+                "text": "y = (x²·e^x)⁴",
+                "bin": 2,
+                "why": "The last step is to raise to the fourth power. The product is inside."
+              },
+              {
+                "text": "y = tan x/(x² + 1)",
+                "bin": 1,
+                "why": "The last step is to divide."
+              },
+              {
+                "text": "y = ln(x·sin x)",
+                "bin": 2,
+                "why": "The last step is the log. The product is inside."
+              },
+              {
+                "text": "x·e^y = y + 2",
+                "bin": 3,
+                "why": "The equation is not solved for y."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Work from the outside in. The last operation decides the first rule."
+      },
+      {
+        "id": "simplify-first",
+        "title": "Look for a shorter path.",
+        "conceptTitle": "Look for a shorter path.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A little algebra first can save a lot of calculus."
+          },
+          {
+            "type": "table",
+            "caption": "Rewrite before you differentiate",
+            "columns": [
+              "Given",
+              "Rewrite as",
+              "What you avoid"
+            ],
+            "rows": [
+              [
+                "(x³ − 5x)/√x",
+                "x^(5/2) − 5x^(1/2)",
+                "The quotient rule"
+              ],
+              [
+                "ln((x² + 1)/x³)",
+                "ln(x² + 1) − 3 ln x",
+                "A quotient inside a chain"
+              ],
+              [
+                "(sin² x + cos² x)·x",
+                "x",
+                "The product and chain rules"
+              ]
+            ]
+          },
+          {
+            "type": "order",
+            "title": "Differentiate y = x²·e^(3x)",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Last operation is a product, so set f = x² and g = e^(3x)",
+              "f′ = 2x",
+              "g′ = 3e^(3x), by the chain rule",
+              "y′ = 2x·e^(3x) + 3x²·e^(3x)",
+              "Factor if it helps: y′ = x·e^(3x)(2 + 3x)"
+            ],
+            "why": "The product rule is the outer step, and the chain rule is used inside it."
+          }
+        ],
+        "takeaway": "Rewrite when it removes a rule. Otherwise, go ahead and differentiate."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Study tip",
+        "title": "Practice choosing, not only computing",
+        "body": "On an exam, nothing tells you which section a problem came from. Take ten mixed problems and write only the name of the first rule for each. Then work out the ones that you were unsure about.",
+        "transferQuestion": "What is the first rule for y = sin²(5x)?",
+        "feedback": "The chain rule. The last operation is squaring. You will use the chain rule again for sin(5x)."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How to look at a function, decide which rule comes first, and avoid extra work.",
+    "minutes": 8,
+    "learningGoals": [
+      "Practice 1.C Identify an appropriate mathematical rule or procedure based on the classification of a given expression."
+    ],
+    "bigIdea": "Find the last operation that you would do to evaluate the function. That operation tells you which rule to use first.",
+    "context": "You know every differentiation rule that the course uses. The skill now is choosing among them."
+  },
+  "bankPath": "calcab/banks/calcab-3-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Calculus Unit 3 overview",
+      "url": "https://fiveable.me/ap-calc/unit-3",
+      "note": "Checked for common mistakes, such as dropping the derivative of the inside function."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Calculus AB Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of all six topics."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,470 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 3 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-3",
+    "courseId": "calcbc",
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "quizzes": [
+      {
+        "id": "calcbc-3-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-4",
+            "questionIds": [
+              "calcbc-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-6",
+            "questionIds": [
+              "calcbc-3-6-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-6",
+            "questionIds": [
+              "calcbc-3-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-4",
+            "questionIds": [
+              "calcbc-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-3-1-quiz",
+        "title": "The Chain Rule topic quiz"
+      },
+      {
+        "id": "calcbc-3-2-quiz",
+        "title": "Implicit Differentiation topic quiz"
+      },
+      {
+        "id": "calcbc-3-3-quiz",
+        "title": "Differentiating Inverse Functions topic quiz"
+      },
+      {
+        "id": "calcbc-3-4-quiz",
+        "title": "Differentiating Inverse Trigonometric Functions topic quiz"
+      },
+      {
+        "id": "calcbc-3-5-quiz",
+        "title": "Selecting Procedures for Calculating Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-3-6-quiz",
+        "title": "Calculating Higher-Order Derivatives topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "calcbc-3-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-3-5",
+    "courseId": "calcbc",
+    "unitId": "calcbc-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Selecting Procedures for Calculating Derivatives",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to look at a function, decide which rule comes first, and avoid extra work."
+  },
+  "framework": null,
+  "contentRevision": "c18986d66c198e3f",
+  "questions": [
+    {
+      "id": "calcbc-3-5-q01",
+      "topicId": "calcbc-3-5",
+      "concept": "read-the-structure",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which rule should be applied first to differentiate y = x²·e^(3x)?",
+      "choices": [
+        "The chain rule",
+        "The quotient rule",
+        "The product rule",
+        "Implicit differentiation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "To evaluate y, the last step is to multiply x² by e^(3x). So the product rule comes first.",
+      "choiceExplanations": [
+        "It is needed for e^(3x), but the last operation is the multiplication.",
+        "Nothing is being divided.",
+        "To evaluate y, the last step is to multiply x² by e^(3x). So the product rule comes first.",
+        "The equation is already solved for y."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Both rules are used. The question is which one is on the outside.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-3-5-q02",
+      "topicId": "calcbc-3-5",
+      "concept": "read-the-structure",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which rule should be applied first to differentiate y = sin(x² + 1)?",
+      "choices": [
+        "The chain rule",
+        "The product rule",
+        "The sum rule",
+        "The power rule"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The last operation is to take the sine, so the outside is sine and the inside is x² + 1.",
+      "choiceExplanations": [
+        "The last operation is to take the sine, so the outside is sine and the inside is x² + 1.",
+        "sin(x² + 1) is not sine times x² + 1.",
+        "The sum is inside the sine.",
+        "The power is inside the sine."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Work from the outside in. The sum rule is used on the inside.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-3-5-q03",
+      "topicId": "calcbc-3-5",
+      "concept": "simplify-first",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Which is the most efficient first step in differentiating y = (x³ − 5x)/√x?",
+      "choices": [
+        "Use the quotient rule with f = x³ − 5x and g = √x",
+        "Use the chain rule with √x as the inside function",
+        "Differentiate the numerator and the denominator separately, and divide",
+        "Rewrite y as x^(5/2) − 5x^(1/2)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Dividing each term by x^(1/2) leaves powers of x, and the power rule finishes the problem.",
+      "choiceExplanations": [
+        "This works, but it takes much more algebra.",
+        "√x is a denominator here and not an inside function.",
+        "The derivative of a quotient is not the quotient of the derivatives.",
+        "Dividing each term by x^(1/2) leaves powers of x, and the power rule finishes the problem."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Both the quotient rule and rewriting are correct. The question asks for the more efficient one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-3-5-q04",
+      "topicId": "calcbc-3-5",
+      "concept": "read-the-structure",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If f(x) = x²·e^(3x), what is f′(1)?",
+      "choices": [
+        "6e³",
+        "5e³",
+        "3e³",
+        "2e³"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f′(x) = 2x·e^(3x) + 3x²·e^(3x). At x = 1: 2e³ + 3e³ = 5e³.",
+      "choiceExplanations": [
+        "This multiplies the derivatives of the two factors.",
+        "f′(x) = 2x·e^(3x) + 3x²·e^(3x). At x = 1: 2e³ + 3e³ = 5e³.",
+        "The chain rule is missing: the derivative of e^(3x) is 3e^(3x).",
+        "This is only the first term of the product rule."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The product rule gives two terms, and the second one needs the chain rule.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-3-5-q05",
+      "topicId": "calcbc-3-5",
+      "concept": "simplify-first",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If f(x) = ln((x² + 1)/x³) for x > 0, what is f′(x)?",
+      "choices": [
+        "2x/(x² + 1) − 3/x",
+        "2x/(3x²)",
+        "x³/(x² + 1)",
+        "2x/(x² + 1) + 3/x"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Rewrite f(x) = ln(x² + 1) − 3 ln x. Then differentiate each term.",
+      "choiceExplanations": [
+        "Rewrite f(x) = ln(x² + 1) − 3 ln x. Then differentiate each term.",
+        "This differentiates the top and bottom separately and ignores the log.",
+        "This is 1/u. It must be multiplied by the derivative of u.",
+        "The log of a quotient is a difference."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The minus sign comes from dividing by x³.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-3-5-q06",
+      "topicId": "calcbc-3-5",
+      "concept": "read-the-structure",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If y = sin x/(1 + cos x), what is y′?",
+      "choices": [
+        "cos x/(−sin x)",
+        "−1/(1 + cos x)",
+        "1/(1 + cos x)",
+        "cos x/(1 + cos x)²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The numerator is cos x(1 + cos x) + sin² x = cos x + 1. One factor of 1 + cos x cancels.",
+      "choiceExplanations": [
+        "This divides the derivatives.",
+        "Subtracting sin x · (−sin x) adds sin² x.",
+        "The numerator is cos x(1 + cos x) + sin² x = cos x + 1. One factor of 1 + cos x cancels.",
+        "The second product in the numerator, sin x · (−sin x), is missing."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Use cos² x + sin² x = 1, and then look for a common factor.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-3-5-q07",
+      "topicId": "calcbc-3-5",
+      "concept": "read-the-structure",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "If f(x) = cos²(3x), what is f′(x)?",
+      "choices": [
+        "−2 cos x sin x",
+        "2 cos(3x)",
+        "−3 sin²(3x)",
+        "−6 cos(3x) sin(3x)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "There are three layers: 2 cos(3x), times −sin(3x), times 3.",
+      "choiceExplanations": [
+        "The inside stays 3x, and its derivative adds a factor of 3.",
+        "This is only the derivative of the square.",
+        "The square is the outside function, so it is differentiated first.",
+        "There are three layers: 2 cos(3x), times −sin(3x), times 3."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Count the layers: a square, a cosine, and 3x. Each one contributes a factor.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-3-5-q08",
+      "topicId": "calcbc-3-5",
+      "concept": "read-the-structure",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is dy/dx at the point (3, 3) on the curve x³ + y³ = 6xy?",
+      "choices": [
+        "1",
+        "−1",
+        "3/2",
+        "0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "3x² + 3y² · dy/dx = 6y + 6x · dy/dx. At (3, 3): 27 + 27 · dy/dx = 18 + 18 · dy/dx, so dy/dx = −1.",
+      "choiceExplanations": [
+        "The curve falls through (3, 3). Check the signs when you collect terms.",
+        "3x² + 3y² · dy/dx = 6y + 6x · dy/dx. At (3, 3): 27 + 27 · dy/dx = 18 + 18 · dy/dx, so dy/dx = −1.",
+        "The right side needs the product rule: 6y + 6x · dy/dx.",
+        "The terms without dy/dx are 27 and 18, and they do not cancel."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The curve is symmetric about y = x, so at (3, 3) it crosses that line at a right angle.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-3-5-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "topicId": "calcbc-3-5",
+      "title": "Topic 3.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-3-5-q01",
+        "calcbc-3-5-q02",
+        "calcbc-3-5-q03"
+      ]
+    },
+    {
+      "id": "calcbc-3-5-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "topicId": "calcbc-3-5",
+      "title": "Selecting Procedures for Calculating Derivatives topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-3-5-q04",
+        "calcbc-3-5-q05",
+        "calcbc-3-5-q06",
+        "calcbc-3-5-q07",
+        "calcbc-3-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "read-the-structure": {
+      "id": "read-the-structure",
+      "title": "Ask what happens last.",
+      "section": "read-the-structure",
+      "topicId": "calcbc-3-5"
+    },
+    "simplify-first": {
+      "id": "simplify-first",
+      "title": "Look for a shorter path.",
+      "section": "simplify-first",
+      "topicId": "calcbc-3-5"
+    }
+  },
+  "assets": {}
+}

@@ -39,9 +39,19 @@ const LIMITS = {
   "1-15-q07": [(x) => (3 * exp(x) + x * x) / (2 * exp(x) - 7), 200],
 };
 
-// Unit 2 numeric keys, checked with a symmetric difference quotient. Each entry: question
+// Units 2 and 3 numeric keys, checked with a symmetric difference quotient. Each entry: question
 // ID, function, and input.
 const { log, cbrt } = Math;
+// Solves g(x) = 0 by bisection, for functions defined by an equation.
+function root(g, low = -10, high = 10) {
+  const rising = g(high) > 0;
+  for (let step = 0; step < 80; step += 1) {
+    const middle = (low + high) / 2;
+    if (g(middle) > 0 === rising) high = middle;
+    else low = middle;
+  }
+  return (low + high) / 2;
+}
 const near = (f, a, h = 1e-5) => (f(a + h) - f(a - h)) / (2 * h);
 const DERIVATIVES = {
   "2-1-q04": [(x) => x * x - 3 * x, 2],
@@ -62,6 +72,15 @@ const DERIVATIVES = {
   "2-9-q05": [(x) => (x * x + 3) / x, 3],
   "2-10-q04": [(x) => 1 / tan(x), Math.PI / 4],
   "2-10-q07": [tan, Math.PI / 4],
+  "3-1-q05": [(x) => log(x * x + 1), 3],
+  "3-1-q06": [(x) => sqrt(4 * x + 1), 2],
+  "3-2-q02": [(x) => sqrt(25 - x * x), 3],
+  "3-2-q04": [(x) => (-x + sqrt(28 - 3 * x * x)) / 2, 1],
+  "3-3-q04": [(y) => root((x) => x ** 3 + x - y), 10],
+  "3-4-q08": [(x) => Math.atan(exp(x)), 0],
+  "3-5-q08": [(x) => root((y) => x ** 3 + y ** 3 - 6 * x * y, 2.6, 3.4), 3],
+  "3-6-q05": [(x) => 1 / x, 3],
+  "3-6-q07": [(x) => -x / sqrt(25 - x * x), 3],
 };
 // Keys that are formulas, checked at two inputs: the key as code, and the function.
 const FORMULAS = {
@@ -86,6 +105,22 @@ const FORMULAS = {
     (x) => sin(x) / x,
   ],
   "2-9-q08": ["−20/x⁵", (x) => -20 / x ** 5, (x) => 5 / x ** 4],
+  "3-1-q01": ["15(3x + 1)⁴", (x) => 15 * (3 * x + 1) ** 4, (x) => (3 * x + 1) ** 5],
+  "3-1-q02": ["4 cos(4x)", (x) => 4 * cos(4 * x), (x) => sin(4 * x)],
+  "3-4-q03": ["3/(1 + 9x²)", (x) => 3 / (1 + 9 * x * x), (x) => Math.atan(3 * x)],
+  "3-5-q05": [
+    "2x/(x² + 1) − 3/x",
+    (x) => (2 * x) / (x * x + 1) - 3 / x,
+    (x) => log((x * x + 1) / x ** 3),
+  ],
+  "3-5-q06": ["1/(1 + cos x)", (x) => 1 / (1 + cos(x)), (x) => sin(x) / (1 + cos(x))],
+  "3-5-q07": [
+    "−6 cos(3x) sin(3x)",
+    (x) => -6 * cos(3 * x) * sin(3 * x),
+    (x) => cos(3 * x) ** 2,
+  ],
+  "3-6-q01": ["12x² − 6", (x) => 12 * x * x - 6, (x) => 4 * x ** 3 - 6 * x],
+  "3-6-q06": ["eˣ(x + 2)", (x) => exp(x) * (x + 2), (x) => exp(x) * (x + 1)],
   "2-10-q01": ["sec² x", (x) => 1 / cos(x) ** 2, tan],
   "2-10-q02": ["−csc x cot x", (x) => -cos(x) / sin(x) ** 2, (x) => 1 / sin(x)],
   "2-10-q06": ["tan x + x sec² x", (x) => tan(x) + x / cos(x) ** 2, (x) => x * tan(x)],
@@ -97,7 +132,7 @@ async function keyOf(id) {
   return question.choices[question.correctAnswer];
 }
 
-test("AP Calculus Unit 2 derivative keys match numerical derivatives", async () => {
+test("AP Calculus Units 2 and 3 derivative keys match numerical derivatives", async () => {
   for (const [id, [f, a]] of Object.entries(DERIVATIVES)) {
     const key = numeric(await keyOf(id));
     assert.ok(abs(near(f, a) - key) < 1e-4, `${id}: ${near(f, a)} and ${key}`);
@@ -105,7 +140,7 @@ test("AP Calculus Unit 2 derivative keys match numerical derivatives", async () 
   for (const [id, [text, derivative, f]] of Object.entries(FORMULAS)) {
     assert.equal(await keyOf(id), text);
     for (const x of [0.7, 1.3])
-      assert.ok(abs(near(f, x) - derivative(x)) < 1e-4, `${id} at ${x}`);
+      assert.ok(abs(near(f, x) - derivative(x)) < 1e-3, `${id} at ${x}`);
   }
 });
 

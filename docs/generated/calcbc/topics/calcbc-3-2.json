@@ -1,0 +1,409 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 3 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-3",
+    "courseId": "calcbc",
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "quizzes": [
+      {
+        "id": "calcbc-3-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-4",
+            "questionIds": [
+              "calcbc-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-6",
+            "questionIds": [
+              "calcbc-3-6-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-6",
+            "questionIds": [
+              "calcbc-3-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-4",
+            "questionIds": [
+              "calcbc-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-1",
+            "questionIds": [
+              "calcbc-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-2",
+            "questionIds": [
+              "calcbc-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-5",
+            "questionIds": [
+              "calcbc-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-3-3",
+            "questionIds": [
+              "calcbc-3-3-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-3-1-quiz",
+        "title": "The Chain Rule topic quiz"
+      },
+      {
+        "id": "calcbc-3-2-quiz",
+        "title": "Implicit Differentiation topic quiz"
+      },
+      {
+        "id": "calcbc-3-3-quiz",
+        "title": "Differentiating Inverse Functions topic quiz"
+      },
+      {
+        "id": "calcbc-3-4-quiz",
+        "title": "Differentiating Inverse Trigonometric Functions topic quiz"
+      },
+      {
+        "id": "calcbc-3-5-quiz",
+        "title": "Selecting Procedures for Calculating Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-3-6-quiz",
+        "title": "Calculating Higher-Order Derivatives topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "calcbc-3-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-3-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Implicit Differentiation",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to find dy/dx when x and y are mixed together in one equation."
+  },
+  "framework": null,
+  "contentRevision": "39032c51dc696bd9",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-3-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Implicit Differentiation",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-3-2-implicit-differentiation",
+        "topicId": "calcbc-3-2",
+        "term": "Implicit differentiation",
+        "definition": "Differentiating both sides of an equation in x and y, with y treated as a function of x."
+      },
+      {
+        "id": "calcbc-3-2-implicitly-defined",
+        "topicId": "calcbc-3-2",
+        "term": "Implicitly defined",
+        "definition": "Given by an equation that relates x and y and is not solved for y."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-method",
+        "title": "Differentiate both sides, and then solve for dy/dx.",
+        "conceptTitle": "Differentiate both sides, and then solve for dy/dx.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On the curve, y depends on x. So d/dx [y²] needs the chain rule: the outside is a square and the inside is y. The result is 2y · dy/dx."
+          },
+          {
+            "type": "order",
+            "title": "Find dy/dx for x² + y² = 25",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Differentiate both sides with respect to x: 2x + 2y · dy/dx = 0",
+              "Move terms without dy/dx to the other side: 2y · dy/dx = −2x",
+              "Divide: dy/dx = −x/y",
+              "Substitute the point (3, 4): dy/dx = −3/4"
+            ],
+            "why": "Differentiate before you substitute. If you put in the point first, everything is constant and the derivative is 0."
+          },
+          {
+            "type": "graph",
+            "caption": "Move the point around the circle",
+            "alt": "The upper half of a circle of radius 5, with a tangent line at a point that a slider moves. The line falls on the right side of the circle and rises on the left.",
+            "window": {
+              "x": [
+                -7,
+                7
+              ],
+              "y": [
+                -1,
+                8
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "sliders": [
+              {
+                "name": "a",
+                "label": "Angle (radians)",
+                "min": 0.4,
+                "max": 2.7,
+                "step": 0.1,
+                "value": 0.9
+              }
+            ],
+            "functions": [
+              {
+                "expr": "sqrt(25 - x^2)",
+                "domain": [
+                  -5,
+                  5
+                ]
+              },
+              {
+                "expr": "(5 - cos(a)*x)/sin(a)",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "5cos(a)",
+                  "5sin(a)"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The slope −x/y uses both coordinates, because the circle has two points for most x-values. At (3, 4) the slope is −3/4, and at (3, −4) it is 3/4."
+          },
+          {
+            "type": "sort",
+            "title": "Differentiate with respect to x",
+            "prompt": "Choose the correct derivative for each expression. y is a function of x.",
+            "bins": [
+              "No dy/dx",
+              "One term, with dy/dx",
+              "Two terms, one with dy/dx"
+            ],
+            "items": [
+              {
+                "text": "x³",
+                "bin": 0,
+                "why": "3x². The variable is x itself."
+              },
+              {
+                "text": "y³",
+                "bin": 1,
+                "why": "3y² · dy/dx, by the chain rule."
+              },
+              {
+                "text": "xy",
+                "bin": 2,
+                "why": "y + x · dy/dx, by the product rule."
+              },
+              {
+                "text": "sin y",
+                "bin": 1,
+                "why": "cos y · dy/dx."
+              },
+              {
+                "text": "x²y",
+                "bin": 2,
+                "why": "2xy + x² · dy/dx, by the product rule."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Products need the product rule",
+            "text": "xy is a product of two functions of x. Its derivative is y + x · dy/dx, and not dy/dx alone."
+          }
+        ],
+        "takeaway": "Each y-term brings dy/dx. Collect those terms, factor, and divide."
+      },
+      {
+        "id": "tangent-lines",
+        "title": "Horizontal and vertical tangents.",
+        "conceptTitle": "Horizontal and vertical tangents.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When dy/dx is a fraction, a horizontal tangent occurs where the numerator is 0 and the denominator is not. A vertical tangent occurs where the denominator is 0 and the numerator is not."
+          },
+          {
+            "type": "paragraph",
+            "text": "For x² + 4y² = 16, 2x + 8y · dy/dx = 0, so dy/dx = −x/(4y). The numerator is 0 at x = 0, where the curve gives y = 2 or y = −2. The denominator is 0 at y = 0, where x = 4 or x = −4."
+          },
+          {
+            "type": "callout",
+            "title": "Go back to the curve",
+            "text": "x = 0 is not a point. Substitute it into the original equation to find the y-values, and make sure that the points are on the curve."
+          }
+        ],
+        "takeaway": "Numerator 0: horizontal. Denominator 0: vertical. Then use the equation of the curve to find the points."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "“Show that” questions",
+        "body": "Free-response questions often give dy/dx and ask you to show it. Write the differentiated equation on its own line, with dy/dx in every y-term, and then the algebra. The answer is given, so the steps are what earn the points.",
+        "transferQuestion": "Find dy/dx for y² = x³ + 1 at the point (2, 3).",
+        "feedback": "2y · dy/dx = 3x², so dy/dx = 3x²/(2y) = 12/6 = 2."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How to find dy/dx when x and y are mixed together in one equation.",
+    "minutes": 11,
+    "learningGoals": [
+      "FUN-3.D Calculate derivatives of implicitly defined functions."
+    ],
+    "bigIdea": "Treat y as a function of x. Then every y that you differentiate brings a factor of dy/dx by the chain rule.",
+    "context": "The circle x² + y² = 25 is not the graph of one function, but it has a tangent line at every point. You can find the slope without solving for y."
+  },
+  "bankPath": "calcbc/banks/calcbc-3-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Calculus Unit 3 overview",
+      "url": "https://fiveable.me/ap-calc/unit-3",
+      "note": "Checked for common mistakes, such as dropping the derivative of the inside function."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Calculus AB Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of all six topics."
+    }
+  ],
+  "assets": {}
+}
