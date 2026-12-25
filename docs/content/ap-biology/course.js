@@ -7,7 +7,7 @@ export const course = {
   title: "AP Biology",
   shortTitle: "AP Biology",
   description:
-    "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
   status: "ready",
   period: "Molecules, cells, and living systems",
   subject: "Science",

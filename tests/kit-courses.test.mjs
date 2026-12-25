@@ -10,7 +10,7 @@ const writing = async (folder, unit) =>
 
 // Units that are ready, with the number of topics that the CED gives each one.
 const UNITS = {
-  bio: { folder: "ap-biology", topics: { 1: 7, 2: 10, 3: 5 } },
+  bio: { folder: "ap-biology", topics: { 1: 7, 2: 10, 3: 5, 4: 6 } },
   gov: { folder: "ap-us-government", topics: { 1: 9, 2: 15, 3: 13 } },
   stats: { folder: "ap-statistics", topics: { 1: 13, 2: 12, 3: 15 } },
   hug: { folder: "ap-human-geography", topics: { 1: 7, 2: 12, 3: 8 } },
@@ -47,6 +47,8 @@ const KEYS = {
   "bio-2-2-q02": (6 * 3 ** 2) / 3 ** 3,
   "bio-2-7-q05": -Math.round(0.3 * 0.0831 * 300 * 10) / 10,
   "bio-2-7-q06": 3 - 8,
+  "bio-4-5-q04": 12, // Copying makes chromatids and not new chromosomes.
+  "bio-4-5-q05": ((10 + 4 + 2 + 4) / 200) * 24,
   "hug-2-1-q04": 20e6 / 200e3,
   "hug-2-4-q04": (42 - 14) / 10,
   "hug-2-4-q06": 70 / ((17 - 7) / 10),

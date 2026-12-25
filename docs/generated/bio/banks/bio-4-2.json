@@ -1,0 +1,505 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-4-2",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 2,
+    "code": "4.2",
+    "title": "Introduction to Signal Transduction",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How a molecule that stays outside the cell changes what happens inside it."
+  },
+  "framework": null,
+  "contentRevision": "8b94a6c1a7e067f2",
+  "questions": [
+    {
+      "id": "bio-4-2-q01",
+      "topicId": "bio-4-2",
+      "concept": "response",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is the correct order of the three stages of cell signaling?",
+      "choices": [
+        "Transduction, reception, response",
+        "Response, reception, transduction",
+        "Reception, response, transduction",
+        "Reception, transduction, response"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The ligand binds, the signal is passed along inside the cell, and then the cell acts.",
+      "choiceExplanations": [
+        "The signal has to be received before it can be passed on.",
+        "The response comes last.",
+        "The cell acts only after the signal has been passed along.",
+        "The ligand binds, the signal is passed along inside the cell, and then the cell acts."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think of a doorbell: the button, the wire, and then the person who opens.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-2-q02",
+      "topicId": "bio-4-2",
+      "concept": "reception",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What happens to a receptor when its ligand binds?",
+      "choices": [
+        "It leaves the membrane.",
+        "It changes shape.",
+        "It is broken down for energy.",
+        "It turns into a second messenger."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The new shape lets the receptor act on something inside the cell, and this starts the pathway.",
+      "choiceExplanations": [
+        "Most receptors stay where they are.",
+        "The new shape lets the receptor act on something inside the cell, and this starts the pathway.",
+        "Receptors are not fuel.",
+        "A second messenger is a small molecule made later."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask how news can pass through a protein that does not move.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-2-q03",
+      "topicId": "bio-4-2",
+      "concept": "transduction",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What does a kinase do in a signaling pathway?",
+      "choices": [
+        "It adds a phosphate to another molecule.",
+        "It removes a phosphate from another molecule.",
+        "It carries the ligand into the cell.",
+        "It builds new receptors in the membrane."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Adding a phosphate often switches the next protein on.",
+      "choiceExplanations": [
+        "Adding a phosphate often switches the next protein on.",
+        "This is the job of a phosphatase.",
+        "The ligand usually stays outside.",
+        "Ribosomes make proteins."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Two enzymes have opposite jobs. The kinase is the one that adds.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-2-q04",
+      "topicId": "bio-4-2",
+      "concept": "reception",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Cortisol is a steroid hormone. Where is its receptor most likely to be?",
+      "choices": [
+        "On the outer surface of the membrane",
+        "Inside a gap junction",
+        "Inside the cell",
+        "In the blood"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A steroid is hydrophobic, so it can cross the membrane and bind to a receptor in the cytoplasm or nucleus.",
+      "choiceExplanations": [
+        "This is where the receptors for hydrophilic signals are.",
+        "This is a channel between cells.",
+        "A steroid is hydrophobic, so it can cross the membrane and bind to a receptor in the cytoplasm or nucleus.",
+        "A receptor belongs to the target cell."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Decide first whether the molecule can cross the membrane.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-2-q05",
+      "topicId": "bio-4-2",
+      "concept": "transduction",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "One molecule of a hormone binds to a cell, and 10,000 molecules of glucose are released. What explains the difference in number?",
+      "choices": [
+        "The hormone is broken into thousands of pieces.",
+        "The hormone is used again by thousands of cells.",
+        "Each glucose molecule carries a piece of the hormone.",
+        "Each step of the pathway switches on many copies of the next."
+      ],
+      "correctAnswer": 3,
+      "explanation": "This is amplification. If one enzyme switches on ten of the next, four steps can turn 1 into 10,000.",
+      "choiceExplanations": [
+        "It stays whole.",
+        "This happened in one cell.",
+        "The two are not joined.",
+        "This is amplification. If one enzyme switches on ten of the next, four steps can turn 1 into 10,000."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what happens to the number at each step.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-2-q06",
+      "topicId": "bio-4-2",
+      "concept": "reception",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A nerve cell releases a ligand that binds to a channel in a muscle cell. The channel opens, and sodium ions rush in. What kind of receptor is this?",
+      "choices": [
+        "A G protein-coupled receptor",
+        "A ligand-gated channel",
+        "An intracellular receptor",
+        "A second messenger"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The ligand opens the gate, and the channel itself lets the ions through.",
+      "choiceExplanations": [
+        "It would switch on a G protein and would not let ions through itself.",
+        "The ligand opens the gate, and the channel itself lets the ions through.",
+        "The ligand binds on the surface.",
+        "This is a small molecule and not a receptor."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The receptor and the channel are the same protein.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-2-q07",
+      "topicId": "bio-4-2",
+      "concept": "transduction",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Researchers inject cAMP directly into a liver cell that has no receptors for a hormone. The cell responds as if the hormone were there. What does this show?",
+      "choices": [
+        "cAMP acts after the receptor in the pathway.",
+        "cAMP is the ligand for the hormone’s receptor.",
+        "The hormone can cross the membrane of the cell.",
+        "The receptor has no role in the normal pathway."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The researchers skipped the first step and started in the middle. The rest of the pathway ran, so cAMP must be downstream of the receptor.",
+      "choiceExplanations": [
+        "The researchers skipped the first step and started in the middle. The rest of the pathway ran, so cAMP must be downstream of the receptor.",
+        "The cell has no such receptor, and it still responded.",
+        "The hormone was not used in this test.",
+        "Normally something has to start the making of cAMP."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Skipping a step does not show that the step is useless. Think about where the test began.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-4-2-q08",
+      "topicId": "bio-4-2",
+      "concept": "response",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A chemical blocks all of the phosphatases in a cell. What is the most likely effect on a phosphorylation cascade that has just been started?",
+      "choices": [
+        "The cascade will not start, because no phosphates can be added.",
+        "The receptor will move from the membrane into the nucleus.",
+        "The response will last longer than usual.",
+        "The ligand will no longer fit into the receptor."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Phosphatases remove phosphates and switch the proteins off. Without them, the proteins stay switched on.",
+      "choiceExplanations": [
+        "Kinases add the phosphates, and they still work.",
+        "Nothing in the question affects where the receptor is.",
+        "Phosphatases remove phosphates and switch the proteins off. Without them, the proteins stay switched on.",
+        "The shape of the receptor’s binding site has not changed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "First decide what a phosphatase does, and then take it away.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-4-2-quick",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-2",
+      "title": "Topic 4.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-4-2-q01",
+        "bio-4-2-q02",
+        "bio-4-2-q03"
+      ]
+    },
+    {
+      "id": "bio-4-2-quiz",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-2",
+      "title": "Introduction to Signal Transduction topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-4-2-q04",
+        "bio-4-2-q05",
+        "bio-4-2-q06",
+        "bio-4-2-q07",
+        "bio-4-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "reception": {
+      "id": "reception",
+      "title": "Reception: the shape changes.",
+      "section": "reception",
+      "topicId": "bio-4-2"
+    },
+    "transduction": {
+      "id": "transduction",
+      "title": "Transduction: pass it on, and make it louder.",
+      "section": "transduction",
+      "topicId": "bio-4-2"
+    },
+    "response": {
+      "id": "response",
+      "title": "Response: do something.",
+      "section": "response",
+      "topicId": "bio-4-2"
+    }
+  },
+  "assets": {}
+}

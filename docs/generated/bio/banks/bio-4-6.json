@@ -1,0 +1,619 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-4-6",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 6,
+    "code": "4.6",
+    "title": "Regulation of Cell Cycle",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Three guards ask the same question: are you sure?"
+  },
+  "framework": null,
+  "contentRevision": "ab2056fcb6b05971",
+  "questions": [
+    {
+      "id": "bio-4-6-q01",
+      "topicId": "bio-4-6",
+      "concept": "checkpoints",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is the purpose of a checkpoint in the cell cycle?",
+      "choices": [
+        "To make the cell divide as fast as it can",
+        "To make sure that one stage is finished before the next begins",
+        "To cut the number of chromosomes in half",
+        "To give the cell enough time to take in some water"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The cell goes on only if conditions have been met. Otherwise, it stops and repairs the problem.",
+      "choiceExplanations": [
+        "A checkpoint can only slow a cell down.",
+        "The cell goes on only if conditions have been met. Otherwise, it stops and repairs the problem.",
+        "This happens in meiosis.",
+        "Water is not what is checked."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of a guard at a gate and not of an engine.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-6-q02",
+      "topicId": "bio-4-6",
+      "concept": "checkpoints",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What does the checkpoint in M make sure of?",
+      "choices": [
+        "That the DNA has been copied",
+        "That the cell has grown enough",
+        "That the cytoplasm has divided",
+        "That every chromosome is attached to the spindle"
+      ],
+      "correctAnswer": 3,
+      "explanation": "If one chromosome were not attached, one new cell would get too many and the other too few.",
+      "choiceExplanations": [
+        "This is checked in G2, before M begins.",
+        "This is checked in G1.",
+        "This comes after the checkpoint.",
+        "If one chromosome were not attached, one new cell would get too many and the other too few."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what has to be true just before the chromatids are pulled apart.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-6-q03",
+      "topicId": "bio-4-6",
+      "concept": "cyclins",
+      "difficulty": "easy",
+      "skill": "data-analysis",
+      "prompt": "Which protein in the table is most likely a cyclin?",
+      "choices": [
+        "Protein X",
+        "Protein Y",
+        "Both proteins",
+        "Neither protein"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The amount of protein X rises to 100 at the start of M and drops to 3 at the end. Cyclins are named for this cycle.",
+      "choiceExplanations": [
+        "The amount of protein X rises to 100 at the start of M and drops to 3 at the end. Cyclins are named for this cycle.",
+        "Its amount hardly changes, as you would expect of a CDK.",
+        "Only one of them rises and falls.",
+        "One of them follows the pattern of a cyclin."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "One row of numbers changes and the other does not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Amounts of two proteins in dividing cells, in units (data made up for practice)",
+          "columns": [
+            "Stage",
+            "Protein X",
+            "Protein Y"
+          ],
+          "rows": [
+            [
+              "G1",
+              "2",
+              "50"
+            ],
+            [
+              "S",
+              "20",
+              "51"
+            ],
+            [
+              "G2",
+              "80",
+              "49"
+            ],
+            [
+              "Start of M",
+              "100",
+              "50"
+            ],
+            [
+              "End of M",
+              "3",
+              "50"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-4-6-q04",
+      "topicId": "bio-4-6",
+      "concept": "cyclins",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Protein Y is a kinase that works only when it is bound to protein X. When is its activity highest?",
+      "choices": [
+        "In G1",
+        "In S",
+        "At the start of M",
+        "At the same level all the time"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The amount of protein Y does not change, so its activity depends on protein X, which is highest at the start of M.",
+      "choiceExplanations": [
+        "There is almost no protein X for it to bind.",
+        "There is some protein X, but far less than there is later.",
+        "The amount of protein Y does not change, so its activity depends on protein X, which is highest at the start of M.",
+        "Its amount is steady, but it needs a partner."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Having the kinase is not enough. Ask when it has the most partners.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Amounts of two proteins in dividing cells, in units (data made up for practice)",
+          "columns": [
+            "Stage",
+            "Protein X",
+            "Protein Y"
+          ],
+          "rows": [
+            [
+              "G1",
+              "2",
+              "50"
+            ],
+            [
+              "S",
+              "20",
+              "51"
+            ],
+            [
+              "G2",
+              "80",
+              "49"
+            ],
+            [
+              "Start of M",
+              "100",
+              "50"
+            ],
+            [
+              "End of M",
+              "3",
+              "50"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-4-6-q05",
+      "topicId": "bio-4-6",
+      "concept": "failure",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A cell’s DNA is badly damaged and cannot be repaired. What normally happens?",
+      "choices": [
+        "The cell undergoes apoptosis.",
+        "The cell divides faster to replace itself.",
+        "The cell joins with a healthy cell next to it.",
+        "The cell removes the damaged chromosome and goes on."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The loss of one cell is better for the organism than a line of cells with damaged DNA.",
+      "choiceExplanations": [
+        "The loss of one cell is better for the organism than a line of cells with damaged DNA.",
+        "This would pass the damage on.",
+        "Cells do not repair DNA in this way.",
+        "It would lose many genes."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what is best for the whole organism and not for the one cell.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-6-q06",
+      "topicId": "bio-4-6",
+      "concept": "failure",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "In some tumors, both copies of the gene for p53 are broken. Why does this help the tumor to grow?",
+      "choices": [
+        "p53 normally makes the cell divide, and now it does so faster.",
+        "p53 normally carries food to the cell, and now the cell needs less.",
+        "Broken p53 turns into a hormone that other cells respond to.",
+        "Cells with damaged DNA are no longer stopped or killed."
+      ],
+      "correctAnswer": 3,
+      "explanation": "p53 stops the cycle when DNA is damaged, or starts apoptosis. Without it, damaged cells go on dividing.",
+      "choiceExplanations": [
+        "p53 is a brake and not an engine.",
+        "p53 does not carry food.",
+        "It is a protein that has lost its job.",
+        "p53 stops the cycle when DNA is damaged, or starts apoptosis. Without it, damaged cells go on dividing."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A tumor suppressor does what its name says. Ask what is lost when it is gone.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-4-6-q07",
+      "topicId": "bio-4-6",
+      "concept": "cyclins",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A mutation keeps protein X from being destroyed at the end of M. What is the most likely effect?",
+      "choices": [
+        "The cell will stop in G1, because protein X is missing.",
+        "Protein Y will stay active when it should have been switched off.",
+        "Protein Y will be destroyed in place of protein X.",
+        "The cell will copy its DNA without any kinase activity at all."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Protein X switches protein Y on. If X is not removed, Y goes on adding phosphates, and the normal order of the cycle is upset.",
+      "choiceExplanations": [
+        "Protein X stays high, so it is not missing.",
+        "Protein X switches protein Y on. If X is not removed, Y goes on adding phosphates, and the normal order of the cycle is upset.",
+        "Nothing suggests that one replaces the other.",
+        "There would be more kinase activity and not less."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what the drop from 100 to 3 normally does to protein Y.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Amounts of two proteins in dividing cells, in units (data made up for practice)",
+          "columns": [
+            "Stage",
+            "Protein X",
+            "Protein Y"
+          ],
+          "rows": [
+            [
+              "G1",
+              "2",
+              "50"
+            ],
+            [
+              "S",
+              "20",
+              "51"
+            ],
+            [
+              "G2",
+              "80",
+              "49"
+            ],
+            [
+              "Start of M",
+              "100",
+              "50"
+            ],
+            [
+              "End of M",
+              "3",
+              "50"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-4-6-q08",
+      "topicId": "bio-4-6",
+      "concept": "failure",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A drug holds spindle fibers in place so that chromatids cannot separate. In a trial, many tumor cells stopped in M and then died. Which explanation fits best?",
+      "choices": [
+        "The drug damaged the DNA, so the cells stopped before they copied it.",
+        "The drug removed the cells’ receptors, so they no longer got a signal to divide.",
+        "The M checkpoint held the cells, and cells held too long can undergo apoptosis.",
+        "The drug made the cells divide so often that they ran out of cytoplasm."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The checkpoint does not let a cell go on until the chromosomes are ready to separate. A cell that is stuck there may start its own death.",
+      "choiceExplanations": [
+        "The cells stopped in M, after the DNA had been copied.",
+        "The cells had already begun to divide.",
+        "The checkpoint does not let a cell go on until the chromosomes are ready to separate. A cell that is stuck there may start its own death.",
+        "They did not finish even one division."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use the clue in the question: in which stage did the cells stop?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-4-6-quick",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-6",
+      "title": "Topic 4.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-4-6-q01",
+        "bio-4-6-q02",
+        "bio-4-6-q03"
+      ]
+    },
+    {
+      "id": "bio-4-6-quiz",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-6",
+      "title": "Regulation of Cell Cycle topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-4-6-q04",
+        "bio-4-6-q05",
+        "bio-4-6-q06",
+        "bio-4-6-q07",
+        "bio-4-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "checkpoints": {
+      "id": "checkpoints",
+      "title": "Three checkpoints.",
+      "section": "checkpoints",
+      "topicId": "bio-4-6"
+    },
+    "cyclins": {
+      "id": "cyclins",
+      "title": "What pushes the cycle on.",
+      "section": "cyclins",
+      "topicId": "bio-4-6"
+    },
+    "failure": {
+      "id": "failure",
+      "title": "When control is lost.",
+      "section": "failure",
+      "topicId": "bio-4-6"
+    }
+  },
+  "assets": {}
+}

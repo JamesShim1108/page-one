@@ -1,0 +1,427 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-4-1",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Cell Communication",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Your cells cannot talk, and they gossip all day long."
+  },
+  "framework": null,
+  "contentRevision": "8d719bf74ff14712",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-4-1",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Cell Communication",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-4-1-ligand",
+        "topicId": "bio-4-1",
+        "term": "Ligand",
+        "definition": "A molecule, such as a hormone, that binds to a receptor."
+      },
+      {
+        "id": "bio-4-1-target-cell",
+        "topicId": "bio-4-1",
+        "term": "Target cell",
+        "definition": "A cell that has the receptor for a certain signal."
+      },
+      {
+        "id": "bio-4-1-local-regulator",
+        "topicId": "bio-4-1",
+        "term": "Local regulator",
+        "definition": "A chemical signal that acts on cells near the one that released it."
+      },
+      {
+        "id": "bio-4-1-hormone",
+        "topicId": "bio-4-1",
+        "term": "Hormone",
+        "definition": "A chemical signal that travels a long way, in animals usually through the blood."
+      },
+      {
+        "id": "bio-4-1-quorum-sensing",
+        "topicId": "bio-4-1",
+        "term": "Quorum sensing",
+        "definition": "The way in which bacteria sense how many of them there are, by the amount of a signal around them."
+      }
+    ],
+    "sections": [
+      {
+        "id": "touch",
+        "title": "By touch.",
+        "conceptTitle": "By touch.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Some cells send messages by direct contact. Neighbors may be joined by small channels that let ions and small molecules pass from one to the other. Animals have gap junctions, and plants have plasmodesmata."
+          },
+          {
+            "type": "paragraph",
+            "text": "Other cells touch and read each other’s surfaces. In your immune system, one kind of cell holds up a piece of an invader on its surface, like a photograph. A helper T cell with a matching receptor binds to it, and the alarm begins."
+          }
+        ],
+        "takeaway": "Contact: through a channel, or by reading a surface."
+      },
+      {
+        "id": "distance",
+        "title": "Across a gap, or across the body.",
+        "conceptTitle": "Across a gap, or across the body.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Most messages are chemicals that a cell releases. The difference is how far they travel."
+          },
+          {
+            "type": "table",
+            "caption": "Three distances",
+            "columns": [
+              "Kind",
+              "How it travels",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Direct contact",
+                "Cells touch",
+                "Helper T cells; plasmodesmata in plants"
+              ],
+              [
+                "Local regulator",
+                "It spreads through the fluid to cells nearby",
+                "A neurotransmitter that crosses a synapse"
+              ],
+              [
+                "Hormone",
+                "In an animal, the blood carries it to far parts of the body",
+                "Insulin, from the pancreas to muscle and liver"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Bacteria do it too. Many of them release a small molecule all the time. When there are few bacteria, it drifts away. When there are many, it builds up, and they all change what they are doing at once, for example by starting to glow. This is called quorum sensing."
+          },
+          {
+            "type": "sort",
+            "title": "How far?",
+            "prompt": "Choose the kind of communication.",
+            "bins": [
+              "Direct contact",
+              "Local regulator",
+              "Hormone"
+            ],
+            "items": [
+              {
+                "text": "A nerve cell releases a chemical onto the muscle cell beside it.",
+                "bin": 1,
+                "why": "It crosses only a tiny gap."
+              },
+              {
+                "text": "The thyroid gland in the neck releases a signal that reaches the feet.",
+                "bin": 2,
+                "why": "The blood carries it."
+              },
+              {
+                "text": "Ions flow from one heart cell to the next through a gap junction.",
+                "bin": 0,
+                "why": "The cells are joined."
+              },
+              {
+                "text": "A wounded leaf cell warns its nearest neighbors with a chemical.",
+                "bin": 1,
+                "why": "The signal stays close by."
+              },
+              {
+                "text": "An immune cell binds to a molecule on another cell’s surface.",
+                "bin": 0,
+                "why": "The two cells have to touch."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Local signals act nearby. Hormones travel far."
+      },
+      {
+        "id": "listeners",
+        "title": "Everyone gets the mail, but only some can read it.",
+        "conceptTitle": "Everyone gets the mail, but only some can read it.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Insulin floats past nearly every cell in your body. A cell responds only if it has a receptor that fits. A cell that has the receptor for a signal is called a target cell."
+          },
+          {
+            "type": "callout",
+            "title": "One signal, two answers",
+            "text": "Two kinds of cells can have the same receptor and still do different things. The answer depends on the proteins inside. Epinephrine makes the heart beat harder and tells the liver to release sugar."
+          }
+        ],
+        "takeaway": "No receptor, no response."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "A radio in an empty room",
+        "body": "Hundreds of radio stations are passing through you right now. You hear nothing, because you are not a radio. Turn one on, set to one station, and it plays as if nothing else were in the air.",
+        "transferQuestion": "In this picture, what stands for the ligand, the receptor, and the target cell? What would a mutation in the receptor be?",
+        "feedback": "The radio wave is the ligand, the tuner is the receptor, and the radio is the target cell. A mutation could be a broken tuner. The station still broadcasts, and this radio is silent."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "Your cells cannot talk, and they gossip all day long.",
+    "minutes": 7,
+    "learningGoals": [
+      "4.1.A Describe the ways that cells can communicate with one another.",
+      "4.1.B Explain how cells communicate with one another over short and long distances."
+    ],
+    "bigIdea": "A signal can reach many cells. Only the ones with the right receptor can hear it.",
+    "context": "In Unit 2, you saw how the membrane controls what gets in. In this unit, news crosses the membrane too, often without anything going in at all."
+  },
+  "bankPath": "bio/banks/bio-4-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Biology Unit 4 review",
+      "url": "https://fiveable.me/ap-bio/unit-4",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Biology Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s six topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

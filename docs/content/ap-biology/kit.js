@@ -29,6 +29,12 @@ const kit = courseKit({
     3.3: "Cellular Energy",
     3.4: "Photosynthesis",
     3.5: "Cellular Respiration",
+    4.1: "Cell Communication",
+    4.2: "Introduction to Signal Transduction",
+    4.3: "Signal Transduction Pathways",
+    4.4: "Feedback",
+    4.5: "Cell Cycle",
+    4.6: "Regulation of Cell Cycle",
   },
   frqStyle: {
     exam: "AP Biology",

@@ -1,0 +1,336 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "bio-4-frq-2",
+    "version": 1,
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Short question · 4 points",
+    "instructions": "A calculator is allowed. Allow about 25 minutes for a long question and 10 for a short one. Write in complete sentences.",
+    "note": "Original practice question in the AP Biology free-response format (4 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Read the verb",
+        "text": "Identify needs a short answer. Describe needs details. Explain needs a reason. Justify needs evidence and reasoning."
+      },
+      {
+        "label": "Name it",
+        "text": "Say which bond, part, or molecule you mean. “It breaks down” is too vague to score."
+      },
+      {
+        "label": "Go from structure to function",
+        "text": "Link each change in structure to what the molecule or cell can no longer do."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Describe the role of a checkpoint in the cell cycle.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-4-6",
+            "sectionId": "checkpoints",
+            "label": "Three checkpoints"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Explain why most of the normal cells began to divide again after several hours.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-4-6",
+            "sectionId": "checkpoints",
+            "label": "Three checkpoints"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Predict how the DNA of the mutant cells will differ from the DNA of the normal cells after many divisions.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-4-6",
+            "sectionId": "failure",
+            "label": "When control is lost"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Justify your prediction.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-4-6",
+            "sectionId": "failure",
+            "label": "When control is lost"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Role",
+        "points": 1,
+        "guidance": "Earn the point for saying that a checkpoint stops the cycle until certain conditions are met, such as DNA that is complete and not damaged."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Explanation",
+        "points": 1,
+        "guidance": "Earn the point for saying that the pause gave the cells time to repair their DNA, and that they could then pass the checkpoint."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Prediction",
+        "points": 1,
+        "guidance": "Earn the point for saying that the mutant cells will have more mutations or more damaged DNA."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Justification",
+        "points": 1,
+        "guidance": "Earn the point for saying that the mutant cells copy and pass on damaged DNA, because they do not stop to repair it and do not undergo apoptosis."
+      }
+    ],
+    "modelResponse": "(a) A checkpoint stops the cell cycle until conditions are right. For example, a cell does not go into mitosis until its DNA has been copied and any damage has been repaired.\n\n(b) During the pause, the cells repaired the damage. Once their DNA was in order, the checkpoint let them go on.\n\n(c) The mutant cells will have collected many more mutations.\n\n(d) The mutant cells do not stop at the checkpoint, so damage is copied in S and passed to both daughter cells. The cells with the worst damage are not removed by apoptosis either, so the mutations build up.",
+    "alternateModel": "In (b), you can name p53 as a protein that holds the cycle while DNA is repaired. You do not have to, because the exam does not require the names of cyclins or CDKs.",
+    "commonErrors": [
+      "Saying that ultraviolet light “kills the checkpoint” in all of the cells. The normal cells still have it.",
+      "Writing only “the mutant cells will get cancer.” Say what happens to the DNA first.",
+      "Giving the same sentence for parts (c) and (d). A prediction says what, and a justification says why."
+    ],
+    "title": "Cells that will not wait",
+    "headline": "Use what you know about checkpoints to explain a change in a cell.",
+    "prompt": "A researcher grows normal skin cells and mutant skin cells in dishes. She damages the DNA of both with ultraviolet light. The normal cells stop dividing for several hours, and then most of them divide again, while some die. The mutant cells go on dividing without a pause. (The study is made up for practice.)"
+  }
+}

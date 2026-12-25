@@ -1,0 +1,561 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-4-3",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Signal Transduction Pathways",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "What cells do with a signal, and what goes wrong when one link is broken."
+  },
+  "framework": null,
+  "contentRevision": "ee852d5ca3f7017a",
+  "questions": [
+    {
+      "id": "bio-4-3-q01",
+      "topicId": "bio-4-3",
+      "concept": "responses",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is apoptosis?",
+      "choices": [
+        "The bursting of a cell that has taken in too much water",
+        "The division of a cell into two",
+        "The orderly death of a cell that its own signals cause",
+        "The movement of a cell toward a signal"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It is a program. The cell cuts up its own parts, and nearby cells clean up.",
+      "choiceExplanations": [
+        "This is an accident, and it is called lysis.",
+        "This is the opposite of an ending.",
+        "It is a program. The cell cuts up its own parts, and nearby cells clean up.",
+        "The cell does not travel."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the choice in which the cell follows instructions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-3-q02",
+      "topicId": "bio-4-3",
+      "concept": "epinephrine",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What does epinephrine cause a liver cell to do?",
+      "choices": [
+        "Break glycogen down into glucose",
+        "Store glucose as glycogen",
+        "Take epinephrine in through a channel",
+        "Divide into two new cells"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The body is getting ready to act, and the muscles need glucose from the blood.",
+      "choiceExplanations": [
+        "The body is getting ready to act, and the muscles need glucose from the blood.",
+        "This is what insulin causes.",
+        "The hormone stays outside.",
+        "The response is about fuel."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Would a frightened animal store its fuel or spend it?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-3-q03",
+      "topicId": "bio-4-3",
+      "concept": "broken",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "A mutation changes the binding site of a receptor so that its ligand no longer fits. What is the most likely result?",
+      "choices": [
+        "The cell responds more strongly than before.",
+        "The ligand enters the cell another way.",
+        "The pathway runs all the time.",
+        "The cell does not respond to the ligand."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The first step of the pathway cannot happen, so the later ones do not happen either.",
+      "choiceExplanations": [
+        "Nothing starts the pathway.",
+        "A ligand that cannot cross the membrane still cannot.",
+        "This would need a receptor that is stuck on.",
+        "The first step of the pathway cannot happen, so the later ones do not happen either."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask what the receptor does next if nothing ever binds to it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-3-q04",
+      "topicId": "bio-4-3",
+      "concept": "broken",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "The percentages show how many cells grew. Which statement fits the data for mutant 2?",
+      "choices": [
+        "A part of its pathway is stuck off.",
+        "A part of its pathway is stuck on.",
+        "Its receptor cannot bind the signal, so it does not grow.",
+        "It needs twice as much signal as normal cells."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It grows at 88% with no signal, almost as much as with it. The pathway runs whether or not anything tells it to.",
+      "choiceExplanations": [
+        "Then it would not grow, with or without the signal.",
+        "It grows at 88% with no signal, almost as much as with it. The pathway runs whether or not anything tells it to.",
+        "It grows well in both conditions.",
+        "It grows with none at all."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare the first column of numbers with that of the normal strain.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Growth of yeast cells with and without a signal (data made up for practice)",
+          "columns": [
+            "Strain",
+            "No signal",
+            "Signal added"
+          ],
+          "rows": [
+            [
+              "Normal",
+              "5%",
+              "90%"
+            ],
+            [
+              "Mutant 1",
+              "4%",
+              "6%"
+            ],
+            [
+              "Mutant 2",
+              "88%",
+              "91%"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-4-3-q05",
+      "topicId": "bio-4-3",
+      "concept": "broken",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "In which strain could a broken receptor explain the results?",
+      "choices": [
+        "The normal strain",
+        "Mutant 2 only",
+        "Mutant 1 only",
+        "Both mutants"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mutant 1 hardly grows, even when the signal is added. It behaves as if it had not heard anything.",
+      "choiceExplanations": [
+        "It responds to the signal as expected.",
+        "A receptor that cannot bind would not cause growth without a signal.",
+        "Mutant 1 hardly grows, even when the signal is added. It behaves as if it had not heard anything.",
+        "The two of them behave in opposite ways."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Predict the results for a cell that is deaf to the signal. Then look for that row.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Growth of yeast cells with and without a signal (data made up for practice)",
+          "columns": [
+            "Strain",
+            "No signal",
+            "Signal added"
+          ],
+          "rows": [
+            [
+              "Normal",
+              "5%",
+              "90%"
+            ],
+            [
+              "Mutant 1",
+              "4%",
+              "6%"
+            ],
+            [
+              "Mutant 2",
+              "88%",
+              "91%"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-4-3-q06",
+      "topicId": "bio-4-3",
+      "concept": "epinephrine",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A drug blocks the enzyme that makes cAMP. A liver cell is then given epinephrine. Which step will still happen?",
+      "choices": [
+        "Epinephrine will bind to its receptor.",
+        "cAMP will switch on a kinase.",
+        "Glycogen will be broken down.",
+        "Glucose will leave the cell in large amounts."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Binding comes before the blocked step, so it is not affected.",
+      "choiceExplanations": [
+        "Binding comes before the blocked step, so it is not affected.",
+        "There will be almost no cAMP.",
+        "This comes after cAMP in the pathway.",
+        "This is the last step, and it depends on all the others."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Mark the blocked step on the pathway. Which events come before it?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-3-q07",
+      "topicId": "bio-4-3",
+      "concept": "responses",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A cell responds to one signal within seconds and to another only after an hour. What is the most likely reason?",
+      "choices": [
+        "The slow signal is a larger molecule.",
+        "The fast signal has to travel farther.",
+        "The slow signal does not need a receptor.",
+        "The slow response requires new proteins to be made."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Switching on enzymes that already exist is quick. Turning on a gene and building its protein takes much longer.",
+      "choiceExplanations": [
+        "Size does not explain an hour.",
+        "Distance would make it slower.",
+        "Every signal needs one.",
+        "Switching on enzymes that already exist is quick. Turning on a gene and building its protein takes much longer."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think about which tools the cell already has and which it has to build.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-3-q08",
+      "topicId": "bio-4-3",
+      "concept": "broken",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Cholera toxin keeps a G protein active in the cells of the intestine. A researcher has a drug that blocks the hormone receptor linked to this G protein. Would the drug stop the effect of the toxin?",
+      "choices": [
+        "Yes, because no ligand could bind to the receptor.",
+        "Yes, because the G protein would leave the membrane.",
+        "No, because the toxin acts on a later step than the drug.",
+        "No, because the toxin destroys all of the cell’s cAMP."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The G protein is already locked on. Blocking the step before it changes nothing after it. A useful drug would have to act on the G protein or on something later.",
+      "choiceExplanations": [
+        "The toxin does not need the receptor.",
+        "Blocking the receptor does not move the G protein.",
+        "The G protein is already locked on. Blocking the step before it changes nothing after it. A useful drug would have to act on the G protein or on something later.",
+        "The toxin makes the amount of cAMP rise."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Put the receptor and the G protein in order. The drug has to act at or after the problem.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-4-3-quick",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-3",
+      "title": "Topic 4.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-4-3-q01",
+        "bio-4-3-q02",
+        "bio-4-3-q03"
+      ]
+    },
+    {
+      "id": "bio-4-3-quiz",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-3",
+      "title": "Signal Transduction Pathways topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-4-3-q04",
+        "bio-4-3-q05",
+        "bio-4-3-q06",
+        "bio-4-3-q07",
+        "bio-4-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "responses": {
+      "id": "responses",
+      "title": "Three kinds of answer.",
+      "section": "responses",
+      "topicId": "bio-4-3"
+    },
+    "epinephrine": {
+      "id": "epinephrine",
+      "title": "Follow one all the way.",
+      "section": "epinephrine",
+      "topicId": "bio-4-3"
+    },
+    "broken": {
+      "id": "broken",
+      "title": "Break one link.",
+      "section": "broken",
+      "topicId": "bio-4-3"
+    }
+  },
+  "assets": {}
+}

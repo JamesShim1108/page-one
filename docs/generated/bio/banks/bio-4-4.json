@@ -1,0 +1,571 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-4-4",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Feedback",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "One kind of loop says “enough.” The other says “more, more, more, done.”"
+  },
+  "framework": null,
+  "contentRevision": "4c5e4117644cadec",
+  "questions": [
+    {
+      "id": "bio-4-4-q01",
+      "topicId": "bio-4-4",
+      "concept": "negative",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What does negative feedback do?",
+      "choices": [
+        "It makes a change grow until something stops it.",
+        "It harms the organism.",
+        "It opposes a change and brings a system back.",
+        "It stops every signal in the body."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The response reduces the stimulus, so conditions return toward the set point.",
+      "choiceExplanations": [
+        "This describes positive feedback.",
+        "The word is about direction and not about harm.",
+        "The response reduces the stimulus, so conditions return toward the set point.",
+        "It is itself carried out by signals."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Negative” means that the response points the other way.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-4-q02",
+      "topicId": "bio-4-4",
+      "concept": "positive",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which is an example of positive feedback?",
+      "choices": [
+        "Ripe fruit releases a gas that ripens more fruit.",
+        "Sweat cools the body of a runner on a hot summer day.",
+        "Insulin lowers high blood sugar.",
+        "Shivering warms the body in the cold."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Ripening produces ethylene, and ethylene causes more ripening. The change feeds itself.",
+      "choiceExplanations": [
+        "Ripening produces ethylene, and ethylene causes more ripening. The change feeds itself.",
+        "The response opposes the rise in temperature.",
+        "The response opposes the rise.",
+        "The response opposes the fall."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "In three of these, things go back to normal. In one, they run on.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-4-q03",
+      "topicId": "bio-4-4",
+      "concept": "negative",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Blood glucose falls below the set point. Which hormone does the pancreas release?",
+      "choices": [
+        "Insulin",
+        "Oxytocin",
+        "Ethylene",
+        "Glucagon"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Glucagon makes the liver put glucose into the blood, so the level rises again.",
+      "choiceExplanations": [
+        "It would lower the level further.",
+        "It acts in labor and nursing.",
+        "This is a plant signal.",
+        "Glucagon makes the liver put glucose into the blood, so the level rises again."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Two hormones control blood glucose. Choose the one that pushes up.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-4-q04",
+      "topicId": "bio-4-4",
+      "concept": "negative",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What do the data suggest about person A?",
+      "choices": [
+        "Person A made no insulin after the drink.",
+        "Person A’s blood glucose returned to where it began.",
+        "Person A’s blood glucose never changed.",
+        "Person A had not taken the sweet drink that the table names."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It rose from 90 to 142 and was back at 91 after two hours, as negative feedback would lead you to expect.",
+      "choiceExplanations": [
+        "Then the level would have stayed high.",
+        "It rose from 90 to 142 and was back at 91 after two hours, as negative feedback would lead you to expect.",
+        "It rose to 142 before it fell.",
+        "The rise at 30 minutes shows that the sugar was absorbed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare the first and the last value in the column.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Blood glucose after a sweet drink, in mg/dL (data made up for practice)",
+          "columns": [
+            "Time (min)",
+            "Person A",
+            "Person B"
+          ],
+          "rows": [
+            [
+              "0",
+              "90",
+              "130"
+            ],
+            [
+              "30",
+              "142",
+              "215"
+            ],
+            [
+              "60",
+              "118",
+              "248"
+            ],
+            [
+              "120",
+              "91",
+              "232"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-4-4-q05",
+      "topicId": "bio-4-4",
+      "concept": "negative",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Person B’s cells do not respond well to insulin. How do the data support this?",
+      "choices": [
+        "The level is lower than person A’s at every time.",
+        "The level falls quickly after 30 minutes.",
+        "The level starts at the same value as person A’s.",
+        "The level rises further and stays high for two hours."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Insulin should make cells take in glucose. If they do not respond, the glucose stays in the blood, and the level is still 232 at 120 minutes.",
+      "choiceExplanations": [
+        "It is higher at every time.",
+        "It is still rising at 60 minutes.",
+        "It starts at 130 and not at 90.",
+        "Insulin should make cells take in glucose. If they do not respond, the glucose stays in the blood, and the level is still 232 at 120 minutes."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what the blood would look like if the “push down” did not work.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Blood glucose after a sweet drink, in mg/dL (data made up for practice)",
+          "columns": [
+            "Time (min)",
+            "Person A",
+            "Person B"
+          ],
+          "rows": [
+            [
+              "0",
+              "90",
+              "130"
+            ],
+            [
+              "30",
+              "142",
+              "215"
+            ],
+            [
+              "60",
+              "118",
+              "248"
+            ],
+            [
+              "120",
+              "91",
+              "232"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-4-4-q06",
+      "topicId": "bio-4-4",
+      "concept": "tell",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "When the hormone cortisol reaches a high level, it stops the brain from releasing the signal that causes cortisol to be made. What kind of feedback is this, and why?",
+      "choices": [
+        "Positive, because the level of cortisol went up",
+        "Positive, because the brain is part of the loop",
+        "Negative, because the response reduces the change",
+        "Negative, because cortisol is a hormone that does harm"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A high level leads to less being made, so the level falls. The response opposes the change.",
+      "choiceExplanations": [
+        "The kind depends on what the response does to the change.",
+        "Both kinds of loop can include the brain.",
+        "A high level leads to less being made, so the level falls. The response opposes the change.",
+        "The word says nothing about harm."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow the loop once around. Does cortisol end up higher or lower?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-4-4-q07",
+      "topicId": "bio-4-4",
+      "concept": "positive",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why is positive feedback rarely used to keep conditions steady?",
+      "choices": [
+        "It moves a system further from its set point.",
+        "It works too slowly to matter to an organism.",
+        "It is found only in plants and never in animals.",
+        "It can happen only one time in the life of a cell."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each turn makes the change larger. That suits an event that has to be finished, such as a birth.",
+      "choiceExplanations": [
+        "Each turn makes the change larger. That suits an event that has to be finished, such as a birth.",
+        "It can be very fast.",
+        "Labor and blood clotting are animal examples.",
+        "It can begin again whenever it is triggered."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Imagine a heater that turns itself up whenever the room gets warmer.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-4-q08",
+      "topicId": "bio-4-4",
+      "concept": "tell",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A chemical blocks the receptors for glucagon in the liver. A person who has taken it does not eat for a day. Predict the effect and justify it.",
+      "choices": [
+        "Blood glucose will rise too high, because insulin will not be released.",
+        "Blood glucose will stay at the set point, because glucagon is still made.",
+        "Blood glucose will rise, because the liver will break down more glycogen.",
+        "Blood glucose will fall too low, because the liver will not release glucose."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Without food, the level drops. The normal correction is glucagon, but the liver cannot detect it. The loop is broken at the receptor.",
+      "choiceExplanations": [
+        "The chemical does not act on insulin.",
+        "It is made, but the liver cannot receive it.",
+        "This is what would happen if the receptors worked.",
+        "Without food, the level drops. The normal correction is glucagon, but the liver cannot detect it. The loop is broken at the receptor."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Making a signal is not enough. Something has to receive it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-4-4-quick",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-4",
+      "title": "Topic 4.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-4-4-q01",
+        "bio-4-4-q02",
+        "bio-4-4-q03"
+      ]
+    },
+    {
+      "id": "bio-4-4-quiz",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-4",
+      "title": "Feedback topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-4-4-q04",
+        "bio-4-4-q05",
+        "bio-4-4-q06",
+        "bio-4-4-q07",
+        "bio-4-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "negative": {
+      "id": "negative",
+      "title": "Negative feedback: push back.",
+      "section": "negative",
+      "topicId": "bio-4-4"
+    },
+    "positive": {
+      "id": "positive",
+      "title": "Positive feedback: pile on.",
+      "section": "positive",
+      "topicId": "bio-4-4"
+    },
+    "tell": {
+      "id": "tell",
+      "title": "How to tell which one it is.",
+      "section": "tell",
+      "topicId": "bio-4-4"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,435 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "bio-4-frq-1",
+    "version": 1,
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Long question · 9 points",
+    "instructions": "A calculator is allowed. Allow about 25 minutes for a long question and 10 for a short one. Write in complete sentences.",
+    "note": "Original practice question in the AP Biology free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Results for normal liver cells",
+        "columns": [
+          "Treatment",
+          "cAMP (units) ±2 SE",
+          "Glucose released (units) ±2 SE"
+        ],
+        "rows": [
+          [
+            "None",
+            "4 ±1",
+            "3 ±1"
+          ],
+          [
+            "Hormone H",
+            "62 ±5",
+            "48 ±4"
+          ],
+          [
+            "Drug D",
+            "3 ±1",
+            "3 ±1"
+          ],
+          [
+            "Hormone H and drug D",
+            "5 ±2",
+            "4 ±1"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Read the verb",
+        "text": "Identify needs a short answer. Describe needs details. Explain needs a reason. Justify needs evidence and reasoning."
+      },
+      {
+        "label": "Name it",
+        "text": "Say which bond, part, or molecule you mean. “It breaks down” is too vague to score."
+      },
+      {
+        "label": "Go from structure to function",
+        "text": "Link each change in structure to what the molecule or cell can no longer do."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Explain why the receptor for hormone H is on the surface of the cell and not inside it.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-4-2",
+            "sectionId": "reception",
+            "label": "Which door?"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Identify the treatment that serves as the control for the effect of hormone H, and explain why it is needed.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-4-3",
+            "sectionId": "epinephrine",
+            "label": "Follow one all the way"
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "label": "Part (b) (ii)",
+        "prompt": "(b) (ii) Describe the effect of hormone H on the release of glucose. Use the data.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-4-3",
+            "sectionId": "epinephrine",
+            "label": "Follow one all the way"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) The researchers claim that cAMP is needed for hormone H to cause the release of glucose. Support the claim with evidence from the table and with reasoning.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-4-3",
+            "sectionId": "broken",
+            "label": "Break one link"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) In a mutant liver cell, the kinase is always active. Predict how much glucose this cell releases when it is given no hormone.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-4-3",
+            "sectionId": "broken",
+            "label": "Break one link"
+          }
+        ]
+      },
+      {
+        "id": "d2",
+        "label": "Part (d) (ii)",
+        "prompt": "(d) (ii) Predict whether drug D would lower the release of glucose from the mutant cell. Justify your prediction.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-4-3",
+            "sectionId": "broken",
+            "label": "Break one link"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that a protein hormone is hydrophilic (or too large), so it cannot cross the hydrophobic inside of the membrane."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Control",
+        "points": 1,
+        "guidance": "Earn the point for the cells with no treatment."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Why",
+        "points": 1,
+        "guidance": "Earn the point for saying that it shows how much cAMP and glucose there would be without the hormone, so that any increase can be linked to the hormone."
+      },
+      {
+        "id": "b2-p1",
+        "field": "b2",
+        "label": "(b) (ii) Effect with data",
+        "points": 1,
+        "guidance": "Earn the point for saying that the hormone increased the glucose released from 3 to 48 units, and that the error bars do not overlap."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Evidence",
+        "points": 1,
+        "guidance": "Earn the point for saying that with both the hormone and drug D, cAMP and glucose stayed near the control level."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Reasoning",
+        "points": 1,
+        "guidance": "Earn the point for saying that cAMP comes between the receptor and the kinase, so without it the kinase is not switched on and glycogen is not broken down."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Prediction",
+        "points": 1,
+        "guidance": "Earn the point for saying that it releases a large amount, about as much as a normal cell with hormone H."
+      },
+      {
+        "id": "d2-p1",
+        "field": "d2",
+        "label": "(d) (ii) Prediction",
+        "points": 1,
+        "guidance": "Earn the point for saying that the drug would have little or no effect."
+      },
+      {
+        "id": "d2-p2",
+        "field": "d2",
+        "label": "(d) (ii) Justification",
+        "points": 1,
+        "guidance": "Earn the point for saying that the drug blocks a step that comes before the kinase, and that the mutant kinase does not need cAMP."
+      }
+    ],
+    "modelResponse": "(a) Hormone H is a protein. It is hydrophilic and large, so it cannot pass through the hydrophobic middle of the membrane. It has to be detected outside.\n\n(b) (i) The untreated cells are the control. They show the levels of cAMP and glucose that the cells have anyway, so the rise in the second group can be put down to hormone H.\n\n(b) (ii) Hormone H increased the release of glucose from about 3 units to about 48. The ranges, 2 to 4 and 44 to 52, do not overlap, so the difference is likely to be real.\n\n(c) When cells got both the hormone and drug D, cAMP stayed at about 5 units, and only 4 units of glucose were released, about the same as in the control. The hormone was there and could bind to its receptor. But without cAMP, the kinase was not switched on, so the cells did not break down glycogen.\n\n(d) (i) It releases a large amount of glucose, near 48 units, even with no hormone.\n\n(d) (ii) Drug D would have little effect. It stops the making of cAMP, which comes before the kinase. In the mutant, the kinase is active without cAMP, so the steps after it go on.",
+    "alternateModel": "In (a), you can also say that a steroid could have a receptor inside the cell, because it is hydrophobic, and that hormone H is not a steroid.",
+    "commonErrors": [
+      "Writing that hormone H enters the cell and becomes cAMP. The hormone stays outside.",
+      "Giving the numbers in part (b2) without saying what they show.",
+      "Repeating the claim in part (c) as if it were the reasoning. Say what cAMP does.",
+      "Saying in part (d2) that drug D works because it is a blocker. Ask where it blocks."
+    ],
+    "title": "A signal, a drug, and a mutant",
+    "headline": "Read an experiment on a signaling pathway, and predict what a mutation does.",
+    "prompt": "Hormone H is a small protein. It binds to a receptor on liver cells and starts a pathway that raises the level of cAMP. cAMP switches on a kinase, and the cells then break down glycogen and release glucose. Researchers treated samples of liver cells in four ways. After 10 minutes, they measured cAMP inside the cells and glucose in the liquid around them. Drug D blocks the enzyme that makes cAMP. (The hormone, the drug, and the data are made up for practice.)"
+  }
+}

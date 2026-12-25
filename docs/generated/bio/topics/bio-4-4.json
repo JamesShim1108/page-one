@@ -1,0 +1,539 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-4-4",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Feedback",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "One kind of loop says “enough.” The other says “more, more, more, done.”"
+  },
+  "framework": null,
+  "contentRevision": "4c5e4117644cadec",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-4-4",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Feedback",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-4-4-homeostasis",
+        "topicId": "bio-4-4",
+        "term": "Homeostasis",
+        "definition": "The keeping of steady conditions inside an organism."
+      },
+      {
+        "id": "bio-4-4-set-point",
+        "topicId": "bio-4-4",
+        "term": "Set point",
+        "definition": "The value, such as a body temperature of 37 °C, that a system returns to."
+      },
+      {
+        "id": "bio-4-4-negative-feedback",
+        "topicId": "bio-4-4",
+        "term": "Negative feedback",
+        "definition": "A loop in which the response reduces the stimulus that caused it."
+      },
+      {
+        "id": "bio-4-4-positive-feedback",
+        "topicId": "bio-4-4",
+        "term": "Positive feedback",
+        "definition": "A loop in which the response increases the stimulus that caused it."
+      },
+      {
+        "id": "bio-4-4-insulin",
+        "topicId": "bio-4-4",
+        "term": "Insulin",
+        "definition": "A hormone that lowers blood glucose."
+      },
+      {
+        "id": "bio-4-4-glucagon",
+        "topicId": "bio-4-4",
+        "term": "Glucagon",
+        "definition": "A hormone that raises blood glucose."
+      }
+    ],
+    "sections": [
+      {
+        "id": "negative",
+        "title": "Negative feedback: push back.",
+        "conceptTitle": "Negative feedback: push back.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Your body keeps many things nearly steady: temperature, water, blood sugar. This is called homeostasis. Each one has a set point, the value that the body aims for. When something moves away from it, a response moves it back."
+          },
+          {
+            "type": "graph",
+            "caption": "Blood glucose after a meal (a typical pattern, drawn for practice)",
+            "alt": "A curve that starts at 90 milligrams per deciliter, rises to about 140 at 45 minutes after a meal, falls back past 90 to about 82 at 150 minutes, and returns to 90 by 210 minutes. A dashed line marks the set point at 90.",
+            "window": {
+              "x": [
+                -10,
+                230
+              ],
+              "y": [
+                60,
+                160
+              ]
+            },
+            "ticks": {
+              "x": 60,
+              "y": 20
+            },
+            "axisLabels": {
+              "x": "minutes",
+              "y": "mg/dL"
+            },
+            "curves": [
+              {
+                "through": [
+                  [
+                    0,
+                    90
+                  ],
+                  [
+                    20,
+                    118
+                  ],
+                  [
+                    45,
+                    140
+                  ],
+                  [
+                    80,
+                    118
+                  ],
+                  [
+                    115,
+                    92
+                  ],
+                  [
+                    150,
+                    82
+                  ],
+                  [
+                    185,
+                    88
+                  ],
+                  [
+                    215,
+                    90
+                  ]
+                ]
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  -10,
+                  90
+                ],
+                "to": [
+                  230,
+                  90
+                ],
+                "dashed": true,
+                "color": 2
+              }
+            ],
+            "points": [
+              {
+                "mark": false,
+                "at": [
+                  52,
+                  146
+                ],
+                "label": "insulin acts",
+                "position": "e"
+              },
+              {
+                "mark": false,
+                "at": [
+                  150,
+                  76
+                ],
+                "label": "glucagon acts",
+                "position": "s"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "After you eat, blood glucose rises. The pancreas releases insulin, and cells take in glucose, so the level falls. If it falls too low, the pancreas releases glucagon, and the liver puts glucose back. One hormone pushes down, and the other pushes up. Both are negative feedback, because each one opposes the change that set it off."
+          }
+        ],
+        "takeaway": "The response reduces the stimulus."
+      },
+      {
+        "id": "positive",
+        "title": "Positive feedback: pile on.",
+        "conceptTitle": "Positive feedback: pile on.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sometimes the body needs something to happen completely and then end. In positive feedback, the response makes the stimulus stronger, and that makes the response stronger again."
+          },
+          {
+            "type": "order",
+            "title": "A baby is coming",
+            "prompt": "Put one turn of the loop in order.",
+            "steps": [
+              "The baby’s head presses on the cervix.",
+              "Nerves carry the news to the brain.",
+              "The brain releases more oxytocin into the blood.",
+              "The uterus contracts harder.",
+              "The head presses still harder, and the loop begins again."
+            ],
+            "why": "Each turn is stronger than the last. It ends when the baby is born and nothing presses any longer."
+          },
+          {
+            "type": "paragraph",
+            "text": "Fruit does the same. A ripe apple releases ethylene gas. Ethylene makes apples ripen, and as they ripen, they release more ethylene. This is why one ripe apple can hurry along a whole box."
+          }
+        ],
+        "takeaway": "The response increases the stimulus until some event ends it."
+      },
+      {
+        "id": "tell",
+        "title": "How to tell which one it is.",
+        "conceptTitle": "How to tell which one it is.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Do not judge by whether something goes up or down. Judge by whether the response opposes the change or adds to it."
+          },
+          {
+            "type": "table",
+            "caption": "Same question, both loops",
+            "columns": [
+              "Question",
+              "Sweating on a hot day",
+              "Labor"
+            ],
+            "rows": [
+              [
+                "What changes first?",
+                "Body temperature rises",
+                "Pressure on the cervix rises"
+              ],
+              [
+                "What is the response?",
+                "Sweat cools the skin",
+                "Stronger contractions"
+              ],
+              [
+                "Which way does it push?",
+                "Back down",
+                "Further up"
+              ],
+              [
+                "So the feedback is",
+                "negative",
+                "positive"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Negative or positive?",
+            "prompt": "Compare the response with the change that started it.",
+            "bins": [
+              "Negative feedback",
+              "Positive feedback"
+            ],
+            "items": [
+              {
+                "text": "Body temperature falls, and the muscles shiver and make heat.",
+                "bin": 0,
+                "why": "Heat opposes the fall."
+              },
+              {
+                "text": "A baby nurses, which releases a hormone that lets out more milk, and the baby goes on nursing.",
+                "bin": 1,
+                "why": "The response keeps the stimulus going."
+              },
+              {
+                "text": "Blood calcium drops, and a hormone moves calcium out of bone.",
+                "bin": 0,
+                "why": "The level goes back up."
+              },
+              {
+                "text": "Platelets at a cut release chemicals that attract more platelets.",
+                "bin": 1,
+                "why": "Each one that arrives calls for more."
+              },
+              {
+                "text": "The level of a hormone gets high, and it stops the gland that makes it.",
+                "bin": 0,
+                "why": "It limits itself."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Opposes the change: negative. Adds to it: positive."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "The microphone that screams",
+        "body": "A microphone is placed too near its own speaker. A small sound goes in, comes out louder, goes in again, and in a second everybody in the room has their hands over their ears.",
+        "transferQuestion": "Which kind of feedback is this? What would the other kind sound like, if a sound engineer built it?",
+        "feedback": "It is positive, because each turn makes the sound louder. Negative feedback would be a device that turns the volume down when the sound gets loud and up when it gets quiet. Many music players have one."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "One kind of loop says “enough.” The other says “more, more, more, done.”",
+    "minutes": 8,
+    "learningGoals": [
+      "4.4.A Explain how positive and negative feedback helps maintain homeostasis."
+    ],
+    "bigIdea": "Compare the response with the change that started it. If the response pushes back, the feedback is negative. If it pushes the same way, the feedback is positive.",
+    "context": "“Negative” does not mean bad, and “positive” does not mean good. The words are about direction."
+  },
+  "bankPath": "bio/banks/bio-4-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Biology Unit 4 review",
+      "url": "https://fiveable.me/ap-bio/unit-4",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Biology Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s six topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

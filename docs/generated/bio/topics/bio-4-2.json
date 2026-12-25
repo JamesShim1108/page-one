@@ -1,0 +1,473 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-4-2",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 2,
+    "code": "4.2",
+    "title": "Introduction to Signal Transduction",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How a molecule that stays outside the cell changes what happens inside it."
+  },
+  "framework": null,
+  "contentRevision": "8b94a6c1a7e067f2",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-4-2",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 2,
+    "code": "4.2",
+    "title": "Introduction to Signal Transduction",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-4-2-receptor",
+        "topicId": "bio-4-2",
+        "term": "Receptor",
+        "definition": "A protein that binds a certain ligand and changes shape when it does."
+      },
+      {
+        "id": "bio-4-2-signal-transduction-pathway",
+        "topicId": "bio-4-2",
+        "term": "Signal transduction pathway",
+        "definition": "The series of steps that links the reception of a signal to a response."
+      },
+      {
+        "id": "bio-4-2-phosphorylation-cascade",
+        "topicId": "bio-4-2",
+        "term": "Phosphorylation cascade",
+        "definition": "A chain in which each kinase adds a phosphate to the next protein and switches it on."
+      },
+      {
+        "id": "bio-4-2-second-messenger",
+        "topicId": "bio-4-2",
+        "term": "Second messenger",
+        "definition": "A small molecule, such as cAMP, that carries a signal inside the cell."
+      },
+      {
+        "id": "bio-4-2-amplification",
+        "topicId": "bio-4-2",
+        "term": "Amplification",
+        "definition": "The growth of a signal as each step switches on many copies of the next."
+      },
+      {
+        "id": "bio-4-2-g-protein-coupled-receptor",
+        "topicId": "bio-4-2",
+        "term": "G protein-coupled receptor",
+        "definition": "A receptor in the membrane that switches on a G protein inside the cell."
+      }
+    ],
+    "sections": [
+      {
+        "id": "reception",
+        "title": "Reception: the shape changes.",
+        "conceptTitle": "Reception: the shape changes.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A signaling molecule, or ligand, binds to a receptor. The two fit together, and the receptor changes shape. That change is the message."
+          },
+          {
+            "type": "paragraph",
+            "text": "Where the receptor is depends on the signal. Most ligands, such as peptides, are hydrophilic and cannot cross the membrane. Their receptors stick out of the cell’s surface. Steroid hormones are hydrophobic. They slip through the membrane, and their receptors are inside the cell."
+          },
+          {
+            "type": "table",
+            "caption": "Which door?",
+            "columns": [
+              "Signal",
+              "Can it cross the membrane?",
+              "Its receptor"
+            ],
+            "rows": [
+              [
+                "Insulin, a protein",
+                "No",
+                "On the surface"
+              ],
+              [
+                "Epinephrine, a small hydrophilic molecule",
+                "No",
+                "On the surface"
+              ],
+              [
+                "Testosterone, a steroid",
+                "Yes",
+                "Inside the cell"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "One large family is the G protein-coupled receptors. When a ligand binds outside, the receptor switches on a G protein inside, and the G protein passes the news to an enzyme. Another kind is the ligand-gated channel, which opens or closes when a ligand binds and lets ions through."
+          }
+        ],
+        "takeaway": "Hydrophilic signal → receptor on the surface. Hydrophobic signal → receptor inside."
+      },
+      {
+        "id": "transduction",
+        "title": "Transduction: pass it on, and make it louder.",
+        "conceptTitle": "Transduction: pass it on, and make it louder.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Few receptors do the work themselves. They start a chain. Each protein in the chain switches on the next, often by adding a phosphate to it. This is called a phosphorylation cascade, and the enzymes that add the phosphates are called kinases."
+          },
+          {
+            "type": "paragraph",
+            "text": "Some pathways use a second messenger, a small molecule that spreads quickly through the cell. The best known is cyclic AMP, or cAMP. The ligand was the first messenger, and it never came in."
+          },
+          {
+            "type": "image",
+            "assetId": "bio-signal-cascade",
+            "alt": "One ligand binds to a receptor in the membrane. Inside the cell, the receptor switches on an enzyme that makes several molecules of cAMP. Each of them leads to several active kinases, and each kinase to many products. The number of dots grows at each step.",
+            "caption": "One ligand outside, and thousands of products inside. Original drawing by Page One.",
+            "look": {
+              "ask": "If each step switches on ten of the next, how many products come from one ligand after four steps?",
+              "answer": "10 × 10 × 10 × 10 = 10,000. This is why a tiny amount of hormone can have a large effect."
+            }
+          }
+        ],
+        "takeaway": "Each step can switch on many copies of the next. This is amplification."
+      },
+      {
+        "id": "response",
+        "title": "Response: do something.",
+        "conceptTitle": "Response: do something.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "At the end, the cell acts. It may open a channel, switch on an enzyme, release a product, grow, or turn on a gene."
+          },
+          {
+            "type": "order",
+            "title": "From signal to response",
+            "prompt": "Put the steps in order for a hormone that acts through cAMP.",
+            "steps": [
+              "The hormone binds to a receptor on the outside of the cell.",
+              "The receptor changes shape and switches on a G protein.",
+              "The G protein switches on an enzyme that makes cAMP.",
+              "cAMP switches on a kinase.",
+              "The kinase adds phosphates to enzymes, and the cell responds."
+            ],
+            "why": "Nothing downstream can happen until the step before it has happened."
+          },
+          {
+            "type": "sort",
+            "title": "Which stage?",
+            "prompt": "Match each event to its stage.",
+            "bins": [
+              "Reception",
+              "Transduction",
+              "Response"
+            ],
+            "items": [
+              {
+                "text": "A ligand fits into the binding site of a receptor.",
+                "bin": 0,
+                "why": "The signal arrives."
+              },
+              {
+                "text": "A kinase adds a phosphate to another kinase.",
+                "bin": 1,
+                "why": "The news is passed along."
+              },
+              {
+                "text": "The cell begins to copy a gene into RNA.",
+                "bin": 2,
+                "why": "The cell acts."
+              },
+              {
+                "text": "The amount of cAMP in the cell rises.",
+                "bin": 1,
+                "why": "It is a second messenger."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "It has to stop",
+            "text": "A signal that never ends is as bad as one that never starts. Ligands fall off, cAMP is broken down, and enzymes called phosphatases take the phosphates away."
+          }
+        ],
+        "takeaway": "Reception → transduction → response, and then off."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam",
+        "title": "The trap in this topic",
+        "body": "Students often mix up which signals need a receptor on the surface. Do not memorize a list. Ask whether the molecule can cross the inside of a membrane, which is hydrophobic.",
+        "transferQuestion": "Estrogen is a steroid. A cell has no estrogen receptors on its surface. Can it still respond to estrogen?",
+        "feedback": "Yes. A steroid crosses the membrane, so its receptor can be inside. You would have to look in the cytoplasm or the nucleus."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "How a molecule that stays outside the cell changes what happens inside it.",
+    "minutes": 9,
+    "learningGoals": [
+      "4.2.A Describe the components of a signal transduction pathway.",
+      "4.2.B Describe the role of components of a signal transduction pathway in producing a cellular response."
+    ],
+    "bigIdea": "Reception, transduction, response. A signal is received, passed along, and acted on.",
+    "context": "Think of a doorbell. The finger never enters the house. A button moves, a wire carries the news, and someone comes to the door."
+  },
+  "bankPath": "bio/banks/bio-4-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Biology Unit 4 review",
+      "url": "https://fiveable.me/ap-bio/unit-4",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Biology Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s six topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-signal-cascade": {
+      "id": "bio-signal-cascade",
+      "title": "How a signal is amplified",
+      "file": "content/ap-biology/assets/signal-cascade-1000.webp",
+      "width": 1000,
+      "height": 900,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/signal-cascade-640.webp",
+          "width": 640,
+          "height": 576
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,571 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-4-1",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Cell Communication",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Your cells cannot talk, and they gossip all day long."
+  },
+  "framework": null,
+  "contentRevision": "8d719bf74ff14712",
+  "questions": [
+    {
+      "id": "bio-4-1-q01",
+      "topicId": "bio-4-1",
+      "concept": "listeners",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Why does a hormone in the blood affect some cells and not others?",
+      "choices": [
+        "It is carried only to the cells that need it.",
+        "Only some cells have a receptor for it.",
+        "Some cells are too far from the heart.",
+        "It enters every cell and is destroyed in most."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A cell can respond to a signal only if it has a receptor that the signal fits.",
+      "choiceExplanations": [
+        "The blood carries it nearly everywhere.",
+        "A cell can respond to a signal only if it has a receptor that the signal fits.",
+        "Blood reaches the whole body.",
+        "Many hormones never enter a cell at all."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The hormone goes to all of them. Ask what differs between the cells.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-1-q02",
+      "topicId": "bio-4-1",
+      "concept": "touch",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which structure lets small molecules pass directly from one plant cell to the next?",
+      "choices": [
+        "A gap junction",
+        "A cell plate",
+        "A ribosome",
+        "A plasmodesma"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Plasmodesmata are channels through the cell walls of neighboring plant cells.",
+      "choiceExplanations": [
+        "This does the same job in animal cells.",
+        "This forms when a plant cell divides.",
+        "This makes proteins.",
+        "Plasmodesmata are channels through the cell walls of neighboring plant cells."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Animals and plants have different names for channels between cells. The question is about plants.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-1-q03",
+      "topicId": "bio-4-1",
+      "concept": "distance",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Insulin is made in the pancreas and acts on cells in the leg. What kind of signal is it?",
+      "choices": [
+        "A hormone",
+        "A local regulator",
+        "A receptor",
+        "A second messenger"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It travels a long way through the blood to reach its target cells.",
+      "choiceExplanations": [
+        "It travels a long way through the blood to reach its target cells.",
+        "It would act only near the pancreas.",
+        "This is what receives the signal.",
+        "This carries a signal inside a cell."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look at the distance between the cell that sends and the cell that receives.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-1-q04",
+      "topicId": "bio-4-1",
+      "concept": "distance",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Based on the table, what most likely makes the bacteria begin to glow?",
+      "choices": [
+        "The age of the flask",
+        "A lack of food",
+        "The signal reaching a high enough level",
+        "The light from nearby cells"
+      ],
+      "correctAnswer": 2,
+      "explanation": "There is almost no light at 10 nM and a great deal at 100 nM. The signal builds up as the cells become more crowded.",
+      "choiceExplanations": [
+        "The table does not give the age.",
+        "Food is not shown in the table.",
+        "There is almost no light at 10 nM and a great deal at 100 nM. The signal builds up as the cells become more crowded.",
+        "Light appears only after the signal has built up."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the column that rises before the light does.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Light from bacteria in a flask (data made up for practice)",
+          "columns": [
+            "Cells per mL",
+            "Signal molecule (nM)",
+            "Light (units)"
+          ],
+          "rows": [
+            [
+              "10⁵",
+              "0.1",
+              "0"
+            ],
+            [
+              "10⁶",
+              "1",
+              "0"
+            ],
+            [
+              "10⁷",
+              "10",
+              "2"
+            ],
+            [
+              "10⁸",
+              "100",
+              "95"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-4-1-q05",
+      "topicId": "bio-4-1",
+      "concept": "distance",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A student moves 10⁶ of the bacteria into one mL of fresh liquid that already contains 100 nM of the signal molecule. If quorum sensing controls the light, what should happen?",
+      "choices": [
+        "They will not glow, because there are too few cells.",
+        "They will glow, although there are few of them.",
+        "They will glow only after they divide many times.",
+        "They will stop making the signal and die."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The signal is what the cells detect, and normally it is a sign of a crowd. Here the student has added it, so they respond as if they were crowded.",
+      "choiceExplanations": [
+        "The cells do not count each other. They respond to the signal.",
+        "The signal is what the cells detect, and normally it is a sign of a crowd. Here the student has added it, so they respond as if they were crowded.",
+        "The level of the signal is already high.",
+        "Nothing in the data suggests this."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Separate the number of cells from the level of the signal. Which one can a cell sense?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Light from bacteria in a flask (data made up for practice)",
+          "columns": [
+            "Cells per mL",
+            "Signal molecule (nM)",
+            "Light (units)"
+          ],
+          "rows": [
+            [
+              "10⁵",
+              "0.1",
+              "0"
+            ],
+            [
+              "10⁶",
+              "1",
+              "0"
+            ],
+            [
+              "10⁷",
+              "10",
+              "2"
+            ],
+            [
+              "10⁸",
+              "100",
+              "95"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-4-1-q06",
+      "topicId": "bio-4-1",
+      "concept": "listeners",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Epinephrine makes heart muscle contract harder and makes liver cells release glucose. What best explains the two responses?",
+      "choices": [
+        "The hormone changes its shape in each organ.",
+        "The liver has no receptor for epinephrine.",
+        "The heart gets the hormone before the liver does.",
+        "The two cells have different proteins inside."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both cells receive the signal. What happens next depends on the relay proteins and enzymes that each kind of cell contains.",
+      "choiceExplanations": [
+        "The same molecule reaches both.",
+        "Then it would not respond at all.",
+        "Timing would not change the kind of response.",
+        "Both cells receive the signal. What happens next depends on the relay proteins and enzymes that each kind of cell contains."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Both of them hear the message. Ask what each one has to act with.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-1-q07",
+      "topicId": "bio-4-1",
+      "concept": "distance",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why is a neurotransmitter usually classed as a local regulator, even though a nerve cell can be a meter long?",
+      "choices": [
+        "The chemical itself crosses only a tiny gap between cells.",
+        "The chemical travels in the blood to reach the next cell.",
+        "The nerve cell is joined to its target by a gap junction.",
+        "The signal gets weaker as it moves along the nerve cell."
+      ],
+      "correctAnswer": 0,
+      "explanation": "An electrical signal runs along the cell. The chemical is released at the end and acts on the cell next to it.",
+      "choiceExplanations": [
+        "An electrical signal runs along the cell. The chemical is released at the end and acts on the cell next to it.",
+        "It does not enter the blood on the way.",
+        "Then no chemical would have to be released.",
+        "This is not true, and it is not about the chemical."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask how far the chemical goes, and not how long the cell is.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-1-q08",
+      "topicId": "bio-4-1",
+      "concept": "touch",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Researchers place helper T cells and antigen-presenting cells in one dish, with a filter between them. Molecules can pass through the filter, and cells cannot. The T cells do not respond. Without the filter, they do. What do the results support?",
+      "choices": [
+        "The T cells respond to a hormone that travels a long way.",
+        "The T cells have no receptors on their surfaces.",
+        "The signal requires the two kinds of cells to touch.",
+        "The filter destroyed a molecule that the T cells release."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Released chemicals could cross the filter, and yet there was no response. The only thing that the filter stopped was contact.",
+      "choiceExplanations": [
+        "A hormone could pass through the filter.",
+        "They respond when there is no filter, so they can receive the signal.",
+        "Released chemicals could cross the filter, and yet there was no response. The only thing that the filter stopped was contact.",
+        "The molecules can pass through it, and nothing suggests that they are destroyed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "List what the filter stops and what it lets through.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-4-1-quick",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-1",
+      "title": "Topic 4.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-4-1-q01",
+        "bio-4-1-q02",
+        "bio-4-1-q03"
+      ]
+    },
+    {
+      "id": "bio-4-1-quiz",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-1",
+      "title": "Cell Communication topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-4-1-q04",
+        "bio-4-1-q05",
+        "bio-4-1-q06",
+        "bio-4-1-q07",
+        "bio-4-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "touch": {
+      "id": "touch",
+      "title": "By touch.",
+      "section": "touch",
+      "topicId": "bio-4-1"
+    },
+    "distance": {
+      "id": "distance",
+      "title": "Across a gap, or across the body.",
+      "section": "distance",
+      "topicId": "bio-4-1"
+    },
+    "listeners": {
+      "id": "listeners",
+      "title": "Everyone gets the mail, but only some can read it.",
+      "section": "listeners",
+      "topicId": "bio-4-1"
+    }
+  },
+  "assets": {}
+}

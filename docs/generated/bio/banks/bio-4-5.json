@@ -1,0 +1,577 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-4",
+    "courseId": "bio",
+    "number": 4,
+    "title": "Cell Communication and Cell Cycle",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "quizzes": [
+      {
+        "id": "bio-4-practice",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-4-5",
+            "questionIds": [
+              "bio-4-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-2",
+            "questionIds": [
+              "bio-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-4-4",
+            "questionIds": [
+              "bio-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-1",
+            "questionIds": [
+              "bio-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-3",
+            "questionIds": [
+              "bio-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-4-6",
+            "questionIds": [
+              "bio-4-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-4-1-quiz",
+        "title": "Cell Communication topic quiz"
+      },
+      {
+        "id": "bio-4-2-quiz",
+        "title": "Introduction to Signal Transduction topic quiz"
+      },
+      {
+        "id": "bio-4-3-quiz",
+        "title": "Signal Transduction Pathways topic quiz"
+      },
+      {
+        "id": "bio-4-4-quiz",
+        "title": "Feedback topic quiz"
+      },
+      {
+        "id": "bio-4-5-quiz",
+        "title": "Cell Cycle topic quiz"
+      },
+      {
+        "id": "bio-4-6-quiz",
+        "title": "Regulation of Cell Cycle topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "bio-4-1",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Cell Communication",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Your cells cannot talk, and they gossip all day long."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-4-frq-1",
+        "title": "A signal, a drug, and a mutant",
+        "partCount": 6,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-4-frq-2",
+        "title": "Cells that will not wait",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-4-5",
+    "courseId": "bio",
+    "unitId": "bio-4",
+    "order": 5,
+    "code": "4.5",
+    "title": "Cell Cycle",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Copy everything once, pull it apart neatly, and pinch in the middle."
+  },
+  "framework": null,
+  "contentRevision": "55f06dff10342abb",
+  "questions": [
+    {
+      "id": "bio-4-5-q01",
+      "topicId": "bio-4-5",
+      "concept": "interphase",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "In which stage of the cell cycle is DNA copied?",
+      "choices": [
+        "G1",
+        "G2",
+        "S",
+        "Metaphase"
+      ],
+      "correctAnswer": 2,
+      "explanation": "S stands for synthesis. Each chromosome becomes two sister chromatids.",
+      "choiceExplanations": [
+        "The cell grows here, before it copies its DNA.",
+        "The DNA has already been copied by now.",
+        "S stands for synthesis. Each chromosome becomes two sister chromatids.",
+        "The chromosomes line up here."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Two of the stages have G in their names, for gaps on either side of the copying.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-5-q02",
+      "topicId": "bio-4-5",
+      "concept": "mitosis",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "In a cell, the chromosomes are lined up across the middle. Which phase is it in?",
+      "choices": [
+        "Metaphase",
+        "Anaphase",
+        "Prophase",
+        "Telophase"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In metaphase, spindle fibers from both ends hold the chromosomes at the center.",
+      "choiceExplanations": [
+        "In metaphase, spindle fibers from both ends hold the chromosomes at the center.",
+        "The chromatids have separated by then.",
+        "The chromosomes are not yet in line.",
+        "There is a new nucleus at each end by then."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "M for metaphase and M for middle.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-4-5-q03",
+      "topicId": "bio-4-5",
+      "concept": "mitosis",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "How does cytokinesis differ in plant cells and animal cells?",
+      "choices": [
+        "Only animal cells divide their cytoplasm.",
+        "Plant cells pinch inward, and animal cells build a plate.",
+        "Plant cells divide before their DNA is copied.",
+        "Plant cells build a plate, and animal cells pinch inward."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A plant cell has a stiff wall that cannot pinch, so a new wall grows between the two halves.",
+      "choiceExplanations": [
+        "Both do.",
+        "This has them the wrong way around.",
+        "Both kinds copy their DNA first.",
+        "A plant cell has a stiff wall that cannot pinch, so a new wall grows between the two halves."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask which of the two has a cell wall.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-5-q04",
+      "topicId": "bio-4-5",
+      "concept": "counting",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A cell in G1 has 12 chromosomes. How many chromosomes does it have in G2?",
+      "choices": [
+        "6",
+        "12",
+        "24",
+        "48"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In S, each chromosome is copied into two chromatids that stay joined at one centromere. The number of chromosomes does not change.",
+      "choiceExplanations": [
+        "The number is not cut in half in this process.",
+        "In S, each chromosome is copied into two chromatids that stay joined at one centromere. The number of chromosomes does not change.",
+        "There are 24 chromatids, but each joined pair is one chromosome.",
+        "The DNA is copied only once."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Count centromeres and not chromatids.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-5-q05",
+      "topicId": "bio-4-5",
+      "concept": "interphase",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "The cell cycle in this root takes about 24 hours. About how long does a cell spend in mitosis, from prophase to telophase?",
+      "choices": [
+        "20 hours",
+        "21.6 hours",
+        "12 hours",
+        "2.4 hours"
+      ],
+      "correctAnswer": 3,
+      "explanation": "20 of the 200 cells, or 10%, are in mitosis, so a cell spends about 10% of its time there: 0.10 × 24 = 2.4 hours.",
+      "choiceExplanations": [
+        "This is the number of cells in mitosis.",
+        "This is the time in interphase.",
+        "Mitosis does not take half of the cycle here.",
+        "20 of the 200 cells, or 10%, are in mitosis, so a cell spends about 10% of its time there: 0.10 × 24 = 2.4 hours."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Turn the number of cells into a fraction of the total first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Cells counted in the tip of an onion root (data made up for practice)",
+          "columns": [
+            "Stage",
+            "Number of cells"
+          ],
+          "rows": [
+            [
+              "Interphase",
+              "180"
+            ],
+            [
+              "Prophase",
+              "10"
+            ],
+            [
+              "Metaphase",
+              "4"
+            ],
+            [
+              "Anaphase",
+              "2"
+            ],
+            [
+              "Telophase",
+              "4"
+            ],
+            [
+              "Total",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-4-5-q06",
+      "topicId": "bio-4-5",
+      "concept": "mitosis",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which phase of mitosis is shortest in these cells?",
+      "choices": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Interphase"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Only 2 of the 200 cells are in anaphase. A phase that passes quickly is seldom caught.",
+      "choiceExplanations": [
+        "It has the most cells of the four, so it lasts the longest.",
+        "It has twice as many cells as the shortest one.",
+        "Only 2 of the 200 cells are in anaphase. A phase that passes quickly is seldom caught.",
+        "This is not a phase of mitosis."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The fewer cells you find in a phase, the less time a cell spends in it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Cells counted in the tip of an onion root (data made up for practice)",
+          "columns": [
+            "Stage",
+            "Number of cells"
+          ],
+          "rows": [
+            [
+              "Interphase",
+              "180"
+            ],
+            [
+              "Prophase",
+              "10"
+            ],
+            [
+              "Metaphase",
+              "4"
+            ],
+            [
+              "Anaphase",
+              "2"
+            ],
+            [
+              "Telophase",
+              "4"
+            ],
+            [
+              "Total",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-4-5-q07",
+      "topicId": "bio-4-5",
+      "concept": "interphase",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Most nerve cells in an adult never divide again. In which state are they?",
+      "choices": [
+        "G0",
+        "G1",
+        "S",
+        "Prophase"
+      ],
+      "correctAnswer": 0,
+      "explanation": "They have left the cycle. They are alive and active, and they are not preparing to divide.",
+      "choiceExplanations": [
+        "They have left the cycle. They are alive and active, and they are not preparing to divide.",
+        "A cell in G1 is getting ready to copy its DNA.",
+        "They are not copying their DNA.",
+        "They would be in the middle of dividing."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask whether the cell is waiting in line or has stepped out of it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-4-5-q08",
+      "topicId": "bio-4-5",
+      "concept": "counting",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A drug stops spindle fibers from forming. Cells are treated and then examined. What would you expect to see?",
+      "choices": [
+        "Cells with two complete nuclei and one cytoplasm",
+        "Cells with condensed chromosomes that have not separated",
+        "Cells with half of the usual number of chromosomes",
+        "Cells that have not copied their DNA"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The DNA is copied and the chromosomes condense as usual. Without a spindle, they cannot line up or be pulled apart, so the cells stop there.",
+      "choiceExplanations": [
+        "Two sets can form only after the spindle has separated the chromatids.",
+        "The DNA is copied and the chromosomes condense as usual. Without a spindle, they cannot line up or be pulled apart, so the cells stop there.",
+        "Nothing has been pulled apart, so nothing has been lost.",
+        "Copying happens in S, before a spindle is needed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Go through the steps in order, and stop at the first one that needs the spindle.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-4-5-quick",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-5",
+      "title": "Topic 4.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-4-5-q01",
+        "bio-4-5-q02",
+        "bio-4-5-q03"
+      ]
+    },
+    {
+      "id": "bio-4-5-quiz",
+      "courseId": "bio",
+      "unitId": "bio-4",
+      "topicId": "bio-4-5",
+      "title": "Cell Cycle topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-4-5-q04",
+        "bio-4-5-q05",
+        "bio-4-5-q06",
+        "bio-4-5-q07",
+        "bio-4-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "interphase": {
+      "id": "interphase",
+      "title": "Interphase is most of the story.",
+      "section": "interphase",
+      "topicId": "bio-4-5"
+    },
+    "mitosis": {
+      "id": "mitosis",
+      "title": "Mitosis: four pictures.",
+      "section": "mitosis",
+      "topicId": "bio-4-5"
+    },
+    "counting": {
+      "id": "counting",
+      "title": "Count carefully.",
+      "section": "counting",
+      "topicId": "bio-4-5"
+    }
+  },
+  "assets": {}
+}
