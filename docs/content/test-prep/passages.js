@@ -190,6 +190,13 @@ const darwinExpression = source(
   "John Murray",
   1227,
 );
+const darwinBeagle = source(
+  "Charles Darwin",
+  "The Voyage of the Beagle",
+  1845,
+  "John Murray",
+  944,
+);
 const fabreSpider = source(
   "J. Henri Fabre, translated by Alexander Teixeira de Mattos",
   "The Life of the Spider",
@@ -934,5 +941,73 @@ export const passages = [
     intro: "The following text is a poem by Emily Dickinson, published in 1890.",
     text: "Success is counted sweetest\nBy those who ne'er succeed.\nTo comprehend a nectar\nRequires sorest need.\n\nNot one of all the purple host\nWho took the flag to-day\nCan tell the definition,\nSo clear, of victory,\n\nAs he, defeated, dying,\nOn whose forbidden ear\nThe distant strains of triumph\nBreak, agonized and clear!",
     source: dickinson,
+  },
+  {
+    id: "tp-p-darwin-beetle",
+    intro:
+      "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin's ship is about ten miles from the coast, surrounded by butterflies. The Carabidae are a family of beetles.",
+    text: "Some moths and hymenoptera accompanied the butterflies; and a fine beetle (Calosoma) flew on board. Other instances are known of this beetle having been caught far out at sea; and this is the more remarkable, as the greater number of the Carabidae seldom or never take wing. The day had been fine and calm, and the one previous to it equally so, with light and variable airs. Hence we cannot suppose that the insects were blown off the land, but we must conclude that they voluntarily took flight.",
+    source: darwinBeagle,
+  },
+  {
+    id: "tp-p-darwin-agouti",
+    intro:
+      "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. The Agouti is an animal that Darwin observed in South America.",
+    text: "It is a singular fact, that although the Agouti is not now found as far south as Port St. Julian, yet that Captain Wood, in his voyage in 1670, talks of them as being numerous there. What cause can have altered, in a wide, uninhabited, and rarely-visited country, the range of an animal like this? It appears also, from the number shot by Captain Wood in one day at Port Desire, that they must have been considerably more abundant there formerly than at present.",
+    source: darwinBeagle,
+  },
+  {
+    id: "tp-p-darwin-islands",
+    intro:
+      "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is describing the climate of the Galapagos Islands.",
+    text: "Excepting during one short season, very little rain falls, and even then it is irregular; but the clouds generally hang low. Hence, whilst the lower parts of the islands are very sterile, the upper parts, at a height of a thousand feet and upwards, possess a damp climate and a tolerably luxuriant vegetation.",
+    source: darwinBeagle,
+  },
+  {
+    id: "tp-p-maeterlinck-queen",
+    intro:
+      "The following text is from Maurice Maeterlinck's 1901 book The Life of the Bee, translated by Alfred Sutro. A beekeeper is testing a way to give a hive a new queen. Huber was an earlier naturalist.",
+    text: "He then lifts a corner of the inner cover of the orphaned hive, and places the strange queen on the top of one of the combs. Her former isolation having terrified her, she is delighted to find herself in the midst of the bees; and being famished she eagerly accepts the food they offer her. The workers, deceived by her assurance, do not examine her, but probably imagine that their old queen has returned, and welcome her joyfully. It would seem, therefore, that, contrary to the opinion of Huber and all other investigators, the bees are not capable of recognising their queen.",
+    source: maeterlinck,
+  },
+  {
+    id: "tp-p-dubois-cotton",
+    intro:
+      "The following text is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. Du Bois is describing tenant farmers in Georgia.",
+    text: "The currency of the Black Belt is cotton. It is a crop always salable for ready money, not usually subject to great yearly fluctuations in price, and one which the Negroes know how to raise. The landlord therefore demands his rent in cotton, and the merchant will accept mortgages on no other crop. There is no use asking the black tenant, then, to diversify his crops,--he cannot under this system.",
+    source: dubois,
+  },
+  {
+    id: "tp-p-ball-moon",
+    intro: "The following text is from Robert Ball's 1885 book The Story of the Heavens.",
+    text: "It will be easily seen that the apparent size of the moon must be connected with its real distance from the earth. Suppose, for the sake of illustration, that the moon were to recede into space, its size would seem to dwindle, and long ere it had reached the distance of even the very nearest of the other celestial bodies it would have shrunk into insignificance. On the other hand, if the moon were to come nearer to the earth, its apparent size would gradually increase until, when close to our globe, it would seem like a mighty continent stretching over the sky. We find that the apparent size of the moon is nearly constant, and hence we infer that the average distance of the same body is also nearly constant.",
+    source: ballHeavens,
+  },
+  {
+    id: "tp-p-darwin-gestures",
+    intro:
+      "Text 1 is from Charles Darwin's 1872 book The Expression of the Emotions in Man and Animals.",
+    text: "He who gives way to violent gestures will increase his rage; he who does not control the signs of fear will experience fear in a greater degree; and he who remains passive when overwhelmed with grief loses his best chance of recovering elasticity of mind. These results follow partly from the intimate relation which exists between almost all the emotions and their outward manifestations; and partly from the direct influence of exertion on the heart, and consequently on the brain. Even the simulation of an emotion tends to arouse it in our minds.",
+    source: darwinExpression,
+  },
+  {
+    id: "tp-p-james-cheerful",
+    intro: "Text 2 is from William James's 1899 book Talks to Teachers on Psychology.",
+    text: "Action seems to follow feeling, but really action and feeling go together; and by regulating the action, which is under the more direct control of the will, we can indirectly regulate the feeling, which is not. Thus the sovereign voluntary path to cheerfulness, if our spontaneous cheerfulness be lost, is to sit up cheerfully, to look round cheerfully, and to act and speak as if cheerfulness were already there. If such conduct does not make you soon feel cheerful, nothing else on that occasion can.",
+    source: james,
+  },
+  {
+    id: "tp-p-james-secret",
+    intro:
+      "Text 1 is from William James's 1899 book Talks to Teachers on Psychology: and to Students on Some of Life's Ideals.",
+    text: "But this feeling is in each of us a vital secret, for sympathy with which we vainly look to others. The others are too much absorbed in their own vital secrets to take an interest in ours. Hence the stupidity and injustice of our opinions, so far as they deal with the significance of alien lives. Hence the falsity of our judgments, so far as they presume to decide in an absolute way on the value of other persons' conditions or ideals.",
+    source: james,
+  },
+  {
+    id: "tp-p-dubois-card",
+    intro:
+      "Text 2 is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. Du Bois is recalling his childhood in New England.",
+    text: "In a wee wooden schoolhouse, something put it into the boys' and girls' heads to buy gorgeous visiting-cards--ten cents a package--and exchange. The exchange was merry, till one girl, a tall newcomer, refused my card,--refused it peremptorily, with a glance. Then it dawned upon me with a certain suddenness that I was different from the others; or like, mayhap, in heart and life and longing, but shut out from their world by a vast veil.",
+    source: dubois,
   },
 ];

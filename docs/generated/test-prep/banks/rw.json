@@ -8496,6 +8496,514 @@
           }
         }
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s4-001",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-darwin-beetle",
+      "blank": "they voluntarily took flight.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "they had hidden on the ship before it sailed."
+        },
+        {
+          "id": "B",
+          "text": "they voluntarily took flight."
+        },
+        {
+          "id": "C",
+          "text": "they were carried out by a storm."
+        },
+        {
+          "id": "D",
+          "text": "they had been following the ship for food."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "Calm weather rules out the wind as the reason that the insects were so far from land. What remains is that they flew there by themselves.",
+      "rationales": {
+        "A": "The text says that the beetle “flew on board,” so it did not start on the ship.",
+        "C": "The text says that the days had been “fine and calm.”",
+        "D": "Nothing in the text mentions food or a reason to follow the ship."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-darwin-beetle",
+        "intro": "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin's ship is about ten miles from the coast, surrounded by butterflies. The Carabidae are a family of beetles.",
+        "text": "Some moths and hymenoptera accompanied the butterflies; and a fine beetle (Calosoma) flew on board. Other instances are known of this beetle having been caught far out at sea; and this is the more remarkable, as the greater number of the Carabidae seldom or never take wing. The day had been fine and calm, and the one previous to it equally so, with light and variable airs. Hence we cannot suppose that the insects were blown off the land, but we must conclude that they voluntarily took flight.",
+        "source": {
+          "author": "Charles Darwin",
+          "title": "The Voyage of the Beagle",
+          "year": 1845,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/944",
+          "basis": "us-pre-1931",
+          "gutenberg": 944
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s4-002",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-darwin-agouti",
+      "blank": "more abundant there formerly than at present.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "more difficult to hunt there formerly than at present."
+        },
+        {
+          "id": "B",
+          "text": "as numerous there formerly as at present."
+        },
+        {
+          "id": "C",
+          "text": "larger and slower there formerly than at present."
+        },
+        {
+          "id": "D",
+          "text": "more abundant there formerly than at present."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "An early traveler described the animals as numerous and shot many in one day. Darwin contrasts this with the present, so there must have been more of them in the past.",
+      "rationales": {
+        "A": "Many were shot in a single day, which suggests that they were easy to find.",
+        "B": "The text says that the animal is no longer found that far south, so its numbers changed.",
+        "C": "The text discusses where the animal lives and how many there were, not its size."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-darwin-agouti",
+        "intro": "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. The Agouti is an animal that Darwin observed in South America.",
+        "text": "It is a singular fact, that although the Agouti is not now found as far south as Port St. Julian, yet that Captain Wood, in his voyage in 1670, talks of them as being numerous there. What cause can have altered, in a wide, uninhabited, and rarely-visited country, the range of an animal like this? It appears also, from the number shot by Captain Wood in one day at Port Desire, that they must have been considerably more abundant there formerly than at present.",
+        "source": {
+          "author": "Charles Darwin",
+          "title": "The Voyage of the Beagle",
+          "year": 1845,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/944",
+          "basis": "us-pre-1931",
+          "gutenberg": 944
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s4-003",
+      "skillId": "rw-inferences",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-darwin-islands",
+      "blank": "possess a damp climate and a tolerably luxuriant vegetation.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "possess a damp climate and a tolerably luxuriant vegetation."
+        },
+        {
+          "id": "B",
+          "text": "receive no moisture and support even fewer plants than the coast."
+        },
+        {
+          "id": "C",
+          "text": "stay covered in snow for most of the year."
+        },
+        {
+          "id": "D",
+          "text": "are too steep for travelers to reach."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "Little rain falls, but the clouds hang low. High ground sits in those clouds, so it should be damp and green while the lower parts are sterile.",
+      "rationales": {
+        "B": "Low clouds would bring moisture to high ground, so this reverses the contrast.",
+        "C": "The text never says that the islands are cold.",
+        "D": "The text is about climate and not about travel."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-darwin-islands",
+        "intro": "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is describing the climate of the Galapagos Islands.",
+        "text": "Excepting during one short season, very little rain falls, and even then it is irregular; but the clouds generally hang low. Hence, whilst the lower parts of the islands are very sterile, the upper parts, at a height of a thousand feet and upwards, possess a damp climate and a tolerably luxuriant vegetation.",
+        "source": {
+          "author": "Charles Darwin",
+          "title": "The Voyage of the Beagle",
+          "year": 1845,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/944",
+          "basis": "us-pre-1931",
+          "gutenberg": 944
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s4-004",
+      "skillId": "rw-inferences",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-maeterlinck-queen",
+      "blank": "the bees are not capable of recognising their queen.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "a frightened queen will never accept food from the workers."
+        },
+        {
+          "id": "B",
+          "text": "a hive that loses its queen will soon fail."
+        },
+        {
+          "id": "C",
+          "text": "the bees are not capable of recognising their queen."
+        },
+        {
+          "id": "D",
+          "text": "the bees welcome any insect that enters their hive."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The workers welcome a stranger as if she were their old queen. If they could tell their own queen from another, they would not be fooled.",
+      "rationales": {
+        "A": "In the text, the queen “eagerly accepts the food.”",
+        "B": "The text shows a hive accepting a new queen and does not describe a hive that fails.",
+        "D": "The text describes only a queen who acts with assurance, so this claim is too broad."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-maeterlinck-queen",
+        "intro": "The following text is from Maurice Maeterlinck's 1901 book The Life of the Bee, translated by Alfred Sutro. A beekeeper is testing a way to give a hive a new queen. Huber was an earlier naturalist.",
+        "text": "He then lifts a corner of the inner cover of the orphaned hive, and places the strange queen on the top of one of the combs. Her former isolation having terrified her, she is delighted to find herself in the midst of the bees; and being famished she eagerly accepts the food they offer her. The workers, deceived by her assurance, do not examine her, but probably imagine that their old queen has returned, and welcome her joyfully. It would seem, therefore, that, contrary to the opinion of Huber and all other investigators, the bees are not capable of recognising their queen.",
+        "source": {
+          "author": "Maurice Maeterlinck, translated by Alfred Sutro",
+          "title": "The Life of the Bee",
+          "year": 1901,
+          "publication": "Dodd, Mead",
+          "url": "https://www.gutenberg.org/ebooks/4511",
+          "basis": "us-pre-1931",
+          "gutenberg": 4511
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s4-005",
+      "skillId": "rw-inferences",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-dubois-cotton",
+      "blank": "he cannot under this system.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "he prefers cotton to every other crop."
+        },
+        {
+          "id": "B",
+          "text": "he has never learned to grow cotton well."
+        },
+        {
+          "id": "C",
+          "text": "he can earn more by selling to other merchants."
+        },
+        {
+          "id": "D",
+          "text": "he cannot under this system."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The landlord takes rent only in cotton, and the merchant lends only against cotton. A tenant who planted something else could not pay either one, so he has no real choice.",
+      "rationales": {
+        "A": "The text says that the landlord and the merchant require cotton, so the choice is not a preference.",
+        "B": "The text says that cotton is a crop that the tenants know how to raise.",
+        "C": "The text does not mention other merchants or better prices."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-dubois-cotton",
+        "intro": "The following text is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. Du Bois is describing tenant farmers in Georgia.",
+        "text": "The currency of the Black Belt is cotton. It is a crop always salable for ready money, not usually subject to great yearly fluctuations in price, and one which the Negroes know how to raise. The landlord therefore demands his rent in cotton, and the merchant will accept mortgages on no other crop. There is no use asking the black tenant, then, to diversify his crops,--he cannot under this system.",
+        "source": {
+          "author": "W. E. B. Du Bois",
+          "title": "The Souls of Black Folk",
+          "year": 1903,
+          "publication": "A. C. McClurg & Co.",
+          "url": "https://www.gutenberg.org/ebooks/408",
+          "basis": "us-pre-1931",
+          "gutenberg": 408
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s4-006",
+      "skillId": "rw-inferences",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-ball-moon",
+      "blank": "the average distance of the same body is also nearly constant.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the average distance of the same body is also nearly constant."
+        },
+        {
+          "id": "B",
+          "text": "the average distance of the same body is slowly increasing."
+        },
+        {
+          "id": "C",
+          "text": "the true size of the same body is far greater than it appears."
+        },
+        {
+          "id": "D",
+          "text": "the apparent size of the stars is also nearly constant."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The text shows that the moon would look smaller if it moved away and larger if it came near. Since its apparent size hardly changes, its distance must hardly change.",
+      "rationales": {
+        "B": "If the distance grew, the moon would appear to shrink, but its apparent size stays about the same.",
+        "C": "The text links apparent size to distance and draws no conclusion about true size.",
+        "D": "The text is reasoning about the moon alone."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-ball-moon",
+        "intro": "The following text is from Robert Ball's 1885 book The Story of the Heavens.",
+        "text": "It will be easily seen that the apparent size of the moon must be connected with its real distance from the earth. Suppose, for the sake of illustration, that the moon were to recede into space, its size would seem to dwindle, and long ere it had reached the distance of even the very nearest of the other celestial bodies it would have shrunk into insignificance. On the other hand, if the moon were to come nearer to the earth, its apparent size would gradually increase until, when close to our globe, it would seem like a mighty continent stretching over the sky. We find that the apparent size of the moon is nearly constant, and hence we infer that the average distance of the same body is also nearly constant.",
+        "source": {
+          "author": "Robert S. Ball",
+          "title": "The Story of the Heavens",
+          "year": 1885,
+          "publication": "Cassell",
+          "url": "https://www.gutenberg.org/ebooks/27378",
+          "basis": "us-pre-1931",
+          "gutenberg": 27378
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s4-007",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-darwin-gestures",
+        "tp-p-james-cheerful"
+      ],
+      "stem": "Based on the texts, on which point would the authors of both texts most likely agree?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "People who feel afraid should be told that nothing can be done about it."
+        },
+        {
+          "id": "B",
+          "text": "Actors feel emotions less strongly than other people do."
+        },
+        {
+          "id": "C",
+          "text": "Behaving as if one feels an emotion can help bring that emotion about."
+        },
+        {
+          "id": "D",
+          "text": "Feelings always come first, and actions only follow from them."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "Text 1 says that “even the simulation of an emotion tends to arouse it.” Text 2 advises people to act “as if cheerfulness were already there.” Both say that action can produce feeling.",
+      "rationales": {
+        "A": "Both authors describe ways in which a person’s behavior changes a feeling.",
+        "B": "Neither text compares actors with other people.",
+        "D": "Text 2 rejects this order, and Text 1 says that acting out an emotion can arouse it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-darwin-gestures",
+          "intro": "Text 1 is from Charles Darwin's 1872 book The Expression of the Emotions in Man and Animals.",
+          "text": "He who gives way to violent gestures will increase his rage; he who does not control the signs of fear will experience fear in a greater degree; and he who remains passive when overwhelmed with grief loses his best chance of recovering elasticity of mind. These results follow partly from the intimate relation which exists between almost all the emotions and their outward manifestations; and partly from the direct influence of exertion on the heart, and consequently on the brain. Even the simulation of an emotion tends to arouse it in our minds.",
+          "source": {
+            "author": "Charles Darwin",
+            "title": "The Expression of the Emotions in Man and Animals",
+            "year": 1872,
+            "publication": "John Murray",
+            "url": "https://www.gutenberg.org/ebooks/1227",
+            "basis": "us-pre-1931",
+            "gutenberg": 1227
+          }
+        },
+        {
+          "id": "tp-p-james-cheerful",
+          "intro": "Text 2 is from William James's 1899 book Talks to Teachers on Psychology.",
+          "text": "Action seems to follow feeling, but really action and feeling go together; and by regulating the action, which is under the more direct control of the will, we can indirectly regulate the feeling, which is not. Thus the sovereign voluntary path to cheerfulness, if our spontaneous cheerfulness be lost, is to sit up cheerfully, to look round cheerfully, and to act and speak as if cheerfulness were already there. If such conduct does not make you soon feel cheerful, nothing else on that occasion can.",
+          "source": {
+            "author": "William James",
+            "title": "Talks to Teachers on Psychology",
+            "year": 1899,
+            "publication": "Henry Holt",
+            "url": "https://www.gutenberg.org/ebooks/16287",
+            "basis": "us-pre-1931",
+            "gutenberg": 16287
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s4-008",
+      "skillId": "rw-cross-text",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-james-secret",
+        "tp-p-dubois-card"
+      ],
+      "stem": "Based on the texts, how would the author of Text 1 most likely interpret the behavior of the “tall newcomer” in Text 2?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "As proof that children judge one another more fairly than adults do"
+        },
+        {
+          "id": "B",
+          "text": "As a judgment made without understanding what the other person thinks and feels"
+        },
+        {
+          "id": "C",
+          "text": "As a sign that she understood the narrator’s feelings but chose to ignore them"
+        },
+        {
+          "id": "D",
+          "text": "As a reasonable decision based on her own ideals"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "Text 1 argues that people are too absorbed in themselves to see what others feel, so their judgments are unjust. In Text 2, the girl refuses the card “with a glance” and learns nothing about a boy who is like her in “heart and life and longing.”",
+      "rationales": {
+        "A": "The refusal is not fair, and Text 1 makes no contrast between children and adults.",
+        "C": "Text 1 says that people fail to take an interest in the inner lives of others, not that they understand them.",
+        "D": "Text 1 calls such judgments of other people’s worth unjust and false."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-james-secret",
+          "intro": "Text 1 is from William James's 1899 book Talks to Teachers on Psychology: and to Students on Some of Life's Ideals.",
+          "text": "But this feeling is in each of us a vital secret, for sympathy with which we vainly look to others. The others are too much absorbed in their own vital secrets to take an interest in ours. Hence the stupidity and injustice of our opinions, so far as they deal with the significance of alien lives. Hence the falsity of our judgments, so far as they presume to decide in an absolute way on the value of other persons' conditions or ideals.",
+          "source": {
+            "author": "William James",
+            "title": "Talks to Teachers on Psychology",
+            "year": 1899,
+            "publication": "Henry Holt",
+            "url": "https://www.gutenberg.org/ebooks/16287",
+            "basis": "us-pre-1931",
+            "gutenberg": 16287
+          }
+        },
+        {
+          "id": "tp-p-dubois-card",
+          "intro": "Text 2 is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. Du Bois is recalling his childhood in New England.",
+          "text": "In a wee wooden schoolhouse, something put it into the boys' and girls' heads to buy gorgeous visiting-cards--ten cents a package--and exchange. The exchange was merry, till one girl, a tall newcomer, refused my card,--refused it peremptorily, with a glance. Then it dawned upon me with a certain suddenness that I was different from the others; or like, mayhap, in heart and life and longing, but shut out from their world by a vast veil.",
+          "source": {
+            "author": "W. E. B. Du Bois",
+            "title": "The Souls of Black Folk",
+            "year": 1903,
+            "publication": "A. C. McClurg & Co.",
+            "url": "https://www.gutenberg.org/ebooks/408",
+            "basis": "us-pre-1931",
+            "gutenberg": 408
+          }
+        }
+      ]
     }
   ]
 }
