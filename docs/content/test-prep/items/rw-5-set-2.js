@@ -265,18 +265,18 @@ export const items = [
     "The collection of letters exchanged by the two mathematicians [_] how slowly their famous proof came together: whole pages are crossed out, and one letter simply says, “We were both wrong.”",
     "D",
     [
-      ["reveal", "“Reveal” is plural, but the subject is the single “collection.”"],
+      ["capture", "“Capture” is plural, but the subject is the single “collection.”"],
       [
         "have shown",
-        "“Have revealed” is plural, but the subject is “collection,” not “letters.”",
+        "“Have captured” is plural, but the subject is “collection,” not “letters.”",
       ],
-      ["reveals", null],
+      ["captures", null],
       [
         "are showing",
-        "“Are revealing” matches “mathematicians,” which is only part of a describing phrase.",
+        "“Are capturing” matches “mathematicians,” which is only part of a describing phrase.",
       ],
     ],
-    "Cross out the phrase between subject and verb: “The collection… reveals.” The subject is singular.",
+    "Cross out the phrase between subject and verb: “The collection… captures.” The subject is singular.",
   ),
   form(
     "012",

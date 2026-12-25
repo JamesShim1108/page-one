@@ -852,6 +852,9 @@ test("hidden wording never appears in another item's text", async () => {
       // Transition words such as "In fact," are common to many texts; seeing one
       // elsewhere does not reveal which transition a particular text needs.
       if (item.skillId === "rw-transitions") continue;
+      // The same holds for a one-word verb or pronoun form, such as "are": the
+      // answer depends on the sentence it sits in, not on the word itself.
+      if (item.skillId === "rw-form-structure-sense" && !/\s/.test(item.blank)) continue;
       // Whole words only: "possession" does not reveal a blank of "possess".
       const pattern = new RegExp(
         `(^|[^\\w])${item.blank.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}($|[^\\w])`,
