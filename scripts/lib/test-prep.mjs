@@ -1096,6 +1096,24 @@ export function validateFigure(figure, at) {
       at,
       "labels need at and text",
     );
+  if (figure.type === "shapes") {
+    // The same scale as shapesSvg in docs/app/test-prep/views.js: a margin of 1 on each side,
+    // and 360 units along the longer side. A label is about 16 units tall.
+    const scale = 360 / Math.max(figure.width + 2, figure.height + 2);
+    for (const label of figure.labels || []) {
+      const [x, y] = label.at;
+      const across = (4 * label.text.length) / scale;
+      const up = 8 / scale;
+      requireValue(
+        x - across >= -1 &&
+          x + across <= figure.width + 1 &&
+          y - up >= -1 &&
+          y + up <= figure.height + 1,
+        at,
+        `the label ${label.text} is cut off at the edge of the drawing`,
+      );
+    }
+  }
 }
 
 // Curves are sampled at build time, so the browser never evaluates expressions.
