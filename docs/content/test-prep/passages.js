@@ -322,6 +322,27 @@ const cotter = government(
   "National Park Service",
   16277,
 );
+const brantley = government(
+  "Steven R. Brantley",
+  "Volcanoes of the United States",
+  1996,
+  "U.S. Geological Survey",
+  57530,
+);
+const canyonlands = government(
+  "S. W. Lohman",
+  "The Geologic Story of Canyonlands National Park",
+  1974,
+  "U.S. Geological Survey",
+  51048,
+);
+const navajo = government(
+  "National Park Service",
+  "Navajo National Monument, Arizona",
+  1951,
+  "U.S. Government Printing Office",
+  59749,
+);
 const trimble = government(
   "Donald E. Trimble",
   "The Geologic Story of the Great Plains",
@@ -1999,5 +2020,80 @@ export const passages = [
     id: "tp-p-aec-coins",
     text: "You know that both genuine minters and forgers often tried to save money by diluting their gold with less expensive metals such as silver and copper. Since the chances are slim that the forger’s product has the same concentration of gold, silver, and copper as the genuine coins, you realize that a chemical analysis would help you decide if the doubtful pieces were real or fake.",
     source: keisch,
+  },
+  {
+    id: "tp-p-usgs-soil-ash",
+    text: "Such persistent and widespread volcanism has resulted in many valuable natural resources throughout the world. For example, volcanic ash blown over thousands of square kilometers of land increases soil fertility for forests and agriculture by adding nutrients and acting as a mulch. Groundwater heated by large, still-hot magma bodies can be tapped for geothermal energy. And over many thousands of years, heated groundwater has concentrated valuable minerals, including copper, tin, gold, and silver, into deposits that are mined throughout the world.",
+    source: brantley,
+  },
+  {
+    id: "tp-p-usgs-plates",
+    text: "According to this theory, the Earth’s surface is made up of a patchwork of about a dozen large plates that move relative to one another at speeds from less than one centimeter to about ten centimeters per year (about the speed at which fingernails grow). These rigid plates, whose average thickness is about 80 kilometers, are spreading apart, sliding past each other, or colliding with each other in slow motion on top of the Earth’s hot, pliable interior. Volcanoes tend to form where plates collide or spread apart, but they can also grow in the middle of a plate, as for example the Hawaiian volcanoes.",
+    source: brantley,
+  },
+  {
+    id: "tp-p-usgs-hawaii-magma",
+    text: "Eruptions of Hawaiian volcanoes are typically non-explosive because of the composition of the magma. Almost all of the magma erupted from Hawaii’s volcanoes forms dark gray to black volcanic rock (called basalt), generally in the form of lava flows and, less commonly, as fragmented lava such as volcanic bombs, cinders, pumice, and ash. Basalt magma is more fluid than the other types of magma (andesite, dacite, and rhyolite). Consequently, expanding volcanic gases can escape from basalt relatively easily and can propel lava high into the air, forming brilliant fountains sometimes called “curtains of fire.”",
+    source: brantley,
+  },
+  {
+    id: "tp-p-usgs-kilauea-study",
+    text: "Few places on Earth allow closer or more dramatic views of volcanic activity than Mauna Loa and Kilauea volcanoes on the island of Hawaii. Their frequent but usually non-explosive eruptions make them ideal for scientific study. Kilauea’s eruptions are so intensely monitored that scientists have assembled a detailed picture of the volcano’s magma reservoir “plumbing” system and how it behaves before and during eruptions.",
+    source: brantley,
+  },
+  {
+    id: "tp-p-usgs-cascades",
+    text: "Volcanoes of the Cascade Range erupt far less frequently than Kilauea and Mauna Loa, but they are more dangerous because of their violently explosive behavior and their proximity to populated and cultivated areas in Washington, Oregon, and California. The 1980 eruption of Mount St. Helens in southwest Washington dramatically illustrated the type of volcanic activity and destruction these volcanoes can produce.",
+    source: brantley,
+  },
+  {
+    id: "tp-p-usgs-rainier-ice",
+    text: "Mount Rainier has not produced a significant eruption in the past 500 years, but scientists consider it to be one of the most hazardous volcanoes in the Cascades. Mount Rainier has 26 glaciers containing more than five times as much snow and ice as all the other Cascade volcanoes combined. If only a small part of this ice were melted by volcanic activity, it would yield enough water to trigger enormous lahars.",
+    source: brantley,
+  },
+  {
+    id: "tp-p-usgs-landslides",
+    text: "The well-documented landslide at Mount St. Helens has helped geologists to recognize more than 200 similar deposits at other volcanoes in the world, including several other Cascade peaks. Geologists now realize that large landslides from volcanoes are far more common than previously thought—seventeen such volcanic landslides have occurred worldwide in the past 400 years. Consequently, when scientists evaluate the types of volcanic activity that may endanger people, giant landslides are now included, in addition to other types of volcanic activity such as lava flows, pyroclastic flows, lahars, and falling ash.",
+    source: brantley,
+  },
+  {
+    id: "tp-p-usgs-jetliner",
+    text: "On December 15, a jetliner enroute to Japan encountered an ash cloud while descending into Anchorage. The plane quickly lost power in all four engines and lost 4,000 meters in altitude before the pilots were able to restart the engines. The aircraft landed safely in Anchorage, but it sustained more than $80 million in damage.",
+    source: brantley,
+  },
+  {
+    id: "tp-p-usgs-unrest",
+    text: "Recently, scientists have recognized volcanic unrest at two calderas in the United States, Long Valley Caldera in eastern California and Yellowstone Caldera in Yellowstone National Park, Wyoming. Whether unrest at these calderas simply punctuates long periods of quiet or is the early warning sign of future eruptions is an important but still unanswered question.",
+    source: brantley,
+  },
+  {
+    id: "tp-p-usgs-desert",
+    text: "Last but far from least among the factors responsible for the grandeur of the canyon country is the desert climate, which allows us to see virtually every foot of the vividly colored naked rocks and has made possible the creation and preservation of such a wide variety of fantastic sculptures. A wetter climate would have produced a far different and smoother landscape in which most of the rocks and land forms would have been hidden by vegetation.",
+    source: canyonlands,
+  },
+  {
+    id: "tp-p-usgs-meanders",
+    text: "Meanders such as those above the confluence generally are formed by streams flowing in soft alluvium consisting of clay, silt, and sand, such as along the Mississippi River below Cairo, Ill. But there is no soft alluvium along the Colorado and Green Rivers, so how did these meanders form? They probably attained their serpentine shape while cutting in softer, younger material, which long ago was removed by erosion, and then continued to cut their crooked channels down, until they created the deep rock-walled canyons in which they now flow as “entrenched” meanders.",
+    source: canyonlands,
+  },
+  {
+    id: "tp-p-usgs-powell",
+    text: "Although Major John Wesley Powell was not the first geologist to view the canyon lands, his two daring boat trips down the Green and Colorado Rivers in 1869 and 1871 made history by bringing to light the first descriptions of the geography and geology of what was then the largest remaining uncharted wilderness in the United States. Many landmarks along the canyons in the park were named by Powell and his men during those explorations.",
+    source: canyonlands,
+  },
+  {
+    id: "tp-p-usgs-cliff-climate",
+    text: "There is some evidence that these early Utah people practiced a form of irrigation, using shallow ditches to carry water to their crops. There is also evidence that a change in climate sometime around the late 12th century brought about summer flash flooding and induced the cliff dwellers to abandon their Canyonlands homes and farms.",
+    source: canyonlands,
+  },
+  {
+    id: "tp-p-usgs-rincon",
+    text: "At the mouth of Horseshoe Canyon, about 3 miles below Bowknot Bend, we pass a large rincon where the Green River shortened its course by about 3 miles. Some idea of the rincon’s antiquity is gained from the facts that the river is now some 350 feet lower than at cutoff time, whereas Bowknot Bend has shown no visible deepening in 97 years.",
+    source: canyonlands,
+  },
+  {
+    id: "tp-p-nps-kayenta",
+    text: "In these villages the culture of the Kayenta Anasazi reached its peak and then deteriorated swiftly. A combination of circumstances, chief of which probably were soil erosion caused by poor agricultural practices and disease brought about by lack of sanitation, resulted in a rapid loss of population. The remaining Anasazi abandoned the Kayenta region shortly after A. D. 1300.",
+    source: navajo,
   },
 ];

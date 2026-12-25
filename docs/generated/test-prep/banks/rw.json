@@ -10011,6 +10011,1281 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s14-001",
+      "skillId": "rw-cross-text",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-usgs-kilauea-study",
+        "tp-p-usgs-cascades"
+      ],
+      "stem": "Based on the texts, how do the volcanoes of the Cascade Range (Text 2) differ from Mauna Loa and Kilauea (Text 1)?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "They erupt less often but with more violence."
+        },
+        {
+          "id": "B",
+          "text": "They erupt more often and are easier to study."
+        },
+        {
+          "id": "C",
+          "text": "They are farther from places where people live."
+        },
+        {
+          "id": "D",
+          "text": "They have never been studied by scientists."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "Text 1 calls the eruptions in Hawaii “frequent but usually non-explosive.” Text 2 says that the Cascades erupt less often and are “violently explosive.”",
+      "rationales": {
+        "B": "Text 2 says that they erupt “far less frequently.”",
+        "C": "Text 2 says that they are close to “populated and cultivated areas.”",
+        "D": "Text 2 mentions “scientific studies” of one of them."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-usgs-kilauea-study",
+          "text": "Few places on Earth allow closer or more dramatic views of volcanic activity than Mauna Loa and Kilauea volcanoes on the island of Hawaii. Their frequent but usually non-explosive eruptions make them ideal for scientific study. Kilauea’s eruptions are so intensely monitored that scientists have assembled a detailed picture of the volcano’s magma reservoir “plumbing” system and how it behaves before and during eruptions.",
+          "source": {
+            "author": "Steven R. Brantley",
+            "title": "Volcanoes of the United States",
+            "year": 1996,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/57530",
+            "basis": "us-government-work",
+            "gutenberg": 57530
+          }
+        },
+        {
+          "id": "tp-p-usgs-cascades",
+          "text": "Volcanoes of the Cascade Range erupt far less frequently than Kilauea and Mauna Loa, but they are more dangerous because of their violently explosive behavior and their proximity to populated and cultivated areas in Washington, Oregon, and California. The 1980 eruption of Mount St. Helens in southwest Washington dramatically illustrated the type of volcanic activity and destruction these volcanoes can produce.",
+          "source": {
+            "author": "Steven R. Brantley",
+            "title": "Volcanoes of the United States",
+            "year": 1996,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/57530",
+            "basis": "us-government-work",
+            "gutenberg": 57530
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-002",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-usgs-cliff-climate",
+        "tp-p-nps-kayenta"
+      ],
+      "stem": "Based on the texts, how do the explanations for why people left their homes in Utah (Text 1) and in the Kayenta region (Text 2) differ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Text 1 blames war, and Text 2 blames hunger."
+        },
+        {
+          "id": "B",
+          "text": "Text 1 describes a sudden departure, and Text 2 describes one that took many centuries."
+        },
+        {
+          "id": "C",
+          "text": "Text 1 points to climate, and Text 2 points mainly to what the people did."
+        },
+        {
+          "id": "D",
+          "text": "Text 1 says that the cause is certain, and Text 2 says that no cause can be known."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "Text 1 speaks of “a change in climate” that brought floods. Text 2 names “poor agricultural practices” and “lack of sanitation.”",
+      "rationales": {
+        "A": "Neither text mentions war.",
+        "B": "Text 2 says that the culture “deteriorated swiftly.”",
+        "D": "Text 1 says that there is “evidence,” and Text 2 names probable causes."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-usgs-cliff-climate",
+          "text": "There is some evidence that these early Utah people practiced a form of irrigation, using shallow ditches to carry water to their crops. There is also evidence that a change in climate sometime around the late 12th century brought about summer flash flooding and induced the cliff dwellers to abandon their Canyonlands homes and farms.",
+          "source": {
+            "author": "S. W. Lohman",
+            "title": "The Geologic Story of Canyonlands National Park",
+            "year": 1974,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/51048",
+            "basis": "us-government-work",
+            "gutenberg": 51048
+          }
+        },
+        {
+          "id": "tp-p-nps-kayenta",
+          "text": "In these villages the culture of the Kayenta Anasazi reached its peak and then deteriorated swiftly. A combination of circumstances, chief of which probably were soil erosion caused by poor agricultural practices and disease brought about by lack of sanitation, resulted in a rapid loss of population. The remaining Anasazi abandoned the Kayenta region shortly after A. D. 1300.",
+          "source": {
+            "author": "National Park Service",
+            "title": "Navajo National Monument, Arizona",
+            "year": 1951,
+            "publication": "U.S. Government Printing Office",
+            "url": "https://www.gutenberg.org/ebooks/59749",
+            "basis": "us-government-work",
+            "gutenberg": 59749
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-003",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-usgs-hawaii-magma",
+      "stem": "Which finding, if true, would most directly support the author’s explanation of why Hawaiian eruptions are usually not explosive?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tourists prefer to visit volcanoes that are not explosive."
+        },
+        {
+          "id": "B",
+          "text": "The volcanoes of Hawaii are taller than most others when they are measured from the sea floor."
+        },
+        {
+          "id": "C",
+          "text": "Several volcanoes that erupt andesite are found near the edges of plates."
+        },
+        {
+          "id": "D",
+          "text": "Volcanoes elsewhere that erupt basalt are also usually not explosive."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The explanation is that basalt is fluid and lets gas escape. If this is right, basalt should behave in the same way in other places.",
+      "rationales": {
+        "A": "This is about visitors and not about magma.",
+        "B": "Height is not part of the explanation.",
+        "C": "This tells where they are and not how they erupt."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-usgs-hawaii-magma",
+        "text": "Eruptions of Hawaiian volcanoes are typically non-explosive because of the composition of the magma. Almost all of the magma erupted from Hawaii’s volcanoes forms dark gray to black volcanic rock (called basalt), generally in the form of lava flows and, less commonly, as fragmented lava such as volcanic bombs, cinders, pumice, and ash. Basalt magma is more fluid than the other types of magma (andesite, dacite, and rhyolite). Consequently, expanding volcanic gases can escape from basalt relatively easily and can propel lava high into the air, forming brilliant fountains sometimes called “curtains of fire.”",
+        "source": {
+          "author": "Steven R. Brantley",
+          "title": "Volcanoes of the United States",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/57530",
+          "basis": "us-government-work",
+          "gutenberg": 57530
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-004",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "hard",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-usgs-meanders",
+      "stem": "Which finding, if true, would most directly support the author’s explanation of how the river’s curves were formed?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The Mississippi River has changed its course many times."
+        },
+        {
+          "id": "B",
+          "text": "The walls of the canyons are made of rock that is hard to wear away."
+        },
+        {
+          "id": "C",
+          "text": "Boats on the Green River have to travel slowly around its many curves."
+        },
+        {
+          "id": "D",
+          "text": "Patches of soft, younger rock remain on high ground nearby."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "The author thinks that the river curved in “softer, younger material” that has been worn away. Leftover patches of it above the canyons would show that it was once there.",
+      "rationales": {
+        "A": "This is about a river that still flows through soft ground.",
+        "B": "This is the puzzle that the author wants to explain.",
+        "C": "This describes the curves and does not explain them."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-usgs-meanders",
+        "text": "Meanders such as those above the confluence generally are formed by streams flowing in soft alluvium consisting of clay, silt, and sand, such as along the Mississippi River below Cairo, Ill. But there is no soft alluvium along the Colorado and Green Rivers, so how did these meanders form? They probably attained their serpentine shape while cutting in softer, younger material, which long ago was removed by erosion, and then continued to cut their crooked channels down, until they created the deep rock-walled canyons in which they now flow as “entrenched” meanders.",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Canyonlands National Park",
+          "year": 1974,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/51048",
+          "basis": "us-government-work",
+          "gutenberg": 51048
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-005",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "A teacher wanted to know how students at her school get to class on time. She compared students who set one alarm with those who set two. She found that setting a second alarm made little difference: 92% of students with two alarms were on time, compared with 91% of those with one.",
+      "blank": "92% of students with two alarms were on time, compared with 91% of those with one.",
+      "stem": "Which choice most effectively uses data from the table to complete the statement?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "91% of students with one alarm were on time, compared with 72% of those with none."
+        },
+        {
+          "id": "B",
+          "text": "92% of students with two alarms were on time, compared with 91% of those with one."
+        },
+        {
+          "id": "C",
+          "text": "92% of students with two alarms were on time, compared with 72% of those with none."
+        },
+        {
+          "id": "D",
+          "text": "72% of students with two alarms were on time, compared with 91% of those with one."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "The statement compares two alarms with one. The table gives 92% and 91%, which are almost the same.",
+      "rationales": {
+        "A": "These figures are right, but the statement is about a second alarm.",
+        "C": "This leaves out the students with one alarm.",
+        "D": "The figure for two alarms is 92%."
+      },
+      "variant": "quantitative",
+      "table": {
+        "title": "Students who were on time",
+        "columns": [
+          "Alarms set",
+          "On time"
+        ],
+        "rows": [
+          [
+            "None",
+            "72%"
+          ],
+          [
+            "One",
+            "91%"
+          ],
+          [
+            "Two",
+            "92%"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-006",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Biologists put up nest boxes for owls in three kinds of places. They expected the most boxes to be used in deep forest, where owls are often heard. Instead, the owls seemed to prefer places where two habitats meet: owls used 34 of the 50 boxes at forest edges but only 12 of the 50 in deep forest.",
+      "blank": "owls used 34 of the 50 boxes at forest edges but only 12 of the 50 in deep forest.",
+      "stem": "Which choice most effectively uses data from the table to complete the statement?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "owls used 34 of the 50 boxes at forest edges but only 12 of the 50 in deep forest."
+        },
+        {
+          "id": "B",
+          "text": "owls used 12 of the 50 boxes in deep forest and 9 of the 50 in open fields."
+        },
+        {
+          "id": "C",
+          "text": "owls used 34 of the 50 boxes at forest edges, and the boxes there were checked twice a month."
+        },
+        {
+          "id": "D",
+          "text": "owls used fewer than half of all the boxes that the biologists put up."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "“Where two habitats meet” is the forest edge. A preference shows only when the edge is compared with another place.",
+      "rationales": {
+        "B": "This leaves out the edges, where two habitats meet.",
+        "C": "This gives no other place to compare with the edges.",
+        "D": "This is about the total and says nothing about habitats."
+      },
+      "variant": "quantitative",
+      "table": {
+        "title": "Nest boxes used by owls (of 50 in each place)",
+        "columns": [
+          "Place",
+          "Boxes used"
+        ],
+        "rows": [
+          [
+            "Deep forest",
+            "12"
+          ],
+          [
+            "Forest edge",
+            "34"
+          ],
+          [
+            "Open field",
+            "9"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-007",
+      "skillId": "rw-inferences",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-rainier-ice",
+      "blank": "yield enough water to trigger enormous lahars.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "make the summit much colder than it is now."
+        },
+        {
+          "id": "B",
+          "text": "yield enough water to trigger enormous lahars."
+        },
+        {
+          "id": "C",
+          "text": "add new glaciers to the other Cascade volcanoes."
+        },
+        {
+          "id": "D",
+          "text": "prove that the volcano will never erupt again."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "The mountain holds a huge amount of snow and ice. Even “a small part” of it would become a great deal of water. (A lahar is a mudflow from a volcano.)",
+      "rationales": {
+        "A": "Volcanic activity would bring heat.",
+        "C": "Melting ice on one mountain does not make glaciers on others.",
+        "D": "The text says that the mountain is “hazardous.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-usgs-rainier-ice",
+        "text": "Mount Rainier has not produced a significant eruption in the past 500 years, but scientists consider it to be one of the most hazardous volcanoes in the Cascades. Mount Rainier has 26 glaciers containing more than five times as much snow and ice as all the other Cascade volcanoes combined. If only a small part of this ice were melted by volcanic activity, it would yield enough water to trigger enormous lahars.",
+        "source": {
+          "author": "Steven R. Brantley",
+          "title": "Volcanoes of the United States",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/57530",
+          "basis": "us-government-work",
+          "gutenberg": 57530
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-008",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-desert",
+      "blank": "most of the rocks and land forms would have been hidden by vegetation.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "most of the rocks and land forms would have been hidden by vegetation."
+        },
+        {
+          "id": "B",
+          "text": "the canyons would have been filled with sand by strong winds."
+        },
+        {
+          "id": "C",
+          "text": "the colors of the rocks would have been much brighter and easier to see."
+        },
+        {
+          "id": "D",
+          "text": "the rivers would have stopped flowing before they reached the sea."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The desert “allows us to see virtually every foot” of the rock. With more rain, plants would grow, and they would cover it.",
+      "rationales": {
+        "B": "The text compares a dry climate with a wet one and does not discuss wind.",
+        "C": "The sentence calls the wetter landscape “smoother” and “far different” from one with vivid, naked rocks.",
+        "D": "A wetter climate would give the rivers more water."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-usgs-desert",
+        "text": "Last but far from least among the factors responsible for the grandeur of the canyon country is the desert climate, which allows us to see virtually every foot of the vividly colored naked rocks and has made possible the creation and preservation of such a wide variety of fantastic sculptures. A wetter climate would have produced a far different and smoother landscape in which most of the rocks and land forms would have been hidden by vegetation.",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Canyonlands National Park",
+          "year": 1974,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/51048",
+          "basis": "us-government-work",
+          "gutenberg": 51048
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-009",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-plates",
+      "stem": "As used in the text, what does the word “pliable” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "heavy"
+        },
+        {
+          "id": "B",
+          "text": "hollow"
+        },
+        {
+          "id": "C",
+          "text": "flexible"
+        },
+        {
+          "id": "D",
+          "text": "extremely cold"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The plates are “rigid,” and they move over something that is not. The interior gives way.",
+      "rationales": {
+        "A": "The text does not discuss weight here.",
+        "B": "Nothing suggests that the interior is empty.",
+        "D": "The text calls the interior “hot.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-usgs-plates",
+        "text": "According to this theory, the Earth’s surface is made up of a patchwork of about a dozen large plates that move relative to one another at speeds from less than one centimeter to about ten centimeters per year (about the speed at which fingernails grow). These rigid plates, whose average thickness is about 80 kilometers, are spreading apart, sliding past each other, or colliding with each other in slow motion on top of the Earth’s hot, pliable interior. Volcanoes tend to form where plates collide or spread apart, but they can also grow in the middle of a plate, as for example the Hawaiian volcanoes.",
+        "source": {
+          "author": "Steven R. Brantley",
+          "title": "Volcanoes of the United States",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/57530",
+          "basis": "us-government-work",
+          "gutenberg": 57530
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-010",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-rincon",
+      "stem": "As used in the text, what does the word “antiquity” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "beauty"
+        },
+        {
+          "id": "B",
+          "text": "great age"
+        },
+        {
+          "id": "C",
+          "text": "value"
+        },
+        {
+          "id": "D",
+          "text": "danger"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The text shows how long ago the cutoff was: the river has cut 350 feet since then, though another bend “has shown no visible deepening in 97 years.”",
+      "rationales": {
+        "A": "The facts that follow are about time and depth and not about looks.",
+        "C": "The text does not say what the rincon is worth.",
+        "D": "Nothing in the text is about safety."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-usgs-rincon",
+        "text": "At the mouth of Horseshoe Canyon, about 3 miles below Bowknot Bend, we pass a large rincon where the Green River shortened its course by about 3 miles. Some idea of the rincon’s antiquity is gained from the facts that the river is now some 350 feet lower than at cutoff time, whereas Bowknot Bend has shown no visible deepening in 97 years.",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Canyonlands National Park",
+          "year": 1974,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/51048",
+          "basis": "us-government-work",
+          "gutenberg": 51048
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-011",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-landslides",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To describe how the landslide at Mount St. Helens began"
+        },
+        {
+          "id": "B",
+          "text": "To argue that landslides are more dangerous than lava flows"
+        },
+        {
+          "id": "C",
+          "text": "To list the volcanoes where landslides will probably happen next"
+        },
+        {
+          "id": "D",
+          "text": "To show how one event changed what scientists look for"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The landslide helped geologists to recognize 200 others. As a result, “giant landslides are now included” when they judge danger.",
+      "rationales": {
+        "A": "The text is about what the landslide taught and not about how it started.",
+        "B": "Both are named as dangers, and neither is ranked.",
+        "C": "The text gives numbers but no predictions for single volcanoes."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usgs-landslides",
+        "text": "The well-documented landslide at Mount St. Helens has helped geologists to recognize more than 200 similar deposits at other volcanoes in the world, including several other Cascade peaks. Geologists now realize that large landslides from volcanoes are far more common than previously thought—seventeen such volcanic landslides have occurred worldwide in the past 400 years. Consequently, when scientists evaluate the types of volcanic activity that may endanger people, giant landslides are now included, in addition to other types of volcanic activity such as lava flows, pyroclastic flows, lahars, and falling ash.",
+        "source": {
+          "author": "Steven R. Brantley",
+          "title": "Volcanoes of the United States",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/57530",
+          "basis": "us-government-work",
+          "gutenberg": 57530
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-012",
+      "skillId": "rw-text-structure",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-unrest",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To point out a question that scientists have not yet answered"
+        },
+        {
+          "id": "B",
+          "text": "To warn that an eruption in Yellowstone will happen soon"
+        },
+        {
+          "id": "C",
+          "text": "To explain how a caldera is formed after an eruption"
+        },
+        {
+          "id": "D",
+          "text": "To compare the sizes of two calderas in the western United States"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The unrest may be nothing, or it may be “the early warning sign.” The text calls this “an important but still unanswered question.”",
+      "rationales": {
+        "B": "The text says that nobody knows what the unrest means.",
+        "C": "The text names two calderas and does not say how they formed.",
+        "D": "No sizes are given."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usgs-unrest",
+        "text": "Recently, scientists have recognized volcanic unrest at two calderas in the United States, Long Valley Caldera in eastern California and Yellowstone Caldera in Yellowstone National Park, Wyoming. Whether unrest at these calderas simply punctuates long periods of quiet or is the early warning sign of future eruptions is an important but still unanswered question.",
+        "source": {
+          "author": "Steven R. Brantley",
+          "title": "Volcanoes of the United States",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/57530",
+          "basis": "us-government-work",
+          "gutenberg": 57530
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-013",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-jetliner",
+      "stem": "According to the text, what happened to the jetliner after it flew into the ash cloud?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It had to return to Japan."
+        },
+        {
+          "id": "B",
+          "text": "It flew above the cloud and was not harmed."
+        },
+        {
+          "id": "C",
+          "text": "It crashed before the engines could be started again."
+        },
+        {
+          "id": "D",
+          "text": "It lost engine power for a time but landed safely."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The plane “lost power in all four engines” and fell 4,000 meters. Then the engines were restarted, and it landed.",
+      "rationales": {
+        "A": "It was on its way to Japan, and it landed in Anchorage.",
+        "B": "It had more than $80 million in damage.",
+        "C": "The pilots started the engines, and it “landed safely.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-jetliner",
+        "text": "On December 15, a jetliner enroute to Japan encountered an ash cloud while descending into Anchorage. The plane quickly lost power in all four engines and lost 4,000 meters in altitude before the pilots were able to restart the engines. The aircraft landed safely in Anchorage, but it sustained more than $80 million in damage.",
+        "source": {
+          "author": "Steven R. Brantley",
+          "title": "Volcanoes of the United States",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/57530",
+          "basis": "us-government-work",
+          "gutenberg": 57530
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-014",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-soil-ash",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Volcanoes have given people many useful things."
+        },
+        {
+          "id": "B",
+          "text": "Volcanic ash is the best fertilizer for forests."
+        },
+        {
+          "id": "C",
+          "text": "Most of the world’s volcanoes are no longer active."
+        },
+        {
+          "id": "D",
+          "text": "Gold and silver are found only near volcanoes."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "The first sentence says that volcanism has produced “many valuable natural resources.” The rest gives three examples: rich soil, heat, and metals.",
+      "rationales": {
+        "B": "Ash helps soil, but the text does not call it the best.",
+        "C": "The text does not say how many are active.",
+        "D": "Volcanoes helped to form some deposits, and the text does not say “only.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-soil-ash",
+        "text": "Such persistent and widespread volcanism has resulted in many valuable natural resources throughout the world. For example, volcanic ash blown over thousands of square kilometers of land increases soil fertility for forests and agriculture by adding nutrients and acting as a mulch. Groundwater heated by large, still-hot magma bodies can be tapped for geothermal energy. And over many thousands of years, heated groundwater has concentrated valuable minerals, including copper, tin, gold, and silver, into deposits that are mined throughout the world.",
+        "source": {
+          "author": "Steven R. Brantley",
+          "title": "Volcanoes of the United States",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/57530",
+          "basis": "us-government-work",
+          "gutenberg": 57530
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-015",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-powell",
+      "stem": "According to the text, why are Powell’s trips remembered more than Newberry’s earlier visit?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Powell was the first geologist to see the canyons."
+        },
+        {
+          "id": "B",
+          "text": "Powell was the first to describe a large region that had not been mapped."
+        },
+        {
+          "id": "C",
+          "text": "Powell traveled with a larger group than Newberry did."
+        },
+        {
+          "id": "D",
+          "text": "Powell found that Newberry’s notes about the canyons were wrong."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "His trips brought to light “the first descriptions” of “the largest remaining uncharted wilderness in the United States.”",
+      "rationales": {
+        "A": "The text says that he “was not the first.”",
+        "C": "The text does not compare the size of the groups.",
+        "D": "Nothing suggests that he corrected them."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-powell",
+        "text": "Although Major John Wesley Powell was not the first geologist to view the canyon lands, his two daring boat trips down the Green and Colorado Rivers in 1869 and 1871 made history by bringing to light the first descriptions of the geography and geology of what was then the largest remaining uncharted wilderness in the United States. Many landmarks along the canyons in the park were named by Powell and his men during those explorations.",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Canyonlands National Park",
+          "year": 1974,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/51048",
+          "basis": "us-government-work",
+          "gutenberg": 51048
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-016",
+      "skillId": "rw-boundaries",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Honeybees tell one another where to find food by dancing. A bee that has found a field of flowers runs in a straight line inside the hive, shaking her body, and the angle of the line shows the other bees which way to fly.",
+      "blank": "body, and",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "body, and"
+        },
+        {
+          "id": "B",
+          "text": "body,"
+        },
+        {
+          "id": "C",
+          "text": "body and,"
+        },
+        {
+          "id": "D",
+          "text": "body"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "What comes before the blank is a complete sentence, and so is what comes after. A comma with “and” can join them.",
+      "rationales": {
+        "B": "“Runs” and “shows” each have their own subject, and a comma is too weak between them.",
+        "C": "The comma belongs before “and” and not after it.",
+        "D": "Nothing marks where one sentence ends and the next begins."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-017",
+      "skillId": "rw-boundaries",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Three explorers have a claim to be the first at the North Pole: Frederick Cook, who said that he reached it in 1908; Robert Peary, who said the same of 1909; and Roald Amundsen, who flew over it in 1926.",
+      "blank": "Pole:",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Pole;"
+        },
+        {
+          "id": "B",
+          "text": "Pole:"
+        },
+        {
+          "id": "C",
+          "text": "Pole,"
+        },
+        {
+          "id": "D",
+          "text": "Pole"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "“Three explorers have a claim to be the first at the North Pole” is a complete sentence. A colon introduces the list that explains it.",
+      "rationales": {
+        "A": "A semicolon needs a complete sentence after it, and this is a list.",
+        "C": "A comma would run into the list, and the reader would not see where it starts.",
+        "D": "A list that follows a complete sentence has to be introduced."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-018",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Neither the size of a chili pepper nor its bright colors show how hot it will be; the heat comes from a chemical that no one can see.",
+      "blank": "show",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "shows"
+        },
+        {
+          "id": "B",
+          "text": "is showing"
+        },
+        {
+          "id": "C",
+          "text": "has shown"
+        },
+        {
+          "id": "D",
+          "text": "show"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "With “neither … nor,” the verb agrees with the nearer noun. “Colors” is plural, so the verb is “show.”",
+      "rationales": {
+        "A": "The verb agrees with the nearer noun, “colors,” which is plural.",
+        "B": "This form is singular, and the nearer noun is plural.",
+        "C": "This form is singular, and the nearer noun is plural."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-019",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "The oldest clock in the museum, like the two smaller ones that stand on either side of it, has been wound by hand every morning for more than a century.",
+      "blank": "has been wound",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "has been wound"
+        },
+        {
+          "id": "B",
+          "text": "have been wound"
+        },
+        {
+          "id": "C",
+          "text": "are wound"
+        },
+        {
+          "id": "D",
+          "text": "were being wound"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The subject is “the oldest clock,” which is singular. The words between the commas only compare it with others.",
+      "rationales": {
+        "B": "This form is plural, and the subject is one clock.",
+        "C": "This is plural, and it does not fit with “for more than a century.”",
+        "D": "This is plural, and it says that the action has ended."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-020",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "Cheese was first made thousands of years ago, probably by accident. Milk that was carried in a bag made from an animal’s stomach turned into curds. Over time, people learned to do this on purpose and to press the curds into blocks.",
+      "blank": "Over time,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Over time,"
+        },
+        {
+          "id": "B",
+          "text": "In contrast,"
+        },
+        {
+          "id": "C",
+          "text": "For instance,"
+        },
+        {
+          "id": "D",
+          "text": "Even so,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The sentences tell a story in order: first an accident, and later a skill. The transition has to show time passing.",
+      "rationales": {
+        "B": "The last sentence continues the story and does not oppose it.",
+        "C": "Learning to make cheese on purpose is not an example of milk turning by accident.",
+        "D": "Nothing in the first sentences makes the last one surprising."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-021",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "A diamond and the graphite in a pencil are made of the same element, carbon. Nevertheless, one is among the hardest materials known, and the other is so soft that it rubs off on paper.",
+      "blank": "Nevertheless,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Accordingly,"
+        },
+        {
+          "id": "B",
+          "text": "Similarly,"
+        },
+        {
+          "id": "C",
+          "text": "Nevertheless,"
+        },
+        {
+          "id": "D",
+          "text": "Specifically,"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "Two things made of one element might be expected to be alike. They are very different, so the transition has to mark a surprise.",
+      "rationales": {
+        "A": "Being made of the same element is not a reason for them to be so different.",
+        "B": "The second sentence describes a difference.",
+        "D": "The second sentence does not give details of how they are the same."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-022",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Researchers studied how people judge the length of a wait.\n• Volunteers waited in a room for ten minutes.\n• Half of them could see a clock, and half could not.\n• Those who could see a clock guessed that they had waited 13 minutes.\n• Those who could not guessed that they had waited 9 minutes.",
+      "stem": "The student wants to present the main result of the study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Volunteers in a study waited in a room for ten minutes, and half of them could see a clock."
+        },
+        {
+          "id": "B",
+          "text": "A ten-minute wait seemed longer to people who could see a clock than to people who could not."
+        },
+        {
+          "id": "C",
+          "text": "Researchers wanted to know how people judge the length of time that they have waited."
+        },
+        {
+          "id": "D",
+          "text": "People who could not see a clock guessed that they had waited for 9 minutes."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "The result is a comparison of the two groups. A good sentence has to include both.",
+      "rationales": {
+        "A": "This describes the method and not the result.",
+        "C": "This gives the question and not the answer.",
+        "D": "This gives only half of the result."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s14-023",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Katsushika Hokusai was a Japanese artist.\n• He lived from 1760 to 1849.\n• He made prints, paintings, and books.\n• His best-known print shows a huge wave with Mount Fuji behind it.\n• He said that nothing he had drawn before the age of 70 was worth much.",
+      "stem": "The student wants to introduce the artist Hokusai to readers who do not know him. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hokusai said that nothing he had drawn before the age of 70 was worth much."
+        },
+        {
+          "id": "B",
+          "text": "Mount Fuji can be seen behind a huge wave in a well-known print."
+        },
+        {
+          "id": "C",
+          "text": "Katsushika Hokusai (1760–1849) was a Japanese artist best known for a print of a huge wave."
+        },
+        {
+          "id": "D",
+          "text": "Prints, paintings, and books were all made by Hokusai."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "Readers who do not know him need his name, who he was, when he lived, and why he is known.",
+      "rationales": {
+        "A": "This does not say who he was.",
+        "B": "This is about the print and does not name the artist.",
+        "D": "This assumes that readers know who he is."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-wic-001",
       "skillId": "rw-words-in-context",
       "difficulty": "medium",
