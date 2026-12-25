@@ -1,4 +1,5 @@
-// Title and weighting follow the CED. Topics are added as they are written.
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
 
 export const unit = {
   schemaVersion: 1,
@@ -7,5 +8,38 @@ export const unit = {
   number: 3,
   title: "Civil Liberties and Civil Rights",
   period: "AP Exam weighting 13–18%",
-  status: "soon",
+  status: "ready",
+  description:
+    "What the government may not do to you, what it must do for everyone, and the cases that drew the lines.",
+  quizzes: [
+    {
+      id: "gov-3-practice",
+      courseId: "gov",
+      unitId: "gov-3",
+      title: "Unit 3 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("3.1", [4]),
+        mix("3.4", [5]),
+        mix("3.9", [6]),
+        mix("3.2", [4]),
+        mix("3.7", [4]),
+        mix("3.12", [4]),
+        mix("3.3", [6]),
+        mix("3.8", [5]),
+        mix("3.5", [6]),
+        mix("3.13", [5]),
+        mix("3.10", [6]),
+        mix("3.6", [6]),
+        mix("3.11", [5]),
+        mix("3.2", [7]),
+        mix("3.9", [8]),
+        mix("3.7", [7]),
+        mix("3.4", [7]),
+        mix("3.12", [8]),
+        mix("3.13", [7]),
+        mix("3.3", [7]),
+      ],
+    },
+  ],
 };

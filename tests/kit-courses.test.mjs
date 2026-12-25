@@ -11,7 +11,7 @@ const writing = async (folder, unit) =>
 // Units that are ready, with the number of topics that the CED gives each one.
 const UNITS = {
   bio: { folder: "ap-biology", topics: { 1: 7, 2: 10, 3: 5 } },
-  gov: { folder: "ap-us-government", topics: { 1: 9, 2: 15 } },
+  gov: { folder: "ap-us-government", topics: { 1: 9, 2: 15, 3: 13 } },
   stats: { folder: "ap-statistics", topics: { 1: 13, 2: 12 } },
   hug: { folder: "ap-human-geography", topics: { 1: 7, 2: 12 } },
   lang: { folder: "ap-english-language", topics: { 1: 3, 2: 3, 3: 4 } },

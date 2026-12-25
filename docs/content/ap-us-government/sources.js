@@ -62,4 +62,28 @@ export const sources = [
     url: "https://www.supremecourt.gov/opinions/25pdf/25-332_qn12.pdf",
     note: "The ruling on a president’s power to remove members of independent agencies.",
   },
+  {
+    id: "fiveable-3",
+    label: "Fiveable: AP U.S. Government Unit 3 review",
+    url: "https://fiveable.me/ap-gov/unit-3",
+    note: "Checked for the topics that students miss most and for cases to know.",
+  },
+  {
+    id: "albert-3",
+    label: "Albert: AP U.S. Government Unit 3 cheat sheet",
+    url: "https://www.albert.io/blog/ap-us-government-and-politics-unit-3-cheat-sheet/",
+    note: "Checked for coverage of the unit’s topics and required cases.",
+  },
+  {
+    id: "callais",
+    label: "Congressional Research Service: Louisiana v. Callais (May 14, 2026)",
+    url: "https://www.congress.gov/crs-product/LSB11431",
+    note: "The ruling on Section 2 of the Voting Rights Act and majority-minority districts.",
+  },
+  {
+    id: "gun-cases",
+    label: "Constitution Annotated: Wolford v. Lopez (June 25, 2026)",
+    url: "https://constitution.congress.gov/browse/essay/intro.9-4-8/ALDE_00000133/",
+    note: "The ruling on Hawaii’s law about carrying handguns on private property open to the public.",
+  },
 ];
