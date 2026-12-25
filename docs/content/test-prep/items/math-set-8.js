@@ -174,7 +174,7 @@ export const items = [
 
   // ---------- Curves ----------
   choice("005", "nonlinear-functions", "easy", {
-    stem: "The graph of the quadratic function f is shown. What is the minimum value of f(x)?",
+    stem: "The graph of the quadratic function f is shown, and f(0) = 1. For what other value of x does f(x) = 1?",
     figure: plot(
       "A parabola that opens up. Its lowest point is (2, −3), and it crosses the y-axis at (0, 1).",
       axis(-2, 6),
@@ -185,15 +185,15 @@ export const items = [
       },
     ),
     options: [
-      ["2", "This is the value of x where the minimum occurs."],
-      ["−3", null],
-      ["1", "This is f(0)."],
-      ["0", "The graph goes below the x-axis, so f(x) takes negative values."],
+      ["2", "This is the value of x at the lowest point of the graph, where f(x) = −3."],
+      ["4", null],
+      ["−3", "This is the minimum value of f(x) and not a value of x with f(x) = 1."],
+      ["5", "The graph is at a height of 6 when x = 5."],
     ],
     near: "A",
     explanation:
-      "The lowest point of the graph is (2, −3). The minimum value of f(x) is the y-coordinate, −3.",
-    values: ["(2 - 2) ** 2 - 3", ["2", "-3", "1", "0"]],
+      "The graph is symmetric about the vertical line through its vertex, x = 2. The point (0, 1) is 2 units to the left of this line, so the matching point is 2 units to the right, at x = 4.",
+    values: ["2 + (2 - 0)", ["2", "4", "-3", "5"]],
   }),
   choice("006", "nonlinear-functions", "medium", {
     stem: "Which equation defines the quadratic function f shown in the graph?",
