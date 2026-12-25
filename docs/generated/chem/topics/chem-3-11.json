@@ -1,0 +1,452 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-11",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 11,
+    "code": "3.11",
+    "title": "Spectroscopy and the Electromagnetic Spectrum",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "What different kinds of light do to molecules, and what that tells a chemist."
+  },
+  "framework": null,
+  "contentRevision": "11cb28ffab47d5c0",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-11",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 11,
+    "code": "3.11",
+    "title": "Spectroscopy and the Electromagnetic Spectrum",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-11-electromagnetic-spectrum",
+        "topicId": "chem-3-11",
+        "term": "Electromagnetic spectrum",
+        "definition": "All kinds of light, from radio waves to gamma rays."
+      },
+      {
+        "id": "chem-3-11-infrared-spectroscopy",
+        "topicId": "chem-3-11",
+        "term": "Infrared spectroscopy",
+        "definition": "Using infrared light to learn which bonds a molecule contains."
+      },
+      {
+        "id": "chem-3-11-electronic-transition",
+        "topicId": "chem-3-11",
+        "term": "Electronic transition",
+        "definition": "The move of an electron from one energy level to another."
+      }
+    ],
+    "sections": [
+      {
+        "id": "three-regions",
+        "title": "Turn, vibrate, or move an electron.",
+        "conceptTitle": "Turn, vibrate, or move an electron.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Three regions of the spectrum",
+            "columns": [
+              "Region",
+              "Energy",
+              "What it changes in a molecule"
+            ],
+            "rows": [
+              [
+                "Microwave",
+                "Lowest",
+                "How the molecule rotates"
+              ],
+              [
+                "Infrared (IR)",
+                "Middle",
+                "How the bonds vibrate"
+              ],
+              [
+                "Ultraviolet and visible (UV-vis)",
+                "Highest",
+                "The energy level of an electron"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Moving an electron to a higher level takes much more energy than making a bond vibrate faster. Making a molecule turn faster takes the least."
+          },
+          {
+            "type": "order",
+            "title": "From lowest to highest energy",
+            "prompt": "Put these kinds of light in order.",
+            "steps": [
+              "Radio waves",
+              "Microwaves",
+              "Infrared",
+              "Visible light",
+              "Ultraviolet",
+              "X-rays"
+            ],
+            "why": "Frequency rises in the same order, and wavelength falls."
+          },
+          {
+            "type": "sort",
+            "title": "Which region?",
+            "prompt": "Match each change or tool with a region of the spectrum.",
+            "bins": [
+              "Microwave",
+              "Infrared",
+              "UV-visible"
+            ],
+            "items": [
+              {
+                "text": "A C=O bond stretches back and forth faster.",
+                "bin": 1,
+                "why": "Bond vibrations absorb infrared light."
+              },
+              {
+                "text": "An electron moves to a higher energy level.",
+                "bin": 2,
+                "why": "Electronic transitions need more energy."
+              },
+              {
+                "text": "A water molecule spins faster.",
+                "bin": 0,
+                "why": "Rotations absorb microwaves."
+              },
+              {
+                "text": "A chemist identifies an O–H group from the vibration of its bond.",
+                "bin": 1,
+                "why": "Each kind of bond absorbs its own range of infrared light."
+              },
+              {
+                "text": "A colored solution absorbs green light.",
+                "bin": 2,
+                "why": "Color comes from electronic transitions."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Microwave: rotation. Infrared: vibration. UV-visible: electrons."
+      },
+      {
+        "id": "using-spectra",
+        "title": "Choose the right tool.",
+        "conceptTitle": "Choose the right tool.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An infrared spectrum shows which kinds of bonds are in a molecule, because each kind vibrates at its own set of frequencies. Chemists use it to find out what a substance is."
+          },
+          {
+            "type": "paragraph",
+            "text": "UV-visible light is most useful for finding out how much of a colored substance is in a solution. You will do this in Topic 3.13."
+          },
+          {
+            "type": "callout",
+            "title": "Absorbing is not breaking",
+            "text": "In these regions, a molecule usually takes in the energy and stays whole. It rotates faster, vibrates more, or has an electron at a higher level."
+          }
+        ],
+        "takeaway": "IR: which bonds are there. UV-visible: how much is there."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday chemistry",
+        "title": "Greenhouse gases",
+        "body": "The ground gives off infrared light. CO₂ and H₂O absorb some of it, because their bonds vibrate at matching frequencies. N₂ and O₂, which make up most of the air, hardly absorb it.",
+        "transferQuestion": "What change takes place in a CO₂ molecule when it absorbs infrared light?",
+        "feedback": "Its bonds vibrate with more energy. No bond breaks, and no electron changes level."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "What different kinds of light do to molecules, and what that tells a chemist.",
+    "minutes": 6,
+    "learningGoals": [
+      "3.11.A Explain the relationship between a region of the electromagnetic spectrum and the types of molecular or electronic transitions associated with that region."
+    ],
+    "bigIdea": "Each kind of light carries a certain range of energy, and each range matches one kind of change in a molecule.",
+    "context": "You used light in Topic 1.6, where high-energy photons knocked electrons out of atoms. The light in this topic has less energy, and it leaves the molecule in one piece."
+  },
+  "bankPath": "chem/banks/chem-3-11.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {}
+}

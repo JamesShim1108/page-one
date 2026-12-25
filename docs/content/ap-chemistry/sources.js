@@ -44,4 +44,22 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-chemistry-unit-2-cheat-sheet/",
     note: "Checked for coverage of the unit’s seven topics.",
   },
+  {
+    id: "fiveable-3",
+    label: "Fiveable: AP Chemistry Unit 3 overview",
+    url: "https://fiveable.me/ap-chem/unit-3",
+    note: "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values.",
+  },
+  {
+    id: "albert-3",
+    label: "Albert: AP Chemistry Unit 3 cheat sheet",
+    url: "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+    note: "Checked for coverage of the unit’s 13 topics.",
+  },
+  {
+    id: "albert-imf",
+    label: "Albert: Intermolecular forces, definition and example",
+    url: "https://www.albert.io/blog/ap-chemistry-vocabulary/intermolecular-forces/",
+    note: "Checked for how the forces are ranked for molecules of similar size.",
+  },
 ];

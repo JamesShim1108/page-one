@@ -1,0 +1,519 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-5",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Kinetic Molecular Theory",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How the motion of particles explains pressure and temperature."
+  },
+  "framework": null,
+  "contentRevision": "823a47bd89193ec0",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-5",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Kinetic Molecular Theory",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-5-kinetic-molecular-theory",
+        "topicId": "chem-3-5",
+        "term": "Kinetic molecular theory",
+        "definition": "A model that explains gases by the constant, random motion of their particles."
+      },
+      {
+        "id": "chem-3-5-average-kinetic-energy",
+        "topicId": "chem-3-5",
+        "term": "Average kinetic energy",
+        "definition": "The mean energy of motion of the particles, proportional to the kelvin temperature."
+      },
+      {
+        "id": "chem-3-5-maxwell-boltzmann-distribution",
+        "topicId": "chem-3-5",
+        "term": "Maxwell-Boltzmann distribution",
+        "definition": "A curve that shows how the speeds or energies of particles are spread out."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-theory",
+        "title": "Four ideas about an ideal gas.",
+        "conceptTitle": "Four ideas about an ideal gas.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The kinetic molecular theory describes an ideal gas in four statements."
+          },
+          {
+            "type": "list",
+            "items": [
+              "The particles are in constant, random motion.",
+              "The particles are so far apart that their own volume hardly matters.",
+              "The particles do not attract or repel each other.",
+              "Their average kinetic energy is proportional to the kelvin temperature."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Pressure comes from particles hitting the walls. It rises when they hit more often or harder."
+          },
+          {
+            "type": "sort",
+            "title": "Why does the pressure rise?",
+            "prompt": "Choose the best explanation in terms of particles.",
+            "bins": [
+              "They hit the walls more often only",
+              "They hit more often and harder"
+            ],
+            "items": [
+              {
+                "text": "The volume is made smaller at a constant temperature.",
+                "bin": 0,
+                "why": "Their speed is the same, but the walls are closer."
+              },
+              {
+                "text": "The gas is heated in a rigid container.",
+                "bin": 1,
+                "why": "The particles move faster."
+              },
+              {
+                "text": "The gas is moved to a smaller container and is also heated.",
+                "bin": 1,
+                "why": "The walls are closer, and the particles are faster."
+              },
+              {
+                "text": "More gas is added at a constant temperature and volume.",
+                "bin": 0,
+                "why": "There are more particles with the same speed."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Pressure depends on how often and how hard particles hit the walls."
+      },
+      {
+        "id": "energy-and-speed",
+        "title": "Same temperature, same energy, different speeds.",
+        "conceptTitle": "Same temperature, same energy, different speeds.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Kinetic energy is KE = ½mv². At the same temperature, a heavy particle and a light one have the same average kinetic energy. So the light one must be moving faster."
+          },
+          {
+            "type": "table",
+            "caption": "Three gases at 300 K",
+            "columns": [
+              "Gas",
+              "Molar mass (g/mol)",
+              "Average kinetic energy",
+              "Average speed"
+            ],
+            "rows": [
+              [
+                "He",
+                "4",
+                "The same",
+                "Fastest"
+              ],
+              [
+                "N₂",
+                "28",
+                "The same",
+                "Middle"
+              ],
+              [
+                "CO₂",
+                "44",
+                "The same",
+                "Slowest"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Watch the word",
+            "text": "Questions often use both “energy” and “speed.” For energy, look only at temperature. For speed, look at temperature and mass."
+          }
+        ],
+        "takeaway": "Temperature sets the average energy. Mass then sets the speed."
+      },
+      {
+        "id": "the-distribution",
+        "title": "The Maxwell-Boltzmann distribution.",
+        "conceptTitle": "The Maxwell-Boltzmann distribution.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Particles in a gas do not all move at the same speed. The Maxwell-Boltzmann distribution shows how many particles have each speed."
+          },
+          {
+            "type": "graph",
+            "caption": "Change the temperature and the molar mass",
+            "alt": "A solid curve that rises to a peak and falls to a long tail on the right, and a dashed curve for nitrogen at 300 K. A higher temperature or a smaller molar mass makes the solid curve lower, wider, and farther right.",
+            "window": {
+              "x": [
+                0,
+                2500
+              ],
+              "y": [
+                0,
+                3.4
+              ]
+            },
+            "axisLabels": {
+              "x": "speed (m/s)",
+              "y": "share"
+            },
+            "ticks": {
+              "x": 500,
+              "y": 1
+            },
+            "sliders": [
+              {
+                "name": "T",
+                "label": "Temperature (K)",
+                "min": 200,
+                "max": 1000,
+                "step": 100,
+                "value": 600
+              },
+              {
+                "name": "M",
+                "label": "Molar mass (g/mol)",
+                "min": 4,
+                "max": 44,
+                "step": 4,
+                "value": 28
+              }
+            ],
+            "functions": [
+              {
+                "expr": "4000pi*(M/(16628pi*T))^1.5*x^2*exp(-M*x^2/(16628*T))"
+              },
+              {
+                "expr": "4000pi*(28/(16628pi*300))^1.5*x^2*exp(-28*x^2/(16628*300))",
+                "color": 2,
+                "dashed": true,
+                "label": "N₂, 300 K",
+                "labelAt": 420,
+                "labelPosition": "ne"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "When the gas is heated, the peak moves right and gets lower. The area under the curve stays the same, because the number of particles has not changed."
+          },
+          {
+            "type": "paragraph",
+            "text": "The long tail on the right matters. At a higher temperature, many more particles have very high speeds. Unit 5 will use this to explain why reactions go faster when they are heated."
+          }
+        ],
+        "takeaway": "Hotter or lighter: lower, wider, and farther right. The area stays the same."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Sketch a second curve",
+        "body": "To add a curve for a higher temperature, start at the origin, put the peak lower and to the right, and make the tail higher than the first one. The two curves cross once.",
+        "transferQuestion": "Two samples of the same gas are at 300 K and 500 K. Whose curve has the higher peak, and why?",
+        "feedback": "The sample at 300 K. Its speeds are less spread out, so more particles are close to the most common speed. The areas are equal."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How the motion of particles explains pressure and temperature.",
+    "minutes": 10,
+    "learningGoals": [
+      "3.5.A Explain the relationship between the motion of particles and the macroscopic properties of gases."
+    ],
+    "bigIdea": "Kelvin temperature measures the average kinetic energy of particles. At the same temperature, all gases have the same average kinetic energy, and lighter particles move faster.",
+    "context": "The ideal gas law says what gases do. The kinetic molecular theory says why."
+  },
+  "bankPath": "chem/banks/chem-3-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {}
+}

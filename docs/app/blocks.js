@@ -149,17 +149,27 @@ export function renderBlocks(
     .join("\n");
 }
 
-// A phone fits about 42 characters across, counting the padding of each column as two.
-// Number tables usually fit. Tables with more columns of words scroll sideways.
+// A phone fits about 42 characters across, counting the padding of each column.
+// Cells wrap between words, so a table fits when its longest words do and when no row
+// would become a tall, narrow stack. Other tables scroll sideways.
+const PHONE_WIDTH = 42;
+const PADDING = 2.6;
+const TALLEST_ROW = 105;
 function tableScrolls(columns, rows) {
-  const longest = columns.map((column, index) =>
-    Math.max(
-      ...[column, ...rows.map((row) => row[index])].map(
-        (cell) => String(cell ?? "").length,
-      ),
-    ),
+  if (columns.length <= 3) return false;
+  const lines = [columns, ...rows].map((line) =>
+    columns.map((_, index) => String(line[index] ?? "")),
   );
-  return columns.length > 3 && longest.reduce((sum, length) => sum + length + 2, 0) > 42;
+  const longestWord = (index) =>
+    Math.max(
+      ...lines.flatMap((line) => line[index].split(/[\s–-]+/).map((word) => word.length)),
+    );
+  const narrowest = columns.reduce(
+    (sum, _, index) => sum + longestWord(index) + PADDING,
+    0,
+  );
+  const tallest = Math.max(...lines.map((line) => line.join(" ").length));
+  return narrowest > PHONE_WIDTH || tallest > TALLEST_ROW;
 }
 
 export function renderTable({ caption, columns, rows }, renderText = esc) {

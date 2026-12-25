@@ -1,0 +1,562 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-10",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 10,
+    "code": "3.10",
+    "title": "Solubility",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Why some substances mix and others stay apart."
+  },
+  "framework": null,
+  "contentRevision": "0cb8ac62c279c37d",
+  "questions": [
+    {
+      "id": "chem-3-10-q01",
+      "topicId": "chem-3-10",
+      "concept": "like-dissolves-like",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Which substance is most soluble in hexane, C₆H₁₄?",
+      "choices": [
+        "NaCl",
+        "CH₃OH",
+        "CCl₄",
+        "NH₃"
+      ],
+      "correctAnswer": 2,
+      "explanation": "CCl₄ and hexane are both nonpolar, so their molecules attract each other through dispersion forces.",
+      "choiceExplanations": [
+        "Hexane has no dipole to attract the ions.",
+        "It forms hydrogen bonds with itself, and hexane cannot replace them.",
+        "CCl₄ and hexane are both nonpolar, so their molecules attract each other through dispersion forces.",
+        "It is polar and forms hydrogen bonds."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Hexane is nonpolar, so look for a nonpolar molecule.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-10-q02",
+      "topicId": "chem-3-10",
+      "concept": "like-dissolves-like",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Which attractions form when KBr dissolves in water?",
+      "choices": [
+        "Ion-dipole attractions",
+        "Covalent bonds",
+        "Hydrogen bonds between K⁺ and Br⁻",
+        "Only dispersion forces"
+      ],
+      "correctAnswer": 0,
+      "explanation": "K⁺ and Br⁻ are ions, and water is a dipole.",
+      "choiceExplanations": [
+        "K⁺ and Br⁻ are ions, and water is a dipole.",
+        "No electrons are shared between the ions and water.",
+        "Neither ion contains hydrogen.",
+        "Dispersion forces are present, but the main attractions are between ions and dipoles."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Name the two particles that meet when the solid dissolves.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-10-q03",
+      "topicId": "chem-3-10",
+      "concept": "like-dissolves-like",
+      "difficulty": "easy",
+      "skill": "argumentation",
+      "prompt": "Why do hexane and water not mix?",
+      "choices": [
+        "Hexane is heavier than water.",
+        "Hexane molecules repel water molecules.",
+        "Water reacts with hexane.",
+        "Water molecules attract each other too strongly."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Water molecules attract each other strongly. Hexane offers only weak attractions, so the water stays together.",
+      "choiceExplanations": [
+        "Hexane is less dense than water, and density does not decide mixing.",
+        "They attract each other weakly. The attraction between water molecules is much stronger.",
+        "They do not react.",
+        "Water molecules attract each other strongly. Hexane offers only weak attractions, so the water stays together."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The reason is stronger attraction between water molecules, and not repulsion.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-10-q04",
+      "topicId": "chem-3-10",
+      "concept": "like-dissolves-like",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the table, which pair of substances best fits R and S?",
+      "choices": [
+        "R is C₁₀H₈, and S is NaCl.",
+        "R is NaCl, and S is C₁₀H₈.",
+        "R is NaCl, and S is KBr.",
+        "R is C₁₀H₈, and S is I₂."
+      ],
+      "correctAnswer": 1,
+      "explanation": "R dissolves in polar water, so it is ionic. S dissolves in nonpolar hexane, so it is nonpolar.",
+      "choiceExplanations": [
+        "This is the reverse. NaCl dissolves in water.",
+        "R dissolves in polar water, so it is ionic. S dissolves in nonpolar hexane, so it is nonpolar.",
+        "Both are ionic, so both would dissolve in water and not in hexane.",
+        "Both are nonpolar, so neither would dissolve well in water."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Match each solid with the solvent that dissolves it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Solubility of two solids (g per 100 mL)",
+          "columns": [
+            "Solid",
+            "In water",
+            "In hexane"
+          ],
+          "rows": [
+            [
+              "R",
+              "36",
+              "0"
+            ],
+            [
+              "S",
+              "0.003",
+              "31"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-10-q05",
+      "topicId": "chem-3-10",
+      "concept": "two-ended",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Ethanol, C₂H₅OH, mixes with water in any amount, but 1-hexanol, C₆H₁₃OH, is only slightly soluble. Why?",
+      "choices": [
+        "1-Hexanol cannot form hydrogen bonds.",
+        "1-Hexanol is an ionic compound.",
+        "1-Hexanol has a longer nonpolar chain.",
+        "1-Hexanol has weaker dispersion forces."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Each has one O–H group. The longer chain of 1-hexanol interacts only weakly with water.",
+      "choiceExplanations": [
+        "It has an O–H group, so it can.",
+        "It is a molecular compound, as ethanol is.",
+        "Each has one O–H group. The longer chain of 1-hexanol interacts only weakly with water.",
+        "It has more electrons, so its dispersion forces are stronger."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The O–H groups are the same, so the difference must be in the rest of the molecule.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-10-q06",
+      "topicId": "chem-3-10",
+      "concept": "two-ended",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Which of these molecules is likely to be the most soluble in water?",
+      "choices": [
+        "C₃H₈",
+        "C₃H₇Cl",
+        "C₃H₇OH",
+        "C₃H₅(OH)₃"
+      ],
+      "correctAnswer": 3,
+      "explanation": "With three O–H groups on three carbon atoms, it can form the most hydrogen bonds with water.",
+      "choiceExplanations": [
+        "It is nonpolar.",
+        "It is polar, but it cannot form hydrogen bonds with water through O–H groups.",
+        "It has one O–H group. Another choice has three.",
+        "With three O–H groups on three carbon atoms, it can form the most hydrogen bonds with water."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Count the O–H groups when the carbon chains are the same length.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-10-q07",
+      "topicId": "chem-3-10",
+      "concept": "two-ended",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "One end of a soap particle is a long carbon chain, and the other end has a negative charge. How does soap help water remove grease?",
+      "choices": [
+        "The chain mixes with grease, and the charged end is attracted to water.",
+        "The charged end mixes with grease, and the chain is attracted to water.",
+        "The soap breaks the covalent bonds in the grease.",
+        "The soap turns water into a nonpolar liquid."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each end is attracted to a different substance, so soap connects the two, and water carries the grease away.",
+      "choiceExplanations": [
+        "Each end is attracted to a different substance, so soap connects the two, and water carries the grease away.",
+        "Grease is nonpolar, so the nonpolar chain is the part that mixes with it.",
+        "Washing does not break the grease molecules apart.",
+        "Water molecules do not change."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Match each end with something similar: nonpolar with nonpolar, and charged with polar.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-10-q08",
+      "topicId": "chem-3-10",
+      "concept": "like-dissolves-like",
+      "difficulty": "hard",
+      "skill": "question-and-method",
+      "prompt": "A student wants to separate a mixture of solid I₂ and solid KCl by using a solvent. Which plan works best?",
+      "choices": [
+        "Add water, filter, and collect I₂ from the liquid that passes through.",
+        "Add hexane, filter, and collect KCl from the liquid that passes through.",
+        "Add hexane, filter, and collect KCl from the filter.",
+        "Heat the mixture until the KCl boils away."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Hexane dissolves nonpolar I₂ and leaves ionic KCl as a solid, so a filter can separate them.",
+      "choiceExplanations": [
+        "KCl dissolves in the water. I₂ stays on the filter.",
+        "KCl does not dissolve in hexane, so it stays on the filter.",
+        "Hexane dissolves nonpolar I₂ and leaves ionic KCl as a solid, so a filter can separate them.",
+        "KCl boils above 1,400°C, long after I₂ is gone."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Decide which solid dissolves. The other one stays on the filter.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-10-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-10",
+      "title": "Topic 3.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-10-q01",
+        "chem-3-10-q02",
+        "chem-3-10-q03"
+      ]
+    },
+    {
+      "id": "chem-3-10-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-10",
+      "title": "Solubility topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-10-q04",
+        "chem-3-10-q05",
+        "chem-3-10-q06",
+        "chem-3-10-q07",
+        "chem-3-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "like-dissolves-like": {
+      "id": "like-dissolves-like",
+      "title": "Like dissolves like, and why.",
+      "section": "like-dissolves-like",
+      "topicId": "chem-3-10"
+    },
+    "two-ended": {
+      "id": "two-ended",
+      "title": "Molecules with two kinds of parts.",
+      "section": "two-ended",
+      "topicId": "chem-3-10"
+    }
+  },
+  "assets": {}
+}

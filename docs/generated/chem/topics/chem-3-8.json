@@ -1,0 +1,442 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-8",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 8,
+    "code": "3.8",
+    "title": "Representations of Solutions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to draw a solution so that it shows concentration, ions, and attractions."
+  },
+  "framework": null,
+  "contentRevision": "b46503474b733038",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-8",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 8,
+    "code": "3.8",
+    "title": "Representations of Solutions",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-8-particulate-model",
+        "topicId": "chem-3-8",
+        "term": "Particulate model",
+        "definition": "A drawing that shows a substance as its particles."
+      },
+      {
+        "id": "chem-3-8-hydration",
+        "topicId": "chem-3-8",
+        "term": "Hydration",
+        "definition": "The surrounding of an ion or molecule by water molecules."
+      },
+      {
+        "id": "chem-3-8-dissociation",
+        "topicId": "chem-3-8",
+        "term": "Dissociation",
+        "definition": "The separation of an ionic compound into its ions in a solution."
+      }
+    ],
+    "sections": [
+      {
+        "id": "show-the-ions",
+        "title": "Ions, whole molecules, and counting.",
+        "conceptTitle": "Ions, whole molecules, and counting.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When a soluble ionic compound dissolves, its ions separate and spread out. Draw them apart, with charges, and in the ratio of the formula. For MgCl₂, draw two Cl⁻ for each Mg²⁺."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sugar and alcohol dissolve as whole molecules. Draw each one in one piece."
+          },
+          {
+            "type": "paragraph",
+            "text": "To compare concentrations, count the solute particles in boxes of the same size. Twice as many particles in the same volume means twice the concentration."
+          },
+          {
+            "type": "sort",
+            "title": "What should the drawing show?",
+            "prompt": "Each substance is dissolved in water.",
+            "bins": [
+              "Separate ions",
+              "Whole molecules"
+            ],
+            "items": [
+              {
+                "text": "KBr",
+                "bin": 0,
+                "why": "Draw K⁺ and Br⁻ apart from each other."
+              },
+              {
+                "text": "Glucose, C₆H₁₂O₆",
+                "bin": 1,
+                "why": "Its atoms are joined by covalent bonds, which do not break."
+              },
+              {
+                "text": "Na₂SO₄",
+                "bin": 0,
+                "why": "Draw two Na⁺ for each SO₄²⁻. The sulfate ion stays in one piece."
+              },
+              {
+                "text": "Ethanol, C₂H₅OH",
+                "bin": 1,
+                "why": "The OH is part of a molecule. It is not a hydroxide ion."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Polyatomic ions stay together",
+            "text": "In a solution of Na₂SO₄, the sulfate ion does not break into sulfur and oxygen."
+          }
+        ],
+        "takeaway": "Ionic: separate, charged, and in the right ratio. Molecular: whole."
+      },
+      {
+        "id": "face-the-right-way",
+        "title": "Water turns to face an ion.",
+        "conceptTitle": "Water turns to face an ion.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "chem-hydration",
+            "alt": "Two drawings. On the left, a positive sodium ion is surrounded by four water molecules whose oxygen atoms point at the ion. On the right, a larger negative chloride ion is surrounded by four water molecules, each with a hydrogen atom pointing at the ion.",
+            "caption": "Water molecules around two ions, drawn by Page One.",
+            "look": {
+              "ask": "Which end of a water molecule faces each ion, and why?",
+              "answer": "The oxygen end is partly negative, so it faces Na⁺. The hydrogen ends are partly positive, so they face Cl⁻."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The attraction between an ion and water is an ion-dipole force. Several water molecules surround each ion. Together these attractions can be strong enough to pull ions out of a crystal."
+          },
+          {
+            "type": "paragraph",
+            "text": "A smaller ion lets water come closer, and a larger charge pulls harder. So Mg²⁺ attracts water more strongly than Na⁺ does."
+          }
+        ],
+        "takeaway": "Oxygen faces cations. Hydrogen faces anions."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Four checks for a solution drawing",
+        "body": "Check that the ions are apart, that each has its charge, that the ratio is right, and that the water faces the right way. A missing charge can cost the point.",
+        "transferQuestion": "What is wrong with a drawing of dissolved CaCl₂ that shows three separate CaCl₂ units?",
+        "feedback": "The compound separates into ions. The drawing should show three Ca²⁺ ions and six Cl⁻ ions, all apart from each other."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How to draw a solution so that it shows concentration, ions, and attractions.",
+    "minutes": 7,
+    "learningGoals": [
+      "3.8.A Using particulate models for mixtures, represent interactions between components and the concentrations of components."
+    ],
+    "bigIdea": "A good particle drawing answers two questions: how many of each particle are there, and how do they face each other?",
+    "context": "Free-response questions often give you an empty box and ask for a drawing. This topic is about what graders look for."
+  },
+  "bankPath": "chem/banks/chem-3-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {
+    "chem-hydration": {
+      "id": "chem-hydration",
+      "title": "Water molecules around Na⁺ and Cl⁻",
+      "file": "content/ap-chemistry/assets/hydration-1100.webp",
+      "width": 1100,
+      "height": 550,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/hydration-640.webp",
+          "width": 640,
+          "height": 320
+        }
+      ]
+    }
+  }
+}

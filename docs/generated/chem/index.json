@@ -4,13 +4,13 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
     "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what.",
-    "readyTopicCount": 15,
+    "readyTopicCount": 28,
     "previewTopics": [
       {
         "id": "chem-1-1",
@@ -441,19 +441,230 @@
       "number": 3,
       "title": "Properties of Substances and Mixtures",
       "period": "AP Exam weighting 18–22%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+      "quizzes": [
+        {
+          "id": "chem-3-practice",
+          "courseId": "chem",
+          "unitId": "chem-3",
+          "title": "Unit 3 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "chem-3-1",
+              "questionIds": [
+                "chem-3-1-q06"
+              ]
+            },
+            {
+              "topicId": "chem-3-4",
+              "questionIds": [
+                "chem-3-4-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-9",
+              "questionIds": [
+                "chem-3-9-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-2",
+              "questionIds": [
+                "chem-3-2-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-13",
+              "questionIds": [
+                "chem-3-13-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-5",
+              "questionIds": [
+                "chem-3-5-q07"
+              ]
+            },
+            {
+              "topicId": "chem-3-7",
+              "questionIds": [
+                "chem-3-7-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-3",
+              "questionIds": [
+                "chem-3-3-q06"
+              ]
+            },
+            {
+              "topicId": "chem-3-10",
+              "questionIds": [
+                "chem-3-10-q05"
+              ]
+            },
+            {
+              "topicId": "chem-3-6",
+              "questionIds": [
+                "chem-3-6-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-12",
+              "questionIds": [
+                "chem-3-12-q05"
+              ]
+            },
+            {
+              "topicId": "chem-3-8",
+              "questionIds": [
+                "chem-3-8-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-1",
+              "questionIds": [
+                "chem-3-1-q07"
+              ]
+            },
+            {
+              "topicId": "chem-3-4",
+              "questionIds": [
+                "chem-3-4-q07"
+              ]
+            },
+            {
+              "topicId": "chem-3-11",
+              "questionIds": [
+                "chem-3-11-q06"
+              ]
+            },
+            {
+              "topicId": "chem-3-9",
+              "questionIds": [
+                "chem-3-9-q06"
+              ]
+            },
+            {
+              "topicId": "chem-3-5",
+              "questionIds": [
+                "chem-3-5-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-13",
+              "questionIds": [
+                "chem-3-13-q07"
+              ]
+            },
+            {
+              "topicId": "chem-3-2",
+              "questionIds": [
+                "chem-3-2-q07"
+              ]
+            },
+            {
+              "topicId": "chem-3-7",
+              "questionIds": [
+                "chem-3-7-q08"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "chem-3-1-quiz",
+          "title": "Intermolecular and Interparticle Forces topic quiz"
+        },
+        {
+          "id": "chem-3-2-quiz",
+          "title": "Properties of Solids topic quiz"
+        },
+        {
+          "id": "chem-3-3-quiz",
+          "title": "Solids, Liquids, and Gases topic quiz"
+        },
+        {
+          "id": "chem-3-4-quiz",
+          "title": "Ideal Gas Law topic quiz"
+        },
+        {
+          "id": "chem-3-5-quiz",
+          "title": "Kinetic Molecular Theory topic quiz"
+        },
+        {
+          "id": "chem-3-6-quiz",
+          "title": "Deviation from Ideal Gas Law topic quiz"
+        },
+        {
+          "id": "chem-3-7-quiz",
+          "title": "Solutions and Mixtures topic quiz"
+        },
+        {
+          "id": "chem-3-8-quiz",
+          "title": "Representations of Solutions topic quiz"
+        },
+        {
+          "id": "chem-3-9-quiz",
+          "title": "Separation of Solutions and Mixtures topic quiz"
+        },
+        {
+          "id": "chem-3-10-quiz",
+          "title": "Solubility topic quiz"
+        },
+        {
+          "id": "chem-3-11-quiz",
+          "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+        },
+        {
+          "id": "chem-3-12-quiz",
+          "title": "Properties of Photons topic quiz"
+        },
+        {
+          "id": "chem-3-13-quiz",
+          "title": "Beer-Lambert Law topic quiz"
+        }
+      ],
+      "topicCount": 13,
+      "firstTopic": {
+        "id": "chem-3-1",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "order": 1,
+        "code": "3.1",
+        "title": "Intermolecular and Interparticle Forces",
+        "period": "Unit 3",
+        "status": "ready",
+        "summary": "The attractions between particles, where they come from, and how strong they are."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "chem-3-frq-1",
+          "title": "Two gases in one tank",
+          "partCount": 7,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "chem-3-frq-2",
+          "title": "How purple is it?",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

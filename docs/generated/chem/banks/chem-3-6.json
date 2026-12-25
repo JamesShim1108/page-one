@@ -1,0 +1,583 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-6",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 6,
+    "code": "3.6",
+    "title": "Deviation from Ideal Gas Law",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "When and why real gases do not follow PV = nRT exactly."
+  },
+  "framework": null,
+  "contentRevision": "ece2b0e247bdcc6b",
+  "questions": [
+    {
+      "id": "chem-3-6-q01",
+      "topicId": "chem-3-6",
+      "concept": "most-ideal",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Under which conditions does a real gas behave most like an ideal gas?",
+      "choices": [
+        "Low temperature and high pressure",
+        "Low temperature and low pressure",
+        "High temperature and high pressure",
+        "High temperature and low pressure"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Fast particles that are far apart are hardly affected by attractions or by their own volume.",
+      "choiceExplanations": [
+        "These conditions make attractions and particle volume matter most.",
+        "Slow particles are more affected by attractions.",
+        "At high pressure, the volume of the particles matters.",
+        "Fast particles that are far apart are hardly affected by attractions or by their own volume."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Both conditions matter. You want the particles to be fast and also far apart.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-6-q02",
+      "topicId": "chem-3-6",
+      "concept": "two-reasons",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Which two ideas about an ideal gas are not true for a real gas?",
+      "choices": [
+        "Particles do not attract each other, and they have no volume.",
+        "Particles move at random, and they collide with the walls.",
+        "Particles are always moving, and they have kinetic energy.",
+        "Particles move faster when heated, and they cause pressure."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Real particles do attract each other, and they do take up space.",
+      "choiceExplanations": [
+        "Real particles do attract each other, and they do take up space.",
+        "Real gases do both of these things.",
+        "Both of these are true for real gases.",
+        "Both of these are true for real gases."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for the statements that simplify. Random motion is real.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-6-q03",
+      "topicId": "chem-3-6",
+      "concept": "most-ideal",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Which gas is likely to be closest to ideal at 300 K and 1 atm?",
+      "choices": [
+        "NH₃",
+        "He",
+        "SO₂",
+        "Cl₂"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Helium has only two electrons, so its atoms attract each other very weakly.",
+      "choiceExplanations": [
+        "It has hydrogen bonding.",
+        "Helium has only two electrons, so its atoms attract each other very weakly.",
+        "It is polar and has many electrons.",
+        "It has 34 electrons, so its dispersion forces are much stronger than those of He."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the strength of the attractions. Nonpolar is not enough if the molecule has many electrons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-6-q04",
+      "topicId": "chem-3-6",
+      "concept": "two-reasons",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A gas is cooled almost to the temperature at which it becomes a liquid. Its pressure is lower than PV = nRT predicts. Why?",
+      "choices": [
+        "The particles have become smaller.",
+        "The particles take up most of the container.",
+        "Attractions weaken the collisions with the walls.",
+        "The gas law does not allow for changes in temperature."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Slow particles are pulled back by their neighbors, so they hit the walls less often and less hard.",
+      "choiceExplanations": [
+        "Particles do not change size when they are cooled.",
+        "This would make the pressure higher than predicted.",
+        "Slow particles are pulled back by their neighbors, so they hit the walls less often and less hard.",
+        "T is part of the equation, so ordinary cooling is included."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Lower than predicted points to attractions. Higher points to particle volume.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-6-q05",
+      "topicId": "chem-3-6",
+      "concept": "two-reasons",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the table, which statement best explains the result for CO₂?",
+      "choices": [
+        "Its attractions are stronger than those of He and N₂.",
+        "Its molecules have less volume than those of He and N₂.",
+        "Its molecules have more kinetic energy at 300 K.",
+        "Its sample contains fewer moles of gas."
+      ],
+      "correctAnswer": 0,
+      "explanation": "CO₂ has 22 electrons, so it is more polarizable, and its measured pressure is the farthest below the ideal value.",
+      "choiceExplanations": [
+        "CO₂ has 22 electrons, so it is more polarizable, and its measured pressure is the farthest below the ideal value.",
+        "CO₂ molecules are larger, which would raise the pressure.",
+        "All gases at 300 K have the same average kinetic energy.",
+        "Each sample is 1.00 mol."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The amounts and the temperature are the same, so only the particles differ.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Pressure of 1.00 mol of three gases in a 0.500 L container at 300 K (calculated with a real-gas equation)",
+          "columns": [
+            "Source",
+            "Ideal gas law",
+            "He",
+            "N₂",
+            "CO₂"
+          ],
+          "rows": [
+            [
+              "Pressure (atm)",
+              "49.2",
+              "51.5",
+              "47.9",
+              "39.5"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-6-q06",
+      "topicId": "chem-3-6",
+      "concept": "two-reasons",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the table, why is the pressure of He a little higher than the ideal value?",
+      "choices": [
+        "Its atoms attract each other strongly.",
+        "Its atoms move faster than those of other gases.",
+        "Its atoms react with the container.",
+        "Its atoms take up space, and their attractions are very weak."
+      ],
+      "correctAnswer": 3,
+      "explanation": "With almost no attraction, the volume of the atoms is the main difference from an ideal gas, and it raises the pressure.",
+      "choiceExplanations": [
+        "Attractions would make the pressure lower.",
+        "Speed is already included, because lighter atoms also hit less hard for their speed.",
+        "Helium does not react.",
+        "With almost no attraction, the volume of the atoms is the main difference from an ideal gas, and it raises the pressure."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Higher than ideal means that particle volume matters more than attraction.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Pressure of 1.00 mol of three gases in a 0.500 L container at 300 K (calculated with a real-gas equation)",
+          "columns": [
+            "Source",
+            "Ideal gas law",
+            "He",
+            "N₂",
+            "CO₂"
+          ],
+          "rows": [
+            [
+              "Pressure (atm)",
+              "49.2",
+              "51.5",
+              "47.9",
+              "39.5"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-6-q07",
+      "topicId": "chem-3-6",
+      "concept": "most-ideal",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "At 400 K, a sample of water vapor is close to ideal at 0.1 atm but not at 2 atm. Which explanation is best?",
+      "choices": [
+        "At 2 atm, the average kinetic energy is lower.",
+        "At 2 atm, attractions matter more.",
+        "At 0.1 atm, water molecules lose their polarity.",
+        "At 0.1 atm, the molecules are larger."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Attractions fade quickly with distance. At a lower pressure, the molecules are too far apart to attract each other much.",
+      "choiceExplanations": [
+        "The temperature is the same, so the average kinetic energy is the same.",
+        "Attractions fade quickly with distance. At a lower pressure, the molecules are too far apart to attract each other much.",
+        "Polarity does not depend on pressure.",
+        "Molecules do not change size."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Pressure changes the spacing. Only temperature changes the average energy.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-6-q08",
+      "topicId": "chem-3-6",
+      "concept": "two-reasons",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "At 0°C and 1,000 atm, the measured volume of a gas is greater than the volume from V = nRT/P. What is the best explanation?",
+      "choices": [
+        "Attractions between the particles pull them together.",
+        "Some of the gas has escaped.",
+        "The particles take up much of the space.",
+        "At this pressure, the particles stop moving."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The gas law treats particles as points. When they are packed closely, their own volume adds to the space that the gas needs.",
+      "choiceExplanations": [
+        "This would make the volume smaller than predicted.",
+        "Losing gas would make the volume smaller.",
+        "The gas law treats particles as points. When they are packed closely, their own volume adds to the space that the gas needs.",
+        "Particles of a gas at 0°C move quickly."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A measured volume that is too large is the sign of particle volume, just as a pressure that is too high is.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-6-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-6",
+      "title": "Topic 3.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-6-q01",
+        "chem-3-6-q02",
+        "chem-3-6-q03"
+      ]
+    },
+    {
+      "id": "chem-3-6-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-6",
+      "title": "Deviation from Ideal Gas Law topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-6-q04",
+        "chem-3-6-q05",
+        "chem-3-6-q06",
+        "chem-3-6-q07",
+        "chem-3-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-reasons": {
+      "id": "two-reasons",
+      "title": "Two things that the ideal model leaves out.",
+      "section": "two-reasons",
+      "topicId": "chem-3-6"
+    },
+    "most-ideal": {
+      "id": "most-ideal",
+      "title": "Which gas is closest to ideal?",
+      "section": "most-ideal",
+      "topicId": "chem-3-6"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,400 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "chem-3-frq-2",
+    "version": 1,
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Short question · 4 points",
+    "instructions": "A calculator and a periodic table are allowed. Allow about 23 minutes for a 10-point question and 9 minutes for a 4-point question. Show your work with units.",
+    "note": "Original practice question in the AP Chemistry free-response format (4 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Measurements at 525 nm",
+        "columns": [
+          "Solution",
+          "Absorbance"
+        ],
+        "rows": [
+          [
+            "Pure water",
+            "0.00"
+          ],
+          [
+            "0.00100 M KMnO₄",
+            "2.40"
+          ],
+          [
+            "Unknown",
+            "0.96"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Show the units",
+        "text": "Write units in each step of a calculation, and round only at the end."
+      },
+      {
+        "label": "Name the particles",
+        "text": "When you explain, refer to protons, electrons, ions, and distance."
+      },
+      {
+        "label": "Answer the question asked",
+        "text": "Compare means that you must mention both substances."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Calculate the volume of the 0.0200 M solution, in mL, that is needed to make 100.0 mL of 0.00100 M KMnO₄.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-3-7",
+            "sectionId": "ions-and-dilution",
+            "label": "Dilution"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Calculate the concentration of the unknown solution.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-3-13",
+            "sectionId": "the-law",
+            "label": "The Beer-Lambert law"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Drops of water were left in the container before the student added the unknown. Is the calculated concentration too high, too low, or unaffected? Justify your answer.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-3-13",
+            "sectionId": "calibration",
+            "label": "Calibration and errors"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Explain why 525 nm, which is green light, is a better choice than 700 nm, which is red light, for a purple solution.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-3-13",
+            "sectionId": "calibration",
+            "label": "Choosing a wavelength"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Volume",
+        "points": 1,
+        "guidance": "Earn the point for (0.00100)(100.0)/0.0200 = 5.00 mL."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Concentration",
+        "points": 1,
+        "guidance": "Earn the point for (0.96/2.40)(0.00100 M) = 4.0 × 10⁻⁴ M."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Effect with reason",
+        "points": 1,
+        "guidance": "Earn the point for “too low,” because the water diluted the unknown, so its absorbance was lower."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Wavelength",
+        "points": 1,
+        "guidance": "Earn the point for saying that the solution absorbs green light strongly and red light very little, so 525 nm gives a larger, more sensitive absorbance."
+      }
+    ],
+    "modelResponse": "(a) M₁V₁ = M₂V₂, so V₁ = (0.00100 M)(100.0 mL)/(0.0200 M) = 5.00 mL.\n\n(b) Absorbance is proportional to concentration, so c = (0.96/2.40)(0.00100 M) = 4.0 × 10⁻⁴ M.\n\n(c) It is too low. The water diluted the unknown, so less light was absorbed. A lower absorbance gives a lower calculated concentration.\n\n(d) A purple solution lets red and blue light through and absorbs green light. At 525 nm the absorbance is large and changes clearly with concentration. At 700 nm it would be close to zero for every solution.",
+    "alternateModel": "In (b), you can first find ε: 2.40/((1.00)(0.00100)) = 2,400 1/(M·cm). Then c = 0.96/((2,400)(1.00)) = 4.0 × 10⁻⁴ M.",
+    "commonErrors": [
+      "Dividing the wrong way in part (a), which gives 2,000 mL.",
+      "Saying in part (c) that the water “does not absorb, so nothing changes.” It dilutes the sample.",
+      "Choosing the color that the solution looks like in part (d). That light is not absorbed."
+    ],
+    "title": "How purple is it?",
+    "headline": "Dilute a solution, and find an unknown concentration with light.",
+    "prompt": "A student has a 0.0200 M solution of purple KMnO₄ and an unknown solution of KMnO₄. The student uses a spectrophotometer set at 525 nm and a 1.00 cm container."
+  }
+}

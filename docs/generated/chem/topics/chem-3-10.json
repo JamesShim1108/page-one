@@ -1,0 +1,476 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-10",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 10,
+    "code": "3.10",
+    "title": "Solubility",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Why some substances mix and others stay apart."
+  },
+  "framework": null,
+  "contentRevision": "0cb8ac62c279c37d",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-10",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 10,
+    "code": "3.10",
+    "title": "Solubility",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-10-solubility",
+        "topicId": "chem-3-10",
+        "term": "Solubility",
+        "definition": "How much of a substance dissolves in a given amount of solvent."
+      },
+      {
+        "id": "chem-3-10-miscible",
+        "topicId": "chem-3-10",
+        "term": "Miscible",
+        "definition": "Able to mix in any amounts."
+      },
+      {
+        "id": "chem-3-10-aqueous",
+        "topicId": "chem-3-10",
+        "term": "Aqueous",
+        "definition": "Dissolved in water."
+      }
+    ],
+    "sections": [
+      {
+        "id": "like-dissolves-like",
+        "title": "Like dissolves like, and why.",
+        "conceptTitle": "Like dissolves like, and why.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a solute to dissolve, solute particles must separate from each other, and solvent particles must make room. New attractions between solute and solvent make up for this. If the new attractions are similar in strength to the old ones, the substances mix."
+          },
+          {
+            "type": "table",
+            "caption": "What mixes?",
+            "columns": [
+              "Pair",
+              "Do they mix?",
+              "Reason"
+            ],
+            "rows": [
+              [
+                "Ethanol and water",
+                "Yes, in any amounts",
+                "Both form hydrogen bonds"
+              ],
+              [
+                "Hexane and octane",
+                "Yes, in any amounts",
+                "Both have only dispersion forces"
+              ],
+              [
+                "Hexane and water",
+                "No",
+                "Water’s hydrogen bonds are not replaced by anything similar"
+              ],
+              [
+                "NaCl and water",
+                "Yes",
+                "Strong ion-dipole attractions form"
+              ],
+              [
+                "NaCl and hexane",
+                "No",
+                "Hexane has no dipole to attract the ions"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "“Like dissolves like” is a memory aid",
+            "text": "It is not an explanation. On the exam, name the forces in the solute, in the solvent, and between the two."
+          },
+          {
+            "type": "paragraph",
+            "text": "Two liquids that mix in any amounts are miscible."
+          }
+        ],
+        "takeaway": "Compare the forces that are broken with the forces that form."
+      },
+      {
+        "id": "two-ended",
+        "title": "Molecules with two kinds of parts.",
+        "conceptTitle": "Molecules with two kinds of parts.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Many molecules have a polar part and a nonpolar part. The larger the nonpolar part, the less soluble the substance is in water."
+          },
+          {
+            "type": "table",
+            "caption": "Alcohols in water at 25°C",
+            "columns": [
+              "Alcohol",
+              "Formula",
+              "Solubility (g per 100 g of water)"
+            ],
+            "rows": [
+              [
+                "Ethanol",
+                "C₂H₅OH",
+                "Mixes in any amount"
+              ],
+              [
+                "1-Butanol",
+                "C₄H₉OH",
+                "About 7"
+              ],
+              [
+                "1-Hexanol",
+                "C₆H₁₃OH",
+                "About 0.6"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "All three can form hydrogen bonds with water. But a longer carbon chain has to push apart more water molecules, and it offers them only weak attractions in return."
+          },
+          {
+            "type": "paragraph",
+            "text": "Soap uses both kinds of part. Its long nonpolar tail mixes with grease, and its charged end is attracted to water, so water can carry the grease away."
+          },
+          {
+            "type": "sort",
+            "title": "Better in water, or better in hexane?",
+            "prompt": "Choose the solvent in which each substance is more soluble.",
+            "bins": [
+              "Water",
+              "Hexane"
+            ],
+            "items": [
+              {
+                "text": "KNO₃",
+                "bin": 0,
+                "why": "Water forms strong ion-dipole attractions with the ions."
+              },
+              {
+                "text": "Candle wax, C₂₅H₅₂",
+                "bin": 1,
+                "why": "Both have only dispersion forces."
+              },
+              {
+                "text": "Glucose, which has five O–H groups",
+                "bin": 0,
+                "why": "It can form many hydrogen bonds with water."
+              },
+              {
+                "text": "I₂",
+                "bin": 1,
+                "why": "It is nonpolar, as hexane is."
+              }
+            ]
+          }
+        ],
+        "takeaway": "More O–H groups: more soluble in water. Longer carbon chain: less soluble."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday chemistry",
+        "title": "Vitamins A and C",
+        "body": "Vitamin C has several O–H groups, so it dissolves in water, and the body gets rid of extra amounts easily. Vitamin A has a long nonpolar carbon chain, so it dissolves in fat and is stored in the body.",
+        "transferQuestion": "Which of these two vitamins would you expect to find in the oil of a food and not in its water?",
+        "feedback": "Vitamin A, because its long nonpolar chain mixes with oil."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Why some substances mix and others stay apart.",
+    "minutes": 7,
+    "learningGoals": [
+      "3.10.A Explain the relationship between the solubility of ionic and molecular compounds in aqueous and nonaqueous solvents, and the intermolecular interactions between particles."
+    ],
+    "bigIdea": "Substances mix well when their particles attract each other about as strongly as they attract their own kind.",
+    "context": "You now know the forces from Topic 3.1 and how to draw a solution from Topic 3.8. Together they explain what dissolves in what."
+  },
+  "bankPath": "chem/banks/chem-3-10.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {}
+}

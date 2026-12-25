@@ -19,7 +19,7 @@ const says = (quiz, id, ...texts) => {
 const COURSES = {
   "ap-calculus-ab": [1, 2, 3, 4],
   "ap-calculus-bc": [1, 2, 3, 4],
-  "ap-chemistry": [1, 2],
+  "ap-chemistry": [1, 2, 3],
   "ap-environmental-science": [1, 2],
   "ap-psychology": [1, 2, 3],
 };
@@ -124,6 +124,14 @@ test("Chemistry and Environmental Science calculations are correct", async () =>
   near(3.15 / 0.699, 4.51, "mass of compound", 0.005);
   near((4.51 / 5) * 100, 90.2, "purity", 0.05);
   says(oxide, "e", "90.2%");
+
+  const [tank, purple] = await load("ap-chemistry", 3);
+  near((1.25 * 0.08206 * 300) / 10, 3.08, "total pressure", 0.005);
+  near((0.25 / 1.25) * 3.08, 0.616, "partial pressure");
+  says(tank, "a3", "= 0.616 atm");
+  near((0.001 * 100) / 0.02, 5, "volume of stock");
+  near((0.96 / 2.4) * 0.001, 4e-4, "unknown", 1e-6);
+  says(purple, "b", "4.0 × 10⁻⁴ M");
 
   const [jars] = await load("ap-environmental-science", 1);
   says(jars, "c1", `= ${8000 / 100} kcal`);

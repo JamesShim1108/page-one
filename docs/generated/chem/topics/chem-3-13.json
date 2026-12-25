@@ -1,0 +1,491 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-13",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 13,
+    "code": "3.13",
+    "title": "Beer-Lambert Law",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to find the concentration of a colored solution from the light that it absorbs."
+  },
+  "framework": null,
+  "contentRevision": "1ce3938ab617e714",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-13",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 13,
+    "code": "3.13",
+    "title": "Beer-Lambert Law",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-13-absorbance",
+        "topicId": "chem-3-13",
+        "term": "Absorbance",
+        "definition": "A number without units that tells how much light a sample takes in."
+      },
+      {
+        "id": "chem-3-13-molar-absorptivity",
+        "topicId": "chem-3-13",
+        "term": "Molar absorptivity",
+        "definition": "How strongly a substance absorbs light at one wavelength."
+      },
+      {
+        "id": "chem-3-13-path-length",
+        "topicId": "chem-3-13",
+        "term": "Path length",
+        "definition": "The distance that light travels through a sample."
+      },
+      {
+        "id": "chem-3-13-beer-lambert-law",
+        "topicId": "chem-3-13",
+        "term": "Beer-Lambert law",
+        "definition": "A = εbc, which relates absorbance to concentration."
+      },
+      {
+        "id": "chem-3-13-calibration-curve",
+        "topicId": "chem-3-13",
+        "term": "Calibration curve",
+        "definition": "A graph of absorbance against known concentrations, used to find an unknown one."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-law",
+        "title": "A = εbc.",
+        "conceptTitle": "A = εbc.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Absorbance, A, tells how much light a solution takes in. It depends on three things. The molar absorptivity, ε, says how strongly the substance absorbs at one wavelength. The path length, b, is how far the light travels through the solution. The concentration is c."
+          },
+          {
+            "type": "paragraph",
+            "text": "Absorbance is proportional to each of them. Double the concentration, and the absorbance doubles. Use a container that is twice as wide, and the absorbance doubles as well."
+          },
+          {
+            "type": "graph",
+            "caption": "Change the solution and the container",
+            "alt": "A straight line through the origin that shows absorbance against concentration. A larger path length or a larger molar absorptivity makes the line steeper.",
+            "window": {
+              "x": [
+                0,
+                0.5
+              ],
+              "y": [
+                0,
+                2
+              ]
+            },
+            "axisLabels": {
+              "x": "c (M)",
+              "y": "A"
+            },
+            "ticks": {
+              "x": 0.1,
+              "y": 0.5
+            },
+            "sliders": [
+              {
+                "name": "b",
+                "label": "Path length (cm)",
+                "min": 0.5,
+                "max": 2,
+                "step": 0.5,
+                "value": 1
+              },
+              {
+                "name": "m",
+                "label": "Molar absorptivity (1/(M·cm))",
+                "min": 1,
+                "max": 5,
+                "step": 1,
+                "value": 3
+              }
+            ],
+            "functions": [
+              {
+                "expr": "m*b*x"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0.2,
+                  "0.2*m*b"
+                ],
+                "label": "A = {0.2*m*b}",
+                "position": "se"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Absorbance has no units. If ε is in 1/(M·cm) and b is in cm, then c is in M."
+          }
+        ],
+        "takeaway": "A is proportional to ε, to b, and to c."
+      },
+      {
+        "id": "calibration",
+        "title": "Use a calibration curve.",
+        "conceptTitle": "Use a calibration curve.",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "Find the concentration of an unknown solution",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Choose the wavelength that the substance absorbs most",
+              "Set the spectrophotometer to zero with a blank of pure solvent",
+              "Measure the absorbance of several solutions of known concentration",
+              "Plot absorbance against concentration and draw the best-fit line",
+              "Measure the unknown, and use the line to find its concentration"
+            ],
+            "why": "Every measurement uses the same wavelength and the same kind of container, so only the concentration changes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Suppose that a line has the equation A = 3.0c. An unknown with A = 0.45 has a concentration of 0.45/3.0 = 0.15 M."
+          },
+          {
+            "type": "callout",
+            "title": "Why the wavelength of greatest absorbance?",
+            "text": "There the measurement is most sensitive: a small change in concentration makes the largest change in absorbance. Red dye absorbs green light best, and it hardly absorbs red light at all."
+          },
+          {
+            "type": "sort",
+            "title": "Will the measured absorbance be too high or too low?",
+            "prompt": "Each mistake is made while the unknown is measured.",
+            "bins": [
+              "Too high",
+              "Too low"
+            ],
+            "items": [
+              {
+                "text": "There are fingerprints on the outside of the container.",
+                "bin": 0,
+                "why": "They block some of the light, which the machine counts as absorbed."
+              },
+              {
+                "text": "The container was rinsed with water, and drops were left inside.",
+                "bin": 1,
+                "why": "The water dilutes the solution."
+              },
+              {
+                "text": "The machine was never set to zero with a blank.",
+                "bin": 0,
+                "why": "Light absorbed by the water and the container is counted as well."
+              },
+              {
+                "text": "Bits of solid are floating in the solution.",
+                "bin": 0,
+                "why": "They scatter light away from the detector."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Same wavelength, same container: absorbance depends only on concentration."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Lab",
+        "title": "Think through an error",
+        "body": "Free-response questions like to ask how a mistake changes a result. Follow the light first: is more or less of it reaching the detector? Then follow the number: a higher absorbance gives a higher calculated concentration.",
+        "transferQuestion": "Drops of water are left in the container before the unknown is added. Is the calculated concentration too high or too low?",
+        "feedback": "Too low. The water dilutes the sample, so the absorbance is lower than it should be, and so is the concentration read from the line."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How to find the concentration of a colored solution from the light that it absorbs.",
+    "minutes": 9,
+    "learningGoals": [
+      "3.13.A Explain the amount of light absorbed by a solution of molecules or ions in relationship to the concentration, path length, and molar absorptivity."
+    ],
+    "bigIdea": "The more absorbing particles that light meets on its way through, the more of it is absorbed.",
+    "context": "Hold a glass of weak tea and a glass of strong tea up to a window. You can already tell which is more concentrated. This topic turns that into a number."
+  },
+  "bankPath": "chem/banks/chem-3-13.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {}
+}

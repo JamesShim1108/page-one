@@ -1,0 +1,545 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-5",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Kinetic Molecular Theory",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How the motion of particles explains pressure and temperature."
+  },
+  "framework": null,
+  "contentRevision": "823a47bd89193ec0",
+  "questions": [
+    {
+      "id": "chem-3-5-q01",
+      "topicId": "chem-3-5",
+      "concept": "energy-and-speed",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Samples of He, O₂, and Xe are at the same temperature. Which has the greatest average kinetic energy?",
+      "choices": [
+        "Only He",
+        "All equal",
+        "Only O₂",
+        "Only Xe"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Average kinetic energy is proportional to the kelvin temperature, whatever the gas.",
+      "choiceExplanations": [
+        "Its atoms are the fastest, but their average energy is the same.",
+        "Average kinetic energy is proportional to the kelvin temperature, whatever the gas.",
+        "Average kinetic energy depends only on temperature.",
+        "Its atoms are the heaviest, but they move more slowly."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The question asks about energy. If it asked about speed, the answer would be He.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-5-q02",
+      "topicId": "chem-3-5",
+      "concept": "the-theory",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "According to the kinetic molecular theory, what causes the pressure of a gas?",
+      "choices": [
+        "The weight of the gas particles",
+        "Attractions between particles",
+        "Growth of the particles when heated",
+        "Collisions of particles with the walls"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each collision pushes on the wall, and many collisions together make a steady pressure.",
+      "choiceExplanations": [
+        "Weight has almost no effect in a container.",
+        "An ideal gas has no attractions between particles.",
+        "Particles do not change size.",
+        "Each collision pushes on the wall, and many collisions together make a steady pressure."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think of motion and not of forces between particles.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-5-q03",
+      "topicId": "chem-3-5",
+      "concept": "energy-and-speed",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "At 300 K, which gas has the greatest average speed?",
+      "choices": [
+        "H₂",
+        "N₂",
+        "O₂",
+        "CO₂"
+      ],
+      "correctAnswer": 0,
+      "explanation": "All four have the same average kinetic energy, so the lightest molecules move fastest.",
+      "choiceExplanations": [
+        "All four have the same average kinetic energy, so the lightest molecules move fastest.",
+        "Its molar mass is 28 g/mol.",
+        "Its molar mass is 32 g/mol.",
+        "It has the largest molar mass here, so its molecules are the slowest."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "In KE = ½mv², a smaller mass needs a greater speed for the same energy.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-5-q04",
+      "topicId": "chem-3-5",
+      "concept": "the-distribution",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "How does the Maxwell-Boltzmann curve of a gas change when the gas is heated?",
+      "choices": [
+        "The peak is higher and farther right.",
+        "The peak is higher and farther left.",
+        "The peak is lower and farther right.",
+        "The peak stays in place, and the area grows."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Speeds increase and spread out, so the curve gets wider and lower as it moves right.",
+      "choiceExplanations": [
+        "If the peak moved right and up, the area would grow, but the number of particles is the same.",
+        "This happens when a gas is cooled.",
+        "Speeds increase and spread out, so the curve gets wider and lower as it moves right.",
+        "The area stays the same, and the peak moves."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Keep the area constant. A wider curve must be lower.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-5-q05",
+      "topicId": "chem-3-5",
+      "concept": "the-theory",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A gas is compressed to half its volume at a constant temperature. Why does the pressure double?",
+      "choices": [
+        "Particles move twice as fast.",
+        "Particles hit the walls twice as often.",
+        "Particles hit the walls twice as hard.",
+        "Particles begin to repel each other."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The same particles are in half the space, so they reach the walls twice as often.",
+      "choiceExplanations": [
+        "The temperature is constant, so the average speed is constant.",
+        "The same particles are in half the space, so they reach the walls twice as often.",
+        "The force of each collision depends on speed, which has not changed.",
+        "Repulsion does not explain the behavior of an ideal gas."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask whether the temperature changed. If it did not, speed and force stay the same.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-5-q06",
+      "topicId": "chem-3-5",
+      "concept": "energy-and-speed",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A sample of gas is heated from 200 K to 600 K. By what factor does its average kinetic energy change?",
+      "choices": [
+        "It increases by a factor of 3.",
+        "It increases by a factor of 9.",
+        "It increases by a factor of √3.",
+        "It does not change."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Average kinetic energy is proportional to the kelvin temperature, and 600/200 = 3.",
+      "choiceExplanations": [
+        "Average kinetic energy is proportional to the kelvin temperature, and 600/200 = 3.",
+        "This squares the ratio. Energy is proportional to T and not to T².",
+        "This is the change in speed.",
+        "Average kinetic energy rises with temperature."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Energy goes with T. Speed goes with the square root of T, because KE = ½mv².",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-5-q07",
+      "topicId": "chem-3-5",
+      "concept": "energy-and-speed",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "At the same temperature, how does the average speed of He atoms (4 g/mol) compare with that of CH₄ molecules (16 g/mol)?",
+      "choices": [
+        "He atoms are 4 times as fast.",
+        "The speeds are equal.",
+        "He atoms are half as fast.",
+        "He atoms are 2 times as fast."
+      ],
+      "correctAnswer": 3,
+      "explanation": "With equal energies, ½(4)v² = ½(16)u², so v² = 4u² and v = 2u.",
+      "choiceExplanations": [
+        "This is the ratio of the masses. Speed is squared in KE = ½mv².",
+        "The energies are equal, but the masses are not.",
+        "Lighter particles move faster.",
+        "With equal energies, ½(4)v² = ½(16)u², so v² = 4u² and v = 2u."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Take the square root of the mass ratio.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-5-q08",
+      "topicId": "chem-3-5",
+      "concept": "the-distribution",
+      "difficulty": "hard",
+      "skill": "representing-data",
+      "prompt": "Two Maxwell-Boltzmann curves are drawn for the same number of particles at the same temperature. Curve 1 has a tall, narrow peak at a low speed. Curve 2 has a low, wide peak at a high speed. Which pair of gases fits?",
+      "choices": [
+        "Curve 1 is Ne, and curve 2 is Ar.",
+        "Curve 1 is He, and curve 2 is Kr.",
+        "Curve 1 is Kr, and curve 2 is He.",
+        "Both curves are Ar."
+      ],
+      "correctAnswer": 2,
+      "explanation": "At one temperature, heavier particles are slower and have a narrower range of speeds.",
+      "choiceExplanations": [
+        "Ar is heavier, so its curve would be the narrow one at lower speeds.",
+        "He is much lighter, so its curve is wide and at high speeds.",
+        "At one temperature, heavier particles are slower and have a narrower range of speeds.",
+        "The same gas at the same temperature has one curve."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Tall, narrow, and to the left means heavy. Low, wide, and to the right means light.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-5-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-5",
+      "title": "Topic 3.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-5-q01",
+        "chem-3-5-q02",
+        "chem-3-5-q03"
+      ]
+    },
+    {
+      "id": "chem-3-5-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-5",
+      "title": "Kinetic Molecular Theory topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-5-q04",
+        "chem-3-5-q05",
+        "chem-3-5-q06",
+        "chem-3-5-q07",
+        "chem-3-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-theory": {
+      "id": "the-theory",
+      "title": "Four ideas about an ideal gas.",
+      "section": "the-theory",
+      "topicId": "chem-3-5"
+    },
+    "energy-and-speed": {
+      "id": "energy-and-speed",
+      "title": "Same temperature, same energy, different speeds.",
+      "section": "energy-and-speed",
+      "topicId": "chem-3-5"
+    },
+    "the-distribution": {
+      "id": "the-distribution",
+      "title": "The Maxwell-Boltzmann distribution.",
+      "section": "the-distribution",
+      "topicId": "chem-3-5"
+    }
+  },
+  "assets": {}
+}

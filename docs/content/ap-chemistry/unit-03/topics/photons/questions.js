@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("3.12", [
+  question(
+    "two-equations",
+    4,
+    "easy",
+    "Light A has a longer wavelength than light B. Which statement is true?",
+    [
+      [
+        "A has a higher frequency.",
+        "Frequency and wavelength go in opposite directions.",
+      ],
+      ["A photon of A has less energy.", null],
+      ["A travels more slowly.", "All light travels at the same speed in a vacuum."],
+      [
+        "A photon of A has more energy.",
+        "A longer wavelength means a lower frequency and so less energy.",
+      ],
+    ],
+    "D",
+    "E = hc/λ, so a larger wavelength gives a smaller energy.",
+    "Energy goes up with frequency and down with wavelength.",
+  ),
+  question(
+    "two-equations",
+    5,
+    "easy",
+    "What is the frequency, in s⁻¹, of light with a wavelength of 3.00 × 10⁻⁷ m? (c = 3.00 × 10⁸ m/s)",
+    [
+      ["1.00 × 10¹⁵", null],
+      ["1.00 × 10⁻¹⁵", "This divides λ by c. Divide c by λ."],
+      ["9.00 × 10¹", "This multiplies λ by c."],
+      ["1.00 × 10¹", "Check the exponents: 8 − (−7) = 15."],
+    ],
+    "D",
+    "ν = c/λ = (3.00 × 10⁸)/(3.00 × 10⁻⁷) = 1.00 × 10¹⁵ s⁻¹.",
+    "When you divide powers of ten, subtract the exponents. Subtracting a negative adds.",
+  ),
+  question(
+    "transitions",
+    4,
+    "easy",
+    "An atom gives off a photon. What has happened to one of its electrons?",
+    [
+      [
+        "It has moved to a higher energy level.",
+        "This takes in energy, so a photon is absorbed.",
+      ],
+      ["It has left the atom.", "Removing an electron takes energy."],
+      [
+        "It has turned into light.",
+        "The electron is still in the atom. Only energy leaves.",
+      ],
+      ["It has moved to a lower energy level.", null],
+    ],
+    "A",
+    "The atom loses the energy of the gap, and the photon carries it away.",
+    "Giving off means losing energy, so the electron moves down.",
+  ),
+  question(
+    "two-equations",
+    5,
+    "medium",
+    "What is the energy, in joules, of one photon with a frequency of 5.0 × 10¹⁴ s⁻¹? (h = 6.626 × 10⁻³⁴ J·s)",
+    [
+      ["1.3 × 10⁻⁴⁸", "This divides h by ν. Multiply them."],
+      ["7.5 × 10⁴⁷", "This divides ν by h."],
+      ["3.3 × 10⁻¹⁹", null],
+      [
+        "3.3 × 10²⁰",
+        "Check the exponents: −34 + 14 = −20, and 33 × 10⁻²⁰ is 3.3 × 10⁻¹⁹.",
+      ],
+    ],
+    "D",
+    "E = hν = (6.626 × 10⁻³⁴)(5.0 × 10¹⁴) = 3.3 × 10⁻¹⁹ J.",
+    "The energy of a single photon is tiny, so the exponent must be negative.",
+  ),
+  question(
+    "two-equations",
+    5,
+    "medium",
+    "What is the energy, in joules, of one photon of light with a wavelength of 400. nm? (h = 6.626 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s)",
+    [
+      ["4.97 × 10⁻²⁸", "This uses 400 as if it were in meters."],
+      ["4.97 × 10⁻¹⁹", null],
+      ["7.50 × 10¹⁴", "This is the frequency."],
+      ["2.65 × 10⁻³¹", "This multiplies h by 400. Use the frequency, c/λ."],
+    ],
+    "A",
+    "E = hc/λ = (6.626 × 10⁻³⁴)(3.00 × 10⁸)/(4.00 × 10⁻⁷) = 4.97 × 10⁻¹⁹ J.",
+    "Change nanometers to meters before you substitute.",
+  ),
+  question(
+    "transitions",
+    6,
+    "medium",
+    "In an atom, the drop from level 3 to level 1 gives off light with a shorter wavelength than the drop from level 2 to level 1. Why?",
+    [
+      ["The gap from 3 to 1 is larger, so the photon carries more energy.", null],
+      [
+        "The gap from 3 to 1 is smaller, so the photon has less energy.",
+        "Level 3 is farther from level 1 than level 2 is.",
+      ],
+      [
+        "The electron falls farther, so the photon travels faster.",
+        "All photons travel at the same speed.",
+      ],
+      [
+        "The electron in level 3 is heavier than the other one.",
+        "All electrons have the same mass.",
+      ],
+    ],
+    "B",
+    "More energy means a higher frequency, and a higher frequency means a shorter wavelength.",
+    "Go in steps: a larger gap, more energy, a higher frequency, a shorter wavelength.",
+  ),
+  question(
+    "two-equations",
+    5,
+    "hard",
+    "It takes 6.0 × 10⁻¹⁹ J to break one bond in a molecule. Which light can break the bond with a single photon? (hc = 1.99 × 10⁻²⁵ J·m)",
+    [
+      ["Light of 500 nm", "Its photons have 4.0 × 10⁻¹⁹ J, which is not enough."],
+      ["Light of 700 nm", "Its photons have 2.8 × 10⁻¹⁹ J, which is not enough."],
+      ["Light of 400 nm", "Its photons have 5.0 × 10⁻¹⁹ J, which is not enough."],
+      ["Light of 300 nm", null],
+    ],
+    "C",
+    "At 300 nm, E = (1.99 × 10⁻²⁵)/(3.00 × 10⁻⁷) = 6.6 × 10⁻¹⁹ J, which is more than 6.0 × 10⁻¹⁹ J.",
+    "The longest wavelength that works is about 332 nm. Anything longer has too little energy.",
+  ),
+  question(
+    "transitions",
+    6,
+    "hard",
+    "An atom has energy levels at 0, 3, and 5 units. Which photon can an atom in the lowest level NOT absorb?",
+    [
+      ["One with 3 units of energy", "This matches the gap from 0 to 3."],
+      ["One with 5 units of energy", "This matches the gap from 0 to 5."],
+      ["One with 4 units of energy", null],
+      [
+        "None, because it can absorb any photon",
+        "The energy of the photon must match a gap between levels.",
+      ],
+    ],
+    "D",
+    "There is no level at 4 units, so an electron that starts at 0 has nowhere to go.",
+    "A photon is absorbed whole or not at all. Having more than 3 units is not enough.",
+  ),
+]);

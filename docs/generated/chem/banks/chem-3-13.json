@@ -1,0 +1,579 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-13",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 13,
+    "code": "3.13",
+    "title": "Beer-Lambert Law",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to find the concentration of a colored solution from the light that it absorbs."
+  },
+  "framework": null,
+  "contentRevision": "1ce3938ab617e714",
+  "questions": [
+    {
+      "id": "chem-3-13-q01",
+      "topicId": "chem-3-13",
+      "concept": "the-law",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A solution has an absorbance of 0.30. What is the absorbance of a solution of the same substance that is three times as concentrated, in the same container?",
+      "choices": [
+        "0.10",
+        "0.90",
+        "0.30",
+        "2.70"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A is proportional to c, so 3 × 0.30 = 0.90.",
+      "choiceExplanations": [
+        "A higher concentration absorbs more light.",
+        "A is proportional to c, so 3 × 0.30 = 0.90.",
+        "Absorbance depends on concentration.",
+        "This multiplies by 9. Absorbance is proportional to c and not to c²."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The relationship is a straight line, so tripling one triples the other.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-13-q02",
+      "topicId": "chem-3-13",
+      "concept": "calibration",
+      "difficulty": "easy",
+      "skill": "question-and-method",
+      "prompt": "Why is the spectrophotometer set to zero with a blank before the samples are measured?",
+      "choices": [
+        "To warm up the lamp",
+        "To find the molar absorptivity of the solute",
+        "To clean the container",
+        "To leave out the solvent and the container"
+      ],
+      "correctAnswer": 3,
+      "explanation": "After this step, the reading is due only to the solute.",
+      "choiceExplanations": [
+        "This does not require a blank.",
+        "The blank does not contain the solute.",
+        "A blank is a sample of pure solvent and not a rinse.",
+        "After this step, the reading is due only to the solute."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what the blank contains: everything except the solute.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-3-13-q03",
+      "topicId": "chem-3-13",
+      "concept": "the-law",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "In A = εbc, what does ε stand for?",
+      "choices": [
+        "How strongly the substance absorbs at one wavelength",
+        "How far the light travels through the solution",
+        "How much solute is in each liter",
+        "How much energy one photon has"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Molar absorptivity belongs to the substance and depends on the wavelength.",
+      "choiceExplanations": [
+        "Molar absorptivity belongs to the substance and depends on the wavelength.",
+        "This is b, the path length.",
+        "This is c, the concentration.",
+        "This is E, from E = hν."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "b and c can be changed by the chemist. ε is a property of the substance.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-13-q04",
+      "topicId": "chem-3-13",
+      "concept": "calibration",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Based on the table, a solution of CuSO₄ in the same container has an absorbance of 0.90. What is its concentration?",
+      "choices": [
+        "0.0075 M",
+        "0.090 M",
+        "0.075 M",
+        "0.11 M"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The slope is 1.20/0.100 = 12 per M, so c = 0.90/12 = 0.075 M.",
+      "choiceExplanations": [
+        "This divides 0.90 by 120. The slope of the line is 12.",
+        "This assumes that the slope is 10.",
+        "The slope is 1.20/0.100 = 12 per M, so c = 0.90/12 = 0.075 M.",
+        "This multiplies 0.90 by 0.12. Divide the absorbance by the slope."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check the size. 0.90 is halfway between 0.60 and 1.20, so c is halfway between 0.050 and 0.100.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Absorbance of CuSO₄ solutions in a 1.00 cm container",
+          "columns": [
+            "Concentration (M)",
+            "0.050",
+            "0.100",
+            "0.200"
+          ],
+          "rows": [
+            [
+              "Absorbance",
+              "0.60",
+              "1.20",
+              "2.40"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-13-q05",
+      "topicId": "chem-3-13",
+      "concept": "the-law",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Based on the table, what would the absorbance of the 0.100 M solution be in a 0.50 cm container?",
+      "choices": [
+        "0.60",
+        "1.20",
+        "2.40",
+        "0.30"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A is proportional to the path length. Half of the path gives half of 1.20.",
+      "choiceExplanations": [
+        "A is proportional to the path length. Half of the path gives half of 1.20.",
+        "The path length changed, so the absorbance changes.",
+        "A shorter path means that less light is absorbed.",
+        "The path is cut in half once, so the absorbance is too."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Light meets fewer particles in a thinner container.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Absorbance of CuSO₄ solutions in a 1.00 cm container",
+          "columns": [
+            "Concentration (M)",
+            "0.050",
+            "0.100",
+            "0.200"
+          ],
+          "rows": [
+            [
+              "Absorbance",
+              "0.60",
+              "1.20",
+              "2.40"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-13-q06",
+      "topicId": "chem-3-13",
+      "concept": "calibration",
+      "difficulty": "medium",
+      "skill": "question-and-method",
+      "prompt": "A student wants to measure the concentration of a red dye. The dye absorbs strongly at 510 nm (green) and hardly at all at 650 nm (red). Which wavelength should the student use, and why?",
+      "choices": [
+        "650 nm, because the solution looks red",
+        "650 nm, because photons of red light have less energy",
+        "Either one, because absorbance does not depend on wavelength",
+        "510 nm, because the absorbance changes most with concentration"
+      ],
+      "correctAnswer": 3,
+      "explanation": "At the wavelength of greatest absorbance, ε is largest, so small differences in concentration are easiest to see.",
+      "choiceExplanations": [
+        "It looks red because it does not absorb red light, so there would be almost nothing to measure.",
+        "The energy of the photon is not the reason for the choice.",
+        "ε, and so the absorbance, changes with wavelength.",
+        "At the wavelength of greatest absorbance, ε is largest, so small differences in concentration are easiest to see."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The color that you see is the color that is not absorbed.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-3-13-q07",
+      "topicId": "chem-3-13",
+      "concept": "calibration",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A student measures an unknown solution in a container that has fingerprints on the outside. How does this affect the calculated concentration?",
+      "choices": [
+        "It is too low, because the fingerprints absorb solute.",
+        "It is too high, because less light gets through.",
+        "It is too low, because more light reaches the detector.",
+        "It is not affected, because the solution is unchanged."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The machine counts the blocked light as absorbed. The absorbance is too high, and so is the concentration.",
+      "choiceExplanations": [
+        "The fingerprints are outside and do not touch the solution.",
+        "The machine counts the blocked light as absorbed. The absorbance is too high, and so is the concentration.",
+        "Fingerprints block or scatter some of the light.",
+        "The solution is the same, but the reading is not."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Follow the light first, and then the number.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-13-q08",
+      "topicId": "chem-3-13",
+      "concept": "the-law",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Substance Y has ε = 250 1/(M·cm) at 480 nm. In a 1.00 cm container, a 10.0 mL sample that was diluted to 100.0 mL has an absorbance of 0.50. What was the concentration of the original sample?",
+      "choices": [
+        "0.0020 M",
+        "0.00020 M",
+        "0.020 M",
+        "0.20 M"
+      ],
+      "correctAnswer": 2,
+      "explanation": "After dilution, c = 0.50/(250 × 1.00) = 0.0020 M. The original was 10 times as concentrated: 0.020 M.",
+      "choiceExplanations": [
+        "This is the concentration after dilution.",
+        "This divides by 10. The original was more concentrated, so multiply.",
+        "After dilution, c = 0.50/(250 × 1.00) = 0.0020 M. The original was 10 times as concentrated: 0.020 M.",
+        "The volume changed by a factor of 10, and not 100."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "There are two steps. The absorbance describes the diluted sample, so undo the dilution at the end.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-13-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-13",
+      "title": "Topic 3.13 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-13-q01",
+        "chem-3-13-q02",
+        "chem-3-13-q03"
+      ]
+    },
+    {
+      "id": "chem-3-13-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-13",
+      "title": "Beer-Lambert Law topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-13-q04",
+        "chem-3-13-q05",
+        "chem-3-13-q06",
+        "chem-3-13-q07",
+        "chem-3-13-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-law": {
+      "id": "the-law",
+      "title": "A = εbc.",
+      "section": "the-law",
+      "topicId": "chem-3-13"
+    },
+    "calibration": {
+      "id": "calibration",
+      "title": "Use a calibration curve.",
+      "section": "calibration",
+      "topicId": "chem-3-13"
+    }
+  },
+  "assets": {}
+}

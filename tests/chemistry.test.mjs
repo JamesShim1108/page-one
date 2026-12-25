@@ -28,6 +28,24 @@ const KEYS = {
   "2-5-q03": 6 + 4 * 6 + 2,
   "2-5-q08": (8 + 4 * 7 - 4 * 2 - 4 * 6) / 2,
   "2-6-q02": 5 - 0 - 4,
+  "3-3-q08": (18 / 30600) * 100,
+  "3-4-q01": (3 * 4) / 6,
+  "3-4-q02": 0.6 + 0.3 + 0.15,
+  "3-4-q03": 25 + 273,
+  "3-4-q04": (0.25 * 0.08206 * 400) / 5,
+  "3-4-q05": (3 / 10) * 5,
+  "3-4-q07": 2 * (1 / 0.5) * (240 / 300),
+  "3-7-q01": 0.6 / 1.5,
+  "3-7-q02": 0.3 * 2,
+  "3-7-q04": (8 * 25) / 200,
+  "3-7-q06": 0.2 * 0.5 * 180.16,
+  "3-7-q08": (0.1 * 0.2 + 0.1 * 0.2 * 2) / 0.2,
+  "3-9-q01": 3 / 7.5,
+  "3-12-q02": 3e8 / 3e-7,
+  "3-13-q01": 0.3 * 3,
+  "3-13-q04": 0.9 / (1.2 / 0.1),
+  "3-13-q05": 1.2 * 0.5,
+  "3-13-q08": (0.5 / 250) * (100 / 10),
 };
 const SUPERSCRIPTS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 
@@ -44,6 +62,25 @@ test("AP Chemistry calculated keys agree with an independent calculation", async
     const key = firstNumber(question.choices[question.correctAnswer]);
     assert.ok(Math.abs(key - expected) / expected < 0.01, `${id}: ${key} vs ${expected}`);
   }
+});
+
+test("photon energy keys in Unit 3 follow from E = hc/λ", async () => {
+  const bank = await generated("chem/banks/chem-3-12.json");
+  const key = (index) => {
+    const question = bank.questions[index];
+    const plain = question.choices[question.correctAnswer]
+      .replace("⁻", "-")
+      .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, (digit) => SUPERSCRIPTS.indexOf(digit));
+    const [, mantissa, exponent] = /^([\d.]+) × 10(-?\d+)$/.exec(plain);
+    return mantissa * 10 ** exponent;
+  };
+  const near = (actual, expected) => assert.ok(Math.abs(actual / expected - 1) < 0.01);
+  near(key(3), 6.626e-34 * 5e14);
+  near(key(4), (6.626e-34 * 3e8) / 400e-9);
+  const enough = [500, 700, 400, 300].filter((nm) => 1.99e-25 / (nm * 1e-9) >= 6e-19);
+  assert.deepEqual(enough, [300]);
+  const question = bank.questions[6];
+  assert.match(question.choices[question.correctAnswer], /300 nm/);
 });
 
 test("electron configurations in Unit 1 keys have the right number of electrons", async () => {

@@ -1,0 +1,540 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-1",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Intermolecular and Interparticle Forces",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "The attractions between particles, where they come from, and how strong they are."
+  },
+  "framework": null,
+  "contentRevision": "1723481f26f83fa3",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-1",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Intermolecular and Interparticle Forces",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-1-intermolecular-force",
+        "topicId": "chem-3-1",
+        "term": "Intermolecular force",
+        "definition": "An attraction between separate molecules."
+      },
+      {
+        "id": "chem-3-1-london-dispersion-force",
+        "topicId": "chem-3-1",
+        "term": "London dispersion force",
+        "definition": "An attraction between temporary dipoles, found in all substances."
+      },
+      {
+        "id": "chem-3-1-polarizability",
+        "topicId": "chem-3-1",
+        "term": "Polarizability",
+        "definition": "How easily an electron cloud can be distorted."
+      },
+      {
+        "id": "chem-3-1-dipole-dipole-force",
+        "topicId": "chem-3-1",
+        "term": "Dipole-dipole force",
+        "definition": "An attraction between the opposite partial charges of two polar molecules."
+      },
+      {
+        "id": "chem-3-1-hydrogen-bond",
+        "topicId": "chem-3-1",
+        "term": "Hydrogen bond",
+        "definition": "A strong attraction between an H bonded to N, O, or F and an N, O, or F atom elsewhere."
+      },
+      {
+        "id": "chem-3-1-ion-dipole-force",
+        "topicId": "chem-3-1",
+        "term": "Ion-dipole force",
+        "definition": "An attraction between an ion and a polar molecule."
+      }
+    ],
+    "sections": [
+      {
+        "id": "dispersion",
+        "title": "Every molecule has London dispersion forces.",
+        "conceptTitle": "Every molecule has London dispersion forces.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Electrons are always moving. For an instant, one side of a molecule may have more of them, which makes a temporary dipole. This pushes and pulls the electrons in a neighbor, so the two molecules attract each other. These are London dispersion forces."
+          },
+          {
+            "type": "paragraph",
+            "text": "They are stronger when the electron cloud is more polarizable, which means easier to distort. A larger cloud with more electrons is more polarizable. Long, flat molecules also attract more strongly than round ones, because more of their surface touches."
+          },
+          {
+            "type": "table",
+            "caption": "Halogens: only dispersion forces",
+            "columns": [
+              "Molecule",
+              "Electrons",
+              "Boiling point (°C)"
+            ],
+            "rows": [
+              [
+                "F₂",
+                "18",
+                "−188"
+              ],
+              [
+                "Cl₂",
+                "34",
+                "−34"
+              ],
+              [
+                "Br₂",
+                "70",
+                "59"
+              ],
+              [
+                "I₂",
+                "106",
+                "184"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Dispersion is not always the weakest",
+            "text": "In a large molecule, dispersion forces can add up to more than any other attraction. That is why nonpolar I₂ is a solid at room temperature, and polar HCl is a gas."
+          }
+        ],
+        "takeaway": "More electrons and more contact mean stronger dispersion forces."
+      },
+      {
+        "id": "dipoles",
+        "title": "Polar molecules and ions add more.",
+        "conceptTitle": "Polar molecules and ions add more.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Attractions between particles",
+            "columns": [
+              "Force",
+              "Between",
+              "Example"
+            ],
+            "rows": [
+              [
+                "London dispersion",
+                "Any two particles",
+                "CH₄ and CH₄"
+              ],
+              [
+                "Dipole-induced dipole",
+                "A polar and a nonpolar molecule",
+                "H₂O and O₂"
+              ],
+              [
+                "Dipole-dipole",
+                "Two polar molecules",
+                "HCl and HCl"
+              ],
+              [
+                "Hydrogen bonding",
+                "H bonded to N, O, or F, and an N, O, or F atom on another molecule",
+                "H₂O and NH₃"
+              ],
+              [
+                "Ion-dipole",
+                "An ion and a polar molecule",
+                "Na⁺ and H₂O"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In a dipole-dipole attraction, the partly negative end of one molecule lines up with the partly positive end of the next. An ion has a full charge, so ion-dipole attractions are stronger than dipole-dipole ones."
+          },
+          {
+            "type": "paragraph",
+            "text": "A hydrogen bond is an especially strong dipole attraction. The hydrogen atom must be bonded to N, O, or F. These atoms are small and pull electrons strongly, so the hydrogen is left with a large partial positive charge."
+          },
+          {
+            "type": "sort",
+            "title": "Can the pure substance form hydrogen bonds?",
+            "prompt": "Look for a hydrogen atom that is bonded directly to N, O, or F.",
+            "bins": [
+              "Yes",
+              "No"
+            ],
+            "items": [
+              {
+                "text": "CH₃OH",
+                "bin": 0,
+                "why": "It has an O–H bond."
+              },
+              {
+                "text": "CH₃F",
+                "bin": 1,
+                "why": "The hydrogen atoms are bonded to carbon and not to fluorine."
+              },
+              {
+                "text": "NH₃",
+                "bin": 0,
+                "why": "It has N–H bonds."
+              },
+              {
+                "text": "H₂S",
+                "bin": 1,
+                "why": "Sulfur is not N, O, or F."
+              },
+              {
+                "text": "CH₃OCH₃",
+                "bin": 1,
+                "why": "It has an oxygen atom, but every hydrogen is bonded to carbon."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "A hydrogen bond is not the O–H bond",
+            "text": "The O–H bond is a covalent bond inside the molecule. The hydrogen bond is an attraction to a different molecule, or to another part of a very large one."
+          }
+        ],
+        "takeaway": "Hydrogen bonding needs H on N, O, or F."
+      },
+      {
+        "id": "comparing",
+        "title": "Compare two substances.",
+        "conceptTitle": "Compare two substances.",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "A plan for comparing",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "List every type of force in each substance",
+              "Compare the number of electrons, to see which has stronger dispersion forces",
+              "If the electron counts are close, look for extra forces such as dipole-dipole or hydrogen bonding",
+              "Conclude which substance has the stronger forces overall"
+            ],
+            "why": "Always include dispersion forces, because every substance has them."
+          },
+          {
+            "type": "paragraph",
+            "text": "Compare ethane (C₂H₆, 18 electrons) with methanol (CH₃OH, 18 electrons). Their dispersion forces are similar. Methanol also has dipole-dipole attractions and hydrogen bonding, so it has stronger forces overall. Methanol boils at 65°C and ethane at −89°C."
+          },
+          {
+            "type": "paragraph",
+            "text": "The same attractions act inside very large molecules. The two strands of DNA are held together by hydrogen bonds, and a protein folds as its parts attract each other."
+          }
+        ],
+        "takeaway": "Same size: compare types of force. Different sizes: dispersion may decide."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Name the forces in both substances",
+        "body": "“Water has hydrogen bonding” is only half of a comparison. Say what the other substance has, say which is stronger, and link that to the property in the question.",
+        "transferQuestion": "Why does Br₂ boil at a higher temperature than Cl₂?",
+        "feedback": "Both have only dispersion forces. Br₂ has more electrons, so it is more polarizable and its dispersion forces are stronger. More energy is needed to separate its molecules."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3",
+      "albert-imf"
+    ],
+    "summary": "The attractions between particles, where they come from, and how strong they are.",
+    "minutes": 12,
+    "learningGoals": [
+      "3.1.A Explain the relationship between the chemical structures of molecules and the relative strength of their intermolecular forces."
+    ],
+    "bigIdea": "Bonds hold a molecule together. Weaker attractions between molecules decide whether the substance is a gas, a liquid, or a solid.",
+    "context": "Topic 2.7 showed how a molecule’s shape makes it polar or nonpolar. Now you will use shape and polarity to explain how molecules attract each other."
+  },
+  "bankPath": "chem/banks/chem-3-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    },
+    {
+      "id": "albert-imf",
+      "label": "Albert: Intermolecular forces, definition and example",
+      "url": "https://www.albert.io/blog/ap-chemistry-vocabulary/intermolecular-forces/",
+      "note": "Checked for how the forces are ranked for molecules of similar size."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,483 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-7",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 7,
+    "code": "3.7",
+    "title": "Solutions and Mixtures",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to describe, make, and dilute a solution."
+  },
+  "framework": null,
+  "contentRevision": "12308443f582890b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-7",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 7,
+    "code": "3.7",
+    "title": "Solutions and Mixtures",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-7-solution",
+        "topicId": "chem-3-7",
+        "term": "Solution",
+        "definition": "A homogeneous mixture."
+      },
+      {
+        "id": "chem-3-7-solute",
+        "topicId": "chem-3-7",
+        "term": "Solute",
+        "definition": "The substance that is dissolved."
+      },
+      {
+        "id": "chem-3-7-solvent",
+        "topicId": "chem-3-7",
+        "term": "Solvent",
+        "definition": "The substance that does the dissolving."
+      },
+      {
+        "id": "chem-3-7-molarity",
+        "topicId": "chem-3-7",
+        "term": "Molarity",
+        "definition": "Moles of solute per liter of solution."
+      },
+      {
+        "id": "chem-3-7-dilution",
+        "topicId": "chem-3-7",
+        "term": "Dilution",
+        "definition": "Lowering a concentration by adding solvent."
+      }
+    ],
+    "sections": [
+      {
+        "id": "what-is-a-solution",
+        "title": "The same all the way through.",
+        "conceptTitle": "The same all the way through.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A solution is a homogeneous mixture: every part of it has the same makeup. A solution can be a liquid, such as salt water, a gas, such as air, or a solid, such as brass. In a heterogeneous mixture, such as sandy water, different parts have different properties."
+          },
+          {
+            "type": "paragraph",
+            "text": "The solute is what is dissolved, and the solvent does the dissolving. Molarity is the most common way to give a concentration: M = moles of solute ÷ liters of solution."
+          },
+          {
+            "type": "callout",
+            "title": "Liters of solution",
+            "text": "The volume is that of the finished solution, and not of the water that you added. The solute takes up some space too."
+          },
+          {
+            "type": "sort",
+            "title": "Solution or not?",
+            "prompt": "Decide whether each mixture is homogeneous.",
+            "bins": [
+              "Solution",
+              "Heterogeneous mixture"
+            ],
+            "items": [
+              {
+                "text": "Clear apple juice",
+                "bin": 0,
+                "why": "Every sip is the same."
+              },
+              {
+                "text": "Oil and vinegar",
+                "bin": 1,
+                "why": "They separate into layers."
+              },
+              {
+                "text": "Brass, copper mixed evenly with zinc",
+                "bin": 0,
+                "why": "It is a solid solution."
+              },
+              {
+                "text": "Muddy water",
+                "bin": 1,
+                "why": "Bits of soil settle to the bottom."
+              }
+            ]
+          }
+        ],
+        "takeaway": "M = moles of solute ÷ liters of solution."
+      },
+      {
+        "id": "making-one",
+        "title": "Make a solution from a solid.",
+        "conceptTitle": "Make a solution from a solid.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "How much NaOH do you need for 250.0 mL of a 0.400 M solution? Moles = M × L = 0.400 × 0.2500 = 0.100 mol. Mass = 0.100 mol × 40.00 g/mol = 4.00 g."
+          },
+          {
+            "type": "order",
+            "title": "Prepare 250.0 mL of the solution",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Weigh 4.00 g of NaOH",
+              "Put it in a 250 mL volumetric flask that is partly filled with water",
+              "Swirl until all of the solid dissolves",
+              "Add water up to the 250 mL mark",
+              "Put in the stopper and turn the flask over several times"
+            ],
+            "why": "If you add 250 mL of water to the solid, the final volume is not exactly 250 mL. Fill to the mark at the end."
+          }
+        ],
+        "takeaway": "Dissolve first, and then fill to the mark."
+      },
+      {
+        "id": "ions-and-dilution",
+        "title": "Count ions, and dilute.",
+        "conceptTitle": "Count ions, and dilute.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An ionic compound separates into ions when it dissolves. A 0.10 M solution of CaCl₂ is 0.10 M in Ca²⁺ and 0.20 M in Cl⁻."
+          },
+          {
+            "type": "table",
+            "caption": "Ions in a 0.10 M solution",
+            "columns": [
+              "Solute",
+              "Cation",
+              "Anion"
+            ],
+            "rows": [
+              [
+                "NaCl",
+                "0.10 M Na⁺",
+                "0.10 M Cl⁻"
+              ],
+              [
+                "CaCl₂",
+                "0.10 M Ca²⁺",
+                "0.20 M Cl⁻"
+              ],
+              [
+                "Al₂(SO₄)₃",
+                "0.20 M Al³⁺",
+                "0.30 M SO₄²⁻"
+              ],
+              [
+                "C₆H₁₂O₆ (sugar)",
+                "None",
+                "None. It dissolves as whole molecules"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "When you add water, the moles of solute do not change. So M₁V₁ = M₂V₂. If 50.0 mL of 6.0 M HCl is diluted to 300.0 mL, the new concentration is 6.0 × 50.0/300.0 = 1.0 M."
+          },
+          {
+            "type": "callout",
+            "title": "Diluted to, or diluted with",
+            "text": "“Diluted to 300 mL” gives the final volume. “Diluted with 300 mL” means that you add 300 mL, so the final volume is about 350 mL."
+          }
+        ],
+        "takeaway": "Dilution changes the volume and not the moles."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Lab",
+        "title": "What if the flask is overfilled?",
+        "body": "If water goes past the mark, the volume is larger than you think, so the true molarity is lower than the label says. Taking some solution out does not fix it, because solute leaves with the water.",
+        "transferQuestion": "Some of the solid spills before it goes into the flask. Is the true molarity higher or lower than planned?",
+        "feedback": "Lower. There are fewer moles of solute in the same volume."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How to describe, make, and dilute a solution.",
+    "minutes": 9,
+    "learningGoals": [
+      "3.7.A Calculate the number of solute particles, volume, or molarity of solutions."
+    ],
+    "bigIdea": "Molarity turns a volume that you can measure into a number of moles that you can count with.",
+    "context": "Most reactions in a laboratory happen in solution. From here on, you will use molarity in every unit."
+  },
+  "bankPath": "chem/banks/chem-3-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {}
+}

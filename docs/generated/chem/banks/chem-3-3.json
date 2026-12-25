@@ -1,0 +1,559 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-3",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Solids, Liquids, and Gases",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How particles are spaced and how they move in solids, liquids, and gases."
+  },
+  "framework": null,
+  "contentRevision": "e1e6fe228080302e",
+  "questions": [
+    {
+      "id": "chem-3-3-q01",
+      "topicId": "chem-3-3",
+      "concept": "three-phases",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which description fits the particles of a liquid?",
+      "choices": [
+        "Far apart, and moving freely",
+        "Touching, and vibrating in fixed places",
+        "Touching, and sliding past each other",
+        "Far apart, and vibrating in fixed places"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A liquid keeps its volume because its particles touch, and it flows because they can move past each other.",
+      "choiceExplanations": [
+        "This describes a gas.",
+        "This describes a solid.",
+        "A liquid keeps its volume because its particles touch, and it flows because they can move past each other.",
+        "No phase is like this. Particles that are far apart move freely."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Solids and liquids both have particles that touch. Their motion is different.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-3-3-q02",
+      "topicId": "chem-3-3",
+      "concept": "three-phases",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Why can a gas be compressed much more easily than a liquid?",
+      "choices": [
+        "There is a lot of empty space between gas particles.",
+        "Gas particles are softer than liquid particles.",
+        "Gas particles are smaller than liquid particles.",
+        "Gas particles do not move."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Compressing a gas takes away empty space. In a liquid, the particles already touch.",
+      "choiceExplanations": [
+        "Compressing a gas takes away empty space. In a liquid, the particles already touch.",
+        "The particles themselves are the same.",
+        "A particle does not change size when a substance boils.",
+        "Gas particles move quickly."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think about the space between the particles and not about the particles.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-3-q03",
+      "topicId": "chem-3-3",
+      "concept": "three-phases",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "How is an amorphous solid, such as glass, different from a crystalline solid?",
+      "choices": [
+        "Its particles flow past each other.",
+        "Its particles are far apart.",
+        "Its particles do not attract each other.",
+        "Its particles are not in a regular pattern."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Crystalline solids have a repeating pattern, and amorphous solids do not.",
+      "choiceExplanations": [
+        "The particles of any solid stay in place.",
+        "The particles of any solid touch.",
+        "Without attractions it would not be a solid.",
+        "Crystalline solids have a repeating pattern, and amorphous solids do not."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Both are solids, so the particles in both stay in place.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-3-3-q04",
+      "topicId": "chem-3-3",
+      "concept": "molar-volume",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "The table gives the volume of one mole of substance Q in three different phases. Which sample is most likely the gas?",
+      "choices": [
+        "Sample 1",
+        "Sample 3",
+        "Sample 2",
+        "It cannot be determined without the temperature."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Its volume is about 500 times as large, so the particles must be far apart.",
+      "choiceExplanations": [
+        "Its volume is close to that of sample 2, so its particles touch.",
+        "Its volume is about 500 times as large, so the particles must be far apart.",
+        "A gas would take up hundreds of times more space than the solid.",
+        "The volume of sample 3 is about 500 times that of the others."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "A solid and a liquid of the same substance have similar volumes. A gas stands out.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Volume of one mole of substance Q",
+          "columns": [
+            "Sample",
+            "1",
+            "2",
+            "3"
+          ],
+          "rows": [
+            [
+              "Volume (mL)",
+              "48",
+              "52",
+              "24,500"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-3-q05",
+      "topicId": "chem-3-3",
+      "concept": "molar-volume",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why do the solid and liquid forms of most substances have similar molar volumes?",
+      "choices": [
+        "The particles are in contact in both phases.",
+        "The particles do not move in either phase.",
+        "The particles have the same regular pattern in both phases.",
+        "The particles lose mass when the solid melts."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Melting loosens the pattern, but the particles go on touching.",
+      "choiceExplanations": [
+        "Melting loosens the pattern, but the particles go on touching.",
+        "Particles vibrate in a solid and slide in a liquid.",
+        "A liquid has no regular pattern.",
+        "Mass does not change, and it does not explain volume."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Similar volume means similar spacing. It does not mean similar order.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-3-q06",
+      "topicId": "chem-3-3",
+      "concept": "three-phases",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "A student draws liquid ammonia, NH₃, boiling. In the drawing, the gas is made of separate N and H atoms. What is wrong?",
+      "choices": [
+        "The atoms should be touching.",
+        "The gas should have more atoms than the liquid.",
+        "The gas should be made of whole NH₃ molecules.",
+        "Nothing is wrong, because boiling breaks bonds."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Boiling is a change of phase. The molecules move apart, but each one stays whole.",
+      "choiceExplanations": [
+        "Gas particles are far apart.",
+        "The number of atoms does not change.",
+        "Boiling is a change of phase. The molecules move apart, but each one stays whole.",
+        "Boiling overcomes forces between molecules and leaves the N–H bonds whole."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Decide whether the change is physical or chemical. Boiling is physical.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-3-3-q07",
+      "topicId": "chem-3-3",
+      "concept": "molar-volume",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Ice floats on liquid water. What does this say about the two phases?",
+      "choices": [
+        "Molecules of ice have less mass than molecules of liquid water.",
+        "The same mass takes up less space as ice.",
+        "Ice has no attractions between its molecules.",
+        "The same mass takes up more space as ice."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Hydrogen bonds hold the molecules in an open pattern, so ice is less dense than the liquid.",
+      "choiceExplanations": [
+        "The molecules are identical.",
+        "Then ice would be denser, and it would sink.",
+        "Hydrogen bonds hold the molecules of ice in place.",
+        "Hydrogen bonds hold the molecules in an open pattern, so ice is less dense than the liquid."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Floating means less dense, so the same mass must have a larger volume.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-3-q08",
+      "topicId": "chem-3-3",
+      "concept": "molar-volume",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "One mole of a liquid has a volume of 18 mL. After it boils, one mole of the gas has a volume of 30,600 mL. About what percent of the volume of the gas is taken up by the molecules themselves?",
+      "choices": [
+        "0.059%",
+        "5.9%",
+        "18%",
+        "99.9%"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In the liquid the molecules touch, so 18 mL is close to their own volume. 18/30,600 = 0.00059, or 0.059%.",
+      "choiceExplanations": [
+        "In the liquid the molecules touch, so 18 mL is close to their own volume. 18/30,600 = 0.00059, or 0.059%.",
+        "Divide 18 by 30,600, and then multiply by 100.",
+        "This uses the volume of the liquid as a percent.",
+        "This is about the share that is empty space."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The question asks about the molecules and not about the empty space.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-3-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-3",
+      "title": "Topic 3.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-3-q01",
+        "chem-3-3-q02",
+        "chem-3-3-q03"
+      ]
+    },
+    {
+      "id": "chem-3-3-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-3",
+      "title": "Solids, Liquids, and Gases topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-3-q04",
+        "chem-3-3-q05",
+        "chem-3-3-q06",
+        "chem-3-3-q07",
+        "chem-3-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "three-phases": {
+      "id": "three-phases",
+      "title": "Spacing, order, and motion.",
+      "section": "three-phases",
+      "topicId": "chem-3-3"
+    },
+    "molar-volume": {
+      "id": "molar-volume",
+      "title": "Melting changes volume very little.",
+      "section": "molar-volume",
+      "topicId": "chem-3-3"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,494 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-9",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 9,
+    "code": "3.9",
+    "title": "Separation of Solutions and Mixtures",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How chromatography and distillation use attractions to pull a mixture apart."
+  },
+  "framework": null,
+  "contentRevision": "d28512ff5b8d2c10",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-9",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 9,
+    "code": "3.9",
+    "title": "Separation of Solutions and Mixtures",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-9-chromatography",
+        "topicId": "chem-3-9",
+        "term": "Chromatography",
+        "definition": "Separating a mixture by how strongly its parts are attracted to a mobile and a stationary phase."
+      },
+      {
+        "id": "chem-3-9-mobile-phase",
+        "topicId": "chem-3-9",
+        "term": "Mobile phase",
+        "definition": "The liquid or gas that carries a mixture along in chromatography."
+      },
+      {
+        "id": "chem-3-9-stationary-phase",
+        "topicId": "chem-3-9",
+        "term": "Stationary phase",
+        "definition": "The material that stays in place in chromatography."
+      },
+      {
+        "id": "chem-3-9-rf-value",
+        "topicId": "chem-3-9",
+        "term": "Rf value",
+        "definition": "The distance that a spot moved divided by the distance that the solvent moved."
+      },
+      {
+        "id": "chem-3-9-distillation",
+        "topicId": "chem-3-9",
+        "term": "Distillation",
+        "definition": "Separating liquids by their different boiling points."
+      }
+    ],
+    "sections": [
+      {
+        "id": "chromatography",
+        "title": "Chromatography: a race between two attractions.",
+        "conceptTitle": "Chromatography: a race between two attractions.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In chromatography, a mobile phase moves past a stationary phase and carries the mixture with it. In paper chromatography, the paper is the stationary phase, and the liquid that climbs it is the mobile phase."
+          },
+          {
+            "type": "paragraph",
+            "text": "Each part of the mixture is attracted to both. A substance that prefers the mobile phase travels far. A substance that prefers the stationary phase lags behind."
+          },
+          {
+            "type": "image",
+            "assetId": "chem-chromatogram",
+            "alt": "A strip of paper. A pencil line near the bottom marks the start. A line near the top, 8.0 centimeters higher, marks how far the solvent moved. Spot P is 6.0 centimeters above the start, and spot Q is 2.0 centimeters above it.",
+            "caption": "A paper chromatogram, drawn by Page One.",
+            "look": {
+              "ask": "The paper is polar, and the solvent is less polar. Which spot is more polar?",
+              "answer": "Spot Q. It was attracted more strongly to the polar paper, so it did not travel as far."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "Rf is the distance that the spot moved, divided by the distance that the solvent moved. For spot P, Rf = 6.0/8.0 = 0.75. For spot Q, Rf = 2.0/8.0 = 0.25. Rf is always between 0 and 1."
+          },
+          {
+            "type": "order",
+            "title": "Run a paper chromatogram",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Draw a pencil line near the bottom of the paper",
+              "Put a small spot of the mixture on the line",
+              "Stand the paper in the solvent, with the spot above the surface",
+              "Take the paper out before the solvent reaches the top, and mark how far it went",
+              "Measure the distances and calculate Rf"
+            ],
+            "why": "If the spot starts below the surface of the liquid, it dissolves into the container and does not climb the paper."
+          },
+          {
+            "type": "callout",
+            "title": "Read the setup before you answer",
+            "text": "The more polar substance does not always travel less. It depends on which phase is polar. If the solvent is polar and the stationary phase is not, polar substances travel farther."
+          }
+        ],
+        "takeaway": "Like attracts like. Prefers the mobile phase: travels far, high Rf."
+      },
+      {
+        "id": "distillation",
+        "title": "Distillation: boil the weaker one off first.",
+        "conceptTitle": "Distillation: boil the weaker one off first.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Distillation separates liquids by boiling point. When the mixture is heated, the substance with weaker intermolecular forces has a higher vapor pressure and boils off first. Its vapor is cooled in a condenser and collected as a liquid."
+          },
+          {
+            "type": "paragraph",
+            "text": "A mixture of acetone (56°C) and water (100°C) is easy to separate in this way. Acetone cannot form hydrogen bonds with itself, so it boils at a lower temperature."
+          },
+          {
+            "type": "table",
+            "caption": "Choose a method",
+            "columns": [
+              "Method",
+              "Separates by",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Filtration",
+                "Size of solid pieces",
+                "Sand from water"
+              ],
+              [
+                "Distillation",
+                "Boiling point",
+                "Acetone from water"
+              ],
+              [
+                "Chromatography",
+                "Attraction to two phases",
+                "The dyes in black ink"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Which method?",
+            "prompt": "Choose the best method for each mixture.",
+            "bins": [
+              "Filtration",
+              "Distillation",
+              "Chromatography"
+            ],
+            "items": [
+              {
+                "text": "Chalk dust in water",
+                "bin": 0,
+                "why": "The solid pieces are caught by the filter."
+              },
+              {
+                "text": "Two liquids that boil at 40°C and 110°C",
+                "bin": 1,
+                "why": "The boiling points are far apart."
+              },
+              {
+                "text": "Tea leaves in hot tea",
+                "bin": 0,
+                "why": "The leaves are solid pieces, and the tea passes through."
+              },
+              {
+                "text": "Three food dyes in one drop of solution",
+                "bin": 2,
+                "why": "The sample is tiny, and the dyes are attracted to the paper by different amounts."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Weaker forces, higher vapor pressure, boils off first."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Explain a spot in terms of forces",
+        "body": "“It is lighter, so it went higher” does not earn a point. Name the phases, say which one the substance attracts more, and name the force.",
+        "transferQuestion": "On polar paper with a nonpolar solvent, dye 1 has Rf 0.80 and dye 2 has Rf 0.15. What do you know about the dyes?",
+        "feedback": "Dye 1 is less polar. It is attracted more to the nonpolar solvent, so it travels farther. Dye 2 is more polar and is held back by the paper."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How chromatography and distillation use attractions to pull a mixture apart.",
+    "minutes": 9,
+    "learningGoals": [
+      "3.9.A Explain the results of a separation experiment based on intermolecular interactions."
+    ],
+    "bigIdea": "You can separate a mixture if its parts attract something by different amounts.",
+    "context": "A filter stops solid pieces. It cannot separate a solution, because the dissolved particles pass through it. You need a method that depends on intermolecular forces."
+  },
+  "bankPath": "chem/banks/chem-3-9.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {
+    "chem-chromatogram": {
+      "id": "chem-chromatogram",
+      "title": "A paper chromatogram",
+      "file": "content/ap-chemistry/assets/chromatogram-1100.webp",
+      "width": 1100,
+      "height": 620,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/chromatogram-640.webp",
+          "width": 640,
+          "height": 361
+        }
+      ]
+    }
+  }
+}

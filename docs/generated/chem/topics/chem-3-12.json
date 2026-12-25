@@ -1,0 +1,462 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-12",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 12,
+    "code": "3.12",
+    "title": "Properties of Photons",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to find the energy of a photon from its frequency or wavelength."
+  },
+  "framework": null,
+  "contentRevision": "670f52e5274d64b4",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-12",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 12,
+    "code": "3.12",
+    "title": "Properties of Photons",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-12-photon",
+        "topicId": "chem-3-12",
+        "term": "Photon",
+        "definition": "One packet of light energy."
+      },
+      {
+        "id": "chem-3-12-wavelength",
+        "topicId": "chem-3-12",
+        "term": "Wavelength",
+        "definition": "The distance from one peak of a wave to the next."
+      },
+      {
+        "id": "chem-3-12-frequency",
+        "topicId": "chem-3-12",
+        "term": "Frequency",
+        "definition": "The number of waves that pass a point in one second."
+      },
+      {
+        "id": "chem-3-12-planck-s-constant",
+        "topicId": "chem-3-12",
+        "term": "Planck’s constant",
+        "definition": "6.626 × 10⁻³⁴ J·s, which connects frequency with energy."
+      }
+    ],
+    "sections": [
+      {
+        "id": "two-equations",
+        "title": "Two equations connect three quantities.",
+        "conceptTitle": "Two equations connect three quantities.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "c = λν: the speed of light, 3.00 × 10⁸ m/s, equals wavelength (in meters) times frequency (in s⁻¹, or hertz). When one goes up, the other goes down."
+          },
+          {
+            "type": "paragraph",
+            "text": "E = hν: the energy of one photon (in joules) equals Planck’s constant, 6.626 × 10⁻³⁴ J·s, times frequency. Together they give E = hc/λ."
+          },
+          {
+            "type": "table",
+            "caption": "Three kinds of light",
+            "columns": [
+              "Light",
+              "Wavelength",
+              "Frequency",
+              "Energy of one photon"
+            ],
+            "rows": [
+              [
+                "Infrared",
+                "3,000 nm",
+                "1.0 × 10¹⁴ s⁻¹",
+                "6.6 × 10⁻²⁰ J"
+              ],
+              [
+                "Green",
+                "500 nm",
+                "6.0 × 10¹⁴ s⁻¹",
+                "4.0 × 10⁻¹⁹ J"
+              ],
+              [
+                "Ultraviolet",
+                "100 nm",
+                "3.0 × 10¹⁵ s⁻¹",
+                "2.0 × 10⁻¹⁸ J"
+              ]
+            ]
+          },
+          {
+            "type": "order",
+            "title": "Find the energy of a photon of 600 nm light",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Change nanometers to meters: 600 nm = 6.00 × 10⁻⁷ m",
+              "Find the frequency: ν = c/λ = (3.00 × 10⁸)/(6.00 × 10⁻⁷) = 5.00 × 10¹⁴ s⁻¹",
+              "Find the energy: E = hν = (6.626 × 10⁻³⁴)(5.00 × 10¹⁴)",
+              "Write the answer: E = 3.31 × 10⁻¹⁹ J"
+            ],
+            "why": "A photon of visible light has an energy of a few times 10⁻¹⁹ J. Use this to check your answer."
+          },
+          {
+            "type": "callout",
+            "title": "One photon, or one mole of photons",
+            "text": "E = hν gives the energy of a single photon. To compare it with a value in kJ/mol, multiply by 6.022 × 10²³ and divide by 1,000."
+          }
+        ],
+        "takeaway": "Short wavelength, high frequency, high energy."
+      },
+      {
+        "id": "transitions",
+        "title": "A photon matches a gap.",
+        "conceptTitle": "A photon matches a gap.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Electrons in an atom can have only certain energies. An atom absorbs a photon only if the photon’s energy equals the gap between two levels. When the electron falls back, the atom gives off a photon with that same energy."
+          },
+          {
+            "type": "paragraph",
+            "text": "This is why each element gives off its own set of colors when it is heated. The colors show the gaps between its levels."
+          },
+          {
+            "type": "sort",
+            "title": "Absorbed or given off?",
+            "prompt": "Decide what happens to a photon in each case.",
+            "bins": [
+              "A photon is absorbed",
+              "A photon is given off"
+            ],
+            "items": [
+              {
+                "text": "An electron moves from a lower level to a higher one.",
+                "bin": 0,
+                "why": "The atom needs energy equal to the gap."
+              },
+              {
+                "text": "An electron falls from a higher level to a lower one.",
+                "bin": 1,
+                "why": "The atom loses energy equal to the gap."
+              },
+              {
+                "text": "A solution looks blue because it takes in orange light.",
+                "bin": 0,
+                "why": "Its electrons move to higher levels."
+              },
+              {
+                "text": "A sodium lamp glows yellow.",
+                "bin": 1,
+                "why": "Its atoms lose energy as light."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A larger gap means a photon with more energy, a higher frequency, and a shorter wavelength."
+          }
+        ],
+        "takeaway": "Energy of the photon = size of the gap."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Is there enough energy to break a bond?",
+        "body": "A bond energy is given in kJ/mol. Divide by Avogadro’s number to find the energy for one bond, and then use E = hc/λ to find the longest wavelength that can break it.",
+        "transferQuestion": "The Cl–Cl bond energy is 243 kJ/mol. How much energy, in joules, does it take to break one bond?",
+        "feedback": "243,000 J/mol ÷ 6.022 × 10²³ = 4.04 × 10⁻¹⁹ J."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How to find the energy of a photon from its frequency or wavelength.",
+    "minutes": 8,
+    "learningGoals": [
+      "3.12.A Explain the properties of an absorbed or emitted photon in relationship to an electronic transition in an atom or molecule."
+    ],
+    "bigIdea": "When an atom or molecule absorbs a photon, it gains exactly the energy of that photon. When it gives one off, it loses exactly that much.",
+    "context": "Topic 3.11 ranked kinds of light by energy. This topic gives you two equations to calculate it."
+  },
+  "bankPath": "chem/banks/chem-3-12.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {}
+}

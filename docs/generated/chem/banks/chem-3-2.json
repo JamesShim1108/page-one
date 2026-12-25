@@ -1,0 +1,603 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-2",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Properties of Solids",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to tell four kinds of solids apart, and how forces set boiling points."
+  },
+  "framework": null,
+  "contentRevision": "347544b8abcf9094",
+  "questions": [
+    {
+      "id": "chem-3-2-q01",
+      "topicId": "chem-3-2",
+      "concept": "forces-and-properties",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Two liquids are at the same temperature. Liquid A has stronger intermolecular forces than liquid B. Which statement is true?",
+      "choices": [
+        "A has a higher vapor pressure.",
+        "A has a lower vapor pressure.",
+        "A has a lower boiling point.",
+        "A and B have equal vapor pressures."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fewer particles of A have enough energy to escape, so there is less vapor above it.",
+      "choiceExplanations": [
+        "Strong forces keep more particles in the liquid, so the vapor pressure is lower.",
+        "Fewer particles of A have enough energy to escape, so there is less vapor above it.",
+        "Stronger forces take more energy to overcome.",
+        "Vapor pressure depends on the forces as well as on temperature."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Vapor pressure and boiling point go in opposite directions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-2-q02",
+      "topicId": "chem-3-2",
+      "concept": "four-kinds",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "A solid is very hard, melts above 1,700°C, and does not conduct electricity even when melted. Which kind of solid is it most likely to be?",
+      "choices": [
+        "Ionic",
+        "Metallic",
+        "Molecular",
+        "Covalent network"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Covalent bonds through the whole solid make it hard and difficult to melt, and there are no ions or free electrons.",
+      "choiceExplanations": [
+        "An ionic solid conducts when it is melted.",
+        "A metal conducts as a solid.",
+        "A molecular solid melts at a low temperature.",
+        "Covalent bonds through the whole solid make it hard and difficult to melt, and there are no ions or free electrons."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ionic and network solids both melt at high temperatures. What happens when they melt tells them apart.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-2-q03",
+      "topicId": "chem-3-2",
+      "concept": "four-kinds",
+      "difficulty": "easy",
+      "skill": "representing-data",
+      "prompt": "Based on the table, which kind of solid is Y?",
+      "choices": [
+        "Ionic",
+        "Metallic",
+        "Molecular",
+        "Covalent network"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Y conducts only when its charged particles are free to move, which is the sign of an ionic solid.",
+      "choiceExplanations": [
+        "Y conducts only when its charged particles are free to move, which is the sign of an ionic solid.",
+        "A metal would conduct as a solid.",
+        "A molecular solid would not conduct when melted.",
+        "A network solid would usually not conduct when melted."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look at both columns about conducting. “No” and then “Yes” means ions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Properties of three solids",
+          "columns": [
+            "Solid",
+            "Melting point (°C)",
+            "Conducts as a solid",
+            "Conducts when melted"
+          ],
+          "rows": [
+            [
+              "X",
+              "80",
+              "No",
+              "No"
+            ],
+            [
+              "Y",
+              "772",
+              "No",
+              "Yes"
+            ],
+            [
+              "Z",
+              "1,064",
+              "Yes",
+              "Yes"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-2-q04",
+      "topicId": "chem-3-2",
+      "concept": "four-kinds",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Based on the table, what is the best explanation for the low melting point of X?",
+      "choices": [
+        "Its ions have small charges.",
+        "Its covalent bonds are easy to break.",
+        "Its molecules are held together by weak forces.",
+        "Its electrons are free to move through the solid."
+      ],
+      "correctAnswer": 2,
+      "explanation": "X is a molecular solid. Only intermolecular forces have to be overcome when it melts.",
+      "choiceExplanations": [
+        "X does not conduct when melted, so it has no ions.",
+        "Covalent bonds are not broken when a molecular solid melts.",
+        "X is a molecular solid. Only intermolecular forces have to be overcome when it melts.",
+        "Then X would conduct as a solid."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Decide what is separated. In a molecular solid it is whole molecules.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Properties of three solids",
+          "columns": [
+            "Solid",
+            "Melting point (°C)",
+            "Conducts as a solid",
+            "Conducts when melted"
+          ],
+          "rows": [
+            [
+              "X",
+              "80",
+              "No",
+              "No"
+            ],
+            [
+              "Y",
+              "772",
+              "No",
+              "Yes"
+            ],
+            [
+              "Z",
+              "1,064",
+              "Yes",
+              "Yes"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-2-q05",
+      "topicId": "chem-3-2",
+      "concept": "four-kinds",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Why is graphite soft while diamond is hard, although both are pure carbon?",
+      "choices": [
+        "Graphite is a molecular solid made of C₂ molecules.",
+        "The layers in graphite are held together by weak forces.",
+        "The carbon–carbon bonds in graphite are weak.",
+        "Diamond contains ions, and graphite does not."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Layers of graphite slide over each other. In diamond, strong bonds run in all three dimensions.",
+      "choiceExplanations": [
+        "Graphite is a network solid with very large flat layers.",
+        "Layers of graphite slide over each other. In diamond, strong bonds run in all three dimensions.",
+        "The bonds inside each layer are strong. The forces between layers are weak.",
+        "Both contain only carbon atoms joined by covalent bonds."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Separate the bonds inside a layer from the forces between layers.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-2-q06",
+      "topicId": "chem-3-2",
+      "concept": "forces-and-properties",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "At 25°C, the vapor pressures of three liquids are 24 torr (P), 95 torr (Q), and 230 torr (R). Which lists them from the lowest to the highest boiling point?",
+      "choices": [
+        "P, Q, R",
+        "Q, P, R",
+        "R, P, Q",
+        "R, Q, P"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The highest vapor pressure means the weakest forces and so the lowest boiling point.",
+      "choiceExplanations": [
+        "This is the order of vapor pressure. Boiling points go the other way.",
+        "Q has the middle vapor pressure, so its boiling point is in the middle.",
+        "P has the lowest vapor pressure, so it has the highest boiling point.",
+        "The highest vapor pressure means the weakest forces and so the lowest boiling point."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Reverse the order when you go from vapor pressure to boiling point.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-2-q07",
+      "topicId": "chem-3-2",
+      "concept": "four-kinds",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "CO₂ is a gas at room temperature, and SiO₂ melts at about 1,700°C. Which statement best explains the difference?",
+      "choices": [
+        "The Si–O bond is much stronger than the C=O bond.",
+        "CO₂ is nonpolar, and SiO₂ molecules are polar.",
+        "Only SiO₂ is a covalent network.",
+        "SiO₂ is made of ions, and CO₂ is not."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Only weak dispersion forces hold CO₂ molecules near each other. To melt SiO₂, covalent bonds must break.",
+      "choiceExplanations": [
+        "Bond strength inside CO₂ does not matter, because the bonds are not broken when it changes state.",
+        "SiO₂ does not consist of separate molecules.",
+        "Only weak dispersion forces hold CO₂ molecules near each other. To melt SiO₂, covalent bonds must break.",
+        "Silicon and oxygen share electrons in SiO₂."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what has to be overcome in each case, and not which bond is stronger.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-2-q08",
+      "topicId": "chem-3-2",
+      "concept": "four-kinds",
+      "difficulty": "hard",
+      "skill": "models",
+      "prompt": "Which change to a drawing of an ionic solid would best explain why it shatters when it is struck?",
+      "choices": [
+        "One layer shifts, and like charges are side by side.",
+        "The electrons leave the ions and move through the solid.",
+        "The ions break apart into neutral atoms.",
+        "The molecules turn so that their dipoles line up."
+      ],
+      "correctAnswer": 0,
+      "explanation": "After the shift, like charges face each other and repel, so the crystal splits.",
+      "choiceExplanations": [
+        "After the shift, like charges face each other and repel, so the crystal splits.",
+        "This describes a metal, which bends.",
+        "A blow does not turn ions into atoms.",
+        "An ionic solid does not contain molecules."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "In a metal a shifted layer is still surrounded by electrons. In an ionic solid it meets the wrong charges.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-2-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-2",
+      "title": "Topic 3.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-2-q01",
+        "chem-3-2-q02",
+        "chem-3-2-q03"
+      ]
+    },
+    {
+      "id": "chem-3-2-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-2",
+      "title": "Properties of Solids topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-2-q04",
+        "chem-3-2-q05",
+        "chem-3-2-q06",
+        "chem-3-2-q07",
+        "chem-3-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "forces-and-properties": {
+      "id": "forces-and-properties",
+      "title": "Strong attractions, high boiling point.",
+      "section": "forces-and-properties",
+      "topicId": "chem-3-2"
+    },
+    "four-kinds": {
+      "id": "four-kinds",
+      "title": "Four kinds of solids.",
+      "section": "four-kinds",
+      "topicId": "chem-3-2"
+    }
+  },
+  "assets": {}
+}

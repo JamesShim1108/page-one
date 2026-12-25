@@ -1,0 +1,479 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-2",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Properties of Solids",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to tell four kinds of solids apart, and how forces set boiling points."
+  },
+  "framework": null,
+  "contentRevision": "347544b8abcf9094",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-2",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Properties of Solids",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-2-vapor-pressure",
+        "topicId": "chem-3-2",
+        "term": "Vapor pressure",
+        "definition": "The pressure of a vapor above its liquid when the two are in balance."
+      },
+      {
+        "id": "chem-3-2-boiling-point",
+        "topicId": "chem-3-2",
+        "term": "Boiling point",
+        "definition": "The temperature at which a liquid’s vapor pressure equals the pressure around it."
+      },
+      {
+        "id": "chem-3-2-covalent-network-solid",
+        "topicId": "chem-3-2",
+        "term": "Covalent network solid",
+        "definition": "A solid in which covalent bonds join all of the atoms."
+      },
+      {
+        "id": "chem-3-2-molecular-solid",
+        "topicId": "chem-3-2",
+        "term": "Molecular solid",
+        "definition": "A solid made of separate molecules held by intermolecular forces."
+      }
+    ],
+    "sections": [
+      {
+        "id": "forces-and-properties",
+        "title": "Strong attractions, high boiling point.",
+        "conceptTitle": "Strong attractions, high boiling point.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To boil, particles must be pulled apart. Stronger attractions mean a higher boiling point. They also mean a lower vapor pressure, because fewer particles can escape from the liquid."
+          },
+          {
+            "type": "table",
+            "caption": "Three liquids at 25°C",
+            "columns": [
+              "Liquid",
+              "Strongest force",
+              "Vapor pressure (torr)",
+              "Boiling point (°C)"
+            ],
+            "rows": [
+              [
+                "Diethyl ether",
+                "Dipole-dipole",
+                "534",
+                "35"
+              ],
+              [
+                "Ethanol",
+                "Hydrogen bonding",
+                "59",
+                "78"
+              ],
+              [
+                "Water",
+                "Hydrogen bonding, two O–H bonds in each molecule",
+                "24",
+                "100"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Melting points follow the same trend, but less closely. Melting only loosens the particles, so how well they pack together matters too."
+          },
+          {
+            "type": "callout",
+            "title": "The two properties go in opposite directions",
+            "text": "Strong forces: high boiling point and low vapor pressure. Weak forces: low boiling point and high vapor pressure."
+          }
+        ],
+        "takeaway": "Stronger forces: higher boiling point, lower vapor pressure."
+      },
+      {
+        "id": "four-kinds",
+        "title": "Four kinds of solids.",
+        "conceptTitle": "Four kinds of solids.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "How to recognize a solid",
+            "columns": [
+              "Kind",
+              "Held together by",
+              "Properties"
+            ],
+            "rows": [
+              [
+                "Ionic (NaCl)",
+                "Attractions between ions",
+                "High melting point, brittle, conducts only when melted or dissolved"
+              ],
+              [
+                "Covalent network (diamond, SiO₂)",
+                "Covalent bonds through the whole solid",
+                "Very high melting point, hard, usually does not conduct"
+              ],
+              [
+                "Molecular (ice, sugar, I₂)",
+                "Intermolecular forces",
+                "Low melting point, soft, does not conduct"
+              ],
+              [
+                "Metallic (Cu)",
+                "Metal ions in a sea of electrons",
+                "Conducts as a solid, can be bent and shaped"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Graphite is a network solid with a twist. Strong covalent bonds join its atoms in flat layers, but only weak forces hold the layers together. The layers slide, so graphite is soft enough to write with."
+          },
+          {
+            "type": "sort",
+            "title": "Which kind of solid?",
+            "prompt": "Use the properties to decide.",
+            "bins": [
+              "Ionic",
+              "Covalent network",
+              "Molecular",
+              "Metallic"
+            ],
+            "items": [
+              {
+                "text": "Melts at 801°C, and conducts only when melted",
+                "bin": 0,
+                "why": "Its charged particles are locked in place until it melts."
+              },
+              {
+                "text": "Melts at 1,085°C, conducts as a solid, and bends",
+                "bin": 3,
+                "why": "Free electrons carry charge in the solid."
+              },
+              {
+                "text": "Melts at 114°C, and never conducts",
+                "bin": 2,
+                "why": "Weak forces between molecules are easy to overcome."
+              },
+              {
+                "text": "Melts above 3,500°C, and is extremely hard",
+                "bin": 1,
+                "why": "Covalent bonds must be broken to melt it."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Very large molecules, such as proteins and plastics, are held in shape by many weak attractions between their parts. The shape decides what the molecule can do. Heat an egg, and its proteins lose their shape for good."
+          }
+        ],
+        "takeaway": "Check two things: the melting point, and when it conducts."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "Two substances with C and O or Si and O",
+        "body": "CO₂ and SiO₂ have similar formulas. CO₂ is a gas at room temperature because it is made of separate small molecules with weak forces between them. SiO₂ is sand, a covalent network with bonds in every direction.",
+        "transferQuestion": "What must be broken to melt SiO₂, and what must be overcome to separate CO₂ molecules?",
+        "feedback": "To melt SiO₂, covalent bonds must be broken. To separate CO₂ molecules, only dispersion forces must be overcome."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How to tell four kinds of solids apart, and how forces set boiling points.",
+    "minutes": 10,
+    "learningGoals": [
+      "3.2.A Explain the relationship among the macroscopic properties of a substance, the particulate-level structure of the substance, and the interactions between these particles."
+    ],
+    "bigIdea": "What you can measure about a solid, such as its melting point and hardness, tells you what its particles are and what holds them together.",
+    "context": "You met ionic and metallic solids in Unit 2. This topic adds two more kinds and links all of them to properties."
+  },
+  "bankPath": "chem/banks/chem-3-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {}
+}

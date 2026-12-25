@@ -1,0 +1,545 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-4",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Ideal Gas Law",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How pressure, volume, temperature, and amount of a gas are related."
+  },
+  "framework": null,
+  "contentRevision": "658835e0f8b351dc",
+  "questions": [
+    {
+      "id": "chem-3-4-q01",
+      "topicId": "chem-3-4",
+      "concept": "relationships",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A gas has a volume of 4.0 L at 3.0 atm. What is its volume, in liters, at 6.0 atm and the same temperature?",
+      "choices": [
+        "8.0",
+        "4.0",
+        "2.0",
+        "1.0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "P₁V₁ = P₂V₂, so (3.0)(4.0) = (6.0)V and V = 2.0 L.",
+      "choiceExplanations": [
+        "The pressure doubled, so the volume must fall.",
+        "Volume changes when pressure changes at a constant temperature.",
+        "P₁V₁ = P₂V₂, so (3.0)(4.0) = (6.0)V and V = 2.0 L.",
+        "The pressure doubled only once, so the volume is cut in half once."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Pressure and volume are inversely related, so one rises when the other falls.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-4-q02",
+      "topicId": "chem-3-4",
+      "concept": "mixtures",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A container holds N₂ at 0.60 atm, O₂ at 0.30 atm, and Ar at 0.15 atm. What is the total pressure, in atm?",
+      "choices": [
+        "1.05",
+        "0.60",
+        "0.35",
+        "0.027"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The total pressure is the sum of the partial pressures: 0.60 + 0.30 + 0.15 = 1.05 atm.",
+      "choiceExplanations": [
+        "The total pressure is the sum of the partial pressures: 0.60 + 0.30 + 0.15 = 1.05 atm.",
+        "This is only the largest partial pressure.",
+        "This is the average of the three. Add them.",
+        "This multiplies the three pressures."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Each gas adds its own pressure, so the total is larger than any one of them.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-4-q03",
+      "topicId": "chem-3-4",
+      "concept": "the-law",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What temperature, in kelvins, should be used in PV = nRT for a gas at 25°C?",
+      "choices": [
+        "25",
+        "248",
+        "77",
+        "298"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Kelvins = °C + 273, so 25 + 273 = 298 K.",
+      "choiceExplanations": [
+        "This is in degrees Celsius.",
+        "Add 273 and do not subtract 25 from it.",
+        "This is 25°C in degrees Fahrenheit.",
+        "Kelvins = °C + 273, so 25 + 273 = 298 K."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The gas law works only with an absolute temperature.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-4-q04",
+      "topicId": "chem-3-4",
+      "concept": "the-law",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the pressure, in atm, of 0.250 mol of gas in a 5.00 L container at 400 K? (R = 0.08206 L·atm/(mol·K))",
+      "choices": [
+        "0.103",
+        "1.64",
+        "6.56",
+        "41.0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "P = nRT/V = (0.250)(0.08206)(400)/5.00 = 1.64 atm.",
+      "choiceExplanations": [
+        "This leaves out the temperature by using a value near 25.",
+        "P = nRT/V = (0.250)(0.08206)(400)/5.00 = 1.64 atm.",
+        "This leaves out n = 0.250, or uses 1 mol.",
+        "This multiplies by the volume. Divide by it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Solve for P before you substitute, and use every value once.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-4-q05",
+      "topicId": "chem-3-4",
+      "concept": "mixtures",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A tank at 5.0 atm contains 3.0 mol of N₂ and 7.0 mol of H₂. What is the partial pressure of N₂, in atm?",
+      "choices": [
+        "1.5",
+        "2.1",
+        "3.5",
+        "4.7"
+      ],
+      "correctAnswer": 0,
+      "explanation": "X = 3.0/10.0 = 0.30, and 0.30 × 5.0 = 1.5 atm.",
+      "choiceExplanations": [
+        "X = 3.0/10.0 = 0.30, and 0.30 × 5.0 = 1.5 atm.",
+        "This uses 3.0/7.0. Divide by the total number of moles.",
+        "This is the partial pressure of H₂.",
+        "This uses masses. Pressure depends on moles."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A mole fraction compares one part with the whole and not with the other part.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-4-q06",
+      "topicId": "chem-3-4",
+      "concept": "relationships",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A sealed, rigid tank of gas is heated from 27°C to 54°C. Why does its pressure not double?",
+      "choices": [
+        "The volume of the tank also doubles.",
+        "Some of the gas turns into a liquid.",
+        "The kelvin temperature rises only from 300 to 327.",
+        "Pressure does not depend on temperature."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Pressure is proportional to the kelvin temperature. 327/300 is an increase of only 9%.",
+      "choiceExplanations": [
+        "The tank is rigid, so its volume does not change.",
+        "Heating makes this less likely.",
+        "Pressure is proportional to the kelvin temperature. 327/300 is an increase of only 9%.",
+        "At a constant volume, pressure is proportional to temperature."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Doubling the Celsius number does not double the absolute temperature.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-4-q07",
+      "topicId": "chem-3-4",
+      "concept": "relationships",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A balloon holds 2.00 L of gas at 1.00 atm and 300 K. It rises to where the pressure is 0.500 atm and the temperature is 240 K. What is its new volume, in liters?",
+      "choices": [
+        "1.25",
+        "4.00",
+        "5.00",
+        "3.20"
+      ],
+      "correctAnswer": 3,
+      "explanation": "V₂ = V₁ × (P₁/P₂) × (T₂/T₁) = 2.00 × 2.00 × 0.800 = 3.20 L.",
+      "choiceExplanations": [
+        "This turns both ratios upside down.",
+        "This leaves out the change in temperature.",
+        "This uses 300/240. The gas is colder, so this ratio must be less than 1.",
+        "V₂ = V₁ × (P₁/P₂) × (T₂/T₁) = 2.00 × 2.00 × 0.800 = 3.20 L."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Take the changes one at a time. Lower pressure makes it larger, and a lower temperature makes it smaller.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-4-q08",
+      "topicId": "chem-3-4",
+      "concept": "mixtures",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Equal masses of He (4 g/mol) and CH₄ (16 g/mol) are in the same container. Which statement about their partial pressures is correct?",
+      "choices": [
+        "They are equal, because the masses are equal.",
+        "That of He is 4 times as great, because it has 4 times as many moles.",
+        "That of CH₄ is 4 times as great, because its molecules are heavier.",
+        "That of He is 16 times as great, because its particles move faster."
+      ],
+      "correctAnswer": 1,
+      "explanation": "For the same mass, moles are inversely related to molar mass. 16/4 = 4, so there are 4 times as many moles of He.",
+      "choiceExplanations": [
+        "Pressure depends on moles, and the numbers of moles are different.",
+        "For the same mass, moles are inversely related to molar mass. 16/4 = 4, so there are 4 times as many moles of He.",
+        "Heavier particles mean fewer moles in the same mass.",
+        "At one temperature, the pressure depends on the number of moles."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Change masses to moles before you compare pressures.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-4-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-4",
+      "title": "Topic 3.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-4-q01",
+        "chem-3-4-q02",
+        "chem-3-4-q03"
+      ]
+    },
+    {
+      "id": "chem-3-4-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-4",
+      "title": "Ideal Gas Law topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-4-q04",
+        "chem-3-4-q05",
+        "chem-3-4-q06",
+        "chem-3-4-q07",
+        "chem-3-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-law": {
+      "id": "the-law",
+      "title": "PV = nRT, in kelvins.",
+      "section": "the-law",
+      "topicId": "chem-3-4"
+    },
+    "relationships": {
+      "id": "relationships",
+      "title": "See what happens when one thing changes.",
+      "section": "relationships",
+      "topicId": "chem-3-4"
+    },
+    "mixtures": {
+      "id": "mixtures",
+      "title": "Each gas in a mixture acts alone.",
+      "section": "mixtures",
+      "topicId": "chem-3-4"
+    }
+  },
+  "assets": {}
+}

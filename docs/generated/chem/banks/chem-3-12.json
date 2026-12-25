@@ -1,0 +1,539 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-12",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 12,
+    "code": "3.12",
+    "title": "Properties of Photons",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to find the energy of a photon from its frequency or wavelength."
+  },
+  "framework": null,
+  "contentRevision": "670f52e5274d64b4",
+  "questions": [
+    {
+      "id": "chem-3-12-q01",
+      "topicId": "chem-3-12",
+      "concept": "two-equations",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Light A has a longer wavelength than light B. Which statement is true?",
+      "choices": [
+        "A has a higher frequency.",
+        "A photon of A has less energy.",
+        "A travels more slowly.",
+        "A photon of A has more energy."
+      ],
+      "correctAnswer": 1,
+      "explanation": "E = hc/λ, so a larger wavelength gives a smaller energy.",
+      "choiceExplanations": [
+        "Frequency and wavelength go in opposite directions.",
+        "E = hc/λ, so a larger wavelength gives a smaller energy.",
+        "All light travels at the same speed in a vacuum.",
+        "A longer wavelength means a lower frequency and so less energy."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Energy goes up with frequency and down with wavelength.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-12-q02",
+      "topicId": "chem-3-12",
+      "concept": "two-equations",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the frequency, in s⁻¹, of light with a wavelength of 3.00 × 10⁻⁷ m? (c = 3.00 × 10⁸ m/s)",
+      "choices": [
+        "1.00 × 10¹⁵",
+        "1.00 × 10⁻¹⁵",
+        "9.00 × 10¹",
+        "1.00 × 10¹"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ν = c/λ = (3.00 × 10⁸)/(3.00 × 10⁻⁷) = 1.00 × 10¹⁵ s⁻¹.",
+      "choiceExplanations": [
+        "ν = c/λ = (3.00 × 10⁸)/(3.00 × 10⁻⁷) = 1.00 × 10¹⁵ s⁻¹.",
+        "This divides λ by c. Divide c by λ.",
+        "This multiplies λ by c.",
+        "Check the exponents: 8 − (−7) = 15."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "When you divide powers of ten, subtract the exponents. Subtracting a negative adds.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-12-q03",
+      "topicId": "chem-3-12",
+      "concept": "transitions",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "An atom gives off a photon. What has happened to one of its electrons?",
+      "choices": [
+        "It has moved to a higher energy level.",
+        "It has left the atom.",
+        "It has turned into light.",
+        "It has moved to a lower energy level."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The atom loses the energy of the gap, and the photon carries it away.",
+      "choiceExplanations": [
+        "This takes in energy, so a photon is absorbed.",
+        "Removing an electron takes energy.",
+        "The electron is still in the atom. Only energy leaves.",
+        "The atom loses the energy of the gap, and the photon carries it away."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Giving off means losing energy, so the electron moves down.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-12-q04",
+      "topicId": "chem-3-12",
+      "concept": "two-equations",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the energy, in joules, of one photon with a frequency of 5.0 × 10¹⁴ s⁻¹? (h = 6.626 × 10⁻³⁴ J·s)",
+      "choices": [
+        "1.3 × 10⁻⁴⁸",
+        "7.5 × 10⁴⁷",
+        "3.3 × 10⁻¹⁹",
+        "3.3 × 10²⁰"
+      ],
+      "correctAnswer": 2,
+      "explanation": "E = hν = (6.626 × 10⁻³⁴)(5.0 × 10¹⁴) = 3.3 × 10⁻¹⁹ J.",
+      "choiceExplanations": [
+        "This divides h by ν. Multiply them.",
+        "This divides ν by h.",
+        "E = hν = (6.626 × 10⁻³⁴)(5.0 × 10¹⁴) = 3.3 × 10⁻¹⁹ J.",
+        "Check the exponents: −34 + 14 = −20, and 33 × 10⁻²⁰ is 3.3 × 10⁻¹⁹."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The energy of a single photon is tiny, so the exponent must be negative.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-12-q05",
+      "topicId": "chem-3-12",
+      "concept": "two-equations",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the energy, in joules, of one photon of light with a wavelength of 400. nm? (h = 6.626 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s)",
+      "choices": [
+        "4.97 × 10⁻²⁸",
+        "4.97 × 10⁻¹⁹",
+        "7.50 × 10¹⁴",
+        "2.65 × 10⁻³¹"
+      ],
+      "correctAnswer": 1,
+      "explanation": "E = hc/λ = (6.626 × 10⁻³⁴)(3.00 × 10⁸)/(4.00 × 10⁻⁷) = 4.97 × 10⁻¹⁹ J.",
+      "choiceExplanations": [
+        "This uses 400 as if it were in meters.",
+        "E = hc/λ = (6.626 × 10⁻³⁴)(3.00 × 10⁸)/(4.00 × 10⁻⁷) = 4.97 × 10⁻¹⁹ J.",
+        "This is the frequency.",
+        "This multiplies h by 400. Use the frequency, c/λ."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Change nanometers to meters before you substitute.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-12-q06",
+      "topicId": "chem-3-12",
+      "concept": "transitions",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "In an atom, the drop from level 3 to level 1 gives off light with a shorter wavelength than the drop from level 2 to level 1. Why?",
+      "choices": [
+        "The gap from 3 to 1 is larger, so the photon carries more energy.",
+        "The gap from 3 to 1 is smaller, so the photon has less energy.",
+        "The electron falls farther, so the photon travels faster.",
+        "The electron in level 3 is heavier than the other one."
+      ],
+      "correctAnswer": 0,
+      "explanation": "More energy means a higher frequency, and a higher frequency means a shorter wavelength.",
+      "choiceExplanations": [
+        "More energy means a higher frequency, and a higher frequency means a shorter wavelength.",
+        "Level 3 is farther from level 1 than level 2 is.",
+        "All photons travel at the same speed.",
+        "All electrons have the same mass."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Go in steps: a larger gap, more energy, a higher frequency, a shorter wavelength.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-12-q07",
+      "topicId": "chem-3-12",
+      "concept": "two-equations",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "It takes 6.0 × 10⁻¹⁹ J to break one bond in a molecule. Which light can break the bond with a single photon? (hc = 1.99 × 10⁻²⁵ J·m)",
+      "choices": [
+        "Light of 500 nm",
+        "Light of 700 nm",
+        "Light of 400 nm",
+        "Light of 300 nm"
+      ],
+      "correctAnswer": 3,
+      "explanation": "At 300 nm, E = (1.99 × 10⁻²⁵)/(3.00 × 10⁻⁷) = 6.6 × 10⁻¹⁹ J, which is more than 6.0 × 10⁻¹⁹ J.",
+      "choiceExplanations": [
+        "Its photons have 4.0 × 10⁻¹⁹ J, which is not enough.",
+        "Its photons have 2.8 × 10⁻¹⁹ J, which is not enough.",
+        "Its photons have 5.0 × 10⁻¹⁹ J, which is not enough.",
+        "At 300 nm, E = (1.99 × 10⁻²⁵)/(3.00 × 10⁻⁷) = 6.6 × 10⁻¹⁹ J, which is more than 6.0 × 10⁻¹⁹ J."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The longest wavelength that works is about 332 nm. Anything longer has too little energy.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-12-q08",
+      "topicId": "chem-3-12",
+      "concept": "transitions",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "An atom has energy levels at 0, 3, and 5 units. Which photon can an atom in the lowest level NOT absorb?",
+      "choices": [
+        "One with 3 units of energy",
+        "One with 5 units of energy",
+        "One with 4 units of energy",
+        "None, because it can absorb any photon"
+      ],
+      "correctAnswer": 2,
+      "explanation": "There is no level at 4 units, so an electron that starts at 0 has nowhere to go.",
+      "choiceExplanations": [
+        "This matches the gap from 0 to 3.",
+        "This matches the gap from 0 to 5.",
+        "There is no level at 4 units, so an electron that starts at 0 has nowhere to go.",
+        "The energy of the photon must match a gap between levels."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "A photon is absorbed whole or not at all. Having more than 3 units is not enough.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-12-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-12",
+      "title": "Topic 3.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-12-q01",
+        "chem-3-12-q02",
+        "chem-3-12-q03"
+      ]
+    },
+    {
+      "id": "chem-3-12-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-12",
+      "title": "Properties of Photons topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-12-q04",
+        "chem-3-12-q05",
+        "chem-3-12-q06",
+        "chem-3-12-q07",
+        "chem-3-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-equations": {
+      "id": "two-equations",
+      "title": "Two equations connect three quantities.",
+      "section": "two-equations",
+      "topicId": "chem-3-12"
+    },
+    "transitions": {
+      "id": "transitions",
+      "title": "A photon matches a gap.",
+      "section": "transitions",
+      "topicId": "chem-3-12"
+    }
+  },
+  "assets": {}
+}

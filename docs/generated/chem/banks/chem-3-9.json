@@ -1,0 +1,579 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-9",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 9,
+    "code": "3.9",
+    "title": "Separation of Solutions and Mixtures",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How chromatography and distillation use attractions to pull a mixture apart."
+  },
+  "framework": null,
+  "contentRevision": "d28512ff5b8d2c10",
+  "questions": [
+    {
+      "id": "chem-3-9-q01",
+      "topicId": "chem-3-9",
+      "concept": "chromatography",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "In a paper chromatogram, a spot moves 3.0 cm, and the solvent moves 7.5 cm. What is the Rf value of the spot?",
+      "choices": [
+        "0.40",
+        "2.5",
+        "4.5",
+        "0.29"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Rf = distance moved by the spot ÷ distance moved by the solvent = 3.0/7.5 = 0.40.",
+      "choiceExplanations": [
+        "Rf = distance moved by the spot ÷ distance moved by the solvent = 3.0/7.5 = 0.40.",
+        "This divides the wrong way. Rf is never greater than 1.",
+        "This subtracts the distances.",
+        "This divides by the sum of the distances."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The solvent always goes at least as far as the spot, so Rf is between 0 and 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-3-9-q02",
+      "topicId": "chem-3-9",
+      "concept": "distillation",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "A mixture of two liquids is distilled. Which liquid is collected first?",
+      "choices": [
+        "The one with the greater density",
+        "The one with the stronger intermolecular forces",
+        "The one with the lower boiling point",
+        "The one with the larger volume"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The liquid with the lower boiling point turns to vapor first and is cooled and collected.",
+      "choiceExplanations": [
+        "Density does not decide the order of boiling.",
+        "Stronger forces mean a higher boiling point.",
+        "The liquid with the lower boiling point turns to vapor first and is cooled and collected.",
+        "The amounts do not decide the order."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Weaker forces, not stronger ones, let a substance boil off first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-9-q03",
+      "topicId": "chem-3-9",
+      "concept": "distillation",
+      "difficulty": "easy",
+      "skill": "question-and-method",
+      "prompt": "Why can filtration not separate the salt from salt water?",
+      "choices": [
+        "Salt reacts with the filter paper.",
+        "The dissolved ions pass through the filter with the water.",
+        "Salt water is a heterogeneous mixture.",
+        "The ions have a lower boiling point than water."
+      ],
+      "correctAnswer": 1,
+      "explanation": "In a solution, the particles are far too small to be caught by a filter.",
+      "choiceExplanations": [
+        "Salt does not react with paper.",
+        "In a solution, the particles are far too small to be caught by a filter.",
+        "Salt water is homogeneous. A filter works on heterogeneous mixtures.",
+        "Ionic compounds have very high boiling points, and filtration does not depend on them."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A filter catches pieces of solid. Dissolved ions are not pieces of solid.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-3-9-q04",
+      "topicId": "chem-3-9",
+      "concept": "chromatography",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the table, which dye is the most polar?",
+      "choices": [
+        "Yellow, because it moved the farthest",
+        "Blue, because it is in the middle",
+        "It is impossible to tell from distances",
+        "Red, because it moved the least"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The paper is the more polar phase. The dye that is held back most is attracted to it most strongly.",
+      "choiceExplanations": [
+        "It was attracted most to the less polar solvent, so it is the least polar.",
+        "The most polar dye is held back the most by the polar paper.",
+        "The distances show which phase each dye prefers.",
+        "The paper is the more polar phase. The dye that is held back most is attracted to it most strongly."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Decide first which phase is polar. Here it is the paper, which does not move.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Paper chromatography with a solvent that is less polar than the paper; the solvent moved 10.0 cm",
+          "columns": [
+            "Dye",
+            "Red",
+            "Yellow",
+            "Blue"
+          ],
+          "rows": [
+            [
+              "Distance moved (cm)",
+              "2.5",
+              "8.0",
+              "5.5"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-9-q05",
+      "topicId": "chem-3-9",
+      "concept": "chromatography",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the table, what would happen to the red dye if the solvent were changed to one that is much more polar?",
+      "choices": [
+        "It would travel farther.",
+        "It would travel less far.",
+        "It would react with the paper.",
+        "It would travel the same distance."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Red is the most polar of the dyes. A more polar solvent attracts it more, so it carries the dye farther.",
+      "choiceExplanations": [
+        "Red is the most polar of the dyes. A more polar solvent attracts it more, so it carries the dye farther.",
+        "A more polar solvent attracts the red dye more strongly than before.",
+        "Chromatography does not depend on a chemical reaction.",
+        "The distance depends on the attraction to the solvent as well as to the paper."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Like attracts like, and now the moving phase is polar too.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Paper chromatography with a solvent that is less polar than the paper; the solvent moved 10.0 cm",
+          "columns": [
+            "Dye",
+            "Red",
+            "Yellow",
+            "Blue"
+          ],
+          "rows": [
+            [
+              "Distance moved (cm)",
+              "2.5",
+              "8.0",
+              "5.5"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-9-q06",
+      "topicId": "chem-3-9",
+      "concept": "distillation",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Hexane (C₆H₁₄, boiling point 69°C) and octane (C₈H₁₈, boiling point 126°C) are separated by distillation. Why does hexane boil at a lower temperature?",
+      "choices": [
+        "Its covalent bonds are weaker.",
+        "It is polar, and octane is not.",
+        "It has fewer electrons, so its dispersion forces are weaker.",
+        "It can form hydrogen bonds, and octane cannot."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Both have only dispersion forces. The smaller molecule is less polarizable and has less surface in contact.",
+      "choiceExplanations": [
+        "Covalent bonds are not broken in boiling.",
+        "Both are nonpolar.",
+        "Both have only dispersion forces. The smaller molecule is less polarizable and has less surface in contact.",
+        "Neither one has H bonded to N, O, or F."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "For two nonpolar molecules, compare size.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-9-q07",
+      "topicId": "chem-3-9",
+      "concept": "chromatography",
+      "difficulty": "hard",
+      "skill": "question-and-method",
+      "prompt": "A student sets up a paper chromatogram, but the starting spot is below the surface of the solvent. What is the most likely result?",
+      "choices": [
+        "The spot moves exactly as far as the solvent does.",
+        "The dye dissolves into the solvent in the container.",
+        "The dye becomes less polar and moves faster.",
+        "The solvent cannot move up the paper."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The spot is washed off into the liquid, so little or none of it is left to climb.",
+      "choiceExplanations": [
+        "The dye leaves the paper before the solvent can carry it up.",
+        "The spot is washed off into the liquid, so little or none of it is left to climb.",
+        "The setup does not change the polarity of the dye.",
+        "The solvent still climbs the paper."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Picture where the dye is when the paper first touches the solvent.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-3-9-q08",
+      "topicId": "chem-3-9",
+      "concept": "chromatography",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A chemist separates a mixture on a column that is packed with a nonpolar solid, using water as the mobile phase. Which substance leaves the column first?",
+      "choices": [
+        "The least polar one, because it is attracted to the solid",
+        "The one with the largest molecules, because it is heaviest",
+        "All of them together, because water carries everything",
+        "The most polar one, because it is attracted to the water"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Water is polar and moves. A polar substance prefers the water and is carried along quickly.",
+      "choiceExplanations": [
+        "This attraction holds it back, so it leaves last.",
+        "The order depends on attractions and not on weight.",
+        "The substances are attracted to the solid by different amounts.",
+        "Water is polar and moves. A polar substance prefers the water and is carried along quickly."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The phases are the reverse of polar paper. Now the moving phase is the polar one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-9-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-9",
+      "title": "Topic 3.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-9-q01",
+        "chem-3-9-q02",
+        "chem-3-9-q03"
+      ]
+    },
+    {
+      "id": "chem-3-9-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-9",
+      "title": "Separation of Solutions and Mixtures topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-9-q04",
+        "chem-3-9-q05",
+        "chem-3-9-q06",
+        "chem-3-9-q07",
+        "chem-3-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "chromatography": {
+      "id": "chromatography",
+      "title": "Chromatography: a race between two attractions.",
+      "section": "chromatography",
+      "topicId": "chem-3-9"
+    },
+    "distillation": {
+      "id": "distillation",
+      "title": "Distillation: boil the weaker one off first.",
+      "section": "distillation",
+      "topicId": "chem-3-9"
+    }
+  },
+  "assets": {}
+}

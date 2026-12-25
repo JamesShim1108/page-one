@@ -1,0 +1,567 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-11",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 11,
+    "code": "3.11",
+    "title": "Spectroscopy and the Electromagnetic Spectrum",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "What different kinds of light do to molecules, and what that tells a chemist."
+  },
+  "framework": null,
+  "contentRevision": "11cb28ffab47d5c0",
+  "questions": [
+    {
+      "id": "chem-3-11-q01",
+      "topicId": "chem-3-11",
+      "concept": "three-regions",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Which change in a molecule is caused by absorbing infrared light?",
+      "choices": [
+        "Its bonds vibrate more.",
+        "It rotates faster.",
+        "An electron moves to a higher level.",
+        "An electron is removed."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Infrared light has the right energy to change the way bonds vibrate.",
+      "choiceExplanations": [
+        "Infrared light has the right energy to change the way bonds vibrate.",
+        "Microwaves cause this change.",
+        "UV-visible light causes this change.",
+        "This takes much more energy."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Match the size of the energy with the size of the change. Infrared is in the middle.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-11-q02",
+      "topicId": "chem-3-11",
+      "concept": "three-regions",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Which region of the spectrum is associated with electrons moving between energy levels?",
+      "choices": [
+        "Microwaves",
+        "Radio waves",
+        "Infrared",
+        "UV-visible"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Electronic transitions need more energy than rotations and vibrations do.",
+      "choiceExplanations": [
+        "This region is associated with rotation.",
+        "Radio waves have even less energy than microwaves.",
+        "This region is associated with vibration.",
+        "Electronic transitions need more energy than rotations and vibrations do."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Of the choices, look for the one with the most energy.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-11-q03",
+      "topicId": "chem-3-11",
+      "concept": "three-regions",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Which list goes from the lowest energy to the highest?",
+      "choices": [
+        "Vibration, rotation, electronic transition",
+        "Rotation, vibration, electronic transition",
+        "Electronic transition, vibration, rotation",
+        "Rotation, electronic transition, vibration"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Microwave, infrared, and UV-visible photons cause these changes, and their energies rise in that order.",
+      "choiceExplanations": [
+        "Rotation takes less energy than vibration.",
+        "Microwave, infrared, and UV-visible photons cause these changes, and their energies rise in that order.",
+        "This goes from the highest to the lowest.",
+        "Vibration takes less energy than an electronic transition."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Put the regions in order first, and then match each one with its change.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-3-11-q04",
+      "topicId": "chem-3-11",
+      "concept": "three-regions",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the table, which statement is correct?",
+      "choices": [
+        "The molecules in sample 1 have electrons that change energy level.",
+        "The bonds in sample 3 vibrate more after it absorbs the light.",
+        "The photons absorbed by sample 3 have the most energy.",
+        "The photons absorbed by sample 1 have the shortest wavelength."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Sample 3 absorbs the shortest wavelength, and photons with a shorter wavelength have more energy.",
+      "choiceExplanations": [
+        "Microwaves cause rotation.",
+        "Visible light moves electrons between levels.",
+        "Sample 3 absorbs the shortest wavelength, and photons with a shorter wavelength have more energy.",
+        "0.010 m is the longest wavelength in the table."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Wavelength and energy go in opposite directions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Light absorbed by three samples",
+          "columns": [
+            "Sample",
+            "Wavelength absorbed",
+            "Region"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.010 m",
+              "Microwave"
+            ],
+            [
+              "2",
+              "5.8 × 10⁻⁶ m",
+              "Infrared"
+            ],
+            [
+              "3",
+              "4.5 × 10⁻⁷ m",
+              "Visible"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-11-q05",
+      "topicId": "chem-3-11",
+      "concept": "using-spectra",
+      "difficulty": "medium",
+      "skill": "question-and-method",
+      "prompt": "A chemist has two pure liquids and wants to know which one contains a C=O bond. Which kind of spectroscopy is the best choice?",
+      "choices": [
+        "Infrared spectroscopy",
+        "Microwave spectroscopy",
+        "Photoelectron spectroscopy",
+        "Mass spectrometry of the elements"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A C=O bond absorbs its own range of infrared light, so the spectrum shows whether it is there.",
+      "choiceExplanations": [
+        "A C=O bond absorbs its own range of infrared light, so the spectrum shows whether it is there.",
+        "This gives information about rotation and shape.",
+        "This is used to find the energies of electrons in atoms.",
+        "This shows the masses of isotopes and not the kinds of bonds."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The question is about a kind of bond, and bonds vibrate.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-3-11-q06",
+      "topicId": "chem-3-11",
+      "concept": "using-spectra",
+      "difficulty": "medium",
+      "skill": "question-and-method",
+      "prompt": "Which question is best answered with UV-visible spectroscopy?",
+      "choices": [
+        "Which isotopes are in a sample of zinc?",
+        "Does a molecule contain an O–H group?",
+        "How many moles of gas are in a tank?",
+        "How strong is a KMnO₄ solution?"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A colored solution absorbs visible light, and the amount absorbed depends on the concentration.",
+      "choiceExplanations": [
+        "This needs a mass spectrum.",
+        "Infrared spectroscopy answers this.",
+        "This needs P, V, and T.",
+        "A colored solution absorbs visible light, and the amount absorbed depends on the concentration."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for color and for “how much.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-3-11-q07",
+      "topicId": "chem-3-11",
+      "concept": "three-regions",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Infrared light makes the bonds in a molecule vibrate more but does not move its electrons to a higher level. Why?",
+      "choices": [
+        "Electrons do not absorb any kind of light.",
+        "An infrared photon has less energy than the electronic gap.",
+        "Infrared photons have too much energy to be absorbed by electrons.",
+        "Electrons are not involved in chemical bonds."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A photon is absorbed only if its energy matches the change. The gaps between electronic levels are larger.",
+      "choiceExplanations": [
+        "Electrons absorb UV-visible light.",
+        "A photon is absorbed only if its energy matches the change. The gaps between electronic levels are larger.",
+        "Infrared photons have less energy than visible ones.",
+        "Bonds are made of shared electrons."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare the size of the photon’s energy with the size of the gap.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-11-q08",
+      "topicId": "chem-3-11",
+      "concept": "using-spectra",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A colorless solution absorbs strongly at 260 nm. What can you conclude?",
+      "choices": [
+        "It does not absorb any light.",
+        "It absorbs visible light only.",
+        "It has electronic transitions in the ultraviolet region.",
+        "Its molecules rotate faster when light shines on them."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Light of 260 nm is ultraviolet, which people cannot see. The solution takes it in and lets visible light through.",
+      "choiceExplanations": [
+        "It absorbs ultraviolet light.",
+        "If it did, it would look colored.",
+        "Light of 260 nm is ultraviolet, which people cannot see. The solution takes it in and lets visible light through.",
+        "Rotation is caused by microwaves."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Colorless means that no visible light is absorbed. Other light may be.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-11-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-11",
+      "title": "Topic 3.11 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-11-q01",
+        "chem-3-11-q02",
+        "chem-3-11-q03"
+      ]
+    },
+    {
+      "id": "chem-3-11-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-11",
+      "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-11-q04",
+        "chem-3-11-q05",
+        "chem-3-11-q06",
+        "chem-3-11-q07",
+        "chem-3-11-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "three-regions": {
+      "id": "three-regions",
+      "title": "Turn, vibrate, or move an electron.",
+      "section": "three-regions",
+      "topicId": "chem-3-11"
+    },
+    "using-spectra": {
+      "id": "using-spectra",
+      "title": "Choose the right tool.",
+      "section": "using-spectra",
+      "topicId": "chem-3-11"
+    }
+  },
+  "assets": {}
+}

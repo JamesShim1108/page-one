@@ -1,0 +1,595 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-8",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 8,
+    "code": "3.8",
+    "title": "Representations of Solutions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to draw a solution so that it shows concentration, ions, and attractions."
+  },
+  "framework": null,
+  "contentRevision": "b46503474b733038",
+  "questions": [
+    {
+      "id": "chem-3-8-q01",
+      "topicId": "chem-3-8",
+      "concept": "show-the-ions",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which drawing best represents K₂S dissolved in water?",
+      "choices": [
+        "K₂S units spread through the water",
+        "Two K⁺ ions for each S²⁻ ion, all apart",
+        "One K⁺ ion for each S²⁻ ion, all apart",
+        "K₂ molecules and S atoms, all apart"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The ions separate, and the subscripts give the ratio.",
+      "choiceExplanations": [
+        "A soluble ionic compound separates into ions.",
+        "The ions separate, and the subscripts give the ratio.",
+        "The formula shows two potassium ions for each sulfide ion.",
+        "The compound separates into ions and not into elements."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check that the charges add to zero: 2(+1) + (−2) = 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-3-8-q02",
+      "topicId": "chem-3-8",
+      "concept": "face-the-right-way",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "In a drawing of Li⁺ dissolved in water, which part of each water molecule should face the ion?",
+      "choices": [
+        "Either end, because water is neutral",
+        "A hydrogen atom",
+        "The bond between O and H",
+        "The oxygen atom"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Oxygen is partly negative, so it is attracted to the positive ion.",
+      "choiceExplanations": [
+        "The molecule is neutral as a whole, but its ends have partial charges.",
+        "Hydrogen is partly positive, so Li⁺ repels it.",
+        "The attraction is between the ion and the partly negative end.",
+        "Oxygen is partly negative, so it is attracted to the positive ion."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Opposite charges attract. Match a cation with the negative end.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-3-8-q03",
+      "topicId": "chem-3-8",
+      "concept": "show-the-ions",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "How should a drawing show ethanol, C₂H₅OH, dissolved in water?",
+      "choices": [
+        "As whole C₂H₅OH molecules among water molecules",
+        "As C₂H₅⁺ ions and OH⁻ ions among water molecules",
+        "As separate C, H, and O atoms among water molecules",
+        "As a layer of ethanol on top of the water"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Ethanol molecules stay whole and spread out among the water molecules.",
+      "choiceExplanations": [
+        "Ethanol molecules stay whole and spread out among the water molecules.",
+        "Ethanol is a molecular compound and does not form ions in water.",
+        "Covalent bonds do not break when a substance dissolves.",
+        "Ethanol mixes completely with water."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "An OH group in a molecule is not a hydroxide ion.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-3-8-q04",
+      "topicId": "chem-3-8",
+      "concept": "show-the-ions",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the table, which lists the drawings from the lowest to the highest concentration?",
+      "choices": [
+        "1, 2, 3",
+        "1, then 2 and 3 together",
+        "3, 1, 2",
+        "2, 1, 3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Particles per 100 mL are 4, 8, and 2, so drawing 3 is the most dilute.",
+      "choiceExplanations": [
+        "Drawing 3 has the largest volume, so its 8 particles are spread out.",
+        "Drawings 2 and 3 have the same number of particles in different volumes.",
+        "Particles per 100 mL are 4, 8, and 2, so drawing 3 is the most dilute.",
+        "This is the order from the highest to the lowest."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Divide by the volume. Counting particles alone is not enough.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Solute particles in three drawings",
+          "columns": [
+            "Drawing",
+            "Solute particles shown",
+            "Volume that the box stands for"
+          ],
+          "rows": [
+            [
+              "1",
+              "4",
+              "100 mL"
+            ],
+            [
+              "2",
+              "8",
+              "100 mL"
+            ],
+            [
+              "3",
+              "8",
+              "400 mL"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-8-q05",
+      "topicId": "chem-3-8",
+      "concept": "show-the-ions",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the table, drawing 1 and drawing 2 show the same solute. What could be done to the solution in drawing 2 to give the concentration in drawing 1?",
+      "choices": [
+        "Take out half of the solution.",
+        "Add more solute.",
+        "Boil off half of the water.",
+        "Add water until the volume doubles."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Drawing 2 is twice as concentrated. Doubling the volume cuts the concentration in half.",
+      "choiceExplanations": [
+        "This leaves the concentration the same.",
+        "This would raise the concentration.",
+        "This would raise the concentration.",
+        "Drawing 2 is twice as concentrated. Doubling the volume cuts the concentration in half."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A smaller sample of the same solution has the same concentration.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Solute particles in three drawings",
+          "columns": [
+            "Drawing",
+            "Solute particles shown",
+            "Volume that the box stands for"
+          ],
+          "rows": [
+            [
+              "1",
+              "4",
+              "100 mL"
+            ],
+            [
+              "2",
+              "8",
+              "100 mL"
+            ],
+            [
+              "3",
+              "8",
+              "400 mL"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-3-8-q06",
+      "topicId": "chem-3-8",
+      "concept": "face-the-right-way",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why does Mg²⁺ attract water molecules more strongly than K⁺ does?",
+      "choices": [
+        "Mg²⁺ has a greater charge and a smaller radius.",
+        "Mg²⁺ forms hydrogen bonds with water.",
+        "Mg²⁺ has more electrons to share with water.",
+        "Mg²⁺ has a greater charge and a larger radius."
+      ],
+      "correctAnswer": 0,
+      "explanation": "By Coulomb’s law, a greater charge and a shorter distance both make the ion-dipole attraction stronger.",
+      "choiceExplanations": [
+        "By Coulomb’s law, a greater charge and a shorter distance both make the ion-dipole attraction stronger.",
+        "Mg²⁺ has no hydrogen, and it is not N, O, or F.",
+        "Mg²⁺ has 10 electrons, and K⁺ has 18.",
+        "Mg²⁺ is much smaller than K⁺."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Check both parts of the statement: the charge and the size.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-8-q07",
+      "topicId": "chem-3-8",
+      "concept": "face-the-right-way",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Energy is needed to separate the ions in solid NaCl. Which interaction makes up for most of this energy when NaCl dissolves in water?",
+      "choices": [
+        "The hydrogen bonds between water molecules",
+        "The attraction between Na⁺ and Cl⁻ ions",
+        "The attraction of ions to water molecules",
+        "The covalent bonds inside water molecules"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Many ion-dipole attractions form around each ion, and they release energy.",
+      "choiceExplanations": [
+        "Some of these must be broken to make room for the ions, which takes energy.",
+        "This is the attraction that has to be overcome.",
+        "Many ion-dipole attractions form around each ion, and they release energy.",
+        "These do not change when a salt dissolves."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Sort the interactions into those that are broken and those that are formed.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-3-8-q08",
+      "topicId": "chem-3-8",
+      "concept": "show-the-ions",
+      "difficulty": "hard",
+      "skill": "models",
+      "prompt": "A drawing shows a solution with 3 Ca²⁺ ions and some NO₃⁻ ions. How many NO₃⁻ ions should it show, and why?",
+      "choices": [
+        "3, because the numbers of ions must be equal",
+        "6, because the total charge must be zero",
+        "9, because each nitrate ion has three oxygen atoms",
+        "2, because the formula is Ca(NO₃)₂"
+      ],
+      "correctAnswer": 1,
+      "explanation": "3 × (+2) = +6, so 6 NO₃⁻ ions are needed to balance the charge.",
+      "choiceExplanations": [
+        "Equal numbers would leave the solution with a positive charge.",
+        "3 × (+2) = +6, so 6 NO₃⁻ ions are needed to balance the charge.",
+        "The subscript 3 is inside the ion and does not count ions.",
+        "The formula gives a ratio of 2 to 1, so 3 Ca²⁺ need more than 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use the ratio 2 to 1, or check that the charges add to zero.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-3-8-quick",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-8",
+      "title": "Topic 3.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-3-8-q01",
+        "chem-3-8-q02",
+        "chem-3-8-q03"
+      ]
+    },
+    {
+      "id": "chem-3-8-quiz",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "topicId": "chem-3-8",
+      "title": "Representations of Solutions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-3-8-q04",
+        "chem-3-8-q05",
+        "chem-3-8-q06",
+        "chem-3-8-q07",
+        "chem-3-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "show-the-ions": {
+      "id": "show-the-ions",
+      "title": "Ions, whole molecules, and counting.",
+      "section": "show-the-ions",
+      "topicId": "chem-3-8"
+    },
+    "face-the-right-way": {
+      "id": "face-the-right-way",
+      "title": "Water turns to face an ion.",
+      "section": "face-the-right-way",
+      "topicId": "chem-3-8"
+    }
+  },
+  "assets": {}
+}

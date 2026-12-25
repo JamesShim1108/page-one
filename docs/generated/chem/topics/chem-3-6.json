@@ -1,0 +1,522 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-6",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 6,
+    "code": "3.6",
+    "title": "Deviation from Ideal Gas Law",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "When and why real gases do not follow PV = nRT exactly."
+  },
+  "framework": null,
+  "contentRevision": "ece2b0e247bdcc6b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-6",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 6,
+    "code": "3.6",
+    "title": "Deviation from Ideal Gas Law",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-6-real-gas",
+        "topicId": "chem-3-6",
+        "term": "Real gas",
+        "definition": "A gas whose particles take up space and attract each other."
+      },
+      {
+        "id": "chem-3-6-ideal-gas",
+        "topicId": "chem-3-6",
+        "term": "Ideal gas",
+        "definition": "A model of a gas with no attractions and no particle volume."
+      }
+    ],
+    "sections": [
+      {
+        "id": "two-reasons",
+        "title": "Two things that the ideal model leaves out.",
+        "conceptTitle": "Two things that the ideal model leaves out.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Why real gases differ",
+            "columns": [
+              "What was left out",
+              "When it matters",
+              "Effect on the measured pressure"
+            ],
+            "rows": [
+              [
+                "Particles attract each other",
+                "Low temperature, near the point where the gas becomes a liquid",
+                "Lower than PV = nRT predicts"
+              ],
+              [
+                "Particles have volume",
+                "Very high pressure",
+                "Higher than PV = nRT predicts"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Attractions: a particle that is about to hit the wall is pulled back by its neighbors, so it hits less hard. When the gas is cold, the particles are slow, and the pull has a greater effect."
+          },
+          {
+            "type": "paragraph",
+            "text": "Volume: at very high pressure the particles are crowded. They have less empty space to move in than the size of the container suggests, so they hit the walls more often."
+          },
+          {
+            "type": "callout",
+            "title": "Which way is the deviation?",
+            "text": "Attractions lower the pressure. Particle volume raises it. Decide which one is more important before you answer."
+          },
+          {
+            "type": "graph",
+            "caption": "PV/(nRT) for one mole of three gases",
+            "alt": "A dashed horizontal line at 1 for an ideal gas. The curve for a gas with strong attractions dips below 1 and then rises above it at high pressure. The curve for a gas with weak attractions rises slowly above 1 from the start.",
+            "window": {
+              "x": [
+                0,
+                900
+              ],
+              "y": [
+                0,
+                2.2
+              ]
+            },
+            "axisLabels": {
+              "x": "P (atm)",
+              "y": "PV/(nRT)"
+            },
+            "ticks": {
+              "x": 200,
+              "y": 0.5
+            },
+            "curves": [
+              {
+                "through": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    100,
+                    0.72
+                  ],
+                  [
+                    200,
+                    0.68
+                  ],
+                  [
+                    350,
+                    0.85
+                  ],
+                  [
+                    500,
+                    1.12
+                  ],
+                  [
+                    700,
+                    1.5
+                  ],
+                  [
+                    880,
+                    1.84
+                  ]
+                ],
+                "label": "strong attractions",
+                "labelAt": 430,
+                "labelPosition": "se"
+              },
+              {
+                "through": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    200,
+                    1.12
+                  ],
+                  [
+                    400,
+                    1.26
+                  ],
+                  [
+                    600,
+                    1.4
+                  ],
+                  [
+                    880,
+                    1.6
+                  ]
+                ],
+                "color": 2,
+                "label": "weak attractions",
+                "labelAt": 420,
+                "labelPosition": "nw"
+              }
+            ],
+            "asymptotes": [
+              {
+                "y": 1
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The curves are simplified, but real gases follow this pattern. Below 1, attractions matter more. Above 1, particle volume matters more."
+          }
+        ],
+        "takeaway": "Cold: attractions, pressure too low. Very high pressure: particle volume, pressure too high."
+      },
+      {
+        "id": "most-ideal",
+        "title": "Which gas is closest to ideal?",
+        "conceptTitle": "Which gas is closest to ideal?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A gas behaves most like an ideal gas at high temperature and low pressure. The particles are fast and far apart, so attractions and volume matter less."
+          },
+          {
+            "type": "paragraph",
+            "text": "The kind of gas matters too. Small, nonpolar particles with few electrons, such as He and H₂, have the weakest attractions. Molecules with hydrogen bonding, such as NH₃ and H₂O, are far from ideal."
+          },
+          {
+            "type": "sort",
+            "title": "Closer to ideal, or farther from it?",
+            "prompt": "Decide how each change affects a real gas.",
+            "bins": [
+              "Closer to ideal",
+              "Farther from ideal"
+            ],
+            "items": [
+              {
+                "text": "The gas is heated.",
+                "bin": 0,
+                "why": "Fast particles are less affected by attractions."
+              },
+              {
+                "text": "The gas is compressed to 500 atm.",
+                "bin": 1,
+                "why": "The particles are crowded, so their volume matters."
+              },
+              {
+                "text": "The gas is cooled until it almost becomes a liquid.",
+                "bin": 1,
+                "why": "Attractions have a strong effect on slow particles."
+              },
+              {
+                "text": "The gas is allowed to expand into a larger container.",
+                "bin": 0,
+                "why": "The particles are farther apart."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Most ideal: hot, low pressure, and weak forces."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Say which reason, and which way",
+        "body": "“Because it is a real gas” does not earn a point. Name the attraction or the particle volume, and say how it changes the collisions with the walls.",
+        "transferQuestion": "Why is the pressure of NH₃ at 240 K lower than PV = nRT predicts?",
+        "feedback": "NH₃ molecules attract each other through hydrogen bonding. At a low temperature they move slowly, so the attractions make them hit the walls less often and less hard."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "When and why real gases do not follow PV = nRT exactly.",
+    "minutes": 7,
+    "learningGoals": [
+      "3.6.A Explain the relationship among non-ideal behaviors of gases, interparticle forces, and/or volumes."
+    ],
+    "bigIdea": "The ideal gas law leaves out two things: attractions between particles, and the space that the particles take up. When either one matters, the law is off.",
+    "context": "Look back at the four ideas in Topic 3.5. Two of them are not quite true for real gases."
+  },
+  "bankPath": "chem/banks/chem-3-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {}
+}

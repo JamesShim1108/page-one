@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("3.7", [
+  question(
+    "what-is-a-solution",
+    5,
+    "easy",
+    "What is the molarity of a solution that contains 0.60 mol of KNO₃ in 1.5 L of solution?",
+    [
+      ["0.40 M", null],
+      ["0.90 M", "This multiplies. Molarity is moles divided by liters."],
+      ["2.5 M", "This divides liters by moles."],
+      ["0.60 M", "This is the number of moles and not the concentration."],
+    ],
+    "C",
+    "0.60 mol ÷ 1.5 L = 0.40 M.",
+    "Moles go on top, and liters of solution go on the bottom.",
+  ),
+  question(
+    "ions-and-dilution",
+    5,
+    "easy",
+    "What is the concentration of Cl⁻ in 0.30 M MgCl₂?",
+    [
+      ["0.15 M", "There are two Cl⁻ ions for each formula unit, so multiply by 2."],
+      ["0.30 M", "This is the concentration of Mg²⁺."],
+      ["0.60 M", null],
+      ["0.90 M", "This counts all of the ions. The question asks only about Cl⁻."],
+    ],
+    "B",
+    "Each MgCl₂ gives two Cl⁻ ions, so the concentration is 2 × 0.30 = 0.60 M.",
+    "Use the subscript in the formula to count the ions.",
+  ),
+  question(
+    "what-is-a-solution",
+    1,
+    "easy",
+    "Which of these is a solution?",
+    [
+      ["Sand stirred into water", "The sand settles, so the parts are different."],
+      ["Oil shaken with water", "Oil and water separate into layers."],
+      ["Chicken soup with rice", "Different spoonfuls hold different things."],
+      ["Clean, dry air", null],
+    ],
+    "B",
+    "Air is a homogeneous mixture of gases. A solution does not have to be a liquid.",
+    "Ask whether every part of the mixture is the same.",
+  ),
+  question(
+    "ions-and-dilution",
+    5,
+    "medium",
+    "A student dilutes 25.0 mL of 8.0 M HNO₃ to a final volume of 200.0 mL. What is the new concentration?",
+    [
+      [
+        "0.89 M",
+        "This uses 225 mL as the final volume. The solution was diluted to 200.0 mL.",
+      ],
+      ["1.0 M", null],
+      ["1.6 M", "Check the ratio: 25.0/200.0 = 1/8."],
+      [
+        "64 M",
+        "This multiplies by 8. Adding water makes the solution less concentrated.",
+      ],
+    ],
+    "A",
+    "M₂ = (8.0 M)(25.0 mL)/(200.0 mL) = 1.0 M.",
+    "“To” 200.0 mL gives the final volume, so nothing is added to it.",
+  ),
+  question(
+    "making-one",
+    2,
+    "medium",
+    "Which procedure gives exactly 100.0 mL of a 1.00 M NaCl solution? (Molar mass of NaCl = 58.44 g/mol)",
+    [
+      ["Dissolve 5.844 g in some water, and add water to the 100.0 mL mark.", null],
+      [
+        "Add 5.844 g to exactly 100.0 mL of water in a beaker and stir well.",
+        "The final volume is not exactly 100.0 mL, because the solute takes up space.",
+      ],
+      [
+        "Dissolve 58.44 g in some water, and add water to the 100.0 mL mark.",
+        "This is 1.00 mol in 0.1000 L, or 10.0 M.",
+      ],
+      [
+        "Fill the flask to the 100.0 mL mark, and then add 5.844 g of the solid.",
+        "The level would rise above the mark.",
+      ],
+    ],
+    "B",
+    "0.1000 L × 1.00 M = 0.100 mol, which is 5.844 g. Filling to the mark at the end gives the right volume of solution.",
+    "Molarity uses the volume of the solution and not the volume of the water.",
+  ),
+  question(
+    "making-one",
+    5,
+    "medium",
+    "What mass of glucose (180.16 g/mol) is needed to make 500.0 mL of a 0.200 M solution?",
+    [
+      ["36.0 g", "This is the mass for 1 L."],
+      ["90.1 g", "This is 0.500 mol, which leaves out the molarity."],
+      ["18.0 g", null],
+      ["9.01 g", "Moles = 0.200 × 0.5000 = 0.100."],
+    ],
+    "A",
+    "Moles = 0.200 M × 0.5000 L = 0.100 mol, and 0.100 × 180.16 = 18.0 g.",
+    "Change milliliters to liters, and use both the molarity and the volume.",
+  ),
+  question(
+    "ions-and-dilution",
+    6,
+    "hard",
+    "A student wants 1.0 M HCl but adds water past the mark on the flask. The student then removes solution until the level is at the mark. What is the concentration of the solution?",
+    [
+      [
+        "1.0 M, because the volume is now correct",
+        "Some HCl was removed along with the water.",
+      ],
+      [
+        "More than 1.0 M, because water was removed",
+        "Solution was removed, and not only water.",
+      ],
+      [
+        "Exactly 0 M, because the solution must be thrown away",
+        "The flask still holds HCl.",
+      ],
+      ["Less than 1.0 M, because the solution was already too dilute", null],
+    ],
+    "A",
+    "The extra water lowered the concentration. Taking out some of the solution does not change its concentration.",
+    "Removing part of a solution changes the amount and not the concentration.",
+  ),
+  question(
+    "ions-and-dilution",
+    5,
+    "hard",
+    "A student mixes 100. mL of 0.20 M NaCl with 100. mL of 0.20 M CaCl₂. What is the concentration of Cl⁻ in the mixture?",
+    [
+      ["0.20 M", "CaCl₂ gives two Cl⁻ ions, so the answer is larger."],
+      ["0.30 M", null],
+      ["0.40 M", "This is the concentration of Cl⁻ in the CaCl₂ solution before mixing."],
+      ["0.60 M", "This adds the two concentrations. The volume also doubled."],
+    ],
+    "D",
+    "Moles of Cl⁻ = 0.020 + 2(0.020) = 0.060 mol. The volume is 0.200 L, so the concentration is 0.30 M.",
+    "Add moles, and not molarities. Then divide by the total volume.",
+  ),
+]);

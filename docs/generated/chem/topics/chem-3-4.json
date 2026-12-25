@@ -1,0 +1,481 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-3",
+    "courseId": "chem",
+    "number": 3,
+    "title": "Properties of Substances and Mixtures",
+    "period": "AP Exam weighting 18–22%",
+    "status": "ready",
+    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "quizzes": [
+      {
+        "id": "chem-3-practice",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-3",
+            "questionIds": [
+              "chem-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-10",
+            "questionIds": [
+              "chem-3-10-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-6",
+            "questionIds": [
+              "chem-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-12",
+            "questionIds": [
+              "chem-3-12-q05"
+            ]
+          },
+          {
+            "topicId": "chem-3-8",
+            "questionIds": [
+              "chem-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-1",
+            "questionIds": [
+              "chem-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-4",
+            "questionIds": [
+              "chem-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-11",
+            "questionIds": [
+              "chem-3-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-9",
+            "questionIds": [
+              "chem-3-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-3-5",
+            "questionIds": [
+              "chem-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-3-13",
+            "questionIds": [
+              "chem-3-13-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-2",
+            "questionIds": [
+              "chem-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-3-7",
+            "questionIds": [
+              "chem-3-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-3-1-quiz",
+        "title": "Intermolecular and Interparticle Forces topic quiz"
+      },
+      {
+        "id": "chem-3-2-quiz",
+        "title": "Properties of Solids topic quiz"
+      },
+      {
+        "id": "chem-3-3-quiz",
+        "title": "Solids, Liquids, and Gases topic quiz"
+      },
+      {
+        "id": "chem-3-4-quiz",
+        "title": "Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-5-quiz",
+        "title": "Kinetic Molecular Theory topic quiz"
+      },
+      {
+        "id": "chem-3-6-quiz",
+        "title": "Deviation from Ideal Gas Law topic quiz"
+      },
+      {
+        "id": "chem-3-7-quiz",
+        "title": "Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-8-quiz",
+        "title": "Representations of Solutions topic quiz"
+      },
+      {
+        "id": "chem-3-9-quiz",
+        "title": "Separation of Solutions and Mixtures topic quiz"
+      },
+      {
+        "id": "chem-3-10-quiz",
+        "title": "Solubility topic quiz"
+      },
+      {
+        "id": "chem-3-11-quiz",
+        "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+      },
+      {
+        "id": "chem-3-12-quiz",
+        "title": "Properties of Photons topic quiz"
+      },
+      {
+        "id": "chem-3-13-quiz",
+        "title": "Beer-Lambert Law topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "chem-3-1",
+      "courseId": "chem",
+      "unitId": "chem-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Intermolecular and Interparticle Forces",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The attractions between particles, where they come from, and how strong they are."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-3-frq-1",
+        "title": "Two gases in one tank",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-3-frq-2",
+        "title": "How purple is it?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-3-4",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Ideal Gas Law",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How pressure, volume, temperature, and amount of a gas are related."
+  },
+  "framework": null,
+  "contentRevision": "658835e0f8b351dc",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-3-4",
+    "courseId": "chem",
+    "unitId": "chem-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Ideal Gas Law",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-3-4-ideal-gas-law",
+        "topicId": "chem-3-4",
+        "term": "Ideal gas law",
+        "definition": "PV = nRT, which relates the pressure, volume, amount, and temperature of a gas."
+      },
+      {
+        "id": "chem-3-4-partial-pressure",
+        "topicId": "chem-3-4",
+        "term": "Partial pressure",
+        "definition": "The pressure of one gas in a mixture."
+      },
+      {
+        "id": "chem-3-4-mole-fraction",
+        "topicId": "chem-3-4",
+        "term": "Mole fraction",
+        "definition": "The moles of one substance divided by the total moles."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-law",
+        "title": "PV = nRT, in kelvins.",
+        "conceptTitle": "PV = nRT, in kelvins.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "P is pressure in atmospheres, V is volume in liters, n is the number of moles, and T is temperature in kelvins. R is 0.08206 L·atm/(mol·K). The units of R tell you which units to use."
+          },
+          {
+            "type": "order",
+            "title": "How many moles are in 6.00 L of gas at 27°C and 2.05 atm?",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Change the temperature to kelvins: 27 + 273 = 300 K",
+              "Solve the equation for n: n = PV/RT",
+              "Substitute: n = (2.05)(6.00)/(0.08206 × 300)",
+              "Calculate: n = 0.500 mol"
+            ],
+            "why": "Forgetting kelvins is the most common mistake. With 27 in place of 300, the answer would be 11 times too large."
+          },
+          {
+            "type": "paragraph",
+            "text": "When only some quantities change, compare before and after: P₁V₁/(n₁T₁) = P₂V₂/(n₂T₂). Cross out whatever stays the same."
+          }
+        ],
+        "takeaway": "Always change to kelvins first."
+      },
+      {
+        "id": "relationships",
+        "title": "See what happens when one thing changes.",
+        "conceptTitle": "See what happens when one thing changes.",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Pressure and volume of 1.00 mol of gas",
+            "alt": "A curve that falls from upper left to lower right and levels off. A slider changes the temperature. At a higher temperature the curve moves up and to the right.",
+            "window": {
+              "x": [
+                0,
+                60
+              ],
+              "y": [
+                0,
+                5
+              ]
+            },
+            "axisLabels": {
+              "x": "V (L)",
+              "y": "P (atm)"
+            },
+            "ticks": {
+              "x": 10,
+              "y": 1
+            },
+            "sliders": [
+              {
+                "name": "T",
+                "label": "Temperature (K)",
+                "min": 150,
+                "max": 600,
+                "step": 50,
+                "value": 300
+              }
+            ],
+            "functions": [
+              {
+                "expr": "0.08206*T/x",
+                "domain": [
+                  1,
+                  60
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "At a constant temperature, pressure and volume are inversely related. Double one, and the other is cut in half. At a constant pressure, volume is proportional to the kelvin temperature."
+          },
+          {
+            "type": "sort",
+            "title": "What happens?",
+            "prompt": "Each change is made to a sample of an ideal gas.",
+            "bins": [
+              "Pressure goes up",
+              "Pressure goes down",
+              "Pressure stays the same"
+            ],
+            "items": [
+              {
+                "text": "The gas is heated in a rigid tank.",
+                "bin": 0,
+                "why": "V and n are constant, so P is proportional to T."
+              },
+              {
+                "text": "The volume doubles at a constant temperature.",
+                "bin": 1,
+                "why": "P and V are inversely related."
+              },
+              {
+                "text": "More gas is added to a rigid tank.",
+                "bin": 0,
+                "why": "P is proportional to n."
+              },
+              {
+                "text": "Both the volume and the kelvin temperature double.",
+                "bin": 2,
+                "why": "The two changes cancel."
+              }
+            ]
+          }
+        ],
+        "takeaway": "P and V are inverse. P and T, V and T, and P and n go together."
+      },
+      {
+        "id": "mixtures",
+        "title": "Each gas in a mixture acts alone.",
+        "conceptTitle": "Each gas in a mixture acts alone.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a mixture, each gas has a partial pressure, the pressure that it would have if it were alone in the container. The total pressure is the sum: P(total) = P(A) + P(B) + …"
+          },
+          {
+            "type": "paragraph",
+            "text": "The mole fraction of gas A is X(A) = moles of A ÷ total moles. Its partial pressure is P(A) = X(A) · P(total)."
+          },
+          {
+            "type": "paragraph",
+            "text": "A tank holds 2.0 mol of He and 6.0 mol of Ne at 4.0 atm. The mole fraction of He is 2.0/8.0 = 0.25, so its partial pressure is 0.25 × 4.0 = 1.0 atm. Neon has the other 3.0 atm."
+          },
+          {
+            "type": "callout",
+            "title": "Moles count, and mass does not",
+            "text": "Neon atoms are five times as heavy as helium atoms. That does not affect the pressure. Only the number of particles does."
+          }
+        ],
+        "takeaway": "Share of the moles = share of the pressure."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Lab",
+        "title": "Find a molar mass from a gas",
+        "body": "Weigh a sample of gas and measure its P, V, and T. PV = nRT gives the moles, and mass divided by moles gives the molar mass.",
+        "transferQuestion": "0.500 mol of an unknown gas has a mass of 22.0 g. What is its molar mass, and which common gas could it be?",
+        "feedback": "22.0 g ÷ 0.500 mol = 44.0 g/mol, which matches CO₂."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How pressure, volume, temperature, and amount of a gas are related.",
+    "minutes": 11,
+    "learningGoals": [
+      "3.4.A Explain the relationship between the macroscopic properties of a sample of gas or mixture of gases using the ideal gas law."
+    ],
+    "bigIdea": "One equation, PV = nRT, describes nearly every gas under ordinary conditions. It does not matter which gas it is.",
+    "context": "Gas particles are far apart and hardly affect each other. That is why one equation works for all of them."
+  },
+  "bankPath": "chem/banks/chem-3-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Chemistry Unit 3 overview",
+      "url": "https://fiveable.me/ap-chem/unit-3",
+      "note": "Checked for common mistakes, such as using Celsius in the gas law or reversing Rf values."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Chemistry Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics."
+    }
+  ],
+  "assets": {}
+}
