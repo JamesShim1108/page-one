@@ -1,0 +1,700 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-8",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 8,
+    "code": "3.8",
+    "title": "Operant Conditioning",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How consequences make a behavior more or less likely, and why timing matters."
+  },
+  "framework": null,
+  "contentRevision": "8b322280798bee7b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-3-8",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 8,
+    "code": "3.8",
+    "title": "Operant Conditioning",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-3-8-operant-conditioning",
+        "topicId": "psych-3-8",
+        "term": "Operant conditioning",
+        "definition": "Learning in which consequences make a behavior more or less likely."
+      },
+      {
+        "id": "psych-3-8-law-of-effect",
+        "topicId": "psych-3-8",
+        "term": "Law of Effect",
+        "definition": "The rule that rewarded behaviors are more likely to be repeated."
+      },
+      {
+        "id": "psych-3-8-positive-reinforcement",
+        "topicId": "psych-3-8",
+        "term": "Positive reinforcement",
+        "definition": "Adding something pleasant, which makes a behavior more likely."
+      },
+      {
+        "id": "psych-3-8-negative-reinforcement",
+        "topicId": "psych-3-8",
+        "term": "Negative reinforcement",
+        "definition": "Taking away something unpleasant, which makes a behavior more likely."
+      },
+      {
+        "id": "psych-3-8-positive-punishment",
+        "topicId": "psych-3-8",
+        "term": "Positive punishment",
+        "definition": "Adding something unpleasant, which makes a behavior less likely."
+      },
+      {
+        "id": "psych-3-8-negative-punishment",
+        "topicId": "psych-3-8",
+        "term": "Negative punishment",
+        "definition": "Taking away something pleasant, which makes a behavior less likely."
+      },
+      {
+        "id": "psych-3-8-primary-reinforcer",
+        "topicId": "psych-3-8",
+        "term": "Primary reinforcer",
+        "definition": "A reinforcer that meets a basic need, such as food."
+      },
+      {
+        "id": "psych-3-8-secondary-reinforcer",
+        "topicId": "psych-3-8",
+        "term": "Secondary reinforcer",
+        "definition": "A reinforcer that gets its value from being linked with something else."
+      },
+      {
+        "id": "psych-3-8-shaping",
+        "topicId": "psych-3-8",
+        "term": "Shaping",
+        "definition": "Rewarding steps that get closer and closer to a goal behavior."
+      },
+      {
+        "id": "psych-3-8-instinctive-drift",
+        "topicId": "psych-3-8",
+        "term": "Instinctive drift",
+        "definition": "The return of a trained animal to its natural behavior."
+      },
+      {
+        "id": "psych-3-8-continuous-reinforcement",
+        "topicId": "psych-3-8",
+        "term": "Continuous reinforcement",
+        "definition": "Rewarding every correct response."
+      },
+      {
+        "id": "psych-3-8-partial-reinforcement",
+        "topicId": "psych-3-8",
+        "term": "Partial reinforcement",
+        "definition": "Rewarding only some responses."
+      },
+      {
+        "id": "psych-3-8-superstitious-behavior",
+        "topicId": "psych-3-8",
+        "term": "Superstitious behavior",
+        "definition": "A behavior that was reinforced by chance."
+      },
+      {
+        "id": "psych-3-8-learned-helplessness",
+        "topicId": "psych-3-8",
+        "term": "Learned helplessness",
+        "definition": "Giving up after bad events that could not be controlled."
+      }
+    ],
+    "sections": [
+      {
+        "id": "consequences",
+        "title": "Two questions sort every consequence.",
+        "conceptTitle": "Two questions sort every consequence.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Law of Effect says that behaviors with good results are more likely to be repeated, and behaviors with bad results are less likely."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ask two questions. Does the behavior increase or decrease? An increase means reinforcement, and a decrease means punishment. Is something added or taken away? Added is positive, and taken away is negative."
+          },
+          {
+            "type": "table",
+            "caption": "Four kinds of consequences",
+            "columns": [
+              "Effect",
+              "Something is added (positive)",
+              "Something is taken away (negative)"
+            ],
+            "rows": [
+              [
+                "Behavior increases (reinforcement)",
+                "A dog gets a treat for sitting, and it sits more",
+                "A seat belt alarm stops when you buckle up, and you buckle up more"
+              ],
+              [
+                "Behavior decreases (punishment)",
+                "A driver gets a ticket, and speeds less",
+                "A teenager loses the car keys, and comes home late less"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Positive does not mean good",
+            "text": "Think of a plus sign and a minus sign. Negative reinforcement is not punishment. It makes a behavior more likely by taking away something unpleasant."
+          },
+          {
+            "type": "sort",
+            "title": "Which consequence?",
+            "prompt": "Ask the two questions about each example.",
+            "bins": [
+              "Positive reinforcement",
+              "Negative reinforcement",
+              "Positive punishment",
+              "Negative punishment"
+            ],
+            "items": [
+              {
+                "text": "Taking aspirin ends Joe’s headache, so he takes it sooner next time.",
+                "bin": 1,
+                "why": "The pain is taken away, and the behavior increases."
+              },
+              {
+                "text": "Ada’s screen time is cut after she skips chores, and she skips fewer.",
+                "bin": 3,
+                "why": "Screen time is taken away, and skipping decreases."
+              },
+              {
+                "text": "A class earns a sticker for each quiet minute, and gets quieter.",
+                "bin": 0,
+                "why": "A sticker is added, and quiet increases."
+              },
+              {
+                "text": "Ben touches a hot pan, is burned, and does not touch it again.",
+                "bin": 2,
+                "why": "Pain is added, and touching decreases."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Increase or decrease tells you reinforcement or punishment. Added or taken away tells you positive or negative."
+      },
+      {
+        "id": "reinforcers-and-shaping",
+        "title": "Kinds of reinforcers, and shaping.",
+        "conceptTitle": "Kinds of reinforcers, and shaping.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A primary reinforcer meets a basic need, such as food or warmth. A secondary reinforcer has value because it was linked with something else. Money, grades, and praise are examples."
+          },
+          {
+            "type": "paragraph",
+            "text": "Learners can also discriminate and generalize. A child may tell jokes only to the aunt who laughs, which is discrimination. A child who is praised for saying “please” at home may start saying it at school, which is generalization."
+          },
+          {
+            "type": "paragraph",
+            "text": "Shaping builds a new behavior by rewarding successive approximations, steps that get closer and closer to the goal. To teach a dog to roll over, reward it for lying down, then for turning on its side, and then for the full roll."
+          },
+          {
+            "type": "paragraph",
+            "text": "Biology sets limits. In instinctive drift, a trained animal slips back into its natural behavior. Raccoons that were taught to drop coins in a box began to rub the coins together, as they rub food."
+          }
+        ],
+        "takeaway": "Shaping rewards small steps. Instinctive drift shows that biology has limits."
+      },
+      {
+        "id": "schedules",
+        "title": "When to reinforce.",
+        "conceptTitle": "When to reinforce.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Continuous reinforcement rewards every correct response. Learning is quick, but the behavior stops quickly when the rewards stop. Partial reinforcement rewards only some responses. Learning is slower, but the behavior lasts much longer."
+          },
+          {
+            "type": "table",
+            "caption": "Partial schedules",
+            "columns": [
+              "Schedule",
+              "When the reward comes",
+              "Pattern of responses"
+            ],
+            "rows": [
+              [
+                "Fixed ratio",
+                "After a set number of responses, such as a free drink after 10 purchases",
+                "High, with a short pause after the reward"
+              ],
+              [
+                "Variable ratio",
+                "After a changing number of responses, as on a slot machine",
+                "High and steady"
+              ],
+              [
+                "Fixed interval",
+                "For the first response after a set time, such as a quiz every Friday",
+                "Slow, and then fast as the time comes near"
+              ],
+              [
+                "Variable interval",
+                "For the first response after a changing time, such as checking for a text message",
+                "Slow and steady"
+              ]
+            ]
+          },
+          {
+            "type": "graph",
+            "caption": "Total responses over time on four schedules (invented data for practice)",
+            "alt": "Four rising lines. Variable ratio is the steepest and is straight. Fixed ratio is almost as steep, with small steps. Variable interval is lower and straight. Fixed interval rises in scallops, flat after each reward and steep before the next.",
+            "window": {
+              "x": [
+                0,
+                13
+              ],
+              "y": [
+                0,
+                100
+              ]
+            },
+            "axisLabels": {
+              "x": "minutes",
+              "y": "responses"
+            },
+            "ticks": {
+              "x": 3,
+              "y": 20
+            },
+            "height": 360,
+            "curves": [
+              {
+                "through": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    10,
+                    95
+                  ]
+                ],
+                "label": "VR",
+                "labelAt": 10,
+                "labelPosition": "e"
+              },
+              {
+                "through": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1.6,
+                    18
+                  ],
+                  [
+                    2.4,
+                    19
+                  ],
+                  [
+                    4,
+                    37
+                  ],
+                  [
+                    4.8,
+                    38
+                  ],
+                  [
+                    6.4,
+                    56
+                  ],
+                  [
+                    7.2,
+                    57
+                  ],
+                  [
+                    8.8,
+                    75
+                  ],
+                  [
+                    9.6,
+                    76
+                  ]
+                ],
+                "color": 2,
+                "label": "FR",
+                "labelAt": 9.6,
+                "labelPosition": "e"
+              },
+              {
+                "through": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    12,
+                    48
+                  ]
+                ],
+                "color": 4,
+                "label": "VI",
+                "labelAt": 12,
+                "labelPosition": "n"
+              },
+              {
+                "through": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    4,
+                    11
+                  ],
+                  [
+                    6,
+                    12
+                  ],
+                  [
+                    7,
+                    15
+                  ],
+                  [
+                    8,
+                    22
+                  ],
+                  [
+                    10,
+                    23
+                  ],
+                  [
+                    11,
+                    26
+                  ],
+                  [
+                    12,
+                    33
+                  ]
+                ],
+                "color": 3,
+                "label": "FI",
+                "labelAt": 12,
+                "labelPosition": "s"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In the graph, the letters stand for the schedules: VR is variable ratio, FR is fixed ratio, VI is variable interval, and FI is fixed interval. A steeper line means faster responding."
+          },
+          {
+            "type": "callout",
+            "title": "Count or clock?",
+            "text": "Ratio schedules count responses. Interval schedules watch the clock. Fixed means that you can predict the reward, and variable means that you cannot."
+          }
+        ],
+        "takeaway": "Ratio schedules give faster responding. Variable schedules give steadier responding."
+      },
+      {
+        "id": "strange-results",
+        "title": "When learning goes wrong.",
+        "conceptTitle": "When learning goes wrong.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Superstitious behavior is reinforced by chance. A player wears red socks and wins, and then wears them to every game. The socks did not cause the win, but wearing them was followed by something good."
+          },
+          {
+            "type": "paragraph",
+            "text": "Learned helplessness is giving up after bad events that you cannot control. A student who fails several times whatever he does may stop trying, even when a new class gives him a real chance."
+          }
+        ],
+        "takeaway": "Superstitions come from chance rewards. Helplessness comes from a lack of control."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "Classical or operant?",
+        "body": "Ask what the learner does. In classical conditioning, the response is automatic, such as drooling or fear, and the signal comes first. In operant conditioning, the learner acts, and the consequence comes after.",
+        "transferQuestion": "A dog drools when it sees its leash. It also brings the leash to its owner, because this leads to a walk. Which is which?",
+        "feedback": "Drooling is an automatic response to a signal, so it is classical. Bringing the leash is an action with a consequence, so it is operant."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-unit-3",
+      "albert-unit-3"
+    ],
+    "summary": "How consequences make a behavior more or less likely, and why timing matters.",
+    "minutes": 13,
+    "learningGoals": [
+      "3.8.A Explain how operant conditioning applies to behavior and mental processes."
+    ],
+    "bigIdea": "Behavior depends on what happens after it. Reinforcement makes a behavior more likely, and punishment makes it less likely.",
+    "context": "In classical conditioning, a signal comes before an automatic response. In operant conditioning, a consequence comes after something that a person or animal does."
+  },
+  "bankPath": "psych/banks/psych-3-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-unit-3",
+      "label": "Fiveable: AP Psych Unit 3 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-3",
+      "note": "Checked for common mistakes, such as confusing negative reinforcement with punishment."
+    },
+    {
+      "id": "albert-unit-3",
+      "label": "Albert: AP Psychology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-psychology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of all nine topics."
+    }
+  ],
+  "assets": {}
+}

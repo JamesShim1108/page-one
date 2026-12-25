@@ -4,7 +4,7 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 and 2 are ready, and three more units are on the way.",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
@@ -18,19 +18,306 @@
     "number": 3,
     "title": "Development and Learning",
     "period": "AP Exam weighting 15–25%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    {
+      "id": "psych-3-2",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 2,
+      "code": "3.2",
+      "title": "Physical Development Across the Lifespan",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How bodies change from before birth through old age, and what that means for behavior."
+    },
+    {
+      "id": "psych-3-3",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 3,
+      "code": "3.3",
+      "title": "Gender and Sexual Orientation",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How sex and gender influence the way people are raised and develop."
+    },
+    {
+      "id": "psych-3-4",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 4,
+      "code": "3.4",
+      "title": "Cognitive Development Across the Lifespan",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How thinking changes from infancy to old age, in stages and with help from others."
+    },
+    {
+      "id": "psych-3-5",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 5,
+      "code": "3.5",
+      "title": "Communication and Language Development",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "What language is made of, and how children learn it so quickly."
+    },
+    {
+      "id": "psych-3-6",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 6,
+      "code": "3.6",
+      "title": "Social-Emotional Development Across the Lifespan",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How relationships, culture, and questions about identity shape people through life."
+    },
+    {
+      "id": "psych-3-7",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 7,
+      "code": "3.7",
+      "title": "Classical Conditioning",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How one event comes to signal another, and why a song can make you hungry."
+    },
+    {
+      "id": "psych-3-8",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 8,
+      "code": "3.8",
+      "title": "Operant Conditioning",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How consequences make a behavior more or less likely, and why timing matters."
+    },
+    {
+      "id": "psych-3-9",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 9,
+      "code": "3.9",
+      "title": "Social, Cognitive, and Neurological Factors in Learning",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Learning by watching, by sudden insight, and without showing it yet."
+    }
+  ]
 }

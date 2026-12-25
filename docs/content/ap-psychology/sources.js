@@ -62,4 +62,22 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-psychology-unit-2-cheat-sheet/",
     note: "Checked for coverage of all eight topics.",
   },
+  {
+    id: "fiveable-unit-3",
+    label: "Fiveable: AP Psych Unit 3 overview",
+    url: "https://fiveable.me/ap-psych-revised/unit-3",
+    note: "Checked for common mistakes, such as confusing negative reinforcement with punishment.",
+  },
+  {
+    id: "fiveable-3-4",
+    label: "Fiveable: AP Psych 3.4, Cognitive Development Across the Lifespan",
+    url: "https://fiveable.me/ap-psych-revised/unit-3/4-cognitive-development-across-the-lifespan/study-guide/nn5a70iS0lJuR8RR",
+    note: "Checked for how Piaget and Vygotsky are compared.",
+  },
+  {
+    id: "albert-unit-3",
+    label: "Albert: AP Psychology Unit 3 cheat sheet",
+    url: "https://www.albert.io/blog/ap-psychology-unit-3-cheat-sheet/",
+    note: "Checked for coverage of all nine topics.",
+  },
 ];

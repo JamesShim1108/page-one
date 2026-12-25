@@ -1,0 +1,609 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-4",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Cognitive Development Across the Lifespan",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How thinking changes from infancy to old age, in stages and with help from others."
+  },
+  "framework": null,
+  "contentRevision": "e3eeb57dbfb8f50a",
+  "questions": [
+    {
+      "id": "psych-3-4-q01",
+      "topicId": "psych-3-4",
+      "concept": "piagets-stages",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A baby watches a toy being covered with a cloth and then pulls the cloth away to find it. What has the baby developed?",
+      "choices": [
+        "Conservation",
+        "Egocentrism",
+        "Formal operational thought",
+        "Object permanence"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The baby knows that the toy still exists, although it is out of sight.",
+      "choiceExplanations": [
+        "Conservation is about amounts that change shape.",
+        "This is difficulty taking another person’s point of view.",
+        "This is abstract thinking and comes much later.",
+        "The baby knows that the toy still exists, although it is out of sight."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Object permanence is about whether a thing still exists. Conservation is about how much there is.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-4-q02",
+      "topicId": "psych-3-4",
+      "concept": "schemas",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A toddler who knows the word “car” points to a truck and says “car.” What is this an example of?",
+      "choices": [
+        "Assimilation",
+        "Accommodation",
+        "Scaffolding",
+        "Animism"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The child fits something new into a schema that already exists.",
+      "choiceExplanations": [
+        "The child fits something new into a schema that already exists.",
+        "The child has not changed the category. The truck was placed in the old one.",
+        "No one is giving help that fades.",
+        "The child does not say that the truck has feelings."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "If the schema stays the same, it is assimilation. If it changes, it is accommodation.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-4-q03",
+      "topicId": "psych-3-4",
+      "concept": "vygotsky",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A teacher gives detailed hints at first and then fewer hints as a student improves. What is the teacher doing?",
+      "choices": [
+        "Assimilating",
+        "Conserving",
+        "Scaffolding",
+        "Imprinting"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Scaffolding is support that fits the learner and is taken away as skill grows.",
+      "choiceExplanations": [
+        "This is something a learner does with new information.",
+        "Conservation is an understanding about amounts.",
+        "Scaffolding is support that fits the learner and is taken away as skill grows.",
+        "This is seen in some young animals."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The sign of scaffolding is help that fades.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-4-q04",
+      "topicId": "psych-3-4",
+      "concept": "piagets-stages",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "During a phone call, Grandma asks four-year-old Max whether he is wearing a hat. Max nods. Which characteristic of Piaget’s preoperational stage does this show?",
+      "choices": [
+        "Animism",
+        "Egocentrism",
+        "Lack of conservation",
+        "Lack of object permanence"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Max does not realize that his grandmother cannot see him, so he has trouble with her point of view.",
+      "choiceExplanations": [
+        "Max does not say that an object has feelings.",
+        "Max does not realize that his grandmother cannot see him, so he has trouble with her point of view.",
+        "No amount is changing shape here.",
+        "This is resolved in the sensorimotor stage."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Egocentrism is about viewpoint. It does not mean that Max is selfish.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-4-q05",
+      "topicId": "psych-3-4",
+      "concept": "schemas",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Priya thought that all birds could fly. After reading about penguins, she decides that some birds cannot. Which process does this show?",
+      "choices": [
+        "Assimilation",
+        "Animism",
+        "Object permanence",
+        "Accommodation"
+      ],
+      "correctAnswer": 3,
+      "explanation": "She changed her schema for birds to fit new information.",
+      "choiceExplanations": [
+        "Her idea of a bird changed. Assimilation would leave it the same.",
+        "This is a belief that objects have feelings.",
+        "This is about things that are out of sight.",
+        "She changed her schema for birds to fit new information."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the category itself is different after the experience.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-4-q06",
+      "topicId": "psych-3-4",
+      "concept": "piagets-stages",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "Based on the table, which statement is best supported?",
+      "choices": [
+        "No four-year-olds understand conservation.",
+        "All children understand conservation by age 8.",
+        "Conservation becomes more common between ages 4 and 10.",
+        "Children learn conservation suddenly at age 7."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The percentage rises at every age in the table, from 12 to 95.",
+      "choiceExplanations": [
+        "Twelve percent of them gave the correct answer.",
+        "At age 8, 17 percent still did not.",
+        "The percentage rises at every age in the table, from 12 to 95.",
+        "The percentages rise gradually with age."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Read the numbers and not the theory. The rise is gradual, although Piaget described separate stages.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Children who said that a rolled-out piece of clay had “the same amount” as before (data made up for practice)",
+          "columns": [
+            "Age",
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "rows": [
+            [
+              "Percent",
+              "12",
+              "45",
+              "83",
+              "95"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-3-4-q07",
+      "topicId": "psych-3-4",
+      "concept": "vygotsky",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Sam can add two-digit numbers alone. He can multiply with a tutor’s help, and he cannot do algebra even with help. Which is in his zone of proximal development?",
+      "choices": [
+        "Adding two-digit numbers",
+        "Multiplying",
+        "Algebra",
+        "Both adding and algebra"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The zone holds tasks that a learner can do with help but not yet alone.",
+      "choiceExplanations": [
+        "He can already do this alone.",
+        "The zone holds tasks that a learner can do with help but not yet alone.",
+        "He cannot do this even with help.",
+        "One is too easy, and the other is too hard."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The hardest task is not the best one. The zone is just past what the learner can do alone.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-4-q08",
+      "topicId": "psych-3-4",
+      "concept": "adulthood",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Compared with her performance at age 25, a healthy 75-year-old is most likely to do about as well on a test of",
+      "choices": [
+        "vocabulary.",
+        "speed in solving new puzzles.",
+        "reaction time.",
+        "remembering a list of random numbers quickly."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Vocabulary is part of crystallized intelligence, which stays fairly stable.",
+      "choiceExplanations": [
+        "Vocabulary is part of crystallized intelligence, which stays fairly stable.",
+        "This is fluid intelligence, which tends to decline.",
+        "Reaction time slows with age.",
+        "Tasks that need speed and new material usually get harder."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Crystallized means built up over years. Fluid means quick and new.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-4-q09",
+      "topicId": "psych-3-4",
+      "concept": "piagets-stages",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "A child says that a row of five coins has more coins when it is spread out. When it is pushed together again, she says that the numbers are equal. Which two concepts has she not mastered?",
+      "choices": [
+        "Object permanence and scaffolding",
+        "Animism and theory of mind",
+        "Assimilation and accommodation",
+        "Conservation and reversibility"
+      ],
+      "correctAnswer": 3,
+      "explanation": "She thinks that spreading out the row changes the number, and she does not use the fact that it can be pushed back.",
+      "choiceExplanations": [
+        "She knows that the coins exist, and scaffolding is something that a helper provides.",
+        "Neither one is about number.",
+        "These are processes that people use at every age.",
+        "She thinks that spreading out the row changes the number, and she does not use the fact that it can be pushed back."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Two ideas are missing: the amount stays the same, and the action can be undone.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-4-q10",
+      "topicId": "psych-3-4",
+      "concept": "piagets-stages",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Later researchers found that babies look longer when a hidden object seems to have vanished, at ages younger than Piaget had proposed. How does this affect his theory?",
+      "choices": [
+        "It shows that object permanence never develops.",
+        "It suggests that he underestimated what young babies understand.",
+        "It proves that the order of his stages is reversed.",
+        "It shows that babies learn only from other people."
+      ],
+      "correctAnswer": 1,
+      "explanation": "If babies are surprised by a vanished object, they may understand object permanence earlier than he thought.",
+      "choiceExplanations": [
+        "Longer looking suggests that babies expected the object to be there.",
+        "If babies are surprised by a vanished object, they may understand object permanence earlier than he thought.",
+        "The finding is about timing and not about the order.",
+        "The finding does not compare ways of learning."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Match the size of the claim to the evidence. The ages may be wrong even if the order is right.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-3-4-quick",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-4",
+      "title": "Topic 3.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-3-4-q01",
+        "psych-3-4-q02",
+        "psych-3-4-q03"
+      ]
+    },
+    {
+      "id": "psych-3-4-quiz",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-4",
+      "title": "Cognitive Development Across the Lifespan topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-3-4-q04",
+        "psych-3-4-q05",
+        "psych-3-4-q06",
+        "psych-3-4-q07",
+        "psych-3-4-q08",
+        "psych-3-4-q09",
+        "psych-3-4-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "schemas": {
+      "id": "schemas",
+      "title": "Building and changing schemas.",
+      "section": "schemas",
+      "topicId": "psych-3-4"
+    },
+    "piagets-stages": {
+      "id": "piagets-stages",
+      "title": "Piaget’s four stages.",
+      "section": "piagets-stages",
+      "topicId": "psych-3-4"
+    },
+    "vygotsky": {
+      "id": "vygotsky",
+      "title": "Vygotsky: learning with other people.",
+      "section": "vygotsky",
+      "topicId": "psych-3-4"
+    },
+    "adulthood": {
+      "id": "adulthood",
+      "title": "Thinking in adulthood.",
+      "section": "adulthood",
+      "topicId": "psych-3-4"
+    }
+  },
+  "assets": {}
+}

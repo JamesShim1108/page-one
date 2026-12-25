@@ -1,0 +1,548 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-4",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Cognitive Development Across the Lifespan",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How thinking changes from infancy to old age, in stages and with help from others."
+  },
+  "framework": null,
+  "contentRevision": "e3eeb57dbfb8f50a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-3-4",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Cognitive Development Across the Lifespan",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-3-4-assimilation",
+        "topicId": "psych-3-4",
+        "term": "Assimilation",
+        "definition": "Fitting new information into an existing schema."
+      },
+      {
+        "id": "psych-3-4-accommodation",
+        "topicId": "psych-3-4",
+        "term": "Accommodation",
+        "definition": "Changing a schema, or making a new one, to fit new information."
+      },
+      {
+        "id": "psych-3-4-object-permanence",
+        "topicId": "psych-3-4",
+        "term": "Object permanence",
+        "definition": "Knowing that things exist even when they cannot be seen."
+      },
+      {
+        "id": "psych-3-4-conservation",
+        "topicId": "psych-3-4",
+        "term": "Conservation",
+        "definition": "Knowing that an amount stays the same when its shape changes."
+      },
+      {
+        "id": "psych-3-4-reversibility",
+        "topicId": "psych-3-4",
+        "term": "Reversibility",
+        "definition": "Knowing that an action can be undone."
+      },
+      {
+        "id": "psych-3-4-egocentrism",
+        "topicId": "psych-3-4",
+        "term": "Egocentrism",
+        "definition": "Difficulty seeing things from another person’s point of view."
+      },
+      {
+        "id": "psych-3-4-animism",
+        "topicId": "psych-3-4",
+        "term": "Animism",
+        "definition": "The belief that objects have feelings and thoughts."
+      },
+      {
+        "id": "psych-3-4-theory-of-mind",
+        "topicId": "psych-3-4",
+        "term": "Theory of mind",
+        "definition": "Understanding that other people have their own thoughts and beliefs."
+      },
+      {
+        "id": "psych-3-4-zone-of-proximal-development",
+        "topicId": "psych-3-4",
+        "term": "Zone of proximal development",
+        "definition": "Tasks that a learner can do with help but not yet alone."
+      },
+      {
+        "id": "psych-3-4-scaffolding",
+        "topicId": "psych-3-4",
+        "term": "Scaffolding",
+        "definition": "Help that fits the learner and is taken away as skill grows."
+      },
+      {
+        "id": "psych-3-4-dementia",
+        "topicId": "psych-3-4",
+        "term": "Dementia",
+        "definition": "A decline in memory and thinking that interferes with daily life."
+      }
+    ],
+    "sections": [
+      {
+        "id": "schemas",
+        "title": "Building and changing schemas.",
+        "conceptTitle": "Building and changing schemas.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Jean Piaget proposed that children build schemas, which are mental frameworks for organizing what they know. New experiences change schemas in two ways."
+          },
+          {
+            "type": "paragraph",
+            "text": "Assimilation fits something new into a schema you already have. A toddler who has a pet dog sees a horse and says “dog.” Accommodation changes the schema, or makes a new one, to fit the new thing. When she learns the word “horse,” she has two categories."
+          },
+          {
+            "type": "sort",
+            "title": "Assimilation or accommodation?",
+            "prompt": "Decide whether the person keeps the old schema or changes it.",
+            "bins": [
+              "Assimilation",
+              "Accommodation"
+            ],
+            "items": [
+              {
+                "text": "A child calls every round fruit an apple.",
+                "bin": 0,
+                "why": "New fruit is placed in the old category."
+              },
+              {
+                "text": "A child learns that whales are mammals and not fish.",
+                "bin": 1,
+                "why": "The categories themselves change."
+              },
+              {
+                "text": "A driver used to a car learns to steer a boat, which turns more slowly.",
+                "bin": 1,
+                "why": "The old way of steering has to change."
+              },
+              {
+                "text": "A guitar player picks up a ukulele and strums it in the same way.",
+                "bin": 0,
+                "why": "The old schema works without a change."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Assimilation adds to a schema. Accommodation changes the schema."
+      },
+      {
+        "id": "piagets-stages",
+        "title": "Piaget’s four stages.",
+        "conceptTitle": "Piaget’s four stages.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "psych-conservation",
+            "caption": "A conservation task, drawn by Page One.",
+            "look": {
+              "ask": "Cover the right side. What would a five-year-old say about the tall glass?",
+              "answer": "Most would say that it has more water, because the level is higher. They look at one feature, the height, and miss that the glass is narrower."
+            },
+            "alt": "Two identical glasses hold the same amount of water. The water from one glass is poured into a tall, thin glass, where the level is higher. A label says that the amount is the same."
+          },
+          {
+            "type": "table",
+            "caption": "Stages of cognitive development",
+            "columns": [
+              "Stage",
+              "Usual age",
+              "What is new or missing"
+            ],
+            "rows": [
+              [
+                "Sensorimotor",
+                "Birth to about 2",
+                "Learns by sensing and moving. Object permanence develops: things still exist when they are out of sight."
+              ],
+              [
+                "Preoperational",
+                "About 2 to 7",
+                "Uses words and pretends. Does not yet understand conservation or reversibility. Shows egocentrism and animism."
+              ],
+              [
+                "Concrete operational",
+                "About 7 to 11",
+                "Thinks logically about real things. Understands conservation. Has trouble with abstract ideas."
+              ],
+              [
+                "Formal operational",
+                "About 12 and up",
+                "Thinks about abstract and hypothetical ideas. Not everyone reaches this stage."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Conservation is knowing that an amount stays the same when its shape changes. Most five-year-olds say that the tall glass in the picture has more water. They also have trouble with reversibility: they do not think of pouring the water back."
+          },
+          {
+            "type": "paragraph",
+            "text": "Egocentrism is difficulty seeing things from another person’s point of view. It does not mean selfishness. A child who nods during a phone call assumes that the listener can see. Animism is the belief that objects have feelings, as when a child says that the sun is tired."
+          },
+          {
+            "type": "paragraph",
+            "text": "During the preoperational stage, children also begin to develop a theory of mind, the understanding that other people have their own thoughts, which may be wrong."
+          },
+          {
+            "type": "order",
+            "title": "Which comes first?",
+            "prompt": "Put these abilities in the order in which Piaget said they appear.",
+            "steps": [
+              "Looks for a toy that is hidden under a blanket",
+              "Pretends that a banana is a telephone",
+              "Knows that flattening a ball of clay does not change how much clay there is",
+              "Reasons about what would happen if there were no gravity"
+            ],
+            "why": "These show object permanence, symbols, conservation, and hypothetical thinking, one from each stage."
+          }
+        ],
+        "takeaway": "Object permanence, then symbols, then conservation, then abstract thinking."
+      },
+      {
+        "id": "vygotsky",
+        "title": "Vygotsky: learning with other people.",
+        "conceptTitle": "Vygotsky: learning with other people.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Lev Vygotsky put more weight on other people and on culture. The zone of proximal development is the range of tasks that a learner cannot do alone but can do with help. Teaching works best inside this zone."
+          },
+          {
+            "type": "paragraph",
+            "text": "Scaffolding is help that fits the learner and is taken away as the learner improves. A parent holds the back of a bicycle, then touches it lightly, and then lets go."
+          },
+          {
+            "type": "callout",
+            "title": "Compare the two",
+            "text": "Piaget saw a child as a scientist who discovers things. Vygotsky saw a child as an apprentice who learns beside someone more skilled."
+          }
+        ],
+        "takeaway": "The zone is what you can do with help. Scaffolding is the help, and it fades."
+      },
+      {
+        "id": "adulthood",
+        "title": "Thinking in adulthood.",
+        "conceptTitle": "Thinking in adulthood.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Crystallized intelligence, which is knowledge and vocabulary, stays fairly stable through adulthood. Fluid intelligence, which is quick reasoning about new problems, tends to decline."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dementia is a group of disorders in which memory and thinking decline enough to interfere with daily life. It is not a normal part of aging."
+          }
+        ],
+        "takeaway": "With age, fluid ability tends to fall, and crystallized ability holds steady."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Learn better",
+        "title": "Find your own zone",
+        "body": "Practice helps most when it is neither too easy nor far too hard. If you get every question right, move up a level. If you miss nearly all of them, use a worked example first. The example is your scaffold.",
+        "transferQuestion": "A student can solve a problem only while looking at a worked example. Is it in the zone of proximal development?",
+        "feedback": "Yes. The student can do it with support and not yet alone. The next step is to try one with part of the example covered."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-unit-3",
+      "fiveable-3-4",
+      "albert-unit-3"
+    ],
+    "summary": "How thinking changes from infancy to old age, in stages and with help from others.",
+    "minutes": 12,
+    "learningGoals": [
+      "3.4.A Explain how theories of cognitive development apply to behavior and mental processes."
+    ],
+    "bigIdea": "Children do not simply know less than adults. According to Piaget, they think in a different way at each stage.",
+    "context": "Topic 2.2 introduced schemas. Here you see where schemas come from, and how a child’s thinking grows with experience and with other people."
+  },
+  "bankPath": "psych/banks/psych-3-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-unit-3",
+      "label": "Fiveable: AP Psych Unit 3 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-3",
+      "note": "Checked for common mistakes, such as confusing negative reinforcement with punishment."
+    },
+    {
+      "id": "fiveable-3-4",
+      "label": "Fiveable: AP Psych 3.4, Cognitive Development Across the Lifespan",
+      "url": "https://fiveable.me/ap-psych-revised/unit-3/4-cognitive-development-across-the-lifespan/study-guide/nn5a70iS0lJuR8RR",
+      "note": "Checked for how Piaget and Vygotsky are compared."
+    },
+    {
+      "id": "albert-unit-3",
+      "label": "Albert: AP Psychology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-psychology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of all nine topics."
+    }
+  ],
+  "assets": {
+    "psych-conservation": {
+      "id": "psych-conservation",
+      "title": "A conservation task",
+      "file": "content/ap-psychology/assets/conservation-1000.webp",
+      "width": 1000,
+      "height": 560,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-psychology/assets/conservation-640.webp",
+          "width": 640,
+          "height": 358
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,616 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-6",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 6,
+    "code": "3.6",
+    "title": "Social-Emotional Development Across the Lifespan",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How relationships, culture, and questions about identity shape people through life."
+  },
+  "framework": null,
+  "contentRevision": "55ba93eb3986c284",
+  "questions": [
+    {
+      "id": "psych-3-6-q01",
+      "topicId": "psych-3-6",
+      "concept": "parenting-attachment",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Mr. Ruiz sets a clear bedtime, explains the reason, and listens when his children disagree. Which parenting style is this?",
+      "choices": [
+        "Authoritarian",
+        "Permissive",
+        "Authoritative",
+        "Avoidant"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Clear rules together with reasons and warmth are the signs of authoritative parenting.",
+      "choiceExplanations": [
+        "An authoritarian parent gives orders without explaining or listening.",
+        "A permissive parent sets few rules.",
+        "Clear rules together with reasons and warmth are the signs of authoritative parenting.",
+        "This is an attachment style and not a parenting style."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The two names look alike. The authoritarian parent says, “Because I said so.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-6-q02",
+      "topicId": "psych-3-6",
+      "concept": "parenting-attachment",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A toddler cries when her father leaves, runs to him when he returns, and soon goes back to her blocks. Which attachment style does she show?",
+      "choices": [
+        "Secure",
+        "Avoidant",
+        "Anxious",
+        "Disorganized"
+      ],
+      "correctAnswer": 0,
+      "explanation": "She is upset at the separation but is comforted quickly when he returns.",
+      "choiceExplanations": [
+        "She is upset at the separation but is comforted quickly when he returns.",
+        "An avoidant child would ignore her father when he returned.",
+        "An anxious child would stay upset and be hard to comfort.",
+        "A disorganized child shows no clear pattern."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look at the reunion. Crying when a parent leaves is normal for a secure child.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-6-q03",
+      "topicId": "psych-3-6",
+      "concept": "peers",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Dana has a small stain on her shirt and is sure that the whole school will notice. What is this an example of?",
+      "choices": [
+        "The personal fable",
+        "Parallel play",
+        "A social clock",
+        "The imaginary audience"
+      ],
+      "correctAnswer": 3,
+      "explanation": "She believes that everyone is watching her.",
+      "choiceExplanations": [
+        "This is a belief that you are unique or safe from harm.",
+        "This is children playing side by side.",
+        "This is a culture’s idea of the right age for events.",
+        "She believes that everyone is watching her."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Being watched is the audience. Being the exception is the fable.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-6-q04",
+      "topicId": "psych-3-6",
+      "concept": "ecological-systems",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A factory moves Lee’s father to the night shift, so Lee sees him less. Which system does the factory’s decision belong to?",
+      "choices": [
+        "Microsystem",
+        "Exosystem",
+        "Mesosystem",
+        "Chronosystem"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The exosystem holds settings that the child is not part of but that still affect the child.",
+      "choiceExplanations": [
+        "Lee does not deal with the factory directly.",
+        "The exosystem holds settings that the child is not part of but that still affect the child.",
+        "This is a link between two parts of Lee’s own circle, such as home and school.",
+        "This is about time and major life changes and not about a workplace."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Lee never goes to the factory, but its decision changes his life.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-6-q05",
+      "topicId": "psych-3-6",
+      "concept": "psychosocial-stages",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Nine-year-old Omar feels proud when he finishes projects and upset when classmates do better. Which psychosocial conflict fits his age?",
+      "choices": [
+        "Industry and inferiority",
+        "Identity and role confusion",
+        "Initiative and guilt",
+        "Generativity and stagnation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In elementary school, children compare their skills with those of others and ask whether they are good at things.",
+      "choiceExplanations": [
+        "In elementary school, children compare their skills with those of others and ask whether they are good at things.",
+        "This is the main conflict of adolescence.",
+        "This is the main conflict of the preschool years.",
+        "This is the main conflict of middle adulthood."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Use his age and his concern. A school-age child who cares about skill is facing industry and inferiority.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-6-q06",
+      "topicId": "psych-3-6",
+      "concept": "identity",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Rosa has always planned to run her family’s bakery and has never thought about any other job. Which identity status is this?",
+      "choices": [
+        "Achievement",
+        "Moratorium",
+        "Foreclosure",
+        "Diffusion"
+      ],
+      "correctAnswer": 2,
+      "explanation": "She is committed, but she has not explored.",
+      "choiceExplanations": [
+        "Achievement comes after exploring different options.",
+        "In moratorium, a person is exploring and has not decided.",
+        "She is committed, but she has not explored.",
+        "In diffusion, a person has made no commitment."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask two questions: has she explored, and has she committed? Here the answers are no and yes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-6-q07",
+      "topicId": "psych-3-6",
+      "concept": "parenting-attachment",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "Which conclusion do the data in the table best support?",
+      "choices": [
+        "The monkeys preferred whichever mother gave milk.",
+        "Contact comfort mattered more to the monkeys than food did.",
+        "The monkeys did not need any food from the mothers.",
+        "Wire mothers gave less milk than cloth mothers."
+      ],
+      "correctAnswer": 1,
+      "explanation": "When the wire mother gave the milk, the monkeys still spent 16 hours a day with the cloth one.",
+      "choiceExplanations": [
+        "They stayed with the cloth mother even when the wire one gave milk.",
+        "When the wire mother gave the milk, the monkeys still spent 16 hours a day with the cloth one.",
+        "They still went to the mother that gave milk. The table shows time and not need.",
+        "The table does not show amounts of milk."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The second row is the key test, because it separates food from comfort.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Mean hours a day that infant monkeys spent with each “mother” (data made up for practice)",
+          "columns": [
+            "Which one gave milk",
+            "Cloth mother",
+            "Wire mother"
+          ],
+          "rows": [
+            [
+              "Cloth",
+              "17",
+              "1"
+            ],
+            [
+              "Wire",
+              "16",
+              "2"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-3-6-q08",
+      "topicId": "psych-3-6",
+      "concept": "peers",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Two toddlers sit in the same sandbox. Each fills a bucket and does not talk to the other. Which kind of play is this?",
+      "choices": [
+        "Pretend play",
+        "The personal fable",
+        "Secure attachment",
+        "Parallel play"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They play side by side without joining in with each other.",
+      "choiceExplanations": [
+        "They are not acting out roles.",
+        "This is a belief that some adolescents have.",
+        "This describes a bond with a caregiver.",
+        "They play side by side without joining in with each other."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Parallel lines run side by side and do not meet.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-6-q09",
+      "topicId": "psych-3-6",
+      "concept": "psychosocial-stages",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "At 24, Jo has finished college, shares an apartment, changes jobs often, and does not yet feel like a full adult. Jo’s aunt says, “At your age I was married.” Which two concepts does this show?",
+      "choices": [
+        "Foreclosure and the imaginary audience",
+        "Emerging adulthood and the social clock",
+        "Generativity and the exosystem",
+        "Industry and secure attachment"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Jo is between adolescence and settled adult roles. The aunt has an idea of the right age to marry.",
+      "choiceExplanations": [
+        "Jo has not committed early, and there is no sign of feeling watched.",
+        "Jo is between adolescence and settled adult roles. The aunt has an idea of the right age to marry.",
+        "Generativity belongs to middle adulthood, and no indirect setting is described.",
+        "Industry belongs to elementary school, and no caregiver bond is described."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Take the two people one at a time. Jo describes a period of life, and the aunt describes a timetable.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-6-q10",
+      "topicId": "psych-3-6",
+      "concept": "identity",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A study finds that adults with four or more adverse childhood experiences are more likely to have heart disease. Which statement is the best interpretation?",
+      "choices": [
+        "Everyone with four or more such experiences will develop heart disease.",
+        "Heart disease in adults causes stressful childhoods.",
+        "They are linked to a higher risk, but not everyone is affected.",
+        "Childhood experiences have no effect on physical health."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The finding compares groups. It shows a difference in risk and not what will happen to any one person.",
+      "choiceExplanations": [
+        "A higher risk is not a certainty.",
+        "The childhood events came first.",
+        "The finding compares groups. It shows a difference in risk and not what will happen to any one person.",
+        "The study found a relationship with heart disease."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“More likely” is about a group. Avoid choices that say “everyone” or “no.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-3-6-quick",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-6",
+      "title": "Topic 3.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-3-6-q01",
+        "psych-3-6-q02",
+        "psych-3-6-q03"
+      ]
+    },
+    {
+      "id": "psych-3-6-quiz",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-6",
+      "title": "Social-Emotional Development Across the Lifespan topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-3-6-q04",
+        "psych-3-6-q05",
+        "psych-3-6-q06",
+        "psych-3-6-q07",
+        "psych-3-6-q08",
+        "psych-3-6-q09",
+        "psych-3-6-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "ecological-systems": {
+      "id": "ecological-systems",
+      "title": "Circles of influence.",
+      "section": "ecological-systems",
+      "topicId": "psych-3-6"
+    },
+    "parenting-attachment": {
+      "id": "parenting-attachment",
+      "title": "Parenting styles and attachment.",
+      "section": "parenting-attachment",
+      "topicId": "psych-3-6"
+    },
+    "peers": {
+      "id": "peers",
+      "title": "Peers, from side-by-side play to an imaginary audience.",
+      "section": "peers",
+      "topicId": "psych-3-6"
+    },
+    "psychosocial-stages": {
+      "id": "psychosocial-stages",
+      "title": "Eight questions across a lifetime.",
+      "section": "psychosocial-stages",
+      "topicId": "psych-3-6"
+    },
+    "identity": {
+      "id": "identity",
+      "title": "Finding an identity, and facing hard experiences.",
+      "section": "identity",
+      "topicId": "psych-3-6"
+    }
+  },
+  "assets": {}
+}

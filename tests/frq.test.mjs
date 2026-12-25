@@ -21,7 +21,7 @@ const COURSES = {
   "ap-calculus-bc": [1, 2, 3, 4],
   "ap-chemistry": [1, 2],
   "ap-environmental-science": [1, 2],
-  "ap-psychology": [1, 2],
+  "ap-psychology": [1, 2, 3],
 };
 
 test("every kit free-response question is complete and labeled as original", async () => {

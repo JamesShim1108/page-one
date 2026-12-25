@@ -1,0 +1,601 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-1",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Themes and Methods in Developmental Psychology",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "The big questions about how people change, and two ways to study them."
+  },
+  "framework": null,
+  "contentRevision": "74a58e1dba3bc113",
+  "questions": [
+    {
+      "id": "psych-3-1-q01",
+      "topicId": "psych-3-1",
+      "concept": "two-designs",
+      "difficulty": "easy",
+      "skill": "research-methods",
+      "prompt": "A researcher tests groups of 20-year-olds, 40-year-olds, and 60-year-olds in the same month and compares their scores. Which design is this?",
+      "choices": [
+        "Longitudinal study",
+        "Case study",
+        "Cross-sectional study",
+        "Experiment"
+      ],
+      "correctAnswer": 2,
+      "explanation": "People of different ages are compared at one time.",
+      "choiceExplanations": [
+        "A longitudinal study tests the same people as they get older.",
+        "A case study looks closely at one person or a small group.",
+        "People of different ages are compared at one time.",
+        "Nobody was assigned to a condition, and age cannot be assigned."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the same people are tested again. Here each age group is made up of different people.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-3-1-q02",
+      "topicId": "psych-3-1",
+      "concept": "three-themes",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Which question is about the theme of stability and change?",
+      "choices": [
+        "Is a talkative child still talkative as an adult?",
+        "Do twins raised apart have similar interests?",
+        "Does thinking develop in separate stages?",
+        "How does poor nutrition affect growth?"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It asks whether a trait lasts from childhood into adulthood.",
+      "choiceExplanations": [
+        "It asks whether a trait lasts from childhood into adulthood.",
+        "This is about nature and nurture.",
+        "This is about continuous and discontinuous development.",
+        "This is about the influence of the environment."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Stability and change follows one trait over time and does not ask where the trait came from.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-1-q03",
+      "topicId": "psych-3-1",
+      "concept": "two-designs",
+      "difficulty": "easy",
+      "skill": "research-methods",
+      "prompt": "What is one advantage of a longitudinal study over a cross-sectional study?",
+      "choices": [
+        "It can be finished more quickly.",
+        "It shows how the same individuals change.",
+        "It proves that age causes the changes.",
+        "It keeps participants from dropping out."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Because the same people are tested each time, their earlier and later scores can be compared directly.",
+      "choiceExplanations": [
+        "Following people for years takes much longer.",
+        "Because the same people are tested each time, their earlier and later scores can be compared directly.",
+        "Age is not assigned, so neither design proves a cause.",
+        "Dropping out is a common problem in longitudinal studies."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Following people over time is strong evidence of change, but it is still not an experiment.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-3-1-q04",
+      "topicId": "psych-3-1",
+      "concept": "three-themes",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A theorist says that children move through four distinct ways of thinking, always in the same order. Which view of development is this?",
+      "choices": [
+        "Continuous",
+        "Stable",
+        "Cross-sectional",
+        "Discontinuous"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Distinct stages in a fixed order are like the steps of a staircase, which is discontinuous development.",
+      "choiceExplanations": [
+        "Continuous development is gradual, with no separate steps.",
+        "Stability means that a trait does not change.",
+        "This is a research design and not a view of development.",
+        "Distinct stages in a fixed order are like the steps of a staircase, which is discontinuous development."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Distinct” and “stages” point to steps. A continuous view would describe a smooth ramp.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-1-q05",
+      "topicId": "psych-3-1",
+      "concept": "two-designs",
+      "difficulty": "medium",
+      "skill": "research-methods",
+      "prompt": "In one year, a study finds that 75-year-olds are slower than 25-year-olds at sending text messages. Which alternative explanation is a cohort effect?",
+      "choices": [
+        "Fingers become less flexible with age.",
+        "The older group grew up without cell phones.",
+        "Some participants dropped out of the study.",
+        "The 25-year-olds practiced the test beforehand."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A cohort effect comes from growing up in a different time and not from being older.",
+      "choiceExplanations": [
+        "This is an effect of aging itself.",
+        "A cohort effect comes from growing up in a different time and not from being older.",
+        "Dropping out is a problem in longitudinal studies.",
+        "This is not related to when the groups were born."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the explanation would still hold for people who turn 75 in the future.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-3-1-q06",
+      "topicId": "psych-3-1",
+      "concept": "two-designs",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "The table shows results from two studies of memory. What do the results suggest?",
+      "choices": [
+        "Memory improves between the ages of 30 and 70.",
+        "Memory does not change at all with age.",
+        "The first study may overstate the effect of aging.",
+        "The longitudinal study tested a different group at each age."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The drop is 14 points in the cross-sectional study and 5 points in the longitudinal one. Cohort differences may add to the first.",
+      "choiceExplanations": [
+        "Both designs show lower scores at age 70.",
+        "The longitudinal scores fall from 41 to 36.",
+        "The drop is 14 points in the cross-sectional study and 5 points in the longitudinal one. Cohort differences may add to the first.",
+        "It tests the same people each time."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the size of the drop in each row, and ask what else differs between the age groups.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Mean memory scores, out of 50 (data made up for practice)",
+          "columns": [
+            "Design",
+            "Age 30",
+            "Age 50",
+            "Age 70"
+          ],
+          "rows": [
+            [
+              "Cross-sectional",
+              "42",
+              "36",
+              "28"
+            ],
+            [
+              "Longitudinal",
+              "41",
+              "40",
+              "36"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-3-1-q07",
+      "topicId": "psych-3-1",
+      "concept": "three-themes",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Researchers compare the reading skills of identical twins who were raised in different homes. Which theme are they studying?",
+      "choices": [
+        "Nature and nurture",
+        "Stability and change",
+        "Continuous and discontinuous stages",
+        "Cohort effects"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The twins share their genes but not their homes, so the study helps separate heredity from environment.",
+      "choiceExplanations": [
+        "The twins share their genes but not their homes, so the study helps separate heredity from environment.",
+        "They do not follow the twins over time.",
+        "They do not ask whether reading develops in steps.",
+        "Twins are born at the same time, so they belong to the same cohort."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Same genes and different homes is the sign of a nature and nurture question.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-1-q08",
+      "topicId": "psych-3-1",
+      "concept": "two-designs",
+      "difficulty": "hard",
+      "skill": "research-methods",
+      "prompt": "A longitudinal study of health begins with 1,000 people at age 50. At age 80, only 300 are still taking part, and most of them are very healthy. Why is this a problem?",
+      "choices": [
+        "The sample was too small when the study began.",
+        "The people who stayed may be different.",
+        "The study should have included people of several ages.",
+        "Participants cannot be tested more than once."
+      ],
+      "correctAnswer": 1,
+      "explanation": "If less healthy people were more likely to leave, the results at age 80 will look better than they should.",
+      "choiceExplanations": [
+        "A sample of 1,000 is large. The problem is who stayed.",
+        "If less healthy people were more likely to leave, the results at age 80 will look better than they should.",
+        "That would make it a cross-sectional study.",
+        "Repeated testing is what makes the study longitudinal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The number who left matters less than whether they were different from those who stayed.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-3-1-q09",
+      "topicId": "psych-3-1",
+      "concept": "two-designs",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A news story about a cross-sectional study says, “Getting older makes people less trusting of banks.” Which response best identifies the flaw?",
+      "choices": [
+        "Trust cannot be measured with a survey.",
+        "The study should have followed only older people.",
+        "The study is wrong because older people trust banks much more.",
+        "Older people may have lived through bank failures."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The age groups were born at different times. Their experiences, and not their age, may explain the difference.",
+      "choiceExplanations": [
+        "Surveys are a common way to measure attitudes.",
+        "Without a younger group there would be nothing to compare.",
+        "Nothing in the story supports this claim.",
+        "The age groups were born at different times. Their experiences, and not their age, may explain the difference."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A cross-sectional study cannot tell an effect of age from an effect of the time when people grew up.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    },
+    {
+      "id": "psych-3-1-q10",
+      "topicId": "psych-3-1",
+      "concept": "three-themes",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "A child’s height increases a little each month for years. The same child suddenly understands that a tall, thin glass and a short, wide glass can hold the same amount. How would a stage theorist describe these two changes?",
+      "choices": [
+        "Both are continuous.",
+        "The first is continuous, and the second is discontinuous.",
+        "Both are discontinuous.",
+        "The first is discontinuous, and the second is continuous."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Height rises like a ramp. In a stage theory, the new understanding is a step up to a different kind of thinking.",
+      "choiceExplanations": [
+        "The new way of thinking appears as a jump.",
+        "Height rises like a ramp. In a stage theory, the new understanding is a step up to a different kind of thinking.",
+        "Height grows gradually, month by month.",
+        "This reverses the two."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Match “a little each month” with a ramp, and “suddenly understands” with a step.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-3-1-quick",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-1",
+      "title": "Topic 3.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-3-1-q01",
+        "psych-3-1-q02",
+        "psych-3-1-q03"
+      ]
+    },
+    {
+      "id": "psych-3-1-quiz",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-1",
+      "title": "Themes and Methods in Developmental Psychology topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-3-1-q04",
+        "psych-3-1-q05",
+        "psych-3-1-q06",
+        "psych-3-1-q07",
+        "psych-3-1-q08",
+        "psych-3-1-q09",
+        "psych-3-1-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "three-themes": {
+      "id": "three-themes",
+      "title": "Three questions that keep coming back.",
+      "section": "three-themes",
+      "topicId": "psych-3-1"
+    },
+    "two-designs": {
+      "id": "two-designs",
+      "title": "Compare ages at once, or follow the same people.",
+      "section": "two-designs",
+      "topicId": "psych-3-1"
+    }
+  },
+  "assets": {}
+}

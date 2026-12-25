@@ -1,0 +1,613 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-8",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 8,
+    "code": "3.8",
+    "title": "Operant Conditioning",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How consequences make a behavior more or less likely, and why timing matters."
+  },
+  "framework": null,
+  "contentRevision": "8b322280798bee7b",
+  "questions": [
+    {
+      "id": "psych-3-8-q01",
+      "topicId": "psych-3-8",
+      "concept": "consequences",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A car beeps until the driver fastens the seat belt. The driver now fastens it sooner. What is this an example of?",
+      "choices": [
+        "Positive punishment",
+        "Negative punishment",
+        "Negative reinforcement",
+        "Positive reinforcement"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An unpleasant sound is taken away, and fastening the belt becomes more likely.",
+      "choiceExplanations": [
+        "The behavior increased, so it is not punishment.",
+        "The behavior increased, so it is not punishment.",
+        "An unpleasant sound is taken away, and fastening the belt becomes more likely.",
+        "Nothing pleasant was added. The beeping was taken away."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask first whether the behavior increased. If it did, it is reinforcement, however unpleasant the beep was.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-8-q02",
+      "topicId": "psych-3-8",
+      "concept": "schedules",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A coffee shop gives a free drink after every ten drinks that a customer buys. Which schedule is this?",
+      "choices": [
+        "Variable ratio",
+        "Fixed interval",
+        "Continuous",
+        "Fixed ratio"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The reward comes after a set number of responses.",
+      "choiceExplanations": [
+        "The number does not change. It is always ten.",
+        "The reward depends on the number of drinks and not on time.",
+        "Most purchases do not earn a reward.",
+        "The reward comes after a set number of responses."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Count or clock? Here you count. Does the number change? It does not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-8-q03",
+      "topicId": "psych-3-8",
+      "concept": "consequences",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Ty argues with a referee and is sent to the bench. He argues less in later games. What is this an example of?",
+      "choices": [
+        "Negative punishment",
+        "Negative reinforcement",
+        "Positive reinforcement",
+        "Learned helplessness"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Playing time is taken away, and arguing becomes less likely.",
+      "choiceExplanations": [
+        "Playing time is taken away, and arguing becomes less likely.",
+        "Arguing decreased, so it is punishment.",
+        "Arguing decreased, and playing time was taken away.",
+        "Ty can control what happens, and he has not given up."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Taken away makes it negative. The decrease makes it punishment.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-8-q04",
+      "topicId": "psych-3-8",
+      "concept": "reinforcers-and-shaping",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "To teach a parrot to ring a bell, a trainer rewards it for looking at the bell, then for touching it, and then only for ringing it. What is the trainer using?",
+      "choices": [
+        "Extinction",
+        "Shaping",
+        "Instinctive drift",
+        "Negative reinforcement"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The trainer rewards steps that get closer and closer to the goal.",
+      "choiceExplanations": [
+        "The trainer is building a behavior and not ending one.",
+        "The trainer rewards steps that get closer and closer to the goal.",
+        "This is a return to natural behavior.",
+        "Nothing unpleasant is taken away."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for a standard that rises. Each reward asks for a little more than the last.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-8-q05",
+      "topicId": "psych-3-8",
+      "concept": "schedules",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A teacher gives a quiz every Friday. Students study very little on Monday and a lot on Thursday. Which schedule produces this pattern?",
+      "choices": [
+        "Fixed interval",
+        "Variable interval",
+        "Fixed ratio",
+        "Variable ratio"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Responding speeds up as a predictable time comes near, which gives the scalloped pattern.",
+      "choiceExplanations": [
+        "Responding speeds up as a predictable time comes near, which gives the scalloped pattern.",
+        "Quizzes on unknown days would lead to steadier studying.",
+        "The quiz depends on the day and not on how much students study.",
+        "The quiz does not come after a changing number of responses."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Slow and then fast before a known deadline is the sign of a fixed interval.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-8-q06",
+      "topicId": "psych-3-8",
+      "concept": "schedules",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "Based on the table, what is the effect of partial reinforcement?",
+      "choices": [
+        "Pigeons learn new behaviors more quickly.",
+        "Pigeons stop responding as soon as the food stops.",
+        "Behavior continues longer after the food stops.",
+        "Pigeons need more food to keep pecking."
+      ],
+      "correctAnswer": 2,
+      "explanation": "In the last 10 minutes, the variable ratio group still pecked 140 times, and the continuous group did not peck at all.",
+      "choiceExplanations": [
+        "The table shows what happened after the food stopped.",
+        "This is closer to the continuous group.",
+        "In the last 10 minutes, the variable ratio group still pecked 140 times, and the continuous group did not peck at all.",
+        "They pecked more although no food came."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Read what was measured: pecks after the food stopped. This is about how long behavior lasts.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Mean number of pecks after food stopped completely (data made up for practice)",
+          "columns": [
+            "Earlier schedule",
+            "First 10 minutes",
+            "Next 10 minutes",
+            "Last 10 minutes"
+          ],
+          "rows": [
+            [
+              "Continuous",
+              "60",
+              "10",
+              "0"
+            ],
+            [
+              "Variable ratio",
+              "210",
+              "180",
+              "140"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-3-8-q07",
+      "topicId": "psych-3-8",
+      "concept": "strange-results",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A golfer taps her shoe twice, makes a long putt, and taps her shoe before every putt from then on. What does this show?",
+      "choices": [
+        "Shaping",
+        "Superstitious behavior",
+        "A primary reinforcer",
+        "Learned helplessness"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The tapping was followed by a good result by chance, and it became more likely.",
+      "choiceExplanations": [
+        "No one is rewarding steps toward a goal.",
+        "The tapping was followed by a good result by chance, and it became more likely.",
+        "Making a putt does not meet a basic need.",
+        "She has not given up."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the behavior caused the result. Here it did not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-8-q08",
+      "topicId": "psych-3-8",
+      "concept": "reinforcers-and-shaping",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Which of these is a primary reinforcer?",
+      "choices": [
+        "A gold star",
+        "Money",
+        "Praise from a coach",
+        "Water for a thirsty runner"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Water meets a basic need, so its value does not have to be learned.",
+      "choiceExplanations": [
+        "A star has value only because of what it stands for.",
+        "Money has value because it can be exchanged for other things.",
+        "Praise is linked with approval through learning.",
+        "Water meets a basic need, so its value does not have to be learned."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Even very strong reinforcers such as money are secondary if their value was learned.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-8-q09",
+      "topicId": "psych-3-8",
+      "concept": "consequences",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "Whenever Ivy whines in a store, her father buys her candy, and the whining stops. Over time, she whines more, and he buys candy more quickly. Which statement describes both people?",
+      "choices": [
+        "Ivy is punished, and her father is reinforced.",
+        "Both are positively reinforced.",
+        "Ivy gets positive reinforcement, and he gets negative.",
+        "Ivy is negatively reinforced, and her father is punished."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Ivy gets candy, so she whines more. Her father ends the noise by buying candy, so he does it more.",
+      "choiceExplanations": [
+        "Whining increased, so it was not punished.",
+        "The father does not gain something. He gets rid of the whining.",
+        "Ivy gets candy, so she whines more. Her father ends the noise by buying candy, so he does it more.",
+        "Ivy receives candy, and her father’s behavior increases."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Take one person at a time, and ask what that person’s behavior leads to.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-8-q10",
+      "topicId": "psych-3-8",
+      "concept": "strange-results",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "In a study, group 1 could turn off a loud noise by pressing a button. Group 2 heard the same noise but could not turn it off. Later, both groups could stop a noise by moving a lever. Which result would show learned helplessness?",
+      "choices": [
+        "Group 2 tries the lever less often than group 1.",
+        "Group 1 tries the lever less often than group 2.",
+        "Both groups move the lever at once.",
+        "Both groups say that the noise is unpleasant."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Group 2 learned that nothing it did made a difference, and so it gives up even when it now has control.",
+      "choiceExplanations": [
+        "Group 2 learned that nothing it did made a difference, and so it gives up even when it now has control.",
+        "Group 1 had control earlier, so it should keep trying.",
+        "This would show no effect of the earlier experience.",
+        "This does not show that anyone gave up."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The two groups heard the same noise. The only difference was control.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-3-8-quick",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-8",
+      "title": "Topic 3.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-3-8-q01",
+        "psych-3-8-q02",
+        "psych-3-8-q03"
+      ]
+    },
+    {
+      "id": "psych-3-8-quiz",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-8",
+      "title": "Operant Conditioning topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-3-8-q04",
+        "psych-3-8-q05",
+        "psych-3-8-q06",
+        "psych-3-8-q07",
+        "psych-3-8-q08",
+        "psych-3-8-q09",
+        "psych-3-8-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "consequences": {
+      "id": "consequences",
+      "title": "Two questions sort every consequence.",
+      "section": "consequences",
+      "topicId": "psych-3-8"
+    },
+    "reinforcers-and-shaping": {
+      "id": "reinforcers-and-shaping",
+      "title": "Kinds of reinforcers, and shaping.",
+      "section": "reinforcers-and-shaping",
+      "topicId": "psych-3-8"
+    },
+    "schedules": {
+      "id": "schedules",
+      "title": "When to reinforce.",
+      "section": "schedules",
+      "topicId": "psych-3-8"
+    },
+    "strange-results": {
+      "id": "strange-results",
+      "title": "When learning goes wrong.",
+      "section": "strange-results",
+      "topicId": "psych-3-8"
+    }
+  },
+  "assets": {}
+}

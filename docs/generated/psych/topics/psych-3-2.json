@@ -1,0 +1,479 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-2",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Physical Development Across the Lifespan",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How bodies change from before birth through old age, and what that means for behavior."
+  },
+  "framework": null,
+  "contentRevision": "f43c393e6906033b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-3-2",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Physical Development Across the Lifespan",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-3-2-teratogen",
+        "topicId": "psych-3-2",
+        "term": "Teratogen",
+        "definition": "Something that can harm a baby’s development before birth, such as alcohol."
+      },
+      {
+        "id": "psych-3-2-gross-motor-skills",
+        "topicId": "psych-3-2",
+        "term": "Gross motor skills",
+        "definition": "Movements that use large muscles, such as walking."
+      },
+      {
+        "id": "psych-3-2-fine-motor-skills",
+        "topicId": "psych-3-2",
+        "term": "Fine motor skills",
+        "definition": "Movements that use small muscles, such as picking up a bead."
+      },
+      {
+        "id": "psych-3-2-rooting-reflex",
+        "topicId": "psych-3-2",
+        "term": "Rooting reflex",
+        "definition": "A newborn’s automatic turn toward a touch on the cheek."
+      },
+      {
+        "id": "psych-3-2-visual-cliff",
+        "topicId": "psych-3-2",
+        "term": "Visual cliff",
+        "definition": "A glass-topped table used to test whether babies can see depth."
+      },
+      {
+        "id": "psych-3-2-critical-period",
+        "topicId": "psych-3-2",
+        "term": "Critical period",
+        "definition": "A time when an experience must happen for normal development."
+      },
+      {
+        "id": "psych-3-2-sensitive-period",
+        "topicId": "psych-3-2",
+        "term": "Sensitive period",
+        "definition": "A time when a skill is learned most easily."
+      },
+      {
+        "id": "psych-3-2-imprinting",
+        "topicId": "psych-3-2",
+        "term": "Imprinting",
+        "definition": "The way some young animals follow the first moving thing they see."
+      },
+      {
+        "id": "psych-3-2-secondary-sex-characteristics",
+        "topicId": "psych-3-2",
+        "term": "Secondary sex characteristics",
+        "definition": "Body changes at puberty that are not directly part of reproduction."
+      },
+      {
+        "id": "psych-3-2-menopause",
+        "topicId": "psych-3-2",
+        "term": "Menopause",
+        "definition": "The end of menstrual periods."
+      }
+    ],
+    "sections": [
+      {
+        "id": "before-birth",
+        "title": "What can affect development before birth.",
+        "conceptTitle": "What can affect development before birth.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Development begins long before birth, and several things can influence it. A teratogen is something that can harm a developing baby, such as alcohol, some drugs, or certain infections."
+          },
+          {
+            "type": "paragraph",
+            "text": "Illness during pregnancy, genetic mutations, hormones, and conditions in the environment, such as lead or poor nutrition, can also matter. Their effects may appear in physical growth, in learning, or in behavior after birth."
+          },
+          {
+            "type": "callout",
+            "title": "Risk, and not certainty",
+            "text": "A teratogen raises the chance of a problem. How much depends on the amount, the timing, and other factors."
+          }
+        ],
+        "takeaway": "Teratogens, illness, mutations, hormones, and the environment can all affect development before birth."
+      },
+      {
+        "id": "infancy",
+        "title": "Infancy and childhood: reflexes, movement, and sight.",
+        "conceptTitle": "Infancy and childhood: reflexes, movement, and sight.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Babies are born with reflexes. When you touch a newborn’s cheek, the baby turns toward the touch and opens the mouth. This rooting reflex helps the baby find food, and it is a sign that development is on track."
+          },
+          {
+            "type": "paragraph",
+            "text": "Motor skills develop in a similar order for most children, although the ages vary. Gross motor skills use large muscles, as in crawling. Fine motor skills use small muscles, as in holding a spoon."
+          },
+          {
+            "type": "order",
+            "title": "Gross motor milestones",
+            "prompt": "Put these milestones in the order in which most babies reach them.",
+            "steps": [
+              "Lifts the head",
+              "Rolls over",
+              "Sits without support",
+              "Crawls",
+              "Walks alone"
+            ],
+            "why": "The order is similar for most children. The age at each step varies, and some babies skip crawling."
+          },
+          {
+            "type": "paragraph",
+            "text": "The visual cliff is a glass-topped table that looks as if it has a steep drop on one side. Most babies who can crawl will not cross the deep side, even when a parent calls. So they can see depth by that age."
+          },
+          {
+            "type": "paragraph",
+            "text": "A critical period is a time when an experience must happen for a skill to develop normally. A sensitive period is a time when learning is easiest, although it is still possible later. Language is the best-known human case. In some birds, chicks imprint: they follow the first moving thing they see after hatching."
+          }
+        ],
+        "takeaway": "The order of milestones is similar. The timing varies."
+      },
+      {
+        "id": "adolescence-adulthood",
+        "title": "Adolescence and adulthood.",
+        "conceptTitle": "Adolescence and adulthood.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Adolescence brings a growth spurt and puberty, when a person becomes able to reproduce. Primary sex characteristics are the reproductive organs. Secondary sex characteristics are other changes, such as body hair, a deeper voice, or wider hips. Menarche is a first menstrual period, and spermarche is a first ejaculation."
+          },
+          {
+            "type": "paragraph",
+            "text": "Physical abilities level off in early adulthood and then decline slowly. Reaction time gets slower, muscles and joints become less flexible, and sight and hearing become less sharp. Menopause is the end of menstrual periods and of the ability to become pregnant."
+          },
+          {
+            "type": "sort",
+            "title": "When does it usually happen?",
+            "prompt": "Sort each change into the time of life when it is most typical.",
+            "bins": [
+              "Infancy and childhood",
+              "Adolescence",
+              "Middle and late adulthood"
+            ],
+            "items": [
+              {
+                "text": "The rooting reflex",
+                "bin": 0,
+                "why": "It is present at birth and fades in the first months."
+              },
+              {
+                "text": "Menarche or spermarche",
+                "bin": 1,
+                "why": "These mark puberty."
+              },
+              {
+                "text": "Slower reaction time",
+                "bin": 2,
+                "why": "Reaction time slows gradually with age."
+              },
+              {
+                "text": "Learning to hold a crayon",
+                "bin": 0,
+                "why": "This is a fine motor skill."
+              },
+              {
+                "text": "A growth spurt with a deeper voice",
+                "bin": 1,
+                "why": "A deeper voice is a secondary sex characteristic."
+              },
+              {
+                "text": "Menopause",
+                "bin": 2,
+                "why": "It usually comes around age 50."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Adolescence brings puberty. Adulthood brings a plateau and then a slow decline."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Research skill",
+        "title": "How do you ask a baby a question?",
+        "body": "Babies cannot fill in a survey, so researchers watch what they do. In the visual cliff study, the operational definition of seeing depth is refusing to crawl over the deep side.",
+        "transferQuestion": "Why can’t the crawling version of this study show whether newborns see depth?",
+        "feedback": "Newborns cannot crawl, so their behavior on the table would not answer the question. Researchers need another measure, such as heart rate."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-unit-3",
+      "albert-unit-3"
+    ],
+    "summary": "How bodies change from before birth through old age, and what that means for behavior.",
+    "minutes": 10,
+    "learningGoals": [
+      "3.2.A Explain how physical development before birth applies to behavior and mental processes.",
+      "3.2.B Explain how physical development in infancy and childhood applies to behavior and mental processes.",
+      "3.2.C Explain how physical development in adolescence applies to behavior and mental processes.",
+      "3.2.D Explain how physical development in adulthood applies to behavior and mental processes."
+    ],
+    "bigIdea": "Physical development follows a similar order in almost everyone, but the timing differs from person to person.",
+    "context": "Bodies set the stage for behavior. A baby who can crawl can explore, and exploring changes what the baby learns."
+  },
+  "bankPath": "psych/banks/psych-3-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-unit-3",
+      "label": "Fiveable: AP Psych Unit 3 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-3",
+      "note": "Checked for common mistakes, such as confusing negative reinforcement with punishment."
+    },
+    {
+      "id": "albert-unit-3",
+      "label": "Albert: AP Psychology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-psychology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of all nine topics."
+    }
+  ],
+  "assets": {}
+}

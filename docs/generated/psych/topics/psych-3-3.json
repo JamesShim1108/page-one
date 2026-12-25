@@ -1,0 +1,432 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-3",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Gender and Sexual Orientation",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How sex and gender influence the way people are raised and develop."
+  },
+  "framework": null,
+  "contentRevision": "962a83eddc3719d9",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-3-3",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Gender and Sexual Orientation",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-3-3-sex",
+        "topicId": "psych-3-3",
+        "term": "Sex",
+        "definition": "Biological traits such as chromosomes, hormones, and anatomy."
+      },
+      {
+        "id": "psych-3-3-gender",
+        "topicId": "psych-3-3",
+        "term": "Gender",
+        "definition": "The roles and expectations that a culture connects with being a man, a woman, or another gender."
+      },
+      {
+        "id": "psych-3-3-gender-identity",
+        "topicId": "psych-3-3",
+        "term": "Gender identity",
+        "definition": "A person’s own sense of their gender."
+      },
+      {
+        "id": "psych-3-3-gender-role",
+        "topicId": "psych-3-3",
+        "term": "Gender role",
+        "definition": "A set of behaviors that a culture expects because of a person’s gender."
+      },
+      {
+        "id": "psych-3-3-gender-socialization",
+        "topicId": "psych-3-3",
+        "term": "Gender socialization",
+        "definition": "Learning a culture’s expectations about gender from other people and media."
+      },
+      {
+        "id": "psych-3-3-sexual-orientation",
+        "topicId": "psych-3-3",
+        "term": "Sexual orientation",
+        "definition": "The pattern of a person’s romantic and sexual attraction."
+      }
+    ],
+    "sections": [
+      {
+        "id": "four-terms",
+        "title": "Words that mean different things.",
+        "conceptTitle": "Words that mean different things.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "How psychologists use these terms",
+            "columns": [
+              "Term",
+              "What it refers to"
+            ],
+            "rows": [
+              [
+                "Sex",
+                "Biological traits, such as chromosomes, hormones, and anatomy"
+              ],
+              [
+                "Gender",
+                "The roles, behaviors, and expectations that a culture connects with being a man, a woman, or another gender"
+              ],
+              [
+                "Gender identity",
+                "A person’s own sense of their gender"
+              ],
+              [
+                "Sexual orientation",
+                "The pattern of a person’s romantic and sexual attraction"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These describe different things, so knowing one does not tell you the others. Gender identity is about who a person is, and sexual orientation is about whom a person is attracted to."
+          },
+          {
+            "type": "sort",
+            "title": "Which term fits?",
+            "prompt": "Match each example with the term that a psychologist would use.",
+            "bins": [
+              "Sex",
+              "Gender role",
+              "Gender identity",
+              "Sexual orientation"
+            ],
+            "items": [
+              {
+                "text": "A chart records an infant’s chromosomes.",
+                "bin": 0,
+                "why": "Chromosomes are biological."
+              },
+              {
+                "text": "A town expects only women to run the bake sale.",
+                "bin": 1,
+                "why": "It is a cultural expectation about behavior."
+              },
+              {
+                "text": "A survey asks people how they think of their own gender.",
+                "bin": 2,
+                "why": "It asks about a person’s own sense of gender."
+              },
+              {
+                "text": "A survey asks which people a person is attracted to.",
+                "bin": 3,
+                "why": "It asks about attraction."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Sex is biological, gender is cultural, identity is personal, and orientation is about attraction."
+      },
+      {
+        "id": "socialization",
+        "title": "Learning what a culture expects.",
+        "conceptTitle": "Learning what a culture expects.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A gender role is a set of behaviors that a culture expects of people because of their gender. Children learn these roles through socialization: from parents, peers, teachers, books, and media."
+          },
+          {
+            "type": "paragraph",
+            "text": "Some of this learning comes from consequences. A child who is praised for one kind of play, or teased for another, is likely to do more of the first. Some of it comes from watching other people. You will study both kinds of learning in Topics 3.8 and 3.9."
+          },
+          {
+            "type": "paragraph",
+            "text": "Children also build a mental category for gender, a schema, and use it to sort toys, jobs, and clothes. A schema can make them notice and remember what fits, and miss what does not."
+          },
+          {
+            "type": "callout",
+            "title": "Averages are not individuals",
+            "text": "Groups may differ on average and still overlap a great deal. A group average does not tell you what one person is like."
+          }
+        ],
+        "takeaway": "Socialization teaches gender roles through consequences, models, and schemas."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Research skill",
+        "title": "Read group differences with care",
+        "body": "Suppose that one group scores 52 and another 50 on a test with a standard deviation of 10. The averages differ, but most of the scores overlap.",
+        "transferQuestion": "Can you predict which of two people will score higher if you know only their groups?",
+        "feedback": "Not with much confidence. The difference between the averages is tiny compared with the spread of scores inside each group."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-unit-3",
+      "albert-unit-3"
+    ],
+    "summary": "How sex and gender influence the way people are raised and develop.",
+    "minutes": 7,
+    "learningGoals": [
+      "3.3.A Describe how sex and gender influence socialization and other aspects of development."
+    ],
+    "bigIdea": "Psychologists use sex, gender, and sexual orientation for three different things. Keeping them apart makes the research easier to read.",
+    "context": "Development happens in a culture, and cultures have expectations. This topic looks at the ones that are tied to sex and gender."
+  },
+  "bankPath": "psych/banks/psych-3-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-unit-3",
+      "label": "Fiveable: AP Psych Unit 3 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-3",
+      "note": "Checked for common mistakes, such as confusing negative reinforcement with punishment."
+    },
+    {
+      "id": "albert-unit-3",
+      "label": "Albert: AP Psychology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-psychology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of all nine topics."
+    }
+  ],
+  "assets": {}
+}

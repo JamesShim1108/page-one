@@ -1,0 +1,627 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-3",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Gender and Sexual Orientation",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How sex and gender influence the way people are raised and develop."
+  },
+  "framework": null,
+  "contentRevision": "962a83eddc3719d9",
+  "questions": [
+    {
+      "id": "psych-3-3-q01",
+      "topicId": "psych-3-3",
+      "concept": "four-terms",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Which term do psychologists use for a person’s own sense of their gender?",
+      "choices": [
+        "Gender identity",
+        "Gender role",
+        "Sexual orientation",
+        "Sex"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Identity is a person’s own sense of who they are.",
+      "choiceExplanations": [
+        "Identity is a person’s own sense of who they are.",
+        "A gender role is a set of behaviors that a culture expects.",
+        "This refers to attraction.",
+        "This refers to biological traits."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A role comes from the expectations of other people. An identity comes from the person.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-3-q02",
+      "topicId": "psych-3-3",
+      "concept": "socialization",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A community expects boys to play sports and girls to help in the kitchen. What is this an example of?",
+      "choices": [
+        "Sexual orientation",
+        "Biological sex",
+        "Gender roles",
+        "Gender identity"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Gender roles are the behaviors that a culture expects because of a person’s gender.",
+      "choiceExplanations": [
+        "This refers to attraction.",
+        "These are expectations about behavior and not biological traits.",
+        "Gender roles are the behaviors that a culture expects because of a person’s gender.",
+        "Identity is a person’s own sense, and not a community’s expectation."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The word “expects” points to a role.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-3-q03",
+      "topicId": "psych-3-3",
+      "concept": "four-terms",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Which statement about gender identity and sexual orientation is accurate?",
+      "choices": [
+        "They are two different names for exactly the same thing.",
+        "Knowing one tells you the other.",
+        "Both refer to a person’s chromosomes.",
+        "One is about the self, and one is about attraction."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Gender identity is a person’s own sense of gender. Sexual orientation is a pattern of attraction.",
+      "choiceExplanations": [
+        "One is about the self, and the other is about attraction.",
+        "They are separate, so neither can be worked out from the other.",
+        "Chromosomes are part of biological sex.",
+        "Gender identity is a person’s own sense of gender. Sexual orientation is a pattern of attraction."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Treat them as two separate questions about a person.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-3-q04",
+      "topicId": "psych-3-3",
+      "concept": "socialization",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Every time Leo helps with cooking, his uncle praises him, and Leo starts to cook more often. How does this show socialization?",
+      "choices": [
+        "Leo inherited an interest in cooking from his uncle.",
+        "Social consequences shape his behavior.",
+        "Leo is forming a new gender identity.",
+        "Leo has reached a new stage of puberty."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Praise from others makes a behavior more likely. This is one way in which children learn what people around them value.",
+      "choiceExplanations": [
+        "The example describes praise and gives no evidence about heredity.",
+        "Praise from others makes a behavior more likely. This is one way in which children learn what people around them value.",
+        "Doing more of a task is not the same as a change in identity.",
+        "Nothing here is about physical changes."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at what happened after the behavior, and whether the behavior increased.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-3-q05",
+      "topicId": "psych-3-3",
+      "concept": "socialization",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A child sees a picture of a man who is a nurse and later says that the picture showed a doctor. Which concept best explains this memory error?",
+      "choices": [
+        "A critical period",
+        "The rooting reflex",
+        "A gender schema",
+        "A cohort effect"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The child’s mental category for nurses did not include men, so the memory was changed to fit it.",
+      "choiceExplanations": [
+        "This is a time when an experience is needed for normal development.",
+        "This is a feeding response in newborns.",
+        "The child’s mental category for nurses did not include men, so the memory was changed to fit it.",
+        "This is a difference between groups born at different times."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "A schema can change what we remember. It works on information that does not match.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-3-q06",
+      "topicId": "psych-3-3",
+      "concept": "socialization",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "In the study shown in the table, the same baby was introduced to some parents as a girl and to others as a boy. Which statement do the data support?",
+      "choices": [
+        "Babies prefer toys that match their sex.",
+        "Parents’ choices depended on what they were told.",
+        "Parents offered the ball to the baby more than any other toy.",
+        "Parents of girls play longer than parents of boys."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Parents offered the doll for 11 minutes to “Anna” and for 3 minutes to “Alex.” Only the label changed.",
+      "choiceExplanations": [
+        "The parents chose the toys, and the baby was the same.",
+        "Parents offered the doll for 11 minutes to “Anna” and for 3 minutes to “Alex.” Only the label changed.",
+        "The ball was offered for 6 and 7 minutes. The doll and the truck reached 11 and 10.",
+        "Each session lasted 20 minutes."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whose behavior was measured. The table shows what the parents did.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Minutes that parents chose each toy in a 20-minute session (data made up for practice)",
+          "columns": [
+            "Baby was introduced as",
+            "Doll",
+            "Truck",
+            "Ball"
+          ],
+          "rows": [
+            [
+              "“Anna”",
+              "11",
+              "3",
+              "6"
+            ],
+            [
+              "“Alex, a boy”",
+              "3",
+              "10",
+              "7"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-3-3-q07",
+      "topicId": "psych-3-3",
+      "concept": "socialization",
+      "difficulty": "medium",
+      "skill": "research-methods",
+      "prompt": "In the study shown in the table, why did the researchers use the same baby with every parent?",
+      "choices": [
+        "To be sure that differences came from the label",
+        "To save the cost of finding more babies for the study",
+        "To let the parents get to know the baby over several sessions",
+        "To measure how the baby’s own choice of toys changed over time"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Keeping the baby the same holds other factors constant, so the label is the only planned difference.",
+      "choiceExplanations": [
+        "Keeping the baby the same holds other factors constant, so the label is the only planned difference.",
+        "This may be true, but it is not a reason about the design.",
+        "Each parent took part in one session.",
+        "The study measured the choices of the parents."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask what could confuse the results if two different babies were used.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Minutes that parents chose each toy in a 20-minute session (data made up for practice)",
+          "columns": [
+            "Baby was introduced as",
+            "Doll",
+            "Truck",
+            "Ball"
+          ],
+          "rows": [
+            [
+              "“Anna”",
+              "11",
+              "3",
+              "6"
+            ],
+            [
+              "“Alex, a boy”",
+              "3",
+              "10",
+              "7"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-3-3-q08",
+      "topicId": "psych-3-3",
+      "concept": "four-terms",
+      "difficulty": "medium",
+      "skill": "research-methods",
+      "prompt": "A researcher wants to study how hormones differ between groups before birth. Which variable is the researcher using to form the groups?",
+      "choices": [
+        "Gender role",
+        "Gender identity",
+        "Sexual orientation",
+        "Biological sex"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Chromosomes, hormones, and anatomy are biological traits, which is how psychologists use the word “sex.”",
+      "choiceExplanations": [
+        "Expectations about behavior do not exist before birth.",
+        "A person reports this later in life.",
+        "This is about attraction.",
+        "Chromosomes, hormones, and anatomy are biological traits, which is how psychologists use the word “sex.”"
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Match the kind of evidence with the term. Hormones are biological.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-3-3-q09",
+      "topicId": "psych-3-3",
+      "concept": "socialization",
+      "difficulty": "hard",
+      "skill": "data-interpretation",
+      "prompt": "On a spatial test, group A has a mean of 52 and group B has a mean of 50. The standard deviation in each group is 10. Which conclusion is most accurate?",
+      "choices": [
+        "Everyone in group A scores higher on the test than everyone in group B.",
+        "The groups overlap, so group tells little about one person.",
+        "The test must be biased against group B.",
+        "Group membership causes the difference in scores."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A 2-point difference is small next to a standard deviation of 10, so most scores in the two groups overlap.",
+      "choiceExplanations": [
+        "The spread of 10 is much larger than the difference of 2.",
+        "A 2-point difference is small next to a standard deviation of 10, so most scores in the two groups overlap.",
+        "A small difference in means does not show this by itself.",
+        "The groups were not assigned at random, so the cause is unknown."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the difference between the means with the spread inside each group.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-3-3-q10",
+      "topicId": "psych-3-3",
+      "concept": "socialization",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A student argues that gender roles are learned at least partly from culture. Which finding would best support this claim?",
+      "choices": [
+        "Some behaviors are found in every culture that has been studied.",
+        "Children in one culture develop language in similar stages.",
+        "Jobs seen as men’s work in one culture are seen as women’s work in another.",
+        "Hormone levels change during puberty in all cultures."
+      ],
+      "correctAnswer": 2,
+      "explanation": "If the same job is tied to different genders in different places, then biology alone cannot explain the role.",
+      "choiceExplanations": [
+        "A universal behavior would point away from culture.",
+        "This is about language and not about gender roles.",
+        "If the same job is tied to different genders in different places, then biology alone cannot explain the role.",
+        "This is a biological change that all cultures share."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Evidence for learning from culture should show that the behavior differs between cultures.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-3-3-quick",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-3",
+      "title": "Topic 3.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-3-3-q01",
+        "psych-3-3-q02",
+        "psych-3-3-q03"
+      ]
+    },
+    {
+      "id": "psych-3-3-quiz",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-3",
+      "title": "Gender and Sexual Orientation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-3-3-q04",
+        "psych-3-3-q05",
+        "psych-3-3-q06",
+        "psych-3-3-q07",
+        "psych-3-3-q08",
+        "psych-3-3-q09",
+        "psych-3-3-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "four-terms": {
+      "id": "four-terms",
+      "title": "Words that mean different things.",
+      "section": "four-terms",
+      "topicId": "psych-3-3"
+    },
+    "socialization": {
+      "id": "socialization",
+      "title": "Learning what a culture expects.",
+      "section": "socialization",
+      "topicId": "psych-3-3"
+    }
+  },
+  "assets": {}
+}

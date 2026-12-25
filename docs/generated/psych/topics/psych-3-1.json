@@ -1,0 +1,465 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-1",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Themes and Methods in Developmental Psychology",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "The big questions about how people change, and two ways to study them."
+  },
+  "framework": null,
+  "contentRevision": "74a58e1dba3bc113",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-3-1",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Themes and Methods in Developmental Psychology",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-3-1-developmental-psychology",
+        "topicId": "psych-3-1",
+        "term": "Developmental psychology",
+        "definition": "The study of how people change and stay the same over the lifespan."
+      },
+      {
+        "id": "psych-3-1-stability-and-change",
+        "topicId": "psych-3-1",
+        "term": "Stability and change",
+        "definition": "The question of which traits last through life and which ones change."
+      },
+      {
+        "id": "psych-3-1-continuous-development",
+        "topicId": "psych-3-1",
+        "term": "Continuous development",
+        "definition": "Gradual change, a little at a time."
+      },
+      {
+        "id": "psych-3-1-discontinuous-development",
+        "topicId": "psych-3-1",
+        "term": "Discontinuous development",
+        "definition": "Change that comes in distinct stages."
+      },
+      {
+        "id": "psych-3-1-cross-sectional-study",
+        "topicId": "psych-3-1",
+        "term": "Cross-sectional study",
+        "definition": "A study that compares people of different ages at one time."
+      },
+      {
+        "id": "psych-3-1-longitudinal-study",
+        "topicId": "psych-3-1",
+        "term": "Longitudinal study",
+        "definition": "A study that tests the same people repeatedly over a long period."
+      },
+      {
+        "id": "psych-3-1-cohort-effect",
+        "topicId": "psych-3-1",
+        "term": "Cohort effect",
+        "definition": "A difference between age groups that comes from when they were born and not from their age."
+      }
+    ],
+    "sections": [
+      {
+        "id": "three-themes",
+        "title": "Three questions that keep coming back.",
+        "conceptTitle": "Three questions that keep coming back.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Developmental psychology studies how people change, and how they stay the same, over the lifespan. Researchers may follow development by age, or they may follow one theme across many ages."
+          },
+          {
+            "type": "table",
+            "caption": "Three enduring themes",
+            "columns": [
+              "Theme",
+              "The question it asks"
+            ],
+            "rows": [
+              [
+                "Stability and change",
+                "Which traits last through life, and which ones change?"
+              ],
+              [
+                "Nature and nurture",
+                "How do heredity and environment work together?"
+              ],
+              [
+                "Continuous and discontinuous",
+                "Is development gradual, or does it come in separate stages?"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Think of a ramp and a staircase. A child’s vocabulary grows like a ramp, a few words at a time. A stage theory describes a staircase: a child at one step thinks in a different way from a child on the next."
+          },
+          {
+            "type": "sort",
+            "title": "Which theme?",
+            "prompt": "Match each research question with the theme it is about.",
+            "bins": [
+              "Stability and change",
+              "Nature and nurture",
+              "Continuous and discontinuous"
+            ],
+            "items": [
+              {
+                "text": "Are shy toddlers still shy at age 30?",
+                "bin": 0,
+                "why": "It asks whether a trait lasts."
+              },
+              {
+                "text": "Do adopted children resemble their biological parents or their adoptive parents?",
+                "bin": 1,
+                "why": "It separates heredity from environment."
+              },
+              {
+                "text": "Do children learn to reason little by little, or in sudden jumps?",
+                "bin": 2,
+                "why": "It asks about the shape of development."
+              },
+              {
+                "text": "Does a person’s sense of humor stay the same with age?",
+                "bin": 0,
+                "why": "It asks whether a trait lasts."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Stability and change asks if. Nature and nurture asks why. Continuous and discontinuous asks how."
+      },
+      {
+        "id": "two-designs",
+        "title": "Compare ages at once, or follow the same people.",
+        "conceptTitle": "Compare ages at once, or follow the same people.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A cross-sectional study compares people of different ages at one time. A longitudinal study follows the same people and tests them again and again as they get older."
+          },
+          {
+            "type": "table",
+            "caption": "Two research designs",
+            "columns": [
+              "Feature",
+              "Cross-sectional",
+              "Longitudinal"
+            ],
+            "rows": [
+              [
+                "Who is tested",
+                "Different people of different ages",
+                "The same people at each age"
+              ],
+              [
+                "Time needed",
+                "Short",
+                "Years or decades"
+              ],
+              [
+                "Main strength",
+                "Quick and less costly",
+                "Shows how individuals really change"
+              ],
+              [
+                "Main weakness",
+                "Differences may come from the cohort",
+                "People drop out, and it is slow"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A cohort is a group of people born around the same time. Suppose that 70-year-olds score lower than 20-year-olds on a computer task. Age may be the reason. But the older group also grew up without computers. This is a cohort effect."
+          },
+          {
+            "type": "callout",
+            "title": "Neither design is an experiment",
+            "text": "Researchers cannot assign people to an age. So both designs show how age is related to behavior, and they do not prove that age is the cause."
+          }
+        ],
+        "takeaway": "Cross-sectional: different people, one time. Longitudinal: same people, many times."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Research skill",
+        "title": "Look for the cohort",
+        "body": "When a study compares age groups at one time, ask what else the older group lived through. Schooling, technology, and health care may all differ.",
+        "transferQuestion": "A study in one year finds that 80-year-olds went to school for fewer years than 30-year-olds. Did they lose schooling as they aged?",
+        "feedback": "No. Fewer people went to school for long when the 80-year-olds were young. This is a cohort effect."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-unit-3",
+      "albert-unit-3"
+    ],
+    "summary": "The big questions about how people change, and two ways to study them.",
+    "minutes": 8,
+    "learningGoals": [
+      "3.1.A Explain how enduring themes inform developmental psychology.",
+      "3.1.B Describe the ways cross-sectional and longitudinal research designs inform understanding of behavior and mental processes."
+    ],
+    "bigIdea": "Age brings change, but it is not the only thing that differs between a 10-year-old and a 70-year-old. A good design tells age apart from everything else.",
+    "context": "Unit 3 follows people from before birth to old age, and then asks how they learn. This topic gives you the questions and the methods for the first half."
+  },
+  "bankPath": "psych/banks/psych-3-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-unit-3",
+      "label": "Fiveable: AP Psych Unit 3 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-3",
+      "note": "Checked for common mistakes, such as confusing negative reinforcement with punishment."
+    },
+    {
+      "id": "albert-unit-3",
+      "label": "Albert: AP Psychology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-psychology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of all nine topics."
+    }
+  ],
+  "assets": {}
+}

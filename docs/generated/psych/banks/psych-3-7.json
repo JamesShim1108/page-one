@@ -1,0 +1,613 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-7",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 7,
+    "code": "3.7",
+    "title": "Classical Conditioning",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How one event comes to signal another, and why a song can make you hungry."
+  },
+  "framework": null,
+  "contentRevision": "f05e058f1e183c9c",
+  "questions": [
+    {
+      "id": "psych-3-7-q01",
+      "topicId": "psych-3-7",
+      "concept": "the-four-parts",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A cat runs to the kitchen when it hears a can opener, because the sound has always come before food. What is the sound of the can opener?",
+      "choices": [
+        "The unconditioned stimulus",
+        "The conditioned stimulus",
+        "The conditioned response",
+        "The unconditioned response"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sound meant nothing at first. It became a signal because it came before food.",
+      "choiceExplanations": [
+        "This is the food, which causes a response with no learning.",
+        "The sound meant nothing at first. It became a signal because it came before food.",
+        "This is running to the kitchen at the sound.",
+        "This is the natural response to the food."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the cat had to learn it. A kitten does not run to a can opener the first time.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-7-q02",
+      "topicId": "psych-3-7",
+      "concept": "over-time",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A dog drools at the sound of a bell. The bell then rings many times without any food, and the dog stops drooling. What has happened?",
+      "choices": [
+        "Acquisition",
+        "Generalization",
+        "Spontaneous recovery",
+        "Extinction"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The bell no longer comes with food, so the learned response fades.",
+      "choiceExplanations": [
+        "Acquisition is when the response is first learned.",
+        "This is responding to similar sounds.",
+        "This is the return of the response after a rest.",
+        "The bell no longer comes with food, so the learned response fades."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Extinction is the fading. Spontaneous recovery is what may happen later.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-7-q03",
+      "topicId": "psych-3-7",
+      "concept": "similar-signals",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "After being stung by a bee, Eli is afraid of flies, wasps, and beetles too. What does this show?",
+      "choices": [
+        "Generalization",
+        "Discrimination",
+        "Extinction",
+        "Habituation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "He responds with fear to insects that are similar to a bee.",
+      "choiceExplanations": [
+        "He responds with fear to insects that are similar to a bee.",
+        "Discrimination would mean that he fears only bees.",
+        "His fear has spread and has not faded.",
+        "His response is not getting weaker with repetition."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Generalization spreads to similar things. Discrimination tells them apart.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-7-q04",
+      "topicId": "psych-3-7",
+      "concept": "the-four-parts",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Every time her roommate flushes the toilet, the shower turns very hot, and Kim jumps back. Now she jumps back whenever she hears a flush. What is the unconditioned stimulus?",
+      "choices": [
+        "The sound of the flush",
+        "Jumping back at the flush",
+        "The very hot water",
+        "Jumping back from the hot water"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Hot water makes a person jump back with no learning.",
+      "choiceExplanations": [
+        "This is the conditioned stimulus. It had to be learned.",
+        "This is the conditioned response.",
+        "Hot water makes a person jump back with no learning.",
+        "This is the unconditioned response."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the natural response first, and then ask what caused it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-7-q05",
+      "topicId": "psych-3-7",
+      "concept": "emotion-and-biology",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Raj ate a new kind of curry and became sick from a virus that night. He now dislikes the curry, after only one bad experience. What does this show best?",
+      "choices": [
+        "Higher-order conditioning",
+        "Biological preparedness",
+        "Spontaneous recovery",
+        "Habituation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "People and other animals are ready by nature to link a taste with later sickness, so one trial is enough.",
+      "choiceExplanations": [
+        "This uses a stimulus that is already conditioned.",
+        "People and other animals are ready by nature to link a taste with later sickness, so one trial is enough.",
+        "No response has faded and come back.",
+        "Habituation weakens a response through repetition."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "One trial and a delay of hours are the two signs of a taste aversion.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-7-q06",
+      "topicId": "psych-3-7",
+      "concept": "over-time",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "The table shows results from a study in which a tone was paired with food for the first part of the trials. Around which trial did the pairing most likely stop?",
+      "choices": [
+        "Trial 1",
+        "Trial 4",
+        "Trial 20",
+        "Trial 8"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The response grows until trial 8 and then fades, which is what happens when the food no longer follows the tone.",
+      "choiceExplanations": [
+        "The dog had not learned anything yet.",
+        "The response was still growing.",
+        "The response had already faded by then.",
+        "The response grows until trial 8 and then fades, which is what happens when the food no longer follows the tone."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for the turning point. Extinction begins when the pairing stops and not when the response reaches 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Drops of saliva when a tone sounds (data made up for practice)",
+          "columns": [
+            "Trial",
+            "1",
+            "4",
+            "8",
+            "12",
+            "16",
+            "20"
+          ],
+          "rows": [
+            [
+              "Drops",
+              "0",
+              "7",
+              "11",
+              "6",
+              "2",
+              "0"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-3-7-q07",
+      "topicId": "psych-3-7",
+      "concept": "emotion-and-biology",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Mei moves next to a train line. At first every train wakes her. After a month, she sleeps through them. What does this show?",
+      "choices": [
+        "Habituation",
+        "Extinction of a conditioned response",
+        "Stimulus discrimination",
+        "Counterconditioning"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Her response to a repeated sound became weaker.",
+      "choiceExplanations": [
+        "Her response to a repeated sound became weaker.",
+        "Waking at a loud noise was never learned, and nothing was paired with it.",
+        "She is not telling two similar sounds apart.",
+        "The noise was not paired with something pleasant."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Extinction needs a learned link to break. Here there is only one stimulus.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-7-q08",
+      "topicId": "psych-3-7",
+      "concept": "emotion-and-biology",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A therapist helps a child who is afraid of dogs by giving him his favorite snack while a calm dog is across the room, and then a little closer each day. Which process is the therapist using?",
+      "choices": [
+        "Acquisition of a new fear",
+        "Higher-order conditioning",
+        "Counterconditioning",
+        "Spontaneous recovery"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The thing that he fears is paired with something pleasant, so a new response can replace the fear.",
+      "choiceExplanations": [
+        "The goal is to reduce a fear.",
+        "This builds a new signal on top of an old one.",
+        "The thing that he fears is paired with something pleasant, so a new response can replace the fear.",
+        "This is the return of a response that had faded."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Counter” means against. The new response works against the old one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-7-q09",
+      "topicId": "psych-3-7",
+      "concept": "similar-signals",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "A tone makes a rat freeze, because it was paired with a mild shock. Now a light comes on just before the tone, with no shock. After several trials, the rat freezes at the light. Which statement is correct?",
+      "choices": [
+        "The light is an unconditioned stimulus.",
+        "The tone acted in place of the unconditioned stimulus.",
+        "The rat has generalized from the tone to the light.",
+        "The rat’s response to the shock was extinguished."
+      ],
+      "correctAnswer": 1,
+      "explanation": "This is higher-order conditioning. A tone that already worked as a signal was used to condition the light.",
+      "choiceExplanations": [
+        "A light does not make a rat freeze unless it learns to.",
+        "This is higher-order conditioning. A tone that already worked as a signal was used to condition the light.",
+        "A light is not similar to a tone. The two were paired.",
+        "The rat still freezes, so the response has not faded."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Generalization needs things that are alike. Here the light was paired with the tone.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-7-q10",
+      "topicId": "psych-3-7",
+      "concept": "over-time",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A researcher believes that extinction does not erase learning. Which result would best support this belief?",
+      "choices": [
+        "The response fades more slowly in older animals.",
+        "The animal never responds to the signal again.",
+        "A different animal learns the same response.",
+        "After a day of rest, the response returns without new pairing."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Spontaneous recovery could not happen if nothing of the learning were left.",
+      "choiceExplanations": [
+        "This is about the speed of extinction and not about whether learning is erased.",
+        "This would suggest that the learning was erased.",
+        "This tells us nothing about the first animal.",
+        "Spontaneous recovery could not happen if nothing of the learning were left."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for evidence that something remained in the same animal.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-3-7-quick",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-7",
+      "title": "Topic 3.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-3-7-q01",
+        "psych-3-7-q02",
+        "psych-3-7-q03"
+      ]
+    },
+    {
+      "id": "psych-3-7-quiz",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-7",
+      "title": "Classical Conditioning topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-3-7-q04",
+        "psych-3-7-q05",
+        "psych-3-7-q06",
+        "psych-3-7-q07",
+        "psych-3-7-q08",
+        "psych-3-7-q09",
+        "psych-3-7-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-four-parts": {
+      "id": "the-four-parts",
+      "title": "Four parts, and one question about each.",
+      "section": "the-four-parts",
+      "topicId": "psych-3-7"
+    },
+    "over-time": {
+      "id": "over-time",
+      "title": "Learning, fading, and coming back.",
+      "section": "over-time",
+      "topicId": "psych-3-7"
+    },
+    "similar-signals": {
+      "id": "similar-signals",
+      "title": "Similar signals, and signals for signals.",
+      "section": "similar-signals",
+      "topicId": "psych-3-7"
+    },
+    "emotion-and-biology": {
+      "id": "emotion-and-biology",
+      "title": "Emotions, tastes, and getting used to things.",
+      "section": "emotion-and-biology",
+      "topicId": "psych-3-7"
+    }
+  },
+  "assets": {}
+}

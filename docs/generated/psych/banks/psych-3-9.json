@@ -1,0 +1,647 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-9",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 9,
+    "code": "3.9",
+    "title": "Social, Cognitive, and Neurological Factors in Learning",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Learning by watching, by sudden insight, and without showing it yet."
+  },
+  "framework": null,
+  "contentRevision": "187c152d406b2137",
+  "questions": [
+    {
+      "id": "psych-3-9-q01",
+      "topicId": "psych-3-9",
+      "concept": "observational-learning",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Nia learns to use chopsticks by watching her friend. What is this an example of?",
+      "choices": [
+        "Classical conditioning",
+        "Latent learning",
+        "Observational learning",
+        "Insight learning"
+      ],
+      "correctAnswer": 2,
+      "explanation": "She watches a model and copies the behavior.",
+      "choiceExplanations": [
+        "No signal is paired with another stimulus.",
+        "She uses the skill right away, and she had a model to copy.",
+        "She watches a model and copies the behavior.",
+        "The solution did not appear suddenly in her mind."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "If there is a model, it is observational learning.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-9-q02",
+      "topicId": "psych-3-9",
+      "concept": "cognitive-learning",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "After an hour without progress on a puzzle, Hal suddenly sees the whole solution. What does this show?",
+      "choices": [
+        "Insight learning",
+        "Shaping",
+        "Vicarious conditioning",
+        "Habituation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer appears all at once, with no reward and no model.",
+      "choiceExplanations": [
+        "The answer appears all at once, with no reward and no model.",
+        "No one rewarded small steps toward the solution.",
+        "He did not watch what happened to someone else.",
+        "Habituation is a weaker response to something repeated."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Suddenly” is the clue. Shaping would be gradual.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-9-q03",
+      "topicId": "psych-3-9",
+      "concept": "cognitive-learning",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "What is a cognitive map?",
+      "choices": [
+        "A drawing of the parts of the brain",
+        "A list of steps to copy from a model",
+        "A schedule of rewards for finding the way",
+        "A mental picture of a place"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It is a picture in the mind of how a place is laid out.",
+      "choiceExplanations": [
+        "The word “map” here refers to a place.",
+        "This would be part of observational learning.",
+        "A cognitive map can form without rewards.",
+        "It is a picture in the mind of how a place is laid out."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Cognitive means mental. The map is in the head and not on paper.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-9-q04",
+      "topicId": "psych-3-9",
+      "concept": "observational-learning",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Jun sees his brother lose his phone for a week after lying. Jun decides to tell the truth about a broken lamp. What does this show?",
+      "choices": [
+        "Negative punishment of Jun",
+        "Vicarious conditioning",
+        "Insight learning",
+        "Spontaneous recovery"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Jun changes his behavior because of what happened to someone else.",
+      "choiceExplanations": [
+        "Jun’s own phone was not taken away. His brother’s was.",
+        "Jun changes his behavior because of what happened to someone else.",
+        "Jun learned from an event that he saw.",
+        "No earlier response has come back."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask who received the consequence. It was the brother and not Jun.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-9-q05",
+      "topicId": "psych-3-9",
+      "concept": "cognitive-learning",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "Based on the table, which group best shows latent learning?",
+      "choices": [
+        "The group that got food every day",
+        "The group that never got food",
+        "The group that got food from day 11",
+        "All three groups equally"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Its errors dropped from 8 to 2 as soon as there was food, so it must have learned the maze earlier.",
+      "choiceExplanations": [
+        "This group was rewarded all along, so its learning was not hidden.",
+        "This group may have learned, but its behavior does not show it.",
+        "Its errors dropped from 8 to 2 as soon as there was food, so it must have learned the maze earlier.",
+        "Only one group suddenly improved when a reward appeared."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for a sudden drop when the reward begins.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Mean errors in a maze (data made up for practice)",
+          "columns": [
+            "Group",
+            "Day 1",
+            "Day 5",
+            "Day 10",
+            "Day 12"
+          ],
+          "rows": [
+            [
+              "Food every day",
+              "10",
+              "6",
+              "3",
+              "2"
+            ],
+            [
+              "Food from day 11",
+              "10",
+              "9",
+              "8",
+              "2"
+            ],
+            [
+              "Never any food",
+              "10",
+              "9",
+              "8",
+              "8"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-3-9-q06",
+      "topicId": "psych-3-9",
+      "concept": "cognitive-learning",
+      "difficulty": "medium",
+      "skill": "research-methods",
+      "prompt": "In the study in the table, why is the group that never got food important?",
+      "choices": [
+        "It shows how rats behave when no reward is ever given.",
+        "It proves that rats cannot learn without food.",
+        "It gives the food group more rats to compete with.",
+        "It makes the sample random."
+      ],
+      "correctAnswer": 0,
+      "explanation": "It is a comparison group. Without it, the drop on day 12 might be explained by practice alone.",
+      "choiceExplanations": [
+        "It is a comparison group. Without it, the drop on day 12 might be explained by practice alone.",
+        "The other group shows that learning took place without food.",
+        "The groups do not compete with each other.",
+        "A comparison group does not make a sample random."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what would be unclear if the group were missing.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Mean errors in a maze (data made up for practice)",
+          "columns": [
+            "Group",
+            "Day 1",
+            "Day 5",
+            "Day 10",
+            "Day 12"
+          ],
+          "rows": [
+            [
+              "Food every day",
+              "10",
+              "6",
+              "3",
+              "2"
+            ],
+            [
+              "Food from day 11",
+              "10",
+              "9",
+              "8",
+              "2"
+            ],
+            [
+              "Never any food",
+              "10",
+              "9",
+              "8",
+              "8"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-3-9-q07",
+      "topicId": "psych-3-9",
+      "concept": "observational-learning",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A coach wants a nervous 10-year-old to try the high diving board. Based on research on models, whom should the child watch?",
+      "choices": [
+        "A diver who has won an Olympic medal",
+        "The coach",
+        "A child who refuses to jump",
+        "A 10-year-old who enjoys diving"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A model who is similar, and whose behavior leads to something good, is more likely to be copied.",
+      "choiceExplanations": [
+        "An expert is a skilled model but is very different from the child.",
+        "An adult is less similar to the child.",
+        "This would model avoiding the board.",
+        "A model who is similar, and whose behavior leads to something good, is more likely to be copied."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for two things: similarity, and a good result.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-9-q08",
+      "topicId": "psych-3-9",
+      "concept": "cognitive-learning",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Ruth has been a passenger on the road to the lake many times. The first time she drives there, she makes every turn correctly. Which concept best explains this?",
+      "choices": [
+        "Observational learning of a new skill from a model",
+        "Latent learning",
+        "Shaping",
+        "Stimulus generalization"
+      ],
+      "correctAnswer": 1,
+      "explanation": "She learned the route earlier, but the learning did not show until she needed it.",
+      "choiceExplanations": [
+        "She already knew how to drive. What she showed was knowledge of the route.",
+        "She learned the route earlier, but the learning did not show until she needed it.",
+        "No one rewarded small steps.",
+        "She is not responding to something similar to an earlier signal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask when the learning happened and when it was used. A gap between the two points to latent learning.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-9-q09",
+      "topicId": "psych-3-9",
+      "concept": "observational-learning",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Which finding would be the strongest evidence that a behavior was learned by watching and not by reward?",
+      "choices": [
+        "Children copy a new way to open a box with no reward.",
+        "Children open a box more often when they are given stickers.",
+        "Children open a box after many tries.",
+        "Children who are older open a box faster."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The way of opening the box was new, and no reward was given, so the model is the best explanation.",
+      "choiceExplanations": [
+        "The way of opening the box was new, and no reward was given, so the model is the best explanation.",
+        "Stickers are a reward, so this supports operant conditioning.",
+        "This suggests trial and error.",
+        "This is about age and not about how they learned."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Good evidence rules out the other explanation, which here is reward.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    },
+    {
+      "id": "psych-3-9-q10",
+      "topicId": "psych-3-9",
+      "concept": "cognitive-learning",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Some psychologists once claimed that all learning requires reinforcement. How does latent learning challenge this claim?",
+      "choices": [
+        "It shows that rewards never affect behavior.",
+        "It shows that animals learn more slowly than people.",
+        "It shows that learning can happen without reward.",
+        "It shows that punishment works better than reward."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Rats that explored without food later showed that they knew the maze, so they had learned without reinforcement.",
+      "choiceExplanations": [
+        "In studies of latent learning, a reward brings out the behavior.",
+        "It does not compare animals with people.",
+        "Rats that explored without food later showed that they knew the maze, so they had learned without reinforcement.",
+        "Punishment is not part of these studies."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A reward can affect whether learning is shown. The claim was about whether learning happens at all.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-3-9-quick",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-9",
+      "title": "Topic 3.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-3-9-q01",
+        "psych-3-9-q02",
+        "psych-3-9-q03"
+      ]
+    },
+    {
+      "id": "psych-3-9-quiz",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-9",
+      "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-3-9-q04",
+        "psych-3-9-q05",
+        "psych-3-9-q06",
+        "psych-3-9-q07",
+        "psych-3-9-q08",
+        "psych-3-9-q09",
+        "psych-3-9-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "observational-learning": {
+      "id": "observational-learning",
+      "title": "Learning by watching.",
+      "section": "observational-learning",
+      "topicId": "psych-3-9"
+    },
+    "cognitive-learning": {
+      "id": "cognitive-learning",
+      "title": "Insight and latent learning.",
+      "section": "cognitive-learning",
+      "topicId": "psych-3-9"
+    }
+  },
+  "assets": {}
+}

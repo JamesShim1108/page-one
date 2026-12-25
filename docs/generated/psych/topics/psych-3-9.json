@@ -1,0 +1,528 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-9",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 9,
+    "code": "3.9",
+    "title": "Social, Cognitive, and Neurological Factors in Learning",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Learning by watching, by sudden insight, and without showing it yet."
+  },
+  "framework": null,
+  "contentRevision": "187c152d406b2137",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-3-9",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 9,
+    "code": "3.9",
+    "title": "Social, Cognitive, and Neurological Factors in Learning",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-3-9-observational-learning",
+        "topicId": "psych-3-9",
+        "term": "Observational learning",
+        "definition": "Learning by watching other people."
+      },
+      {
+        "id": "psych-3-9-model",
+        "topicId": "psych-3-9",
+        "term": "Model",
+        "definition": "A person whose behavior is watched and copied."
+      },
+      {
+        "id": "psych-3-9-vicarious-conditioning",
+        "topicId": "psych-3-9",
+        "term": "Vicarious conditioning",
+        "definition": "Learning from the consequences that happen to someone else."
+      },
+      {
+        "id": "psych-3-9-insight-learning",
+        "topicId": "psych-3-9",
+        "term": "Insight learning",
+        "definition": "The sudden appearance of a solution without trial and error."
+      },
+      {
+        "id": "psych-3-9-latent-learning",
+        "topicId": "psych-3-9",
+        "term": "Latent learning",
+        "definition": "Learning that is not shown until there is a reason to use it."
+      },
+      {
+        "id": "psych-3-9-cognitive-map",
+        "topicId": "psych-3-9",
+        "term": "Cognitive map",
+        "definition": "A mental picture of a place."
+      }
+    ],
+    "sections": [
+      {
+        "id": "observational-learning",
+        "title": "Learning by watching.",
+        "conceptTitle": "Learning by watching.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In observational learning, a person watches a model and then copies the behavior. In one well-known set of studies, children watched an adult hit an inflatable doll. When they were later left with the doll, many of them hit it too, often in the same ways."
+          },
+          {
+            "type": "paragraph",
+            "text": "Watching also teaches us about consequences. In vicarious conditioning, you learn from what happens to someone else. If your sister is praised for clearing the table, you may start to clear it. If a classmate is scolded for texting, you may put your phone away."
+          },
+          {
+            "type": "callout",
+            "title": "Who gets copied?",
+            "text": "People are more likely to copy a model who is similar to them. A new swimmer may learn more from watching another beginner succeed than from watching a champion."
+          }
+        ],
+        "takeaway": "A model shows the behavior. The model’s consequences show whether it is worth copying."
+      },
+      {
+        "id": "cognitive-learning",
+        "title": "Insight and latent learning.",
+        "conceptTitle": "Insight and latent learning.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Insight learning is the sudden appearance of a solution, without trial and error, a reward, or a model. You stare at a puzzle, look away, and then the answer is simply there."
+          },
+          {
+            "type": "paragraph",
+            "text": "Latent learning is learning that does not show until there is a reason to use it. In a classic kind of study, rats explore a maze for days with no food. When food is finally placed at the end, they run to it with few errors almost at once. They had been learning the maze all along."
+          },
+          {
+            "type": "graph",
+            "caption": "Errors in a maze (invented data for practice)",
+            "alt": "Two falling lines. The group that always gets food falls steadily from 10 errors to 2. The group with no food until day 6 stays near 8 errors until then, and drops to 2 by day 8.",
+            "window": {
+              "x": [
+                0,
+                12
+              ],
+              "y": [
+                0,
+                12
+              ]
+            },
+            "ticks": {
+              "x": 2,
+              "y": 2
+            },
+            "axisLabels": {
+              "x": "day",
+              "y": "errors"
+            },
+            "curves": [
+              {
+                "through": [
+                  [
+                    1,
+                    10
+                  ],
+                  [
+                    3,
+                    7
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    7,
+                    3.4
+                  ],
+                  [
+                    9,
+                    2.4
+                  ],
+                  [
+                    11,
+                    2
+                  ]
+                ],
+                "label": "always fed",
+                "labelAt": 5,
+                "labelPosition": "sw"
+              },
+              {
+                "through": [
+                  [
+                    1,
+                    10
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    5,
+                    8.4
+                  ],
+                  [
+                    6,
+                    8.2
+                  ],
+                  [
+                    7,
+                    4
+                  ],
+                  [
+                    8,
+                    2
+                  ],
+                  [
+                    11,
+                    1.8
+                  ]
+                ],
+                "color": 2,
+                "label": "fed from day 6",
+                "labelAt": 5,
+                "labelPosition": "ne"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The rats had formed a cognitive map, a mental picture of the maze. You have one of your school. You may never have walked from the gym to the library in the shortest way, but you could."
+          },
+          {
+            "type": "sort",
+            "title": "Which kind of learning?",
+            "prompt": "Match each example with the kind of learning that it shows.",
+            "bins": [
+              "Observational",
+              "Insight",
+              "Latent"
+            ],
+            "items": [
+              {
+                "text": "A child ties her shoes after watching her cousin do it.",
+                "bin": 0,
+                "why": "She copies a model."
+              },
+              {
+                "text": "While washing the dishes, Al suddenly sees how to solve a riddle.",
+                "bin": 1,
+                "why": "The answer appears all at once."
+              },
+              {
+                "text": "Bo rides the bus for weeks. When he first has to drive the route, he knows the way.",
+                "bin": 2,
+                "why": "He learned the route before he had a reason to use it."
+              },
+              {
+                "text": "A boy stops teasing the cat after he sees it scratch his friend.",
+                "bin": 0,
+                "why": "He learns from what happened to someone else."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Four ways to learn",
+            "columns": [
+              "Kind of learning",
+              "What you need"
+            ],
+            "rows": [
+              [
+                "Classical conditioning",
+                "Two stimuli that occur together"
+              ],
+              [
+                "Operant conditioning",
+                "A consequence for your own behavior"
+              ],
+              [
+                "Observational learning",
+                "A model to watch"
+              ],
+              [
+                "Latent and insight learning",
+                "Experience or thought, with no reward"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Latent means hidden. The learning is there before the behavior shows it."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Learn better",
+        "title": "Watch someone work, and then do it yourself",
+        "body": "A worked example is a model. Studying one before you try a new kind of problem saves time and frustration. Watching is not enough by itself, though. After an example, cover it and solve a similar problem alone.",
+        "transferQuestion": "Why might a video by another student help more than one by an expert?",
+        "feedback": "People are more likely to learn from models who seem similar to them, and another student may show the steps that an expert skips."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-unit-3",
+      "albert-unit-3"
+    ],
+    "summary": "Learning by watching, by sudden insight, and without showing it yet.",
+    "minutes": 8,
+    "learningGoals": [
+      "3.9.A Explain how social learning applies to behavior and mental processes.",
+      "3.9.B Explain how cognitive factors in learning apply to behavior and mental processes."
+    ],
+    "bigIdea": "People and other animals can learn without being rewarded or punished themselves. Watching and thinking are enough.",
+    "context": "Conditioning explains a great deal, but not everything. This topic covers learning that needs no consequence of your own."
+  },
+  "bankPath": "psych/banks/psych-3-9.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-unit-3",
+      "label": "Fiveable: AP Psych Unit 3 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-3",
+      "note": "Checked for common mistakes, such as confusing negative reinforcement with punishment."
+    },
+    {
+      "id": "albert-unit-3",
+      "label": "Albert: AP Psychology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-psychology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of all nine topics."
+    }
+  ],
+  "assets": {}
+}

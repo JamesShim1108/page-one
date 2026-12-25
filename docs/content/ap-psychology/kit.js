@@ -21,6 +21,15 @@ const kit = courseKit({
     2.6: "Retrieving Memories",
     2.7: "Forgetting and Other Memory Challenges",
     2.8: "Intelligence and Achievement",
+    3.1: "Themes and Methods in Developmental Psychology",
+    3.2: "Physical Development Across the Lifespan",
+    3.3: "Gender and Sexual Orientation",
+    3.4: "Cognitive Development Across the Lifespan",
+    3.5: "Communication and Language Development",
+    3.6: "Social-Emotional Development Across the Lifespan",
+    3.7: "Classical Conditioning",
+    3.8: "Operant Conditioning",
+    3.9: "Social, Cognitive, and Neurological Factors in Learning",
   },
   frqStyle: {
     exam: "AP Psychology",
@@ -44,3 +53,12 @@ const kit = courseKit({
   },
 });
 export const { lesson, bank, mix, frq } = kit;
+
+// graph(caption, alt, x window, y window, drawing)
+export const graph = (caption, alt, x, y, drawing) => ({
+  type: "graph",
+  caption,
+  alt,
+  window: { x, y },
+  ...drawing,
+});

@@ -1,0 +1,575 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-5",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Communication and Language Development",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "What language is made of, and how children learn it so quickly."
+  },
+  "framework": null,
+  "contentRevision": "dbc20471189ec5e9",
+  "questions": [
+    {
+      "id": "psych-3-5-q01",
+      "topicId": "psych-3-5",
+      "concept": "stages",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A two-year-old says “want cookie.” Which stage of language development is this?",
+      "choices": [
+        "Cooing",
+        "Babbling",
+        "Telegraphic speech",
+        "The one-word stage"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Telegraphic speech uses the most important words and leaves out small ones.",
+      "choiceExplanations": [
+        "Cooing is soft vowel sounds without words.",
+        "Babbling is repeated syllables without meaning.",
+        "Telegraphic speech uses the most important words and leaves out small ones.",
+        "The child puts two words together."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Count the words. One word alone would be the stage before this.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-5-q02",
+      "topicId": "psych-3-5",
+      "concept": "building-blocks",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "What is a morpheme?",
+      "choices": [
+        "The smallest unit of meaning",
+        "The smallest unit of sound",
+        "A rule for the order of words",
+        "A sound that babies make before talking"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A morpheme is the smallest part of language that carries meaning, such as “un-” or “cat.”",
+      "choiceExplanations": [
+        "A morpheme is the smallest part of language that carries meaning, such as “un-” or “cat.”",
+        "This is a phoneme.",
+        "This is syntax.",
+        "This describes cooing and babbling."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Morpheme goes with meaning. Phoneme goes with sound, as in “phone.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-5-q03",
+      "topicId": "psych-3-5",
+      "concept": "stages",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A child says, “We goed to the park.” What is this an example of?",
+      "choices": [
+        "Babbling",
+        "Telegraphic speech",
+        "A lack of syntax",
+        "Overgeneralization"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The child uses the rule “add -ed” with a verb that does not follow it.",
+      "choiceExplanations": [
+        "The child is using words with meaning.",
+        "The sentence includes small words such as “to” and “the.”",
+        "The words are in the correct order.",
+        "The child uses the rule “add -ed” with a verb that does not follow it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The word order is right. The error is in applying a rule too widely.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-5-q04",
+      "topicId": "psych-3-5",
+      "concept": "building-blocks",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "How many morphemes are in the word “unlocked”?",
+      "choices": [
+        "One",
+        "Three",
+        "Two",
+        "Eight"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The parts are un-, lock, and -ed, and each one adds meaning.",
+      "choiceExplanations": [
+        "The word has parts with their own meanings.",
+        "The parts are un-, lock, and -ed, and each one adds meaning.",
+        "Count un-, lock, and -ed separately.",
+        "This is the number of letters."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for beginnings and endings that change the meaning. This word has one of each.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-5-q05",
+      "topicId": "psych-3-5",
+      "concept": "building-blocks",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "“Boy the ball kicked the” uses English words but does not work as an English sentence. Which part of language is violated?",
+      "choices": [
+        "Phonemes",
+        "Semantics",
+        "Syntax",
+        "Babbling"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Syntax is the set of rules for the order of words.",
+      "choiceExplanations": [
+        "Each word has normal English sounds.",
+        "Each word has a clear meaning. The problem is how they are arranged.",
+        "Syntax is the set of rules for the order of words.",
+        "This is a stage of development and not a part of language."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "If reordering the words fixes the sentence, then the problem is syntax.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-5-q06",
+      "topicId": "psych-3-5",
+      "concept": "building-blocks",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "You have probably never read the sentence “The purple turtle borrowed my calculator,” but you understand it. Which property of language does this show?",
+      "choices": [
+        "Language is generative.",
+        "Language is inherited.",
+        "Language depends on gestures.",
+        "Language has a critical period."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A limited set of words and rules can make an unlimited number of new sentences.",
+      "choiceExplanations": [
+        "A limited set of words and rules can make an unlimited number of new sentences.",
+        "The example does not involve genes.",
+        "The sentence is written, without any gestures.",
+        "The example is not about age or timing."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for the clue “never read before.” New sentences are the point.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-5-q07",
+      "topicId": "psych-3-5",
+      "concept": "building-blocks",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "The same animal is a “dog” in English, a “perro” in Spanish, and a “gae” in Korean. What does this show about the symbols in language?",
+      "choices": [
+        "They are generative.",
+        "They are arbitrary.",
+        "They are overgeneralized.",
+        "They are telegraphic."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nothing about the animal decides its name, so different groups agreed on different sounds.",
+      "choiceExplanations": [
+        "This is about making new sentences.",
+        "Nothing about the animal decides its name, so different groups agreed on different sounds.",
+        "This is an error that learners make with rules.",
+        "This describes early speech with few words."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Arbitrary means that there is no natural link between the sound and the thing.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-5-q08",
+      "topicId": "psych-3-5",
+      "concept": "stages",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Babies in Japan, Kenya, and Peru all babble before they say their first words. What does this suggest?",
+      "choices": [
+        "Babies learn to babble by copying adults.",
+        "All languages use the same sounds.",
+        "Children learn any language without hearing it.",
+        "The order of language stages has a biological basis."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A pattern that appears in very different cultures points to biology.",
+      "choiceExplanations": [
+        "Adults in these countries speak different languages and do not babble.",
+        "Languages use different sets of sounds.",
+        "Children need to hear or see a language in order to learn it.",
+        "A pattern that appears in very different cultures points to biology."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The order is shared, but which language a child learns still depends on experience.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-5-q09",
+      "topicId": "psych-3-5",
+      "concept": "stages",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Some people argue that children learn language only by copying what adults say. Which observation is the strongest evidence against this view?",
+      "choices": [
+        "Children learn the language of the people around them.",
+        "Children say “mouses,” which adults do not say.",
+        "Children learn new words more quickly when adults read to them.",
+        "Children speak with the same accent as their parents."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A child who has never heard “mouses” cannot be copying it. The child has worked out a rule.",
+      "choiceExplanations": [
+        "This fits with the idea of copying.",
+        "A child who has never heard “mouses” cannot be copying it. The child has worked out a rule.",
+        "This fits with learning from adults.",
+        "This fits with the idea of copying."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for something that children say and adults do not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    },
+    {
+      "id": "psych-3-5-q10",
+      "topicId": "psych-3-5",
+      "concept": "stages",
+      "difficulty": "hard",
+      "skill": "research-methods",
+      "prompt": "A researcher wants to know whether hearing more words at home helps vocabulary. She records the number of words that 50 toddlers hear in a week and tests their vocabulary a year later. Which statement is true?",
+      "choices": [
+        "This is an experiment, because vocabulary is measured.",
+        "The study cannot show any relationship.",
+        "The number of words heard is the dependent variable.",
+        "The study can show a relationship, but not a cause."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Nobody was assigned to hear more or fewer words, so other differences between homes could explain the result.",
+      "choiceExplanations": [
+        "Measuring an outcome does not make a study an experiment.",
+        "Two measured variables can show a relationship.",
+        "It is measured first and is used to predict vocabulary.",
+        "Nobody was assigned to hear more or fewer words, so other differences between homes could explain the result."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "An experiment needs random assignment. Here the researcher only measured what was already happening.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-3-5-quick",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-5",
+      "title": "Topic 3.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-3-5-q01",
+        "psych-3-5-q02",
+        "psych-3-5-q03"
+      ]
+    },
+    {
+      "id": "psych-3-5-quiz",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-5",
+      "title": "Communication and Language Development topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-3-5-q04",
+        "psych-3-5-q05",
+        "psych-3-5-q06",
+        "psych-3-5-q07",
+        "psych-3-5-q08",
+        "psych-3-5-q09",
+        "psych-3-5-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "building-blocks": {
+      "id": "building-blocks",
+      "title": "The building blocks, from sounds to sentences.",
+      "section": "building-blocks",
+      "topicId": "psych-3-5"
+    },
+    "stages": {
+      "id": "stages",
+      "title": "From cooing to sentences.",
+      "section": "stages",
+      "topicId": "psych-3-5"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,581 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-3",
+    "courseId": "psych",
+    "number": 3,
+    "title": "Development and Learning",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "quizzes": [
+      {
+        "id": "psych-3-practice",
+        "courseId": "psych",
+        "unitId": "psych-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-3",
+            "questionIds": [
+              "psych-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-3-4",
+            "questionIds": [
+              "psych-3-4-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-9",
+            "questionIds": [
+              "psych-3-9-q08"
+            ]
+          },
+          {
+            "topicId": "psych-3-5",
+            "questionIds": [
+              "psych-3-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-7",
+            "questionIds": [
+              "psych-3-7-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-1",
+            "questionIds": [
+              "psych-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-8",
+            "questionIds": [
+              "psych-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-3-6",
+            "questionIds": [
+              "psych-3-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-3-2",
+            "questionIds": [
+              "psych-3-2-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-3-1-quiz",
+        "title": "Themes and Methods in Developmental Psychology topic quiz"
+      },
+      {
+        "id": "psych-3-2-quiz",
+        "title": "Physical Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-3-quiz",
+        "title": "Gender and Sexual Orientation topic quiz"
+      },
+      {
+        "id": "psych-3-4-quiz",
+        "title": "Cognitive Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-5-quiz",
+        "title": "Communication and Language Development topic quiz"
+      },
+      {
+        "id": "psych-3-6-quiz",
+        "title": "Social-Emotional Development Across the Lifespan topic quiz"
+      },
+      {
+        "id": "psych-3-7-quiz",
+        "title": "Classical Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-8-quiz",
+        "title": "Operant Conditioning topic quiz"
+      },
+      {
+        "id": "psych-3-9-quiz",
+        "title": "Social, Cognitive, and Neurological Factors in Learning topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "psych-3-1",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Themes and Methods in Developmental Psychology",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "The big questions about how people change, and two ways to study them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-3-frq-1",
+        "title": "AAQ: Praise and hard puzzles",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "psych-3-2",
+    "courseId": "psych",
+    "unitId": "psych-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Physical Development Across the Lifespan",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How bodies change from before birth through old age, and what that means for behavior."
+  },
+  "framework": null,
+  "contentRevision": "f43c393e6906033b",
+  "questions": [
+    {
+      "id": "psych-3-2-q01",
+      "topicId": "psych-3-2",
+      "concept": "infancy",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "When a nurse touches a newborn’s cheek, the baby turns toward the touch and opens its mouth. What is this called?",
+      "choices": [
+        "Imprinting",
+        "The rooting reflex",
+        "A fine motor skill",
+        "Habituation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Rooting is an automatic response that helps a newborn find food.",
+      "choiceExplanations": [
+        "Imprinting is a young animal following the first moving thing it sees.",
+        "Rooting is an automatic response that helps a newborn find food.",
+        "Fine motor skills are learned. This response is automatic and present at birth.",
+        "Habituation is a weaker response to something repeated."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A reflex does not have to be learned.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-2-q02",
+      "topicId": "psych-3-2",
+      "concept": "before-birth",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Which of these is a teratogen?",
+      "choices": [
+        "Alcohol during pregnancy",
+        "The rooting reflex",
+        "A growth spurt",
+        "A loud noise after birth"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A teratogen is something that can harm development before birth, and alcohol is one.",
+      "choiceExplanations": [
+        "A teratogen is something that can harm development before birth, and alcohol is one.",
+        "This is a normal response in newborns.",
+        "This is a normal change in adolescence.",
+        "Teratogens act before birth."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Check the timing. The harm must be possible during pregnancy.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-2-q03",
+      "topicId": "psych-3-2",
+      "concept": "infancy",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Which activity depends most on fine motor skills?",
+      "choices": [
+        "Kicking a ball",
+        "Climbing stairs",
+        "Jumping in place",
+        "Stringing beads"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Stringing beads uses the small muscles of the hands and fingers.",
+      "choiceExplanations": [
+        "Kicking uses the large muscles of the legs.",
+        "Climbing uses large muscles.",
+        "Jumping uses large muscles.",
+        "Stringing beads uses the small muscles of the hands and fingers."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Fine means small and exact. Look for the task done with the fingers.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-2-q04",
+      "topicId": "psych-3-2",
+      "concept": "infancy",
+      "difficulty": "medium",
+      "skill": "research-methods",
+      "prompt": "In the visual cliff study, most babies crawled over the shallow side but refused to crawl over the side that looked deep. What does this suggest?",
+      "choices": [
+        "Babies are born afraid of heights.",
+        "Babies do not trust their parents.",
+        "Babies who can crawl can see depth.",
+        "Babies cannot see through glass."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The babies treated the two sides differently, so they must have noticed the difference in depth.",
+      "choiceExplanations": [
+        "The babies were old enough to crawl, so the study does not show what is present at birth.",
+        "Many babies refused even when a parent called, but that shows what they saw.",
+        "The babies treated the two sides differently, so they must have noticed the difference in depth.",
+        "They avoided the deep side because they could see through the glass."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Limit the conclusion to the babies tested. They were several months old, and not newborns.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-3-2-q05",
+      "topicId": "psych-3-2",
+      "concept": "adolescence-adulthood",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Which change at puberty is a secondary sex characteristic?",
+      "choices": [
+        "The development of the ovaries",
+        "The growth of facial hair",
+        "The first menstrual period",
+        "The production of sperm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Facial hair appears at puberty but is not directly part of reproduction.",
+      "choiceExplanations": [
+        "Reproductive organs are primary sex characteristics.",
+        "Facial hair appears at puberty but is not directly part of reproduction.",
+        "This is menarche, a sign that the reproductive organs are working.",
+        "This is part of reproduction itself."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Primary means needed for reproduction. Secondary means the other visible changes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-2-q06",
+      "topicId": "psych-3-2",
+      "concept": "infancy",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A child who hears no language until age 12 may never master grammar completely. Which idea does this support?",
+      "choices": [
+        "Teratogens affect the way children speak.",
+        "Fine motor skills come before speech.",
+        "Language depends only on reflexes.",
+        "Language has a critical or sensitive period."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The timing of the experience mattered. Later exposure did not have the same result as early exposure.",
+      "choiceExplanations": [
+        "Teratogens act before birth.",
+        "The example is about hearing language and not about movement.",
+        "Reflexes are automatic, and grammar has to be learned.",
+        "The timing of the experience mattered. Later exposure did not have the same result as early exposure."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for a clue about when. A critical or sensitive period is about timing.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-2-q07",
+      "topicId": "psych-3-2",
+      "concept": "infancy",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Two healthy babies learn to walk at 10 months and at 14 months. Which statement best explains the difference?",
+      "choices": [
+        "The timing varies among healthy children.",
+        "The second baby missed a critical period for walking.",
+        "The first baby skipped a stage of development.",
+        "The second baby lacks the rooting reflex."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The order of motor milestones is similar for most children, but the ages vary.",
+      "choiceExplanations": [
+        "The order of motor milestones is similar for most children, but the ages vary.",
+        "Fourteen months is within the usual range for walking.",
+        "Walking early does not mean that a stage was skipped.",
+        "Rooting helps with feeding and does not control walking."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A later start is not a sign of a problem when it is within the normal range.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-2-q08",
+      "topicId": "psych-3-2",
+      "concept": "adolescence-adulthood",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Compared with when she was 25, a healthy 70-year-old is most likely to have",
+      "choices": [
+        "faster reactions.",
+        "sharper hearing.",
+        "slower reactions and stiffer joints.",
+        "all of the same physical abilities."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Reaction time, flexibility, and the senses all tend to decline in later adulthood.",
+      "choiceExplanations": [
+        "Reaction time slows with age.",
+        "Sensory abilities usually decline.",
+        "Reaction time, flexibility, and the senses all tend to decline in later adulthood.",
+        "Abilities level off in early adulthood and then decline."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "A plateau comes first, but by 70 some decline is typical.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-2-q09",
+      "topicId": "psych-3-2",
+      "concept": "infancy",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "A farmer is the first moving thing that newly hatched geese see, and they follow her everywhere. Hatchlings that first see a person after three days do not. What do these facts show together?",
+      "choices": [
+        "Geese learn best when they are rewarded with food.",
+        "Imprinting has a short critical period.",
+        "Geese are born knowing what their mother looks like.",
+        "Older geese learn faster than younger ones."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The same experience worked soon after hatching and did not work three days later. This is a critical period.",
+      "choiceExplanations": [
+        "No reward is mentioned.",
+        "The same experience worked soon after hatching and did not work three days later. This is a critical period.",
+        "They followed a person, so they were not born with this knowledge.",
+        "The older hatchlings did not form the bond."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Use both facts. The second one shows that timing matters.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-3-2-q10",
+      "topicId": "psych-3-2",
+      "concept": "before-birth",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Researchers find that children who were exposed to more lead before birth have, on average, lower scores on attention tests. Which conclusion is best supported?",
+      "choices": [
+        "Lead exposure caused every low score.",
+        "Lead has no effect if a child gets a high score.",
+        "Low attention causes lead exposure before birth.",
+        "Lead exposure is linked to lower scores."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The children were not assigned to levels of exposure, so the study shows a relationship.",
+      "choiceExplanations": [
+        "The result is an average, and other causes are possible.",
+        "One child’s score cannot show this.",
+        "The exposure came first, before birth.",
+        "The children were not assigned to levels of exposure, so the study shows a relationship."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Without random assignment, use words such as “linked to” and not “caused.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-3-2-quick",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-2",
+      "title": "Topic 3.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-3-2-q01",
+        "psych-3-2-q02",
+        "psych-3-2-q03"
+      ]
+    },
+    {
+      "id": "psych-3-2-quiz",
+      "courseId": "psych",
+      "unitId": "psych-3",
+      "topicId": "psych-3-2",
+      "title": "Physical Development Across the Lifespan topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-3-2-q04",
+        "psych-3-2-q05",
+        "psych-3-2-q06",
+        "psych-3-2-q07",
+        "psych-3-2-q08",
+        "psych-3-2-q09",
+        "psych-3-2-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "before-birth": {
+      "id": "before-birth",
+      "title": "What can affect development before birth.",
+      "section": "before-birth",
+      "topicId": "psych-3-2"
+    },
+    "infancy": {
+      "id": "infancy",
+      "title": "Infancy and childhood: reflexes, movement, and sight.",
+      "section": "infancy",
+      "topicId": "psych-3-2"
+    },
+    "adolescence-adulthood": {
+      "id": "adolescence-adulthood",
+      "title": "Adolescence and adulthood.",
+      "section": "adolescence-adulthood",
+      "topicId": "psych-3-2"
+    }
+  },
+  "assets": {}
+}
