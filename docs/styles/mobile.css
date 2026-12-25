@@ -212,10 +212,10 @@
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 0.35rem;
   }
-  /* Fixed width so "Eliminate" (65px) and "Restore choice" (74px) no
-     longer resize the choice card when toggled; 13px text. */
+  /* A 44px icon leaves the width for the answer. Its name for screen readers is still
+     the hidden word, and a line under the choices says what it does. */
   .elimination-control {
-    width: 4.5rem;
+    width: 44px;
     min-width: 0;
     min-height: 44px;
     padding: 0.3rem 0.35rem;
@@ -224,6 +224,25 @@
     white-space: normal;
     align-self: start;
     margin-top: 0.35rem;
+  }
+  .elimination-control:not([data-tp-eliminate]) {
+    border-color: transparent;
+    background: none;
+  }
+  .elimination-word {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .elimination-icon {
+    display: inline;
+    font-size: var(--text-sm);
+  }
+  .elimination-hint {
+    display: block;
   }
   .elimination-control:disabled {
     visibility: hidden;
@@ -351,35 +370,36 @@
     min-height: 44px;
   }
 
-  /* Lesson/guide section actions (Copy link, Print, Report an issue) and
-     the passage Review row. Problem: buttons at 12.5px with mismatched
-     heights and the report link floating outside the grid. Fix: a
-     two-column grid with equal 44px targets. */
+  /* Lesson/guide section actions (Copy link, Print, Report an issue): one quiet row
+     of 44px-tall text links, so that they do not push the lesson down the page. */
   .reading-heading-actions {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    column-gap: 1.1rem;
     width: 100%;
-    margin-top: 0.5rem;
+    margin: 0;
+  }
+  .reading-section-heading > h2 {
+    margin-bottom: 0.4rem;
   }
   .reading-heading-actions > .reading-section-action,
-  .reading-heading-actions > a.reading-section-action {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 44px;
-    margin: 0;
-    font-size: var(--text-lg);
-    text-decoration: none;
-  }
+  .reading-heading-actions > a.reading-section-action,
   .reading-heading-actions > .report-trigger {
-    grid-column: 1 / -1;
-    justify-self: start;
-    margin: 0;
-    min-height: 44px;
     display: inline-flex;
     align-items: center;
-    font-size: var(--text-lg);
+    min-height: 44px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    font-size: var(--text-md);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-underline-offset: 0.25em;
   }
   .reading-mark-controls {
     display: grid;

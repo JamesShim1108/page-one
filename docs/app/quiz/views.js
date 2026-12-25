@@ -219,7 +219,7 @@ export function questionView(attempt, engine, assets, quick = false, ui = {}) {
         ${choiceMarkup}
       </fieldset>`
       }
-      ${eliminationIds.length ? `<button type="button" class="text-link elimination-reset" data-action="reset-eliminations" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}">Clear eliminated choices</button>` : ""}
+      ${checked ? "" : `<p class="elimination-hint">Tap <s>A</s> beside a choice to cross it out.</p>`}${eliminationIds.length ? `<button type="button" class="text-link elimination-reset" data-action="reset-eliminations" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}">Clear eliminated choices</button>` : ""}
       <div class="question-self-report"><button type="button" class="btn secondary question-flag" data-action="toggle-flag" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}" aria-pressed="${attempt.flags?.[id] ? "true" : "false"}">${flagLabel}</button>
         <label><input type="checkbox" data-question-confidence="unsure" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}" ${confidence ? "checked" : ""} ${checked ? "disabled" : ""}> I guessed / Not sure</label>
         ${reportContext ? reportButton(reportContext) : ""}
@@ -242,7 +242,7 @@ function choiceView(choice, question, selected, attempt, checked, engine, questi
     <span class="choice-letter" aria-hidden="true">${questionLabel(choice.displayedIndex)}</span>
     <span><span class="visually-hidden">${questionLabel(choice.displayedIndex)}. </span>${esc(choice.text)}</span>
     ${correct ? '<span class="answer-mark">✓ Correct</span>' : selectedHere && checked ? '<span class="answer-mark">✗ Your answer</span>' : ""}
-  </label><button type="button" class="elimination-control" data-action="toggle-elimination" data-quiz="${esc(attempt.quizId)}" data-question="${esc(questionId)}" data-choice="${choice.originalIndex}" aria-pressed="${eliminated ? "true" : "false"}" ${disabledElimination}>${eliminated ? "Restore choice" : selectedHere ? "Selected" : "Eliminate"}</button>${eliminated ? '<span class="elimination-state">Eliminated</span>' : ""}</div>`;
+  </label><button type="button" class="elimination-control" data-action="toggle-elimination" data-quiz="${esc(attempt.quizId)}" data-question="${esc(questionId)}" data-choice="${choice.originalIndex}" aria-pressed="${eliminated ? "true" : "false"}" ${disabledElimination}><span class="elimination-word">${eliminated ? "Restore choice" : selectedHere ? "Selected" : "Eliminate"}</span><span class="elimination-icon" aria-hidden="true">${eliminated ? "Undo" : `<s>${questionLabel(choice.displayedIndex)}</s>`}</span></button>${eliminated ? '<span class="elimination-state">Eliminated</span>' : ""}</div>`;
 }
 
 function finishPreviewView(attempt, engine) {

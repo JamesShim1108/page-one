@@ -123,6 +123,11 @@
     border-color var(--dur-hover),
     background var(--dur-hover);
 }
+/* The answer text stays beside its letter and wraps there. */
+.choice > span:not(.choice-letter):not(.answer-mark) {
+  flex: 1 1 0;
+  min-width: 0;
+}
 .choice-row.is-eliminated .choice > span:not(.choice-letter):not(.answer-mark) {
   text-decoration: line-through;
   text-decoration-thickness: 0.12em;
@@ -136,6 +141,15 @@
   color: var(--muted);
   padding: 0.5rem 0.7rem;
   cursor: pointer;
+}
+.elimination-icon,
+.elimination-hint {
+  display: none;
+}
+.elimination-hint {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+  font-size: var(--text-sm);
 }
 .elimination-control:hover:not(:disabled),
 .elimination-control[aria-pressed="true"] {
