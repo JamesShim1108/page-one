@@ -4,13 +4,13 @@
     "id": "gov",
     "title": "AP U.S. Government and Politics",
     "shortTitle": "AP U.S. Government",
-    "description": "See how the Constitution divides power, and why people still argue about where the lines are. Unit 1 is ready, and four more units are on the way.",
+    "description": "See how the Constitution divides power, and why people still argue about where the lines are. Units 1 and 2 are ready, and three more units are on the way.",
     "status": "ready",
     "period": "Power, rights, and participation",
     "subject": "Social sciences",
     "order": 11,
     "previewDescription": "Read the founding documents, compare Supreme Court cases, and practice the arguments the AP Exam asks for.",
-    "readyTopicCount": 9,
+    "readyTopicCount": 24,
     "previewTopics": [
       {
         "id": "gov-1-1",
@@ -273,19 +273,238 @@
       "number": 2,
       "title": "Interactions Among Branches of Government",
       "period": "AP Exam weighting 25–36%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Congress, the president, the courts, and the bureaucracy: what each can do, and who can stop it.",
+      "quizzes": [
+        {
+          "id": "gov-2-practice",
+          "courseId": "gov",
+          "unitId": "gov-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "gov-2-4",
+              "questionIds": [
+                "gov-2-4-q05"
+              ]
+            },
+            {
+              "topicId": "gov-2-11",
+              "questionIds": [
+                "gov-2-11-q04"
+              ]
+            },
+            {
+              "topicId": "gov-2-2",
+              "questionIds": [
+                "gov-2-2-q05"
+              ]
+            },
+            {
+              "topicId": "gov-2-8",
+              "questionIds": [
+                "gov-2-8-q06"
+              ]
+            },
+            {
+              "topicId": "gov-2-3",
+              "questionIds": [
+                "gov-2-3-q05"
+              ]
+            },
+            {
+              "topicId": "gov-2-12",
+              "questionIds": [
+                "gov-2-12-q05"
+              ]
+            },
+            {
+              "topicId": "gov-2-1",
+              "questionIds": [
+                "gov-2-1-q07"
+              ]
+            },
+            {
+              "topicId": "gov-2-6",
+              "questionIds": [
+                "gov-2-6-q04"
+              ]
+            },
+            {
+              "topicId": "gov-2-14",
+              "questionIds": [
+                "gov-2-14-q04"
+              ]
+            },
+            {
+              "topicId": "gov-2-9",
+              "questionIds": [
+                "gov-2-9-q07"
+              ]
+            },
+            {
+              "topicId": "gov-2-5",
+              "questionIds": [
+                "gov-2-5-q04"
+              ]
+            },
+            {
+              "topicId": "gov-2-7",
+              "questionIds": [
+                "gov-2-7-q04"
+              ]
+            },
+            {
+              "topicId": "gov-2-13",
+              "questionIds": [
+                "gov-2-13-q06"
+              ]
+            },
+            {
+              "topicId": "gov-2-10",
+              "questionIds": [
+                "gov-2-10-q07"
+              ]
+            },
+            {
+              "topicId": "gov-2-15",
+              "questionIds": [
+                "gov-2-15-q06"
+              ]
+            },
+            {
+              "topicId": "gov-2-11",
+              "questionIds": [
+                "gov-2-11-q07"
+              ]
+            },
+            {
+              "topicId": "gov-2-4",
+              "questionIds": [
+                "gov-2-4-q07"
+              ]
+            },
+            {
+              "topicId": "gov-2-2",
+              "questionIds": [
+                "gov-2-2-q08"
+              ]
+            },
+            {
+              "topicId": "gov-2-12",
+              "questionIds": [
+                "gov-2-12-q06"
+              ]
+            },
+            {
+              "topicId": "gov-2-15",
+              "questionIds": [
+                "gov-2-15-q08"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "gov-2-1-quiz",
+          "title": "Congress: The Senate and the House of Representatives topic quiz"
+        },
+        {
+          "id": "gov-2-2-quiz",
+          "title": "Structures, Powers, and Functions of Congress topic quiz"
+        },
+        {
+          "id": "gov-2-3-quiz",
+          "title": "Congressional Behavior topic quiz"
+        },
+        {
+          "id": "gov-2-4-quiz",
+          "title": "Roles and Powers of the President topic quiz"
+        },
+        {
+          "id": "gov-2-5-quiz",
+          "title": "Checks on the Presidency topic quiz"
+        },
+        {
+          "id": "gov-2-6-quiz",
+          "title": "Expansion of Presidential Power topic quiz"
+        },
+        {
+          "id": "gov-2-7-quiz",
+          "title": "Presidential Communication topic quiz"
+        },
+        {
+          "id": "gov-2-8-quiz",
+          "title": "The Judicial Branch topic quiz"
+        },
+        {
+          "id": "gov-2-9-quiz",
+          "title": "The Role of the Judicial Branch topic quiz"
+        },
+        {
+          "id": "gov-2-10-quiz",
+          "title": "The Court in Action topic quiz"
+        },
+        {
+          "id": "gov-2-11-quiz",
+          "title": "Checks on the Judicial Branch topic quiz"
+        },
+        {
+          "id": "gov-2-12-quiz",
+          "title": "The Bureaucracy topic quiz"
+        },
+        {
+          "id": "gov-2-13-quiz",
+          "title": "Discretionary and Rulemaking Authority topic quiz"
+        },
+        {
+          "id": "gov-2-14-quiz",
+          "title": "Holding the Bureaucracy Accountable topic quiz"
+        },
+        {
+          "id": "gov-2-15-quiz",
+          "title": "Policy and the Branches of Government topic quiz"
+        }
+      ],
+      "topicCount": 15,
+      "firstTopic": {
+        "id": "gov-2-1",
+        "courseId": "gov",
+        "unitId": "gov-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Congress: The Senate and the House of Representatives",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "Two chambers, built to be different, so that they would slow each other down."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "gov-2-frq-1",
+          "title": "Waiting for a vote",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "gov-2-frq-2",
+          "title": "How strong should a president be?",
+          "partCount": 4,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

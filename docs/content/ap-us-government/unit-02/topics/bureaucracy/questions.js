@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("2.12", [
+  question(
+    "who",
+    1,
+    "easy",
+    "What is the main job of the federal bureaucracy?",
+    [
+      ["To pass laws", "Congress does this."],
+      ["To decide if laws are constitutional", "Courts do this."],
+      ["To choose the president", "Electors do this."],
+      ["To carry out laws", null],
+    ],
+    "A",
+    "Agencies turn the words of a law into action.",
+    "It is part of the executive branch, which “executes.”",
+  ),
+  question(
+    "who",
+    1,
+    "easy",
+    "What did the Pendleton Act of 1883 do?",
+    [
+      ["It began hiring federal workers for merit.", null],
+      ["It gave the president control over all hiring.", "It did the reverse."],
+      ["It created the first Cabinet departments.", "These date from 1789."],
+      ["It let federal workers elect their leaders.", "It did not."],
+    ],
+    "B",
+    "It started to replace the spoils system with tests and qualifications.",
+    "Think about what came before it: jobs for supporters.",
+  ),
+  question(
+    "friends",
+    1,
+    "easy",
+    "Which three make up an iron triangle?",
+    [
+      ["The president, Congress, and the Supreme Court", "These are the three branches."],
+      [
+        "A governor, a mayor, and a member of Congress",
+        "These are officials at three levels.",
+      ],
+      ["An agency, a committee, and an interest group", null],
+      [
+        "A newspaper, a political party, and a voter",
+        "None of these is a corner of the triangle.",
+      ],
+    ],
+    "A",
+    "They work together on one area of policy for years.",
+    "One corner is in Congress, one is in the executive branch, and one is outside the government.",
+  ),
+  question(
+    "friends",
+    1,
+    "medium",
+    "A senator’s committee, the Department of Agriculture, and a group of corn growers have worked together for decades. What does the committee most likely get from the growers?",
+    [
+      ["New regulations", "The agency writes these."],
+      ["Support in elections", null],
+      ["A larger budget for its own staff", "Congress sets its own budget."],
+      ["The power to enforce farm laws", "The agency enforces laws."],
+    ],
+    "A",
+    "Interest groups offer campaign money, votes, and information.",
+    "Ask what members of Congress need the most.",
+  ),
+  question(
+    "friends",
+    1,
+    "medium",
+    "After an oil spill, scientists, fishing crews, reporters, and state officials join to push for new rules. A year later, they go their separate ways. What is this?",
+    [
+      ["An issue network", null],
+      ["An iron triangle", "A triangle has three partners and lasts for years."],
+      ["A conference committee", "This is made of members of Congress."],
+      ["A government corporation", "This sells a service."],
+    ],
+    "B",
+    "It is large, open, and temporary.",
+    "Count the members, and ask how long it lasted.",
+  ),
+  question(
+    "what",
+    1,
+    "medium",
+    "Congress passes a law that says that toys must be “safe for young children.” Which would the bureaucracy do next?",
+    [
+      [
+        "Change the law so that it covers older children",
+        "Only Congress can change the law.",
+      ],
+      ["Decide whether the law is constitutional", "This is for the courts."],
+      ["Write a rule on how small the parts of a toy may be", null],
+      ["Vote on the money for inspectors", "Congress votes on money."],
+    ],
+    "D",
+    "Agencies fill in the details that a law leaves open.",
+    "The law gives a goal. Who makes it exact?",
+  ),
+  question(
+    "who",
+    5,
+    "hard",
+    "Which claim would a supporter of the merit system most likely make?",
+    [
+      [
+        "Workers should share the goals of the president who hires them.",
+        "This supports patronage.",
+      ],
+      [
+        "Workers should be replaced after each presidential election.",
+        "This supports patronage.",
+      ],
+      [
+        "Workers should be chosen by the members of Congress.",
+        "This would tie jobs to politics.",
+      ],
+      ["Workers with skill and experience serve the public better.", null],
+    ],
+    "A",
+    "Neutral and trained workers can do the job under a president of any party.",
+    "Merit means ability.",
+  ),
+  question(
+    "what",
+    1,
+    "hard",
+    "Which best explains how the bureaucracy can affect policy although it cannot pass laws?",
+    [
+      [
+        "It can refuse to obey any law that its workers dislike.",
+        "It has to carry out the law.",
+      ],
+      ["It chooses how to apply a law, which shapes what the law does.", null],
+      [
+        "It can appeal to voters to repeal a law in a national vote.",
+        "The nation has no such vote.",
+      ],
+      [
+        "It sends members to sit and vote in the House and the Senate.",
+        "It has no votes there.",
+      ],
+    ],
+    "A",
+    "Two agencies could give the same words different effects through the rules that they write and enforce.",
+    "Think of the space between a law’s words and what happens.",
+  ),
+]);

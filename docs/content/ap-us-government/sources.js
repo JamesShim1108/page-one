@@ -36,6 +36,30 @@ export const sources = [
     id: "federalist",
     label: "Project Gutenberg: The Federalist Papers",
     url: "https://www.gutenberg.org/ebooks/1404",
-    note: "Quotations from Nos. 10, 39, and 51 were checked against this text.",
+    note: "Quotations from Nos. 10, 39, 51, 70, and 78 were checked against this text.",
+  },
+  {
+    id: "fiveable-2",
+    label: "Fiveable: AP U.S. Government Unit 2 review",
+    url: "https://fiveable.me/ap-gov/unit-2/bureaucracy/study-guide",
+    note: "Checked for common mistakes and for the topics that students miss most.",
+  },
+  {
+    id: "albert-2",
+    label: "Albert: AP U.S. Government Unit 2 cheat sheet",
+    url: "https://www.albert.io/blog/?p=129218",
+    note: "Checked for coverage of the unit’s topics and for exam tips.",
+  },
+  {
+    id: "tenure",
+    label: "Calabresi and Lindgren: Term Limits for the Supreme Court (2006)",
+    url: "https://journals.law.harvard.edu/jlpp/wp-content/uploads/sites/90/2026/03/Vol29_No3_Calabresi_Lindgren.pdf",
+    note: "Average years that justices served, before and after 1970.",
+  },
+  {
+    id: "slaughter",
+    label: "Supreme Court of the United States: Trump v. Slaughter (June 29, 2026)",
+    url: "https://www.supremecourt.gov/opinions/25pdf/25-332_qn12.pdf",
+    note: "The ruling on a president’s power to remove members of independent agencies.",
   },
 ];
