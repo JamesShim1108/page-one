@@ -3,6 +3,7 @@ import { readingMarkControls } from "./reading/marks.js";
 import { readingPath } from "./share/links.js";
 import { reportButton } from "./share/views.js";
 import { icon } from "./icons.js";
+import { bookText } from "./typography.js";
 import { renderGraph } from "./graph/render.js";
 import { renderMap } from "./map.js";
 import { renderOrder, renderSort } from "./activities.js";
@@ -38,7 +39,7 @@ export function renderSource(block, renderText = esc, assets = {}) {
   else if (medium === "table") body = renderTable(block, renderText);
   else if (block.verse) body = verse(block.text, renderText);
   else
-    body = `<blockquote>${String(block.text || "")
+    body = `<blockquote>${bookText(block.text)
       .split(/\n{2,}/)
       // Spaced ellipsis points stay together at the end of a line.
       .map((paragraph) =>
@@ -58,7 +59,7 @@ export function renderSource(block, renderText = esc, assets = {}) {
 // that starts with spaces is indented.
 export function verse(text, renderText = esc) {
   let count = 0;
-  const stanzas = String(text)
+  const stanzas = bookText(text)
     .split(/\n{2,}/)
     .map((stanza) =>
       stanza

@@ -1,10 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { readFile } from "node:fs/promises";
 import { createContentStore } from "../docs/app/content-store.js";
 import {
   MAX_PACK_BYTES,
   OFFLINE_PACK_FORMAT,
+  STATIC_READING_RESOURCES,
   createReadingPackPlan,
   deleteReadingPack,
   downloadReadingPack,
@@ -270,4 +272,28 @@ test("offline limits, cancellation, capability, and pack-specific routes are hon
     "?offlinePack=pack-ab12#/topic/world-1-1",
   );
   assert.match(formatBytes(MAX_PACK_BYTES), /MiB/);
+});
+
+// A module that is missing from the pack stops the whole app from starting offline.
+test("a reading pack holds every module and style sheet that its files import", async () => {
+  const root = new URL("../docs/", import.meta.url);
+  const listed = new Set(STATIC_READING_RESOURCES);
+  const missing = new Set();
+  const visited = new Set();
+  const visit = async (file) => {
+    if (visited.has(file)) return;
+    visited.add(file);
+    if (!listed.has(file)) missing.add(file);
+    const text = await readFile(new URL(file, root), "utf8");
+    const imports =
+      /^(?:import|export)\b[^;]*?\bfrom\s*"(\.[^"]+)"|^import\s*"(\.[^"]+)"/gm;
+    for (const [, from, bare] of text.matchAll(imports))
+      await visit(new URL(from || bare, `http://x/${file}`).pathname.slice(1));
+  };
+  for (const file of STATIC_READING_RESOURCES)
+    if (file.endsWith(".js")) await visit(file);
+  const styles = await readFile(new URL("styles.css", root), "utf8");
+  for (const [, file] of styles.matchAll(/url\("\.\/([^"?]+)/g))
+    if (!listed.has(file)) missing.add(file);
+  assert.deepEqual([...missing], []);
 });

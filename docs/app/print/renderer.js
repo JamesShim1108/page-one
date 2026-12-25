@@ -1,5 +1,6 @@
 import { escapeHtml as esc } from "../ui.js";
 import { renderBlocks, verse } from "../blocks.js";
+import { bookText } from "../typography.js";
 import { renderGraph } from "../graph/render.js";
 import { formatWritingExport } from "../writing/export.js";
 import { qrSvg } from "../share/qr.js";
@@ -192,7 +193,7 @@ function printSourceBlock(block, heading = "") {
         : "Primary source");
   const quoted = block.verse
     ? verse(block.text)
-    : `<blockquote>${String(block.text || "")
+    : `<blockquote>${bookText(block.text)
         .split(/\n{2,}/)
         .map((paragraph) => `<p>${esc(paragraph)}</p>`)
         .join("")}</blockquote>`;

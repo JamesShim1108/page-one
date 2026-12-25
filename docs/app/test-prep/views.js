@@ -1,6 +1,7 @@
 // PSAT/SAT prep HTML: the test-selection page, one page per test, and the item
 // renderer shared by every future practice mode. Views return strings and
 // escape all authored text.
+import { curlQuotes, dashes } from "../typography.js";
 import { escapeHtml as esc, link, arrow, badge, breadcrumbs } from "../ui.js";
 import { CHOICE_IDS, GRID_IN, NOT_AFFILIATED, scaleLabel } from "./engine.js";
 import {
@@ -403,15 +404,17 @@ function markLine(line, marks) {
   return esc(line);
 }
 
-// Older plain-text editions type a dash as two hyphens. It is shown as a dash.
-const dashes = (text) => (text ? text.replaceAll("--", "—") : text);
-
 // Paragraphs split on blank lines; single line breaks are kept, for verse and
 // for bulleted notes.
 function paragraphs(source, found = {}) {
-  const text = dashes(source);
-  const blank = dashes(found.blank);
-  const underline = dashes(found.underline);
+  const stored = String(source ?? "");
+  const curled = curlQuotes(stored);
+  const text = dashes(curled);
+  // The marked words are looked up in the stored text and then cut from the shown one.
+  const shown = (words) =>
+    words && dashes(curled.slice(stored.indexOf(words)).slice(0, words.length));
+  const blank = shown(found.blank);
+  const underline = shown(found.underline);
   const marks = [
     blank && { text: blank, html: () => BLANK },
     underline && {

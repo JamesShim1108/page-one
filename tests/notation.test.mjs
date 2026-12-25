@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import { parseNotation } from "../docs/app/math/notation.js";
+import { bookText, curlQuotes } from "../docs/app/typography.js";
 import { validateGraph } from "../scripts/lib/validate-graph.mjs";
 import { graphModel, sumShapes } from "../docs/app/graph/render.js";
 
@@ -63,4 +64,20 @@ test("a graph can shade a region and draw a Riemann sum", () => {
       ),
     /rule must be/,
   );
+});
+
+test("typed quotes and dashes are shown as a printed book would show them", () => {
+  assert.equal(bookText('"Broken!" she said--"broken."'), "“Broken!” she said—“broken.”");
+  assert.equal(
+    bookText("Miss A.'s dogs, off th' meshes"),
+    "Miss A.’s dogs, off th’ meshes",
+  );
+  assert.equal(bookText("'Tis late, 'he said'"), "’Tis late, ‘he said’");
+  assert.equal(
+    bookText("“Already curly” isn’t changed"),
+    "“Already curly” isn’t changed",
+  );
+  const typed = "He said, \"It isn't ('so').\"";
+  assert.equal(curlQuotes(typed).length, typed.length);
+  assert.equal(curlQuotes(typed), "He said, “It isn’t (‘so’).”");
 });
