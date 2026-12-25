@@ -1,4 +1,5 @@
 // Original Page One lesson for CED Topic 3.8.
+import { sort } from "../../../../activities.js";
 import { section, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("3.8", {
@@ -34,6 +35,33 @@ export const lesson = topicLesson("3.8", {
         "When the Constitution was sent to the states for ratification, Anti-Federalists opposing ratification battled with Federalists, whose principles were articulated in the Federalist Papers, primarily written by Alexander Hamilton and James Madison, with John Jay. Federalists argued that a stronger national government was needed to govern a large country and that the new system would protect liberty by dividing power. In Federalist No. 10, Madison argued that a large republic would make it harder for a single faction to control the government, because there would be many competing interests.",
         "Anti-Federalists, among them Patrick Henry and George Mason, feared that a distant national government would threaten the rights of individuals and the powers of the states. Many believed that republics worked best in small communities where representatives stayed close to the people. They also objected that the Constitution had no bill of rights.",
         "Nine states had to approve the Constitution for it to take effect. Delaware ratified first, in December 1787, and New Hampshire became the ninth state in June 1788. The large states of Virginia and New York ratified after bitter debates.",
+        sort(
+          "Federalist or Anti-Federalist?",
+          "Sort each position in the debate over ratification.",
+          ["Federalist", "Anti-Federalist"],
+          [
+            [
+              "A stronger central government will protect the nation",
+              0,
+              "Federalists supported the new Constitution.",
+            ],
+            [
+              "The Constitution needs a bill of rights before we accept it",
+              1,
+              "The lack of one was a central objection.",
+            ],
+            [
+              "A large republic can control the effects of factions",
+              0,
+              "James Madison made this argument in The Federalist Papers.",
+            ],
+            [
+              "Power should stay close to the people, in the states",
+              1,
+              "Anti-Federalists feared a distant national government.",
+            ],
+          ],
+        ),
       ],
       "Federalists argued that a large republic with divided power would protect liberty, while Anti-Federalists feared distant, powerful government.",
     ),

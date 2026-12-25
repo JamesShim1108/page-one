@@ -1,4 +1,5 @@
 // Original Page One lesson for CED Topic 5.10.
+import { sort } from "../../../../activities.js";
 import { section, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("5.10", {
@@ -32,6 +33,25 @@ export const lesson = topicLesson("5.10", {
       [
         "The 13th Amendment abolished slavery, while the 14th and 15th amendments granted African Americans citizenship, equal protection under the laws, and voting rights. The 13th Amendment was ratified in 1865. The 14th Amendment (1868) made all persons born or naturalized in the United States citizens, which overturned the Dred Scott ruling, and barred the states from denying equal protection of the laws. The 15th Amendment (1870) barred the national government and the states from denying the vote on account of race, color, or previous condition of servitude.",
         "The women's rights movement was both emboldened and divided over the 14th and 15th amendments. Many women had worked for abolition and hoped that the vote would be extended to them. The 14th Amendment used the word “male” in the Constitution for the first time, and the 15th Amendment did not mention sex. Elizabeth Cady Stanton and Susan B. Anthony opposed the 15th Amendment because it left out women, and in 1869 they formed the National Woman Suffrage Association. Lucy Stone, Julia Ward Howe, and others supported the amendment, argued that the vote for Black men should not wait, and formed the American Woman Suffrage Association.",
+        sort(
+          "Which amendment?",
+          "Match each protection to its amendment.",
+          ["Thirteenth", "Fourteenth", "Fifteenth"],
+          [
+            ["Abolishes slavery", 0, "It was ratified in 1865."],
+            ["Promises equal protection of the laws", 1, "It was ratified in 1868."],
+            [
+              "Says that voting cannot be denied because of race",
+              2,
+              "It was ratified in 1870.",
+            ],
+            [
+              "Makes people born in the United States citizens",
+              1,
+              "This overturned part of the Dred Scott decision.",
+            ],
+          ],
+        ),
       ],
       "The amendments ended slavery and defined citizenship and voting rights for African American men, while women's suffrage leaders divided over them.",
     ),

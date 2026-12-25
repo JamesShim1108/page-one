@@ -402,7 +402,7 @@
       }
     ]
   },
-  "contentRevision": "609fc80e24c56e58",
+  "contentRevision": "97f7f1420a0f0815",
   "lesson": {
     "schemaVersion": 1,
     "id": "apush-3-8",
@@ -467,6 +467,37 @@
           {
             "type": "paragraph",
             "text": "Nine states had to approve the Constitution for it to take effect. Delaware ratified first, in December 1787, and New Hampshire became the ninth state in June 1788. The large states of Virginia and New York ratified after bitter debates."
+          },
+          {
+            "type": "sort",
+            "title": "Federalist or Anti-Federalist?",
+            "prompt": "Sort each position in the debate over ratification.",
+            "bins": [
+              "Federalist",
+              "Anti-Federalist"
+            ],
+            "items": [
+              {
+                "text": "A stronger central government will protect the nation",
+                "bin": 0,
+                "why": "Federalists supported the new Constitution."
+              },
+              {
+                "text": "The Constitution needs a bill of rights before we accept it",
+                "bin": 1,
+                "why": "The lack of one was a central objection."
+              },
+              {
+                "text": "A large republic can control the effects of factions",
+                "bin": 0,
+                "why": "James Madison made this argument in The Federalist Papers."
+              },
+              {
+                "text": "Power should stay close to the people, in the states",
+                "bin": 1,
+                "why": "Anti-Federalists feared a distant national government."
+              }
+            ]
           }
         ],
         "takeaway": "Federalists argued that a large republic with divided power would protect liberty, while Anti-Federalists feared distant, powerful government."

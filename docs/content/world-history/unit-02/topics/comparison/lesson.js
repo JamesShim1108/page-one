@@ -1,3 +1,5 @@
+import { sort } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-2-7",
@@ -105,6 +107,38 @@ export const lesson = {
           type: "paragraph",
           text: "A route’s geography also influenced which cities grew. An oasis, river crossing, strait, or deepwater port could become a service node, but political decisions and security determined whether that advantage lasted.",
         },
+        sort(
+          "Which network?",
+          "Recall Topics 2.1, 2.3, and 2.4. Match each clue to the route it fits best.",
+          ["Silk Roads", "Indian Ocean", "Trans-Saharan"],
+          [
+            [
+              "Merchants time their voyages by the monsoon winds",
+              1,
+              "The winds reverse with the seasons, so sailors planned around them.",
+            ],
+            [
+              "Camel caravans carry salt south and gold north",
+              2,
+              "Salt and gold were the core of trade across the desert.",
+            ],
+            [
+              "Travelers rest at caravanserai between oasis cities",
+              0,
+              "These inns supported long journeys across Central Asia.",
+            ],
+            [
+              "Heavy goods such as timber can be shipped cheaply",
+              1,
+              "Ships carry bulk goods more cheaply than pack animals do.",
+            ],
+            [
+              "Merchants in cities such as Samarkand trade in silk and other luxuries",
+              0,
+              "High transport costs over land favored light, valuable goods.",
+            ],
+          ],
+        ),
       ],
       takeaway:
         "Transport and geography shaped what moved, when it moved, and which places became important.",

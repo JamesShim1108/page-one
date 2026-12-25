@@ -1,4 +1,5 @@
 // Original Page One lesson for CED Topic 2.3.
+import { sort } from "../../../../activities.js";
 import { section, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("2.3", {
@@ -66,6 +67,38 @@ export const lesson = topicLesson("2.3", {
       [
         "Distance and Britain's initially lax attention let the colonies create self-governing institutions that were unusually democratic for the era. In Virginia, the House of Burgesses first met in 1619. In New England, power rested in participatory town meetings, whose members elected representatives to colonial legislatures. In the southern colonies, elite planters exercised local authority and also dominated the elected assemblies.",
         "Voting was limited, usually to white men who owned property, but a much larger share of colonists could vote than in Britain. Colonial assemblies gained experience in taxing and spending, which later shaped how colonists reacted to British control.",
+        sort(
+          "Which colonial region?",
+          "Match each description to a region.",
+          [
+            "Chesapeake and North Carolina",
+            "New England",
+            "Middle colonies",
+            "South Atlantic coast and West Indies",
+          ],
+          [
+            [
+              "Tobacco grown first by indentured servants and later by enslaved Africans",
+              0,
+              "Tobacco shaped the economy and the labor system of this region.",
+            ],
+            [
+              "Puritan families in small towns with a mixed economy",
+              1,
+              "Family farms and trade supported the towns.",
+            ],
+            [
+              "Grain exports and a mix of religions and ethnic groups",
+              2,
+              "This was the most diverse region of the three northern ones.",
+            ],
+            [
+              "Long growing seasons, with rice and sugar as staple crops",
+              3,
+              "In parts of this region, enslaved Africans were the majority of the population.",
+            ],
+          ],
+        ),
       ],
       "Weak British oversight let colonists build assemblies and town meetings that were unusually democratic for the era.",
     ),

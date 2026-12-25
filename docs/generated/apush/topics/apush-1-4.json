@@ -314,7 +314,7 @@
       }
     ]
   },
-  "contentRevision": "93dd7d7aaf31b04f",
+  "contentRevision": "fd3e43e08f2f6d79",
   "lesson": {
     "schemaVersion": 1,
     "id": "apush-1-4",
@@ -356,6 +356,42 @@
             "type": "callout",
             "title": "Cause and effect",
             "text": "Voyages carried crops to Europe, and Europe's food supply and population grew. Voyages also carried diseases to the Americas, and Native populations fell sharply."
+          },
+          {
+            "type": "sort",
+            "title": "Which way did it travel?",
+            "prompt": "Each item crossed the Atlantic after 1492. Decide where it started.",
+            "bins": [
+              "Began in the Americas",
+              "Began in Afro-Eurasia"
+            ],
+            "items": [
+              {
+                "text": "Maize",
+                "bin": 0,
+                "why": "It became a major food source in Europe and Africa."
+              },
+              {
+                "text": "Horses",
+                "bin": 1,
+                "why": "They changed hunting and warfare on the Great Plains."
+              },
+              {
+                "text": "Potatoes",
+                "bin": 0,
+                "why": "They supported population growth in Europe."
+              },
+              {
+                "text": "Wheat",
+                "bin": 1,
+                "why": "Europeans brought it to the Americas."
+              },
+              {
+                "text": "Smallpox",
+                "bin": 1,
+                "why": "It killed huge numbers of Native people, who had no immunity."
+              }
+            ]
           }
         ],
         "takeaway": "The Exchange changed both hemispheres, but it did not affect them equally."

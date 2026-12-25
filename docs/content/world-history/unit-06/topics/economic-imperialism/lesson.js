@@ -1,5 +1,7 @@
 // Original Page One lesson for CED Topic 6.5.
 
+import { order } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-6-5",
@@ -41,6 +43,18 @@ export const lesson = {
           title: "Cause and effect",
           text: "Britain's desire to sell opium and open Chinese markets led to war, which produced unequal treaties that weakened the Qing state.",
         },
+        order(
+          "How the Opium Wars unfolded",
+          "Put the chain of events in order.",
+          [
+            "British merchants sell opium from India in China",
+            "Lin Zexu destroys stocks of opium",
+            "Britain goes to war with China and wins",
+            "The Treaty of Nanjing gives Hong Kong to Britain",
+            "A second war opens more ports",
+          ],
+          "Trade led to a crackdown in 1839, the crackdown to war, and war to an unequal treaty in 1842. The second war began in 1856.",
+        ),
       ],
       takeaway: "Industrial military power forced China open on unequal terms.",
       sourceIds: ["ced-topic-6-5"],

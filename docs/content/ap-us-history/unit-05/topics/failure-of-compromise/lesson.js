@@ -1,4 +1,5 @@
 // Original Page One lesson for CED Topic 5.6.
+import { order } from "../../../../activities.js";
 import { section, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("5.6", {
@@ -46,6 +47,17 @@ export const lesson = topicLesson("5.6", {
       [
         "In 1858 Abraham Lincoln, the Republican candidate for the Senate in Illinois, debated the Democratic senator Stephen Douglas seven times. In accepting his nomination, Lincoln said, “A house divided against itself cannot stand,” and he predicted that the nation would “become all one thing or all the other.” In the debates, Lincoln argued that slavery was a wrong that must be stopped from spreading. At Freeport, Douglas answered that settlers could keep slavery out of a territory by refusing to pass laws to protect it, a position called the Freeport Doctrine, which angered Southern Democrats. Douglas won the Senate seat, but Lincoln became known across the nation.",
         "In October 1859 John Brown led a small band of white and Black men in a raid on the federal arsenal at Harpers Ferry, Virginia, in an attempt to start a rebellion of enslaved people. Brown was captured and hanged. Many Northerners honored him as a martyr, and many Southerners took the Northern response as proof that the North meant to destroy slavery by force.",
+        order(
+          "Compromise breaks down",
+          "Tap the events in the order they happened.",
+          [
+            "Congress passes the Kansas-Nebraska Act",
+            "The Supreme Court decides Dred Scott v. Sandford",
+            "Lincoln and Douglas debate in Illinois",
+            "John Brown raids Harpers Ferry",
+          ],
+          "The dates are 1854, 1857, 1858, and 1859. Each event weakened trust between the sections.",
+        ),
       ],
       "The debates made the choice between spreading slavery and stopping it the central question of the nation, and Harpers Ferry raised Southern fears.",
     ),

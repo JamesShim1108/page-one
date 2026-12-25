@@ -1,5 +1,7 @@
 // Original Page One lesson for CED Topic 3.3.
 
+import { sort } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-3-3",
@@ -119,6 +121,38 @@ export const lesson = {
           title: "Common trap",
           text: "Sikhism drew on older traditions but is a distinct religion, not a branch of Hinduism or Islam.",
         },
+        sort(
+          "Which movement?",
+          "Sort each idea or event.",
+          ["Protestant Reformation", "Catholic Reformation", "Sikhism"],
+          [
+            [
+              "Martin Luther challenges the sale of indulgences",
+              0,
+              "His challenge in 1517 began the break with Rome.",
+            ],
+            [
+              "The Council of Trent restates church teaching",
+              1,
+              "It corrected abuses and reaffirmed Catholic doctrine.",
+            ],
+            [
+              "Jesuits found schools and send out missionaries",
+              1,
+              "The Jesuits were a new Catholic order.",
+            ],
+            [
+              "Guru Nanak teaches devotion to one God in Punjab",
+              2,
+              "Sikhism developed in South Asia from his teachings.",
+            ],
+            [
+              "Believers are saved by faith alone",
+              0,
+              "This was a central Protestant teaching.",
+            ],
+          ],
+        ),
       ],
       takeaway:
         "Sikhism developed from the meeting of religious traditions in South Asia into a new faith.",

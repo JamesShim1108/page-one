@@ -1,4 +1,5 @@
 // Original Page One lesson for CED Topic 3.3.
+import { order } from "../../../../activities.js";
 import { section, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("3.3", {
@@ -59,6 +60,18 @@ export const lesson = topicLesson("3.3", {
         },
         "The effort for American independence was energized by colonial leaders such as Benjamin Franklin, as well as by popular movements that included the political activism of laborers, artisans, and women. Franklin, who lived in London as a colonial agent, explained colonial objections to Parliament. In port cities, crowds known as the Sons of Liberty pressured stamp distributors to resign. Artisans and merchants joined boycotts, and women formed groups such as the Daughters of Liberty, who spun cloth at home and gave up British tea. Committees of correspondence, organized in the early 1770s, linked towns and colonies so that they could share news and coordinate resistance.",
         "In the face of economic shortages and the British military occupation of some regions, men and women mobilized in large numbers to provide financial and material support to the Patriot movement. Women ran farms and shops while men served in the army, raised money, and made clothing for soldiers.",
+        order(
+          "From taxes to a boycott",
+          "Tap the events in the order they happened.",
+          [
+            "Parliament passes the Stamp Act",
+            "Parliament passes the Townshend Acts",
+            "British soldiers fire on a crowd in the Boston Massacre",
+            "Colonists destroy tea in Boston Harbor",
+            "Parliament passes the Coercive Acts",
+          ],
+          "The dates are 1765, 1767, 1770, 1773, and 1774. The pattern repeats: a British measure, a colonial response, and a harsher British measure.",
+        ),
       ],
       "Leaders, crowds, artisans, and women all took part in organized resistance, which gave the movement broad support.",
     ),

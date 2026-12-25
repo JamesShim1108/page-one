@@ -204,6 +204,8 @@ Any lesson can use two short activities as blocks. Nothing is stored, and the an
 { type: "order", title, prompt, steps: ["First", "Second", "Third"], why }
 ```
 
+Import the `sort()` and `order()` builders from `docs/content/activities.js` to write them briefly. Everything in an activity should already be taught in the lesson, or the prompt should name the earlier topics to recall.
+
 A sort needs two or more groups, four or more examples, and a `why` for each example. An order needs three or more steps, written in the correct order. Use `order` only when the sequence is truly fixed.
 
 Key terms have a “cover the definitions” switch on every lesson that has a `vocabulary` list. No setup is needed.

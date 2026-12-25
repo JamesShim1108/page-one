@@ -1,4 +1,5 @@
 // Original Page One lesson for CED Topic 5.7.
+import { order } from "../../../../activities.js";
 import { section, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("5.7", {
@@ -46,6 +47,18 @@ export const lesson = topicLesson("5.7", {
       [
         "Confederate forces took most federal forts in the South, but the Union held Fort Sumter in Charleston harbor. When Lincoln sent supplies to the fort, Confederate batteries fired on it on April 12, 1861, and the garrison surrendered. Lincoln called for 75,000 volunteers to put down the rebellion.",
         "The call for troops pushed the Upper South to a decision. Virginia, Arkansas, Tennessee, and North Carolina seceded, which brought the Confederacy to eleven states. Four slave states, Delaware, Maryland, Kentucky, and Missouri, stayed in the Union and are called the border states. Lincoln worked to keep them loyal because their location and resources were important to the Union.",
+        order(
+          "From an election to a war",
+          "Tap the events in the order they happened.",
+          [
+            "Abraham Lincoln is elected president",
+            "South Carolina secedes",
+            "The Confederacy is formed",
+            "Confederate forces fire on Fort Sumter",
+            "Virginia secedes",
+          ],
+          "Lincoln won in November 1860, and Virginia seceded in April 1861. Most of the Upper South left only after the fighting began.",
+        ),
       ],
       "Fort Sumter began the war, and Lincoln's call for troops brought four more states into the Confederacy.",
     ),

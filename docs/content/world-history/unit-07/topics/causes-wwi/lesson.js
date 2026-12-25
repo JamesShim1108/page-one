@@ -1,5 +1,7 @@
 // Original Page One lesson for CED Topic 7.2.
 
+import { order } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-7-2",
@@ -61,6 +63,18 @@ export const lesson = {
           title: "Cause and effect",
           text: "The assassination triggered an Austrian attack on Serbia, and alliance commitments and war plans then drew in the other great powers within days.",
         },
+        order(
+          "From an assassination to a world war",
+          "Rebuild the crisis of 1914.",
+          [
+            "Archduke Franz Ferdinand is assassinated",
+            "Austria-Hungary declares war on Serbia",
+            "Russia mobilizes its army",
+            "Germany declares war on Russia",
+            "Germany invades Belgium, and Britain enters the war",
+          ],
+          "It took about five weeks, from June 28 to August 4. Alliances and war plans turned a regional conflict into a general war.",
+        ),
       ],
       takeaway:
         "Alliances and mobilization plans spread a regional crisis into a world war.",

@@ -637,3 +637,12 @@
 .activity-steps li {
   padding: 0.3rem 0;
 }
+/* Activities need taps, so they are left off paper and print previews. */
+.print-document__body .activity {
+  display: none;
+}
+@media print {
+  .activity {
+    display: none;
+  }
+}

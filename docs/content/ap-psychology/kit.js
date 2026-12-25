@@ -1,6 +1,8 @@
 // Builders for AP Psychology topics. Each topic lists only what is unique to it;
 // these add identity, ownership, and quiz wiring. Runs at build time only.
 
+export { order, sort } from "../activities.js";
+
 const courseId = "psych";
 const TOPICS = {
   1.1: "Interaction of Heredity and Environment",
@@ -35,22 +37,6 @@ export const table = (caption, columns, rows) => ({
   columns,
   rows,
 });
-// items: [[text, group index, why], ...]
-export const sort = (title, prompt, bins, items) => ({
-  type: "sort",
-  title,
-  prompt,
-  bins,
-  items: items.map(([text, bin, why]) => ({ text, bin, why })),
-});
-export const order = (title, prompt, steps, why) => ({
-  type: "order",
-  title,
-  prompt,
-  steps,
-  why,
-});
-
 // terms: { Term: "definition", ... }
 export function lesson(code, { sections, connections, terms, sourceIds = [], ...rest }) {
   return {
