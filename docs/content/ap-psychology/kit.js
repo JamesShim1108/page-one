@@ -30,6 +30,13 @@ const kit = courseKit({
     3.7: "Classical Conditioning",
     3.8: "Operant Conditioning",
     3.9: "Social, Cognitive, and Neurological Factors in Learning",
+    4.1: "Attribution Theory and Person Perception",
+    4.2: "Attitude Formation and Attitude Change",
+    4.3: "Psychology of Social Situations",
+    4.4: "Psychodynamic and Humanistic Theories of Personality",
+    4.5: "Social-Cognitive and Trait Theories of Personality",
+    4.6: "Motivation",
+    4.7: "Emotion",
   },
   frqStyle: {
     exam: "AP Psychology",

@@ -80,4 +80,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-psychology-unit-3-cheat-sheet/",
     note: "Checked for coverage of all nine topics.",
   },
+  {
+    id: "fiveable-unit-4",
+    label: "Fiveable: AP Psych Unit 4 overview",
+    url: "https://fiveable.me/ap-psych-revised/unit-4",
+    note: "Checked for common mistakes, such as confusing the three attribution biases.",
+  },
+  {
+    id: "albert-unit-4",
+    label: "Albert: AP Psychology Unit 4 cheat sheet",
+    url: "https://www.albert.io/blog/ap-psychology-unit-4-cheat-sheet/",
+    note: "Checked for coverage of all seven topics.",
+  },
 ];

@@ -4,13 +4,13 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 4 are ready, and one more units are on the way.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
     "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea.",
-    "readyTopicCount": 23,
+    "readyTopicCount": 30,
     "previewTopics": [
       {
         "id": "psych-1-1",
@@ -607,19 +607,198 @@
       "number": 4,
       "title": "Social Psychology and Personality",
       "period": "AP Exam weighting 15–25%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "See how other people change what we think and do, what makes each person different, and what drives and moves us.",
+      "quizzes": [
+        {
+          "id": "psych-4-practice",
+          "courseId": "psych",
+          "unitId": "psych-4",
+          "title": "Unit 4 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "psych-4-1",
+              "questionIds": [
+                "psych-4-1-q04"
+              ]
+            },
+            {
+              "topicId": "psych-4-4",
+              "questionIds": [
+                "psych-4-4-q04"
+              ]
+            },
+            {
+              "topicId": "psych-4-3",
+              "questionIds": [
+                "psych-4-3-q05"
+              ]
+            },
+            {
+              "topicId": "psych-4-6",
+              "questionIds": [
+                "psych-4-6-q04"
+              ]
+            },
+            {
+              "topicId": "psych-4-2",
+              "questionIds": [
+                "psych-4-2-q04"
+              ]
+            },
+            {
+              "topicId": "psych-4-5",
+              "questionIds": [
+                "psych-4-5-q04"
+              ]
+            },
+            {
+              "topicId": "psych-4-7",
+              "questionIds": [
+                "psych-4-7-q05"
+              ]
+            },
+            {
+              "topicId": "psych-4-3",
+              "questionIds": [
+                "psych-4-3-q07"
+              ]
+            },
+            {
+              "topicId": "psych-4-1",
+              "questionIds": [
+                "psych-4-1-q06"
+              ]
+            },
+            {
+              "topicId": "psych-4-4",
+              "questionIds": [
+                "psych-4-4-q08"
+              ]
+            },
+            {
+              "topicId": "psych-4-6",
+              "questionIds": [
+                "psych-4-6-q06"
+              ]
+            },
+            {
+              "topicId": "psych-4-2",
+              "questionIds": [
+                "psych-4-2-q06"
+              ]
+            },
+            {
+              "topicId": "psych-4-7",
+              "questionIds": [
+                "psych-4-7-q06"
+              ]
+            },
+            {
+              "topicId": "psych-4-5",
+              "questionIds": [
+                "psych-4-5-q07"
+              ]
+            },
+            {
+              "topicId": "psych-4-3",
+              "questionIds": [
+                "psych-4-3-q04"
+              ]
+            },
+            {
+              "topicId": "psych-4-4",
+              "questionIds": [
+                "psych-4-4-q06"
+              ]
+            },
+            {
+              "topicId": "psych-4-1",
+              "questionIds": [
+                "psych-4-1-q09"
+              ]
+            },
+            {
+              "topicId": "psych-4-6",
+              "questionIds": [
+                "psych-4-6-q09"
+              ]
+            },
+            {
+              "topicId": "psych-4-2",
+              "questionIds": [
+                "psych-4-2-q09"
+              ]
+            },
+            {
+              "topicId": "psych-4-3",
+              "questionIds": [
+                "psych-4-3-q10"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "psych-4-1-quiz",
+          "title": "Attribution Theory and Person Perception topic quiz"
+        },
+        {
+          "id": "psych-4-2-quiz",
+          "title": "Attitude Formation and Attitude Change topic quiz"
+        },
+        {
+          "id": "psych-4-3-quiz",
+          "title": "Psychology of Social Situations topic quiz"
+        },
+        {
+          "id": "psych-4-4-quiz",
+          "title": "Psychodynamic and Humanistic Theories of Personality topic quiz"
+        },
+        {
+          "id": "psych-4-5-quiz",
+          "title": "Social-Cognitive and Trait Theories of Personality topic quiz"
+        },
+        {
+          "id": "psych-4-6-quiz",
+          "title": "Motivation topic quiz"
+        },
+        {
+          "id": "psych-4-7-quiz",
+          "title": "Emotion topic quiz"
+        }
+      ],
+      "topicCount": 7,
+      "firstTopic": {
+        "id": "psych-4-1",
+        "courseId": "psych",
+        "unitId": "psych-4",
+        "order": 1,
+        "code": "4.1",
+        "title": "Attribution Theory and Person Perception",
+        "period": "Unit 4",
+        "status": "ready",
+        "summary": "How we explain what people do, and why our explanations are often unfair."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "psych-4-frq-1",
+          "title": "AAQ: What the neighbors do",
+          "partCount": 6,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

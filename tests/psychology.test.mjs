@@ -38,12 +38,22 @@ const UNIT_3 = [
   "Social, Cognitive, and Neurological Factors in Learning",
 ];
 
-const TOPICS = [UNIT_1, UNIT_2, UNIT_3].flatMap((titles, unit) =>
+const UNIT_4 = [
+  "Attribution Theory and Person Perception",
+  "Attitude Formation and Attitude Change",
+  "Psychology of Social Situations",
+  "Psychodynamic and Humanistic Theories of Personality",
+  "Social-Cognitive and Trait Theories of Personality",
+  "Motivation",
+  "Emotion",
+];
+
+const TOPICS = [UNIT_1, UNIT_2, UNIT_3, UNIT_4].flatMap((titles, unit) =>
   titles.map((_, index) => `${unit + 1}-${index + 1}`),
 );
 
-test("AP Psychology Units 1 to 3 have every CED topic, and later units are marked as coming", async () => {
-  for (const [index, titles] of [UNIT_1, UNIT_2, UNIT_3].entries()) {
+test("AP Psychology Units 1 to 4 have every CED topic, and later units are marked as coming", async () => {
+  for (const [index, titles] of [UNIT_1, UNIT_2, UNIT_3, UNIT_4].entries()) {
     const unit = await generated(`psych/units/psych-${index + 1}.json`);
     assert.deepEqual(
       unit.topics.map((topic) => topic.title),

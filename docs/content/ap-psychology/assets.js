@@ -126,4 +126,15 @@ export const assets = [
     license: "Original work by Page One",
     variants: [{ file: "./assets/conservation-640.webp", width: 640, height: 358 }],
   },
+  {
+    id: "psych-line-task",
+    title: "A line-matching task",
+    file: "./assets/line-task-1000.webp",
+    width: 1000,
+    height: 540,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/line-task-640.webp", width: 640, height: 346 }],
+  },
 ];

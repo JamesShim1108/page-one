@@ -4,7 +4,7 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 3 are ready, and two more units are on the way.",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 4 are ready, and one more units are on the way.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
@@ -18,19 +18,276 @@
     "number": 4,
     "title": "Social Psychology and Personality",
     "period": "AP Exam weighting 15–25%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "See how other people change what we think and do, what makes each person different, and what drives and moves us.",
+    "quizzes": [
+      {
+        "id": "psych-4-practice",
+        "courseId": "psych",
+        "unitId": "psych-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-4-1",
+            "questionIds": [
+              "psych-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "psych-4-4",
+            "questionIds": [
+              "psych-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "psych-4-3",
+            "questionIds": [
+              "psych-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "psych-4-6",
+            "questionIds": [
+              "psych-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "psych-4-2",
+            "questionIds": [
+              "psych-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "psych-4-5",
+            "questionIds": [
+              "psych-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "psych-4-7",
+            "questionIds": [
+              "psych-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "psych-4-3",
+            "questionIds": [
+              "psych-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "psych-4-1",
+            "questionIds": [
+              "psych-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-4-4",
+            "questionIds": [
+              "psych-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "psych-4-6",
+            "questionIds": [
+              "psych-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "psych-4-2",
+            "questionIds": [
+              "psych-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-4-7",
+            "questionIds": [
+              "psych-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "psych-4-5",
+            "questionIds": [
+              "psych-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "psych-4-3",
+            "questionIds": [
+              "psych-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "psych-4-4",
+            "questionIds": [
+              "psych-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "psych-4-1",
+            "questionIds": [
+              "psych-4-1-q09"
+            ]
+          },
+          {
+            "topicId": "psych-4-6",
+            "questionIds": [
+              "psych-4-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-4-2",
+            "questionIds": [
+              "psych-4-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-4-3",
+            "questionIds": [
+              "psych-4-3-q10"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "psych-4-1-quiz",
+        "title": "Attribution Theory and Person Perception topic quiz"
+      },
+      {
+        "id": "psych-4-2-quiz",
+        "title": "Attitude Formation and Attitude Change topic quiz"
+      },
+      {
+        "id": "psych-4-3-quiz",
+        "title": "Psychology of Social Situations topic quiz"
+      },
+      {
+        "id": "psych-4-4-quiz",
+        "title": "Psychodynamic and Humanistic Theories of Personality topic quiz"
+      },
+      {
+        "id": "psych-4-5-quiz",
+        "title": "Social-Cognitive and Trait Theories of Personality topic quiz"
+      },
+      {
+        "id": "psych-4-6-quiz",
+        "title": "Motivation topic quiz"
+      },
+      {
+        "id": "psych-4-7-quiz",
+        "title": "Emotion topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "psych-4-1",
+      "courseId": "psych",
+      "unitId": "psych-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Attribution Theory and Person Perception",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How we explain what people do, and why our explanations are often unfair."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "psych-4-frq-1",
+        "title": "AAQ: What the neighbors do",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "psych-4-1",
+      "courseId": "psych",
+      "unitId": "psych-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Attribution Theory and Person Perception",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How we explain what people do, and why our explanations are often unfair."
+    },
+    {
+      "id": "psych-4-2",
+      "courseId": "psych",
+      "unitId": "psych-4",
+      "order": 2,
+      "code": "4.2",
+      "title": "Attitude Formation and Attitude Change",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Where our attitudes about people come from, and what makes them change."
+    },
+    {
+      "id": "psych-4-3",
+      "courseId": "psych",
+      "unitId": "psych-4",
+      "order": 3,
+      "code": "4.3",
+      "title": "Psychology of Social Situations",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How other people, even strangers, change what we say and do."
+    },
+    {
+      "id": "psych-4-4",
+      "courseId": "psych",
+      "unitId": "psych-4",
+      "order": 4,
+      "code": "4.4",
+      "title": "Psychodynamic and Humanistic Theories of Personality",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Two very different answers to the question of what drives a person."
+    },
+    {
+      "id": "psych-4-5",
+      "courseId": "psych",
+      "unitId": "psych-4",
+      "order": 5,
+      "code": "4.5",
+      "title": "Social-Cognitive and Trait Theories of Personality",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How thoughts and situations shape personality, and how psychologists measure traits."
+    },
+    {
+      "id": "psych-4-6",
+      "courseId": "psych",
+      "unitId": "psych-4",
+      "order": 6,
+      "code": "4.6",
+      "title": "Motivation",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Why we do what we do, from getting a glass of water to climbing a mountain."
+    },
+    {
+      "id": "psych-4-7",
+      "courseId": "psych",
+      "unitId": "psych-4",
+      "order": 7,
+      "code": "4.7",
+      "title": "Emotion",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "What an emotion is made of, what it does to thinking, and how culture shapes its expression."
+    }
+  ]
 }
