@@ -32,4 +32,22 @@ export const sources = [
     url: "https://prod-01-asg-www-climate.woc.noaa.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide",
     note: "Mauna Loa record used for the graph in Topic 1.4. Values are annual means, rounded.",
   },
+  {
+    id: "fiveable-2",
+    label: "Fiveable: AP Environmental Science Unit 2 overview",
+    url: "https://fiveable.me/ap-enviro/unit-2",
+    note: "Checked for common mistakes, such as deciding the type of succession by how severe the disturbance was.",
+  },
+  {
+    id: "albert-2",
+    label: "Albert: AP Environmental Science Unit 2 cheat sheet",
+    url: "https://www.albert.io/blog/ap-environmental-science-unit-2-cheat-sheet/",
+    note: "Checked for coverage of the unit’s seven topics.",
+  },
+  {
+    id: "albert-succession",
+    label: "Albert: Ecological succession, AP Environmental Science review",
+    url: "https://www.albert.io/blog/ecological-succession-ap-environmental-science-review/",
+    note: "Checked for how the two types of succession are compared.",
+  },
 ];

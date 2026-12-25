@@ -1,0 +1,513 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-2",
+    "courseId": "apes",
+    "number": 2,
+    "title": "The Living World: Biodiversity",
+    "period": "AP Exam weighting 6–8%",
+    "status": "ready",
+    "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+    "quizzes": [
+      {
+        "id": "apes-2-practice",
+        "courseId": "apes",
+        "unitId": "apes-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-2-1-quiz",
+        "title": "Introduction to Biodiversity topic quiz"
+      },
+      {
+        "id": "apes-2-2-quiz",
+        "title": "Ecosystem Services topic quiz"
+      },
+      {
+        "id": "apes-2-3-quiz",
+        "title": "Island Biogeography topic quiz"
+      },
+      {
+        "id": "apes-2-4-quiz",
+        "title": "Ecological Tolerance topic quiz"
+      },
+      {
+        "id": "apes-2-5-quiz",
+        "title": "Natural Disruptions to Ecosystems topic quiz"
+      },
+      {
+        "id": "apes-2-6-quiz",
+        "title": "Adaptations topic quiz"
+      },
+      {
+        "id": "apes-2-7-quiz",
+        "title": "Ecological Succession topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "apes-2-1",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Introduction to Biodiversity",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The three levels of biodiversity, and why variety helps living things recover."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "apes-2-1",
+    "courseId": "apes",
+    "unitId": "apes-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Introduction to Biodiversity",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The three levels of biodiversity, and why variety helps living things recover."
+  },
+  "framework": null,
+  "contentRevision": "5514e67767617419",
+  "questions": [
+    {
+      "id": "apes-2-1-q01",
+      "topicId": "apes-2-1",
+      "concept": "three-levels",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which is an example of genetic diversity?",
+      "choices": [
+        "A valley with a lake, a forest, and a meadow",
+        "Corn plants that differ in how well they survive drought",
+        "A coral reef that is home to more than 400 species of fish",
+        "A pond with more frogs than turtles"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Genetic diversity is variation among members of the same species. All of the plants are corn.",
+      "choiceExplanations": [
+        "This is habitat diversity.",
+        "Genetic diversity is variation among members of the same species. All of the plants are corn.",
+        "This is species diversity.",
+        "This compares the numbers of two species."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask whether the variation is within one species or among several.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-1-q02",
+      "topicId": "apes-2-1",
+      "concept": "why-it-matters",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Hunting reduces a seal population to 30 animals. After it is protected, it grows to 100,000. Why might it still be at risk from a new disease?",
+      "choices": [
+        "The larger population has used up its food.",
+        "Protected animals cannot catch diseases.",
+        "The seals have become a different species.",
+        "The seals have little genetic diversity."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A bottleneck removes much of the genetic variation, and growing in number does not bring it back quickly.",
+      "choiceExplanations": [
+        "Nothing suggests a shortage of food.",
+        "Protection from hunting does not prevent disease.",
+        "A bottleneck does not create a new species in so short a time.",
+        "A bottleneck removes much of the genetic variation, and growing in number does not bring it back quickly."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look past the size of the population. What matters is how many different genes it carries.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-1-q03",
+      "topicId": "apes-2-1",
+      "concept": "three-levels",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which statement about the plots in the table is correct?",
+      "choices": [
+        "They have the same species richness, but Plot Y has greater evenness.",
+        "Plot Y has greater species richness than Plot X.",
+        "Plot X has greater evenness, because it has more oaks.",
+        "They have the same species richness and also the same species evenness."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Richness counts species: 4 in each plot. Evenness compares their numbers, which are nearly equal only in Plot Y.",
+      "choiceExplanations": [
+        "Richness counts species: 4 in each plot. Evenness compares their numbers, which are nearly equal only in Plot Y.",
+        "Both plots have four species.",
+        "One species dominates Plot X, so its evenness is low.",
+        "The counts are nearly equal in Plot Y and very unequal in Plot X."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Richness ignores how many trees there are of each kind.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Number of trees of each species in two forest plots (invented data for practice)",
+          "columns": [
+            "Species",
+            "Plot X",
+            "Plot Y"
+          ],
+          "rows": [
+            [
+              "Oak",
+              "92",
+              "26"
+            ],
+            [
+              "Maple",
+              "3",
+              "24"
+            ],
+            [
+              "Pine",
+              "3",
+              "25"
+            ],
+            [
+              "Birch",
+              "2",
+              "25"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-2-1-q04",
+      "topicId": "apes-2-1",
+      "concept": "habitat-loss",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A large forest is divided by roads into small pieces. Which species is most likely to disappear first?",
+      "choices": [
+        "A mouse that eats many different kinds of seeds and insects",
+        "A crow that also lives in farms and towns",
+        "An owl that hunts one kind of vole over a wide area",
+        "A weed that grows along the edges of roads"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The owl is a specialist and needs a lot of space, so it faces both kinds of risk.",
+      "choiceExplanations": [
+        "It is a generalist with a small territory.",
+        "It is a generalist that uses other habitats.",
+        "The owl is a specialist and needs a lot of space, so it faces both kinds of risk.",
+        "The roads create more of its habitat."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a narrow diet and a large territory together.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-1-q05",
+      "topicId": "apes-2-1",
+      "concept": "why-it-matters",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why is an ecosystem with many species more likely to recover from a disruption than one with few?",
+      "choices": [
+        "Its species never compete with one another.",
+        "If some species are lost, others may be able to fill their roles.",
+        "Disruptions do not happen in diverse ecosystems.",
+        "Its food web has fewer connections that can break."
+      ],
+      "correctAnswer": 1,
+      "explanation": "With several pollinators, for example, plants can still reproduce when one kind disappears.",
+      "choiceExplanations": [
+        "Species in diverse ecosystems do compete.",
+        "With several pollinators, for example, plants can still reproduce when one kind disappears.",
+        "Fires, storms, and droughts affect all ecosystems.",
+        "Diverse ecosystems have more connections, and that helps them recover."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Diversity does not prevent the disruption. It helps the ecosystem to recover afterward.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-1-q06",
+      "topicId": "apes-2-1",
+      "concept": "three-levels",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A sample of stream insects contains 60 mayflies, 25 beetles, and 15 midges. What percent of the insects are mayflies?",
+      "choices": [
+        "25%",
+        "33%",
+        "150%",
+        "60%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The total is 60 + 25 + 15 = 100, and 60/100 = 60%.",
+      "choiceExplanations": [
+        "This is the percent that are beetles.",
+        "This assumes that the three groups are the same size.",
+        "This divides 60 by 40, the number of other insects.",
+        "The total is 60 + 25 + 15 = 100, and 60/100 = 60%."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Divide by all of the insects and not by the number of groups.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-2-1-q07",
+      "topicId": "apes-2-1",
+      "concept": "habitat-loss",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "A city must build a road through a forest where a bobcat population lives. Which plan would best protect the bobcats’ genetic diversity?",
+      "choices": [
+        "Build wildlife crossings that link the two sides",
+        "Fence both sides of the road along its whole length",
+        "Feed the bobcats on each side of the road",
+        "Move all of the bobcats to the smaller side of the forest"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Crossings let bobcats from the two sides breed, which keeps genes moving between them.",
+      "choiceExplanations": [
+        "Crossings let bobcats from the two sides breed, which keeps genes moving between them.",
+        "Fences prevent crashes but would separate the two groups completely.",
+        "Food may keep them alive, but the two groups would still be cut off from each other.",
+        "Less habitat would support fewer bobcats."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The goal is genetic diversity, so the plan must let animals mix and not only survive.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    },
+    {
+      "id": "apes-2-1-q08",
+      "topicId": "apes-2-1",
+      "concept": "why-it-matters",
+      "difficulty": "hard",
+      "skill": "scientific-experiments",
+      "prompt": "Researchers want to test whether genetic diversity helps seagrass recover from heat. Which design is best?",
+      "choices": [
+        "Heat plots of seagrass in summer and plots of algae in winter",
+        "Observe one diverse plot for ten years without heating it",
+        "Plant plots with 1, 3, or 6 genetic types, heat all of them equally, and measure regrowth",
+        "Plant 6 genetic types in every plot, and heat the plots by different amounts"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The number of genetic types is the independent variable. Everything else, including the heat, is the same.",
+      "choiceExplanations": [
+        "The species and the season both differ, so the cause would be unclear.",
+        "There is no comparison and no heat treatment.",
+        "The number of genetic types is the independent variable. Everything else, including the heat, is the same.",
+        "This tests the amount of heat and not genetic diversity."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Change the variable in the question, which is diversity, and hold the heat constant.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific experiments",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-2-1-quick",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-1",
+      "title": "Topic 2.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-2-1-q01",
+        "apes-2-1-q02",
+        "apes-2-1-q03"
+      ]
+    },
+    {
+      "id": "apes-2-1-quiz",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-1",
+      "title": "Introduction to Biodiversity topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-2-1-q04",
+        "apes-2-1-q05",
+        "apes-2-1-q06",
+        "apes-2-1-q07",
+        "apes-2-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "three-levels": {
+      "id": "three-levels",
+      "title": "Biodiversity has three levels.",
+      "section": "three-levels",
+      "topicId": "apes-2-1"
+    },
+    "why-it-matters": {
+      "id": "why-it-matters",
+      "title": "Diversity helps populations and ecosystems recover.",
+      "section": "why-it-matters",
+      "topicId": "apes-2-1"
+    },
+    "habitat-loss": {
+      "id": "habitat-loss",
+      "title": "Losing habitat removes specialists first.",
+      "section": "habitat-loss",
+      "topicId": "apes-2-1"
+    }
+  },
+  "assets": {}
+}

@@ -18,6 +18,13 @@ const kit = courseKit({
     1.9: "Trophic Levels",
     "1.10": "Energy Flow and the 10% Rule",
     1.11: "Food Chains and Food Webs",
+    2.1: "Introduction to Biodiversity",
+    2.2: "Ecosystem Services",
+    2.3: "Island Biogeography",
+    2.4: "Ecological Tolerance",
+    2.5: "Natural Disruptions to Ecosystems",
+    2.6: "Adaptations",
+    2.7: "Ecological Succession",
   },
   skills: {
     1: "concept-explanation",

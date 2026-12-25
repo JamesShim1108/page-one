@@ -1,0 +1,530 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-2",
+    "courseId": "apes",
+    "number": 2,
+    "title": "The Living World: Biodiversity",
+    "period": "AP Exam weighting 6–8%",
+    "status": "ready",
+    "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+    "quizzes": [
+      {
+        "id": "apes-2-practice",
+        "courseId": "apes",
+        "unitId": "apes-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-2-1-quiz",
+        "title": "Introduction to Biodiversity topic quiz"
+      },
+      {
+        "id": "apes-2-2-quiz",
+        "title": "Ecosystem Services topic quiz"
+      },
+      {
+        "id": "apes-2-3-quiz",
+        "title": "Island Biogeography topic quiz"
+      },
+      {
+        "id": "apes-2-4-quiz",
+        "title": "Ecological Tolerance topic quiz"
+      },
+      {
+        "id": "apes-2-5-quiz",
+        "title": "Natural Disruptions to Ecosystems topic quiz"
+      },
+      {
+        "id": "apes-2-6-quiz",
+        "title": "Adaptations topic quiz"
+      },
+      {
+        "id": "apes-2-7-quiz",
+        "title": "Ecological Succession topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "apes-2-1",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Introduction to Biodiversity",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The three levels of biodiversity, and why variety helps living things recover."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "apes-2-2",
+    "courseId": "apes",
+    "unitId": "apes-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Ecosystem Services",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The benefits that people get from ecosystems, and what it costs when they are lost."
+  },
+  "framework": null,
+  "contentRevision": "3d11571795c23eb4",
+  "questions": [
+    {
+      "id": "apes-2-2-q01",
+      "topicId": "apes-2-2",
+      "concept": "four-categories",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which is a provisioning service?",
+      "choices": [
+        "Timber harvested from a forest",
+        "Flood control by a wetland",
+        "Camping in a national park",
+        "Formation of soil from rock and leaves"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Provisioning services are products that people take from an ecosystem, such as timber.",
+      "choiceExplanations": [
+        "Provisioning services are products that people take from an ecosystem, such as timber.",
+        "This is a regulating service.",
+        "This is a cultural service.",
+        "This is a supporting service."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask whether you could carry it away and use it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-2-q02",
+      "topicId": "apes-2-2",
+      "concept": "four-categories",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Wetland plants and soils remove pollutants from water. Which type of service is this?",
+      "choices": [
+        "Provisioning",
+        "Cultural",
+        "Regulating",
+        "Supporting"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Water purification keeps water quality steady, so it is a regulating service.",
+      "choiceExplanations": [
+        "The water that people drink is a product, but the cleaning is a process.",
+        "The benefit is not an experience.",
+        "Water purification keeps water quality steady, so it is a regulating service.",
+        "Supporting services, such as nutrient cycling, make the other services possible."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Purifying is something that the ecosystem does. Fresh water is something that it gives.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-2-q03",
+      "topicId": "apes-2-2",
+      "concept": "four-categories",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Nutrient cycling is called a supporting service. Why?",
+      "choices": [
+        "People pay to visit places where it occurs",
+        "The other services depend on it",
+        "It produces goods that can be sold directly",
+        "It happens only where people manage the land"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Without nutrients there would be no crops or timber, and no wetland plants to filter water.",
+      "choiceExplanations": [
+        "This would describe a cultural service.",
+        "Without nutrients there would be no crops or timber, and no wetland plants to filter water.",
+        "This would describe a provisioning service.",
+        "Nutrient cycling occurs in all ecosystems."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Supporting services lie underneath the rest. People rarely use them directly.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-2-q04",
+      "topicId": "apes-2-2",
+      "concept": "disruptions",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Based on the table, by what percent did the apple harvest fall after the habitat was cleared?",
+      "choices": [
+        "50%",
+        "33%",
+        "75%",
+        "25%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(200 − 150)/200 = 0.25, or 25%.",
+      "choiceExplanations": [
+        "The harvest fell by 50 tons, which is not the same as 50%.",
+        "This divides 50 by the new harvest, 150.",
+        "This is the share of the harvest that was left.",
+        "(200 − 150)/200 = 0.25, or 25%."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Divide the change by the starting value.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "An orchard before and after nearby wild habitat was cleared (invented data for practice)",
+          "columns": [
+            "Measure",
+            "Before",
+            "After"
+          ],
+          "rows": [
+            [
+              "Wild bee visits per 100 flowers",
+              "40",
+              "10"
+            ],
+            [
+              "Apple harvest (tons)",
+              "200",
+              "150"
+            ],
+            [
+              "Cost of rented hives ($)",
+              "0",
+              "12,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-2-2-q05",
+      "topicId": "apes-2-2",
+      "concept": "disruptions",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which claim is best supported by the table?",
+      "choices": [
+        "Clearing the habitat cost the owner both apples and money.",
+        "Rented hives fully replaced the work of the wild bees.",
+        "Wild bees had no effect on the apple harvest.",
+        "The orchard produced no apples after the habitat was cleared."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The harvest fell by 50 tons, and the owner spent $12,000 on hives that had not been needed before.",
+      "choiceExplanations": [
+        "The harvest fell by 50 tons, and the owner spent $12,000 on hives that had not been needed before.",
+        "The harvest was still 50 tons smaller after hives were rented.",
+        "Bee visits and the harvest fell together.",
+        "It produced 150 tons."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The hives helped to some degree, but the harvest shows that they did not make up the whole loss.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "An orchard before and after nearby wild habitat was cleared (invented data for practice)",
+          "columns": [
+            "Measure",
+            "Before",
+            "After"
+          ],
+          "rows": [
+            [
+              "Wild bee visits per 100 flowers",
+              "40",
+              "10"
+            ],
+            [
+              "Apple harvest (tons)",
+              "200",
+              "150"
+            ],
+            [
+              "Cost of rented hives ($)",
+              "0",
+              "12,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-2-2-q06",
+      "topicId": "apes-2-2",
+      "concept": "disruptions",
+      "difficulty": "medium",
+      "skill": "environmental-solutions",
+      "prompt": "A coastal town loses homes to storm surges after its mangroves are cut. Which solution restores the lost service most directly?",
+      "choices": [
+        "Paying fishers for a smaller catch",
+        "Building more hotels near the beach",
+        "Replanting mangroves along the shore",
+        "Teaching visitors about mangroves in a museum"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mangrove roots and trunks weaken waves, so replanting them brings back the regulating service.",
+      "choiceExplanations": [
+        "This deals with a different loss.",
+        "This would put more buildings at risk.",
+        "Mangrove roots and trunks weaken waves, so replanting them brings back the regulating service.",
+        "This is a cultural benefit and does not slow waves."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Match the solution to the service that was lost: protection from storms.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    },
+    {
+      "id": "apes-2-2-q07",
+      "topicId": "apes-2-2",
+      "concept": "disruptions",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "Which answer gives an ecological consequence and an economic consequence of filling a wetland?",
+      "choices": [
+        "Birds lose nesting sites, and frogs lose breeding pools.",
+        "The town pays for flood damage, and property values fall.",
+        "Fish lose nursery habitat, and algae grow faster in the bay.",
+        "Birds lose nesting sites, and the town pays for flood damage."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Losing nesting sites affects organisms, and paying for damage is a cost in money.",
+      "choiceExplanations": [
+        "Both of these are ecological.",
+        "Both of these are economic.",
+        "Both of these are ecological.",
+        "Losing nesting sites affects organisms, and paying for damage is a cost in money."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Read each half separately. One must be about living things, and the other must be about money.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-2-q08",
+      "topicId": "apes-2-2",
+      "concept": "disruptions",
+      "difficulty": "hard",
+      "skill": "text-analysis",
+      "prompt": "A mayor writes, “The forest upstream produces nothing that we can sell, so clearing it will cost the city nothing.” What is the main flaw in this argument?",
+      "choices": [
+        "It assumes that all forests contain valuable timber",
+        "It ignores regulating services, such as filtering the city’s water",
+        "It overestimates the cultural value of the forest",
+        "It confuses primary succession with secondary succession"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Only provisioning services are sold directly. If the forest stops filtering water, the city will have to pay for treatment.",
+      "choiceExplanations": [
+        "The mayor says the opposite.",
+        "Only provisioning services are sold directly. If the forest stops filtering water, the city will have to pay for treatment.",
+        "The mayor does not mention cultural value.",
+        "The argument is about costs and not about regrowth."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "“Produces nothing that we can sell” considers one kind of service and leaves out the rest.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Text analysis",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-2-2-quick",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-2",
+      "title": "Topic 2.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-2-2-q01",
+        "apes-2-2-q02",
+        "apes-2-2-q03"
+      ]
+    },
+    {
+      "id": "apes-2-2-quiz",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-2",
+      "title": "Ecosystem Services topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-2-2-q04",
+        "apes-2-2-q05",
+        "apes-2-2-q06",
+        "apes-2-2-q07",
+        "apes-2-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "four-categories": {
+      "id": "four-categories",
+      "title": "There are four kinds of ecosystem services.",
+      "section": "four-categories",
+      "topicId": "apes-2-2"
+    },
+    "disruptions": {
+      "id": "disruptions",
+      "title": "Losing a service has two kinds of cost.",
+      "section": "disruptions",
+      "topicId": "apes-2-2"
+    }
+  },
+  "assets": {}
+}

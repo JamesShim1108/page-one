@@ -1,0 +1,552 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-2",
+    "courseId": "apes",
+    "number": 2,
+    "title": "The Living World: Biodiversity",
+    "period": "AP Exam weighting 6–8%",
+    "status": "ready",
+    "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+    "quizzes": [
+      {
+        "id": "apes-2-practice",
+        "courseId": "apes",
+        "unitId": "apes-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-2-1-quiz",
+        "title": "Introduction to Biodiversity topic quiz"
+      },
+      {
+        "id": "apes-2-2-quiz",
+        "title": "Ecosystem Services topic quiz"
+      },
+      {
+        "id": "apes-2-3-quiz",
+        "title": "Island Biogeography topic quiz"
+      },
+      {
+        "id": "apes-2-4-quiz",
+        "title": "Ecological Tolerance topic quiz"
+      },
+      {
+        "id": "apes-2-5-quiz",
+        "title": "Natural Disruptions to Ecosystems topic quiz"
+      },
+      {
+        "id": "apes-2-6-quiz",
+        "title": "Adaptations topic quiz"
+      },
+      {
+        "id": "apes-2-7-quiz",
+        "title": "Ecological Succession topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "apes-2-1",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Introduction to Biodiversity",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The three levels of biodiversity, and why variety helps living things recover."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "apes-2-5",
+    "courseId": "apes",
+    "unitId": "apes-2",
+    "order": 5,
+    "code": "2.5",
+    "title": "Natural Disruptions to Ecosystems",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How fires, storms, ice ages, and other natural events change ecosystems over days and over millennia."
+  },
+  "framework": null,
+  "contentRevision": "32de19030f6fa2eb",
+  "questions": [
+    {
+      "id": "apes-2-5-q01",
+      "topicId": "apes-2-5",
+      "concept": "time-scales",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which natural disruption is periodic?",
+      "choices": [
+        "A volcanic eruption",
+        "An asteroid impact",
+        "A drought",
+        "The daily tides"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Tides rise and fall at regular intervals.",
+      "choiceExplanations": [
+        "Eruptions have no regular schedule.",
+        "Impacts are random.",
+        "Droughts return at irregular intervals, so they are episodic.",
+        "Tides rise and fall at regular intervals."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Periodic events can be put on a calendar. Droughts cannot.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-5-q02",
+      "topicId": "apes-2-5",
+      "concept": "climate-and-sea-level",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Why was sea level lower during the last ice age?",
+      "choices": [
+        "More water was stored on land as ice",
+        "Ocean water escaped into space",
+        "Rivers carried more water to the oceans",
+        "Warmer water took up less space"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Water that fell as snow built up in glaciers and did not flow back to the sea.",
+      "choiceExplanations": [
+        "Water that fell as snow built up in glaciers and did not flow back to the sea.",
+        "Almost no water is lost to space.",
+        "This would raise sea level.",
+        "The water was colder, and warm water takes up more space."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Colder water does shrink slightly, but ice on land accounts for most of the difference.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-5-q03",
+      "topicId": "apes-2-5",
+      "concept": "climate-and-sea-level",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "Based on the graph, what happened between 15,000 and 8,000 years ago?",
+      "choices": [
+        "Sea level fell by about 90 meters",
+        "Sea level stayed about the same",
+        "Sea level rose by about 90 meters",
+        "Sea level rose above its present height"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The level went from about −102 meters to about −15 meters, a rise of about 87 meters.",
+      "choiceExplanations": [
+        "The graph is read from right to left in time. The level was rising.",
+        "This describes the last 6,000 years.",
+        "The level went from about −102 meters to about −15 meters, a rise of about 87 meters.",
+        "The curve stays below 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The axis counts years ago, so time moves forward from right to left.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Simplified sea level compared with today (illustrative)",
+          "alt": "A curve of sea level in meters against thousands of years before the present. It is about −120 at 20 thousand years ago, rises steeply between 15 and 8 thousand years ago, and is close to 0 for the last 6 thousand years.",
+          "window": {
+            "x": [
+              0,
+              24
+            ],
+            "y": [
+              -140,
+              20
+            ]
+          },
+          "axisLabels": {
+            "x": "thousand years ago",
+            "y": "m"
+          },
+          "ticks": {
+            "x": 4,
+            "y": 20
+          },
+          "curves": [
+            {
+              "through": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  6,
+                  -4
+                ],
+                [
+                  8,
+                  -15
+                ],
+                [
+                  10,
+                  -45
+                ],
+                [
+                  12,
+                  -68
+                ],
+                [
+                  15,
+                  -102
+                ],
+                [
+                  18,
+                  -118
+                ],
+                [
+                  20,
+                  -120
+                ],
+                [
+                  24,
+                  -116
+                ]
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "apes-2-5-q04",
+      "topicId": "apes-2-5",
+      "concept": "climate-and-sea-level",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Sea level rose about 87 meters in 7,000 years. What was the average rate, in millimeters per year?",
+      "choices": [
+        "0.012",
+        "12",
+        "80",
+        "1.2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "87 m = 87,000 mm. 87,000 ÷ 7,000 ≈ 12 mm per year.",
+      "choiceExplanations": [
+        "This is the rate in meters per year. Multiply by 1,000.",
+        "87 m = 87,000 mm. 87,000 ÷ 7,000 ≈ 12 mm per year.",
+        "This divides the years by the meters.",
+        "Check the conversion: 1 meter is 1,000 millimeters."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Convert meters to millimeters before you divide.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-2-5-q05",
+      "topicId": "apes-2-5",
+      "concept": "habitat-and-migration",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "As a climate warms over thousands of years, a species of spruce tree is found farther and farther north. What does this show?",
+      "choices": [
+        "A long-term shift in the species’ range",
+        "Seasonal migration of individual trees",
+        "Primary succession on bare rock",
+        "A random disruption with no lasting effect"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Seeds that land to the north survive better as the climate warms, so the range of the species moves over generations.",
+      "choiceExplanations": [
+        "Seeds that land to the north survive better as the climate warms, so the range of the species moves over generations.",
+        "Trees do not move with the seasons.",
+        "Nothing suggests that the ground had no soil.",
+        "The change is gradual and lasting."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "No single tree moves. The population shifts because of where its seeds succeed.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-5-q06",
+      "topicId": "apes-2-5",
+      "concept": "time-scales",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Some pine cones open only in the heat of a fire. What does this suggest about the pines’ environment?",
+      "choices": [
+        "Fires have never happened there",
+        "Fires are caused only by people there",
+        "The pines cannot survive in any soil",
+        "Fires have been part of it for a very long time"
+      ],
+      "correctAnswer": 3,
+      "explanation": "An adaptation to fire can become common only if fires have affected survival over many generations.",
+      "choiceExplanations": [
+        "The trait would then have no advantage.",
+        "The trait took far longer to evolve than people have been managing the land.",
+        "The trait concerns when seeds are released.",
+        "An adaptation to fire can become common only if fires have affected survival over many generations."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Traits like this evolve slowly, so the disruption must be a natural and recurring one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-5-q07",
+      "topicId": "apes-2-5",
+      "concept": "habitat-and-migration",
+      "difficulty": "hard",
+      "skill": "text-analysis",
+      "prompt": "A student writes, “Human activity always harms ecosystems more than natural events do.” Which evidence best challenges this statement?",
+      "choices": [
+        "Some cities have planted trees along their streets.",
+        "A volcanic eruption destroyed 600 square kilometers of forest.",
+        "Farmers use fertilizers that can pollute rivers.",
+        "Tides change the height of the water twice a day."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Natural disruptions can be as large as, or larger than, many that people cause.",
+      "choiceExplanations": [
+        "This shows a human benefit and does not compare the two.",
+        "Natural disruptions can be as large as, or larger than, many that people cause.",
+        "This supports the student’s statement.",
+        "This is natural, but its effect is small."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The word “always” can be challenged by a single large natural event.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Text analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "apes-2-5-q08",
+      "topicId": "apes-2-5",
+      "concept": "climate-and-sea-level",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "During an ice age, animals walked between two land masses that are now separated by a shallow sea. As the climate warmed, how did this most likely affect the animals?",
+      "choices": [
+        "The populations mixed more, because the sea froze.",
+        "Nothing changed, because sea level does not affect land animals.",
+        "The populations were separated and could evolve differently.",
+        "All of the animals died, because no land was left."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Rising water cut the connection. The separated populations could no longer breed with each other.",
+      "choiceExplanations": [
+        "Warming would melt sea ice and raise the water.",
+        "The rising sea covered the land that they had crossed.",
+        "Rising water cut the connection. The separated populations could no longer breed with each other.",
+        "Only the low land between the two masses was covered."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow the chain: warming, melting, rising seas, and then isolation.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-2-5-quick",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-5",
+      "title": "Topic 2.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-2-5-q01",
+        "apes-2-5-q02",
+        "apes-2-5-q03"
+      ]
+    },
+    {
+      "id": "apes-2-5-quiz",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-5",
+      "title": "Natural Disruptions to Ecosystems topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-2-5-q04",
+        "apes-2-5-q05",
+        "apes-2-5-q06",
+        "apes-2-5-q07",
+        "apes-2-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "time-scales": {
+      "id": "time-scales",
+      "title": "Disruptions happen on many time scales.",
+      "section": "time-scales",
+      "topicId": "apes-2-5"
+    },
+    "climate-and-sea-level": {
+      "id": "climate-and-sea-level",
+      "title": "Climate and sea level have always changed.",
+      "section": "climate-and-sea-level",
+      "topicId": "apes-2-5"
+    },
+    "habitat-and-migration": {
+      "id": "habitat-and-migration",
+      "title": "Habitats change, and wildlife moves.",
+      "section": "habitat-and-migration",
+      "topicId": "apes-2-5"
+    }
+  },
+  "assets": {}
+}

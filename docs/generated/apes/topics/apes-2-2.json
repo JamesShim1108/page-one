@@ -1,0 +1,420 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-2",
+    "courseId": "apes",
+    "number": 2,
+    "title": "The Living World: Biodiversity",
+    "period": "AP Exam weighting 6–8%",
+    "status": "ready",
+    "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+    "quizzes": [
+      {
+        "id": "apes-2-practice",
+        "courseId": "apes",
+        "unitId": "apes-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-2-1-quiz",
+        "title": "Introduction to Biodiversity topic quiz"
+      },
+      {
+        "id": "apes-2-2-quiz",
+        "title": "Ecosystem Services topic quiz"
+      },
+      {
+        "id": "apes-2-3-quiz",
+        "title": "Island Biogeography topic quiz"
+      },
+      {
+        "id": "apes-2-4-quiz",
+        "title": "Ecological Tolerance topic quiz"
+      },
+      {
+        "id": "apes-2-5-quiz",
+        "title": "Natural Disruptions to Ecosystems topic quiz"
+      },
+      {
+        "id": "apes-2-6-quiz",
+        "title": "Adaptations topic quiz"
+      },
+      {
+        "id": "apes-2-7-quiz",
+        "title": "Ecological Succession topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "apes-2-1",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Introduction to Biodiversity",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The three levels of biodiversity, and why variety helps living things recover."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "apes-2-2",
+    "courseId": "apes",
+    "unitId": "apes-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Ecosystem Services",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The benefits that people get from ecosystems, and what it costs when they are lost."
+  },
+  "framework": null,
+  "contentRevision": "3d11571795c23eb4",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "apes-2-2",
+    "courseId": "apes",
+    "unitId": "apes-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Ecosystem Services",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "apes-2-2-ecosystem-services",
+        "topicId": "apes-2-2",
+        "term": "Ecosystem services",
+        "definition": "The benefits that people get from ecosystems."
+      },
+      {
+        "id": "apes-2-2-provisioning-services",
+        "topicId": "apes-2-2",
+        "term": "Provisioning services",
+        "definition": "Products taken from ecosystems, such as food, timber, and fresh water."
+      },
+      {
+        "id": "apes-2-2-regulating-services",
+        "topicId": "apes-2-2",
+        "term": "Regulating services",
+        "definition": "Benefits from natural processes that control conditions, such as flood control."
+      },
+      {
+        "id": "apes-2-2-cultural-services",
+        "topicId": "apes-2-2",
+        "term": "Cultural services",
+        "definition": "Benefits from experiences in nature, such as recreation."
+      },
+      {
+        "id": "apes-2-2-supporting-services",
+        "topicId": "apes-2-2",
+        "term": "Supporting services",
+        "definition": "Processes that make other services possible, such as soil formation."
+      },
+      {
+        "id": "apes-2-2-anthropogenic",
+        "topicId": "apes-2-2",
+        "term": "Anthropogenic",
+        "definition": "Caused by human activity."
+      }
+    ],
+    "sections": [
+      {
+        "id": "four-categories",
+        "title": "There are four kinds of ecosystem services.",
+        "conceptTitle": "There are four kinds of ecosystem services.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Ecosystem services",
+            "columns": [
+              "Category",
+              "What it does",
+              "Examples"
+            ],
+            "rows": [
+              [
+                "Provisioning",
+                "Gives products that you can take and use",
+                "Food, timber, fresh water, medicines"
+              ],
+              [
+                "Regulating",
+                "Keeps conditions steady",
+                "Water purification, flood control, climate control, pollination"
+              ],
+              [
+                "Cultural",
+                "Gives experiences and meaning",
+                "Recreation, tourism, spiritual value"
+              ],
+              [
+                "Supporting",
+                "Makes the other services possible",
+                "Soil formation, nutrient cycling, primary production"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Sort the services",
+            "prompt": "Choose the category for each benefit.",
+            "bins": [
+              "Provisioning",
+              "Regulating",
+              "Cultural",
+              "Supporting"
+            ],
+            "items": [
+              {
+                "text": "A family harvests fish from a lake.",
+                "bin": 0,
+                "why": "Fish are a product that people take."
+              },
+              {
+                "text": "Wetland plants filter pollutants out of water.",
+                "bin": 1,
+                "why": "The process keeps water quality steady. The clean water that you then drink is the product."
+              },
+              {
+                "text": "Hikers visit a canyon to enjoy the view.",
+                "bin": 2,
+                "why": "The benefit is an experience."
+              },
+              {
+                "text": "Decomposers turn dead leaves into nutrients for new plants.",
+                "bin": 3,
+                "why": "Nutrient cycling makes the other services possible."
+              },
+              {
+                "text": "Mangroves weaken storm waves before they reach a town.",
+                "bin": 1,
+                "why": "The trees reduce the effect of an extreme event."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Two that are easy to confuse",
+            "text": "Water purification is regulating, because it is a process. Fresh water itself is provisioning. Soil formation is supporting, not regulating."
+          }
+        ],
+        "takeaway": "Products are provisioning, processes that steady conditions are regulating, experiences are cultural, and foundations are supporting."
+      },
+      {
+        "id": "disruptions",
+        "title": "Losing a service has two kinds of cost.",
+        "conceptTitle": "Losing a service has two kinds of cost.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Human activities can disrupt ecosystem services, with ecological and economic consequences. A strong answer names both."
+          },
+          {
+            "type": "table",
+            "caption": "One action, two consequences",
+            "columns": [
+              "Action",
+              "Ecological consequence",
+              "Economic consequence"
+            ],
+            "rows": [
+              [
+                "Filling a coastal wetland",
+                "Young fish lose their nursery habitat",
+                "Towns pay more for flood damage"
+              ],
+              [
+                "Heavy use of insecticides",
+                "Bee populations fall",
+                "Farmers pay to bring in hives, or harvest less fruit"
+              ],
+              [
+                "Clearing a forested slope",
+                "Soil erodes into streams",
+                "A city pays more to treat its drinking water"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "New York City gives a well-known example. In the 1990s it chose to protect the land around its reservoirs in the Catskill Mountains, where forests and soils filter the water. That cost far less than building and running a large filtration plant."
+          }
+        ],
+        "takeaway": "Name the service, the ecological effect, and the economic effect."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Put a price on a service",
+        "body": "Economists estimate the value of a service by asking what it would cost to replace. If bees disappeared from an orchard, the value of pollination would include the cost of paying people to pollinate by hand.",
+        "transferQuestion": "A city plans to drain a marsh for parking. Give one ecological and one economic consequence.",
+        "feedback": "Ecological: birds and fish lose habitat, or polluted runoff is no longer filtered. Economic: the city may pay more for flood damage or water treatment."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "The benefits that people get from ecosystems, and what it costs when they are lost.",
+    "minutes": 9,
+    "learningGoals": [
+      "ERT-2.B Describe ecosystem services.",
+      "ERT-2.C Describe the results of human disruptions to ecosystem services."
+    ],
+    "bigIdea": "Ecosystems do work that people depend on. When that work stops, someone has to pay for a replacement or live without it.",
+    "context": "Topic 2.1 explained why biodiversity helps ecosystems. This topic explains what ecosystems do for people."
+  },
+  "bankPath": "apes/banks/apes-2-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Environmental Science Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-environmental-science-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, and essential knowledge."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Environmental Science Unit 2 overview",
+      "url": "https://fiveable.me/ap-enviro/unit-2",
+      "note": "Checked for common mistakes, such as deciding the type of succession by how severe the disturbance was."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Environmental Science Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-environmental-science-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics."
+    }
+  ],
+  "assets": {}
+}

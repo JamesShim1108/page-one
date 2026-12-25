@@ -1,0 +1,546 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-2",
+    "courseId": "apes",
+    "number": 2,
+    "title": "The Living World: Biodiversity",
+    "period": "AP Exam weighting 6–8%",
+    "status": "ready",
+    "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+    "quizzes": [
+      {
+        "id": "apes-2-practice",
+        "courseId": "apes",
+        "unitId": "apes-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-2-1-quiz",
+        "title": "Introduction to Biodiversity topic quiz"
+      },
+      {
+        "id": "apes-2-2-quiz",
+        "title": "Ecosystem Services topic quiz"
+      },
+      {
+        "id": "apes-2-3-quiz",
+        "title": "Island Biogeography topic quiz"
+      },
+      {
+        "id": "apes-2-4-quiz",
+        "title": "Ecological Tolerance topic quiz"
+      },
+      {
+        "id": "apes-2-5-quiz",
+        "title": "Natural Disruptions to Ecosystems topic quiz"
+      },
+      {
+        "id": "apes-2-6-quiz",
+        "title": "Adaptations topic quiz"
+      },
+      {
+        "id": "apes-2-7-quiz",
+        "title": "Ecological Succession topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "apes-2-1",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Introduction to Biodiversity",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The three levels of biodiversity, and why variety helps living things recover."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "apes-2-7",
+    "courseId": "apes",
+    "unitId": "apes-2",
+    "order": 7,
+    "code": "2.7",
+    "title": "Ecological Succession",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How a community rebuilds after a disturbance, and which species reveal or control its condition."
+  },
+  "framework": null,
+  "contentRevision": "9244193fa6bc9ed9",
+  "questions": [
+    {
+      "id": "apes-2-7-q01",
+      "topicId": "apes-2-7",
+      "concept": "two-types",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which event would lead to primary succession?",
+      "choices": [
+        "A fire burns a pine forest",
+        "A farmer stops plowing a field",
+        "A lava flow cools into solid rock",
+        "A storm blows down trees in a park"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Primary succession begins where there is no soil, such as on new rock.",
+      "choiceExplanations": [
+        "Fire burns the plants but leaves the soil, so this leads to secondary succession.",
+        "The soil remains, so this leads to secondary succession.",
+        "Primary succession begins where there is no soil, such as on new rock.",
+        "The fallen trees leave soil behind, so this leads to secondary succession."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what is left on the ground and not how much was destroyed.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-7-q02",
+      "topicId": "apes-2-7",
+      "concept": "stages",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which organisms are most likely to be pioneer species on bare rock?",
+      "choices": [
+        "Lichens and mosses",
+        "Oak and maple trees",
+        "Shrubs and berry bushes",
+        "Deer and rabbits"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Lichens can live on rock without soil. They release acids that help to break it down.",
+      "choiceExplanations": [
+        "Lichens can live on rock without soil. They release acids that help to break it down.",
+        "These need deep soil and arrive late.",
+        "These need soil that earlier species helped to build.",
+        "Animals need plants to eat first."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Pioneers must be able to live without soil.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-7-q03",
+      "topicId": "apes-2-7",
+      "concept": "stages",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which conclusion do the data in the table support?",
+      "choices": [
+        "Species richness fell as biomass increased.",
+        "Biomass increased at a steady rate each year.",
+        "The number of species doubled between year 40 and year 100.",
+        "Both species richness and biomass increased over the 100 years."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The number of species rose from 9 to 46, and the biomass rose from 2 to 290 tons per hectare.",
+      "choiceExplanations": [
+        "Both increased over the 100 years.",
+        "It grew slowly at first and faster later.",
+        "It went from 41 to 46.",
+        "The number of species rose from 9 to 46, and the biomass rose from 2 to 290 tons per hectare."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Increased” is supported. “At a steady rate” needs equal changes in equal times.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Plant community on an abandoned farm field (invented data for practice)",
+          "columns": [
+            "Years since farming stopped",
+            "Plant species",
+            "Biomass (tons per hectare)"
+          ],
+          "rows": [
+            [
+              "1",
+              "9",
+              "2"
+            ],
+            [
+              "10",
+              "24",
+              "18"
+            ],
+            [
+              "40",
+              "41",
+              "120"
+            ],
+            [
+              "100",
+              "46",
+              "290"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-2-7-q04",
+      "topicId": "apes-2-7",
+      "concept": "two-types",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Which type of succession does the table show, and how do you know?",
+      "choices": [
+        "Primary, because the land had no trees at the start",
+        "Secondary, because the field had soil when farming stopped",
+        "Primary, because it took 100 years",
+        "Secondary, because people caused the disturbance"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Farm fields have soil, so plants could grow in the first year.",
+      "choiceExplanations": [
+        "The type depends on soil and not on trees.",
+        "Farm fields have soil, so plants could grow in the first year.",
+        "The length of time does not define the type.",
+        "Either type can follow a natural or a human disturbance."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The cause of the disturbance does not decide the type. Whether soil remains does.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Plant community on an abandoned farm field (invented data for practice)",
+          "columns": [
+            "Years since farming stopped",
+            "Plant species",
+            "Biomass (tons per hectare)"
+          ],
+          "rows": [
+            [
+              "1",
+              "9",
+              "2"
+            ],
+            [
+              "10",
+              "24",
+              "18"
+            ],
+            [
+              "40",
+              "41",
+              "120"
+            ],
+            [
+              "100",
+              "46",
+              "290"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-7-q05",
+      "topicId": "apes-2-7",
+      "concept": "keystone-and-indicator",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Prairie dogs dig burrows that many other animals use, and their grazing keeps the grass short for birds. When prairie dogs are removed, dozens of species decline. What are prairie dogs in this ecosystem?",
+      "choices": [
+        "An indicator species",
+        "A pioneer species",
+        "A keystone species",
+        "An invasive species"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Their activities shape the whole community, so losing them affects many other species.",
+      "choiceExplanations": [
+        "They do more than reveal conditions. They create them.",
+        "They are not the first to colonize bare ground.",
+        "Their activities shape the whole community, so losing them affects many other species.",
+        "They are native, and other species benefit from them."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "An indicator shows a change. A keystone species causes one when it is removed.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-7-q06",
+      "topicId": "apes-2-7",
+      "concept": "keystone-and-indicator",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A team finds many mayfly larvae, which cannot survive in water with little oxygen. What can the team conclude?",
+      "choices": [
+        "The stream probably has good water quality.",
+        "Mayflies are the only species in the stream.",
+        "The stream has recently been polluted.",
+        "The stream is going through primary succession."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Mayfly larvae are an indicator species. Their presence suggests clean water with plenty of oxygen.",
+      "choiceExplanations": [
+        "Mayfly larvae are an indicator species. Their presence suggests clean water with plenty of oxygen.",
+        "Finding one kind of larva does not rule out others.",
+        "Pollution that lowers oxygen would kill the larvae.",
+        "The larvae show the condition of the water and not a stage of succession."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The presence of a sensitive species is a good sign. Its absence would be a warning.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-7-q07",
+      "topicId": "apes-2-7",
+      "concept": "stages",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "Why do shade-tolerant trees often replace sun-loving trees late in succession?",
+      "choices": [
+        "Sun-loving trees use up all of the soil",
+        "Shade-tolerant trees release acids that break down rock",
+        "Sun-loving trees change into shade-tolerant trees as they age",
+        "Seedlings of sun-loving trees cannot grow in the shade that the adults make"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The first trees shade the ground. Their own seedlings do poorly there, and shade-tolerant seedlings do well.",
+      "choiceExplanations": [
+        "Soil usually gets deeper during succession.",
+        "This describes lichens early in primary succession.",
+        "A tree does not change its species.",
+        "The first trees shade the ground. Their own seedlings do poorly there, and shade-tolerant seedlings do well."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think about the seedlings. Each stage changes the conditions for the next generation.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-7-q08",
+      "topicId": "apes-2-7",
+      "concept": "keystone-and-indicator",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "Sea urchins have eaten most of a kelp forest since sea otters disappeared. Which plan would be most likely to restore the kelp for the long term?",
+      "choices": [
+        "Plant new kelp each year without changing anything else",
+        "Bring sea otters back to the area and protect them",
+        "Add fertilizer to help the kelp grow faster",
+        "Introduce a new species that also eats kelp"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Otters eat urchins. Bringing back the keystone species deals with the cause and not only with the symptom.",
+      "choiceExplanations": [
+        "The urchins would eat the new kelp.",
+        "Otters eat urchins. Bringing back the keystone species deals with the cause and not only with the symptom.",
+        "Fertilizer does not reduce the number of urchins and could cause algal blooms.",
+        "This would increase the loss of kelp."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Planting treats the result. The otters restore the control on the urchins.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-2-7-quick",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-7",
+      "title": "Topic 2.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-2-7-q01",
+        "apes-2-7-q02",
+        "apes-2-7-q03"
+      ]
+    },
+    {
+      "id": "apes-2-7-quiz",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-7",
+      "title": "Ecological Succession topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-2-7-q04",
+        "apes-2-7-q05",
+        "apes-2-7-q06",
+        "apes-2-7-q07",
+        "apes-2-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-types": {
+      "id": "two-types",
+      "title": "The difference is soil.",
+      "section": "two-types",
+      "topicId": "apes-2-7"
+    },
+    "stages": {
+      "id": "stages",
+      "title": "Each stage prepares the next.",
+      "section": "stages",
+      "topicId": "apes-2-7"
+    },
+    "keystone-and-indicator": {
+      "id": "keystone-and-indicator",
+      "title": "Some species matter more than their numbers suggest.",
+      "section": "keystone-and-indicator",
+      "topicId": "apes-2-7"
+    }
+  },
+  "assets": {}
+}

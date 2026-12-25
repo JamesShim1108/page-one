@@ -4,13 +4,13 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Unit 1 is ready, and eight more units are on the way.",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 and 2 are ready, and seven more units are on the way.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
     "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for.",
-    "readyTopicCount": 11,
+    "readyTopicCount": 18,
     "previewTopics": [
       {
         "id": "apes-1-1",
@@ -252,17 +252,163 @@
       "number": 2,
       "title": "The Living World: Biodiversity",
       "period": "AP Exam weighting 6–8%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+      "quizzes": [
+        {
+          "id": "apes-2-practice",
+          "courseId": "apes",
+          "unitId": "apes-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-2-3",
+              "questionIds": [
+                "apes-2-3-q03"
+              ]
+            },
+            {
+              "topicId": "apes-2-1",
+              "questionIds": [
+                "apes-2-1-q03"
+              ]
+            },
+            {
+              "topicId": "apes-2-6",
+              "questionIds": [
+                "apes-2-6-q04"
+              ]
+            },
+            {
+              "topicId": "apes-2-4",
+              "questionIds": [
+                "apes-2-4-q08"
+              ]
+            },
+            {
+              "topicId": "apes-2-2",
+              "questionIds": [
+                "apes-2-2-q07"
+              ]
+            },
+            {
+              "topicId": "apes-2-7",
+              "questionIds": [
+                "apes-2-7-q05"
+              ]
+            },
+            {
+              "topicId": "apes-2-5",
+              "questionIds": [
+                "apes-2-5-q03"
+              ]
+            },
+            {
+              "topicId": "apes-2-1",
+              "questionIds": [
+                "apes-2-1-q07"
+              ]
+            },
+            {
+              "topicId": "apes-2-6",
+              "questionIds": [
+                "apes-2-6-q08"
+              ]
+            },
+            {
+              "topicId": "apes-2-3",
+              "questionIds": [
+                "apes-2-3-q07"
+              ]
+            },
+            {
+              "topicId": "apes-2-7",
+              "questionIds": [
+                "apes-2-7-q04"
+              ]
+            },
+            {
+              "topicId": "apes-2-2",
+              "questionIds": [
+                "apes-2-2-q05"
+              ]
+            },
+            {
+              "topicId": "apes-2-4",
+              "questionIds": [
+                "apes-2-4-q07"
+              ]
+            },
+            {
+              "topicId": "apes-2-5",
+              "questionIds": [
+                "apes-2-5-q08"
+              ]
+            },
+            {
+              "topicId": "apes-2-7",
+              "questionIds": [
+                "apes-2-7-q08"
+              ]
+            },
+            {
+              "topicId": "apes-2-6",
+              "questionIds": [
+                "apes-2-6-q07"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "apes-2-1-quiz",
+          "title": "Introduction to Biodiversity topic quiz"
+        },
+        {
+          "id": "apes-2-2-quiz",
+          "title": "Ecosystem Services topic quiz"
+        },
+        {
+          "id": "apes-2-3-quiz",
+          "title": "Island Biogeography topic quiz"
+        },
+        {
+          "id": "apes-2-4-quiz",
+          "title": "Ecological Tolerance topic quiz"
+        },
+        {
+          "id": "apes-2-5-quiz",
+          "title": "Natural Disruptions to Ecosystems topic quiz"
+        },
+        {
+          "id": "apes-2-6-quiz",
+          "title": "Adaptations topic quiz"
+        },
+        {
+          "id": "apes-2-7-quiz",
+          "title": "Ecological Succession topic quiz"
+        }
+      ],
+      "topicCount": 7,
+      "firstTopic": {
+        "id": "apes-2-1",
+        "courseId": "apes",
+        "unitId": "apes-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Introduction to Biodiversity",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "The three levels of biodiversity, and why variety helps living things recover."
+      },
       "hasGuide": false,
       "writingQuizzes": []
     },

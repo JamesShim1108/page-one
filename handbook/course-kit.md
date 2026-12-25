@@ -10,7 +10,7 @@ AP Psychology, Calculus AB, Calculus BC, Chemistry, and Environmental Science sh
 | Calculus AB           | `calcab` | `ap-calculus-ab`           | 1, 2, 3     | `kit.js` also exports `graph(caption, alt, x, y, drawing)`. |
 | Calculus BC           | `calcbc` | `ap-calculus-bc`           | 1, 2, 3     | Reuses AB topics (below).                                   |
 | Chemistry             | `chem`   | `ap-chemistry`             | 1           | `kit.js` adds `massSpectrum` and `pes` graphs.              |
-| Environmental Science | `apes`   | `ap-environmental-science` | 1           | Data in graphs is checked against the agency that cites it. |
+| Environmental Science | `apes`   | `ap-environmental-science` | 1, 2        | Data in graphs is checked against the agency that cites it. |
 
 ## A topic
 

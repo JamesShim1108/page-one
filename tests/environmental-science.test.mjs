@@ -5,7 +5,7 @@ import test from "node:test";
 const generated = async (path) =>
   JSON.parse(await readFile(new URL(`../docs/generated/${path}`, import.meta.url)));
 
-// Calculated keys in Unit 1, worked again from the numbers in each question.
+// Calculated keys, worked again from the numbers in each question.
 const KEYS = {
   "1-7-q07": 1400 * 0.025 * 0.01,
   "1-8-q01": 5200 - 3100,
@@ -14,9 +14,14 @@ const KEYS = {
   "1-10-q01": 50000 * 0.1 ** 2,
   "1-10-q03": 60 * 10 ** 3,
   "1-10-q04": (960 / 8000) * 100,
+  "2-1-q06": (60 / (60 + 25 + 15)) * 100,
+  "2-2-q04": ((200 - 150) / 200) * 100,
+  "2-3-q08": 48 - 9 + 6,
+  "2-4-q08": 0.8 * (1 - 0.35),
+  "2-6-q03": 85 - 10,
 };
 
-test("AP Environmental Science Unit 1 calculated keys agree with an independent calculation", async () => {
+test("AP Environmental Science calculated keys agree with an independent calculation", async () => {
   for (const [id, expected] of Object.entries(KEYS)) {
     const bank = await generated(`apes/banks/apes-${id.replace(/-q\d+$/, "")}.json`);
     const question = bank.questions.find((entry) => entry.id === `apes-${id}`);
@@ -40,15 +45,20 @@ test("AP Environmental Science Unit 1 has all 11 CED topics in order", async () 
 
 // Learning tools that every course built with course-kit.js promises.
 test("every kit lesson has an activity, key terms, and a quick check in each course", async () => {
-  for (const [course, topics] of [
-    ["psych", 6],
-    ["calcab", 16],
-    ["calcbc", 16],
-    ["chem", 8],
-    ["apes", 11],
-  ])
-    for (let number = 1; number <= topics; number += 1) {
-      const { lesson } = await generated(`${course}/topics/${course}-1-${number}.json`);
+  const catalog = await generated("catalog.json");
+  for (const course of ["psych", "calcab", "calcbc", "chem", "apes"]) {
+    const entry = catalog.courses.find((item) => item.id === course);
+    const codes = [];
+    for (let unit = 1; ; unit += 1) {
+      const record = await generated(`${course}/units/${course}-${unit}.json`).catch(
+        () => null,
+      );
+      if (!record?.topics?.length) break;
+      codes.push(...record.topics.map((topic) => topic.id));
+    }
+    assert.equal(codes.length, entry.readyTopicCount, `${course} topics are all checked`);
+    for (const id of codes) {
+      const { lesson } = await generated(`${course}/topics/${id}.json`);
       const types = lesson.sections.flatMap((section) =>
         section.blocks.map((block) => block.type),
       );
@@ -57,8 +67,9 @@ test("every kit lesson has an activity, key terms, and a quick check in each cou
         `${lesson.id} needs something to do or explore`,
       );
       assert.ok(lesson.vocabulary.length >= 2, `${lesson.id} needs key terms`);
-      const bank = await generated(`${course}/banks/${course}-1-${number}.json`);
+      const bank = await generated(`${course}/banks/${id}.json`);
       const letters = new Set(bank.questions.map((question) => question.correctAnswer));
       assert.equal(letters.size, 4, `${lesson.id} should use every answer position`);
     }
+  }
 });

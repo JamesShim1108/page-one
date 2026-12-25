@@ -1,0 +1,544 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-2",
+    "courseId": "apes",
+    "number": 2,
+    "title": "The Living World: Biodiversity",
+    "period": "AP Exam weighting 6–8%",
+    "status": "ready",
+    "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+    "quizzes": [
+      {
+        "id": "apes-2-practice",
+        "courseId": "apes",
+        "unitId": "apes-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-2-1-quiz",
+        "title": "Introduction to Biodiversity topic quiz"
+      },
+      {
+        "id": "apes-2-2-quiz",
+        "title": "Ecosystem Services topic quiz"
+      },
+      {
+        "id": "apes-2-3-quiz",
+        "title": "Island Biogeography topic quiz"
+      },
+      {
+        "id": "apes-2-4-quiz",
+        "title": "Ecological Tolerance topic quiz"
+      },
+      {
+        "id": "apes-2-5-quiz",
+        "title": "Natural Disruptions to Ecosystems topic quiz"
+      },
+      {
+        "id": "apes-2-6-quiz",
+        "title": "Adaptations topic quiz"
+      },
+      {
+        "id": "apes-2-7-quiz",
+        "title": "Ecological Succession topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "apes-2-1",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Introduction to Biodiversity",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The three levels of biodiversity, and why variety helps living things recover."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "apes-2-4",
+    "courseId": "apes",
+    "unitId": "apes-2",
+    "order": 4,
+    "code": "2.4",
+    "title": "Ecological Tolerance",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The range of conditions that an organism can stand, and how to read it on a graph."
+  },
+  "framework": null,
+  "contentRevision": "046ace13f5c14ed3",
+  "questions": [
+    {
+      "id": "apes-2-4-q01",
+      "topicId": "apes-2-4",
+      "concept": "tolerance-curve",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is ecological tolerance?",
+      "choices": [
+        "The number of different species that can live in one habitat",
+        "The largest population that an area can support",
+        "The range of conditions that an organism can endure before injury or death",
+        "The ability of an ecosystem to recover after a fire"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Tolerance describes limits, such as the lowest and highest temperatures that an organism can survive.",
+      "choiceExplanations": [
+        "This is closer to species richness.",
+        "This is carrying capacity.",
+        "Tolerance describes limits, such as the lowest and highest temperatures that an organism can survive.",
+        "This is resilience."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Tolerance belongs to organisms and species and not to a whole ecosystem.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-4-q02",
+      "topicId": "apes-2-4",
+      "concept": "tolerance-curve",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "Based on the graph, at which salinity is the mussel population largest?",
+      "choices": [
+        "6",
+        "24",
+        "100",
+        "42"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The peak of the curve is above 24 on the horizontal axis.",
+      "choiceExplanations": [
+        "The curve is close to 0 here.",
+        "The peak of the curve is above 24 on the horizontal axis.",
+        "This is close to the greatest number of mussels and not a salinity.",
+        "The curve is close to 0 here."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Read the horizontal axis for the condition and the vertical axis for the number.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Number of mussels at different salinities (invented data for practice)",
+          "alt": "A hump-shaped curve. The number of mussels is highest at a salinity of 24, is about 60 at 18 and at 30, and reaches 0 near 6 and 42.",
+          "window": {
+            "x": [
+              0,
+              48
+            ],
+            "y": [
+              0,
+              110
+            ]
+          },
+          "axisLabels": {
+            "x": "salinity",
+            "y": "mussels"
+          },
+          "ticks": {
+            "x": 6,
+            "y": 20
+          },
+          "functions": [
+            {
+              "expr": "102*exp(-((x - 24)^2)/68) - 1",
+              "domain": [
+                6.5,
+                41.5
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "apes-2-4-q03",
+      "topicId": "apes-2-4",
+      "concept": "tolerance-curve",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "Based on the graph, what would most likely happen to mussels in water with a salinity of 12?",
+      "choices": [
+        "Some would survive, but not many.",
+        "All of them would die.",
+        "The population would be at its largest.",
+        "They would evolve a new tolerance within a few days."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A salinity of 12 is in the zone of stress: within the limits, but far from the optimum.",
+      "choiceExplanations": [
+        "A salinity of 12 is in the zone of stress: within the limits, but far from the optimum.",
+        "The curve is low at 12, but it is above 0.",
+        "The peak is at 24.",
+        "Evolution takes generations."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Low is not zero. Look for where the curve touches the axis.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Number of mussels at different salinities (invented data for practice)",
+          "alt": "A hump-shaped curve. The number of mussels is highest at a salinity of 24, is about 60 at 18 and at 30, and reaches 0 near 6 and 42.",
+          "window": {
+            "x": [
+              0,
+              48
+            ],
+            "y": [
+              0,
+              110
+            ]
+          },
+          "axisLabels": {
+            "x": "salinity",
+            "y": "mussels"
+          },
+          "ticks": {
+            "x": 6,
+            "y": 20
+          },
+          "functions": [
+            {
+              "expr": "102*exp(-((x - 24)^2)/68) - 1",
+              "domain": [
+                6.5,
+                41.5
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "apes-2-4-q04",
+      "topicId": "apes-2-4",
+      "concept": "individuals-and-species",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A heat wave kills most of the fish in a pond, but a few survive. What does this show best?",
+      "choices": [
+        "The fish that survived belong to a different species.",
+        "Tolerance is the same for all members of a species.",
+        "Water temperature does not affect fish.",
+        "Individuals of one species differ in their tolerance."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Variation among individuals means that some can endure conditions that kill others.",
+      "choiceExplanations": [
+        "Members of one species can differ in tolerance.",
+        "If it were, all of the fish would have died or none would have.",
+        "Most of the fish died.",
+        "Variation among individuals means that some can endure conditions that kill others."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The survivors are not a new species. They are the hardiest members of the old one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-4-q05",
+      "topicId": "apes-2-4",
+      "concept": "individuals-and-species",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Species A survives from 2°C to 35°C. Species B survives from 18°C to 24°C. Which prediction is best?",
+      "choices": [
+        "Species B will be found over a larger area.",
+        "Both species will respond in the same way to warming.",
+        "Species A will be found over a larger area.",
+        "Species A will die if the temperature reaches 25°C."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A wide tolerance lets a species live in more kinds of places.",
+      "choiceExplanations": [
+        "Its narrow range limits where it can live.",
+        "Their limits are very different.",
+        "A wide tolerance lets a species live in more kinds of places.",
+        "25°C is within its range."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Match the width of the range with the number of places that would fit it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-4-q06",
+      "topicId": "apes-2-4",
+      "concept": "individuals-and-species",
+      "difficulty": "medium",
+      "skill": "scientific-experiments",
+      "prompt": "Students want to find the salt tolerance of a plant. Which design is best?",
+      "choices": [
+        "Give five groups of 10 plants different salt levels, and keep all other conditions the same",
+        "Water one plant with a little more salt each day until it dies",
+        "Water 50 plants with the same salt level and compare their heights",
+        "Grow 10 of the plants in salt water in full sun, and grow 10 others in fresh water in the shade"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Salt level is the only variable that differs, and several plants at each level show how much individuals vary.",
+      "choiceExplanations": [
+        "Salt level is the only variable that differs, and several plants at each level show how much individuals vary.",
+        "One plant cannot show variation, and it may adjust as the salt increases.",
+        "The independent variable does not change.",
+        "Light also differs, so the cause would be unclear."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "A fair test changes one thing. Check whether light and temperature are the same for all.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific experiments",
+      "skillCode": "4"
+    },
+    {
+      "id": "apes-2-4-q07",
+      "topicId": "apes-2-4",
+      "concept": "tolerance-curve",
+      "difficulty": "hard",
+      "skill": "text-analysis",
+      "prompt": "A company claims, “Our warm water is harmless, because the river’s fish can survive at 25°C.” The fish reproduce well only between 11°C and 21°C. What is the best response?",
+      "choices": [
+        "The claim is right, because survival is all that matters to a population.",
+        "The claim is wrong, because every fish dies at 25°C.",
+        "The claim is right, because warm water holds more oxygen.",
+        "The claim is weak, because fish that survive may not reproduce."
+      ],
+      "correctAnswer": 3,
+      "explanation": "25°C is outside the optimum. The fish are under stress, and few young will replace the adults that die.",
+      "choiceExplanations": [
+        "A population also has to reproduce.",
+        "The fish can survive at that temperature.",
+        "Warm water holds less oxygen than cold water does.",
+        "25°C is outside the optimum. The fish are under stress, and few young will replace the adults that die."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The company tells the truth about survival and leaves out reproduction.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Text analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "apes-2-4-q08",
+      "topicId": "apes-2-4",
+      "concept": "tolerance-curve",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A stream has a flow rate of 0.8 meter per second. A drought lowers the rate by 35%. A fish needs a flow of at least 0.5 meter per second. What is the new rate, and can the fish tolerate it?",
+      "choices": [
+        "0.28 meter per second; no",
+        "0.52 meter per second; yes",
+        "0.45 meter per second; no",
+        "1.08 meters per second; yes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "0.8 × (1 − 0.35) = 0.52 meter per second, which is just above the limit of 0.5.",
+      "choiceExplanations": [
+        "This is the amount that was lost.",
+        "0.8 × (1 − 0.35) = 0.52 meter per second, which is just above the limit of 0.5.",
+        "This subtracts 0.35 from 0.8. The decrease is 35% of 0.8.",
+        "This increases the rate by 35%."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "35% is a share of 0.8. It is not 0.35 meter per second.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-2-4-quick",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-4",
+      "title": "Topic 2.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-2-4-q01",
+        "apes-2-4-q02",
+        "apes-2-4-q03"
+      ]
+    },
+    {
+      "id": "apes-2-4-quiz",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-4",
+      "title": "Ecological Tolerance topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-2-4-q04",
+        "apes-2-4-q05",
+        "apes-2-4-q06",
+        "apes-2-4-q07",
+        "apes-2-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "tolerance-curve": {
+      "id": "tolerance-curve",
+      "title": "Read a tolerance curve in zones.",
+      "section": "tolerance-curve",
+      "topicId": "apes-2-4"
+    },
+    "individuals-and-species": {
+      "id": "individuals-and-species",
+      "title": "Tolerance applies to individuals and to species.",
+      "section": "individuals-and-species",
+      "topicId": "apes-2-4"
+    }
+  },
+  "assets": {}
+}

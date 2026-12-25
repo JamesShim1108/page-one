@@ -1,0 +1,550 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-2",
+    "courseId": "apes",
+    "number": 2,
+    "title": "The Living World: Biodiversity",
+    "period": "AP Exam weighting 6–8%",
+    "status": "ready",
+    "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+    "quizzes": [
+      {
+        "id": "apes-2-practice",
+        "courseId": "apes",
+        "unitId": "apes-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-2-1-quiz",
+        "title": "Introduction to Biodiversity topic quiz"
+      },
+      {
+        "id": "apes-2-2-quiz",
+        "title": "Ecosystem Services topic quiz"
+      },
+      {
+        "id": "apes-2-3-quiz",
+        "title": "Island Biogeography topic quiz"
+      },
+      {
+        "id": "apes-2-4-quiz",
+        "title": "Ecological Tolerance topic quiz"
+      },
+      {
+        "id": "apes-2-5-quiz",
+        "title": "Natural Disruptions to Ecosystems topic quiz"
+      },
+      {
+        "id": "apes-2-6-quiz",
+        "title": "Adaptations topic quiz"
+      },
+      {
+        "id": "apes-2-7-quiz",
+        "title": "Ecological Succession topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "apes-2-1",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Introduction to Biodiversity",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The three levels of biodiversity, and why variety helps living things recover."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "apes-2-3",
+    "courseId": "apes",
+    "unitId": "apes-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Island Biogeography",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Why big islands near a mainland have more species, and why island species are easy to lose."
+  },
+  "framework": null,
+  "contentRevision": "0780a2abe3073d59",
+  "questions": [
+    {
+      "id": "apes-2-3-q01",
+      "topicId": "apes-2-3",
+      "concept": "size-and-distance",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which island would you expect to have the most species?",
+      "choices": [
+        "Small and far from the mainland",
+        "Small and near the mainland",
+        "Large and far from the mainland",
+        "Large and near the mainland"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A near island is easy to reach, and a large island can support more populations.",
+      "choiceExplanations": [
+        "Few species arrive, and small populations die out easily.",
+        "Species arrive often, but the small area supports few of them.",
+        "It has room, but fewer species reach it.",
+        "A near island is easy to reach, and a large island can support more populations."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Two factors help here, so look for the island that has both.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-3-q02",
+      "topicId": "apes-2-3",
+      "concept": "evolution-on-islands",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Why are many island species specialists?",
+      "choices": [
+        "With few resources, using one of them well helps",
+        "Islands have more kinds of food than continents do",
+        "Generalists cannot survive in warm climates",
+        "Specialists are the only species that can cross the ocean"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When resources are limited, species that use a particular one very well can avoid competition.",
+      "choiceExplanations": [
+        "When resources are limited, species that use a particular one very well can avoid competition.",
+        "Islands usually have fewer kinds of food.",
+        "Generalists live in all climates.",
+        "Species that arrive may be generalists. They become specialized later."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The specialization evolves after arrival. It is not what allowed the species to cross.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-3-q03",
+      "topicId": "apes-2-3",
+      "concept": "size-and-distance",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which pair of islands in the table best shows the effect of distance alone?",
+      "choices": [
+        "P and S",
+        "P and R",
+        "P and Q",
+        "Q and R"
+      ],
+      "correctAnswer": 2,
+      "explanation": "P and Q have the same area, 800 km², and different distances, so the difference in species can be linked to distance.",
+      "choiceExplanations": [
+        "Both the area and the distance differ.",
+        "These have the same distance and different areas, so they show the effect of size.",
+        "P and Q have the same area, 800 km², and different distances, so the difference in species can be linked to distance.",
+        "Both the area and the distance differ."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "To see the effect of one variable, hold the other one constant.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Bird species on four islands (invented data for practice)",
+          "columns": [
+            "Island",
+            "Area (km²)",
+            "Distance from mainland (km)",
+            "Bird species"
+          ],
+          "rows": [
+            [
+              "P",
+              "800",
+              "20",
+              "62"
+            ],
+            [
+              "Q",
+              "800",
+              "400",
+              "31"
+            ],
+            [
+              "R",
+              "50",
+              "20",
+              "24"
+            ],
+            [
+              "S",
+              "50",
+              "400",
+              "9"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-2-3-q04",
+      "topicId": "apes-2-3",
+      "concept": "size-and-distance",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which conclusion is supported by the table?",
+      "choices": [
+        "Distance has no effect on the number of species.",
+        "At equal distances, larger islands have more.",
+        "Small islands always have fewer than 10 species.",
+        "The farthest islands have the most species."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Compare P with R (62 and 24) and Q with S (31 and 9). In each pair, the larger island has more species.",
+      "choiceExplanations": [
+        "Q has half as many species as P, although they are the same size.",
+        "Compare P with R (62 and 24) and Q with S (31 and 9). In each pair, the larger island has more species.",
+        "Island R is small and has 24.",
+        "Q and S have fewer species than islands of the same size that are nearer."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Check a claim about size by comparing islands at the same distance.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Bird species on four islands (invented data for practice)",
+          "columns": [
+            "Island",
+            "Area (km²)",
+            "Distance from mainland (km)",
+            "Bird species"
+          ],
+          "rows": [
+            [
+              "P",
+              "800",
+              "20",
+              "62"
+            ],
+            [
+              "Q",
+              "800",
+              "400",
+              "31"
+            ],
+            [
+              "R",
+              "50",
+              "20",
+              "24"
+            ],
+            [
+              "S",
+              "50",
+              "400",
+              "9"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-2-3-q05",
+      "topicId": "apes-2-3",
+      "concept": "evolution-on-islands",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Rats arrive by ship on an island where birds nest on the ground. Why are the birds likely to decline?",
+      "choices": [
+        "The rats are specialists that eat only birds.",
+        "The birds will move to another island at once.",
+        "The birds have few defenses against predators.",
+        "The rats will bring new species of birds with them."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Birds that nested safely on the ground for thousands of years have no behavior that protects their eggs from rats.",
+      "choiceExplanations": [
+        "Rats are generalists that eat many things.",
+        "Many island birds cannot fly far or have nowhere to go.",
+        "Birds that nested safely on the ground for thousands of years have no behavior that protects their eggs from rats.",
+        "The problem is what the rats eat and not what they bring."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The danger comes from a generalist meeting species that have never faced one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-3-q06",
+      "topicId": "apes-2-3",
+      "concept": "evolution-on-islands",
+      "difficulty": "medium",
+      "skill": "environmental-solutions",
+      "prompt": "Which step would best protect endemic species on a remote island?",
+      "choices": [
+        "Inspect ships and planes for rats, snakes, and seeds before they land",
+        "Introduce a predator to control the island’s insects",
+        "Move the endemic species to a zoo and open the island to farming",
+        "Bring in similar species from the mainland to raise species richness"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Keeping invasive species out is easier and cheaper than removing them later.",
+      "choiceExplanations": [
+        "Keeping invasive species out is easier and cheaper than removing them later.",
+        "A new predator could attack the endemic species too.",
+        "The species would lose their habitat.",
+        "New species could compete with the endemic ones."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "A higher count of species is not the goal. Protecting species found nowhere else is.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    },
+    {
+      "id": "apes-2-3-q07",
+      "topicId": "apes-2-3",
+      "concept": "size-and-distance",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "A nature reserve surrounded by farmland loses species over 30 years. Which idea from island biogeography best explains this?",
+      "choices": [
+        "Farmland increases the area of the reserve.",
+        "The reserve is an island where volcanic soil limits growth.",
+        "Specialists arrive from the farms and replace generalists.",
+        "The reserve is like a small, isolated island, so species die out faster than they arrive."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Farmland works like water around an island. Few new species reach the reserve, and small populations die out.",
+      "choiceExplanations": [
+        "The farms are a barrier and not extra habitat.",
+        "Nothing suggests volcanic soil.",
+        "Farmland tends to favor generalists.",
+        "Farmland works like water around an island. Few new species reach the reserve, and small populations die out."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The theory applies to any patch of habitat that is cut off from others.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-2-3-q08",
+      "topicId": "apes-2-3",
+      "concept": "size-and-distance",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Biologists list 48 plant species on an island. Ten years later, 9 of these have died out and 6 new ones have arrived. How many species are on the island, and what is the percent change?",
+      "choices": [
+        "45 species, a decrease of 3%",
+        "45 species, a decrease of 6.25%",
+        "39 species, a decrease of 18.75%",
+        "54 species, an increase of 12.5%"
+      ],
+      "correctAnswer": 1,
+      "explanation": "48 − 9 + 6 = 45. The change is −3/48 = −0.0625, or −6.25%.",
+      "choiceExplanations": [
+        "The number fell by 3 species, which is not 3%.",
+        "48 − 9 + 6 = 45. The change is −3/48 = −0.0625, or −6.25%.",
+        "This leaves out the 6 species that arrived.",
+        "This leaves out the 9 species that died out."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the net change, and then divide by the starting number.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-2-3-quick",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-3",
+      "title": "Topic 2.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-2-3-q01",
+        "apes-2-3-q02",
+        "apes-2-3-q03"
+      ]
+    },
+    {
+      "id": "apes-2-3-quiz",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "topicId": "apes-2-3",
+      "title": "Island Biogeography topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-2-3-q04",
+        "apes-2-3-q05",
+        "apes-2-3-q06",
+        "apes-2-3-q07",
+        "apes-2-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "size-and-distance": {
+      "id": "size-and-distance",
+      "title": "Bigger and closer means more species.",
+      "section": "size-and-distance",
+      "topicId": "apes-2-3"
+    },
+    "evolution-on-islands": {
+      "id": "evolution-on-islands",
+      "title": "Islands produce specialists.",
+      "section": "evolution-on-islands",
+      "topicId": "apes-2-3"
+    }
+  },
+  "assets": {}
+}

@@ -1,4 +1,5 @@
-// Course images. Each is in the public domain, checked on its source page.
+// Course images. Each is in the public domain, checked on its source page, or is an
+// original Page One drawing.
 
 export const assets = [
   {
@@ -69,6 +70,23 @@ export const assets = [
         file: "./assets/reef-sponge-640.webp",
         width: 640,
         height: 480,
+      },
+    ],
+  },
+  {
+    id: "apes-succession",
+    title: "Primary succession in six stages",
+    file: "./assets/succession-1100.webp",
+    width: 1100,
+    height: 520,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [
+      {
+        file: "./assets/succession-640.webp",
+        width: 640,
+        height: 303,
       },
     ],
   },

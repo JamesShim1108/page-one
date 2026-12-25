@@ -83,6 +83,8 @@ export const lesson = build("3.5", {
   ],
   terms: {
     "Outermost operation": "The operation done last when you evaluate an expression.",
+    "Logarithm properties":
+      "ln(ab) = ln a + ln b, ln(a/b) = ln a − ln b, and ln(aⁿ) = n ln a, useful for simplifying before you differentiate.",
   },
   connections: [
     {
