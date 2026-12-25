@@ -3,44 +3,9 @@
 // rebuild a function, scale a figure); every question, number, and context here is
 // original. Each key is computed by the build from `verification`.
 
-const ids = ["A", "B", "C", "D"];
-const letters = (list) =>
-  Object.fromEntries(list.map((value, index) => [ids[index], value]));
+import { letters, mathKit } from "../math-kit.js";
 
-// choice(id, skill, difficulty, { stem, options: [[text, why or null], ...], near, ... })
-// The option whose reason is null is the answer.
-const choice = (id, skill, difficulty, { options, near, values, ...rest }) => ({
-  schemaVersion: 1,
-  id: `tp-math-s2-${id}`,
-  skillId: `math-${skill}`,
-  difficulty,
-  format: "single-select",
-  choices: options.map(([text], index) => ({ id: ids[index], text })),
-  answer: ids[options.findIndex(([, why]) => why === null)],
-  nearMiss: near,
-  rationales: Object.fromEntries(
-    options.map(([, why], index) => [ids[index], why]).filter(([, why]) => why !== null),
-  ),
-  ...(values
-    ? {
-        verification: {
-          kind: "value",
-          compute: values[0],
-          choiceValues: letters(values[1]),
-        },
-      }
-    : {}),
-  ...rest,
-});
-const typed = (id, skill, difficulty, { compute, ...rest }) => ({
-  schemaVersion: 1,
-  id: `tp-math-s2-${id}`,
-  skillId: `math-${skill}`,
-  difficulty,
-  format: "grid-in",
-  verification: { kind: "value", compute },
-  ...rest,
-});
+const { choice, typed } = mathKit("tp-math-s2");
 
 export const items = [
   // ---------- Algebra ----------

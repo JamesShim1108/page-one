@@ -7440,6 +7440,1027 @@
       "sectionId": "math",
       "domainId": "math-geometry-trig",
       "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-001",
+      "skillId": "math-statistical-claims",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Playing in a band raises attendance for seniors in the district."
+        },
+        {
+          "id": "B",
+          "text": "Playing in a band is linked to higher attendance among the district’s seniors."
+        },
+        {
+          "id": "C",
+          "text": "Playing in a band is linked to higher attendance among all high school students in the state."
+        },
+        {
+          "id": "D",
+          "text": "Each senior in a band had higher attendance than each senior who was not."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "Nobody was assigned to play in a band, so the study cannot show cause.",
+        "C": "The sample came only from seniors in one district.",
+        "D": "An average describes a group and not each person in it."
+      },
+      "stem": "Researchers selected 300 seniors at random from all seniors in a school district. Seniors who played in a school band had higher attendance, on average, than seniors who did not. Which conclusion is best supported?",
+      "explanation": "The random sample lets the result apply to all seniors in the district. Without random assignment, the result is a link, not a cause.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-002",
+      "skillId": "math-statistical-claims",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Reminder texts are linked to fewer missed visits, but the study cannot show cause."
+        },
+        {
+          "id": "B",
+          "text": "Reminder texts cause patients at every dental clinic to miss fewer visits."
+        },
+        {
+          "id": "C",
+          "text": "Reminder texts guarantee that any patient of this clinic will miss fewer visits."
+        },
+        {
+          "id": "D",
+          "text": "Reminder texts cause this clinic’s patients, on average, to miss fewer of their visits."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "Random assignment is exactly what allows a conclusion about cause.",
+        "B": "The sample came from one clinic, so the result cannot be extended to every clinic.",
+        "C": "The result is about averages and guarantees nothing for one patient."
+      },
+      "stem": "A dental clinic chose 200 of its patients at random. It then randomly assigned 100 of them to get a reminder text before each visit and 100 to get no reminder. Those who got reminders missed significantly fewer visits. Which conclusion is best supported?",
+      "explanation": "Random assignment supports a claim about cause. Random selection from the clinic’s patients lets that claim apply to all of them, but not to other clinics.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-003",
+      "skillId": "math-statistical-claims",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Among the respondents, daily tea drinkers tended to report better sleep."
+        },
+        {
+          "id": "B",
+          "text": "Among the respondents, drinking tea every day caused better sleep."
+        },
+        {
+          "id": "C",
+          "text": "Among all adults, those who drink tea every day tend to report better sleep than those who do not."
+        },
+        {
+          "id": "D",
+          "text": "Among all visitors to the site, those who drink tea tend to report better sleep."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "rationales": {
+        "B": "The survey did not assign anyone to drink tea, so it cannot show cause.",
+        "C": "People chose whether to respond, so they may not represent all adults.",
+        "D": "Visitors who responded may differ from visitors who did not."
+      },
+      "stem": "A health website invited visitors to take a survey, and 2,000 visitors chose to respond. Respondents who drank tea daily tended to report better sleep. Which conclusion is best supported?",
+      "explanation": "The respondents were not a random sample and nobody was assigned to drink tea. The survey supports only a link, and only among the people who responded.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-004",
+      "skillId": "math-statistical-claims",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Give the vitamin to the 30 mice that already run the farthest"
+        },
+        {
+          "id": "B",
+          "text": "Give the vitamin to all 60 mice and measure how far they run"
+        },
+        {
+          "id": "C",
+          "text": "Give the vitamin to 30 mice chosen at random, and compare how far they run with the other 30 mice"
+        },
+        {
+          "id": "D",
+          "text": "Record which mice choose food that contains the vitamin, and compare the two groups"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "The groups would differ before the study began.",
+        "B": "With no comparison group, there is nothing to compare the result with.",
+        "D": "Mice that choose the food may differ in other ways from those that do not."
+      },
+      "stem": "A scientist wants to find out whether a vitamin causes mice to run farther. She has 60 mice. Which plan would best allow a conclusion about cause?",
+      "explanation": "Random assignment makes the two groups alike on average, so a difference in distance can be credited to the vitamin.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-005",
+      "skillId": "math-inference",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "In a random sample of 500 households in a town, 125 have a vegetable garden. The town has 8,400 households. Based on the sample, how many households in the town would be expected to have a vegetable garden?",
+      "acceptedAnswers": [
+        "2100"
+      ],
+      "explanation": "In the sample, 125/500 = 25% have a garden. The estimate for the town is 25% of 8,400, which is 2,100.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-006",
+      "skillId": "math-inference",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Exactly 54% of all residents support the park."
+        },
+        {
+          "id": "B",
+          "text": "At least 58% of all residents support the park."
+        },
+        {
+          "id": "C",
+          "text": "Between 50% and 58% of the residents in the sample support the park."
+        },
+        {
+          "id": "D",
+          "text": "It is plausible that between 50% and 58% of all residents support the park."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "A sample gives an estimate, not an exact value for the city.",
+        "B": "The value 58% is the upper end of the plausible range, not a minimum.",
+        "C": "The share of the sample is known exactly, so the range describes the city."
+      },
+      "stem": "Based on a random sample of a city’s residents, 54% of all residents are estimated to support a new park, with a margin of error of 4 percentage points. Which conclusion is most appropriate?",
+      "explanation": "Subtract and add the margin of error: 54 − 4 = 50 and 54 + 4 = 58. The range is a set of plausible values for the whole city, not for the sample.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-007",
+      "skillId": "math-inference",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Yes, because the estimate is greater than 50%."
+        },
+        {
+          "id": "B",
+          "text": "No, because plausible values include percentages below 50%."
+        },
+        {
+          "id": "C",
+          "text": "Yes, because the sample was selected at random."
+        },
+        {
+          "id": "D",
+          "text": "No, because a margin of error shows that the sample was not random."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This ignores the margin of error, which reaches below 50%.",
+        "C": "Random selection makes the estimate fair, but the range still includes values below 50%.",
+        "D": "Every random sample has a margin of error."
+      },
+      "stem": "A random sample of voters estimates that 51% of all voters favor a proposal, with a margin of error of 3 percentage points. A reporter writes that a majority of voters favor the proposal. Is the reporter’s statement justified by the sample?",
+      "explanation": "The plausible values run from 48% to 54%. Since some of them are below 50%, the sample does not show that a majority favor the proposal.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-008",
+      "skillId": "math-inference",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "Based on a random sample, the mean time that students at a college spend commuting each day is estimated to be 68 minutes, with a margin of error of 5 minutes. What is the greatest plausible value, in minutes, for the mean commuting time of all students at the college?",
+      "acceptedAnswers": [
+        "73"
+      ],
+      "explanation": "Plausible values run from 68 − 5 = 63 to 68 + 5 = 73, so the greatest is 73 minutes.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-009",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "In the xy-plane, the graph of x² + y² + 8x − 6y = 11 is a circle. What is the radius of the circle?",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "Complete both squares by adding 16 and 9 to each side: (x + 4)² + (y − 3)² = 36. The radius is √36 = 6.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-010",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(−5, 2)"
+        },
+        {
+          "id": "B",
+          "text": "(10, −4)"
+        },
+        {
+          "id": "C",
+          "text": "(5, −2)"
+        },
+        {
+          "id": "D",
+          "text": "(−10, 4)"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This reverses the signs of both coordinates.",
+        "B": "This does not divide the coefficients of x and y by 2.",
+        "D": "This copies the coefficients instead of completing the square."
+      },
+      "stem": "In the xy-plane, the graph of x² + y² − 10x + 4y + 20 = 0 is a circle. What are the coordinates of the center of the circle?",
+      "explanation": "Completing the squares gives (x − 5)² + (y + 2)² = −20 + 25 + 4 = 9, so the center is (5, −2).",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-011",
+      "skillId": "math-circles",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The circle (x − 2)² + (y + 1)² = 25 is graphed in the xy-plane. The line x = k, where k is a positive constant, intersects the circle at exactly one point. What is the value of k?",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "A vertical line that touches the circle once passes through its leftmost or rightmost point. Those are 5 units from the center’s x-coordinate, at x = −3 and x = 7. Only 7 is positive.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-012",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "In a circle with a radius of 9, an arc has a length of 6π. What is the measure, in degrees, of the central angle that forms the arc?",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "explanation": "The circumference is 18π, so the arc is 6π/18π = 1/3 of the circle. One third of 360° is 120°.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-013",
+      "skillId": "math-circles",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(x − 2)² + (y − 4)² = 25"
+        },
+        {
+          "id": "B",
+          "text": "(x − 2)² + (y − 4)² = 100"
+        },
+        {
+          "id": "C",
+          "text": "(x + 2)² + (y + 4)² = 25"
+        },
+        {
+          "id": "D",
+          "text": "(x − 4)² + (y − 3)² = 25"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "This uses the length of the diameter, 10, as the radius.",
+        "C": "This has center (−2, −4), because the signs are reversed.",
+        "D": "This uses half the differences, 4 and 3, as the center."
+      },
+      "stem": "In the xy-plane, the points (−2, 1) and (6, 7) are the endpoints of a diameter of a circle. Which equation represents the circle?",
+      "explanation": "The center is the midpoint, ((−2 + 6)/2, (1 + 7)/2) = (2, 4). The radius squared is (6 − 2)² + (7 − 4)² = 25.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-014",
+      "skillId": "math-circles",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "24.5"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the radius, √49.",
+        "C": "This divides 49 by 2 instead of taking the square root.",
+        "D": "This is the square of the radius."
+      },
+      "stem": "The graph of (x − 4)² + (y + 9)² = 49 in the xy-plane is a circle. What is the diameter of the circle?",
+      "explanation": "The right side is the radius squared, so the radius is 7 and the diameter is 2(7) = 14.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-015",
+      "skillId": "math-probability",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8/25"
+        },
+        {
+          "id": "B",
+          "text": "2/5"
+        },
+        {
+          "id": "C",
+          "text": "4/5"
+        },
+        {
+          "id": "D",
+          "text": "8/15"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This is 48/150, which uses every book instead of only the paperbacks.",
+        "B": "This is 60/150, the probability that any book is a mystery.",
+        "C": "This is 48/60, the probability that a mystery is a paperback."
+      },
+      "stem": "The table shows the 150 books on a library cart. If one of the paperback books is selected at random, what is the probability of selecting a mystery?",
+      "table": {
+        "title": "Books on the cart",
+        "columns": [
+          "Type",
+          "Hardcover",
+          "Paperback",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Mystery",
+            "12",
+            "48",
+            "60"
+          ],
+          [
+            "Science",
+            "18",
+            "32",
+            "50"
+          ],
+          [
+            "History",
+            "30",
+            "10",
+            "40"
+          ],
+          [
+            "Total",
+            "60",
+            "90",
+            "150"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "explanation": "Only the 90 paperbacks count. Of those, 48 are mysteries, and 48/90 = 8/15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-016",
+      "skillId": "math-probability",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "A box holds 240 raffle tickets. If one ticket is selected at random, the probability that it is red is 0.35. How many of the tickets in the box are not red?",
+      "acceptedAnswers": [
+        "156"
+      ],
+      "explanation": "The probability that a ticket is not red is 1 − 0.35 = 0.65, and 0.65(240) = 156.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-017",
+      "skillId": "math-probability",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A bag holds 12 green marbles and 18 white marbles. How many green marbles must be added to the bag so that the probability of selecting a green marble at random becomes 3/5?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "Adding g green marbles changes both the green count and the total: (12 + g)/(30 + g) = 3/5. Then 60 + 5g = 90 + 3g, so g = 15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-018",
+      "skillId": "math-probability",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1/15"
+        },
+        {
+          "id": "B",
+          "text": "2/15"
+        },
+        {
+          "id": "C",
+          "text": "1/5"
+        },
+        {
+          "id": "D",
+          "text": "4/5"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is 6/90, which subtracts the 12 students in both classes twice.",
+        "B": "This is 12/90, the probability that a student takes both.",
+        "D": "This is the probability that a student takes at least one of the two."
+      },
+      "stem": "Of the 90 students in a club, 54 take Spanish, 30 take art, and 12 take both. If one student is selected at random, what is the probability that the student takes neither Spanish nor art?",
+      "explanation": "The number who take at least one is 54 + 30 − 12 = 72, because the 12 in both would be counted twice. That leaves 18, and 18/90 = 1/5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-019",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5/13"
+        },
+        {
+          "id": "B",
+          "text": "5/12"
+        },
+        {
+          "id": "C",
+          "text": "13/12"
+        },
+        {
+          "id": "D",
+          "text": "12/13"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is sin D, which equals sin A.",
+        "B": "This is tan D, the opposite side over the adjacent side.",
+        "C": "This is the hypotenuse over the adjacent side, which is upside down."
+      },
+      "stem": "Triangle ABC is similar to triangle DEF, where angle A corresponds to angle D and angles C and F are right angles. If sin A = 5/13, what is the value of cos D?",
+      "explanation": "Matching angles of similar triangles are equal, so sin D = 5/13. The other leg is √(13² − 5²) = 12, which gives cos D = 12/13.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-020",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The angles (2x + 10)° and (3x + 15)° are both acute, and sin((2x + 10)°) = cos((3x + 15)°). What is the value of x?",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "explanation": "When the sine of one acute angle equals the cosine of another, the angles add to 90°. So 5x + 25 = 90, and x = 13.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-021",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "The two legs of a right triangle have lengths of 20 and 21. What is the length of the hypotenuse?",
+      "acceptedAnswers": [
+        "29"
+      ],
+      "explanation": "By the Pythagorean theorem, the hypotenuse is √(400 + 441) = √841 = 29.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-022",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10 + 5√2"
+        },
+        {
+          "id": "B",
+          "text": "10 + 10√2"
+        },
+        {
+          "id": "C",
+          "text": "20 + 10√2"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This adds only one of the two legs.",
+        "C": "This uses 10 as the length of each leg.",
+        "D": "This treats all three sides as equal."
+      },
+      "stem": "An isosceles right triangle has a hypotenuse of length 10. What is the perimeter of the triangle?",
+      "explanation": "Each leg is 10/√2 = 5√2. The perimeter is 10 + 5√2 + 5√2 = 10 + 10√2.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-023",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "From a point on level ground 48 feet from the base of a flagpole, the angle of elevation to the top of the pole is x°, where tan(x°) = 0.75. What is the height, in feet, of the flagpole?",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "explanation": "Tangent is the opposite side over the adjacent side, so height/48 = 0.75 and the height is 48(0.75) = 36 feet.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-024",
+      "skillId": "math-ratios-rates",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A car travels at a constant speed of 45 miles per hour. What is the speed of the car in feet per second? (1 mile = 5,280 feet)",
+      "acceptedAnswers": [
+        "66"
+      ],
+      "explanation": "In one hour the car goes 45(5,280) = 237,600 feet. An hour has 3,600 seconds, and 237,600/3,600 = 66.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-025",
+      "skillId": "math-ratios-rates",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "Three identical pumps working together fill a tank in 8 hours. At the same rate, how many hours would 4 of these pumps take to fill the tank?",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "The job takes 3(8) = 24 pump-hours. With 4 pumps, that is 24/4 = 6 hours. More pumps take less time, so a direct proportion would give the wrong answer.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-026",
+      "skillId": "math-ratios-rates",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "120"
+        },
+        {
+          "id": "C",
+          "text": "300"
+        },
+        {
+          "id": "D",
+          "text": "1,500"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This multiplies by 5 once, but area needs the scale factor twice.",
+        "B": "This multiplies by 2 times 5 instead of by 5 squared.",
+        "D": "This multiplies by 5 three times, as for a volume."
+      },
+      "stem": "On a map, 1 centimeter represents 5 kilometers. A park covers 12 square centimeters on the map. What is the actual area, in square kilometers, of the park?",
+      "explanation": "One square centimeter on the map represents 5 × 5 = 25 square kilometers, and 12(25) = 300.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-027",
+      "skillId": "math-ratios-rates",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A shade of green paint is made by mixing blue paint and yellow paint in a ratio of 5 to 3. How many more quarts of blue paint than yellow paint are needed to make 40 quarts of this shade?",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "The mixture has 8 parts, so each part is 40/8 = 5 quarts. Blue uses 25 quarts and yellow uses 15, a difference of 10.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-028",
+      "skillId": "math-percentages",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The price of a jacket is reduced by 20%. A sales tax of 5% is then added to the reduced price, and the total is $63. What was the price of the jacket, in dollars, before the reduction and the tax?",
+      "acceptedAnswers": [
+        "75"
+      ],
+      "explanation": "The total is p(0.80)(1.05) = 0.84p. Since 0.84p = 63, the original price is 63/0.84 = 75.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-029",
+      "skillId": "math-percentages",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the same"
+        },
+        {
+          "id": "B",
+          "text": "16% greater"
+        },
+        {
+          "id": "C",
+          "text": "84% less"
+        },
+        {
+          "id": "D",
+          "text": "16% less"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The decrease is 40% of a larger number, so the changes do not cancel.",
+        "B": "The product 1.4(0.6) = 0.84 is less than 1, so the population fell.",
+        "C": "The final population is 84% of the original, not 84% less than it."
+      },
+      "stem": "A town’s population increased by 40% over one decade and then decreased by 40% over the next decade. Compared with the population at the start, the population at the end was",
+      "explanation": "Multiply the two changes: 1.40(0.60) = 0.84. The final population is 84% of the original, which is 16% less.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-030",
+      "skillId": "math-percentages",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The number a is 160% of the number b, and b is 35% of the positive number c. The number a is what percent of c? (Disregard the percent sign when entering your answer.)",
+      "acceptedAnswers": [
+        "56"
+      ],
+      "explanation": "a = 1.6b and b = 0.35c, so a = 1.6(0.35)c = 0.56c, which is 56% of c.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-031",
+      "skillId": "math-area-volume",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "66π"
+        },
+        {
+          "id": "B",
+          "text": "57π"
+        },
+        {
+          "id": "C",
+          "text": "48π"
+        },
+        {
+          "id": "D",
+          "text": "33π"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "rationales": {
+        "B": "This includes only one of the two circular ends.",
+        "C": "This is the area of the side and leaves out both circular ends.",
+        "D": "This uses πrh for the side and includes only one end."
+      },
+      "stem": "A closed cylindrical can has a height of 8 centimeters and a volume of 72π cubic centimeters. What is the total surface area, in square centimeters, of the can?",
+      "explanation": "From πr²(8) = 72π, r² = 9 and r = 3. The two ends total 18π and the side is 2π(3)(8) = 48π, for a total of 66π.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s3-032",
+      "skillId": "math-area-volume",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A cube has a volume of 8 cubic inches. A second cube has edges 3 times as long as the edges of the first. What is the volume, in cubic inches, of the second cube?",
+      "acceptedAnswers": [
+        "216"
+      ],
+      "explanation": "The first cube has edges of 2 inches, so the second has edges of 6 inches and a volume of 6³ = 216. Tripling each edge multiplies the volume by 27.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
     }
   ]
 }
