@@ -11,7 +11,7 @@ const writing = async (folder, unit) =>
 const UNITS = {
   bio: { folder: "ap-biology", topics: { 1: 7, 2: 10 } },
   gov: { folder: "ap-us-government", topics: { 1: 9, 2: 15 } },
-  stats: { folder: "ap-statistics", topics: { 1: 13 } },
+  stats: { folder: "ap-statistics", topics: { 1: 13, 2: 12 } },
   hug: { folder: "ap-human-geography", topics: { 1: 7, 2: 12 } },
   lang: { folder: "ap-english-language", topics: { 1: 3, 2: 3 } },
   lit: { folder: "ap-english-literature", topics: { 1: 5 } },
@@ -63,10 +63,44 @@ const KEYS = {
   "stats-1-9-q02": (47 - 35) / 6,
   "stats-1-9-q08": 40 - 2 * ((52 - 40) / 1.5),
   "stats-1-10-q07": 4 * 3,
+  "stats-2-1-q08": 40 - (45 - 30),
+  "stats-2-2-q01": 40 / 250,
+  "stats-2-2-q03": 60 / 100,
+  "stats-2-2-q05": (100 * 160) / 250,
+  "stats-2-3-q03": 132 / 400,
+  "stats-2-3-q04": (40 + 12) / 400,
+  "stats-2-4-q01": 1 - 0.45 - 0.38 - 0.12,
+  "stats-2-4-q08": 1 - 0.82 - 0.13,
+  "stats-2-5-q05": (24 + 16) / 80,
+  "stats-2-6-q01": 36 / 60,
+  "stats-2-6-q04": 14 / 50,
+  "stats-2-6-q06": 0.7 * 0.02 + 0.3 * 0.05,
+  "stats-2-7-q02": 0.5 + 0.4 - 0.1,
+  "stats-2-7-q06": 1 - 0.1 ** 2,
+  "stats-2-8-q01": 1 - 0.15 - 0.3 - 0.28 - 0.09,
+  "stats-2-8-q04": 1 - 0.15 - 0.3,
+  "stats-2-8-q07": 0.85 - 0.7,
+  "stats-2-9-q01": 0.3 + 2 * 0.1 + 3 * 0.1,
+  "stats-2-9-q08": 300 - 20000 * 0.008,
+  "stats-2-10-q02": 50 * 0.2,
+  "stats-2-11-q02": (380 - 500) / 100,
+  "stats-2-11-q07": 0.34 + 0.475,
+};
+
+// Keys that are rounded in the choices.
+const ROUNDED = {
+  "stats-2-6-q05": (4 / 10) * (3 / 9),
+  "stats-2-6-q07": 0.015 / 0.029,
+  "stats-2-7-q05": (160 + 90 - 48) / 300,
+  "stats-2-7-q08": 1 - 0.8 ** 5,
+  "stats-2-9-q07": Math.sqrt(0.64 * 0.5 + 0.04 * 0.3 + 1.44 * 0.1 + 4.84 * 0.1),
+  "stats-2-10-q04": 5 * 0.9 ** 4 * 0.1,
+  "stats-2-10-q08": 1 - 0.95 ** 20 - 20 * 0.05 * 0.95 ** 19,
+  "stats-2-11-q06": 70 + 1.28 * 8,
 };
 
 test("calculated keys agree with an independent calculation", async () => {
-  for (const [id, expected] of Object.entries(KEYS)) {
+  for (const [id, value] of Object.entries({ ...KEYS, ...ROUNDED })) {
     const [course] = id.split("-");
     const bank = await generated(`${course}/banks/${id.replace(/-q\d+$/, "")}.json`);
     const question = bank.questions.find((entry) => entry.id === id);
@@ -76,6 +110,8 @@ test("calculated keys agree with an independent calculation", async () => {
         .replaceAll("−", "-")
         .replace(/^[^\d-]+/, ""),
     );
+    const digits = String(key).split(".")[1]?.length || 0;
+    const expected = id in ROUNDED ? Number(value.toFixed(digits)) : value;
     assert.ok(Math.abs(key - expected) < 1e-3 * Math.max(1, Math.abs(expected)), id);
   }
 });

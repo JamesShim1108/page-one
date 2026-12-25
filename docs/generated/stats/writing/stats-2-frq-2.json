@@ -1,0 +1,442 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "stats-2-frq-2",
+    "version": 1,
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Practices 3 and 4 · 10 points",
+    "instructions": "A calculator is allowed. Allow about 22 minutes. Show your work, and write every answer in context.",
+    "note": "Original practice question in the AP Statistics free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Stay in context",
+        "text": "Name the variable, the units, and the people or things. “The median is higher” is not enough."
+      },
+      {
+        "label": "Compare with comparing words",
+        "text": "Write “greater than” or “about the same as.” Two separate descriptions are not a comparison."
+      },
+      {
+        "label": "Show the numbers",
+        "text": "Write the setup for a calculation, such as Q3 + 1.5 × IQR, before the result."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Find the probability that a randomly chosen bag is light. Show your work.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-2-11",
+            "sectionId": "areas",
+            "label": "Find areas, or work backward"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) An inspector chooses 10 bags at random. Let X be the number that are light. Explain why X can be modeled by a binomial distribution.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-2-10",
+            "sectionId": "check",
+            "label": "Four checks"
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "label": "Part (b) (ii)",
+        "prompt": "(b) (ii) Find the probability that at least 1 of the 10 bags is light.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-2-10",
+            "sectionId": "formula",
+            "label": "The formula, in three pieces"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Find the mean of X, and interpret it in context.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-2-10",
+            "sectionId": "center-spread",
+            "label": "The mean and the spread"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) The company wants only 2.5% of bags to be light. The standard deviation will stay at 2 grams. What should the mean weight be? Show your work.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-2-11",
+            "sectionId": "rule",
+            "label": "68, 95, 99.7"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Model",
+        "points": 1,
+        "guidance": "Earn the point for naming the normal distribution with its mean and standard deviation, or for a labeled sketch."
+      },
+      {
+        "id": "a-p2",
+        "field": "a",
+        "label": "(a) Z-score",
+        "points": 1,
+        "guidance": "Earn the point for z = (150 − 152)/2 = −1, or for a clear boundary and direction."
+      },
+      {
+        "id": "a-p3",
+        "field": "a",
+        "label": "(a) Result",
+        "points": 1,
+        "guidance": "Earn the point for about 0.16 (0.159 with technology)."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Conditions",
+        "points": 1,
+        "guidance": "Earn the point for the four conditions in context: each bag is light or not, the bags are independent, there are 10 bags, and the probability is about 0.16 for each."
+      },
+      {
+        "id": "b2-p1",
+        "field": "b2",
+        "label": "(b) (ii) Setup",
+        "points": 1,
+        "guidance": "Earn the point for 1 − P(X = 0), or 1 − (1 − 0.16)¹⁰."
+      },
+      {
+        "id": "b2-p2",
+        "field": "b2",
+        "label": "(b) (ii) Result",
+        "points": 1,
+        "guidance": "Earn the point for about 0.83 (0.823 to 0.825)."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Mean",
+        "points": 1,
+        "guidance": "Earn the point for 10(0.16) = 1.6."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Interpretation",
+        "points": 1,
+        "guidance": "Earn the point for saying that over many random samples of 10 bags, the average number of light bags would be about 1.6."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Boundary",
+        "points": 1,
+        "guidance": "Earn the point for saying that 150 grams must be about 2 standard deviations below the mean (z = −1.96 is more exact)."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) New mean",
+        "points": 1,
+        "guidance": "Earn the point for about 154 grams (153.92), with work that uses 150 = μ − 2(2)."
+      }
+    ],
+    "modelResponse": "(a) Let W be the weight of a bag. W is approximately normal with a mean of 152 grams and a standard deviation of 2 grams. For 150 grams, z = (150 − 152)/2 = −1. P(W < 150) = P(z < −1), or about 0.16.\n\n(b) (i) Each bag is light or it is not. The bags are chosen at random from a very large number, so they can be treated as independent. The number of bags is fixed at 10, and the probability that a bag is light is the same for each, about 0.16.\n\n(b) (ii) P(X ≥ 1) = 1 − P(X = 0) = 1 − 0.84¹⁰, or about 1 − 0.175 = 0.825.\n\n(c) μ = np = 10(0.16) = 1.6 bags. If the inspector took many random samples of 10 bags, the average number of light bags in a sample would be about 1.6.\n\n(d) In a normal distribution, about 2.5% of values are more than 2 standard deviations below the mean. So 150 = μ − 2(2), and μ = 154 grams.",
+    "alternateModel": "In (a), the empirical rule is enough. 150 grams is 1 standard deviation below the mean. About 68% of bags are within 1, so 32% are outside, and half of these, 16%, are light.",
+    "commonErrors": [
+      "Giving only a calculator command. Name the distribution, its mean, and its standard deviation.",
+      "Listing the binomial conditions in part (b) without the chips.",
+      "Saying in part (c) that a sample will have 1.6 light bags. A mean describes many samples.",
+      "Lowering the mean in part (d). To have fewer light bags, the machine must put in more."
+    ],
+    "title": "Checking the chips",
+    "headline": "Use a normal model and a binomial model in one problem.",
+    "prompt": "A machine fills bags of chips. The weights of the bags are approximately normal with a mean of 152 grams and a standard deviation of 2 grams. The label says 150 grams, and a bag that weighs less than 150 grams is called light."
+  }
+}

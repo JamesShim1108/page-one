@@ -1,0 +1,559 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-11",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 11,
+    "code": "2.11",
+    "title": "The Normal Distribution",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "One curve, two numbers, and three percents that you will know by heart."
+  },
+  "framework": null,
+  "contentRevision": "83f77a9df406f6e3",
+  "questions": [
+    {
+      "id": "stats-2-11-q01",
+      "topicId": "stats-2-11",
+      "concept": "rule",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "Weights of apples from a farm are normal with a mean of 150 grams and a standard deviation of 10 grams. About what percent weigh from 130 to 170 grams?",
+      "choices": [
+        "68%",
+        "99.7%",
+        "47.5%",
+        "95%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both ends are 20 grams, or 2 standard deviations, from the mean.",
+      "choiceExplanations": [
+        "This is within 1 standard deviation, from 140 to 160.",
+        "This is within 3 standard deviations, from 120 to 180.",
+        "This is only one side, from 150 to 170.",
+        "Both ends are 20 grams, or 2 standard deviations, from the mean."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many standard deviations is 20 grams?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-11-q02",
+      "topicId": "stats-2-11",
+      "concept": "z-scores",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "A test has a mean of 500 and a standard deviation of 100. What is the z-score for a score of 380?",
+      "choices": [
+        "1.2",
+        "−1.2",
+        "−120",
+        "3.8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(380 − 500)/100 = −1.2.",
+      "choiceExplanations": [
+        "The score is below the mean, so z is negative.",
+        "(380 − 500)/100 = −1.2.",
+        "Divide by the standard deviation.",
+        "Subtract the mean before you divide."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Is the score above or below the mean?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-11-q03",
+      "topicId": "stats-2-11",
+      "concept": "shape",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Two normal curves have the same mean. Curve A is taller and narrower than curve B. What does this show?",
+      "choices": [
+        "A has a larger area under it than B.",
+        "A has a larger mean than B.",
+        "A has a smaller standard deviation than B.",
+        "A has more values than B."
+      ],
+      "correctAnswer": 2,
+      "explanation": "When values are close to the mean, the curve is narrow, and it must be tall to have an area of 1.",
+      "choiceExplanations": [
+        "The area under each is 1.",
+        "The means are the same.",
+        "When values are close to the mean, the curve is narrow, and it must be tall to have an area of 1.",
+        "The curve does not show how many values there are."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What does σ control?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-11-q04",
+      "topicId": "stats-2-11",
+      "concept": "rule",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Battery life is normal with a mean of 40 hours and a standard deviation of 5 hours. About what proportion last more than 45 hours?",
+      "choices": [
+        "0.16",
+        "0.32",
+        "0.34",
+        "0.84"
+      ],
+      "correctAnswer": 0,
+      "explanation": "68% are within 1 standard deviation, so 32% are outside, and half of these are above.",
+      "choiceExplanations": [
+        "68% are within 1 standard deviation, so 32% are outside, and half of these are above.",
+        "This includes both tails.",
+        "This is the part from 40 to 45.",
+        "This is the part below 45."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Draw the curve, and shade the part above 45.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-11-q05",
+      "topicId": "stats-2-11",
+      "concept": "z-scores",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Kai ran 100 meters in 12.0 seconds, where the mean was 13.0 and the standard deviation was 0.5. Lee swam 100 meters in 60 seconds, where the mean was 66 and the standard deviation was 4. Who did better compared with the others in the event?",
+      "choices": [
+        "Lee, because 6 seconds below the mean is more than 1 second",
+        "Kai, because his z-score of −2 is lower than Lee’s of −1.5",
+        "Lee, because his z-score of −1.5 is higher than Kai’s of −2",
+        "Neither, because the events cannot be compared"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Kai is (12 − 13)/0.5 = −2, and Lee is (60 − 66)/4 = −1.5. Lower is better in a race.",
+      "choiceExplanations": [
+        "The events vary by different amounts, so use z-scores.",
+        "Kai is (12 − 13)/0.5 = −2, and Lee is (60 − 66)/4 = −1.5. Lower is better in a race.",
+        "In a race, a lower time is better.",
+        "Z-scores make this possible."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find both z-scores, and then think about which direction is good.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-11-q06",
+      "topicId": "stats-2-11",
+      "concept": "areas",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Scores on a test are normal with a mean of 70 and a standard deviation of 8. What score is at the 90th percentile? (The z-score with an area of 0.90 to its left is 1.28.)",
+      "choices": [
+        "80.2",
+        "59.8",
+        "77.2",
+        "71.3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "70 + 1.28(8) = 80.24.",
+      "choiceExplanations": [
+        "70 + 1.28(8) = 80.24.",
+        "This is the 10th percentile.",
+        "This adds 0.90 standard deviations.",
+        "This adds 1.28 points. Multiply by the standard deviation first."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Start at the mean, and move 1.28 standard deviations up.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-11-q07",
+      "topicId": "stats-2-11",
+      "concept": "areas",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "Commute times are normal with a mean of 30 minutes and a standard deviation of 6 minutes. Which is closest to the probability that a random commute takes from 24 to 42 minutes?",
+      "choices": [
+        "0.68",
+        "0.95",
+        "0.475",
+        "0.815"
+      ],
+      "correctAnswer": 3,
+      "explanation": "24 is 1 standard deviation below, and 42 is 2 above: 0.34 + 0.475 = 0.815.",
+      "choiceExplanations": [
+        "This is from 24 to 36.",
+        "This is from 18 to 42.",
+        "This is from 30 to 42.",
+        "24 is 1 standard deviation below, and 42 is 2 above: 0.34 + 0.475 = 0.815."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Split the area at the mean.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-11-q08",
+      "topicId": "stats-2-11",
+      "concept": "shape",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "The number of minutes that callers wait has a mean of 4 and a standard deviation of 5. Which statement is best?",
+      "choices": [
+        "About 95% of callers wait from 0 to 14 minutes.",
+        "About 68% of callers wait less than 9 minutes.",
+        "The distribution cannot be normal, because times are not negative.",
+        "The distribution must be normal, because time is continuous."
+      ],
+      "correctAnswer": 2,
+      "explanation": "In a normal model, a large share of times would be less than −1 minute, which is impossible. The distribution is probably skewed right.",
+      "choiceExplanations": [
+        "This uses the empirical rule for a distribution that cannot be normal.",
+        "This uses the empirical rule, and the rule is not for one side.",
+        "In a normal model, a large share of times would be less than −1 minute, which is impossible. The distribution is probably skewed right.",
+        "Many continuous variables are not normal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is 1 standard deviation below the mean?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-2-11-quick",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-11",
+      "title": "Topic 2.11 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-2-11-q01",
+        "stats-2-11-q02",
+        "stats-2-11-q03"
+      ]
+    },
+    {
+      "id": "stats-2-11-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-11",
+      "title": "The Normal Distribution topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-2-11-q04",
+        "stats-2-11-q05",
+        "stats-2-11-q06",
+        "stats-2-11-q07",
+        "stats-2-11-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "shape": {
+      "id": "shape",
+      "title": "A bell with two dials.",
+      "section": "shape",
+      "topicId": "stats-2-11"
+    },
+    "rule": {
+      "id": "rule",
+      "title": "68, 95, 99.7.",
+      "section": "rule",
+      "topicId": "stats-2-11"
+    },
+    "z-scores": {
+      "id": "z-scores",
+      "title": "How many standard deviations away?",
+      "section": "z-scores",
+      "topicId": "stats-2-11"
+    },
+    "areas": {
+      "id": "areas",
+      "title": "Find areas, or work backward.",
+      "section": "areas",
+      "topicId": "stats-2-11"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,503 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-12",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 12,
+    "code": "2.12",
+    "title": "Sampling Distributions and the Central Limit Theorem",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Take a sample, find its mean, and do it again. The means form a bell, even if the data do not."
+  },
+  "framework": null,
+  "contentRevision": "efa01fb750fd72ca",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-2-12",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 12,
+    "code": "2.12",
+    "title": "Sampling Distributions and the Central Limit Theorem",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-2-12-sampling-distribution",
+        "topicId": "stats-2-12",
+        "term": "Sampling distribution",
+        "definition": "The distribution of a statistic over all possible samples of the same size."
+      },
+      {
+        "id": "stats-2-12-central-limit-theorem",
+        "topicId": "stats-2-12",
+        "term": "Central limit theorem",
+        "definition": "For large samples, the sampling distribution of the sample mean is approximately normal, whatever the shape of the population."
+      },
+      {
+        "id": "stats-2-12-statistic",
+        "topicId": "stats-2-12",
+        "term": "Statistic",
+        "definition": "A number that is calculated from a sample."
+      },
+      {
+        "id": "stats-2-12-sampling-variability",
+        "topicId": "stats-2-12",
+        "term": "Sampling variability",
+        "definition": "The way that a statistic changes from one sample to another."
+      },
+      {
+        "id": "stats-2-12-population",
+        "topicId": "stats-2-12",
+        "term": "Population",
+        "definition": "All of the individuals that you want to know about."
+      }
+    ],
+    "sections": [
+      {
+        "id": "three-distributions",
+        "title": "Three distributions. Keep them apart.",
+        "conceptTitle": "Three distributions. Keep them apart.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "The heights of students in a city",
+            "columns": [
+              "Distribution",
+              "What is in it",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Population",
+                "Every individual",
+                "The height of every student"
+              ],
+              [
+                "One sample",
+                "The individuals you chose",
+                "The heights of 40 students"
+              ],
+              [
+                "Sampling distribution",
+                "A statistic from every possible sample",
+                "The mean height of each possible group of 40"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Which distribution?",
+            "prompt": "What is one dot in each graph?",
+            "bins": [
+              "Population",
+              "One sample",
+              "Sampling distribution"
+            ],
+            "items": [
+              {
+                "text": "A dot for each of the 25 bags that an inspector weighed",
+                "bin": 1,
+                "why": "Each dot is one bag in a single sample."
+              },
+              {
+                "text": "A dot for the mean of each of 1,000 samples of 25 bags",
+                "bin": 2,
+                "why": "Each dot is a statistic from a whole sample."
+              },
+              {
+                "text": "A dot for the tallest student in each of 500 samples",
+                "bin": 2,
+                "why": "The tallest height in a sample is a statistic too."
+              },
+              {
+                "text": "A dot for every bag that the factory made",
+                "bin": 0,
+                "why": "Each dot is one individual, and all are there."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "What is one dot?",
+            "text": "Ask this about any graph. If one dot is a person, it shows data. If one dot is a mean, it shows a sampling distribution."
+          }
+        ],
+        "takeaway": "Individuals, chosen individuals, or statistics."
+      },
+      {
+        "id": "build-one",
+        "title": "Build one by simulation.",
+        "conceptTitle": "Build one by simulation.",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "Approximate a sampling distribution",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Take a random sample of size n from the population",
+              "Calculate the statistic, such as the mean",
+              "Put a dot on the graph for that statistic",
+              "Repeat many times with new samples of the same size",
+              "Describe the shape, center, and spread of the dots"
+            ],
+            "why": "The size n stays the same each time. Repeating more often gives a smoother picture of the same distribution."
+          }
+        ],
+        "takeaway": "Sample, calculate, plot, repeat."
+      },
+      {
+        "id": "clt",
+        "title": "The central limit theorem.",
+        "conceptTitle": "The central limit theorem.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "stats-central-limit",
+            "alt": "Three histograms made by a computer. The first is a population that is strongly skewed right. The second shows the means of many samples of 5: it is less skewed. The third shows the means of many samples of 40: it is narrow and close to a normal curve. All three have the same mean.",
+            "caption": "The population stays skewed. The means do not.",
+            "look": {
+              "ask": "What happens to the center and the spread as the samples get larger?",
+              "answer": "The center stays at the mean of the population. The spread gets smaller, because large samples vary less."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The theorem says that when the sample size is large, the sampling distribution of the sample mean is approximately normal, whatever the shape of the population. The larger the samples, the closer it is."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the population is itself normal, the sampling distribution of the mean is normal for any sample size."
+          },
+          {
+            "type": "callout",
+            "title": "What it does not say",
+            "text": "It does not say that the population becomes normal, or that a large sample looks normal. A large sample from a skewed population looks skewed. Only the means are close to normal."
+          }
+        ],
+        "takeaway": "Large samples: the means are close to normal."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Industry",
+        "title": "Why inspectors weigh samples",
+        "body": "A cereal factory cannot weigh every box. Every hour, an inspector weighs 40 boxes and finds the mean. If the mean is far from the target, the machine is stopped.",
+        "transferQuestion": "Why look at the mean of 40 boxes and not at a single box?",
+        "feedback": "A single box varies a lot, so one light box may mean nothing. Means of 40 vary much less and are close to normal. So the inspector knows what a normal hour looks like, and a mean far from the target is strong evidence that something is wrong."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Take a sample, find its mean, and do it again. The means form a bell, even if the data do not.",
+    "minutes": 8,
+    "learningGoals": [
+      "2.12.A Describe a sampling distribution, and use the central limit theorem."
+    ],
+    "bigIdea": "One sample gives one number. A sampling distribution shows all the numbers that you could have gotten.",
+    "context": "Everything in Units 3, 4, and 5 stands on this topic. Go slowly."
+  },
+  "bankPath": "stats/banks/stats-2-12.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Statistics Unit 2 review",
+      "url": "https://fiveable.me/ap-stats/unit-2",
+      "note": "Checked for common mistakes, such as confusing mutually exclusive and independent events."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Statistics Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 12 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {
+    "stats-central-limit": {
+      "id": "stats-central-limit",
+      "title": "The central limit theorem",
+      "file": "content/ap-statistics/assets/central-limit-1100.webp",
+      "width": 1100,
+      "height": 520,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/central-limit-640.webp",
+          "width": 640,
+          "height": 303
+        }
+      ]
+    }
+  }
+}

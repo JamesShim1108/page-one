@@ -1,0 +1,637 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-3",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Estimating Probabilities Using Simulation",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Do not know the probability? Act it out a few thousand times."
+  },
+  "framework": null,
+  "contentRevision": "248ece05ab654a95",
+  "questions": [
+    {
+      "id": "stats-2-3-q01",
+      "topicId": "stats-2-3",
+      "concept": "long-run",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "The probability of rain on a day like today is 0.3. What does this mean?",
+      "choices": [
+        "It will rain for 30% of the day.",
+        "It will rain over 30% of the city.",
+        "It will certainly not rain, because 0.3 is less than 0.5.",
+        "It rains on about 30% of days like this one in the long run."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A probability is a long-run proportion.",
+      "choiceExplanations": [
+        "The number is about how often it rains and not about how long.",
+        "The number is not about area.",
+        "Rain happens on some of these days.",
+        "A probability is a long-run proportion."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of a large number of days like this.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-3-q02",
+      "topicId": "stats-2-3",
+      "concept": "long-run",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "A fair coin lands on tails six times in a row. What is the probability of heads on the next flip?",
+      "choices": [
+        "0.5",
+        "More than 0.5, because heads are due",
+        "Less than 0.5, because tails are on a streak",
+        "1/64"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The flips are independent, so what came before does not matter.",
+      "choiceExplanations": [
+        "The flips are independent, so what came before does not matter.",
+        "The coin has no memory.",
+        "The coin has no memory.",
+        "This is the probability of six tails in a row."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Does the coin know what it did?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-3-q03",
+      "topicId": "stats-2-3",
+      "concept": "estimate",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "Based on the simulation, what is the estimated probability that a box has exactly 1 defective bulb?",
+      "choices": [
+        "0.083",
+        "0.132",
+        "0.33",
+        "0.46"
+      ],
+      "correctAnswer": 2,
+      "explanation": "132/400 = 0.33.",
+      "choiceExplanations": [
+        "This is 1/12. Use the results of the simulation.",
+        "This divides by 1,000. There were 400 boxes.",
+        "132/400 = 0.33.",
+        "This is the proportion with at least 1."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Divide by the number of trials.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Number of defective bulbs in boxes of 12, in 400 simulated boxes (made up for practice)",
+          "columns": [
+            "Defective",
+            "Boxes"
+          ],
+          "rows": [
+            [
+              "0",
+              "216"
+            ],
+            [
+              "1",
+              "132"
+            ],
+            [
+              "2",
+              "40"
+            ],
+            [
+              "3 or more",
+              "12"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-3-q04",
+      "topicId": "stats-2-3",
+      "concept": "estimate",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Based on the simulation, what is the estimated probability that a box has at least 2 defective bulbs?",
+      "choices": [
+        "0.10",
+        "0.13",
+        "0.46",
+        "0.87"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(40 + 12)/400 = 0.13.",
+      "choiceExplanations": [
+        "This is exactly 2. “At least 2” includes 3 or more.",
+        "(40 + 12)/400 = 0.13.",
+        "This is at least 1.",
+        "This is 1 or fewer."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which rows count as “at least 2”?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Number of defective bulbs in boxes of 12, in 400 simulated boxes (made up for practice)",
+          "columns": [
+            "Defective",
+            "Boxes"
+          ],
+          "rows": [
+            [
+              "0",
+              "216"
+            ],
+            [
+              "1",
+              "132"
+            ],
+            [
+              "2",
+              "40"
+            ],
+            [
+              "3 or more",
+              "12"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-3-q05",
+      "topicId": "stats-2-3",
+      "concept": "steps",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A cereal box has a prize 20% of the time. Which plan correctly simulates opening one box with random digits from 0 to 9?",
+      "choices": [
+        "Let 0 be a prize and 1–9 be no prize.",
+        "Let 0–4 be a prize and 5–9 be no prize.",
+        "Let 2 be a prize, and skip all other digits.",
+        "Let 0 and 1 be a prize and 2–9 be no prize."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Two of the ten digits is 20%.",
+      "choiceExplanations": [
+        "This gives a prize 10% of the time.",
+        "This gives a prize 50% of the time.",
+        "Then every box that counts has a prize.",
+        "Two of the ten digits is 20%."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many of the ten digits should mean a prize?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-2-3-q06",
+      "topicId": "stats-2-3",
+      "concept": "long-run",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Ana flips a fair coin 10 times, and Ben flips one 1,000 times. Who is more likely to get at least 70% heads?",
+      "choices": [
+        "Ana, because small numbers of flips vary more",
+        "Ben, because he has more chances to get heads",
+        "Both are equally likely, because the coins are fair",
+        "Neither, because a fair coin gives 50% heads"
+      ],
+      "correctAnswer": 0,
+      "explanation": "By the law of large numbers, Ben’s proportion will be close to 0.5. Ana’s can easily be 0.7.",
+      "choiceExplanations": [
+        "By the law of large numbers, Ben’s proportion will be close to 0.5. Ana’s can easily be 0.7.",
+        "He also has more flips to divide by.",
+        "The number of flips matters.",
+        "It does so only in the long run."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which proportion has settled down?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-3-q07",
+      "topicId": "stats-2-3",
+      "concept": "steps",
+      "difficulty": "hard",
+      "skill": "collect-data",
+      "prompt": "To estimate the chance that at least 2 of 5 randomly chosen people share a birth month, a student uses random whole numbers from 1 to 12 and treats the months as equally likely. What is one trial?",
+      "choices": [
+        "One random number from 1 to 12",
+        "Twelve random numbers, one for each month",
+        "Five random numbers, with a check for a repeat",
+        "1,000 random numbers, with a count of the repeats"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A trial acts out the whole situation once: five people and one question about them.",
+      "choiceExplanations": [
+        "This is one person.",
+        "The numbers stand for people’s months. There are 5 people.",
+        "A trial acts out the whole situation once: five people and one question about them.",
+        "This mixes many groups of people together."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What happens one time in the real situation?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-2-3-q08",
+      "topicId": "stats-2-3",
+      "concept": "estimate",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A company says that 5% of its bulbs are defective. The simulation used that rate. A customer opens one box and finds 3 defective bulbs. What is the best conclusion?",
+      "choices": [
+        "The company’s claim must be false.",
+        "This would be rare if the claim is true, so there is reason to doubt it.",
+        "This proves nothing, because any result is possible.",
+        "This is what the claim predicts for a box of 12."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Only 12 of 400 simulated boxes, or 3%, had 3 or more.",
+      "choiceExplanations": [
+        "A rare result can still happen when the claim is true.",
+        "Only 12 of 400 simulated boxes, or 3%, had 3 or more.",
+        "It is possible but unlikely, and that is evidence.",
+        "Most boxes in the simulation had 0 or 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How often did this happen in the simulation?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Number of defective bulbs in boxes of 12, in 400 simulated boxes (made up for practice)",
+          "columns": [
+            "Defective",
+            "Boxes"
+          ],
+          "rows": [
+            [
+              "0",
+              "216"
+            ],
+            [
+              "1",
+              "132"
+            ],
+            [
+              "2",
+              "40"
+            ],
+            [
+              "3 or more",
+              "12"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-2-3-quick",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-3",
+      "title": "Topic 2.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-2-3-q01",
+        "stats-2-3-q02",
+        "stats-2-3-q03"
+      ]
+    },
+    {
+      "id": "stats-2-3-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-3",
+      "title": "Estimating Probabilities Using Simulation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-2-3-q04",
+        "stats-2-3-q05",
+        "stats-2-3-q06",
+        "stats-2-3-q07",
+        "stats-2-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "long-run": {
+      "id": "long-run",
+      "title": "What does 0.5 mean?",
+      "section": "long-run",
+      "topicId": "stats-2-3"
+    },
+    "steps": {
+      "id": "steps",
+      "title": "Run a simulation.",
+      "section": "steps",
+      "topicId": "stats-2-3"
+    },
+    "estimate": {
+      "id": "estimate",
+      "title": "Read the results.",
+      "section": "estimate",
+      "topicId": "stats-2-3"
+    }
+  },
+  "assets": {}
+}

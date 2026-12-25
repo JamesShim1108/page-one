@@ -1,0 +1,478 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-4",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 4,
+    "code": "2.4",
+    "title": "Introduction to Probability",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "List what can happen, count what you want, and divide. Then learn the shortcut for “at least one.”"
+  },
+  "framework": null,
+  "contentRevision": "025a8210f568d54d",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-2-4",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 4,
+    "code": "2.4",
+    "title": "Introduction to Probability",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-2-4-sample-space",
+        "topicId": "stats-2-4",
+        "term": "Sample space",
+        "definition": "The set of all possible outcomes of a random process."
+      },
+      {
+        "id": "stats-2-4-event",
+        "topicId": "stats-2-4",
+        "term": "Event",
+        "definition": "A set of one or more outcomes."
+      },
+      {
+        "id": "stats-2-4-outcome",
+        "topicId": "stats-2-4",
+        "term": "Outcome",
+        "definition": "One possible result of a random process."
+      },
+      {
+        "id": "stats-2-4-complement",
+        "topicId": "stats-2-4",
+        "term": "Complement",
+        "definition": "All of the outcomes that are not in an event."
+      }
+    ],
+    "sections": [
+      {
+        "id": "sample-space",
+        "title": "List everything that can happen.",
+        "conceptTitle": "List everything that can happen.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The sample space is the set of all possible outcomes. An event is any set of outcomes that you care about. If the outcomes are equally likely, then P(E) is the number of outcomes in E divided by the number in the sample space."
+          },
+          {
+            "type": "table",
+            "caption": "The sum of two fair dice: 36 equally likely outcomes",
+            "columns": [
+              "Sum",
+              "Ways",
+              "Probability"
+            ],
+            "rows": [
+              [
+                "2 or 12",
+                "1 each",
+                "1/36 each"
+              ],
+              [
+                "3 or 11",
+                "2 each",
+                "2/36 each"
+              ],
+              [
+                "4 or 10",
+                "3 each",
+                "3/36 each"
+              ],
+              [
+                "5 or 9",
+                "4 each",
+                "4/36 each"
+              ],
+              [
+                "6 or 8",
+                "5 each",
+                "5/36 each"
+              ],
+              [
+                "7",
+                "6",
+                "6/36"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Are they equally likely?",
+            "text": "There are 11 possible sums, but each does not have a probability of 1/11. A sum of 7 can happen in six ways, and a sum of 2 in only one. Check before you count."
+          }
+        ],
+        "takeaway": "P(E) = outcomes in E ÷ all outcomes, if they are equally likely."
+      },
+      {
+        "id": "rules",
+        "title": "Three rules that never break.",
+        "conceptTitle": "Three rules that never break.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "First, every probability is from 0 to 1. Second, the probabilities of all the outcomes add to 1. Third, P(not E) = 1 − P(E)."
+          },
+          {
+            "type": "sort",
+            "title": "Possible or impossible?",
+            "prompt": "Could each set of numbers be the probabilities of all of the outcomes?",
+            "bins": [
+              "Possible",
+              "Impossible"
+            ],
+            "items": [
+              {
+                "text": "0.2, 0.5, 0.3",
+                "bin": 0,
+                "why": "They add to 1, and each is from 0 to 1."
+              },
+              {
+                "text": "0.4, 0.4, 0.4",
+                "bin": 1,
+                "why": "They add to 1.2."
+              },
+              {
+                "text": "0.6, 0.7, −0.3",
+                "bin": 1,
+                "why": "No probability is negative."
+              },
+              {
+                "text": "1, 0, 0",
+                "bin": 0,
+                "why": "One outcome is certain. This is allowed."
+              }
+            ]
+          }
+        ],
+        "takeaway": "From 0 to 1, and adding to 1."
+      },
+      {
+        "id": "complement",
+        "title": "The shortcut for “at least one.”",
+        "conceptTitle": "The shortcut for “at least one.”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The complement of an event is everything that is not in it. The complement of “at least one” is “none.” There are many ways to have at least one and only one way to have none, so find “none” and subtract it from 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "Flip a fair coin 4 times. What is the probability of at least one head? There are 16 equally likely outcomes, and only one has no heads. So the answer is 1 − 1/16 = 15/16."
+          },
+          {
+            "type": "callout",
+            "title": "When to use it",
+            "text": "If you see “at least one,” think “1 − none.” It is almost always less work."
+          }
+        ],
+        "takeaway": "P(at least one) = 1 − P(none)."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "History",
+        "title": "A gambler’s question",
+        "body": "In the 1600s, a French gambler asked why one of his bets on dice kept losing. The mathematicians Blaise Pascal and Pierre de Fermat wrote letters to each other about questions like his, and the study of probability grew from there.",
+        "transferQuestion": "One of the bets was to roll at least one 6 in 4 rolls of a die. Is this a good bet?",
+        "feedback": "The probability of no 6 in 4 rolls is (5/6)⁴, or about 0.48. So the probability of at least one 6 is about 0.52. It wins a little more than half of the time."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "List what can happen, count what you want, and divide. Then learn the shortcut for “at least one.”",
+    "minutes": 6,
+    "learningGoals": [
+      "2.4.A Calculate probabilities for events and their complements."
+    ],
+    "bigIdea": "All of the outcomes together have a probability of 1. If you know one part, you know the rest.",
+    "context": "The last topic estimated probabilities by acting them out. This one calculates them exactly."
+  },
+  "bankPath": "stats/banks/stats-2-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Statistics Unit 2 review",
+      "url": "https://fiveable.me/ap-stats/unit-2",
+      "note": "Checked for common mistakes, such as confusing mutually exclusive and independent events."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Statistics Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 12 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

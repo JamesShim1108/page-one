@@ -1,0 +1,499 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-1",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Two questions, one table, and three graphs that show if the answers go together."
+  },
+  "framework": null,
+  "contentRevision": "18de6be3f4bf1904",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-2-1",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-2-1-two-way-table",
+        "topicId": "stats-2-1",
+        "term": "Two-way table",
+        "definition": "A table that shows counts or proportions for two categorical variables."
+      },
+      {
+        "id": "stats-2-1-side-by-side-bar-chart",
+        "topicId": "stats-2-1",
+        "term": "Side-by-side bar chart",
+        "definition": "A graph with a group of bars for each category of one variable."
+      },
+      {
+        "id": "stats-2-1-segmented-bar-chart",
+        "topicId": "stats-2-1",
+        "term": "Segmented bar chart",
+        "definition": "A graph in which each bar is one group and is split into parts that add to 100%."
+      },
+      {
+        "id": "stats-2-1-mosaic-plot",
+        "topicId": "stats-2-1",
+        "term": "Mosaic plot",
+        "definition": "A segmented bar chart in which the width of each bar shows the size of the group."
+      },
+      {
+        "id": "stats-2-1-association",
+        "topicId": "stats-2-1",
+        "term": "Association",
+        "definition": "A link between two variables, so that knowing one tells you something about the other."
+      }
+    ],
+    "sections": [
+      {
+        "id": "tables",
+        "title": "One table for two variables.",
+        "conceptTitle": "One table for two variables.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A two-way table has the categories of one variable down the side and those of the other across the top. Each person belongs in exactly one cell."
+          },
+          {
+            "type": "table",
+            "caption": "Grade and favorite lunch of 200 students (made up for practice)",
+            "columns": [
+              "Grade",
+              "Pizza",
+              "Salad",
+              "Total"
+            ],
+            "rows": [
+              [
+                "9th",
+                "84",
+                "36",
+                "120"
+              ],
+              [
+                "12th",
+                "40",
+                "40",
+                "80"
+              ],
+              [
+                "Total",
+                "124",
+                "76",
+                "200"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Read it aloud",
+            "text": "“84 students are in 9th grade and chose pizza.” Say both facts. If you say only one of them, you are reading a total."
+          }
+        ],
+        "takeaway": "Each cell answers two questions at once."
+      },
+      {
+        "id": "graphs",
+        "title": "Three graphs for the same table.",
+        "conceptTitle": "Three graphs for the same table.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "stats-two-way-graphs",
+            "alt": "Three graphs of the lunch table. A side-by-side bar chart has a pair of bars for each grade: 70 and 30 percent for 9th grade and 50 and 50 for 12th grade. A segmented bar chart has one bar for each grade, split at 70 percent and at 50 percent. A mosaic plot is the same as the segmented chart, but the 9th-grade bar is wider because there are more 9th graders.",
+            "caption": "All three show the percent of each grade that chose each lunch.",
+            "look": {
+              "ask": "What does the mosaic plot show that the segmented bar chart does not?",
+              "answer": "The widths show the sizes of the groups. The 9th-grade bar is wider because there are 120 students in it and only 80 in the other."
+            }
+          },
+          {
+            "type": "sort",
+            "title": "Which graph?",
+            "prompt": "Match each description to a graph.",
+            "bins": [
+              "Side-by-side bars",
+              "Segmented bars",
+              "Mosaic plot"
+            ],
+            "items": [
+              {
+                "text": "Each group has several separate bars.",
+                "bin": 0,
+                "why": "The bars stand next to each other."
+              },
+              {
+                "text": "Every bar has the same width and reaches 100%.",
+                "bin": 1,
+                "why": "The parts are stacked in one bar."
+              },
+              {
+                "text": "It is easy to compare the heights of the bars for pizza and salad.",
+                "bin": 0,
+                "why": "Both bars start at 0, so the heights can be compared at a glance."
+              },
+              {
+                "text": "A wider bar means a larger group.",
+                "bin": 2,
+                "why": "Only this graph shows the sizes of the groups."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Side by side, stacked, or stacked with widths."
+      },
+      {
+        "id": "association",
+        "title": "Is there an association?",
+        "conceptTitle": "Is there an association?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Two variables are associated if knowing one tells you something about the other. In a segmented bar chart, look at where the bars are split. If the splits are in different places, there is an association. If they line up, there is not."
+          },
+          {
+            "type": "paragraph",
+            "text": "“In this sample, there is an association between grade and lunch. About 70% of 9th graders chose pizza, compared with 50% of 12th graders.”"
+          },
+          {
+            "type": "callout",
+            "title": "Association is not cause",
+            "text": "Getting older may not make anyone like salad. The graph shows that the variables go together and not why."
+          }
+        ],
+        "takeaway": "Different splits mean an association."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "Ice cream and drowning",
+        "body": "In months when people buy the most ice cream, more people drown. The two are associated, but ice cream is not to blame.",
+        "transferQuestion": "What third variable explains the association?",
+        "feedback": "Hot weather. When it is hot, more people buy ice cream, and more people swim. This is a confounding variable, as in Unit 1."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Two questions, one table, and three graphs that show if the answers go together.",
+    "minutes": 6,
+    "learningGoals": [
+      "2.1.A Compare tabular and graphical representations for two categorical variables.",
+      "2.1.B Justify a claim about two categorical variables with a table or a graph."
+    ],
+    "bigIdea": "To see if two categorical variables are linked, compare the groups by percent and not by count.",
+    "context": "In Unit 1, you summarized one categorical variable. Now each person answers two questions."
+  },
+  "bankPath": "stats/banks/stats-2-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Statistics Unit 2 review",
+      "url": "https://fiveable.me/ap-stats/unit-2",
+      "note": "Checked for common mistakes, such as confusing mutually exclusive and independent events."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Statistics Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 12 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {
+    "stats-two-way-graphs": {
+      "id": "stats-two-way-graphs",
+      "title": "Three graphs of a two-way table",
+      "file": "content/ap-statistics/assets/two-way-graphs-1100.webp",
+      "width": 1100,
+      "height": 600,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/two-way-graphs-640.webp",
+          "width": 640,
+          "height": 349
+        }
+      ]
+    }
+  }
+}

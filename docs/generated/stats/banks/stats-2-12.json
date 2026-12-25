@@ -1,0 +1,553 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-12",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 12,
+    "code": "2.12",
+    "title": "Sampling Distributions and the Central Limit Theorem",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Take a sample, find its mean, and do it again. The means form a bell, even if the data do not."
+  },
+  "framework": null,
+  "contentRevision": "efa01fb750fd72ca",
+  "questions": [
+    {
+      "id": "stats-2-12-q01",
+      "topicId": "stats-2-12",
+      "concept": "three-distributions",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "What is a sampling distribution of a mean?",
+      "choices": [
+        "The distribution of the values in one sample",
+        "The distribution of the values in the population",
+        "The distribution of the means of all samples of one size",
+        "The distribution of the sizes of many samples"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It shows how the sample mean varies from sample to sample.",
+      "choiceExplanations": [
+        "This is the distribution of a sample.",
+        "This has individuals and not means.",
+        "It shows how the sample mean varies from sample to sample.",
+        "The size stays the same."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is one dot in the graph?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-12-q02",
+      "topicId": "stats-2-12",
+      "concept": "clt",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "What does the central limit theorem say about the means of large random samples?",
+      "choices": [
+        "They are always equal to the population mean.",
+        "Their distribution is approximately normal.",
+        "Their distribution has the same shape as the population.",
+        "They make the population normal."
+      ],
+      "correctAnswer": 1,
+      "explanation": "This holds whatever the shape of the population.",
+      "choiceExplanations": [
+        "They vary around it.",
+        "This holds whatever the shape of the population.",
+        "This is true of the data in a large sample and not of the means.",
+        "Taking samples does not change the population."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The theorem is about means and not about individuals.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-12-q03",
+      "topicId": "stats-2-12",
+      "concept": "build-one",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "A student takes 500 random samples of 20 songs and plots the mean length of each sample. How many dots does the graph have?",
+      "choices": [
+        "500",
+        "20",
+        "10,000",
+        "1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each sample gives one mean, and each mean is one dot.",
+      "choiceExplanations": [
+        "Each sample gives one mean, and each mean is one dot.",
+        "This is the size of each sample.",
+        "This is the number of songs in all of the samples.",
+        "This would be for one sample."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What does one sample add to the graph?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-2-12-q04",
+      "topicId": "stats-2-12",
+      "concept": "clt",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "House prices in a city are strongly skewed right. A researcher takes one random sample of 500 houses and makes a histogram of the prices. What shape is most likely?",
+      "choices": [
+        "Approximately normal, by the central limit theorem",
+        "Uniform, because the sample is random",
+        "Skewed left, because the sample is large",
+        "Skewed right, like the population"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each value in the histogram is one house. A large sample looks like the population that it came from.",
+      "choiceExplanations": [
+        "The theorem is about sample means and not about the prices in one sample.",
+        "Random does not mean flat.",
+        "A large sample looks like its population.",
+        "Each value in the histogram is one house. A large sample looks like the population that it came from."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Are the bars counting houses or means?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-12-q05",
+      "topicId": "stats-2-12",
+      "concept": "clt",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Which sample size gives a sampling distribution of the mean that is closest to normal, if the population is skewed?",
+      "choices": [
+        "n = 2",
+        "n = 10",
+        "n = 100",
+        "They are all equally close."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The larger the samples, the closer the distribution of their means is to normal.",
+      "choiceExplanations": [
+        "Means of 2 values are still quite skewed.",
+        "This is better than 2 but not the best here.",
+        "The larger the samples, the closer the distribution of their means is to normal.",
+        "It gets closer as n grows."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does the theorem need?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-12-q06",
+      "topicId": "stats-2-12",
+      "concept": "three-distributions",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "The heights of all trees in a forest have a mean of 18 meters. Many random samples of 50 trees are taken, and the mean of each is recorded. Around what value will these means be centered?",
+      "choices": [
+        "18 meters",
+        "18 ÷ 50 meters",
+        "18 × 50 meters",
+        "It cannot be known, because the samples are random."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Sample means vary, but they vary around the mean of the population.",
+      "choiceExplanations": [
+        "Sample means vary, but they vary around the mean of the population.",
+        "The center does not shrink with the sample size. The spread does.",
+        "This is about the total height of a sample.",
+        "The center of the means is known, although each mean varies."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "If you averaged all of the sample means, what would you get?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-12-q07",
+      "topicId": "stats-2-12",
+      "concept": "clt",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "The weights of a kind of bird are normal. A biologist takes random samples of 4 birds. Which statement about the sampling distribution of the mean weight is correct?",
+      "choices": [
+        "It is not normal, because 4 is too small a sample.",
+        "It is normal, because the population is normal.",
+        "It is skewed, because small samples are always skewed.",
+        "Its shape cannot be known without more samples."
+      ],
+      "correctAnswer": 1,
+      "explanation": "When the population is normal, means are normal for any sample size.",
+      "choiceExplanations": [
+        "Large samples are needed only when the population is not normal.",
+        "When the population is normal, means are normal for any sample size.",
+        "They are not.",
+        "The shape follows from the shape of the population."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Do you need the central limit theorem here?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-12-q08",
+      "topicId": "stats-2-12",
+      "concept": "build-one",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "Two students simulate the sampling distribution of a mean from the same population. Mia uses 1,000 samples of size 10. Noah uses 1,000 samples of size 90. How will their graphs differ?",
+      "choices": [
+        "Noah’s will be centered at a higher value.",
+        "Noah’s will have more dots.",
+        "Mia’s will have a smaller spread.",
+        "Mia’s will have a larger spread."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Means of 10 values vary more from sample to sample than means of 90 do.",
+      "choiceExplanations": [
+        "Both are centered at the population mean.",
+        "Both have 1,000 dots.",
+        "Means of small samples vary more.",
+        "Means of 10 values vary more from sample to sample than means of 90 do."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which sample mean would you trust more?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-2-12-quick",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-12",
+      "title": "Topic 2.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-2-12-q01",
+        "stats-2-12-q02",
+        "stats-2-12-q03"
+      ]
+    },
+    {
+      "id": "stats-2-12-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-12",
+      "title": "Sampling Distributions and the Central Limit Theorem topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-2-12-q04",
+        "stats-2-12-q05",
+        "stats-2-12-q06",
+        "stats-2-12-q07",
+        "stats-2-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "three-distributions": {
+      "id": "three-distributions",
+      "title": "Three distributions. Keep them apart.",
+      "section": "three-distributions",
+      "topicId": "stats-2-12"
+    },
+    "build-one": {
+      "id": "build-one",
+      "title": "Build one by simulation.",
+      "section": "build-one",
+      "topicId": "stats-2-12"
+    },
+    "clt": {
+      "id": "clt",
+      "title": "The central limit theorem.",
+      "section": "clt",
+      "topicId": "stats-2-12"
+    }
+  },
+  "assets": {}
+}

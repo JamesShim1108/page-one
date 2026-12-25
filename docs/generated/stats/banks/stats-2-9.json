@@ -1,0 +1,637 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-9",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 9,
+    "code": "2.9",
+    "title": "Parameters of Random Variables",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "What would you get on average if you played forever, and how far off is one try?"
+  },
+  "framework": null,
+  "contentRevision": "c0aa2a00b35c6675",
+  "questions": [
+    {
+      "id": "stats-2-9-q01",
+      "topicId": "stats-2-9",
+      "concept": "mean",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "What is the mean of X?",
+      "choices": [
+        "1.5",
+        "0",
+        "0.8",
+        "0.25"
+      ],
+      "correctAnswer": 2,
+      "explanation": "0(0.5) + 1(0.3) + 2(0.1) + 3(0.1) = 0.8.",
+      "choiceExplanations": [
+        "This is the mean of 0, 1, 2, and 3 with no weights.",
+        "This is the most likely value.",
+        "0(0.5) + 1(0.3) + 2(0.1) + 3(0.1) = 0.8.",
+        "This is the mean of the four probabilities."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply each value by its probability.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "X = number of repairs that a new washing machine needs in its first five years (made up for practice)",
+          "columns": [
+            "x",
+            "P(X = x)"
+          ],
+          "rows": [
+            [
+              "0",
+              "0.5"
+            ],
+            [
+              "1",
+              "0.3"
+            ],
+            [
+              "2",
+              "0.1"
+            ],
+            [
+              "3",
+              "0.1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-9-q02",
+      "topicId": "stats-2-9",
+      "concept": "interpret",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Which is the best interpretation of the mean of X, which is 0.8?",
+      "choices": [
+        "In the long run, machines like this need about 0.8 repairs on average.",
+        "Each machine will need 0.8 of a repair.",
+        "80% of machines will need a repair.",
+        "A machine will most likely need 1 repair."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A mean is a long-run average, stated in context.",
+      "choiceExplanations": [
+        "A mean is a long-run average, stated in context.",
+        "A mean describes many machines and not each one.",
+        "50% need at least one.",
+        "The most likely number is 0."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for “average” and “in the long run.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "X = number of repairs that a new washing machine needs in its first five years (made up for practice)",
+          "columns": [
+            "x",
+            "P(X = x)"
+          ],
+          "rows": [
+            [
+              "0",
+              "0.5"
+            ],
+            [
+              "1",
+              "0.3"
+            ],
+            [
+              "2",
+              "0.1"
+            ],
+            [
+              "3",
+              "0.1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-9-q03",
+      "topicId": "stats-2-9",
+      "concept": "spread",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "What does the standard deviation of a random variable measure?",
+      "choices": [
+        "The most likely value",
+        "The difference between the largest and smallest values",
+        "The probability of an unusual value",
+        "How far values typically are from the mean"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A larger one means that results vary more from try to try.",
+      "choiceExplanations": [
+        "This is where the distribution is highest.",
+        "This is the range.",
+        "It is a distance and not a probability.",
+        "A larger one means that results vary more from try to try."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "It means what it meant for data in Unit 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-9-q04",
+      "topicId": "stats-2-9",
+      "concept": "mean",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A game costs $3 to play. You win $10 with probability 0.2 and nothing otherwise. What is your mean gain per game, after the cost?",
+      "choices": [
+        "$2",
+        "−$1",
+        "$7",
+        "−$3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "10(0.2) + 0(0.8) − 3 = −1. Over many games, you lose about $1 a game.",
+      "choiceExplanations": [
+        "This is the mean amount won before the cost.",
+        "10(0.2) + 0(0.8) − 3 = −1. Over many games, you lose about $1 a game.",
+        "This is the gain when you win.",
+        "This is the gain when you lose."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the mean amount won, and then take away the cost.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-9-q05",
+      "topicId": "stats-2-9",
+      "concept": "spread",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "X is 0 with probability 0.5 and 10 with probability 0.5. What are its mean and standard deviation?",
+      "choices": [
+        "Mean 5, standard deviation 5",
+        "Mean 5, standard deviation 25",
+        "Mean 5, standard deviation 0",
+        "Mean 10, standard deviation 5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Both values are 5 away from the mean: √(25(0.5) + 25(0.5)) = 5.",
+      "choiceExplanations": [
+        "Both values are 5 away from the mean: √(25(0.5) + 25(0.5)) = 5.",
+        "This is the variance. Take the square root.",
+        "The values are not all equal to the mean.",
+        "The two values are equally likely, so the mean is halfway."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How far is each value from the mean?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-9-q06",
+      "topicId": "stats-2-9",
+      "concept": "spread",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Two investments have the same mean gain of $50. The standard deviation is $10 for the first and $400 for the second. Which statement is correct?",
+      "choices": [
+        "The second is better, because it will gain more in the long run.",
+        "The first can never lose money.",
+        "They have equal long-run averages, but results vary more for the second.",
+        "The second gains $400 more on average."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The mean tells you about the center, and the standard deviation tells you about the risk.",
+      "choiceExplanations": [
+        "The means are equal.",
+        "The standard deviation does not rule this out.",
+        "The mean tells you about the center, and the standard deviation tells you about the risk.",
+        "$400 is about variation and not about the average."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Read the two numbers separately.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-9-q07",
+      "topicId": "stats-2-9",
+      "concept": "spread",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "The mean number of repairs is 0.8. What is the standard deviation of X?",
+      "choices": [
+        "0.96",
+        "0.98",
+        "1.60",
+        "1.12"
+      ],
+      "correctAnswer": 1,
+      "explanation": "0.64(0.5) + 0.04(0.3) + 1.44(0.1) + 4.84(0.1) = 0.96, and √0.96 is about 0.98.",
+      "choiceExplanations": [
+        "This is the variance.",
+        "0.64(0.5) + 0.04(0.3) + 1.44(0.1) + 4.84(0.1) = 0.96, and √0.96 is about 0.98.",
+        "This is Σ x² · P(x). Subtract the square of the mean.",
+        "This is the standard deviation of 0, 1, 2, and 3 with no weights."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Square each distance from 0.8, weigh it, add, and take the root.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "X = number of repairs that a new washing machine needs in its first five years (made up for practice)",
+          "columns": [
+            "x",
+            "P(X = x)"
+          ],
+          "rows": [
+            [
+              "0",
+              "0.5"
+            ],
+            [
+              "1",
+              "0.3"
+            ],
+            [
+              "2",
+              "0.1"
+            ],
+            [
+              "3",
+              "0.1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-9-q08",
+      "topicId": "stats-2-9",
+      "concept": "mean",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "An insurance company charges $300 for a policy that pays $20,000 if a phone tower is hit by lightning. The probability of a hit in a year is 0.008. What is the company’s mean gain on each policy?",
+      "choices": [
+        "$160",
+        "$300",
+        "−$19,700",
+        "$140"
+      ],
+      "correctAnswer": 3,
+      "explanation": "300 − 20,000(0.008) = 300 − 160 = 140.",
+      "choiceExplanations": [
+        "This is the mean payment.",
+        "This leaves out the payments.",
+        "This is the gain in a year when the tower is hit.",
+        "300 − 20,000(0.008) = 300 − 160 = 140."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How much does the company pay out on average?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-2-9-quick",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-9",
+      "title": "Topic 2.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-2-9-q01",
+        "stats-2-9-q02",
+        "stats-2-9-q03"
+      ]
+    },
+    {
+      "id": "stats-2-9-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-9",
+      "title": "Parameters of Random Variables topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-2-9-q04",
+        "stats-2-9-q05",
+        "stats-2-9-q06",
+        "stats-2-9-q07",
+        "stats-2-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "mean": {
+      "id": "mean",
+      "title": "The mean: weigh each value.",
+      "section": "mean",
+      "topicId": "stats-2-9"
+    },
+    "spread": {
+      "id": "spread",
+      "title": "The standard deviation: a typical distance.",
+      "section": "spread",
+      "topicId": "stats-2-9"
+    },
+    "interpret": {
+      "id": "interpret",
+      "title": "Say what it means.",
+      "section": "interpret",
+      "topicId": "stats-2-9"
+    }
+  },
+  "assets": {}
+}

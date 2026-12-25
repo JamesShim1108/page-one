@@ -1,0 +1,623 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-7",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 7,
+    "code": "2.7",
+    "title": "Independent Events and Unions of Events",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Two events are independent if news about one is no news about the other."
+  },
+  "framework": null,
+  "contentRevision": "12392848f36fd5ac",
+  "questions": [
+    {
+      "id": "stats-2-7-q01",
+      "topicId": "stats-2-7",
+      "concept": "independent",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "A and B are independent. P(A) = 0.3 and P(B) = 0.6. What is P(A ∩ B)?",
+      "choices": [
+        "0.90",
+        "0.72",
+        "0.18",
+        "0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For independent events, multiply: 0.3 × 0.6 = 0.18.",
+      "choiceExplanations": [
+        "This adds the two.",
+        "This is P(A ∪ B).",
+        "For independent events, multiply: 0.3 × 0.6 = 0.18.",
+        "This would be true if they were mutually exclusive."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“And” with independent events is the simplest case.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-7-q02",
+      "topicId": "stats-2-7",
+      "concept": "union",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "P(A) = 0.5, P(B) = 0.4, and P(A ∩ B) = 0.1. What is P(A ∪ B)?",
+      "choices": [
+        "0.8",
+        "0.9",
+        "1.0",
+        "0.2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "0.5 + 0.4 − 0.1 = 0.8.",
+      "choiceExplanations": [
+        "0.5 + 0.4 − 0.1 = 0.8.",
+        "This counts the overlap twice.",
+        "This adds the overlap. Take it away.",
+        "This multiplies P(A) by P(B)."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Add both, and then subtract what was counted twice.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-7-q03",
+      "topicId": "stats-2-7",
+      "concept": "independent",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Which pair of events is independent?",
+      "choices": [
+        "It rains today, and the grass is wet.",
+        "A person is tall, and the person has large feet.",
+        "The first card dealt is an ace, and so is the second card.",
+        "A coin lands on heads, and a die shows a 6."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The coin tells you nothing about the die.",
+      "choiceExplanations": [
+        "Rain makes wet grass more likely.",
+        "The two are linked.",
+        "The first card changes what is left.",
+        "The coin tells you nothing about the die."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "In which pair does one event give no news about the other?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-7-q04",
+      "topicId": "stats-2-7",
+      "concept": "independent",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Are being in 12th grade and playing an instrument independent for these students?",
+      "choices": [
+        "No, because more 11th graders than 12th graders play.",
+        "Yes, because P(plays | 12th grade) is 0.30, and P(plays) is also 0.30.",
+        "No, because 42 students are in both groups.",
+        "Yes, because no student is in two grades."
+      ],
+      "correctAnswer": 1,
+      "explanation": "42/140 = 0.30, and 90/300 = 0.30. Knowing the grade does not change the probability.",
+      "choiceExplanations": [
+        "The groups have different sizes. Compare proportions.",
+        "42/140 = 0.30, and 90/300 = 0.30. Knowing the grade does not change the probability.",
+        "This shows that they are not mutually exclusive.",
+        "This is about grades only."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare a conditional probability with the overall one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Grade and playing an instrument, for 300 students (made up for practice)",
+          "columns": [
+            "Grade",
+            "Plays",
+            "Does not",
+            "Total"
+          ],
+          "rows": [
+            [
+              "11th",
+              "48",
+              "112",
+              "160"
+            ],
+            [
+              "12th",
+              "42",
+              "98",
+              "140"
+            ],
+            [
+              "Total",
+              "90",
+              "210",
+              "300"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-7-q05",
+      "topicId": "stats-2-7",
+      "concept": "union",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "One of the students is chosen at random. What is the probability that the student is in 11th grade or plays an instrument?",
+      "choices": [
+        "0.83",
+        "0.16",
+        "0.67",
+        "0.30"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(160 + 90 − 48)/300 = 202/300, or about 0.67.",
+      "choiceExplanations": [
+        "This counts the 48 students in both groups twice.",
+        "This is the probability of both.",
+        "(160 + 90 − 48)/300 = 202/300, or about 0.67.",
+        "This is the probability that the student plays."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which students are in both groups?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Grade and playing an instrument, for 300 students (made up for practice)",
+          "columns": [
+            "Grade",
+            "Plays",
+            "Does not",
+            "Total"
+          ],
+          "rows": [
+            [
+              "11th",
+              "48",
+              "112",
+              "160"
+            ],
+            [
+              "12th",
+              "42",
+              "98",
+              "140"
+            ],
+            [
+              "Total",
+              "90",
+              "210",
+              "300"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-7-q06",
+      "topicId": "stats-2-7",
+      "concept": "at-least-one",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A smoke alarm works 90% of the time. A house has two alarms that work independently. What is the probability that at least one works in a fire?",
+      "choices": [
+        "0.99",
+        "0.81",
+        "0.90",
+        "0.18"
+      ],
+      "correctAnswer": 0,
+      "explanation": "P(neither works) = 0.1 × 0.1 = 0.01, and 1 − 0.01 = 0.99.",
+      "choiceExplanations": [
+        "P(neither works) = 0.1 × 0.1 = 0.01, and 1 − 0.01 = 0.99.",
+        "This is the probability that both work.",
+        "This is the probability for one alarm.",
+        "This is the probability that exactly one works."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the probability that both fail.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-7-q07",
+      "topicId": "stats-2-7",
+      "concept": "not-the-same",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "P(A) = 0.4, P(B) = 0.5, and P(A ∪ B) = 0.7. Which statement is true?",
+      "choices": [
+        "A and B are mutually exclusive but not independent.",
+        "A and B are neither independent nor mutually exclusive.",
+        "A and B are both independent and mutually exclusive.",
+        "A and B are independent but not mutually exclusive."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The overlap is 0.4 + 0.5 − 0.7 = 0.2, and 0.4 × 0.5 = 0.2.",
+      "choiceExplanations": [
+        "The overlap is 0.2 and not 0.",
+        "Compare the overlap with 0.4 × 0.5.",
+        "Events with probabilities greater than 0 cannot be both.",
+        "The overlap is 0.4 + 0.5 − 0.7 = 0.2, and 0.4 × 0.5 = 0.2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find P(A ∩ B) first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-7-q08",
+      "topicId": "stats-2-7",
+      "concept": "at-least-one",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "On each day, a bus is late with probability 0.2, independently of other days. What is the probability that it is late at least once in 5 days?",
+      "choices": [
+        "0.33",
+        "0.67",
+        "1.00",
+        "0.41"
+      ],
+      "correctAnswer": 1,
+      "explanation": "P(never late) = 0.8⁵, or about 0.33, and 1 − 0.33 = 0.67.",
+      "choiceExplanations": [
+        "This is the probability that it is never late.",
+        "P(never late) = 0.8⁵, or about 0.33, and 1 − 0.33 = 0.67.",
+        "Adding 0.2 five times does not work, because the events overlap.",
+        "This is the probability that it is late exactly once."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "“At least once” is 1 minus “never.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-2-7-quick",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-7",
+      "title": "Topic 2.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-2-7-q01",
+        "stats-2-7-q02",
+        "stats-2-7-q03"
+      ]
+    },
+    {
+      "id": "stats-2-7-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-7",
+      "title": "Independent Events and Unions of Events topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-2-7-q04",
+        "stats-2-7-q05",
+        "stats-2-7-q06",
+        "stats-2-7-q07",
+        "stats-2-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "independent": {
+      "id": "independent",
+      "title": "Independent: no news.",
+      "section": "independent",
+      "topicId": "stats-2-7"
+    },
+    "at-least-one": {
+      "id": "at-least-one",
+      "title": "Many independent tries.",
+      "section": "at-least-one",
+      "topicId": "stats-2-7"
+    },
+    "union": {
+      "id": "union",
+      "title": "Or: take away the overlap.",
+      "section": "union",
+      "topicId": "stats-2-7"
+    },
+    "not-the-same": {
+      "id": "not-the-same",
+      "title": "Independent is not mutually exclusive.",
+      "section": "not-the-same",
+      "topicId": "stats-2-7"
+    }
+  },
+  "assets": {}
+}

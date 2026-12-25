@@ -21,6 +21,18 @@ const kit = courseKit({
     1.11: "Random Sampling",
     1.12: "Potential Problems with Sampling",
     1.13: "Experimental Design",
+    2.1: "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+    2.2: "Summary Statistics for Two Categorical Variables",
+    2.3: "Estimating Probabilities Using Simulation",
+    2.4: "Introduction to Probability",
+    2.5: "Mutually Exclusive Events",
+    2.6: "Conditional Probability",
+    2.7: "Independent Events and Unions of Events",
+    2.8: "Introduction to Random Variables and Probability Distributions",
+    2.9: "Parameters of Random Variables",
+    "2.10": "The Binomial Distribution",
+    2.11: "The Normal Distribution",
+    2.12: "Sampling Distributions and the Central Limit Theorem",
   },
   frqStyle: {
     exam: "AP Statistics",
@@ -69,10 +81,15 @@ const segment = (from, to) => ({ from, to });
 
 // histogram(caption, alt, { start, width, counts, unit, every }): one bar for each count.
 // every: put a number under every second edge, for example, when they are crowded.
-export function histogram(caption, alt, { start, width, counts, unit, every = 1 }) {
+// rise: the space between numbers on the vertical axis. label: what the axis shows.
+export function histogram(
+  caption,
+  alt,
+  { start, width, counts, unit, every = 1, rise, label = "count" },
+) {
   const end = start + width * counts.length;
   const top = Math.max(...counts);
-  const step = top > 12 ? 4 : top > 6 ? 2 : 1;
+  const step = rise ?? (top > 12 ? 4 : top > 6 ? 2 : 1);
   const segments = counts.flatMap((count, index) => {
     const left = start + index * width;
     return count
@@ -89,7 +106,7 @@ export function histogram(caption, alt, { start, width, counts, unit, every = 1 
     alt,
     window: { x: [start - width / 2, end + width * 1.5], y: [0, top + step] },
     ticks: { x: edges(start, end, width * every), y: edges(step, top + step, step) },
-    axisLabels: { x: unit, y: "count" },
+    axisLabels: { x: unit, y: label },
     segments: [segment([start, 0], [end, 0]), ...segments],
     interactive: false,
     height: 240,
@@ -155,3 +172,28 @@ export function boxplots(caption, alt, { rows, from, to, step, unit }) {
     height: 90 + 80 * rows.length,
   };
 }
+
+// chances(caption, alt, { from, values, unit, rise }): a probability histogram for whole
+// numbers. The bar for each value is centered on it.
+export function chances(caption, alt, { from = 0, values, unit, rise = 0.1 }) {
+  const drawing = histogram(caption, alt, {
+    start: from - 0.5,
+    width: 1,
+    counts: values,
+    unit,
+    rise,
+    label: "probability",
+  });
+  return {
+    ...drawing,
+    ticks: { ...drawing.ticks, x: edges(from, from + values.length - 1, 1) },
+  };
+}
+
+export const graph = (caption, alt, x, y, drawing) => ({
+  type: "graph",
+  caption,
+  alt,
+  window: { x, y },
+  ...drawing,
+});

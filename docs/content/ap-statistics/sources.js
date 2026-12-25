@@ -27,4 +27,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
     note: "Checked for coverage of the unit’s 13 topics and for exam tips.",
   },
+  {
+    id: "fiveable-2",
+    label: "Fiveable: AP Statistics Unit 2 review",
+    url: "https://fiveable.me/ap-stats/unit-2",
+    note: "Checked for common mistakes, such as confusing mutually exclusive and independent events.",
+  },
+  {
+    id: "albert-2",
+    label: "Albert: AP Statistics Unit 2 cheat sheet",
+    url: "https://www.albert.io/blog/ap-statistics-unit-2-cheat-sheet/",
+    note: "Checked for coverage of the unit’s 12 topics, formulas, and exam tips.",
+  },
 ];

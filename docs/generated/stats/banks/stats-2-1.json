@@ -1,0 +1,649 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-1",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Two questions, one table, and three graphs that show if the answers go together."
+  },
+  "framework": null,
+  "contentRevision": "18de6be3f4bf1904",
+  "questions": [
+    {
+      "id": "stats-2-1-q01",
+      "topicId": "stats-2-1",
+      "concept": "tables",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "What does the number 42 in the table mean?",
+      "choices": [
+        "42 families live in apartments.",
+        "42 families have no dog.",
+        "42 families live in apartments and have no dog.",
+        "42% of the families have no dog."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It is in the row for apartments and the column for no dog.",
+      "choiceExplanations": [
+        "This total is 60.",
+        "This total is 78.",
+        "It is in the row for apartments and the column for no dog.",
+        "42 is a count."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A cell always tells you two things.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Home and pet of 150 families (made up for practice)",
+          "columns": [
+            "Home",
+            "Has a dog",
+            "No dog",
+            "Total"
+          ],
+          "rows": [
+            [
+              "House",
+              "54",
+              "36",
+              "90"
+            ],
+            [
+              "Apartment",
+              "18",
+              "42",
+              "60"
+            ],
+            [
+              "Total",
+              "72",
+              "78",
+              "150"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-1-q02",
+      "topicId": "stats-2-1",
+      "concept": "graphs",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "In a mosaic plot, what does the width of a bar show?",
+      "choices": [
+        "The size of the group",
+        "The most common answer in the group",
+        "The number of categories",
+        "The percent of the group in one category"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A group with twice as many people has a bar that is twice as wide.",
+      "choiceExplanations": [
+        "A group with twice as many people has a bar that is twice as wide.",
+        "This is shown by the largest part of the bar.",
+        "This is the number of parts.",
+        "This is shown by heights within the bar."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "This is what a segmented bar chart leaves out.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-1-q03",
+      "topicId": "stats-2-1",
+      "concept": "association",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "In a segmented bar chart, the bars for four cities are split in almost the same places. What does this suggest?",
+      "choices": [
+        "The cities have the same number of people.",
+        "There is a strong association between city and answer.",
+        "The survey was carried out badly.",
+        "There is little or no association between city and answer."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Knowing the city does not help you to guess the answer.",
+      "choiceExplanations": [
+        "The bars show percents and not sizes.",
+        "The splits would be in different places.",
+        "This is a possible result of a good survey.",
+        "Knowing the city does not help you to guess the answer."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the splits.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-1-q04",
+      "topicId": "stats-2-1",
+      "concept": "association",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Which statement gives the best evidence of an association between type of home and having a dog?",
+      "choices": [
+        "54 families have a house and a dog, and 18 have an apartment and a dog.",
+        "60% of families in houses have a dog, compared with 30% in apartments.",
+        "90 families live in houses, and 60 live in apartments.",
+        "48% of all of the families have a dog."
+      ],
+      "correctAnswer": 1,
+      "explanation": "54/90 = 0.60 and 18/60 = 0.30. The two groups differ greatly.",
+      "choiceExplanations": [
+        "The groups have different sizes, so compare percents.",
+        "54/90 = 0.60 and 18/60 = 0.30. The two groups differ greatly.",
+        "This is about one variable.",
+        "This is about one variable."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which statement compares the two groups fairly?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Home and pet of 150 families (made up for practice)",
+          "columns": [
+            "Home",
+            "Has a dog",
+            "No dog",
+            "Total"
+          ],
+          "rows": [
+            [
+              "House",
+              "54",
+              "36",
+              "90"
+            ],
+            [
+              "Apartment",
+              "18",
+              "42",
+              "60"
+            ],
+            [
+              "Total",
+              "72",
+              "78",
+              "150"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-1-q05",
+      "topicId": "stats-2-1",
+      "concept": "graphs",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Which graph of these data would have a bar for houses that is 1.5 times as wide as the bar for apartments?",
+      "choices": [
+        "A side-by-side bar chart",
+        "A segmented bar chart",
+        "A histogram",
+        "A mosaic plot"
+      ],
+      "correctAnswer": 3,
+      "explanation": "90 families is 1.5 times 60 families, and a mosaic plot shows this in its widths.",
+      "choiceExplanations": [
+        "Its bars all have the same width.",
+        "Its bars all have the same width.",
+        "This is for a quantitative variable.",
+        "90 families is 1.5 times 60 families, and a mosaic plot shows this in its widths."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Only one kind of graph uses width for size.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Home and pet of 150 families (made up for practice)",
+          "columns": [
+            "Home",
+            "Has a dog",
+            "No dog",
+            "Total"
+          ],
+          "rows": [
+            [
+              "House",
+              "54",
+              "36",
+              "90"
+            ],
+            [
+              "Apartment",
+              "18",
+              "42",
+              "60"
+            ],
+            [
+              "Total",
+              "72",
+              "78",
+              "150"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-1-q06",
+      "topicId": "stats-2-1",
+      "concept": "association",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A survey finds that people who own bicycles are more likely to say that they are in good health. Which conclusion is justified?",
+      "choices": [
+        "Owning a bicycle and saying that one is in good health are associated.",
+        "Owning a bicycle improves a person’s health.",
+        "Good health causes people to buy bicycles.",
+        "Most people who own bicycles are in good health."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A survey can show that two variables go together. It cannot show why.",
+      "choiceExplanations": [
+        "A survey can show that two variables go together. It cannot show why.",
+        "This is a claim about cause.",
+        "This is a claim about cause in the other direction.",
+        "“More likely” does not mean “most.”"
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which statement stays closest to the result?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-1-q07",
+      "topicId": "stats-2-1",
+      "concept": "graphs",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "Two segmented bars show the answers of 40 teachers and 400 students. In each bar, the part for “yes” is 50%. Which statement must be true?",
+      "choices": [
+        "The same number of teachers and students said yes.",
+        "Ten times as many students as teachers said yes.",
+        "Being a teacher and saying yes are associated.",
+        "More teachers than students said yes."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Half of 40 is 20, and half of 400 is 200.",
+      "choiceExplanations": [
+        "It was 20 teachers and 200 students.",
+        "Half of 40 is 20, and half of 400 is 200.",
+        "The splits are in the same place.",
+        "It was 20 teachers and 200 students."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Equal percents of unequal groups give unequal counts.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-1-q08",
+      "topicId": "stats-2-1",
+      "concept": "tables",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "Of 100 people, 60 are adults, and 45 like tea. If 30 of the adults like tea, how many people are not adults and do not like tea?",
+      "choices": [
+        "15",
+        "30",
+        "25",
+        "40"
+      ],
+      "correctAnswer": 2,
+      "explanation": "There are 40 who are not adults. Of these, 45 − 30 = 15 like tea, so 40 − 15 = 25 do not.",
+      "choiceExplanations": [
+        "This is the number who are not adults and like tea.",
+        "This is the number of adults who do not like tea.",
+        "There are 40 who are not adults. Of these, 45 − 30 = 15 like tea, so 40 − 15 = 25 do not.",
+        "This is the number who are not adults."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Draw the table, and fill in what you know.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-2-1-quick",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-1",
+      "title": "Topic 2.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-2-1-q01",
+        "stats-2-1-q02",
+        "stats-2-1-q03"
+      ]
+    },
+    {
+      "id": "stats-2-1-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-2-1-q04",
+        "stats-2-1-q05",
+        "stats-2-1-q06",
+        "stats-2-1-q07",
+        "stats-2-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "tables": {
+      "id": "tables",
+      "title": "One table for two variables.",
+      "section": "tables",
+      "topicId": "stats-2-1"
+    },
+    "graphs": {
+      "id": "graphs",
+      "title": "Three graphs for the same table.",
+      "section": "graphs",
+      "topicId": "stats-2-1"
+    },
+    "association": {
+      "id": "association",
+      "title": "Is there an association?",
+      "section": "association",
+      "topicId": "stats-2-1"
+    }
+  },
+  "assets": {}
+}

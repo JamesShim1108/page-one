@@ -1,0 +1,553 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-10",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 10,
+    "code": "2.10",
+    "title": "The Binomial Distribution",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Count the successes in a fixed number of tries, and one formula does the rest."
+  },
+  "framework": null,
+  "contentRevision": "bf5a2e77176f4454",
+  "questions": [
+    {
+      "id": "stats-2-10-q01",
+      "topicId": "stats-2-10",
+      "concept": "check",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Which random variable is binomial?",
+      "choices": [
+        "The number of flips of a coin until it lands on heads",
+        "The number of heads in 12 flips of a coin",
+        "The height of the tallest of 12 students",
+        "The number of red marbles in 4 draws, without replacement, from a bag of 10"
+      ],
+      "correctAnswer": 1,
+      "explanation": "There are 12 independent tries with two results and the same probability each time.",
+      "choiceExplanations": [
+        "The number of tries is not fixed.",
+        "There are 12 independent tries with two results and the same probability each time.",
+        "This does not count successes.",
+        "The draws are not independent."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check all four conditions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-10-q02",
+      "topicId": "stats-2-10",
+      "concept": "center-spread",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "A binomial random variable has n = 50 and p = 0.2. What is its mean?",
+      "choices": [
+        "10",
+        "8",
+        "2.83",
+        "25"
+      ],
+      "correctAnswer": 0,
+      "explanation": "μ = np = 50(0.2) = 10.",
+      "choiceExplanations": [
+        "μ = np = 50(0.2) = 10.",
+        "This is np(1 − p). Leave out the last factor for the mean.",
+        "This is the standard deviation.",
+        "This would be the mean if p were 0.5."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How many successes would you expect?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-10-q03",
+      "topicId": "stats-2-10",
+      "concept": "formula",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "In the binomial formula, what does C(n, x) count?",
+      "choices": [
+        "The number of tries",
+        "The number of failures",
+        "The probability of x successes in a row",
+        "The orders in which x successes can happen"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For example, 2 successes in 3 tries can happen in 3 orders: SSF, SFS, and FSS.",
+      "choiceExplanations": [
+        "This is n.",
+        "This is n − x.",
+        "This is p to the power x.",
+        "For example, 2 successes in 3 tries can happen in 3 orders: SSF, SFS, and FSS."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Why is one order not enough?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-10-q04",
+      "topicId": "stats-2-10",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A seed sprouts with probability 0.9, independently of others. What is the probability that exactly 4 of 5 seeds sprout?",
+      "choices": [
+        "0.066",
+        "0.590",
+        "0.328",
+        "0.919"
+      ],
+      "correctAnswer": 2,
+      "explanation": "C(5, 4)(0.9)⁴(0.1) = 5(0.6561)(0.1), or about 0.328.",
+      "choiceExplanations": [
+        "This is the probability of one order. There are 5.",
+        "This is the probability that all 5 sprout.",
+        "C(5, 4)(0.9)⁴(0.1) = 5(0.6561)(0.1), or about 0.328.",
+        "This is the probability that at least 4 sprout."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which of the five seeds could be the one that fails?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-10-q05",
+      "topicId": "stats-2-10",
+      "concept": "center-spread",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A company finds that 10% of its orders are returned. In random samples of 400 orders, what are the mean and the standard deviation of the number returned?",
+      "choices": [
+        "Mean 40, standard deviation 6",
+        "Mean 40, standard deviation 36",
+        "Mean 40, standard deviation 6.3",
+        "Mean 10, standard deviation 3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "μ = 400(0.1) = 40, and σ = √(400 · 0.1 · 0.9) = √36 = 6.",
+      "choiceExplanations": [
+        "μ = 400(0.1) = 40, and σ = √(400 · 0.1 · 0.9) = √36 = 6.",
+        "This is the variance.",
+        "This leaves out the factor 1 − p.",
+        "The mean is np, which is 10% of 400."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Use both shortcuts, with n = 400 and p = 0.1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-10-q06",
+      "topicId": "stats-2-10",
+      "concept": "center-spread",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A player makes 75% of her free throws. In 20 tries, the mean number made is 15. Which interpretation is best?",
+      "choices": [
+        "She will make 15 of her next 20 tries.",
+        "She has a 75% chance of making exactly 15 of 20.",
+        "Over many sets of 20 tries, she would make about 15 on average.",
+        "In 75% of sets of 20 tries, she will make at least 15."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A mean describes the long run.",
+      "choiceExplanations": [
+        "The number made changes from set to set.",
+        "This chance is only about 0.20.",
+        "A mean describes the long run.",
+        "The 75% is for each try and not for sets."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for an average over many sets.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-10-q07",
+      "topicId": "stats-2-10",
+      "concept": "check",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A teacher chooses 10 different students at random from a class of 25, of whom 15 are girls. Is the number of girls chosen binomial?",
+      "choices": [
+        "Yes, because each student is a girl or not.",
+        "Yes, because the number of students chosen is fixed.",
+        "No, because more than half of the class are girls.",
+        "No, because each choice changes who is left."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The choices are made without replacement from a small group, so they are not independent.",
+      "choiceExplanations": [
+        "This is only one of the four checks.",
+        "This is only one of the four checks.",
+        "The value of p does not matter here.",
+        "The choices are made without replacement from a small group, so they are not independent."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What is the chance that the second student is a girl if the first one was?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-10-q08",
+      "topicId": "stats-2-10",
+      "concept": "formula",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "A machine makes 5% of its parts badly, independently. What is the probability that a box of 20 has at least 2 bad parts?",
+      "choices": [
+        "0.189",
+        "0.264",
+        "0.642",
+        "0.736"
+      ],
+      "correctAnswer": 1,
+      "explanation": "P(X = 0) is about 0.358, and P(X = 1) is about 0.377. 1 − (0.358 + 0.377) is about 0.264.",
+      "choiceExplanations": [
+        "This is the probability of exactly 2.",
+        "P(X = 0) is about 0.358, and P(X = 1) is about 0.377. 1 − (0.358 + 0.377) is about 0.264.",
+        "This is the probability of at least 1.",
+        "This is the probability of 0 or 1."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The complement of “at least 2” is “0 or 1.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-2-10-quick",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-10",
+      "title": "Topic 2.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-2-10-q01",
+        "stats-2-10-q02",
+        "stats-2-10-q03"
+      ]
+    },
+    {
+      "id": "stats-2-10-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-10",
+      "title": "The Binomial Distribution topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-2-10-q04",
+        "stats-2-10-q05",
+        "stats-2-10-q06",
+        "stats-2-10-q07",
+        "stats-2-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "check": {
+      "id": "check",
+      "title": "Four checks.",
+      "section": "check",
+      "topicId": "stats-2-10"
+    },
+    "formula": {
+      "id": "formula",
+      "title": "The formula, in three pieces.",
+      "section": "formula",
+      "topicId": "stats-2-10"
+    },
+    "center-spread": {
+      "id": "center-spread",
+      "title": "The mean and the spread.",
+      "section": "center-spread",
+      "topicId": "stats-2-10"
+    }
+  },
+  "assets": {}
+}

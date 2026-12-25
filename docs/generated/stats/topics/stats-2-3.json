@@ -1,0 +1,489 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-3",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Estimating Probabilities Using Simulation",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Do not know the probability? Act it out a few thousand times."
+  },
+  "framework": null,
+  "contentRevision": "248ece05ab654a95",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-2-3",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Estimating Probabilities Using Simulation",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-2-3-probability",
+        "topicId": "stats-2-3",
+        "term": "Probability",
+        "definition": "The proportion of times that an event would happen in the long run."
+      },
+      {
+        "id": "stats-2-3-simulation",
+        "topicId": "stats-2-3",
+        "term": "Simulation",
+        "definition": "A way to act out a random process many times, often with random numbers."
+      },
+      {
+        "id": "stats-2-3-law-of-large-numbers",
+        "topicId": "stats-2-3",
+        "term": "Law of large numbers",
+        "definition": "As the number of independent trials grows, the relative frequency of an event gets close to one value."
+      },
+      {
+        "id": "stats-2-3-trial",
+        "topicId": "stats-2-3",
+        "term": "Trial",
+        "definition": "One run of a random process or a simulation."
+      },
+      {
+        "id": "stats-2-3-random-process",
+        "topicId": "stats-2-3",
+        "term": "Random process",
+        "definition": "A process with results that are decided by chance."
+      }
+    ],
+    "sections": [
+      {
+        "id": "long-run",
+        "title": "What does 0.5 mean?",
+        "conceptTitle": "What does 0.5 mean?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The probability of an event is the proportion of times that it would happen in a very long run of tries. The law of large numbers says that as the number of independent tries grows, the proportion settles close to one value."
+          },
+          {
+            "type": "image",
+            "assetId": "stats-long-run",
+            "alt": "A graph of the proportion of heads as a coin is flipped 1,000 times. The line starts at 1 and jumps up and down between 0.33 and 0.6 in the first 20 flips. By 200 flips, it stays close to a dashed line at 0.5, and by 1,000 flips, it is almost on it.",
+            "caption": "A thousand flips of a fair coin, made by a computer.",
+            "look": {
+              "ask": "Does the graph show that heads were “due” after a run of tails?",
+              "answer": "No. The coin has no memory. The early runs matter less and less because they are divided by a larger and larger number of flips."
+            }
+          },
+          {
+            "type": "callout",
+            "title": "No one is due",
+            "text": "After five tails in a row, the chance of heads on a fair coin is still 0.5. The law is about long runs and not about the next flip."
+          }
+        ],
+        "takeaway": "Early on, wild. In the long run, steady."
+      },
+      {
+        "id": "steps",
+        "title": "Run a simulation.",
+        "conceptTitle": "Run a simulation.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A family plans to have children until they have a girl or until they have four children. How often would all four be boys? You can act this out with random numbers."
+          },
+          {
+            "type": "order",
+            "title": "Plan the simulation",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Let the digits 0–4 stand for a girl and 5–9 for a boy",
+              "Read random digits until a girl appears or four digits are used",
+              "Record whether all four digits were boys",
+              "Repeat many times, such as 1,000",
+              "Divide the number of all-boy families by the number of trials"
+            ],
+            "why": "The answer is an estimate. It should be close to 0.5⁴, which is 0.0625."
+          },
+          {
+            "type": "paragraph",
+            "text": "On the exam, describe a simulation so clearly that a stranger could carry it out. Say what each number stands for, what one trial is, what you record, and how you use the results."
+          }
+        ],
+        "takeaway": "Assign, run one trial, record, repeat, and divide."
+      },
+      {
+        "id": "estimate",
+        "title": "Read the results.",
+        "conceptTitle": "Read the results.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Free throws made in 10 tries by a player who makes 70%, in 500 simulated games (made up for practice)",
+            "columns": [
+              "Made",
+              "Games",
+              "Relative frequency"
+            ],
+            "rows": [
+              [
+                "4 or fewer",
+                "24",
+                "0.048"
+              ],
+              [
+                "5",
+                "52",
+                "0.104"
+              ],
+              [
+                "6",
+                "99",
+                "0.198"
+              ],
+              [
+                "7",
+                "134",
+                "0.268"
+              ],
+              [
+                "8 or more",
+                "191",
+                "0.382"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the simulation, the probability that this player makes 5 or fewer is about 0.048 + 0.104 = 0.152. More trials would give a better estimate."
+          },
+          {
+            "type": "callout",
+            "title": "Use it to judge a claim",
+            "text": "Suppose that she makes only 3 of 10. In the simulation, results that low were rare. That would be some evidence that she is not making 70% any more."
+          }
+        ],
+        "takeaway": "Estimated probability = trials in which it happened ÷ all trials."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Money",
+        "title": "Why the casino always wins",
+        "body": "On an American roulette wheel, a bet on red wins 18 times out of 38. A player may win for an hour. The casino takes hundreds of thousands of bets.",
+        "transferQuestion": "Why can the casino count on a profit when a player cannot count on a loss tonight?",
+        "feedback": "The law of large numbers works for the one with the large number. Over hundreds of thousands of bets, the proportion won by players will be very close to 18/38, which is less than half. Over 20 bets, almost anything can happen."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Do not know the probability? Act it out a few thousand times.",
+    "minutes": 6,
+    "learningGoals": [
+      "2.3.A Estimate probabilities using simulation."
+    ],
+    "bigIdea": "Probability describes the long run. It says little about the next try and a great deal about the next thousand.",
+    "context": "This topic explains what a probability is. The rest of the unit shows how to calculate one."
+  },
+  "bankPath": "stats/banks/stats-2-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Statistics Unit 2 review",
+      "url": "https://fiveable.me/ap-stats/unit-2",
+      "note": "Checked for common mistakes, such as confusing mutually exclusive and independent events."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Statistics Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 12 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {
+    "stats-long-run": {
+      "id": "stats-long-run",
+      "title": "A thousand coin flips",
+      "file": "content/ap-statistics/assets/long-run-1100.webp",
+      "width": 1100,
+      "height": 560,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/long-run-640.webp",
+          "width": 640,
+          "height": 326
+        }
+      ]
+    }
+  }
+}

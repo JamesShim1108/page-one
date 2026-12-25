@@ -1,0 +1,713 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-2",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Summary Statistics for Two Categorical Variables",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The same 84 students can be 42%, 70%, or 68%. It depends on what you divide by."
+  },
+  "framework": null,
+  "contentRevision": "f9ba9a18666d037b",
+  "questions": [
+    {
+      "id": "stats-2-2-q01",
+      "topicId": "stats-2-2",
+      "concept": "three-kinds",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "What proportion of all of the adults work at night and sleep 7 hours or more?",
+      "choices": [
+        "0.40",
+        "0.25",
+        "0.16",
+        "0.64"
+      ],
+      "correctAnswer": 2,
+      "explanation": "This is a joint relative frequency: 40/250 = 0.16.",
+      "choiceExplanations": [
+        "This divides by the 100 who work at night. The question is about all of the adults.",
+        "This divides by the 160 who sleep 7 hours or more.",
+        "This is a joint relative frequency: 40/250 = 0.16.",
+        "This is the proportion of all adults who sleep 7 hours or more."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Of all of the adults” tells you what goes on the bottom.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Job and sleep of 250 adults (made up for practice)",
+          "columns": [
+            "Job",
+            "7 hours or more",
+            "Less than 7",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Day",
+              "120",
+              "30",
+              "150"
+            ],
+            [
+              "Night",
+              "40",
+              "60",
+              "100"
+            ],
+            [
+              "Total",
+              "160",
+              "90",
+              "250"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-2-q02",
+      "topicId": "stats-2-2",
+      "concept": "three-kinds",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "Which number is a marginal relative frequency for this table?",
+      "choices": [
+        "150/250 = 0.60",
+        "120/250 = 0.48",
+        "120/150 = 0.80",
+        "120/160 = 0.75"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It is a row total divided by the total for the table.",
+      "choiceExplanations": [
+        "It is a row total divided by the total for the table.",
+        "This is a joint relative frequency.",
+        "This is a conditional relative frequency.",
+        "This is conditional on sleeping 7 hours or more."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for a number from the edge on top.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Job and sleep of 250 adults (made up for practice)",
+          "columns": [
+            "Job",
+            "7 hours or more",
+            "Less than 7",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Day",
+              "120",
+              "30",
+              "150"
+            ],
+            [
+              "Night",
+              "40",
+              "60",
+              "100"
+            ],
+            [
+              "Total",
+              "160",
+              "90",
+              "250"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-2-q03",
+      "topicId": "stats-2-2",
+      "concept": "find-the-group",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "Among adults who work at night, what proportion sleep less than 7 hours?",
+      "choices": [
+        "0.24",
+        "0.67",
+        "0.36",
+        "0.60"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The group is the 100 who work at night: 60/100 = 0.60.",
+      "choiceExplanations": [
+        "This divides by all 250 adults.",
+        "This divides by the 90 who sleep less than 7 hours.",
+        "This is the proportion of all adults who sleep less than 7 hours.",
+        "The group is the 100 who work at night: 60/100 = 0.60."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Among” names the group.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Job and sleep of 250 adults (made up for practice)",
+          "columns": [
+            "Job",
+            "7 hours or more",
+            "Less than 7",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Day",
+              "120",
+              "30",
+              "150"
+            ],
+            [
+              "Night",
+              "40",
+              "60",
+              "100"
+            ],
+            [
+              "Total",
+              "160",
+              "90",
+              "250"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-2-q04",
+      "topicId": "stats-2-2",
+      "concept": "claims",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Which comparison best supports the claim that job and sleep are associated?",
+      "choices": [
+        "0.48 of all adults work days and sleep 7 hours or more, and 0.16 work nights and do.",
+        "0.80 of day workers sleep 7 hours or more, compared with 0.40 of night workers.",
+        "0.60 of the adults work days, compared with 0.40 who work nights.",
+        "0.80 of day workers sleep 7 hours or more, and 0.67 of short sleepers work nights."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It asks the same question of the two groups and gets very different answers.",
+      "choiceExplanations": [
+        "The groups have different sizes, so joint values are not a fair comparison.",
+        "It asks the same question of the two groups and gets very different answers.",
+        "This is about job only.",
+        "These have different groups on the bottom."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the choice that compares like with like.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Job and sleep of 250 adults (made up for practice)",
+          "columns": [
+            "Job",
+            "7 hours or more",
+            "Less than 7",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Day",
+              "120",
+              "30",
+              "150"
+            ],
+            [
+              "Night",
+              "40",
+              "60",
+              "100"
+            ],
+            [
+              "Total",
+              "160",
+              "90",
+              "250"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-2-q05",
+      "topicId": "stats-2-2",
+      "concept": "claims",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "If job and sleep were not associated, about how many of the 100 night workers would sleep 7 hours or more?",
+      "choices": [
+        "40",
+        "50",
+        "64",
+        "80"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Overall, 160/250 = 0.64 sleep 7 hours or more. With no association, each group would match this.",
+      "choiceExplanations": [
+        "This is what was observed.",
+        "This assumes that half of any group does so. Use the margin of the table.",
+        "Overall, 160/250 = 0.64 sleep 7 hours or more. With no association, each group would match this.",
+        "This uses the percent for day workers."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which value would every group share?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Job and sleep of 250 adults (made up for practice)",
+          "columns": [
+            "Job",
+            "7 hours or more",
+            "Less than 7",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Day",
+              "120",
+              "30",
+              "150"
+            ],
+            [
+              "Night",
+              "40",
+              "60",
+              "100"
+            ],
+            [
+              "Total",
+              "160",
+              "90",
+              "250"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-2-q06",
+      "topicId": "stats-2-2",
+      "concept": "find-the-group",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "In a town, 30% of voters are under 40. Of voters under 40, 20% voted by mail. Which question does the 20% answer?",
+      "choices": [
+        "What proportion of voters who voted by mail are under 40?",
+        "What proportion of all voters are under 40 and voted by mail?",
+        "What proportion of all voters voted by mail?",
+        "What proportion of voters under 40 voted by mail?"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The group is voters under 40, and the 20% is a part of that group.",
+      "choiceExplanations": [
+        "Here the group is people who voted by mail.",
+        "This is 0.30 × 0.20 = 0.06.",
+        "This is not about one age group.",
+        "The group is voters under 40, and the 20% is a part of that group."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What comes after “of”?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-2-q07",
+      "topicId": "stats-2-2",
+      "concept": "find-the-group",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "At a school, 40% of students play a sport, and 25% of those who play a sport are in the band. In all, 15% of students are in the band. What proportion of band members play a sport?",
+      "choices": [
+        "0.10",
+        "0.25",
+        "0.38",
+        "0.67"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Suppose that there are 100 students. Then 40 play a sport, 10 do both, and 15 are in the band: 10/15 is about 0.67.",
+      "choiceExplanations": [
+        "This is the proportion of all students who do both.",
+        "This is the proportion of athletes who are in the band.",
+        "This divides 15% by 40%.",
+        "Suppose that there are 100 students. Then 40 play a sport, 10 do both, and 15 are in the band: 10/15 is about 0.67."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Make a table for 100 students.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-2-q08",
+      "topicId": "stats-2-2",
+      "concept": "claims",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "At each of two hospitals, a higher percent of patients recovered with drug A than with drug B. When the hospitals are combined, a higher percent recovered with drug B. How is this possible?",
+      "choices": [
+        "One of the percents must have been calculated incorrectly.",
+        "The hospitals treated different numbers of very sick patients with each drug.",
+        "Drug B works better, and the results at each hospital are due to chance.",
+        "The two hospitals must have had exactly the same number of patients."
+      ],
+      "correctAnswer": 1,
+      "explanation": "If drug A was given mostly at the hospital with the sickest patients, its combined percent is pulled down. A third variable can hide or reverse an association.",
+      "choiceExplanations": [
+        "This can happen with correct numbers.",
+        "If drug A was given mostly at the hospital with the sickest patients, its combined percent is pulled down. A third variable can hide or reverse an association.",
+        "The combined percent is the misleading one here.",
+        "This would make it less likely."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What could be different about who got each drug?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-2-2-quick",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-2",
+      "title": "Topic 2.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-2-2-q01",
+        "stats-2-2-q02",
+        "stats-2-2-q03"
+      ]
+    },
+    {
+      "id": "stats-2-2-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-2",
+      "title": "Summary Statistics for Two Categorical Variables topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-2-2-q04",
+        "stats-2-2-q05",
+        "stats-2-2-q06",
+        "stats-2-2-q07",
+        "stats-2-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "three-kinds": {
+      "id": "three-kinds",
+      "title": "Three kinds of relative frequency.",
+      "section": "three-kinds",
+      "topicId": "stats-2-2"
+    },
+    "find-the-group": {
+      "id": "find-the-group",
+      "title": "Find the group first.",
+      "section": "find-the-group",
+      "topicId": "stats-2-2"
+    },
+    "claims": {
+      "id": "claims",
+      "title": "Use them to make a claim.",
+      "section": "claims",
+      "topicId": "stats-2-2"
+    }
+  },
+  "assets": {}
+}

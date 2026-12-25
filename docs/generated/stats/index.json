@@ -4,13 +4,13 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
     "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show.",
-    "readyTopicCount": 13,
+    "readyTopicCount": 25,
     "previewTopics": [
       {
         "id": "stats-1-1",
@@ -301,19 +301,238 @@
       "number": 2,
       "title": "Probability, Random Variables, and Probability Distributions",
       "period": "AP Exam weighting 15–25%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+      "quizzes": [
+        {
+          "id": "stats-2-practice",
+          "courseId": "stats",
+          "unitId": "stats-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "stats-2-6",
+              "questionIds": [
+                "stats-2-6-q04"
+              ]
+            },
+            {
+              "topicId": "stats-2-10",
+              "questionIds": [
+                "stats-2-10-q04"
+              ]
+            },
+            {
+              "topicId": "stats-2-2",
+              "questionIds": [
+                "stats-2-2-q04"
+              ]
+            },
+            {
+              "topicId": "stats-2-11",
+              "questionIds": [
+                "stats-2-11-q04"
+              ]
+            },
+            {
+              "topicId": "stats-2-5",
+              "questionIds": [
+                "stats-2-5-q04"
+              ]
+            },
+            {
+              "topicId": "stats-2-8",
+              "questionIds": [
+                "stats-2-8-q04"
+              ]
+            },
+            {
+              "topicId": "stats-2-3",
+              "questionIds": [
+                "stats-2-3-q04"
+              ]
+            },
+            {
+              "topicId": "stats-2-12",
+              "questionIds": [
+                "stats-2-12-q04"
+              ]
+            },
+            {
+              "topicId": "stats-2-1",
+              "questionIds": [
+                "stats-2-1-q06"
+              ]
+            },
+            {
+              "topicId": "stats-2-7",
+              "questionIds": [
+                "stats-2-7-q04"
+              ]
+            },
+            {
+              "topicId": "stats-2-4",
+              "questionIds": [
+                "stats-2-4-q05"
+              ]
+            },
+            {
+              "topicId": "stats-2-9",
+              "questionIds": [
+                "stats-2-9-q04"
+              ]
+            },
+            {
+              "topicId": "stats-2-11",
+              "questionIds": [
+                "stats-2-11-q05"
+              ]
+            },
+            {
+              "topicId": "stats-2-6",
+              "questionIds": [
+                "stats-2-6-q06"
+              ]
+            },
+            {
+              "topicId": "stats-2-7",
+              "questionIds": [
+                "stats-2-7-q06"
+              ]
+            },
+            {
+              "topicId": "stats-2-10",
+              "questionIds": [
+                "stats-2-10-q06"
+              ]
+            },
+            {
+              "topicId": "stats-2-12",
+              "questionIds": [
+                "stats-2-12-q06"
+              ]
+            },
+            {
+              "topicId": "stats-2-5",
+              "questionIds": [
+                "stats-2-5-q07"
+              ]
+            },
+            {
+              "topicId": "stats-2-2",
+              "questionIds": [
+                "stats-2-2-q07"
+              ]
+            },
+            {
+              "topicId": "stats-2-9",
+              "questionIds": [
+                "stats-2-9-q08"
+              ]
+            },
+            {
+              "topicId": "stats-2-7",
+              "questionIds": [
+                "stats-2-7-q07"
+              ]
+            },
+            {
+              "topicId": "stats-2-12",
+              "questionIds": [
+                "stats-2-12-q08"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "stats-2-1-quiz",
+          "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+        },
+        {
+          "id": "stats-2-2-quiz",
+          "title": "Summary Statistics for Two Categorical Variables topic quiz"
+        },
+        {
+          "id": "stats-2-3-quiz",
+          "title": "Estimating Probabilities Using Simulation topic quiz"
+        },
+        {
+          "id": "stats-2-4-quiz",
+          "title": "Introduction to Probability topic quiz"
+        },
+        {
+          "id": "stats-2-5-quiz",
+          "title": "Mutually Exclusive Events topic quiz"
+        },
+        {
+          "id": "stats-2-6-quiz",
+          "title": "Conditional Probability topic quiz"
+        },
+        {
+          "id": "stats-2-7-quiz",
+          "title": "Independent Events and Unions of Events topic quiz"
+        },
+        {
+          "id": "stats-2-8-quiz",
+          "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+        },
+        {
+          "id": "stats-2-9-quiz",
+          "title": "Parameters of Random Variables topic quiz"
+        },
+        {
+          "id": "stats-2-10-quiz",
+          "title": "The Binomial Distribution topic quiz"
+        },
+        {
+          "id": "stats-2-11-quiz",
+          "title": "The Normal Distribution topic quiz"
+        },
+        {
+          "id": "stats-2-12-quiz",
+          "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+        }
+      ],
+      "topicCount": 12,
+      "firstTopic": {
+        "id": "stats-2-1",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "Two questions, one table, and three graphs that show if the answers go together."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "stats-2-frq-1",
+          "title": "Streaming and sleep",
+          "partCount": 6,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "stats-2-frq-2",
+          "title": "Checking the chips",
+          "partCount": 5,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

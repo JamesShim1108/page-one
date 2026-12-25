@@ -1,0 +1,492 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-2",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Summary Statistics for Two Categorical Variables",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The same 84 students can be 42%, 70%, or 68%. It depends on what you divide by."
+  },
+  "framework": null,
+  "contentRevision": "f9ba9a18666d037b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-2-2",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Summary Statistics for Two Categorical Variables",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-2-2-joint-relative-frequency",
+        "topicId": "stats-2-2",
+        "term": "Joint relative frequency",
+        "definition": "A cell count divided by the total for the whole table."
+      },
+      {
+        "id": "stats-2-2-marginal-relative-frequency",
+        "topicId": "stats-2-2",
+        "term": "Marginal relative frequency",
+        "definition": "A row or column total divided by the total for the whole table."
+      },
+      {
+        "id": "stats-2-2-conditional-relative-frequency",
+        "topicId": "stats-2-2",
+        "term": "Conditional relative frequency",
+        "definition": "A cell count divided by the total for its row or its column."
+      },
+      {
+        "id": "stats-2-2-conditional-distribution",
+        "topicId": "stats-2-2",
+        "term": "Conditional distribution",
+        "definition": "All of the conditional relative frequencies for one group. They add to 1."
+      }
+    ],
+    "sections": [
+      {
+        "id": "three-kinds",
+        "title": "Three kinds of relative frequency.",
+        "conceptTitle": "Three kinds of relative frequency.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Grade and favorite lunch of 200 students (made up for practice)",
+            "columns": [
+              "Grade",
+              "Pizza",
+              "Salad",
+              "Total"
+            ],
+            "rows": [
+              [
+                "9th",
+                "84",
+                "36",
+                "120"
+              ],
+              [
+                "12th",
+                "40",
+                "40",
+                "80"
+              ],
+              [
+                "Total",
+                "124",
+                "76",
+                "200"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "What do you divide by?",
+            "columns": [
+              "Kind",
+              "Divide",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Joint",
+                "A cell by the grand total",
+                "9th grade and pizza: 84/200 = 0.42"
+              ],
+              [
+                "Marginal",
+                "A row or column total by the grand total",
+                "Pizza: 124/200 = 0.62"
+              ],
+              [
+                "Conditional",
+                "A cell by its row or column total",
+                "Pizza among 9th graders: 84/120 = 0.70"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Marginal means at the edge",
+            "text": "The totals are in the margins of the table. That is where the name comes from."
+          }
+        ],
+        "takeaway": "Joint: a cell over everything. Marginal: an edge over everything. Conditional: a cell over one group."
+      },
+      {
+        "id": "find-the-group",
+        "title": "Find the group first.",
+        "conceptTitle": "Find the group first.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Words such as “of,” “among,” and “given” point to the group, and the group goes on the bottom. “What proportion of 9th graders chose pizza?” is 84/120. “What proportion of pizza lovers are in 9th grade?” is 84/124."
+          },
+          {
+            "type": "sort",
+            "title": "What goes on the bottom?",
+            "prompt": "Use the lunch table. Choose the number that you would divide by.",
+            "bins": [
+              "200",
+              "120",
+              "124"
+            ],
+            "items": [
+              {
+                "text": "Among 9th graders, the proportion who chose salad",
+                "bin": 1,
+                "why": "The group is 9th graders."
+              },
+              {
+                "text": "The proportion of all students who are in 12th grade and chose pizza",
+                "bin": 0,
+                "why": "The group is all students."
+              },
+              {
+                "text": "Of the students who chose pizza, the proportion in 12th grade",
+                "bin": 2,
+                "why": "The group is students who chose pizza."
+              },
+              {
+                "text": "The proportion of students who chose salad",
+                "bin": 0,
+                "why": "No group is named, so it is everyone."
+              }
+            ]
+          }
+        ],
+        "takeaway": "“Of” and “among” name the bottom number."
+      },
+      {
+        "id": "claims",
+        "title": "Use them to make a claim.",
+        "conceptTitle": "Use them to make a claim.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To look for an association, compare the same conditional relative frequency across groups. Here, 70% of 9th graders chose pizza, and 50% of 12th graders did. These are different, so grade and lunch are associated in this sample."
+          },
+          {
+            "type": "paragraph",
+            "text": "If there were no association, each group would match the marginal value. Then 62% of each grade would have chosen pizza."
+          },
+          {
+            "type": "callout",
+            "title": "Compare like with like",
+            "text": "Do not compare “70% of 9th graders chose pizza” with “68% of pizza lovers are 9th graders.” They have different groups on the bottom."
+          }
+        ],
+        "takeaway": "Same question, different groups, and then compare."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Medicine",
+        "title": "Two percents that people mix up",
+        "body": "A test finds 95% of people who have a disease. A person with a positive test may think that he has a 95% chance of having it. That is a different question.",
+        "transferQuestion": "What is the group in each of the two statements?",
+        "feedback": "In the first, the group is people who have the disease. In the second, it is people who have a positive test. If the disease is rare, most positive tests can come from healthy people, so the two percents can be far apart."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "The same 84 students can be 42%, 70%, or 68%. It depends on what you divide by.",
+    "minutes": 7,
+    "learningGoals": [
+      "2.2.A Calculate joint, marginal, and conditional relative frequencies from a two-way table.",
+      "2.2.B Compare these statistics to look for an association.",
+      "2.2.C Justify a claim about two categorical variables with these statistics."
+    ],
+    "bigIdea": "The hard part is never the division. It is choosing the number on the bottom.",
+    "context": "Conditional relative frequencies return in Topic 2.6 as conditional probability. Learn them well here."
+  },
+  "bankPath": "stats/banks/stats-2-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Statistics Unit 2 review",
+      "url": "https://fiveable.me/ap-stats/unit-2",
+      "note": "Checked for common mistakes, such as confusing mutually exclusive and independent events."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Statistics Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 12 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

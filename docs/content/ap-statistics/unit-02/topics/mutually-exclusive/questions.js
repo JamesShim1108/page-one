@@ -1,0 +1,148 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const books = stimulus(
+  table(
+    "Kind and format of 80 books on a shelf (made up for practice)",
+    ["Kind", "Paper", "Audio", "Total"],
+    [
+      ["Novel", "30", "10", "40"],
+      ["Cookbook", "24", "0", "24"],
+      ["Poetry", "12", "4", "16"],
+      ["Total", "66", "14", "80"],
+    ],
+  ),
+);
+
+export const bank = build("2.5", [
+  question(
+    "no-overlap",
+    4,
+    "easy",
+    "What does it mean for two events to be mutually exclusive?",
+    [
+      ["They cannot both happen.", null],
+      ["They have the same probability.", "Their probabilities can differ."],
+      [
+        "One does not affect the chance of the other.",
+        "This describes independent events.",
+      ],
+      ["One of them must happen.", "It is possible that neither happens."],
+    ],
+    "C",
+    "Their joint probability is 0.",
+    "Think of one card that is both a heart and a spade.",
+  ),
+  question(
+    "justify",
+    4,
+    "easy",
+    "One book is chosen at random. Which two events are mutually exclusive?",
+    [
+      ["Novel and audio", "There are 10 of these."],
+      ["Poetry and paper", "There are 12 of these."],
+      ["Cookbook and audio", null],
+      ["Novel and paper", "There are 30 of these."],
+    ],
+    "A",
+    "No book is both, so P(cookbook ∩ audio) = 0/80 = 0.",
+    "Look for a 0 in the table.",
+    books,
+  ),
+  question(
+    "add",
+    3,
+    "easy",
+    "Events A and B are mutually exclusive. P(A) = 0.35 and P(B) = 0.2. What is P(A or B)?",
+    [
+      ["0.07", "This multiplies the two."],
+      ["0.15", "This subtracts one from the other."],
+      ["0.45", "This is the probability that neither happens."],
+      ["0.55", null],
+    ],
+    "A",
+    "With no overlap, add: 0.35 + 0.2 = 0.55.",
+    "Is there anything to subtract?",
+  ),
+  question(
+    "no-overlap",
+    4,
+    "medium",
+    "A fair die is rolled once. Which pair of events is mutually exclusive?",
+    [
+      ["An odd number, and a number less than 4", "The numbers 1 and 3 are both."],
+      ["A multiple of 3, and a prime number", "The number 3 is both."],
+      ["An even number, and a 5", null],
+      ["A number greater than 2, and an even number", "The numbers 4 and 6 are both."],
+    ],
+    "B",
+    "The number 5 is odd, so it is never even.",
+    "Look for one number that is in both events.",
+  ),
+  question(
+    "add",
+    3,
+    "medium",
+    "One book is chosen at random. What is the probability that it is a cookbook or poetry?",
+    [
+      ["0.06", "This multiplies the two probabilities."],
+      ["0.50", null],
+      ["0.30", "This is the probability of a cookbook only."],
+      ["0.45", "This is the proportion that are on paper and one of these kinds."],
+    ],
+    "D",
+    "The two kinds do not overlap: 24/80 + 16/80 = 40/80.",
+    "Can one book be both?",
+    books,
+  ),
+  question(
+    "justify",
+    4,
+    "medium",
+    "P(A) = 0.6 and P(B) = 0.5. Can A and B be mutually exclusive?",
+    [
+      ["Yes, because each probability is less than 1.", "Their sum matters too."],
+      ["Yes, because the two probabilities are different.", "This does not matter."],
+      ["No, because P(A or B) would be greater than 1.", null],
+      [
+        "No, because each probability is at least 0.5.",
+        "Two events with probabilities of 0.5 can be mutually exclusive.",
+      ],
+    ],
+    "D",
+    "With no overlap, P(A or B) would be 0.6 + 0.5 = 1.1, which is impossible.",
+    "Suppose that they were. What would P(A or B) be?",
+  ),
+  question(
+    "justify",
+    4,
+    "hard",
+    "In a survey, 40% of people own a cat, 50% own a dog, and 30% own neither. Are owning a cat and owning a dog mutually exclusive in this group?",
+    [
+      [
+        "Yes, because the percents for cats and dogs add to less than 100%.",
+        "This makes it possible but does not make it true.",
+      ],
+      ["No, because 70% own at least one, and 40% + 50% is 90%.", null],
+      ["Yes, because a cat is not a dog.", "A person can own both."],
+      ["No, because more people own dogs than cats.", "This does not show an overlap."],
+    ],
+    "A",
+    "If there were no overlap, 90% would own at least one. Only 70% do, so 20% own both.",
+    "Compare the sum with the percent who own at least one.",
+  ),
+  question(
+    "no-overlap",
+    4,
+    "hard",
+    "A and B are mutually exclusive, and each has a probability greater than 0. If you learn that A happened, what is the probability of B?",
+    [
+      ["0", null],
+      ["P(B), as before", "This would be true if they were independent."],
+      ["1", "They cannot both happen."],
+      ["P(A) × P(B)", "This is the joint probability for independent events."],
+    ],
+    "B",
+    "If A happened, B cannot have. So the events are not independent.",
+    "Use what the words mean.",
+  ),
+]);

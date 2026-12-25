@@ -1,0 +1,617 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-2",
+    "courseId": "stats",
+    "number": 2,
+    "title": "Probability, Random Variables, and Probability Distributions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "quizzes": [
+      {
+        "id": "stats-2-practice",
+        "courseId": "stats",
+        "unitId": "stats-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-8",
+            "questionIds": [
+              "stats-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-3",
+            "questionIds": [
+              "stats-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-1",
+            "questionIds": [
+              "stats-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-4",
+            "questionIds": [
+              "stats-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-2-11",
+            "questionIds": [
+              "stats-2-11-q05"
+            ]
+          },
+          {
+            "topicId": "stats-2-6",
+            "questionIds": [
+              "stats-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-10",
+            "questionIds": [
+              "stats-2-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q06"
+            ]
+          },
+          {
+            "topicId": "stats-2-5",
+            "questionIds": [
+              "stats-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-2",
+            "questionIds": [
+              "stats-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-9",
+            "questionIds": [
+              "stats-2-9-q08"
+            ]
+          },
+          {
+            "topicId": "stats-2-7",
+            "questionIds": [
+              "stats-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-2-12",
+            "questionIds": [
+              "stats-2-12-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-2-1-quiz",
+        "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-2-quiz",
+        "title": "Summary Statistics for Two Categorical Variables topic quiz"
+      },
+      {
+        "id": "stats-2-3-quiz",
+        "title": "Estimating Probabilities Using Simulation topic quiz"
+      },
+      {
+        "id": "stats-2-4-quiz",
+        "title": "Introduction to Probability topic quiz"
+      },
+      {
+        "id": "stats-2-5-quiz",
+        "title": "Mutually Exclusive Events topic quiz"
+      },
+      {
+        "id": "stats-2-6-quiz",
+        "title": "Conditional Probability topic quiz"
+      },
+      {
+        "id": "stats-2-7-quiz",
+        "title": "Independent Events and Unions of Events topic quiz"
+      },
+      {
+        "id": "stats-2-8-quiz",
+        "title": "Introduction to Random Variables and Probability Distributions topic quiz"
+      },
+      {
+        "id": "stats-2-9-quiz",
+        "title": "Parameters of Random Variables topic quiz"
+      },
+      {
+        "id": "stats-2-10-quiz",
+        "title": "The Binomial Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-11-quiz",
+        "title": "The Normal Distribution topic quiz"
+      },
+      {
+        "id": "stats-2-12-quiz",
+        "title": "Sampling Distributions and the Central Limit Theorem topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "stats-2-1",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-2-frq-1",
+        "title": "Streaming and sleep",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-2-frq-2",
+        "title": "Checking the chips",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-2-6",
+    "courseId": "stats",
+    "unitId": "stats-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Conditional Probability",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "New information shrinks the group, and the probability changes with it."
+  },
+  "framework": null,
+  "contentRevision": "1117f875d9b8fe5d",
+  "questions": [
+    {
+      "id": "stats-2-6-q01",
+      "topicId": "stats-2-6",
+      "concept": "shrink",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "One of the days is chosen at random. What is P(late | stormy)?",
+      "choices": [
+        "0.18",
+        "0.60",
+        "0.72",
+        "0.25"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Look only at the 60 stormy days: 36/60 = 0.60.",
+      "choiceExplanations": [
+        "This divides by all 200 days.",
+        "Look only at the 60 stormy days: 36/60 = 0.60.",
+        "This is P(stormy | late).",
+        "This is P(late)."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What comes after the bar is the group.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Weather and flights at an airport on 200 days (made up for practice)",
+          "columns": [
+            "Weather",
+            "On time",
+            "Late",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Clear",
+              "126",
+              "14",
+              "140"
+            ],
+            [
+              "Stormy",
+              "24",
+              "36",
+              "60"
+            ],
+            [
+              "Total",
+              "150",
+              "50",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-6-q02",
+      "topicId": "stats-2-6",
+      "concept": "shrink",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "How is P(A | B) read?",
+      "choices": [
+        "The probability of A or B",
+        "The probability of A and B",
+        "The probability of B given A",
+        "The probability of A given B"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The bar means “given.”",
+      "choiceExplanations": [
+        "This is written P(A ∪ B).",
+        "This is written P(A ∩ B).",
+        "The event after the bar is the one that is given.",
+        "The bar means “given.”"
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Read from left to right.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-2-6-q03",
+      "topicId": "stats-2-6",
+      "concept": "multiply",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "P(A) = 0.4 and P(B | A) = 0.5. What is P(A ∩ B)?",
+      "choices": [
+        "0.20",
+        "0.90",
+        "0.80",
+        "0.10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "P(A ∩ B) = P(A) × P(B | A) = 0.4 × 0.5.",
+      "choiceExplanations": [
+        "P(A ∩ B) = P(A) × P(B | A) = 0.4 × 0.5.",
+        "This adds the two.",
+        "This divides one by the other.",
+        "This subtracts one from the other."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "“And” with a “given” means multiply.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-6-q04",
+      "topicId": "stats-2-6",
+      "concept": "shrink",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A flight on a randomly chosen day was late. What is the probability that the weather was clear?",
+      "choices": [
+        "0.10",
+        "0.07",
+        "0.28",
+        "0.70"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The group is the 50 late days, and 14 of them were clear: 14/50 = 0.28.",
+      "choiceExplanations": [
+        "This is P(late | clear).",
+        "This is P(clear and late).",
+        "The group is the 50 late days, and 14 of them were clear: 14/50 = 0.28.",
+        "This is P(clear)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which event do you already know about?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Weather and flights at an airport on 200 days (made up for practice)",
+          "columns": [
+            "Weather",
+            "On time",
+            "Late",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Clear",
+              "126",
+              "14",
+              "140"
+            ],
+            [
+              "Stormy",
+              "24",
+              "36",
+              "60"
+            ],
+            [
+              "Total",
+              "150",
+              "50",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-6-q05",
+      "topicId": "stats-2-6",
+      "concept": "multiply",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A drawer has 6 black socks and 4 white ones. Two are taken at random without putting the first one back. What is the probability that both are white?",
+      "choices": [
+        "0.16",
+        "0.40",
+        "0.33",
+        "0.13"
+      ],
+      "correctAnswer": 3,
+      "explanation": "4/10 × 3/9 = 12/90, or about 0.13.",
+      "choiceExplanations": [
+        "This is 4/10 × 4/10. One white sock is gone after the first draw.",
+        "This is the probability for the first sock only.",
+        "This is the probability for the second sock given the first.",
+        "4/10 × 3/9 = 12/90, or about 0.13."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many socks are left for the second draw, and how many are white?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-6-q06",
+      "topicId": "stats-2-6",
+      "concept": "tree",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Machine 1 makes 70% of a factory’s bolts, and 2% of them are bad. Machine 2 makes the rest, and 5% of them are bad. What is the probability that a random bolt is bad?",
+      "choices": [
+        "0.070",
+        "0.029",
+        "0.035",
+        "0.014"
+      ],
+      "correctAnswer": 1,
+      "explanation": "0.70(0.02) + 0.30(0.05) = 0.014 + 0.015 = 0.029.",
+      "choiceExplanations": [
+        "This adds 2% and 5% without the shares of each machine.",
+        "0.70(0.02) + 0.30(0.05) = 0.014 + 0.015 = 0.029.",
+        "This is the mean of 2% and 5%, but the machines do not make equal shares.",
+        "This is only the path through machine 1."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Two paths lead to a bad bolt.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-6-q07",
+      "topicId": "stats-2-6",
+      "concept": "tree",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "A bolt from the factory with two machines is bad. Machine 1 makes 70% of the bolts, with 2% bad, and machine 2 makes 30%, with 5% bad. What is the probability that machine 2 made it?",
+      "choices": [
+        "0.52",
+        "0.05",
+        "0.30",
+        "0.015"
+      ],
+      "correctAnswer": 0,
+      "explanation": "P(bad) = 0.014 + 0.015 = 0.029, and 0.015/0.029 is about 0.52.",
+      "choiceExplanations": [
+        "P(bad) = 0.014 + 0.015 = 0.029, and 0.015/0.029 is about 0.52.",
+        "This is P(bad | machine 2).",
+        "This is P(machine 2) before you know that the bolt is bad.",
+        "This is P(machine 2 and bad)."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Divide one path by all of the paths that end in “bad.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-2-6-q08",
+      "topicId": "stats-2-6",
+      "concept": "shrink",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "In a city, 90% of drivers in accidents were wearing seat belts. A driver says, “So it is safer not to wear one.” What is the best response?",
+      "choices": [
+        "The driver is right, because 90% is much more than 10%.",
+        "The driver is wrong, because the 90% must be a mistake.",
+        "The 90% is about drivers in accidents, not the risk for those who wear belts.",
+        "The 90% shows that seat belts prevent most accidents."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It is P(belt | accident). To judge safety, you need the chance of injury given a belt and given no belt. If nearly everybody wears one, most drivers in accidents will too.",
+      "choiceExplanations": [
+        "This compares the wrong groups.",
+        "It can be correct.",
+        "It is P(belt | accident). To judge safety, you need the chance of injury given a belt and given no belt. If nearly everybody wears one, most drivers in accidents will too.",
+        "The number says nothing about preventing accidents."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is the group for the 90%?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-2-6-quick",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-6",
+      "title": "Topic 2.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-2-6-q01",
+        "stats-2-6-q02",
+        "stats-2-6-q03"
+      ]
+    },
+    {
+      "id": "stats-2-6-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-6",
+      "title": "Conditional Probability topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-2-6-q04",
+        "stats-2-6-q05",
+        "stats-2-6-q06",
+        "stats-2-6-q07",
+        "stats-2-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "shrink": {
+      "id": "shrink",
+      "title": "Shrink the group.",
+      "section": "shrink",
+      "topicId": "stats-2-6"
+    },
+    "multiply": {
+      "id": "multiply",
+      "title": "Go the other way: multiply.",
+      "section": "multiply",
+      "topicId": "stats-2-6"
+    },
+    "tree": {
+      "id": "tree",
+      "title": "Draw a tree.",
+      "section": "tree",
+      "topicId": "stats-2-6"
+    }
+  },
+  "assets": {}
+}
