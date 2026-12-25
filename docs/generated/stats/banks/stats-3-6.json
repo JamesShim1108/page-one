@@ -1,0 +1,565 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-6",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 6,
+    "code": "3.6",
+    "title": "p-Values",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "If nothing special is going on, how often would you see something like this?"
+  },
+  "framework": null,
+  "contentRevision": "b40efff29f50d9cb",
+  "questions": [
+    {
+      "id": "stats-3-6-q01",
+      "topicId": "stats-3-6",
+      "concept": "what-it-is",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Which question does a p-value answer?",
+      "choices": [
+        "How likely is it that the null hypothesis is true?",
+        "If the null is true, how likely is a result this extreme?",
+        "How large is the difference between the groups?",
+        "How many people should be in the sample?"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It measures how surprising the data would be if nothing were going on.",
+      "choiceExplanations": [
+        "The p-value assumes that it is true.",
+        "It measures how surprising the data would be if nothing were going on.",
+        "A p-value does not measure size.",
+        "This is decided before the study."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the word “if.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-6-q02",
+      "topicId": "stats-3-6",
+      "concept": "which-tail",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Which p-value gives the strongest evidence against the null hypothesis?",
+      "choices": [
+        "0.51",
+        "0.20",
+        "0.049",
+        "0.003"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The smaller the p-value, the more surprising the data would be if the null were true.",
+      "choiceExplanations": [
+        "This result would be very ordinary.",
+        "This would happen one time in five.",
+        "This is fairly strong, but another is smaller.",
+        "The smaller the p-value, the more surprising the data would be if the null were true."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which result would be the rarest?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-6-q03",
+      "topicId": "stats-3-6",
+      "concept": "what-it-is",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "In a simulation of a true null hypothesis, 18 of 600 samples gave a result at least as extreme as the one observed. What is the p-value?",
+      "choices": [
+        "0.03",
+        "0.18",
+        "0.30",
+        "0.97"
+      ],
+      "correctAnswer": 0,
+      "explanation": "18/600 = 0.03.",
+      "choiceExplanations": [
+        "18/600 = 0.03.",
+        "Divide 18 by 600.",
+        "The decimal point is in the wrong place.",
+        "This is the share of samples that were less extreme."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What fraction of the simulated samples were as extreme?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-6-q04",
+      "topicId": "stats-3-6",
+      "concept": "which-tail",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A test of H₀: p = 0.30 against Hₐ: p ≠ 0.30 gives z = 2.0. The area to the right of 2.0 is about 0.023. What is the p-value?",
+      "choices": [
+        "0.023",
+        "0.012",
+        "0.046",
+        "0.954"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The alternative is two-sided, so results as far below 0.30 count too: 2(0.023) = 0.046.",
+      "choiceExplanations": [
+        "This counts only one tail.",
+        "This cuts the area in half instead of doubling it.",
+        "The alternative is two-sided, so results as far below 0.30 count too: 2(0.023) = 0.046.",
+        "This is the area in the middle."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many tails does ≠ use?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-6-q05",
+      "topicId": "stats-3-6",
+      "concept": "say-it",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A test of whether more than 40% of a town’s adults own a dog has a p-value of 0.12. Which is the best interpretation?",
+      "choices": [
+        "There is a 12% chance that 40% of adults own a dog.",
+        "If 40% of adults own a dog, a sample proportion this high or higher would occur about 12% of the time.",
+        "About 12% of the adults in the town own a dog.",
+        "If more than 40% own a dog, the test will be wrong 12% of the time."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It assumes the null, gives the direction, and is in context.",
+      "choiceExplanations": [
+        "A p-value is not the probability of the null.",
+        "It assumes the null, gives the direction, and is in context.",
+        "The p-value is not an estimate of p.",
+        "The p-value assumes the null and not the alternative."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Check that it starts with the null.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-6-q06",
+      "topicId": "stats-3-6",
+      "concept": "say-it",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A p-value is 0.74. What can you conclude?",
+      "choices": [
+        "The null hypothesis is true.",
+        "The alternative hypothesis is false.",
+        "The null has a 74% chance of being true.",
+        "The data are consistent with the null hypothesis."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A result like this would be common if the null were true, so there is no convincing evidence against it.",
+      "choiceExplanations": [
+        "A test never proves the null.",
+        "It might be true, but these data do not show it.",
+        "A p-value is not a probability about a hypothesis.",
+        "A result like this would be common if the null were true, so there is no convincing evidence against it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What does “not guilty” mean?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-6-q07",
+      "topicId": "stats-3-6",
+      "concept": "what-it-is",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A coin is flipped 100 times and lands heads 61 times. Which event is used for the p-value in a test of Hₐ: p > 0.5?",
+      "choices": [
+        "61 or more heads, if the coin is fair",
+        "Exactly 61 heads, if the coin is fair",
+        "61 or more heads, if the coin favors heads",
+        "39 or fewer heads, or 61 or more, if the coin is fair"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It assumes that the null is true and counts results as far as 61, or farther, in the direction of Hₐ.",
+      "choiceExplanations": [
+        "It assumes that the null is true and counts results as far as 61, or farther, in the direction of Hₐ.",
+        "“At least as extreme” includes higher counts.",
+        "The p-value assumes the null and not the alternative.",
+        "This would be right for a two-sided alternative."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which way does Hₐ point?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-6-q08",
+      "topicId": "stats-3-6",
+      "concept": "which-tail",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "For the same data, a one-sided test gives a p-value of 0.04, and the sample proportion is on the side that Hₐ predicts. What would a two-sided test give?",
+      "choices": [
+        "0.02",
+        "0.04",
+        "0.08",
+        "0.96"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It doubles, because results just as far on the other side count as well.",
+      "choiceExplanations": [
+        "The two-sided p-value is larger and not smaller.",
+        "The two-sided test counts a second tail.",
+        "It doubles, because results just as far on the other side count as well.",
+        "This is one minus the one-sided p-value."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Add the matching area in the other tail.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-3-6-quick",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-6",
+      "title": "Topic 3.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-3-6-q01",
+        "stats-3-6-q02",
+        "stats-3-6-q03"
+      ]
+    },
+    {
+      "id": "stats-3-6-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-6",
+      "title": "p-Values topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-3-6-q04",
+        "stats-3-6-q05",
+        "stats-3-6-q06",
+        "stats-3-6-q07",
+        "stats-3-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "what-it-is": {
+      "id": "what-it-is",
+      "title": "What a p-value is.",
+      "section": "what-it-is",
+      "topicId": "stats-3-6"
+    },
+    "which-tail": {
+      "id": "which-tail",
+      "title": "Which tail?",
+      "section": "which-tail",
+      "topicId": "stats-3-6"
+    },
+    "say-it": {
+      "id": "say-it",
+      "title": "Say it right.",
+      "section": "say-it",
+      "topicId": "stats-3-6"
+    }
+  },
+  "assets": {}
+}

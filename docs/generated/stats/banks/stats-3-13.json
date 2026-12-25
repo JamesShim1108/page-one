@@ -1,0 +1,565 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-13",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 13,
+    "code": "3.13",
+    "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Measure the gap in standard errors, find the p-value, and answer the question about both groups."
+  },
+  "framework": null,
+  "contentRevision": "00af7559132c15f4",
+  "questions": [
+    {
+      "id": "stats-3-13-q01",
+      "topicId": "stats-3-13",
+      "concept": "calculate",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "In a two-sample z-test, the difference in sample proportions is 0.12, and the pooled standard error is 0.05. What is z?",
+      "choices": [
+        "0.006",
+        "0.17",
+        "2.4",
+        "0.42"
+      ],
+      "correctAnswer": 2,
+      "explanation": "z = 0.12/0.05 = 2.4.",
+      "choiceExplanations": [
+        "This is 0.12 × 0.05.",
+        "This is 0.12 + 0.05.",
+        "z = 0.12/0.05 = 2.4.",
+        "This divides the wrong way."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How many standard errors is 0.12?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-13-q02",
+      "topicId": "stats-3-13",
+      "concept": "interpret",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "A two-sample z-test gives a p-value of 0.30, and α = 0.05. What is the conclusion?",
+      "choices": [
+        "There is convincing evidence of a difference.",
+        "The two population proportions must be equal.",
+        "The two sample proportions are equal to each other.",
+        "There is not convincing evidence of a difference."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The p-value is large, so we fail to reject the null.",
+      "choiceExplanations": [
+        "0.30 is greater than 0.05.",
+        "A test does not prove the null.",
+        "They may differ, but not by enough.",
+        "The p-value is large, so we fail to reject the null."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare 0.30 with 0.05.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-13-q03",
+      "topicId": "stats-3-13",
+      "concept": "test-interval",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "You want to know how large the difference between two proportions might be. What should you calculate?",
+      "choices": [
+        "A confidence interval",
+        "A p-value",
+        "A pooled proportion",
+        "A significance level"
+      ],
+      "correctAnswer": 0,
+      "explanation": "An interval gives a range of plausible differences.",
+      "choiceExplanations": [
+        "An interval gives a range of plausible differences.",
+        "It does not measure size.",
+        "This is one estimate for both groups.",
+        "This is chosen and not calculated."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which one gives a range?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-13-q04",
+      "topicId": "stats-3-13",
+      "concept": "calculate",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Group 1 has 50 successes in 100, and group 2 has 30 in 100. Which expression is the pooled standard error?",
+      "choices": [
+        "√(0.5 × 0.5/100 + 0.3 × 0.7/100)",
+        "√(0.4 × 0.6 × (1/100 + 1/100))",
+        "√(0.4 × 0.6/100)",
+        "√(0.2 × 0.8 × (1/100 + 1/100))"
+      ],
+      "correctAnswer": 1,
+      "explanation": "p̂c = 80/200 = 0.4.",
+      "choiceExplanations": [
+        "This is the unpooled standard error, for an interval.",
+        "p̂c = 80/200 = 0.4.",
+        "This leaves out one of the samples.",
+        "0.2 is the difference and not the pooled proportion."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find p̂c first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-13-q05",
+      "topicId": "stats-3-13",
+      "concept": "interpret",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A test compares the proportions of cats and dogs that are adopted within a week, with Hₐ: p₁ ≠ p₂. The p-value is 0.04. Which is the best interpretation?",
+      "choices": [
+        "There is a 4% chance that cats and dogs are adopted at the same rate.",
+        "If the two rates were equal, a difference at least this large in either direction would occur about 4% of the time.",
+        "The proportions of cats and of dogs that are adopted within a week differ by 4 percentage points.",
+        "If the two rates were different, this result would occur about 4% of the time in studies like this one."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It assumes the null, and “either direction” fits the two-sided alternative.",
+      "choiceExplanations": [
+        "A p-value is not the probability of the null.",
+        "It assumes the null, and “either direction” fits the two-sided alternative.",
+        "The p-value is not the difference.",
+        "The p-value assumes that they are equal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Begin with “if the two rates were equal.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-13-q06",
+      "topicId": "stats-3-13",
+      "concept": "test-interval",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A 95% interval for p₁ − p₂ is (0.04, 0.18). What would a two-sided test of H₀: p₁ = p₂ at α = 0.05 most likely show?",
+      "choices": [
+        "It would reject H₀, because 0 is not in the interval.",
+        "It would fail to reject H₀, because 0 is not in the interval.",
+        "It would reject H₀, because 0.18 is greater than 0.05.",
+        "It would fail to reject H₀, because the interval is narrow."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Zero is not a plausible difference.",
+      "choiceExplanations": [
+        "Zero is not a plausible difference.",
+        "Leaving out 0 is evidence of a difference.",
+        "The ends of the interval are not compared with α.",
+        "Width does not decide this."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Where is 0?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-13-q07",
+      "topicId": "stats-3-13",
+      "concept": "interpret",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "Two random samples show that a greater proportion of coffee drinkers than of other adults sleep poorly, with a p-value of 0.001. Which conclusion is justified?",
+      "choices": [
+        "Coffee causes poor sleep in adults.",
+        "Coffee drinkers in the samples slept poorly, but nothing can be said about others.",
+        "Poor sleep causes adults to drink coffee.",
+        "There is convincing evidence that a greater proportion of coffee drinkers sleep poorly."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Random samples allow a claim about the two populations. Without random assignment, we cannot say what causes the difference.",
+      "choiceExplanations": [
+        "Nobody was assigned at random to drink coffee.",
+        "Random samples let us speak about the populations.",
+        "This might be true, but this study cannot show it.",
+        "Random samples allow a claim about the two populations. Without random assignment, we cannot say what causes the difference."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Was there random assignment?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-13-q08",
+      "topicId": "stats-3-13",
+      "concept": "calculate",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "Two studies find the same difference, 0.06, with about the same pooled proportion. Study A had 100 people in each group, and Study B had 900. How do their z-statistics compare?",
+      "choices": [
+        "They are equal, because the differences are equal.",
+        "B’s is 9 times as large.",
+        "B’s is 3 times as large.",
+        "A’s is 3 times as large."
+      ],
+      "correctAnswer": 2,
+      "explanation": "With 9 times as many people, the standard error is 1/√9 = 1/3 as large, so z is 3 times as large.",
+      "choiceExplanations": [
+        "The standard errors are not equal.",
+        "n is under a square root.",
+        "With 9 times as many people, the standard error is 1/√9 = 1/3 as large, so z is 3 times as large.",
+        "The larger study has the smaller standard error, so its z is larger."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How does the standard error change with n?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-3-13-quick",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-13",
+      "title": "Topic 3.13 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-3-13-q01",
+        "stats-3-13-q02",
+        "stats-3-13-q03"
+      ]
+    },
+    {
+      "id": "stats-3-13-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-13",
+      "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-3-13-q04",
+        "stats-3-13-q05",
+        "stats-3-13-q06",
+        "stats-3-13-q07",
+        "stats-3-13-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "calculate": {
+      "id": "calculate",
+      "title": "Calculate z.",
+      "section": "calculate",
+      "topicId": "stats-3-13"
+    },
+    "interpret": {
+      "id": "interpret",
+      "title": "Interpret and conclude.",
+      "section": "interpret",
+      "topicId": "stats-3-13"
+    },
+    "test-interval": {
+      "id": "test-interval",
+      "title": "The test and the interval.",
+      "section": "test-interval",
+      "topicId": "stats-3-13"
+    }
+  },
+  "assets": {}
+}

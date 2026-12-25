@@ -1,0 +1,862 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-2",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Sampling Distributions for Sample Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Every random sample gives a different p-hat. Together, they make a pattern that you can predict."
+  },
+  "framework": null,
+  "contentRevision": "61a4ae412736248d",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-3-2",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Sampling Distributions for Sample Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-3-2-sampling-distribution-of-p",
+        "topicId": "stats-3-2",
+        "term": "Sampling distribution of p̂",
+        "definition": "The distribution of the sample proportion over all random samples of one size."
+      },
+      {
+        "id": "stats-3-2-standard-deviation-of-p",
+        "topicId": "stats-3-2",
+        "term": "Standard deviation of p̂",
+        "definition": "The typical distance between p̂ and p, equal to √(p(1 − p)/n)."
+      },
+      {
+        "id": "stats-3-2-10-condition",
+        "topicId": "stats-3-2",
+        "term": "10% condition",
+        "definition": "The sample is less than 10% of the population, when sampling without replacement."
+      },
+      {
+        "id": "stats-3-2-large-counts-condition",
+        "topicId": "stats-3-2",
+        "term": "Large counts condition",
+        "definition": "At least 10 expected successes and 10 expected failures."
+      }
+    ],
+    "sections": [
+      {
+        "id": "center-spread",
+        "title": "Center and spread.",
+        "conceptTitle": "Center and spread.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose that 30% of all students at a large school walk there, so p = 0.30. You take a random sample of 84 students and find p̂. Then you do it again, 1,000 times."
+          },
+          {
+            "type": "graph",
+            "caption": "Students who walk, in 1,000 random samples of 84 (simulated)",
+            "alt": "Histogram of the number who walk in each of 1,000 samples of 84 students, from 14 to 39. It is shaped like a bell and centered at about 25.",
+            "window": {
+              "x": [
+                11.5,
+                44.5
+              ],
+              "y": [
+                0,
+                370
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 13,
+                  "label": "13"
+                },
+                {
+                  "at": 16,
+                  "label": "16"
+                },
+                {
+                  "at": 19,
+                  "label": "19"
+                },
+                {
+                  "at": 22,
+                  "label": "22"
+                },
+                {
+                  "at": 25,
+                  "label": "25"
+                },
+                {
+                  "at": 28,
+                  "label": "28"
+                },
+                {
+                  "at": 31,
+                  "label": "31"
+                },
+                {
+                  "at": 34,
+                  "label": "34"
+                },
+                {
+                  "at": 37,
+                  "label": "37"
+                },
+                {
+                  "at": 40,
+                  "label": "40"
+                }
+              ],
+              "y": [
+                {
+                  "at": 100,
+                  "label": "100"
+                },
+                {
+                  "at": 200,
+                  "label": "200"
+                },
+                {
+                  "at": 300,
+                  "label": "300"
+                }
+              ]
+            },
+            "axisLabels": {
+              "x": "number who walk",
+              "y": "count"
+            },
+            "segments": [
+              {
+                "from": [
+                  13,
+                  0
+                ],
+                "to": [
+                  40,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  13,
+                  0
+                ],
+                "to": [
+                  13,
+                  7
+                ]
+              },
+              {
+                "from": [
+                  13,
+                  7
+                ],
+                "to": [
+                  16,
+                  7
+                ]
+              },
+              {
+                "from": [
+                  16,
+                  0
+                ],
+                "to": [
+                  16,
+                  7
+                ]
+              },
+              {
+                "from": [
+                  16,
+                  0
+                ],
+                "to": [
+                  16,
+                  47
+                ]
+              },
+              {
+                "from": [
+                  16,
+                  47
+                ],
+                "to": [
+                  19,
+                  47
+                ]
+              },
+              {
+                "from": [
+                  19,
+                  0
+                ],
+                "to": [
+                  19,
+                  47
+                ]
+              },
+              {
+                "from": [
+                  19,
+                  0
+                ],
+                "to": [
+                  19,
+                  144
+                ]
+              },
+              {
+                "from": [
+                  19,
+                  144
+                ],
+                "to": [
+                  22,
+                  144
+                ]
+              },
+              {
+                "from": [
+                  22,
+                  0
+                ],
+                "to": [
+                  22,
+                  144
+                ]
+              },
+              {
+                "from": [
+                  22,
+                  0
+                ],
+                "to": [
+                  22,
+                  245
+                ]
+              },
+              {
+                "from": [
+                  22,
+                  245
+                ],
+                "to": [
+                  25,
+                  245
+                ]
+              },
+              {
+                "from": [
+                  25,
+                  0
+                ],
+                "to": [
+                  25,
+                  245
+                ]
+              },
+              {
+                "from": [
+                  25,
+                  0
+                ],
+                "to": [
+                  25,
+                  270
+                ]
+              },
+              {
+                "from": [
+                  25,
+                  270
+                ],
+                "to": [
+                  28,
+                  270
+                ]
+              },
+              {
+                "from": [
+                  28,
+                  0
+                ],
+                "to": [
+                  28,
+                  270
+                ]
+              },
+              {
+                "from": [
+                  28,
+                  0
+                ],
+                "to": [
+                  28,
+                  186
+                ]
+              },
+              {
+                "from": [
+                  28,
+                  186
+                ],
+                "to": [
+                  31,
+                  186
+                ]
+              },
+              {
+                "from": [
+                  31,
+                  0
+                ],
+                "to": [
+                  31,
+                  186
+                ]
+              },
+              {
+                "from": [
+                  31,
+                  0
+                ],
+                "to": [
+                  31,
+                  81
+                ]
+              },
+              {
+                "from": [
+                  31,
+                  81
+                ],
+                "to": [
+                  34,
+                  81
+                ]
+              },
+              {
+                "from": [
+                  34,
+                  0
+                ],
+                "to": [
+                  34,
+                  81
+                ]
+              },
+              {
+                "from": [
+                  34,
+                  0
+                ],
+                "to": [
+                  34,
+                  17
+                ]
+              },
+              {
+                "from": [
+                  34,
+                  17
+                ],
+                "to": [
+                  37,
+                  17
+                ]
+              },
+              {
+                "from": [
+                  37,
+                  0
+                ],
+                "to": [
+                  37,
+                  17
+                ]
+              },
+              {
+                "from": [
+                  37,
+                  0
+                ],
+                "to": [
+                  37,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  37,
+                  3
+                ],
+                "to": [
+                  40,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  40,
+                  0
+                ],
+                "to": [
+                  40,
+                  3
+                ]
+              }
+            ],
+            "interactive": false,
+            "height": 240
+          },
+          {
+            "type": "paragraph",
+            "text": "The center is about 25 students, and 25/84 is about 0.30. The sample proportions gather around p."
+          },
+          {
+            "type": "table",
+            "caption": "The two formulas",
+            "columns": [
+              "For p̂",
+              "Formula",
+              "Here"
+            ],
+            "rows": [
+              [
+                "Mean",
+                "p",
+                "0.30"
+              ],
+              [
+                "Standard deviation",
+                "√(p(1 − p)/n)",
+                "√(0.30 × 0.70/84) = 0.05"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "So most samples of 84 will give a p̂ within 0.05 of 0.30, and nearly all will be within 0.10."
+          }
+        ],
+        "takeaway": "Center: p. Spread: √(p(1 − p)/n)."
+      },
+      {
+        "id": "conditions",
+        "title": "Three conditions.",
+        "conceptTitle": "Three conditions.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Check before you calculate",
+            "columns": [
+              "Condition",
+              "What to check",
+              "Why"
+            ],
+            "rows": [
+              [
+                "Random",
+                "The data come from a random sample",
+                "So that p̂ is unbiased"
+              ],
+              [
+                "10%",
+                "n is less than 10% of the population, when you sample without replacement",
+                "So that the formula for the standard deviation works"
+              ],
+              [
+                "Normal (large counts)",
+                "np ≥ 10 and n(1 − p) ≥ 10",
+                "So that the shape is close to normal"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Is the shape close to normal?",
+            "prompt": "Multiply. Both counts must be at least 10.",
+            "bins": [
+              "Approximately normal",
+              "Not normal enough"
+            ],
+            "items": [
+              {
+                "text": "n = 50, p = 0.40",
+                "bin": 0,
+                "why": "The counts are 20 and 30."
+              },
+              {
+                "text": "n = 50, p = 0.10",
+                "bin": 1,
+                "why": "The counts are 5 and 45, and 5 is too small."
+              },
+              {
+                "text": "n = 200, p = 0.95",
+                "bin": 0,
+                "why": "The counts are 190 and 10. Ten is just enough."
+              },
+              {
+                "text": "n = 30, p = 0.80",
+                "bin": 1,
+                "why": "The counts are 24 and 6."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Expected successes and failures",
+            "text": "“np” is the number of successes that you expect, and “n(1 − p)” is the number of failures. You need at least 10 of each."
+          }
+        ],
+        "takeaway": "Random, 10%, and at least 10 of each."
+      },
+      {
+        "id": "probability",
+        "title": "How surprising is this sample?",
+        "conceptTitle": "How surprising is this sample?",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "Find P(p̂ > 0.40) for the walkers",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Check the conditions: 84 × 0.30 = 25.2 and 84 × 0.70 = 58.8, and both are at least 10",
+              "Find the mean, 0.30, and the standard deviation, 0.05",
+              "Find z = (0.40 − 0.30)/0.05 = 2",
+              "Find the area above z = 2, which is about 0.023"
+            ],
+            "why": "If p really is 0.30, only about 2 samples in 100 would have more than 40% who walk. If you got such a sample, you might begin to doubt that p is 0.30. This is the idea behind a significance test."
+          }
+        ],
+        "takeaway": "Center, spread, z-score, area."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Think",
+        "title": "Four times the sample",
+        "body": "With n = 84, the standard deviation of p̂ was 0.05.",
+        "transferQuestion": "What would it be with a sample four times as large, and what does this cost?",
+        "feedback": "With n = 336, it is √(0.21/336) = 0.025, which is half as large. You have to ask four times as many people to cut the spread in half, because n is under a square root."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Every random sample gives a different p-hat. Together, they make a pattern that you can predict.",
+    "minutes": 7,
+    "learningGoals": [
+      "3.2.A Calculate the mean and standard deviation of a sampling distribution for a sample proportion.",
+      "3.2.B Determine if the sampling distribution of a sample proportion is approximately normal.",
+      "3.2.C Interpret probabilities and parameters for a sampling distribution of a sample proportion."
+    ],
+    "bigIdea": "If you know p and n, you know which values of p̂ are ordinary and which are surprising.",
+    "context": "Every interval and test in this unit rests on this one distribution."
+  },
+  "bankPath": "stats/banks/stats-3-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Statistics Unit 3 review",
+      "url": "https://fiveable.me/ap-stats/unit-3",
+      "note": "Checked for common mistakes, such as using the wrong proportion in the standard error."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Statistics Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 15 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

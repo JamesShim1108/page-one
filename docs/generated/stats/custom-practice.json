@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "courseId": "stats",
-  "revision": "a8bcd65265b2fdb4",
+  "revision": "81764bc97e4eb03f",
   "pools": [
     {
       "id": "stats-1-1:stats-1-1-quiz",
@@ -384,6 +384,239 @@
       "questionIds": [
         "stats-2-12-q05",
         "stats-2-12-q07"
+      ]
+    },
+    {
+      "id": "stats-3-1:stats-3-1-quiz",
+      "quizId": "stats-3-1-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-1",
+      "code": "3.1",
+      "title": "Estimators",
+      "bankPath": "stats/banks/stats-3-1.json",
+      "questionIds": [
+        "stats-3-1-q05",
+        "stats-3-1-q06",
+        "stats-3-1-q07",
+        "stats-3-1-q08"
+      ]
+    },
+    {
+      "id": "stats-3-2:stats-3-2-quiz",
+      "quizId": "stats-3-2-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-2",
+      "code": "3.2",
+      "title": "Sampling Distributions for Sample Proportions",
+      "bankPath": "stats/banks/stats-3-2.json",
+      "questionIds": [
+        "stats-3-2-q04",
+        "stats-3-2-q06",
+        "stats-3-2-q07",
+        "stats-3-2-q08"
+      ]
+    },
+    {
+      "id": "stats-3-3:stats-3-3-quiz",
+      "quizId": "stats-3-3-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-3",
+      "code": "3.3",
+      "title": "Constructing a Confidence Interval for a Population Proportion",
+      "bankPath": "stats/banks/stats-3-3.json",
+      "questionIds": [
+        "stats-3-3-q05",
+        "stats-3-3-q06",
+        "stats-3-3-q08"
+      ]
+    },
+    {
+      "id": "stats-3-4:stats-3-4-quiz",
+      "quizId": "stats-3-4-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-4",
+      "code": "3.4",
+      "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
+      "bankPath": "stats/banks/stats-3-4.json",
+      "questionIds": [
+        "stats-3-4-q06",
+        "stats-3-4-q07",
+        "stats-3-4-q08"
+      ]
+    },
+    {
+      "id": "stats-3-5:stats-3-5-quiz",
+      "quizId": "stats-3-5-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-5",
+      "code": "3.5",
+      "title": "Setting Up a Test for a Population Proportion",
+      "bankPath": "stats/banks/stats-3-5.json",
+      "questionIds": [
+        "stats-3-5-q05",
+        "stats-3-5-q06",
+        "stats-3-5-q07",
+        "stats-3-5-q08"
+      ]
+    },
+    {
+      "id": "stats-3-6:stats-3-6-quiz",
+      "quizId": "stats-3-6-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-6",
+      "code": "3.6",
+      "title": "p-Values",
+      "bankPath": "stats/banks/stats-3-6.json",
+      "questionIds": [
+        "stats-3-6-q04",
+        "stats-3-6-q07",
+        "stats-3-6-q08"
+      ]
+    },
+    {
+      "id": "stats-3-7:stats-3-7-quiz",
+      "quizId": "stats-3-7-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-7",
+      "code": "3.7",
+      "title": "Carrying Out a Test for a Population Proportion",
+      "bankPath": "stats/banks/stats-3-7.json",
+      "questionIds": [
+        "stats-3-7-q04",
+        "stats-3-7-q06",
+        "stats-3-7-q07"
+      ]
+    },
+    {
+      "id": "stats-3-8:stats-3-8-quiz",
+      "quizId": "stats-3-8-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-8",
+      "code": "3.8",
+      "title": "Potential Errors When Performing Tests",
+      "bankPath": "stats/banks/stats-3-8.json",
+      "questionIds": [
+        "stats-3-8-q05",
+        "stats-3-8-q07",
+        "stats-3-8-q08"
+      ]
+    },
+    {
+      "id": "stats-3-9:stats-3-9-quiz",
+      "quizId": "stats-3-9-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-9",
+      "code": "3.9",
+      "title": "Sampling Distributions for the Difference Between Sample Proportions",
+      "bankPath": "stats/banks/stats-3-9.json",
+      "questionIds": [
+        "stats-3-9-q05",
+        "stats-3-9-q06",
+        "stats-3-9-q07",
+        "stats-3-9-q08"
+      ]
+    },
+    {
+      "id": "stats-3-10:stats-3-10-quiz",
+      "quizId": "stats-3-10-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-10",
+      "code": "3.10",
+      "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
+      "bankPath": "stats/banks/stats-3-10.json",
+      "questionIds": [
+        "stats-3-10-q05",
+        "stats-3-10-q06",
+        "stats-3-10-q07",
+        "stats-3-10-q08"
+      ]
+    },
+    {
+      "id": "stats-3-11:stats-3-11-quiz",
+      "quizId": "stats-3-11-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-11",
+      "code": "3.11",
+      "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+      "bankPath": "stats/banks/stats-3-11.json",
+      "questionIds": [
+        "stats-3-11-q05",
+        "stats-3-11-q06",
+        "stats-3-11-q07",
+        "stats-3-11-q08"
+      ]
+    },
+    {
+      "id": "stats-3-12:stats-3-12-quiz",
+      "quizId": "stats-3-12-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-12",
+      "code": "3.12",
+      "title": "Setting Up a Test for the Difference Between Two Population Proportions",
+      "bankPath": "stats/banks/stats-3-12.json",
+      "questionIds": [
+        "stats-3-12-q05",
+        "stats-3-12-q06",
+        "stats-3-12-q07",
+        "stats-3-12-q08"
+      ]
+    },
+    {
+      "id": "stats-3-13:stats-3-13-quiz",
+      "quizId": "stats-3-13-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-13",
+      "code": "3.13",
+      "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+      "bankPath": "stats/banks/stats-3-13.json",
+      "questionIds": [
+        "stats-3-13-q04",
+        "stats-3-13-q05",
+        "stats-3-13-q08"
+      ]
+    },
+    {
+      "id": "stats-3-14:stats-3-14-quiz",
+      "quizId": "stats-3-14-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-14",
+      "code": "3.14",
+      "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
+      "bankPath": "stats/banks/stats-3-14.json",
+      "questionIds": [
+        "stats-3-14-q05",
+        "stats-3-14-q06",
+        "stats-3-14-q08"
+      ]
+    },
+    {
+      "id": "stats-3-15:stats-3-15-quiz",
+      "quizId": "stats-3-15-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-15",
+      "code": "3.15",
+      "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence",
+      "bankPath": "stats/banks/stats-3-15.json",
+      "questionIds": [
+        "stats-3-15-q04",
+        "stats-3-15-q06",
+        "stats-3-15-q07",
+        "stats-3-15-q08"
       ]
     }
   ]

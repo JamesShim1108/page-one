@@ -1,0 +1,494 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-9",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 9,
+    "code": "3.9",
+    "title": "Sampling Distributions for the Difference Between Sample Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Now there are two groups, and the thing that varies is the gap between them."
+  },
+  "framework": null,
+  "contentRevision": "7cb01d18d61b4c76",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-3-9",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 9,
+    "code": "3.9",
+    "title": "Sampling Distributions for the Difference Between Sample Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-3-9-difference-in-sample-proportions",
+        "topicId": "stats-3-9",
+        "term": "Difference in sample proportions",
+        "definition": "The statistic p̂₁ − p̂₂, which estimates p₁ − p₂."
+      },
+      {
+        "id": "stats-3-9-independent-samples",
+        "topicId": "stats-3-9",
+        "term": "Independent samples",
+        "definition": "Two samples chosen so that neither one affects the other."
+      },
+      {
+        "id": "stats-3-9-random-assignment",
+        "topicId": "stats-3-9",
+        "term": "Random assignment",
+        "definition": "Using chance to put people into the groups of an experiment."
+      },
+      {
+        "id": "stats-3-9-standard-deviation-of-a-difference",
+        "topicId": "stats-3-9",
+        "term": "Standard deviation of a difference",
+        "definition": "The square root of the sum of the two variances."
+      }
+    ],
+    "sections": [
+      {
+        "id": "mean-sd",
+        "title": "The mean and the spread.",
+        "conceptTitle": "The mean and the spread.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "At North High, 60% of students play a sport. At South High, 50% do. You take a random sample of 150 from North and, separately, 100 from South, and you find p̂₁ − p̂₂."
+          },
+          {
+            "type": "table",
+            "caption": "The formulas",
+            "columns": [
+              "For p̂₁ − p̂₂",
+              "Formula",
+              "Here"
+            ],
+            "rows": [
+              [
+                "Mean",
+                "p₁ − p₂",
+                "0.60 − 0.50 = 0.10"
+              ],
+              [
+                "Standard deviation",
+                "√(p₁(1 − p₁)/n₁ + p₂(1 − p₂)/n₂)",
+                "√(0.0016 + 0.0025) = 0.064"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Why add when you subtract?",
+            "text": "Each sample brings its own luck. When you subtract one from the other, both kinds of luck are still there. So the difference varies more than either proportion alone."
+          }
+        ],
+        "takeaway": "Means subtract. Variances add."
+      },
+      {
+        "id": "conditions",
+        "title": "The same three conditions, twice.",
+        "conceptTitle": "The same three conditions, twice.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Check both groups",
+            "columns": [
+              "Condition",
+              "Two random samples",
+              "An experiment"
+            ],
+            "rows": [
+              [
+                "Random",
+                "Two independent random samples",
+                "Random assignment to two groups"
+              ],
+              [
+                "10%",
+                "Each sample is less than 10% of its population",
+                "Not needed"
+              ],
+              [
+                "Large counts",
+                "n₁p₁, n₁(1 − p₁), n₂p₂, and n₂(1 − p₂) are all at least 10",
+                "The same four counts"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Independent samples or not?",
+            "prompt": "Two groups are needed, and one must not affect the other.",
+            "bins": [
+              "Two independent groups",
+              "Not independent"
+            ],
+            "items": [
+              {
+                "text": "A random sample of teachers and a separate random sample of nurses",
+                "bin": 0,
+                "why": "Nobody in one sample affects the other."
+              },
+              {
+                "text": "The same 80 people, asked in May and again in June",
+                "bin": 1,
+                "why": "Each person is in both groups."
+              },
+              {
+                "text": "200 patients, assigned at random to a drug or to a placebo",
+                "bin": 0,
+                "why": "Random assignment makes two groups."
+              },
+              {
+                "text": "50 husbands and their 50 wives",
+                "bin": 1,
+                "why": "The people are in pairs that are alike in many ways."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Four counts, all at least 10."
+      },
+      {
+        "id": "probability",
+        "title": "How likely is a surprise?",
+        "conceptTitle": "How likely is a surprise?",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "How often would South beat North in your samples?",
+            "prompt": "Find P(p̂₁ − p̂₂ < 0). Put the steps in order.",
+            "steps": [
+              "Check: the four counts are 90, 60, 50, and 50",
+              "Find the mean of the difference, 0.10",
+              "Find the standard deviation, 0.064",
+              "Find z = (0 − 0.10)/0.064 = −1.56",
+              "Find the area to the left of −1.56, which is about 0.06"
+            ],
+            "why": "About 6 times in 100, South’s sample would have a higher proportion than North’s, although North’s population proportion is higher."
+          }
+        ],
+        "takeaway": "A sample can point the wrong way."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Think",
+        "title": "Order matters",
+        "body": "One student calculates North − South and gets a mean of 0.10. Another calculates South − North.",
+        "transferQuestion": "What mean and standard deviation does the second student get?",
+        "feedback": "The mean is −0.10. The standard deviation is the same, 0.064, because the variances are added either way. Either order is fine if you say which it is and keep to it."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Now there are two groups, and the thing that varies is the gap between them.",
+    "minutes": 6,
+    "learningGoals": [
+      "3.9.A Calculate the mean and standard deviation of a sampling distribution for the difference between two sample proportions.",
+      "3.9.B Determine if the sampling distribution is approximately normal.",
+      "3.9.C Interpret probabilities and parameters for the difference."
+    ],
+    "bigIdea": "Subtract the proportions. Add the variances.",
+    "context": "This is Topic 3.2 again, with two samples. You met the rule for adding variances in Topic 2.9."
+  },
+  "bankPath": "stats/banks/stats-3-9.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Statistics Unit 3 review",
+      "url": "https://fiveable.me/ap-stats/unit-3",
+      "note": "Checked for common mistakes, such as using the wrong proportion in the standard error."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Statistics Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 15 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,565 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-12",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 12,
+    "code": "3.12",
+    "title": "Setting Up a Test for the Difference Between Two Population Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Are two groups really different, or did the samples just come out that way? Set up the test."
+  },
+  "framework": null,
+  "contentRevision": "1a446d82161e1a33",
+  "questions": [
+    {
+      "id": "stats-3-12-q01",
+      "topicId": "stats-3-12",
+      "concept": "hypotheses",
+      "difficulty": "easy",
+      "skill": "formulate-questions",
+      "prompt": "What is the null hypothesis in a test of a difference between two proportions?",
+      "choices": [
+        "p̂₁ = p̂₂",
+        "p₁ ≠ p₂",
+        "p₁ > p₂",
+        "p₁ = p₂"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The null says that there is no difference.",
+      "choiceExplanations": [
+        "Hypotheses are about populations.",
+        "This is a two-sided alternative.",
+        "This is a one-sided alternative.",
+        "The null says that there is no difference."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Parameters, with an equal sign.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Formulate questions",
+      "skillCode": "1"
+    },
+    {
+      "id": "stats-3-12-q02",
+      "topicId": "stats-3-12",
+      "concept": "pool",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "Sample 1 has 30 successes in 100. Sample 2 has 50 successes in 100. What is the pooled proportion?",
+      "choices": [
+        "0.20",
+        "0.40",
+        "0.80",
+        "0.50"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(30 + 50)/(100 + 100) = 80/200 = 0.40.",
+      "choiceExplanations": [
+        "This is the difference.",
+        "(30 + 50)/(100 + 100) = 80/200 = 0.40.",
+        "Divide by 200 and not by 100.",
+        "This is p̂₂ alone."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Add the successes, and divide by everyone.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-12-q03",
+      "topicId": "stats-3-12",
+      "concept": "pool",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Why does a two-sample z-test use a pooled proportion?",
+      "choices": [
+        "The null says that the two proportions are equal.",
+        "The two samples always have the same size.",
+        "The pooled proportion is easier to calculate.",
+        "The alternative says that the two are different."
+      ],
+      "correctAnswer": 0,
+      "explanation": "If they are equal, both samples estimate one number, so we join them.",
+      "choiceExplanations": [
+        "If they are equal, both samples estimate one number, so we join them.",
+        "They do not have to.",
+        "Ease is not the reason.",
+        "The test assumes the null and not the alternative."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What do you assume while you test?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-12-q04",
+      "topicId": "stats-3-12",
+      "concept": "hypotheses",
+      "difficulty": "medium",
+      "skill": "formulate-questions",
+      "prompt": "A clinic wants to know if a new cream clears a rash in a greater proportion of patients than the old cream. Group 1 gets the new cream. What is the alternative hypothesis?",
+      "choices": [
+        "p₁ − p₂ = 0",
+        "p₁ − p₂ < 0",
+        "p₁ − p₂ > 0",
+        "p̂₁ − p̂₂ > 0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "“Greater” for the new cream, which is group 1, means that p₁ − p₂ is positive.",
+      "choiceExplanations": [
+        "This is the null hypothesis.",
+        "This would mean that the old cream works better.",
+        "“Greater” for the new cream, which is group 1, means that p₁ − p₂ is positive.",
+        "This is about the samples."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which group should be higher?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Formulate questions",
+      "skillCode": "1"
+    },
+    {
+      "id": "stats-3-12-q05",
+      "topicId": "stats-3-12",
+      "concept": "pool",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "In one sample, 12 of 40 people succeed. In another, 78 of 160 do. What is the pooled proportion?",
+      "choices": [
+        "0.39",
+        "0.45",
+        "0.30",
+        "0.4875"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(12 + 78)/(40 + 160) = 90/200 = 0.45.",
+      "choiceExplanations": [
+        "This is close to the average of 0.30 and 0.4875, but the samples have different sizes.",
+        "(12 + 78)/(40 + 160) = 90/200 = 0.45.",
+        "This is the first sample alone.",
+        "This is the second sample alone."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Do not average the two proportions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-12-q06",
+      "topicId": "stats-3-12",
+      "concept": "conditions",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A student will compare two random samples, of 50 and 60 people. The pooled proportion is 0.15. Is the large counts condition met?",
+      "choices": [
+        "Yes, because both samples have at least 30 people",
+        "Yes, because 0.15 is greater than 0.10",
+        "No, because the samples have different sizes",
+        "No, because 50 × 0.15 is less than 10"
+      ],
+      "correctAnswer": 3,
+      "explanation": "50 × 0.15 = 7.5, and 60 × 0.15 = 9. Both are less than 10.",
+      "choiceExplanations": [
+        "This is not the rule for proportions.",
+        "Compare counts with 10 and not proportions with 0.10.",
+        "They may differ.",
+        "50 × 0.15 = 7.5, and 60 × 0.15 = 9. Both are less than 10."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Multiply each sample size by p̂c.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-3-12-q07",
+      "topicId": "stats-3-12",
+      "concept": "hypotheses",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A study has H₀: p₁ − p₂ = 0 and Hₐ: p₁ − p₂ ≠ 0, for men (1) and women (2) who apply to a program. Which question was the study asking?",
+      "choices": [
+        "Is the proportion admitted higher for women?",
+        "Is the proportion admitted different for men and for women?",
+        "Is the proportion admitted equal to 0?",
+        "Is the number of men who apply different from the number of women?"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The alternative says only that the difference is not zero, so it has no direction.",
+      "choiceExplanations": [
+        "This would give a one-sided alternative.",
+        "The alternative says only that the difference is not zero, so it has no direction.",
+        "The 0 is the difference and not a proportion.",
+        "The parameters are proportions admitted and not counts of people."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What does ≠ say about direction?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-12-q08",
+      "topicId": "stats-3-12",
+      "concept": "conditions",
+      "difficulty": "hard",
+      "skill": "collect-data",
+      "prompt": "To compare two apps, 80 people each use both of them, and each says of each app if it was easy. Why is a two-sample z-test not appropriate?",
+      "choices": [
+        "The two samples are not independent, since the same people are in both.",
+        "The sample is too small, since each app needs at least 100 people.",
+        "The variable is quantitative, since people gave a rating.",
+        "The test can be used only in an experiment with a placebo."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A person who finds one app easy may find most apps easy, so the two sets of answers are linked.",
+      "choiceExplanations": [
+        "A person who finds one app easy may find most apps easy, so the two sets of answers are linked.",
+        "There is no such rule.",
+        "They said only whether it was easy.",
+        "It can be used for any two independent groups."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How many different people are there?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-3-12-quick",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-12",
+      "title": "Topic 3.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-3-12-q01",
+        "stats-3-12-q02",
+        "stats-3-12-q03"
+      ]
+    },
+    {
+      "id": "stats-3-12-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-12",
+      "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-3-12-q04",
+        "stats-3-12-q05",
+        "stats-3-12-q06",
+        "stats-3-12-q07",
+        "stats-3-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "hypotheses": {
+      "id": "hypotheses",
+      "title": "Write the hypotheses.",
+      "section": "hypotheses",
+      "topicId": "stats-3-12"
+    },
+    "pool": {
+      "id": "pool",
+      "title": "Pool the samples.",
+      "section": "pool",
+      "topicId": "stats-3-12"
+    },
+    "conditions": {
+      "id": "conditions",
+      "title": "Check, with the pooled proportion.",
+      "section": "conditions",
+      "topicId": "stats-3-12"
+    }
+  },
+  "assets": {}
+}

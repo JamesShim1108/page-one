@@ -1,0 +1,510 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-10",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 10,
+    "code": "3.10",
+    "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How far apart are two groups? Give a range."
+  },
+  "framework": null,
+  "contentRevision": "8b57e629f1af83ea",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-3-10",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 10,
+    "code": "3.10",
+    "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-3-10-two-sample-z-interval",
+        "topicId": "stats-3-10",
+        "term": "Two-sample z-interval",
+        "definition": "The procedure that estimates the difference between two population proportions."
+      },
+      {
+        "id": "stats-3-10-difference-in-proportions",
+        "topicId": "stats-3-10",
+        "term": "Difference in proportions",
+        "definition": "The parameter p₁ − p₂."
+      },
+      {
+        "id": "stats-3-10-standard-error-of-a-difference",
+        "topicId": "stats-3-10",
+        "term": "Standard error of a difference",
+        "definition": "The square root of the sum of the two estimated variances."
+      },
+      {
+        "id": "stats-3-10-treatment-group",
+        "topicId": "stats-3-10",
+        "term": "Treatment group",
+        "definition": "People in an experiment who get the thing that is being tested."
+      }
+    ],
+    "sections": [
+      {
+        "id": "recipe",
+        "title": "The recipe.",
+        "conceptTitle": "The recipe.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "One group and two groups",
+            "columns": [
+              "Part",
+              "One proportion",
+              "Difference in proportions"
+            ],
+            "rows": [
+              [
+                "Parameter",
+                "p",
+                "p₁ − p₂"
+              ],
+              [
+                "Estimate",
+                "p̂",
+                "p̂₁ − p̂₂"
+              ],
+              [
+                "Standard error",
+                "√(p̂(1 − p̂)/n)",
+                "√(p̂₁(1 − p̂₁)/n₁ + p̂₂(1 − p̂₂)/n₂)"
+              ],
+              [
+                "Critical value",
+                "z*",
+                "z*, the same"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "One or two?",
+            "prompt": "Which interval fits the question?",
+            "bins": [
+              "One-sample z-interval",
+              "Two-sample z-interval"
+            ],
+            "items": [
+              {
+                "text": "What proportion of cats in a city have a microchip?",
+                "bin": 0,
+                "why": "There is one group and one proportion."
+              },
+              {
+                "text": "How much higher is the voting rate of homeowners than that of renters?",
+                "bin": 1,
+                "why": "It compares two groups."
+              },
+              {
+                "text": "By how much did a reminder raise the share of patients who came?",
+                "bin": 1,
+                "why": "It compares two groups in an experiment."
+              },
+              {
+                "text": "About what share of the city’s streetlights are out?",
+                "bin": 0,
+                "why": "There is one group."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Estimate ± z* × SE, with a difference in the middle."
+      },
+      {
+        "id": "work-one",
+        "title": "Work one.",
+        "conceptTitle": "Work one.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A dentist’s office assigns 200 patients at random. Half get a text message before their appointment, and half do not. With a text, 20 of 100 miss the appointment. Without one, 40 of 100 miss it. Find a 95% confidence interval for the difference in the proportions who miss (without a text − with a text)."
+          },
+          {
+            "type": "order",
+            "title": "Build the interval",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Define p₁ and p₂ as the proportions of patients like these who would miss without a text and with a text",
+              "Name the two-sample z-interval for p₁ − p₂",
+              "Check: random assignment, and counts of 40, 60, 20, and 80",
+              "Find the estimate: 0.40 − 0.20 = 0.20",
+              "Find SE = √(0.40 × 0.60/100 + 0.20 × 0.80/100) = √0.004 = 0.063",
+              "Find 0.20 ± 1.96(0.063), or (0.076, 0.324)"
+            ],
+            "why": "The 10% condition is not needed, because this is an experiment. The sentence that interprets it comes in Topic 3.11."
+          }
+        ],
+        "takeaway": "Say which group comes first, and keep the order."
+      },
+      {
+        "id": "watch-out",
+        "title": "Two traps.",
+        "conceptTitle": "Two traps.",
+        "blocks": [
+          {
+            "type": "callout",
+            "title": "Do not subtract two intervals",
+            "text": "You cannot make an interval for each group and subtract the ends. The standard errors have to be combined under one square root."
+          },
+          {
+            "type": "callout",
+            "title": "Do not pool",
+            "text": "In Topic 3.13, a test will combine the two samples into one proportion. An interval never does, because it does not assume that the two proportions are equal."
+          },
+          {
+            "type": "table",
+            "caption": "Which counts to check",
+            "columns": [
+              "Group",
+              "Successes",
+              "Failures"
+            ],
+            "rows": [
+              [
+                "No text",
+                "40",
+                "60"
+              ],
+              [
+                "Text",
+                "20",
+                "80"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "All four are at least 10, so the interval is appropriate."
+          }
+        ],
+        "takeaway": "Separate p̂’s for an interval."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Design",
+        "title": "Whose difference?",
+        "body": "The office’s patients were not a random sample of all dental patients in the country. They were assigned at random to the two groups.",
+        "transferQuestion": "What kind of conclusion does this design allow, and what kind does it not allow?",
+        "feedback": "Because the text was assigned at random, the office can say that texts caused fewer missed appointments. But it can say so only for patients like its own. To speak about all dental patients, it would need a random sample of them."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "How far apart are two groups? Give a range.",
+    "minutes": 6,
+    "learningGoals": [
+      "3.10.A Identify an appropriate confidence interval procedure for a comparison of population proportions.",
+      "3.10.B Verify the conditions.",
+      "3.10.C Calculate the interval.",
+      "3.10.D Calculate the margin of error."
+    ],
+    "bigIdea": "It is the same recipe: estimate ± critical value × standard error. The estimate is now a difference.",
+    "context": "The procedure is a two-sample z-interval for a difference in population proportions."
+  },
+  "bankPath": "stats/banks/stats-3-10.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Statistics Unit 3 review",
+      "url": "https://fiveable.me/ap-stats/unit-3",
+      "note": "Checked for common mistakes, such as using the wrong proportion in the standard error."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Statistics Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 15 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

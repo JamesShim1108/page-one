@@ -1,0 +1,466 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-11",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 11,
+    "code": "3.11",
+    "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Is zero in the interval? Start there."
+  },
+  "framework": null,
+  "contentRevision": "db473348b696ea2b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-3-11",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 11,
+    "code": "3.11",
+    "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-3-11-percentage-point",
+        "topicId": "stats-3-11",
+        "term": "Percentage point",
+        "definition": "The unit for a difference between two percents. From 20% to 40% is 20 percentage points."
+      },
+      {
+        "id": "stats-3-11-contains-zero",
+        "topicId": "stats-3-11",
+        "term": "Contains zero",
+        "definition": "Said of an interval for a difference that includes no difference as a plausible value."
+      },
+      {
+        "id": "stats-3-11-plausible-difference",
+        "topicId": "stats-3-11",
+        "term": "Plausible difference",
+        "definition": "Any value inside the interval for p₁ − p₂."
+      }
+    ],
+    "sections": [
+      {
+        "id": "say-it",
+        "title": "Say what it means.",
+        "conceptTitle": "Say what it means.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "“We are 95% confident that the interval (0.076, 0.324) contains the difference in the proportions of patients like these who would miss an appointment without a text and with a text.”"
+          },
+          {
+            "type": "table",
+            "caption": "What the signs tell you, for p₁ − p₂",
+            "columns": [
+              "The interval is",
+              "Then",
+              "Example"
+            ],
+            "rows": [
+              [
+                "All positive",
+                "There is evidence that p₁ is greater",
+                "(0.076, 0.324)"
+              ],
+              [
+                "All negative",
+                "There is evidence that p₂ is greater",
+                "(−0.21, −0.05)"
+              ],
+              [
+                "On both sides of 0",
+                "There is not convincing evidence of a difference",
+                "(−0.04, 0.09)"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Turn it into plain words",
+            "text": "“Between 7.6 and 32.4 percentage points more patients miss their appointment when they get no text.” Say which group is higher."
+          }
+        ],
+        "takeaway": "Name both groups, and say which one is higher."
+      },
+      {
+        "id": "zero",
+        "title": "Zero, and other claims.",
+        "conceptTitle": "Zero, and other claims.",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "What does the interval show?",
+            "prompt": "Each is a 95% interval for p₁ − p₂.",
+            "bins": [
+              "Evidence that p₁ is greater",
+              "Evidence that p₂ is greater",
+              "No convincing evidence"
+            ],
+            "items": [
+              {
+                "text": "(0.02, 0.11)",
+                "bin": 0,
+                "why": "Every value is positive."
+              },
+              {
+                "text": "(−0.15, −0.03)",
+                "bin": 1,
+                "why": "Every value is negative."
+              },
+              {
+                "text": "(−0.01, 0.20)",
+                "bin": 2,
+                "why": "Zero is inside, though only just."
+              },
+              {
+                "text": "(−0.08, 0.07)",
+                "bin": 2,
+                "why": "Zero is near the middle."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "You can test other claims in the same way. A company that sells reminder software says, “Our texts cut missed appointments by 10 percentage points.” Since 0.10 is in the interval (0.076, 0.324), the claim is plausible. If the company said 40 points, the data would be evidence against it."
+          }
+        ],
+        "takeaway": "Find the claimed difference. Is it in the interval?"
+      },
+      {
+        "id": "not-proof",
+        "title": "Zero inside is not proof of no difference.",
+        "conceptTitle": "Zero inside is not proof of no difference.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An interval of (−0.01, 0.20) includes zero. It also includes 0.15, which would be a large difference. The right words are “not convincing evidence of a difference,” and not “there is no difference.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "A larger sample gives a narrower interval, which might settle the question."
+          }
+        ],
+        "takeaway": "“No evidence of a difference” is not “evidence of no difference.”"
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Words matter",
+        "title": "Percent or percentage points?",
+        "body": "Missed appointments fell from 40% to 20%.",
+        "transferQuestion": "Which is right: “They fell by 20 percent,” “by 20 percentage points,” or “by 50 percent”?",
+        "feedback": "The second and the third. The difference 40 − 20 is 20 percentage points. The decrease as a part of the start is 20/40, or 50 percent. A confidence interval for p₁ − p₂ is always about percentage points."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Is zero in the interval? Start there.",
+    "minutes": 5,
+    "learningGoals": [
+      "3.11.A Interpret a confidence interval for a difference between population proportions.",
+      "3.11.B Justify a claim based on the interval."
+    ],
+    "bigIdea": "Zero means “no difference.” If zero is not in the interval, the data say that there is one.",
+    "context": "You built the interval in Topic 3.10: (0.076, 0.324) for missed appointments, without a text minus with a text."
+  },
+  "bankPath": "stats/banks/stats-3-11.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Statistics Unit 3 review",
+      "url": "https://fiveable.me/ap-stats/unit-3",
+      "note": "Checked for common mistakes, such as using the wrong proportion in the standard error."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Statistics Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 15 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,565 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-2",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Sampling Distributions for Sample Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Every random sample gives a different p-hat. Together, they make a pattern that you can predict."
+  },
+  "framework": null,
+  "contentRevision": "61a4ae412736248d",
+  "questions": [
+    {
+      "id": "stats-3-2-q01",
+      "topicId": "stats-3-2",
+      "concept": "center-spread",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "In a population, p = 0.20. What is the mean of the sampling distribution of p̂ for random samples of 64?",
+      "choices": [
+        "0.05",
+        "0.20",
+        "0.80",
+        "12.8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "p̂ is unbiased, so its distribution is centered at p.",
+      "choiceExplanations": [
+        "This is how much p̂ varies and not its center.",
+        "p̂ is unbiased, so its distribution is centered at p.",
+        "This is 1 − p.",
+        "This is np, the expected number of successes."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Where is an unbiased estimator centered?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-2-q02",
+      "topicId": "stats-3-2",
+      "concept": "center-spread",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "In a population, p = 0.20. What is the standard deviation of p̂ for random samples of 64?",
+      "choices": [
+        "0.0025",
+        "0.16",
+        "0.40",
+        "0.05"
+      ],
+      "correctAnswer": 3,
+      "explanation": "√(0.20 × 0.80/64) = √0.0025 = 0.05.",
+      "choiceExplanations": [
+        "This is 0.16/64. The square root is still to come.",
+        "This is p(1 − p).",
+        "This is √(p(1 − p)), without n.",
+        "√(0.20 × 0.80/64) = √0.0025 = 0.05."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply, divide by n, and take the square root.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-2-q03",
+      "topicId": "stats-3-2",
+      "concept": "conditions",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "For which sample is the distribution of p̂ approximately normal?",
+      "choices": [
+        "n = 100, p = 0.30",
+        "n = 100, p = 0.05",
+        "n = 20, p = 0.40",
+        "n = 40, p = 0.80"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The counts are 30 and 70, and both are at least 10.",
+      "choiceExplanations": [
+        "The counts are 30 and 70, and both are at least 10.",
+        "np = 5, which is less than 10.",
+        "np = 8, which is less than 10.",
+        "n(1 − p) = 8, which is less than 10."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Check np and n(1 − p) for each one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-3-2-q04",
+      "topicId": "stats-3-2",
+      "concept": "center-spread",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Sample size goes from 100 to 400, and p stays the same. What happens to the standard deviation of p̂?",
+      "choices": [
+        "It becomes one-fourth as large.",
+        "It stays the same.",
+        "It becomes half as large.",
+        "It becomes twice as large."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Four times the sample divides the standard deviation by √4 = 2.",
+      "choiceExplanations": [
+        "n is under a square root, so the change is smaller than this.",
+        "It depends on n.",
+        "Four times the sample divides the standard deviation by √4 = 2.",
+        "Larger samples vary less."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Take the square root of 4.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-2-q05",
+      "topicId": "stats-3-2",
+      "concept": "probability",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "In a population, p = 0.50. For random samples of 100, about what is P(p̂ > 0.60)?",
+      "choices": [
+        "0.10",
+        "0.02",
+        "0.16",
+        "0.60"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The standard deviation is √(0.25/100) = 0.05, so z = 0.10/0.05 = 2. The area above 2 is about 0.023.",
+      "choiceExplanations": [
+        "This is the difference between 0.60 and 0.50.",
+        "The standard deviation is √(0.25/100) = 0.05, so z = 0.10/0.05 = 2. The area above 2 is about 0.023.",
+        "This is the area above z = 1, and here z = 2.",
+        "This is the value of p̂ and not a probability."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the standard deviation first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-2-q06",
+      "topicId": "stats-3-2",
+      "concept": "conditions",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A club has 200 members. A random sample of 50 is taken without replacement. Which condition is not met?",
+      "choices": [
+        "The sample must be random.",
+        "The sample must have at least 30 members.",
+        "The population must be normal.",
+        "The sample must be less than 10% of the population."
+      ],
+      "correctAnswer": 3,
+      "explanation": "50 is 25% of 200, so the usual formula for the standard deviation does not work well.",
+      "choiceExplanations": [
+        "It is.",
+        "It has 50, and this is not one of the conditions for a proportion.",
+        "This is not a condition for a proportion.",
+        "50 is 25% of 200, so the usual formula for the standard deviation does not work well."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare 50 with 10% of 200.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-3-2-q07",
+      "topicId": "stats-3-2",
+      "concept": "probability",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A company says that 90% of its orders arrive on time. In a random sample of 100 orders, 81 were on time. If the claim is true, how unusual is this?",
+      "choices": [
+        "It is very unusual, because 0.81 is 3 standard deviations below 0.90.",
+        "It is not unusual, because 0.81 is only 0.09 below 0.90.",
+        "It is not unusual, because p̂ always varies from sample to sample.",
+        "It cannot be judged, because the sample has too few late orders."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The standard deviation is √(0.90 × 0.10/100) = 0.03, and z = −0.09/0.03 = −3. A result this low would happen only about once in 700 samples.",
+      "choiceExplanations": [
+        "The standard deviation is √(0.90 × 0.10/100) = 0.03, and z = −0.09/0.03 = −3. A result this low would happen only about once in 700 samples.",
+        "Compare the difference with the standard deviation, which is only 0.03.",
+        "It varies, but seldom by this much.",
+        "The expected number of late orders is 10, which is enough."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How many standard deviations is 0.09?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-2-q08",
+      "topicId": "stats-3-2",
+      "concept": "center-spread",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "For samples of 100, which value of p gives the largest standard deviation of p̂?",
+      "choices": [
+        "0.10",
+        "0.30",
+        "0.50",
+        "0.90"
+      ],
+      "correctAnswer": 2,
+      "explanation": "p(1 − p) is largest at 0.50, where it is 0.25. This is why 0.50 is the safe guess when you plan a survey.",
+      "choiceExplanations": [
+        "p(1 − p) is 0.09.",
+        "p(1 − p) is 0.21.",
+        "p(1 − p) is largest at 0.50, where it is 0.25. This is why 0.50 is the safe guess when you plan a survey.",
+        "p(1 − p) is 0.09, the same as for 0.10."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Try p(1 − p) for each one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-3-2-quick",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-2",
+      "title": "Topic 3.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-3-2-q01",
+        "stats-3-2-q02",
+        "stats-3-2-q03"
+      ]
+    },
+    {
+      "id": "stats-3-2-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-2",
+      "title": "Sampling Distributions for Sample Proportions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-3-2-q04",
+        "stats-3-2-q05",
+        "stats-3-2-q06",
+        "stats-3-2-q07",
+        "stats-3-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "center-spread": {
+      "id": "center-spread",
+      "title": "Center and spread.",
+      "section": "center-spread",
+      "topicId": "stats-3-2"
+    },
+    "conditions": {
+      "id": "conditions",
+      "title": "Three conditions.",
+      "section": "conditions",
+      "topicId": "stats-3-2"
+    },
+    "probability": {
+      "id": "probability",
+      "title": "How surprising is this sample?",
+      "section": "probability",
+      "topicId": "stats-3-2"
+    }
+  },
+  "assets": {}
+}

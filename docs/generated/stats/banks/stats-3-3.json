@@ -1,0 +1,565 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-3",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Constructing a Confidence Interval for a Population Proportion",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Do not give one number. Give a range, and say how you got it."
+  },
+  "framework": null,
+  "contentRevision": "cd9c5e4b2675c57d",
+  "questions": [
+    {
+      "id": "stats-3-3-q01",
+      "topicId": "stats-3-3",
+      "concept": "the-form",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "A confidence interval is (0.42, 0.50). What is the margin of error?",
+      "choices": [
+        "0.08",
+        "0.46",
+        "0.42",
+        "0.04"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The width is 0.08, and the margin of error is half of it.",
+      "choiceExplanations": [
+        "This is the whole width.",
+        "This is the center.",
+        "This is the lower end.",
+        "The width is 0.08, and the margin of error is half of it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "It is the distance from the center to an end.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-3-q02",
+      "topicId": "stats-3-3",
+      "concept": "the-form",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "What is z* for a 95% confidence level?",
+      "choices": [
+        "1.645",
+        "1.96",
+        "2.576",
+        "0.95"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The middle 95% of a normal curve is within 1.96 standard deviations of the mean.",
+      "choiceExplanations": [
+        "This is for 90%.",
+        "The middle 95% of a normal curve is within 1.96 standard deviations of the mean.",
+        "This is for 99%.",
+        "This is the confidence level."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The 68–95–99.7 rule says about 2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-3-q03",
+      "topicId": "stats-3-3",
+      "concept": "do-one",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "In a random sample of 60 people, 7 have a pilot’s license. Why should a one-sample z-interval not be used?",
+      "choices": [
+        "There are fewer than 10 successes.",
+        "The sample is too large.",
+        "The sample proportion is less than 0.5.",
+        "The population is not normal."
+      ],
+      "correctAnswer": 0,
+      "explanation": "With only 7 successes, the distribution of p̂ is not close enough to normal.",
+      "choiceExplanations": [
+        "With only 7 successes, the distribution of p̂ is not close enough to normal.",
+        "Large samples help.",
+        "Any value of p̂ is fine if the counts are large enough.",
+        "This is not a condition for a proportion."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Count the successes and the failures.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-3-3-q04",
+      "topicId": "stats-3-3",
+      "concept": "do-one",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "In a random sample of 400 adults, 200 have a library card. What is the margin of error for a 95% confidence interval?",
+      "choices": [
+        "0.025",
+        "0.500",
+        "0.049",
+        "0.098"
+      ],
+      "correctAnswer": 2,
+      "explanation": "SE = √(0.5 × 0.5/400) = 0.025, and 1.96 × 0.025 = 0.049.",
+      "choiceExplanations": [
+        "This is the standard error.",
+        "This is the sample proportion.",
+        "SE = √(0.5 × 0.5/400) = 0.025, and 1.96 × 0.025 = 0.049.",
+        "This is the whole width of the interval."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the standard error, and then multiply by z*.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-3-q05",
+      "topicId": "stats-3-3",
+      "concept": "do-one",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "In a random sample of 100 cars, 20 are electric. Which is a 95% confidence interval for the proportion of all cars in the city that are electric?",
+      "choices": [
+        "0.20 ± 1.96(0.04)",
+        "0.20 ± 0.04",
+        "0.20 ± 1.96(0.16)",
+        "0.80 ± 1.96(0.04)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "p̂ = 0.20, and SE = √(0.20 × 0.80/100) = 0.04.",
+      "choiceExplanations": [
+        "p̂ = 0.20, and SE = √(0.20 × 0.80/100) = 0.04.",
+        "This leaves out the critical value.",
+        "0.16 is p̂(1 − p̂). Divide by 100 and take the square root.",
+        "This is centered on the cars that are not electric."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Center first, and then z* times SE.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-3-q06",
+      "topicId": "stats-3-3",
+      "concept": "sample-size",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A pollster wants a margin of error of at most 0.05 with 95% confidence and has no earlier estimate. What is the smallest sample size?",
+      "choices": [
+        "384",
+        "20",
+        "97",
+        "385"
+      ],
+      "correctAnswer": 3,
+      "explanation": "n = 1.96² × 0.5 × 0.5/0.05² = 384.16, and rounding up gives 385.",
+      "choiceExplanations": [
+        "The formula gives 384.16, and it has to be rounded up.",
+        "This is 1/0.05.",
+        "This would give a margin of about 0.10.",
+        "n = 1.96² × 0.5 × 0.5/0.05² = 384.16, and rounding up gives 385."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use p* = 0.5, and round up.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-3-3-q07",
+      "topicId": "stats-3-3",
+      "concept": "sample-size",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "A 95% interval from 250 people has a margin of error of 0.06. About how many people would give a margin of 0.02?",
+      "choices": [
+        "500",
+        "750",
+        "2,250",
+        "1,250"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The margin must be one-third as large, so the sample must be 3² = 9 times as large.",
+      "choiceExplanations": [
+        "Twice as many would divide the margin by only √2.",
+        "Three times as many would divide the margin by only √3.",
+        "The margin must be one-third as large, so the sample must be 3² = 9 times as large.",
+        "Five times as many would divide the margin by √5, or about 2.2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The margin depends on the square root of n.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-3-q08",
+      "topicId": "stats-3-3",
+      "concept": "the-form",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "Two students use the same data. One finds a 90% confidence interval, and the other finds a 99% confidence interval. Which statement is true?",
+      "choices": [
+        "The 90% interval is wider, because it is less certain.",
+        "Both have the same center, but the 99% interval is wider, since its critical value is larger.",
+        "The 99% interval has a larger p̂.",
+        "Both have the same width, and the 99% interval has a higher center."
+      ],
+      "correctAnswer": 1,
+      "explanation": "p̂ and the standard error are the same. Only z* changes, from 1.645 to 2.576.",
+      "choiceExplanations": [
+        "Less confidence gives a narrower interval.",
+        "p̂ and the standard error are the same. Only z* changes, from 1.645 to 2.576.",
+        "They used the same data.",
+        "The center is p̂ for both, and the widths differ."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which part of the formula depends on the confidence level?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-3-3-quick",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-3",
+      "title": "Topic 3.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-3-3-q01",
+        "stats-3-3-q02",
+        "stats-3-3-q03"
+      ]
+    },
+    {
+      "id": "stats-3-3-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-3",
+      "title": "Constructing a Confidence Interval for a Population Proportion topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-3-3-q04",
+        "stats-3-3-q05",
+        "stats-3-3-q06",
+        "stats-3-3-q07",
+        "stats-3-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-form": {
+      "id": "the-form",
+      "title": "Estimate ± margin of error.",
+      "section": "the-form",
+      "topicId": "stats-3-3"
+    },
+    "do-one": {
+      "id": "do-one",
+      "title": "Do one from start to finish.",
+      "section": "do-one",
+      "topicId": "stats-3-3"
+    },
+    "sample-size": {
+      "id": "sample-size",
+      "title": "How many people should you ask?",
+      "section": "sample-size",
+      "topicId": "stats-3-3"
+    }
+  },
+  "assets": {}
+}

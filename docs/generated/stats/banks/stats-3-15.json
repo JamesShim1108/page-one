@@ -1,0 +1,745 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-15",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 15,
+    "code": "3.15",
+    "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Find what you would expect, measure how far off the table is, and draw your conclusion."
+  },
+  "framework": null,
+  "contentRevision": "fdb33252410d029f",
+  "questions": [
+    {
+      "id": "stats-3-15-q01",
+      "topicId": "stats-3-15",
+      "concept": "expected",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "What is the expected count for families in a house with a dog?",
+      "choices": [
+        "50",
+        "60",
+        "36",
+        "33.3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "120 × 60/200 = 36.",
+      "choiceExplanations": [
+        "This is the observed count.",
+        "This is the column total.",
+        "120 × 60/200 = 36.",
+        "This divides the table total into six equal cells."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Row total times column total, divided by the table total.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Pet and home, for one random sample of 200 families (made up for practice)",
+          "columns": [
+            "Home",
+            "Dog",
+            "Cat",
+            "No pet",
+            "Total"
+          ],
+          "rows": [
+            [
+              "House",
+              "50",
+              "20",
+              "50",
+              "120"
+            ],
+            [
+              "Apartment",
+              "10",
+              "20",
+              "50",
+              "80"
+            ],
+            [
+              "Total",
+              "60",
+              "40",
+              "100",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-15-q02",
+      "topicId": "stats-3-15",
+      "concept": "calculate",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "How many degrees of freedom does this table have?",
+      "choices": [
+        "2",
+        "6",
+        "12",
+        "199"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(2 − 1)(3 − 1) = 2.",
+      "choiceExplanations": [
+        "(2 − 1)(3 − 1) = 2.",
+        "This is the number of cells.",
+        "This counts the totals.",
+        "This would be used for a mean and not for a table."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Leave out the totals.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Pet and home, for one random sample of 200 families (made up for practice)",
+          "columns": [
+            "Home",
+            "Dog",
+            "Cat",
+            "No pet",
+            "Total"
+          ],
+          "rows": [
+            [
+              "House",
+              "50",
+              "20",
+              "50",
+              "120"
+            ],
+            [
+              "Apartment",
+              "10",
+              "20",
+              "50",
+              "80"
+            ],
+            [
+              "Total",
+              "60",
+              "40",
+              "100",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-15-q03",
+      "topicId": "stats-3-15",
+      "concept": "calculate",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "A cell has an observed count of 24 and an expected count of 16. What does it add to χ²?",
+      "choices": [
+        "0.5",
+        "2.67",
+        "64",
+        "4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(24 − 16)²/16 = 64/16 = 4.",
+      "choiceExplanations": [
+        "This does not square the difference.",
+        "This divides by the observed count.",
+        "This is not divided by the expected count.",
+        "(24 − 16)²/16 = 64/16 = 4."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Square the difference, and divide by the expected count.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-15-q04",
+      "topicId": "stats-3-15",
+      "concept": "expected",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "What does an expected count of 36 for “house and dog” mean?",
+      "choices": [
+        "The survey planned to find 36 such families.",
+        "If home and pet were not associated, about 36 of the 200 families would be in this cell.",
+        "In all, 36% of families in houses have a dog.",
+        "The next sample of 200 families will have exactly 36 families in this cell."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Expected counts show what the null hypothesis predicts.",
+      "choiceExplanations": [
+        "The researcher did not choose the number.",
+        "Expected counts show what the null hypothesis predicts.",
+        "It is a count and not a percent.",
+        "Samples vary, and the null may not be true."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "“Expected” if what were true?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Pet and home, for one random sample of 200 families (made up for practice)",
+          "columns": [
+            "Home",
+            "Dog",
+            "Cat",
+            "No pet",
+            "Total"
+          ],
+          "rows": [
+            [
+              "House",
+              "50",
+              "20",
+              "50",
+              "120"
+            ],
+            [
+              "Apartment",
+              "10",
+              "20",
+              "50",
+              "80"
+            ],
+            [
+              "Total",
+              "60",
+              "40",
+              "100",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-15-q05",
+      "topicId": "stats-3-15",
+      "concept": "conclude",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A chi-square test on this table gives a p-value of less than 0.001. Which conclusion is best, with α = 0.05?",
+      "choices": [
+        "There is convincing evidence that living in a house causes families to get a dog.",
+        "There is not convincing evidence of an association between home and pet.",
+        "There is convincing evidence of an association between home and pet in the population.",
+        "There is convincing evidence that the distribution of pets is the same for both kinds of home."
+      ],
+      "correctAnswer": 2,
+      "explanation": "One random sample was sorted by two variables, so this is a test for independence.",
+      "choiceExplanations": [
+        "This was not an experiment.",
+        "The p-value is less than 0.05.",
+        "One random sample was sorted by two variables, so this is a test for independence.",
+        "This is the reverse of what a small p-value shows."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which test is it, and what does its alternative say?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Pet and home, for one random sample of 200 families (made up for practice)",
+          "columns": [
+            "Home",
+            "Dog",
+            "Cat",
+            "No pet",
+            "Total"
+          ],
+          "rows": [
+            [
+              "House",
+              "50",
+              "20",
+              "50",
+              "120"
+            ],
+            [
+              "Apartment",
+              "10",
+              "20",
+              "50",
+              "80"
+            ],
+            [
+              "Total",
+              "60",
+              "40",
+              "100",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-15-q06",
+      "topicId": "stats-3-15",
+      "concept": "calculate",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Which cell adds the most to χ² in this table?",
+      "choices": [
+        "Apartment, dog",
+        "House, dog",
+        "House, cat",
+        "Apartment, no pet"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The expected count is 80 × 60/200 = 24, so the part is (10 − 24)²/24, or about 8.2.",
+      "choiceExplanations": [
+        "The expected count is 80 × 60/200 = 24, so the part is (10 − 24)²/24, or about 8.2.",
+        "Its difference is the same size, 14, but it is divided by 36 and not by 24.",
+        "Its difference is only 4.",
+        "Its difference is 10, and it is divided by 40."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for a large difference and a small expected count.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Pet and home, for one random sample of 200 families (made up for practice)",
+          "columns": [
+            "Home",
+            "Dog",
+            "Cat",
+            "No pet",
+            "Total"
+          ],
+          "rows": [
+            [
+              "House",
+              "50",
+              "20",
+              "50",
+              "120"
+            ],
+            [
+              "Apartment",
+              "10",
+              "20",
+              "50",
+              "80"
+            ],
+            [
+              "Total",
+              "60",
+              "40",
+              "100",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-15-q07",
+      "topicId": "stats-3-15",
+      "concept": "conclude",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A test for homogeneity with three schools rejects H₀. Which is true?",
+      "choices": [
+        "All three distributions must differ from one another.",
+        "The largest school must be the one that differs.",
+        "The distributions are not all the same, but the test alone does not say which differ.",
+        "The three distributions are the same except for differences that are due to chance."
+      ],
+      "correctAnswer": 2,
+      "explanation": "To see where the differences are, look at the parts of χ².",
+      "choiceExplanations": [
+        "It is enough for one to differ.",
+        "Size does not show this.",
+        "To see where the differences are, look at the parts of χ².",
+        "This is the null."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What exactly does Hₐ say?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-15-q08",
+      "topicId": "stats-3-15",
+      "concept": "calculate",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "Every count in a two-way table is multiplied by 10, so that the percents stay the same. What happens to χ²?",
+      "choices": [
+        "It stays the same, because the percents are the same.",
+        "It is multiplied by 10.",
+        "It is multiplied by 100.",
+        "It is divided by 10."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each part becomes (10d)²/(10E) = 10 × d²/E. The same pattern in a larger sample is stronger evidence.",
+      "choiceExplanations": [
+        "χ² depends on counts.",
+        "Each part becomes (10d)²/(10E) = 10 × d²/E. The same pattern in a larger sample is stronger evidence.",
+        "The squared difference is multiplied by 100, but the expected count is multiplied by 10.",
+        "A larger sample with the same pattern is stronger evidence."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Try it with one cell: (24 − 16)²/16 and (240 − 160)²/160.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-3-15-quick",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-15",
+      "title": "Topic 3.15 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-3-15-q01",
+        "stats-3-15-q02",
+        "stats-3-15-q03"
+      ]
+    },
+    {
+      "id": "stats-3-15-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-15",
+      "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-3-15-q04",
+        "stats-3-15-q05",
+        "stats-3-15-q06",
+        "stats-3-15-q07",
+        "stats-3-15-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "expected": {
+      "id": "expected",
+      "title": "Expected counts.",
+      "section": "expected",
+      "topicId": "stats-3-15"
+    },
+    "calculate": {
+      "id": "calculate",
+      "title": "The statistic and the p-value.",
+      "section": "calculate",
+      "topicId": "stats-3-15"
+    },
+    "conclude": {
+      "id": "conclude",
+      "title": "Say what you found.",
+      "section": "conclude",
+      "topicId": "stats-3-15"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,541 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-8",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 8,
+    "code": "3.8",
+    "title": "Potential Errors When Performing Tests",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "A good test can still be wrong, and in two ways. Decide in advance which one you fear more."
+  },
+  "framework": null,
+  "contentRevision": "e70f4e171d01f7a7",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-3-8",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 8,
+    "code": "3.8",
+    "title": "Potential Errors When Performing Tests",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-3-8-type-i-error",
+        "topicId": "stats-3-8",
+        "term": "Type I error",
+        "definition": "Finding convincing evidence for the alternative when the null hypothesis is true."
+      },
+      {
+        "id": "stats-3-8-type-ii-error",
+        "topicId": "stats-3-8",
+        "term": "Type II error",
+        "definition": "Not finding convincing evidence for the alternative when the alternative is true."
+      },
+      {
+        "id": "stats-3-8-power",
+        "topicId": "stats-3-8",
+        "term": "Power",
+        "definition": "The probability that a test rejects a null hypothesis that is false."
+      },
+      {
+        "id": "stats-3-8-alpha",
+        "topicId": "stats-3-8",
+        "term": "Alpha",
+        "definition": "The significance level, which is also the probability of a Type I error."
+      }
+    ],
+    "sections": [
+      {
+        "id": "two-errors",
+        "title": "Two ways to be wrong.",
+        "conceptTitle": "Two ways to be wrong.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "stats-errors-grid",
+            "alt": "A grid of four boxes. The columns say what is really true: H0 is true, or Ha is true. The rows say what you decide. If you reject H0 when H0 is true, it is a Type I error, with probability alpha. If you reject H0 when Ha is true, you are correct, and the probability is the power. If you fail to reject H0 when H0 is true, you are correct. If you fail to reject H0 when Ha is true, it is a Type II error.",
+            "caption": "You see only the row. The column is hidden from you.",
+            "look": {
+              "ask": "You reject the null. Which error is possible, and which is not?",
+              "answer": "Only a Type I error is possible, because a Type II error happens when you fail to reject. After a decision, you know which mistake you might have made."
+            }
+          },
+          {
+            "type": "sort",
+            "title": "Type I or Type II?",
+            "prompt": "A new alarm is tested. H₀: there is no fire. Hₐ: there is a fire.",
+            "bins": [
+              "Type I error",
+              "Type II error",
+              "No error"
+            ],
+            "items": [
+              {
+                "text": "The alarm rings, and there is no fire.",
+                "bin": 0,
+                "why": "It is a false alarm."
+              },
+              {
+                "text": "The alarm is silent, and there is a fire.",
+                "bin": 1,
+                "why": "It missed something real."
+              },
+              {
+                "text": "The alarm rings, and there is a fire.",
+                "bin": 2,
+                "why": "It did its job."
+              },
+              {
+                "text": "The alarm is silent, and there is no fire.",
+                "bin": 2,
+                "why": "It did its job here too."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Type I: evidence for something false. Type II: no evidence for something true."
+      },
+      {
+        "id": "how-likely",
+        "title": "How likely is each one?",
+        "conceptTitle": "How likely is each one?",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Three probabilities",
+            "columns": [
+              "Name",
+              "Probability",
+              "How it is set"
+            ],
+            "rows": [
+              [
+                "Type I error",
+                "α",
+                "You choose it, often 0.05"
+              ],
+              [
+                "Type II error",
+                "1 − power",
+                "It depends on several things"
+              ],
+              [
+                "Power",
+                "The chance of rejecting H₀ when it is false",
+                "You want it to be high"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "What raises power (and lowers Type II errors)",
+            "columns": [
+              "Change",
+              "Why it helps",
+              "What it costs"
+            ],
+            "rows": [
+              [
+                "A larger sample",
+                "p̂ varies less",
+                "Time and money"
+              ],
+              [
+                "A larger α",
+                "It is easier to reject",
+                "More Type I errors"
+              ],
+              [
+                "A true value farther from p₀",
+                "The difference is easier to see",
+                "You cannot choose this"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "The trade",
+            "text": "If you lower α from 0.05 to 0.01, you will have fewer false alarms, and you will miss more real effects. Only more data lets you improve one without making the other worse."
+          }
+        ],
+        "takeaway": "More data is the only free lunch, and it is not free."
+      },
+      {
+        "id": "in-context",
+        "title": "Say what it would mean.",
+        "conceptTitle": "Say what it would mean.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A city tests its water. H₀: the proportion of unsafe samples is 0.02, which the law allows. Hₐ: it is greater than 0.02."
+          },
+          {
+            "type": "table",
+            "caption": "Describe, and then give a consequence",
+            "columns": [
+              "Error",
+              "What happened",
+              "A consequence"
+            ],
+            "rows": [
+              [
+                "Type I",
+                "The city finds convincing evidence that the water is unsafe, but it is safe",
+                "It spends money on repairs that it does not need"
+              ],
+              [
+                "Type II",
+                "The city does not find convincing evidence that the water is unsafe, but it is unsafe",
+                "People go on drinking water that can make them ill"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Here a Type II error is worse, so the city might choose a larger α, such as 0.10, and a large sample. In a trial, a Type I error would put an innocent person in prison, so we ask for very strong evidence."
+          }
+        ],
+        "takeaway": "Say what you concluded, what was true, and what follows."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Your choice",
+        "title": "Set the alarm",
+        "body": "You design a test for a rare disease. A positive result leads to a second, safer test. A negative result sends the person home.",
+        "transferQuestion": "Which error is worse here, and how would this affect your choice of α?",
+        "feedback": "Take the null to be that the person is healthy. A Type I error sends a healthy person for a second test, which costs time and worry. A Type II error sends a sick person home. The second is worse, so you would accept a larger α in order to miss fewer cases."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "A good test can still be wrong, and in two ways. Decide in advance which one you fear more.",
+    "minutes": 7,
+    "learningGoals": [
+      "3.8.A Identify Type I and Type II errors, and power.",
+      "3.8.B Calculate the probabilities of these errors.",
+      "3.8.C Identify factors that affect the probability of each error.",
+      "3.8.D Interpret Type I and Type II errors, and their consequences."
+    ],
+    "bigIdea": "Type I: you cry wolf. Type II: you miss the wolf.",
+    "context": "Exam questions ask you to describe an error in context and then to give a consequence. These are two separate points."
+  },
+  "bankPath": "stats/banks/stats-3-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Statistics Unit 3 review",
+      "url": "https://fiveable.me/ap-stats/unit-3",
+      "note": "Checked for common mistakes, such as using the wrong proportion in the standard error."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Statistics Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 15 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {
+    "stats-errors-grid": {
+      "id": "stats-errors-grid",
+      "title": "Type I and Type II errors",
+      "file": "content/ap-statistics/assets/errors-grid-1100.webp",
+      "width": 1100,
+      "height": 640,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/errors-grid-640.webp",
+          "width": 640,
+          "height": 372
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-13",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 13,
+    "code": "3.13",
+    "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Measure the gap in standard errors, find the p-value, and answer the question about both groups."
+  },
+  "framework": null,
+  "contentRevision": "00af7559132c15f4",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-3-13",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 13,
+    "code": "3.13",
+    "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-3-13-pooled-standard-error",
+        "topicId": "stats-3-13",
+        "term": "Pooled standard error",
+        "definition": "The standard error that uses the pooled proportion for both groups."
+      },
+      {
+        "id": "stats-3-13-two-sided-p-value",
+        "topicId": "stats-3-13",
+        "term": "Two-sided p-value",
+        "definition": "Twice the area in one tail, used when the alternative is “not equal.”"
+      },
+      {
+        "id": "stats-3-13-practical-importance",
+        "topicId": "stats-3-13",
+        "term": "Practical importance",
+        "definition": "Whether a difference is large enough to matter in real life."
+      },
+      {
+        "id": "stats-3-13-convincing-statistical-evidence",
+        "topicId": "stats-3-13",
+        "term": "Convincing statistical evidence",
+        "definition": "What a p-value of α or less gives for the alternative."
+      }
+    ],
+    "sections": [
+      {
+        "id": "calculate",
+        "title": "Calculate z.",
+        "conceptTitle": "Calculate z.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "z = (p̂₁ − p̂₂ − 0)/√(p̂c(1 − p̂c)(1/n₁ + 1/n₂)). The 0 is there because the null says that the difference is 0."
+          },
+          {
+            "type": "order",
+            "title": "The postcard test",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find the difference: 0.45 − 0.35 = 0.10",
+              "Find the standard error with the pooled proportion: √(0.40 × 0.60 × (1/200 + 1/200)) = 0.049",
+              "Find z = 0.10/0.049 = 2.04",
+              "Find the p-value, the area to the right of 2.04: about 0.021"
+            ],
+            "why": "The alternative was p₁ > p₂, so only the right tail counts."
+          }
+        ],
+        "takeaway": "Difference over pooled standard error."
+      },
+      {
+        "id": "interpret",
+        "title": "Interpret and conclude.",
+        "conceptTitle": "Interpret and conclude.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Two sentences for two questions",
+            "columns": [
+              "The question",
+              "The answer"
+            ],
+            "rows": [
+              [
+                "Interpret the p-value",
+                "If a postcard made no difference, the probability of a difference in sample proportions of 0.10 or more would be about 0.021."
+              ],
+              [
+                "State the conclusion (α = 0.05)",
+                "Because 0.021 is less than 0.05, we reject H₀. There is convincing evidence that a postcard raises the proportion of voters like these who vote."
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Does the sentence earn the point?",
+            "prompt": "Look for the comparison, the decision, and the context.",
+            "bins": [
+              "Yes",
+              "No"
+            ],
+            "items": [
+              {
+                "text": "“Since 0.021 < 0.05, we reject H₀.”",
+                "bin": 1,
+                "why": "There is no context."
+              },
+              {
+                "text": "“Since 0.021 < 0.05, there is convincing evidence that voters like these are more likely to vote with a postcard.”",
+                "bin": 0,
+                "why": "It compares, and it states the alternative in context."
+              },
+              {
+                "text": "“We accept that postcards work.”",
+                "bin": 1,
+                "why": "It gives no p-value, and “accept” is the wrong word."
+              },
+              {
+                "text": "“Since 0.021 < 0.05, postcards were proved to work.”",
+                "bin": 1,
+                "why": "A test does not prove."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Compare, decide, and name both groups."
+      },
+      {
+        "id": "test-interval",
+        "title": "The test and the interval.",
+        "conceptTitle": "The test and the interval.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A two-sided test with α = 0.05 and a 95% confidence interval usually agree. If the interval leaves out 0, the test rejects. The interval also tells you how large the difference might be, which a p-value does not."
+          },
+          {
+            "type": "table",
+            "caption": "Which one answers the question?",
+            "columns": [
+              "Question",
+              "Use"
+            ],
+            "rows": [
+              [
+                "Is there a difference?",
+                "A test, or an interval"
+              ],
+              [
+                "How large is the difference?",
+                "An interval"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Usually?",
+            "text": "The test uses a pooled standard error, and the interval does not. So in a very close case, the two can disagree."
+          }
+        ],
+        "takeaway": "A test says whether. An interval says how much."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Decide",
+        "title": "Is it worth the stamp?",
+        "body": "The test shows that postcards help. Each one costs 60 cents. The estimate is that 10 more people vote for each 100 postcards.",
+        "transferQuestion": "What does it cost for each extra voter, and what would you want to know before you decide?",
+        "feedback": "100 postcards cost $60 and bring about 10 more voters, or $6 for each. But 10 is only an estimate. A 95% interval runs from less than 1 to almost 20 extra voters, so the cost for each might be $3 or more than $100. The county would want the interval before it buys the stamps."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Measure the gap in standard errors, find the p-value, and answer the question about both groups.",
+    "minutes": 7,
+    "learningGoals": [
+      "3.13.A Calculate a test statistic for the difference between two population proportions.",
+      "3.13.B Calculate and interpret the p-value.",
+      "3.13.C Justify a claim about the difference based on the results of a test."
+    ],
+    "bigIdea": "The steps have not changed. Only the formula under the square root has.",
+    "context": "You set up the postcard test in Topic 3.12: 90 of 200 voted with a postcard, 70 of 200 without, and p̂c = 0.40."
+  },
+  "bankPath": "stats/banks/stats-3-13.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Statistics Unit 3 review",
+      "url": "https://fiveable.me/ap-stats/unit-3",
+      "note": "Checked for common mistakes, such as using the wrong proportion in the standard error."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Statistics Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 15 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

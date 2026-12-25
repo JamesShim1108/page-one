@@ -1,0 +1,565 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-11",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 11,
+    "code": "3.11",
+    "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Is zero in the interval? Start there."
+  },
+  "framework": null,
+  "contentRevision": "db473348b696ea2b",
+  "questions": [
+    {
+      "id": "stats-3-11-q01",
+      "topicId": "stats-3-11",
+      "concept": "zero",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "A 95% interval for p₁ − p₂ is (−0.06, 0.10). What does it show?",
+      "choices": [
+        "Convincing evidence that p₁ is greater",
+        "Convincing evidence that p₂ is greater",
+        "No convincing evidence of a difference",
+        "Proof that the two are equal"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Zero is inside the interval, so no difference is plausible.",
+      "choiceExplanations": [
+        "The interval includes negative values.",
+        "The interval includes positive values.",
+        "Zero is inside the interval, so no difference is plausible.",
+        "Many other differences are plausible as well."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Is zero in the interval?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-11-q02",
+      "topicId": "stats-3-11",
+      "concept": "say-it",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "A 95% interval for p₁ − p₂ is (−0.30, −0.12). Which group has the higher proportion, according to the data?",
+      "choices": [
+        "Group 2",
+        "Group 1",
+        "Neither, because the numbers are negative",
+        "Both, because zero is not in the interval"
+      ],
+      "correctAnswer": 0,
+      "explanation": "p₁ − p₂ is less than 0, so p₂ is greater.",
+      "choiceExplanations": [
+        "p₁ − p₂ is less than 0, so p₂ is greater.",
+        "A negative difference means that p₁ is smaller.",
+        "The sign tells which is higher.",
+        "One is higher than the other."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When is a difference negative?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-11-q03",
+      "topicId": "stats-3-11",
+      "concept": "zero",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Which value of p₁ − p₂ means that the two proportions are equal?",
+      "choices": [
+        "1",
+        "0.5",
+        "−1",
+        "0"
+      ],
+      "correctAnswer": 3,
+      "explanation": "If the two are equal, their difference is 0.",
+      "choiceExplanations": [
+        "This would mean that p₁ is 1 and p₂ is 0.",
+        "This is a difference of 50 points.",
+        "This would mean that p₁ is 0 and p₂ is 1.",
+        "If the two are equal, their difference is 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Subtract a number from itself.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-11-q04",
+      "topicId": "stats-3-11",
+      "concept": "say-it",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Random samples of adults in Ohio (group 1) and Utah (group 2) give a 95% interval of (0.03, 0.11) for the difference in the proportions who own a boat. Which is the best interpretation?",
+      "choices": [
+        "95% of the adults in Ohio own 3 to 11 more boats than the adults in Utah.",
+        "We are 95% confident that the interval contains the difference in the proportions of all adults in Ohio and in Utah who own a boat.",
+        "We are 95% confident that between 3% and 11% of all the adults in the two states taken together own a boat.",
+        "There is a 95% chance that the difference in the two samples is between 0.03 and 0.11."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It names the parameter, both populations, and the variable.",
+      "choiceExplanations": [
+        "The interval is about proportions and not about numbers of boats.",
+        "It names the parameter, both populations, and the variable.",
+        "This is one proportion and not a difference.",
+        "The difference in the samples is known."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for “difference,” “all adults,” and both states.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-11-q05",
+      "topicId": "stats-3-11",
+      "concept": "zero",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A 95% interval for (new design − old design) in the proportion of visitors who buy is (0.01, 0.05). The designer says that the new design raises sales by at least 5 percentage points. What is the best response?",
+      "choices": [
+        "The claim is supported, because the interval does not contain 0.",
+        "The claim is supported, because 0.05 is in the interval.",
+        "The claim is not supported, because most of the plausible increases are smaller than 5 points.",
+        "The claim is not supported, because the interval shows that the new design is worse."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The data show an increase, but one of 1 or 2 points is plausible.",
+      "choiceExplanations": [
+        "This supports some increase, but not one of 5 points or more.",
+        "Smaller values, such as 0.02, are plausible too.",
+        "The data show an increase, but one of 1 or 2 points is plausible.",
+        "All of the values are positive, so the new design is better."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Is every plausible value at least 0.05?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-11-q06",
+      "topicId": "stats-3-11",
+      "concept": "not-proof",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A small study gives a 95% interval of (−0.02, 0.24) for the difference between a treatment and a placebo. What is the best next step?",
+      "choices": [
+        "Repeat the study with a larger sample.",
+        "Report that the treatment has no effect.",
+        "Report that the treatment works.",
+        "Change the confidence level until 0 is left out."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A larger sample gives a narrower interval, which may leave out zero or show that any effect is small.",
+      "choiceExplanations": [
+        "A larger sample gives a narrower interval, which may leave out zero or show that any effect is small.",
+        "A large effect is still plausible.",
+        "Zero is still plausible.",
+        "Choosing the level to get an answer is not honest."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What makes an interval narrower?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-11-q07",
+      "topicId": "stats-3-11",
+      "concept": "zero",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A 90% interval for p₁ − p₂ is (0.01, 0.13). What can you say about the 99% interval from the same data?",
+      "choices": [
+        "It must also leave out 0.",
+        "It must contain 0.13 but not 0.01.",
+        "It must have a larger center.",
+        "It is wider, and it contains 0."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The 90% margin is 0.06, so the standard error is 0.06/1.645 = 0.036. The 99% margin is 2.576 × 0.036 = 0.094, and 0.07 − 0.094 is less than 0.",
+      "choiceExplanations": [
+        "It is wider, so it may reach 0.",
+        "It contains the whole 90% interval.",
+        "The center stays at 0.07.",
+        "The 90% margin is 0.06, so the standard error is 0.06/1.645 = 0.036. The 99% margin is 2.576 × 0.036 = 0.094, and 0.07 − 0.094 is less than 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the center and the margin, and then make the margin larger.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-11-q08",
+      "topicId": "stats-3-11",
+      "concept": "say-it",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "Patients who volunteered were assigned at random to two groups. The interval for the difference leaves out 0. Which conclusion is justified?",
+      "choices": [
+        "The treatment caused a difference for all patients in the country.",
+        "The treatment caused a difference for patients like those in the study.",
+        "The treatment is associated with a difference, but it may not be the cause.",
+        "Nothing can be concluded, because the patients volunteered."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Random assignment allows a claim about cause. Without random sampling, it applies only to similar people.",
+      "choiceExplanations": [
+        "The volunteers were not a random sample of all patients.",
+        "Random assignment allows a claim about cause. Without random sampling, it applies only to similar people.",
+        "Random assignment supports a claim about cause.",
+        "This limits who the result applies to, but not the claim about cause."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "There are two questions: cause, and for whom?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-3-11-quick",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-11",
+      "title": "Topic 3.11 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-3-11-q01",
+        "stats-3-11-q02",
+        "stats-3-11-q03"
+      ]
+    },
+    {
+      "id": "stats-3-11-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-11",
+      "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-3-11-q04",
+        "stats-3-11-q05",
+        "stats-3-11-q06",
+        "stats-3-11-q07",
+        "stats-3-11-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "say-it": {
+      "id": "say-it",
+      "title": "Say what it means.",
+      "section": "say-it",
+      "topicId": "stats-3-11"
+    },
+    "zero": {
+      "id": "zero",
+      "title": "Zero, and other claims.",
+      "section": "zero",
+      "topicId": "stats-3-11"
+    },
+    "not-proof": {
+      "id": "not-proof",
+      "title": "Zero inside is not proof of no difference.",
+      "section": "not-proof",
+      "topicId": "stats-3-11"
+    }
+  },
+  "assets": {}
+}

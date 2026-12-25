@@ -1,0 +1,526 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-5",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Setting Up a Test for a Population Proportion",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Before you look for evidence, write down what you would believe without it."
+  },
+  "framework": null,
+  "contentRevision": "2d84c94e6ddcd1e6",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-3-5",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Setting Up a Test for a Population Proportion",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-3-5-null-hypothesis",
+        "topicId": "stats-3-5",
+        "term": "Null hypothesis",
+        "definition": "The claim that nothing has changed or that a stated value is right, written H₀."
+      },
+      {
+        "id": "stats-3-5-alternative-hypothesis",
+        "topicId": "stats-3-5",
+        "term": "Alternative hypothesis",
+        "definition": "The claim that you look for evidence for, written Hₐ."
+      },
+      {
+        "id": "stats-3-5-one-sided-test",
+        "topicId": "stats-3-5",
+        "term": "One-sided test",
+        "definition": "A test in which the alternative has a direction, less than or greater than."
+      },
+      {
+        "id": "stats-3-5-two-sided-test",
+        "topicId": "stats-3-5",
+        "term": "Two-sided test",
+        "definition": "A test in which the alternative says only “not equal to.”"
+      },
+      {
+        "id": "stats-3-5-null-value",
+        "topicId": "stats-3-5",
+        "term": "Null value",
+        "definition": "The value of the parameter in the null hypothesis, written p₀."
+      }
+    ],
+    "sections": [
+      {
+        "id": "two-hypotheses",
+        "title": "Two hypotheses.",
+        "conceptTitle": "Two hypotheses.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A company says that 20% of its game packs hold a rare card. You think that the true proportion is lower. Let p be the proportion of all packs that hold a rare card."
+          },
+          {
+            "type": "table",
+            "caption": "Set it up",
+            "columns": [
+              "Hypothesis",
+              "Symbols",
+              "In words"
+            ],
+            "rows": [
+              [
+                "Null",
+                "H₀: p = 0.20",
+                "The company’s claim is true"
+              ],
+              [
+                "Alternative",
+                "Hₐ: p < 0.20",
+                "Fewer packs than claimed hold a rare card"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Three kinds of alternative",
+            "columns": [
+              "The question says",
+              "Hₐ",
+              "Kind"
+            ],
+            "rows": [
+              [
+                "less than, fewer, decreased",
+                "p < p₀",
+                "One-sided"
+              ],
+              [
+                "more than, higher, increased",
+                "p > p₀",
+                "One-sided"
+              ],
+              [
+                "different from, changed",
+                "p ≠ p₀",
+                "Two-sided"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Three rules",
+            "text": "Hypotheses are about p and never about p̂. The null always has an equal sign. Write both before you look at the data."
+          }
+        ],
+        "takeaway": "Null: equal. Alternative: less, more, or not equal."
+      },
+      {
+        "id": "direction",
+        "title": "Read the question for its direction.",
+        "conceptTitle": "Read the question for its direction.",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Which alternative?",
+            "prompt": "Choose the form of Hₐ.",
+            "bins": [
+              "p < p₀",
+              "p > p₀",
+              "p ≠ p₀"
+            ],
+            "items": [
+              {
+                "text": "A dentist says that 70% of patients floss. You suspect that this is too high.",
+                "bin": 0,
+                "why": "You think that the truth is lower."
+              },
+              {
+                "text": "Last year, 45% of voters turned out. Has this changed?",
+                "bin": 2,
+                "why": "“Changed” could be up or down."
+              },
+              {
+                "text": "A new ad is meant to raise sales above 12% of visitors.",
+                "bin": 1,
+                "why": "The company hopes for more."
+              },
+              {
+                "text": "A coin should land heads half of the time. Is it fair?",
+                "bin": 2,
+                "why": "It could be unfair in either direction."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Look for the word that gives a direction. If there is none, use ≠."
+      },
+      {
+        "id": "conditions",
+        "title": "Name the test and check it.",
+        "conceptTitle": "Name the test and check it.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The procedure is a one-sample z-test for a population proportion."
+          },
+          {
+            "type": "order",
+            "title": "Set up the test for the card packs",
+            "prompt": "You open 100 packs that were chosen at random. Put the steps in order.",
+            "steps": [
+              "Define p as the proportion of all packs that hold a rare card",
+              "Write H₀: p = 0.20 and Hₐ: p < 0.20",
+              "Name the one-sample z-test for a population proportion",
+              "Check that the packs are a random sample and are less than 10% of all packs",
+              "Check that 100 × 0.20 = 20 and 100 × 0.80 = 80 are both at least 10"
+            ],
+            "why": "Then you can calculate, as in Topic 3.7."
+          },
+          {
+            "type": "table",
+            "caption": "Which proportion goes in the large counts check?",
+            "columns": [
+              "Procedure",
+              "Use",
+              "Because"
+            ],
+            "rows": [
+              [
+                "Confidence interval",
+                "p̂",
+                "It is the only estimate that you have"
+              ],
+              [
+                "Test",
+                "p₀",
+                "You assume that the null hypothesis is true"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "For a test, use p₀ everywhere except in the center of your data."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "Like a trial",
+        "body": "In a court, a person is assumed to be innocent. The state has to give strong evidence of guilt.",
+        "transferQuestion": "Match this to a test: what is the null, and why is a verdict called “not guilty” and not “innocent”?",
+        "feedback": "The null is that the person is innocent. A verdict of “not guilty” means that the evidence was not strong enough. It does not prove innocence. In the same way, a test may fail to find evidence against the null, but it never proves that the null is true."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Before you look for evidence, write down what you would believe without it.",
+    "minutes": 7,
+    "learningGoals": [
+      "3.5.A Identify an appropriate testing method for a population proportion.",
+      "3.5.B Identify the null and alternative hypotheses for a population proportion.",
+      "3.5.C Verify the conditions for a one-sample z-test."
+    ],
+    "bigIdea": "The null says that nothing is going on. The alternative is what you hope to show.",
+    "context": "An interval estimates p. A test asks if one claimed value of p is believable."
+  },
+  "bankPath": "stats/banks/stats-3-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Statistics Unit 3 review",
+      "url": "https://fiveable.me/ap-stats/unit-3",
+      "note": "Checked for common mistakes, such as using the wrong proportion in the standard error."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Statistics Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 15 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

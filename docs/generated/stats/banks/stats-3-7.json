@@ -1,0 +1,565 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-7",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 7,
+    "code": "3.7",
+    "title": "Carrying Out a Test for a Population Proportion",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Turn the data into a z-score, the z-score into a p-value, and the p-value into a sentence."
+  },
+  "framework": null,
+  "contentRevision": "cf6fb69d04fde573",
+  "questions": [
+    {
+      "id": "stats-3-7-q01",
+      "topicId": "stats-3-7",
+      "concept": "decide",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "The p-value is 0.08, and α = 0.05. What is the decision?",
+      "choices": [
+        "Reject H₀",
+        "Accept H₀",
+        "Fail to reject H₀",
+        "Change α to 0.10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "0.08 is greater than 0.05.",
+      "choiceExplanations": [
+        "This needs a p-value of 0.05 or less.",
+        "We never accept the null.",
+        "0.08 is greater than 0.05.",
+        "α is chosen before the test and does not move."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Is the p-value small enough?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-7-q02",
+      "topicId": "stats-3-7",
+      "concept": "the-statistic",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "What does the test statistic z = 2.5 tell you?",
+      "choices": [
+        "p̂ is 2.5 standard deviations above the null value.",
+        "p̂ is 2.5 percentage points above the null value.",
+        "The p-value is 2.5%.",
+        "The null hypothesis is 2.5 times as likely as the alternative."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A z-score measures distance in standard deviations.",
+      "choiceExplanations": [
+        "A z-score measures distance in standard deviations.",
+        "z counts standard deviations.",
+        "The p-value is found from z.",
+        "z says nothing about how likely the hypotheses are."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Recall what z-scores measure.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-7-q03",
+      "topicId": "stats-3-7",
+      "concept": "the-statistic",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "For H₀: p = 0.50 and a sample of 100, which standard deviation is used to find z if p̂ = 0.58?",
+      "choices": [
+        "√(0.58 × 0.42/100)",
+        "√(0.50 × 0.50/100)",
+        "√(0.58 × 0.50/100)",
+        "√(0.50/100)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A test uses p₀ because it assumes that the null is true.",
+      "choiceExplanations": [
+        "This is the standard error for an interval.",
+        "A test uses p₀ because it assumes that the null is true.",
+        "This mixes the two values.",
+        "The factor 1 − p₀ is missing."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "p̂ or p₀?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-7-q04",
+      "topicId": "stats-3-7",
+      "concept": "the-statistic",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A test has H₀: p = 0.50. In a random sample of 100, p̂ = 0.58. What is z?",
+      "choices": [
+        "0.08",
+        "0.8",
+        "1.16",
+        "1.6"
+      ],
+      "correctAnswer": 3,
+      "explanation": "z = (0.58 − 0.50)/√(0.50 × 0.50/100) = 0.08/0.05 = 1.6.",
+      "choiceExplanations": [
+        "This is the difference before it is divided.",
+        "Divide by 0.05 and not by 0.10.",
+        "This is 0.58/0.50.",
+        "z = (0.58 − 0.50)/√(0.50 × 0.50/100) = 0.08/0.05 = 1.6."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the standard deviation with p₀ first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-7-q05",
+      "topicId": "stats-3-7",
+      "concept": "conclude",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A test of whether more than 60% of a town’s voters favor a park has a p-value of 0.01. With α = 0.05, which conclusion is best?",
+      "choices": [
+        "The test proves that 60% of voters favor the park.",
+        "There is convincing evidence that more than 60% of all voters in the town favor the park.",
+        "There is not convincing evidence that more than 60% of voters in the town favor the park.",
+        "There is a 1% chance that more than 60% of all the voters in the town favor the park."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The p-value is less than α, so the evidence supports the alternative.",
+      "choiceExplanations": [
+        "A test does not prove anything, and this is the null value.",
+        "The p-value is less than α, so the evidence supports the alternative.",
+        "0.01 is less than 0.05.",
+        "This misreads the p-value."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare, decide, and state Hₐ in context.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-7-q06",
+      "topicId": "stats-3-7",
+      "concept": "decide",
+      "difficulty": "medium",
+      "skill": "formulate-questions",
+      "prompt": "When should the significance level be chosen?",
+      "choices": [
+        "Before the data are collected",
+        "After the p-value is found",
+        "After the test statistic is found but before the p-value is",
+        "Only when the null hypothesis is rejected"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A cutoff that is chosen after you see the results is not a fair test.",
+      "choiceExplanations": [
+        "A cutoff that is chosen after you see the results is not a fair test.",
+        "Then you could choose whatever gives the answer you want.",
+        "The data have already been seen.",
+        "It is needed to make the decision."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When do you agree on the rules of a game?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Formulate questions",
+      "skillCode": "1"
+    },
+    {
+      "id": "stats-3-7-q07",
+      "topicId": "stats-3-7",
+      "concept": "conclude",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A test of H₀: p = 0.30 against Hₐ: p ≠ 0.30 fails to reject at α = 0.05. Which statement must be true?",
+      "choices": [
+        "p is equal to 0.30.",
+        "p̂ is equal to 0.30.",
+        "The p-value is greater than 0.05.",
+        "A larger sample would also fail to reject."
+      ],
+      "correctAnswer": 2,
+      "explanation": "This is what “fail to reject at α = 0.05” means.",
+      "choiceExplanations": [
+        "Failing to reject does not prove the null.",
+        "It is close enough but probably not equal.",
+        "This is what “fail to reject at α = 0.05” means.",
+        "A larger sample could give a different result."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What is the rule that leads to this decision?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-7-q08",
+      "topicId": "stats-3-7",
+      "concept": "the-statistic",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "A random sample of 225 bulbs from a factory has 36 that are faulty. For H₀: p = 0.10 and Hₐ: p > 0.10, which is closest to the p-value?",
+      "choices": [
+        "0.16",
+        "0.06",
+        "0.023",
+        "0.001"
+      ],
+      "correctAnswer": 3,
+      "explanation": "p̂ = 0.16, and the standard deviation is √(0.10 × 0.90/225) = 0.02. So z = 0.06/0.02 = 3, and the area above 3 is about 0.0013.",
+      "choiceExplanations": [
+        "This is the sample proportion.",
+        "This is the difference between 0.16 and 0.10.",
+        "This is the area above z = 2, and here z = 3.",
+        "p̂ = 0.16, and the standard deviation is √(0.10 × 0.90/225) = 0.02. So z = 0.06/0.02 = 3, and the area above 3 is about 0.0013."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find p̂, the standard deviation, and then z.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-3-7-quick",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-7",
+      "title": "Topic 3.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-3-7-q01",
+        "stats-3-7-q02",
+        "stats-3-7-q03"
+      ]
+    },
+    {
+      "id": "stats-3-7-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-7",
+      "title": "Carrying Out a Test for a Population Proportion topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-3-7-q04",
+        "stats-3-7-q05",
+        "stats-3-7-q06",
+        "stats-3-7-q07",
+        "stats-3-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-statistic": {
+      "id": "the-statistic",
+      "title": "The test statistic.",
+      "section": "the-statistic",
+      "topicId": "stats-3-7"
+    },
+    "decide": {
+      "id": "decide",
+      "title": "Decide.",
+      "section": "decide",
+      "topicId": "stats-3-7"
+    },
+    "conclude": {
+      "id": "conclude",
+      "title": "Write the conclusion.",
+      "section": "conclude",
+      "topicId": "stats-3-7"
+    }
+  },
+  "assets": {}
+}

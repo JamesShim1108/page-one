@@ -1,0 +1,502 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-4",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "What “95% confident” means, what it does not mean, and how to use an interval to judge a claim."
+  },
+  "framework": null,
+  "contentRevision": "77ffe6651cd3a37c",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-3-4",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-3-4-confidence-level",
+        "topicId": "stats-3-4",
+        "term": "Confidence level",
+        "definition": "The percent of intervals, over many samples, that would contain the parameter."
+      },
+      {
+        "id": "stats-3-4-plausible-value",
+        "topicId": "stats-3-4",
+        "term": "Plausible value",
+        "definition": "A value that fits the data well enough that it cannot be ruled out."
+      },
+      {
+        "id": "stats-3-4-interpret",
+        "topicId": "stats-3-4",
+        "term": "Interpret",
+        "definition": "To say in context what a number means."
+      },
+      {
+        "id": "stats-3-4-capture-rate",
+        "topicId": "stats-3-4",
+        "term": "Capture rate",
+        "definition": "How often a method’s intervals contain the parameter in the long run."
+      }
+    ],
+    "sections": [
+      {
+        "id": "two-sentences",
+        "title": "Two sentences.",
+        "conceptTitle": "Two sentences.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Interpret the interval, or interpret the level",
+            "columns": [
+              "The question asks you to",
+              "Write"
+            ],
+            "rows": [
+              [
+                "Interpret the interval",
+                "We are 95% confident that the interval (0.522, 0.678) contains the proportion of all students at the university who cook at least once a week."
+              ],
+              [
+                "Interpret the confidence level",
+                "If we took many random samples of this size and made an interval from each one, about 95% of the intervals would contain the true proportion."
+              ]
+            ]
+          },
+          {
+            "type": "image",
+            "assetId": "stats-confidence-level",
+            "alt": "Twenty horizontal intervals, one for each of 20 random samples. A vertical line marks the true proportion. Nineteen of the intervals cross the line. One interval, drawn in red, misses it.",
+            "caption": "Twenty samples and twenty intervals. The parameter stays still, and the intervals move.",
+            "look": {
+              "ask": "How could you tell that your own interval is the red one?",
+              "answer": "You could not. In real life, you have one interval and no vertical line. You know only that the method works about 95% of the time."
+            }
+          }
+        ],
+        "takeaway": "One sentence is about this interval. The other is about the method."
+      },
+      {
+        "id": "wrong-sentences",
+        "title": "Sentences that lose the point.",
+        "conceptTitle": "Sentences that lose the point.",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Right or wrong?",
+            "prompt": "The interval is (0.522, 0.678), at 95% confidence.",
+            "bins": [
+              "Right",
+              "Wrong"
+            ],
+            "items": [
+              {
+                "text": "“There is a 95% probability that p is between 0.522 and 0.678.”",
+                "bin": 1,
+                "why": "p is a fixed number. It is in the interval or it is not."
+              },
+              {
+                "text": "“95% of students cook between 0.522 and 0.678 of the time.”",
+                "bin": 1,
+                "why": "The interval is about a proportion of students and not about how often each one cooks."
+              },
+              {
+                "text": "“We are 95% confident that the interval contains the proportion of all students who cook weekly.”",
+                "bin": 0,
+                "why": "It names the parameter and the population."
+              },
+              {
+                "text": "“95% of all samples have a p̂ between 0.522 and 0.678.”",
+                "bin": 1,
+                "why": "The interval estimates p. It does not describe other samples."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Say who",
+            "text": "“We are 95% confident that the proportion is between…” is not enough. Say the proportion of whom, and what they do."
+          }
+        ],
+        "takeaway": "p does not move, so do not give it a probability."
+      },
+      {
+        "id": "use-it",
+        "title": "Judge a claim.",
+        "conceptTitle": "Judge a claim.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An interval gives plausible values for p. If a claimed value is outside the interval, the data give convincing evidence against it. If it is inside, the value is plausible, but it is not proven."
+          },
+          {
+            "type": "table",
+            "caption": "The interval is (0.522, 0.678)",
+            "columns": [
+              "Claim",
+              "Judgment"
+            ],
+            "rows": [
+              [
+                "“More than half of the students cook weekly.”",
+                "Supported. Every value in the interval is greater than 0.50."
+              ],
+              [
+                "“60% of the students cook weekly.”",
+                "Plausible. So are 0.55 and 0.65."
+              ],
+              [
+                "“Three-fourths of the students cook weekly.”",
+                "Not supported. 0.75 is above the interval."
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Outside: evidence against it. Inside: possible, and no more."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam practice",
+        "title": "Can we be sure?",
+        "body": "A 95% confidence interval for the proportion of voters who favor a candidate is (0.49, 0.55). Her manager says, “We have proof that she will win.”",
+        "transferQuestion": "What would you tell him?",
+        "feedback": "The interval includes values below 0.50, such as 0.49, so it is plausible that fewer than half of the voters favor her. Most of the interval is above 0.50, and this is good news, but it is not convincing evidence that she has a majority."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "What “95% confident” means, what it does not mean, and how to use an interval to judge a claim.",
+    "minutes": 7,
+    "learningGoals": [
+      "3.4.A Interpret a confidence interval in context for a population proportion.",
+      "3.4.B Justify a claim based on a confidence interval.",
+      "3.4.C Identify the relationships among sample size, width, confidence level, and margin of error."
+    ],
+    "bigIdea": "The 95% belongs to the method. It is not a probability about the interval in your hand.",
+    "context": "Two sentences in this lesson are worth learning by heart. The exam asks for them again and again."
+  },
+  "bankPath": "stats/banks/stats-3-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Statistics Unit 3 review",
+      "url": "https://fiveable.me/ap-stats/unit-3",
+      "note": "Checked for common mistakes, such as using the wrong proportion in the standard error."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Statistics Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 15 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {
+    "stats-confidence-level": {
+      "id": "stats-confidence-level",
+      "title": "Twenty confidence intervals from 20 samples",
+      "file": "content/ap-statistics/assets/confidence-level-1100.webp",
+      "width": 1100,
+      "height": 860,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/confidence-level-640.webp",
+          "width": 640,
+          "height": 500
+        }
+      ]
+    }
+  }
+}

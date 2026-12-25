@@ -4,7 +4,7 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
@@ -18,19 +18,416 @@
     "number": 3,
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    {
+      "id": "stats-3-2",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 2,
+      "code": "3.2",
+      "title": "Sampling Distributions for Sample Proportions",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Every random sample gives a different p-hat. Together, they make a pattern that you can predict."
+    },
+    {
+      "id": "stats-3-3",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 3,
+      "code": "3.3",
+      "title": "Constructing a Confidence Interval for a Population Proportion",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Do not give one number. Give a range, and say how you got it."
+    },
+    {
+      "id": "stats-3-4",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 4,
+      "code": "3.4",
+      "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "What “95% confident” means, what it does not mean, and how to use an interval to judge a claim."
+    },
+    {
+      "id": "stats-3-5",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 5,
+      "code": "3.5",
+      "title": "Setting Up a Test for a Population Proportion",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Before you look for evidence, write down what you would believe without it."
+    },
+    {
+      "id": "stats-3-6",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 6,
+      "code": "3.6",
+      "title": "p-Values",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "If nothing special is going on, how often would you see something like this?"
+    },
+    {
+      "id": "stats-3-7",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 7,
+      "code": "3.7",
+      "title": "Carrying Out a Test for a Population Proportion",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Turn the data into a z-score, the z-score into a p-value, and the p-value into a sentence."
+    },
+    {
+      "id": "stats-3-8",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 8,
+      "code": "3.8",
+      "title": "Potential Errors When Performing Tests",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "A good test can still be wrong, and in two ways. Decide in advance which one you fear more."
+    },
+    {
+      "id": "stats-3-9",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 9,
+      "code": "3.9",
+      "title": "Sampling Distributions for the Difference Between Sample Proportions",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Now there are two groups, and the thing that varies is the gap between them."
+    },
+    {
+      "id": "stats-3-10",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 10,
+      "code": "3.10",
+      "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How far apart are two groups? Give a range."
+    },
+    {
+      "id": "stats-3-11",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 11,
+      "code": "3.11",
+      "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Is zero in the interval? Start there."
+    },
+    {
+      "id": "stats-3-12",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 12,
+      "code": "3.12",
+      "title": "Setting Up a Test for the Difference Between Two Population Proportions",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Are two groups really different, or did the samples just come out that way? Set up the test."
+    },
+    {
+      "id": "stats-3-13",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 13,
+      "code": "3.13",
+      "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Measure the gap in standard errors, find the p-value, and answer the question about both groups."
+    },
+    {
+      "id": "stats-3-14",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 14,
+      "code": "3.14",
+      "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "What if there are more than two groups, or more than two answers? One number can take in the whole table."
+    },
+    {
+      "id": "stats-3-15",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 15,
+      "code": "3.15",
+      "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Find what you would expect, measure how far off the table is, and draw your conclusion."
+    }
+  ]
 }

@@ -7,7 +7,7 @@ export const course = {
   title: "AP Statistics",
   shortTitle: "AP Statistics",
   description:
-    "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
   status: "ready",
   period: "Data, chance, and inference",
   subject: "Math",

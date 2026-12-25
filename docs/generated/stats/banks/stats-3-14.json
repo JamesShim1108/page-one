@@ -1,0 +1,565 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-14",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 14,
+    "code": "3.14",
+    "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "What if there are more than two groups, or more than two answers? One number can take in the whole table."
+  },
+  "framework": null,
+  "contentRevision": "5e41369cdf240c04",
+  "questions": [
+    {
+      "id": "stats-3-14-q01",
+      "topicId": "stats-3-14",
+      "concept": "the-curve",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "Which describes every chi-square distribution?",
+      "choices": [
+        "It is symmetric and centered at 0.",
+        "It is skewed left and is never a positive number.",
+        "It is flat between 0 and 1.",
+        "It is skewed right and never negative."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It begins at 0 and has a long tail to the right.",
+      "choiceExplanations": [
+        "This describes the standard normal distribution.",
+        "Chi-square values are never negative.",
+        "This describes a uniform distribution.",
+        "It begins at 0 and has a long tail to the right."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Squares cannot be negative.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-3-14-q02",
+      "topicId": "stats-3-14",
+      "concept": "which-test",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "One random sample of 300 adults is sorted by age group and by favorite season. Which test looks for an association?",
+      "choices": [
+        "A chi-square test for homogeneity",
+        "A chi-square test for independence",
+        "A one-sample z-test",
+        "A two-sample z-interval"
+      ],
+      "correctAnswer": 1,
+      "explanation": "There is one sample, and there are two variables.",
+      "choiceExplanations": [
+        "This compares several samples or treatments.",
+        "There is one sample, and there are two variables.",
+        "This is about a single proportion.",
+        "This estimates one difference."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Count the samples.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-3-14-q03",
+      "topicId": "stats-3-14",
+      "concept": "set-up",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "What is the large counts condition for a chi-square test?",
+      "choices": [
+        "Every expected count is greater than 5.",
+        "Every observed count is greater than 5.",
+        "The total is greater than 30.",
+        "Every row has the same total."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Expected counts are what the null hypothesis predicts.",
+      "choiceExplanations": [
+        "Expected counts are what the null hypothesis predicts.",
+        "The condition is about expected counts.",
+        "This is not the rule.",
+        "Row totals may differ."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Observed or expected?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-3-14-q04",
+      "topicId": "stats-3-14",
+      "concept": "which-test",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A researcher takes separate random samples of nurses, teachers, and drivers and asks each person how he or she gets to work. Which null hypothesis fits?",
+      "choices": [
+        "There is no association between age and way of getting to work.",
+        "The proportion of nurses who drive is 0.5.",
+        "The distribution of ways to get to work is the same for all three jobs.",
+        "The distribution of ways to get to work is different for each of the three jobs."
+      ],
+      "correctAnswer": 2,
+      "explanation": "There are three samples and one variable, so this is a test for homogeneity.",
+      "choiceExplanations": [
+        "Age was not measured.",
+        "This is for a one-sample test.",
+        "There are three samples and one variable, so this is a test for homogeneity.",
+        "This is close to the alternative."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The null says “the same.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-3-14-q05",
+      "topicId": "stats-3-14",
+      "concept": "the-curve",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "In a chi-square test, χ² is very close to 0. What does this mean?",
+      "choices": [
+        "The table is close to what the null predicts.",
+        "The null hypothesis has now been proved to be true.",
+        "The p-value is close to 0.",
+        "The two variables have a strong association."
+      ],
+      "correctAnswer": 0,
+      "explanation": "χ² adds up the gaps between observed and expected counts, so small gaps give a small value.",
+      "choiceExplanations": [
+        "χ² adds up the gaps between observed and expected counts, so small gaps give a small value.",
+        "A test never proves the null.",
+        "The p-value would be close to 1.",
+        "A strong association makes χ² large."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What does χ² measure?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-3-14-q06",
+      "topicId": "stats-3-14",
+      "concept": "set-up",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A table has expected counts of 12.4, 7.6, 9.3, and 4.2. Which statement is correct?",
+      "choices": [
+        "The condition is met, because the total is greater than 30.",
+        "The condition is met, because most of the counts are greater than 5.",
+        "The condition is not met, because the counts are not whole numbers.",
+        "The condition is not met, because one count is less than 5."
+      ],
+      "correctAnswer": 3,
+      "explanation": "4.2 is too small, so the chi-square curve may not fit well.",
+      "choiceExplanations": [
+        "Each expected count is checked.",
+        "All of them must be.",
+        "Expected counts need not be whole numbers.",
+        "4.2 is too small, so the chi-square curve may not fit well."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check the smallest one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-3-14-q07",
+      "topicId": "stats-3-14",
+      "concept": "which-test",
+      "difficulty": "hard",
+      "skill": "collect-data",
+      "prompt": "240 volunteers are assigned at random to four diets, and after a month each one has lost, kept, or gained weight. Why is this a test for homogeneity and not for independence?",
+      "choices": [
+        "The volunteers are not a random sample of all adults.",
+        "The researchers made the four groups and compared one variable across them.",
+        "The table has more than two rows and two columns.",
+        "The volunteers were measured only once."
+      ],
+      "correctAnswer": 1,
+      "explanation": "In a test for independence, one sample is taken, and both variables are only observed. Here one of them, the diet, was assigned.",
+      "choiceExplanations": [
+        "This limits who the result applies to, but it does not decide the test.",
+        "In a test for independence, one sample is taken, and both variables are only observed. Here one of them, the diet, was assigned.",
+        "Both tests can have tables of any size.",
+        "This is true of many studies of both kinds."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Who decided which diet each person had?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-3-14-q08",
+      "topicId": "stats-3-14",
+      "concept": "set-up",
+      "difficulty": "hard",
+      "skill": "formulate-questions",
+      "prompt": "Which is a correct alternative hypothesis for a test for homogeneity with five cities?",
+      "choices": [
+        "The distribution of answers is different in every pair of cities.",
+        "The distribution of answers is the same in all five cities.",
+        "The distribution of answers is not the same in all five cities.",
+        "The distribution of answers in the first city has higher percents than that in the others."
+      ],
+      "correctAnswer": 2,
+      "explanation": "At least one distribution differs. The test does not say which.",
+      "choiceExplanations": [
+        "It is enough for one city to differ.",
+        "This is the null.",
+        "At least one distribution differs. The test does not say which.",
+        "A chi-square test has no direction."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is the opposite of “all the same”?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Formulate questions",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-3-14-quick",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-14",
+      "title": "Topic 3.14 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-3-14-q01",
+        "stats-3-14-q02",
+        "stats-3-14-q03"
+      ]
+    },
+    {
+      "id": "stats-3-14-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-14",
+      "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-3-14-q04",
+        "stats-3-14-q05",
+        "stats-3-14-q06",
+        "stats-3-14-q07",
+        "stats-3-14-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-curve": {
+      "id": "the-curve",
+      "title": "The chi-square curve.",
+      "section": "the-curve",
+      "topicId": "stats-3-14"
+    },
+    "which-test": {
+      "id": "which-test",
+      "title": "Two tests, one table.",
+      "section": "which-test",
+      "topicId": "stats-3-14"
+    },
+    "set-up": {
+      "id": "set-up",
+      "title": "Hypotheses and conditions.",
+      "section": "set-up",
+      "topicId": "stats-3-14"
+    }
+  },
+  "assets": {}
+}

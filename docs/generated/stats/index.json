@@ -4,13 +4,13 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 and 2 are ready.",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
     "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show.",
-    "readyTopicCount": 25,
+    "readyTopicCount": 40,
     "previewTopics": [
       {
         "id": "stats-1-1",
@@ -541,19 +541,250 @@
       "number": 3,
       "title": "Inference for Categorical Data: Proportions",
       "period": "AP Exam weighting 15–25%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+      "quizzes": [
+        {
+          "id": "stats-3-practice",
+          "courseId": "stats",
+          "unitId": "stats-3",
+          "title": "Unit 3 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "stats-3-1",
+              "questionIds": [
+                "stats-3-1-q04"
+              ]
+            },
+            {
+              "topicId": "stats-3-3",
+              "questionIds": [
+                "stats-3-3-q04"
+              ]
+            },
+            {
+              "topicId": "stats-3-5",
+              "questionIds": [
+                "stats-3-5-q04"
+              ]
+            },
+            {
+              "topicId": "stats-3-2",
+              "questionIds": [
+                "stats-3-2-q05"
+              ]
+            },
+            {
+              "topicId": "stats-3-6",
+              "questionIds": [
+                "stats-3-6-q05"
+              ]
+            },
+            {
+              "topicId": "stats-3-4",
+              "questionIds": [
+                "stats-3-4-q04"
+              ]
+            },
+            {
+              "topicId": "stats-3-8",
+              "questionIds": [
+                "stats-3-8-q04"
+              ]
+            },
+            {
+              "topicId": "stats-3-7",
+              "questionIds": [
+                "stats-3-7-q05"
+              ]
+            },
+            {
+              "topicId": "stats-3-10",
+              "questionIds": [
+                "stats-3-10-q04"
+              ]
+            },
+            {
+              "topicId": "stats-3-14",
+              "questionIds": [
+                "stats-3-14-q04"
+              ]
+            },
+            {
+              "topicId": "stats-3-9",
+              "questionIds": [
+                "stats-3-9-q04"
+              ]
+            },
+            {
+              "topicId": "stats-3-12",
+              "questionIds": [
+                "stats-3-12-q04"
+              ]
+            },
+            {
+              "topicId": "stats-3-11",
+              "questionIds": [
+                "stats-3-11-q04"
+              ]
+            },
+            {
+              "topicId": "stats-3-15",
+              "questionIds": [
+                "stats-3-15-q05"
+              ]
+            },
+            {
+              "topicId": "stats-3-13",
+              "questionIds": [
+                "stats-3-13-q06"
+              ]
+            },
+            {
+              "topicId": "stats-3-4",
+              "questionIds": [
+                "stats-3-4-q05"
+              ]
+            },
+            {
+              "topicId": "stats-3-6",
+              "questionIds": [
+                "stats-3-6-q06"
+              ]
+            },
+            {
+              "topicId": "stats-3-8",
+              "questionIds": [
+                "stats-3-8-q06"
+              ]
+            },
+            {
+              "topicId": "stats-3-3",
+              "questionIds": [
+                "stats-3-3-q07"
+              ]
+            },
+            {
+              "topicId": "stats-3-14",
+              "questionIds": [
+                "stats-3-14-q07"
+              ]
+            },
+            {
+              "topicId": "stats-3-7",
+              "questionIds": [
+                "stats-3-7-q08"
+              ]
+            },
+            {
+              "topicId": "stats-3-13",
+              "questionIds": [
+                "stats-3-13-q07"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "stats-3-1-quiz",
+          "title": "Estimators topic quiz"
+        },
+        {
+          "id": "stats-3-2-quiz",
+          "title": "Sampling Distributions for Sample Proportions topic quiz"
+        },
+        {
+          "id": "stats-3-3-quiz",
+          "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+        },
+        {
+          "id": "stats-3-4-quiz",
+          "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+        },
+        {
+          "id": "stats-3-5-quiz",
+          "title": "Setting Up a Test for a Population Proportion topic quiz"
+        },
+        {
+          "id": "stats-3-6-quiz",
+          "title": "p-Values topic quiz"
+        },
+        {
+          "id": "stats-3-7-quiz",
+          "title": "Carrying Out a Test for a Population Proportion topic quiz"
+        },
+        {
+          "id": "stats-3-8-quiz",
+          "title": "Potential Errors When Performing Tests topic quiz"
+        },
+        {
+          "id": "stats-3-9-quiz",
+          "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+        },
+        {
+          "id": "stats-3-10-quiz",
+          "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+        },
+        {
+          "id": "stats-3-11-quiz",
+          "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+        },
+        {
+          "id": "stats-3-12-quiz",
+          "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+        },
+        {
+          "id": "stats-3-13-quiz",
+          "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+        },
+        {
+          "id": "stats-3-14-quiz",
+          "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+        },
+        {
+          "id": "stats-3-15-quiz",
+          "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+        }
+      ],
+      "topicCount": 15,
+      "firstTopic": {
+        "id": "stats-3-1",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "order": 1,
+        "code": "3.1",
+        "title": "Estimators",
+        "period": "Unit 3",
+        "status": "ready",
+        "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "stats-3-frq-1",
+          "title": "Is the park wanted?",
+          "partCount": 6,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "stats-3-frq-2",
+          "title": "Which reminder works?",
+          "partCount": 6,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

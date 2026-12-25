@@ -1,0 +1,511 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-3",
+    "courseId": "stats",
+    "number": 3,
+    "title": "Inference for Categorical Data: Proportions",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "quizzes": [
+      {
+        "id": "stats-3-practice",
+        "courseId": "stats",
+        "unitId": "stats-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-3-1",
+            "questionIds": [
+              "stats-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-5",
+            "questionIds": [
+              "stats-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-2",
+            "questionIds": [
+              "stats-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-10",
+            "questionIds": [
+              "stats-3-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-9",
+            "questionIds": [
+              "stats-3-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-12",
+            "questionIds": [
+              "stats-3-12-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-11",
+            "questionIds": [
+              "stats-3-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-3-15",
+            "questionIds": [
+              "stats-3-15-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-4",
+            "questionIds": [
+              "stats-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "stats-3-6",
+            "questionIds": [
+              "stats-3-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-8",
+            "questionIds": [
+              "stats-3-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-3-3",
+            "questionIds": [
+              "stats-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-14",
+            "questionIds": [
+              "stats-3-14-q07"
+            ]
+          },
+          {
+            "topicId": "stats-3-7",
+            "questionIds": [
+              "stats-3-7-q08"
+            ]
+          },
+          {
+            "topicId": "stats-3-13",
+            "questionIds": [
+              "stats-3-13-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-3-1-quiz",
+        "title": "Estimators topic quiz"
+      },
+      {
+        "id": "stats-3-2-quiz",
+        "title": "Sampling Distributions for Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-3-quiz",
+        "title": "Constructing a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-4-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-5-quiz",
+        "title": "Setting Up a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-6-quiz",
+        "title": "p-Values topic quiz"
+      },
+      {
+        "id": "stats-3-7-quiz",
+        "title": "Carrying Out a Test for a Population Proportion topic quiz"
+      },
+      {
+        "id": "stats-3-8-quiz",
+        "title": "Potential Errors When Performing Tests topic quiz"
+      },
+      {
+        "id": "stats-3-9-quiz",
+        "title": "Sampling Distributions for the Difference Between Sample Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-10-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-11-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-12-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-13-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Proportions topic quiz"
+      },
+      {
+        "id": "stats-3-14-quiz",
+        "title": "Setting Up a Chi-Square Test for Homogeneity or Independence topic quiz"
+      },
+      {
+        "id": "stats-3-15-quiz",
+        "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "stats-3-1",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Estimators",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-3-frq-1",
+        "title": "Is the park wanted?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-3-frq-2",
+        "title": "Which reminder works?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-3-7",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 7,
+    "code": "3.7",
+    "title": "Carrying Out a Test for a Population Proportion",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Turn the data into a z-score, the z-score into a p-value, and the p-value into a sentence."
+  },
+  "framework": null,
+  "contentRevision": "cf6fb69d04fde573",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-3-7",
+    "courseId": "stats",
+    "unitId": "stats-3",
+    "order": 7,
+    "code": "3.7",
+    "title": "Carrying Out a Test for a Population Proportion",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-3-7-test-statistic",
+        "topicId": "stats-3-7",
+        "term": "Test statistic",
+        "definition": "A number that tells how far the sample result is from the null value, in standard deviations."
+      },
+      {
+        "id": "stats-3-7-significance-level",
+        "topicId": "stats-3-7",
+        "term": "Significance level",
+        "definition": "The cutoff for the p-value, written α and chosen before the data are collected."
+      },
+      {
+        "id": "stats-3-7-reject-the-null",
+        "topicId": "stats-3-7",
+        "term": "Reject the null",
+        "definition": "The decision when the p-value is less than or equal to α."
+      },
+      {
+        "id": "stats-3-7-fail-to-reject-the-null",
+        "topicId": "stats-3-7",
+        "term": "Fail to reject the null",
+        "definition": "The decision when the p-value is greater than α."
+      },
+      {
+        "id": "stats-3-7-statistically-significant",
+        "topicId": "stats-3-7",
+        "term": "Statistically significant",
+        "definition": "Said of a result with a p-value that is less than or equal to α."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-statistic",
+        "title": "The test statistic.",
+        "conceptTitle": "The test statistic.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "z = (p̂ − p₀)/√(p₀(1 − p₀)/n). It tells you how many standard deviations your p̂ is from the null value."
+          },
+          {
+            "type": "paragraph",
+            "text": "Back to the card packs. The company claims that p = 0.20, and Hₐ is p < 0.20. In a random sample of 100 packs, 12 hold a rare card."
+          },
+          {
+            "type": "order",
+            "title": "Calculate",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find p̂ = 12/100 = 0.12",
+              "Find the standard deviation with p₀: √(0.20 × 0.80/100) = 0.04",
+              "Find z = (0.12 − 0.20)/0.04 = −2",
+              "Find the p-value, the area to the left of −2: about 0.023"
+            ],
+            "why": "Notice that p₀ is used under the square root, and not p̂. You are asking what would happen if the null were true."
+          }
+        ],
+        "takeaway": "Under the square root, use p₀."
+      },
+      {
+        "id": "decide",
+        "title": "Decide.",
+        "conceptTitle": "Decide.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Before you collect data, you choose a significance level, α (alpha). It is often 0.05. Then you compare."
+          },
+          {
+            "type": "table",
+            "caption": "The rule",
+            "columns": [
+              "If",
+              "Decision",
+              "Say"
+            ],
+            "rows": [
+              [
+                "p-value ≤ α",
+                "Reject H₀",
+                "There is convincing evidence that… (Hₐ in context)"
+              ],
+              [
+                "p-value > α",
+                "Fail to reject H₀",
+                "There is not convincing evidence that… (Hₐ in context)"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Reject, or fail to reject?",
+            "prompt": "Use the α that is given.",
+            "bins": [
+              "Reject H₀",
+              "Fail to reject H₀"
+            ],
+            "items": [
+              {
+                "text": "p-value 0.031, α = 0.05",
+                "bin": 0,
+                "why": "0.031 is less than 0.05."
+              },
+              {
+                "text": "p-value 0.031, α = 0.01",
+                "bin": 1,
+                "why": "0.031 is greater than 0.01."
+              },
+              {
+                "text": "p-value 0.27, α = 0.10",
+                "bin": 1,
+                "why": "0.27 is greater than 0.10."
+              },
+              {
+                "text": "p-value 0.0004, α = 0.01",
+                "bin": 0,
+                "why": "0.0004 is much less than 0.01."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "A rhyme that many teachers use",
+            "text": "“If the p is low, the null must go.”"
+          }
+        ],
+        "takeaway": "Small p-value: reject. Large: fail to reject. Never “accept.”"
+      },
+      {
+        "id": "conclude",
+        "title": "Write the conclusion.",
+        "conceptTitle": "Write the conclusion.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "“Because the p-value of 0.023 is less than α = 0.05, we reject H₀. There is convincing evidence that the proportion of all packs that hold a rare card is less than 0.20.”"
+          },
+          {
+            "type": "table",
+            "caption": "Three parts, every time",
+            "columns": [
+              "Part",
+              "In the example"
+            ],
+            "rows": [
+              [
+                "Compare the p-value with α",
+                "0.023 is less than 0.05"
+              ],
+              [
+                "Give the decision",
+                "We reject H₀"
+              ],
+              [
+                "State Hₐ in context",
+                "Convincing evidence that fewer than 20% of all packs hold a rare card"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Words to avoid",
+            "text": "Do not write “prove,” “accept H₀,” or “the company is lying.” A test gives evidence about a proportion."
+          }
+        ],
+        "takeaway": "Compare, decide, and say it in context."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Think",
+        "title": "Significant is not the same as important",
+        "body": "An app tests a new button with 2 million visitors. The share who click rises from 5.0% to 5.1%, with a p-value of 0.00001.",
+        "transferQuestion": "Is the result statistically significant? Is it important?",
+        "feedback": "It is statistically significant: a change this large would almost never happen by chance with so many visitors. Whether it matters is another question. One more click for every thousand visitors may be worth a great deal to a huge company and nothing to a small one."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Turn the data into a z-score, the z-score into a p-value, and the p-value into a sentence.",
+    "minutes": 8,
+    "learningGoals": [
+      "3.7.A Calculate a test statistic and a p-value for a population proportion.",
+      "3.7.B Justify a claim about the population based on the results of a test."
+    ],
+    "bigIdea": "The number is not the end. The conclusion, in context, is what earns the last point.",
+    "context": "In Topic 3.5 you named the test and checked it. Now you carry it out."
+  },
+  "bankPath": "stats/banks/stats-3-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Statistics Unit 3 review",
+      "url": "https://fiveable.me/ap-stats/unit-3",
+      "note": "Checked for common mistakes, such as using the wrong proportion in the standard error."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Statistics Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 15 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}
