@@ -244,6 +244,11 @@ export function validateBlocks(
         requireValue(assets.has(block.assetId), at, `unknown image ${block.assetId}`);
         requireText(block.alt, at);
         requireText(block.caption, at);
+        // "Look closer": a question to answer from the picture before reading on.
+        if (block.look !== undefined) {
+          requireText(block.look.ask, at);
+          requireText(block.look.answer, at);
+        }
         break;
       case "source":
         // A quoted or written passage used as stimulus. Primary and secondary
@@ -277,12 +282,37 @@ export function validateBlocks(
           );
         }
         break;
+      case "map":
+        validateMap(block, at);
+        break;
       case "graph":
         validateGraph(block, at);
         break;
       default:
         throw new Error(`${at}: unsupported block type ${block.type}`);
     }
+  }
+}
+
+// Route maps come from routeMap() in docs/content/maps. The quiz shows a place's
+// clue as the question, so a clue must not give the name away.
+export function validateMap(block, at) {
+  for (const field of ["title", "caption", "alt", "land"]) requireText(block[field], at);
+  requireValue(block.routes?.length > 0, at, "a map needs routes");
+  requireValue(block.places?.length >= 4, at, "a map quiz needs at least four places");
+  for (const place of block.places) {
+    requireText(place.name, at);
+    requireText(place.clue, at);
+    requireValue(
+      !place.clue.toLowerCase().includes(place.name.toLowerCase()),
+      at,
+      `the clue for ${place.name} contains its name`,
+    );
+    requireValue(
+      place.x >= 0 && place.x <= block.width && place.y >= 0 && place.y <= block.height,
+      at,
+      `${place.name} is outside the map`,
+    );
   }
 }
 

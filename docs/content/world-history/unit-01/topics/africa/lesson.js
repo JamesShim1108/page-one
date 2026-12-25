@@ -51,6 +51,18 @@ export const lesson = {
       lenses: ["P", "E", "C"],
       blocks: [
         {
+          type: "image",
+          assetId: "world-catalan-atlas-mansa-musa",
+          alt: "A crowned king sits on a throne holding a gold disk and a scepter. Domed towns, a lake, and lines of red text surround him.",
+          caption:
+            "Mansa Musa of Mali on the Catalan Atlas, made on the island of Majorca in 1375, about fifty years after his pilgrimage to Mecca.",
+          look: {
+            ask: "Why might a European mapmaker draw an African king this way?",
+            answer:
+              "The gold disk, crown, and throne show that Mali’s wealth was known in the Mediterranean. The mapmaker gave the king symbols that European readers would recognize, so the image tells us about Mali’s reputation as well as its ruler.",
+          },
+        },
+        {
           type: "paragraph",
           text: "Mali expanded in the thirteenth century under Sundiata and later rulers. Its economy depended on farmers and pastoralists as well as commerce. Control over important routes and settlements allowed rulers to draw revenue from exchange, including gold and salt, and support armies and administration.",
         },

@@ -4,6 +4,7 @@ import { readingPath } from "./share/links.js";
 import { reportButton } from "./share/views.js";
 import { icon } from "./icons.js";
 import { renderGraph } from "./graph/render.js";
+import { renderMap } from "./map.js";
 
 export function stableBlockId(block, sectionId, index) {
   return block?.id || `${sectionId}-block-${index + 1}`;
@@ -127,6 +128,9 @@ export function renderBlocks(
         case "source":
           html = renderSource(block, renderText, assets);
           break;
+        case "map":
+          html = renderMap(block);
+          break;
         case "graph":
           html = renderGraph(block, { interactive: interactiveGraphs });
           break;
@@ -184,5 +188,6 @@ export function renderImage(block, asset) {
       <small><a href="${esc(asset.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(asset.creator)}</a>
       / ${asset.licenseUrl ? `<a href="${esc(asset.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(asset.license)}</a>` : esc(asset.license)}</small>
     </figcaption>
+    ${block.look ? `<details class="look-closer"><summary><span>Look closer</span>${esc(block.look.ask)}</summary><p>${esc(block.look.answer)}</p></details>` : ""}
   </figure>`;
 }

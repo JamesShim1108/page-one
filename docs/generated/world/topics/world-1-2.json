@@ -405,7 +405,7 @@
       }
     ]
   },
-  "contentRevision": "cab0baa6d5be9bd4",
+  "contentRevision": "d3a9eed86642f8fa",
   "lesson": {
     "schemaVersion": 1,
     "id": "world-1-2",
@@ -522,6 +522,16 @@
           "T"
         ],
         "blocks": [
+          {
+            "type": "image",
+            "assetId": "world-maqamat-library",
+            "alt": "Seven bearded men in robes and turbans sit in discussion. One holds an open book. Behind them, shelves are stacked with books lying flat.",
+            "caption": "A library scene from a 1237 copy of al-Hariri’s Maqamat, a popular book of stories, illustrated by Yahya al-Wasiti.",
+            "look": {
+              "ask": "What does the scene suggest about how knowledge was shared?",
+              "answer": "The books fill the wall, but the men are talking. Written texts and group discussion worked together, and an artist could expect readers to recognize a library as a normal setting for a story."
+            }
+          },
           {
             "type": "paragraph",
             "text": "Earlier Abbasid rulers supported translation and scholarship in Baghdad. The House of Wisdom is associated with this earlier intellectual setting. Scholars worked with Greek philosophy, mathematical knowledge from India, and techniques such as papermaking that had spread from China. Translation made knowledge available to new readers; commentary could challenge or extend it."
@@ -648,5 +658,23 @@
       "label": "Class framework: Early Religions + InSPECT, slides 5-17. InSPECT categories inform the reading guide and writing exercise."
     }
   ],
-  "assets": {}
+  "assets": {
+    "world-maqamat-library": {
+      "id": "world-maqamat-library",
+      "title": "Scholars in a library, from the Maqamat of al-Hariri",
+      "file": "content/world-history/assets/maqamat-library-774.webp",
+      "width": 774,
+      "height": 787,
+      "creator": "Yahya al-Wasiti, 1237",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maqamat_hariri.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "file": "content/world-history/assets/maqamat-library-640.webp",
+          "width": 640,
+          "height": 651
+        }
+      ]
+    }
+  }
 }

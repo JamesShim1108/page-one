@@ -405,7 +405,7 @@
       }
     ]
   },
-  "contentRevision": "ce163660ade52496",
+  "contentRevision": "bad61b9a628a75e5",
   "lesson": {
     "schemaVersion": 1,
     "id": "world-1-1",
@@ -492,6 +492,16 @@
           "In"
         ],
         "blocks": [
+          {
+            "type": "image",
+            "assetId": "world-qingming-river-bridge",
+            "alt": "A crowded arched bridge over a river. Vendors sell goods under umbrellas and mats, porters and donkeys carry loads, and a boat crew struggles in the current below.",
+            "caption": "Part of a long silk scroll by Zhang Zeduan, painted in the early 1100s. It is usually read as a view of Kaifeng, the Song capital.",
+            "look": {
+              "ask": "Find three clues that this is a commercial city.",
+              "answer": "You might point to vendors under umbrellas and awnings, porters and pack animals moving goods, and river boats large enough for bulk cargo. Together they show markets and transport supporting a large urban population."
+            }
+          },
           {
             "type": "paragraph",
             "text": "Early-ripening Champa rice reached China from a kingdom in present-day Vietnam. Alongside irrigation, improved tools, and other farming changes, it helped raise food output. In suitable conditions, a shorter growing season allowed more than one harvest a year."
@@ -623,5 +633,23 @@
       "label": "Class framework: Early Religions + InSPECT, slides 5-17. InSPECT categories inform the reading guide and writing exercise."
     }
   ],
-  "assets": {}
+  "assets": {
+    "world-qingming-river-bridge": {
+      "id": "world-qingming-river-bridge",
+      "title": "Along the River During the Qingming Festival (detail)",
+      "file": "content/world-history/assets/qingming-river-bridge-1200.webp",
+      "width": 1200,
+      "height": 614,
+      "creator": "Zhang Zeduan, early 1100s",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alongtheriver_QingMing.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "file": "content/world-history/assets/qingming-river-bridge-640.webp",
+          "width": 640,
+          "height": 328
+        }
+      ]
+    }
+  }
 }

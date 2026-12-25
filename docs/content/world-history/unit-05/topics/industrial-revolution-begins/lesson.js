@@ -58,6 +58,18 @@ export const lesson = {
       lenses: ["T", "E", "S"],
       blocks: [
         {
+          type: "image",
+          assetId: "world-power-loom-weaving",
+          alt: "Long rows of power looms fill a factory room. Belts run from the looms to overhead shafts. Women tend the machines, and one man stands in the aisle.",
+          caption:
+            "Power-loom weaving in a British cotton mill, from a book published in 1835 that praised the cotton industry.",
+          look: {
+            ask: "Follow the belts upward. How does this room change the way cloth is made?",
+            answer:
+              "The belts connect every loom to one power source, so workers come to the machines and keep pace with them. One person can tend several looms at once. The clean, airy room may reflect the book’s favorable view of the mills.",
+          },
+        },
+        {
           type: "paragraph",
           text: "The spinning jenny and Richard Arkwright's water frame mechanized cotton spinning in the 1760s. Arkwright's mills brought workers under one roof on fixed hours, creating the factory system.",
         },

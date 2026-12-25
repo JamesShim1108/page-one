@@ -29,6 +29,18 @@ export const lesson = {
       lenses: ["P", "T"],
       blocks: [
         {
+          type: "image",
+          assetId: "world-rhodes-colossus-cartoon",
+          alt: "A giant man in a colonial uniform stands across a map of Africa with one foot in the south and one in the north, holding a telegraph wire between his hands.",
+          caption:
+            "The Rhodes Colossus, a cartoon from the British magazine Punch in December 1892. Cecil Rhodes had announced a plan for a telegraph line from Cape Town to Cairo.",
+          look: {
+            ask: "Who is missing from this picture of Africa, and why does that matter?",
+            answer:
+              "No Africans appear at all. The empty land under the giant’s boots makes control of the continent look simple and natural, which hides the people who lived there and resisted.",
+          },
+        },
+        {
           type: "paragraph",
           text: "At the Berlin Conference of 1884 to 1885, European powers set rules for claiming African land; no African rulers attended. By 1914, Europeans controlled about 90 percent of Africa. Only Ethiopia and Liberia stayed independent.",
         },

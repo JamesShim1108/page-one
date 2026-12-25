@@ -402,7 +402,7 @@
       }
     ]
   },
-  "contentRevision": "8b39aa08a31fb5e2",
+  "contentRevision": "4eaf6e0ae2e4aa5d",
   "lesson": {
     "schemaVersion": 1,
     "id": "apush-3-1",
@@ -433,6 +433,16 @@
           "WOR"
         ],
         "blocks": [
+          {
+            "type": "image",
+            "assetId": "apush-join-or-die",
+            "alt": "A woodcut of a snake cut into eight pieces, each labeled with the initials of a colony or region, above the words Join, or Die.",
+            "caption": "Join, or Die, from Benjamin Franklin’s Pennsylvania Gazette, May 9, 1754. A popular belief held that a cut snake could live again if its pieces were joined.",
+            "look": {
+              "ask": "The cartoon appeared before the Revolution. Whom did Franklin want the colonies to unite against?",
+              "answer": "In 1754 the threat was France and its Native allies in the Ohio Valley, not Britain. Patriots reused the snake years later with a new meaning, so always check the date of a source."
+            }
+          },
           {
             "type": "paragraph",
             "text": "By 1754 the British colonies were growing quickly. They were tied to Britain by trade, print, and English political habits, and they governed themselves through elected assemblies. At the same time, the growing colonial population was expanding into the interior of North America, where it ran into French colonies and American Indian nations that depended on the fur trade and wanted to keep their lands."
@@ -524,5 +534,23 @@
       "note": "Course framework, learning objectives, key concepts, exam format, and scoring rubrics. Recorded for checking in ced.js, skills.js, framework.js, and exam-format.js."
     }
   ],
-  "assets": {}
+  "assets": {
+    "apush-join-or-die": {
+      "id": "apush-join-or-die",
+      "title": "Join, or Die",
+      "file": "content/ap-us-history/assets/join-or-die-1095.webp",
+      "width": 1095,
+      "height": 787,
+      "creator": "Benjamin Franklin, Pennsylvania Gazette, 1754",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_-_Join_or_Die.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "file": "content/ap-us-history/assets/join-or-die-640.webp",
+          "width": 640,
+          "height": 460
+        }
+      ]
+    }
+  }
 }

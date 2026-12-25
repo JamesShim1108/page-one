@@ -390,7 +390,7 @@
       }
     ]
   },
-  "contentRevision": "e96e8e3a4572a7c6",
+  "contentRevision": "b60e6383591b1197",
   "lesson": {
     "schemaVersion": 1,
     "id": "apush-5-2",
@@ -421,6 +421,16 @@
           "WOR"
         ],
         "blocks": [
+          {
+            "type": "image",
+            "assetId": "apush-american-progress",
+            "alt": "A woman in white floats west above settlers, wagons, trains, and telegraph lines. Native people and buffalo flee into a dark sky ahead of her.",
+            "caption": "American Progress, a print based on John Gast’s 1872 painting. It was made for a publisher of western travel guides.",
+            "look": {
+              "ask": "How does the artist use light and dark?",
+              "answer": "The east is bright, with trains, farms, and a schoolbook, and the west is dark. This presents expansion as bringing light. It also makes the removal of Native people look natural instead of something settlers and the government did."
+            }
+          },
           {
             "type": "paragraph",
             "text": "Advocates of annexing western lands argued that Manifest Destiny and the superiority of American institutions compelled the United States to expand its borders westward to the Pacific Ocean. The phrase was used in 1845 by the journalist John L. O'Sullivan, and it expressed a widespread belief that the nation was meant to spread across the continent. This expansion frequently provoked competition and violent conflict."
@@ -518,5 +528,23 @@
       "note": "Public-domain presidential address quoted in the Unit 5 Practice Test and short-answer questions. Quotations are checked against the corpus transcript."
     }
   ],
-  "assets": {}
+  "assets": {
+    "apush-american-progress": {
+      "id": "apush-american-progress",
+      "title": "American Progress",
+      "file": "content/ap-us-history/assets/american-progress-1059.webp",
+      "width": 1059,
+      "height": 787,
+      "creator": "After John Gast, 1872",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_progress.JPG",
+      "license": "Public domain",
+      "variants": [
+        {
+          "file": "content/ap-us-history/assets/american-progress-640.webp",
+          "width": 640,
+          "height": 476
+        }
+      ]
+    }
+  }
 }

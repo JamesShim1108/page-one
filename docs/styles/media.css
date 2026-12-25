@@ -341,3 +341,233 @@
     display: none;
   }
 }
+
+/* Tall images stay inside one screen. */
+.lesson-figure img {
+  max-height: min(78vh, 720px);
+  object-fit: contain;
+}
+.look-closer {
+  margin-top: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+.look-closer summary {
+  min-height: 44px;
+  padding: 0.75rem 0;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.look-closer summary span {
+  margin-right: 0.6rem;
+  color: var(--amber);
+}
+.look-closer p {
+  margin: 0 0 0.4rem;
+}
+
+/* Recall and spot checks inside a reading */
+.recall {
+  margin: 1.5rem 0 1rem;
+}
+.recall summary {
+  min-height: 48px;
+  padding: 0.8rem 1.1rem;
+  border-radius: 10px;
+  background: var(--soft);
+  font-weight: 600;
+  cursor: pointer;
+}
+.recall summary span {
+  color: var(--muted);
+  font-weight: 400;
+}
+.recall[open] summary {
+  border-radius: 10px 10px 0 0;
+}
+.recall .note {
+  margin: 0;
+  border-radius: 0 0 10px 10px;
+}
+.spot-check {
+  margin: 0 0 1.5rem;
+  padding: 1.1rem 1.2rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.spot-check-prompt {
+  margin: 0 0 0.8rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.spot-check-prompt span {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--amber);
+  font-size: 0.85rem;
+}
+.spot-check-choices {
+  display: grid;
+  gap: 0.5rem;
+}
+.spot-check button {
+  min-height: 46px;
+  padding: 0.6rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--ink);
+  font: 400 0.95rem/1.45 var(--sans);
+  text-align: left;
+  cursor: pointer;
+}
+.spot-check button:hover:not(:disabled) {
+  border-color: var(--green);
+  background: var(--soft);
+}
+.spot-check button.is-right {
+  border-color: var(--green);
+  background: var(--soft);
+  font-weight: 600;
+}
+.spot-check button.is-wrong {
+  color: var(--red);
+  text-decoration: line-through;
+}
+.spot-check.is-solved button:not(.is-right) {
+  opacity: 0.6;
+}
+.spot-check-note {
+  min-height: 1.5em;
+  margin: 0.7rem 0 0;
+  font-size: 0.95rem;
+}
+
+/* Route maps */
+.route-map {
+  margin: 1.75rem 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--white);
+}
+.route-map-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+.route-map-head p {
+  margin: 0;
+  font-weight: 600;
+}
+.route-map-head .btn {
+  flex: none;
+}
+.route-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #cfdfe0;
+}
+.map-land {
+  fill: #f3efe0;
+  stroke: #a9b8a6;
+  stroke-width: 1;
+}
+.map-route {
+  fill: none;
+  stroke: #a9472f;
+  stroke-width: 3.5;
+  stroke-dasharray: 9 6;
+  stroke-linecap: round;
+}
+.map-route.is-sea {
+  stroke: #2f6f86;
+}
+.map-place {
+  cursor: pointer;
+  outline: none;
+}
+.map-hit {
+  fill: transparent;
+}
+.map-dot {
+  fill: #173e34;
+  stroke: #fff;
+  stroke-width: 2.5;
+}
+.map-label {
+  fill: #173e34;
+  stroke: #f8f6ec;
+  stroke-width: 4;
+  paint-order: stroke;
+  font: 650 19px var(--sans);
+}
+.map-place:hover .map-dot,
+.map-place:focus-visible .map-dot,
+.map-place.is-active .map-dot {
+  r: 12;
+  fill: #b98227;
+}
+.map-place:focus-visible .map-dot {
+  stroke: #173e34;
+}
+.route-map.is-quiz .map-label {
+  visibility: hidden;
+}
+.route-map-key {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.route-map-key span::before {
+  content: "";
+  display: inline-block;
+  width: 1.8rem;
+  margin-right: 0.5rem;
+  border-top: 3px dashed #a9472f;
+  vertical-align: middle;
+}
+.route-map-key .is-sea::before {
+  border-color: #2f6f86;
+}
+.route-map-panel {
+  min-height: 4.6rem;
+  margin: 0.8rem 0;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  background: var(--soft);
+}
+.route-map-panel p {
+  margin: 0;
+}
+.route-map-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+.route-map-choices .is-wrong {
+  color: var(--red);
+  text-decoration: line-through;
+}
+.route-map figcaption {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+@media (max-width: 600px) {
+  .route-map {
+    padding: 0.75rem;
+  }
+  .map-label {
+    font-size: 26px;
+  }
+  .map-dot {
+    r: 11;
+  }
+}

@@ -20,6 +20,18 @@ export const lesson = topicLesson("5.2", {
       "Manifest Destiny and annexation",
       ["GEO", "NAT", "WOR"],
       [
+        {
+          type: "image",
+          assetId: "apush-american-progress",
+          alt: "A woman in white floats west above settlers, wagons, trains, and telegraph lines. Native people and buffalo flee into a dark sky ahead of her.",
+          caption:
+            "American Progress, a print based on John Gast’s 1872 painting. It was made for a publisher of western travel guides.",
+          look: {
+            ask: "How does the artist use light and dark?",
+            answer:
+              "The east is bright, with trains, farms, and a schoolbook, and the west is dark. This presents expansion as bringing light. It also makes the removal of Native people look natural instead of something settlers and the government did.",
+          },
+        },
         "Advocates of annexing western lands argued that Manifest Destiny and the superiority of American institutions compelled the United States to expand its borders westward to the Pacific Ocean. The phrase was used in 1845 by the journalist John L. O'Sullivan, and it expressed a widespread belief that the nation was meant to spread across the continent. This expansion frequently provoked competition and violent conflict.",
         "President James K. Polk, elected in 1844, made expansion the aim of his administration. Texas, which had won its independence from Mexico in 1836, became a state in 1845. In his Inaugural Address, Polk described the annexation of Texas as a “peaceful acquisition” and claimed that the right of the United States to the Oregon country was “clear and unquestionable.” In 1846 the United States and Britain agreed to divide the Oregon country along the 49th parallel, and expansion into the Southwest led to war with Mexico, which is the subject of Topic 5.3.",
         [

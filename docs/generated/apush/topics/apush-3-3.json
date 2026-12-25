@@ -402,7 +402,7 @@
       }
     ]
   },
-  "contentRevision": "4609552a59e90b2a",
+  "contentRevision": "7656f082f767608c",
   "lesson": {
     "schemaVersion": 1,
     "id": "apush-3-3",
@@ -485,6 +485,16 @@
         ],
         "blocks": [
           {
+            "type": "image",
+            "assetId": "apush-revere-boston-massacre",
+            "alt": "A line of British soldiers fires together at a small group of unarmed townspeople. An officer raises his sword behind the soldiers, and wounded men lie in the street.",
+            "caption": "Paul Revere’s engraving of the Boston Massacre, sold within weeks of the shooting on March 5, 1770.",
+            "look": {
+              "ask": "Which details turn this event into an argument against British rule?",
+              "answer": "The soldiers fire in a neat line on an officer’s command, the crowd looks peaceful, and a shop behind the troops is labeled Butcher’s Hall. Other accounts describe a confused scene in which the crowd threw objects at the soldiers."
+            }
+          },
+          {
             "type": "paragraph",
             "text": "The effort for American independence was energized by colonial leaders such as Benjamin Franklin, as well as by popular movements that included the political activism of laborers, artisans, and women. Franklin, who lived in London as a colonial agent, explained colonial objections to Parliament. In port cities, crowds known as the Sons of Liberty pressured stamp distributors to resign. Artisans and merchants joined boycotts, and women formed groups such as the Daughters of Liberty, who spun cloth at home and gave up British tea. Committees of correspondence, organized in the early 1770s, linked towns and colonies so that they could share news and coordinate resistance."
           },
@@ -535,5 +545,23 @@
       "note": "Public-domain text of the primary source quoted in the Unit 3 Practice Test and short-answer questions. Quotations are checked against this edition."
     }
   ],
-  "assets": {}
+  "assets": {
+    "apush-revere-boston-massacre": {
+      "id": "apush-revere-boston-massacre",
+      "title": "The Bloody Massacre in King Street",
+      "file": "content/ap-us-history/assets/revere-boston-massacre-671.webp",
+      "width": 671,
+      "height": 787,
+      "creator": "Paul Revere, 1770",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boston_Massacre_high-res.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "file": "content/ap-us-history/assets/revere-boston-massacre-640.webp",
+          "width": 640,
+          "height": 751
+        }
+      ]
+    }
+  }
 }

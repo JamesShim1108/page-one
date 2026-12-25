@@ -405,7 +405,7 @@
       }
     ]
   },
-  "contentRevision": "cc22eaa24cf511ef",
+  "contentRevision": "8e2e5f642b5be789",
   "lesson": {
     "schemaVersion": 1,
     "id": "world-1-6",
@@ -460,6 +460,16 @@
           "P"
         ],
         "blocks": [
+          {
+            "type": "image",
+            "assetId": "world-tres-riches-heures-october",
+            "alt": "Below a white castle with many towers, one worker rides a horse pulling a harrow and another scatters seed on a plowed field while birds eat the grain.",
+            "caption": "October, from the Très Riches Heures, a prayer book made in the 1400s for the Duke of Berry. The castle is the Louvre in Paris.",
+            "look": {
+              "ask": "How does the painter show the social order?",
+              "answer": "The castle fills the background and stands behind walls, while the workers do the labor in front of it. The book was made for a duke, so the calm, tidy scene shows farm work as a wealthy owner might like to see it."
+            }
+          },
           {
             "type": "paragraph",
             "text": "Manorialism described economic and social relationships on landed estates. Peasant households cultivated land while supplying rents, produce, or labor to a lord. Many serfs faced inherited obligations and restrictions on movement. Free peasants also existed, so not every farmer was a serf."
@@ -656,5 +666,17 @@
       "label": "Class framework: Early Religions + InSPECT, slides 5-17. InSPECT categories inform the reading guide and writing exercise."
     }
   ],
-  "assets": {}
+  "assets": {
+    "world-tres-riches-heures-october": {
+      "id": "world-tres-riches-heures-october",
+      "title": "October, from the Très Riches Heures",
+      "file": "content/world-history/assets/tres-riches-heures-october-474.webp",
+      "width": 474,
+      "height": 787,
+      "creator": "Limbourg brothers and a later painter, 1400s",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg",
+      "license": "Public domain",
+      "variants": []
+    }
+  }
 }

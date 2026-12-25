@@ -51,6 +51,18 @@ export const lesson = {
       lenses: ["P", "E", "In", "C"],
       blocks: [
         {
+          type: "image",
+          assetId: "world-codex-mendoza-tenochtitlan",
+          alt: "An eagle stands on a cactus growing from a stone at the center of a square divided by blue canals. Seated leaders surround it, and warriors stand below.",
+          caption:
+            "The first page of the Codex Mendoza, made by Mexica artists about 1541, twenty years after the Spanish conquest. The eagle and cactus mark the founding of Tenochtitlan.",
+          look: {
+            ask: "The page was made under Spanish rule. How should that affect the way you use it?",
+            answer:
+              "It is strong evidence of how Mexica artists remembered their founding and of the city’s canals. Because it was made for Spanish readers after the conquest, ask what the artists chose to explain or leave out.",
+          },
+        },
+        {
           type: "paragraph",
           text: "The Mexica were central to the alliance often called the Aztec Empire. Their capital, Tenochtitlan, stood in the Lake Texcoco basin. Chinampas were constructed growing beds in shallow lake areas, separated by channels. They increased productive farmland near a dense urban population; they were not gardens drifting freely on the lake.",
         },
@@ -72,6 +84,18 @@ export const lesson = {
       conceptTitle: "Inca administration mobilized people and resources.",
       lenses: ["P", "E", "S", "T"],
       blocks: [
+        {
+          type: "image",
+          assetId: "world-machu-picchu-1912",
+          alt: "Stone buildings, stairways, and farming terraces spread across a mountain ridge below a steep peak.",
+          caption:
+            "Machu Picchu, an Inca estate built in the 1400s, photographed in 1912 by Hiram Bingham’s expedition after part of the site was cleared.",
+          look: {
+            ask: "Which features show people adapting to a mountain environment?",
+            answer:
+              "The terraces on the left turn steep slopes into level fields and hold the soil in place. The stairways and fitted stone walls let people move and build on uneven ground.",
+          },
+        },
         {
           type: "paragraph",
           text: "The Inca expanded outward from Cusco in the Andes, especially during the fifteenth century. Officials worked through local communities and leaders to organize resources. The ayllu, a community linked through kinship and reciprocal obligations, was an important foundation of social organization.",

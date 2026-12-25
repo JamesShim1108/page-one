@@ -1,3 +1,5 @@
+import { routeMap } from "../../../../maps/index.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-2-3",
@@ -27,6 +29,103 @@ export const lesson = {
       conceptTitle: "Reading the ocean’s seasons",
       lenses: ["In", "T"],
       blocks: [
+        routeMap({
+          title: "The Indian Ocean network, c. 1200–1450",
+          caption:
+            "Major ports and the sea routes that joined them. Routes are approximate. Coastlines: Natural Earth, public domain.",
+          alt: "Map of the Indian Ocean with sea routes linking East Africa, Arabia, India, Southeast Asia, and China.",
+          view: [30, -16, 126, 36],
+          routes: [
+            {
+              label: "East Africa to Arabia and India",
+              sea: true,
+              points: [
+                [39.5, -9],
+                [43, -1],
+                [52, 9],
+                [60, 15],
+                [72, 20.5],
+                [72.6, 22.3],
+              ],
+            },
+            {
+              label: "Red Sea and Gulf to India",
+              sea: true,
+              points: [
+                [45, 12.8],
+                [54, 14],
+                [65, 12],
+                [75.8, 11.3],
+              ],
+            },
+            {
+              label: "Persian Gulf to India",
+              sea: true,
+              points: [
+                [56.5, 27.1],
+                [62, 23],
+                [70, 17],
+                [75.8, 11.3],
+              ],
+            },
+            {
+              label: "India to China",
+              sea: true,
+              points: [
+                [75.8, 11.3],
+                [78, 6],
+                [88, 5.6],
+                [96, 5.5],
+                [102.3, 2.2],
+                [105, 3],
+                [110, 11],
+                [115, 20],
+                [118.6, 24.9],
+              ],
+            },
+          ],
+          places: [
+            {
+              name: "Kilwa",
+              at: [39.5, -9],
+              clue: "This Swahili city-state grew rich by selling gold and ivory from inland Africa.",
+            },
+            {
+              name: "Aden",
+              at: [45, 12.8],
+              side: "left",
+              clue: "Ships stopped at this port near the mouth of the Red Sea, the way to Egypt and the Mediterranean.",
+            },
+            {
+              name: "Hormuz",
+              at: [56.5, 27.1],
+              side: "left",
+              clue: "This port guarded the entrance to the Persian Gulf.",
+            },
+            {
+              name: "Cambay",
+              at: [72.6, 22.3],
+              clue: "Merchants came to this port in Gujarat for cotton cloth.",
+            },
+            {
+              name: "Calicut",
+              at: [75.8, 11.3],
+              clue: "This port on India’s southwest coast was known for pepper.",
+            },
+            {
+              name: "Malacca",
+              at: [102.3, 2.2],
+              side: "below",
+              clue: "From about 1400, this city controlled the narrow strait between the Indian Ocean and the South China Sea.",
+            },
+            {
+              name: "Quanzhou",
+              at: [118.6, 24.9],
+              side: "left",
+              clue: "This Chinese port shipped porcelain and silk and was home to many Muslim merchants.",
+            },
+          ],
+        }),
         {
           type: "paragraph",
           text: "Monsoon winds reverse direction seasonally in much of the Indian Ocean. Sailors who understood these patterns could plan departures and returns rather than treat wind as random. Some merchants waited in port for favorable conditions, making port cities places of extended contact.",

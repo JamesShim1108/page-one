@@ -405,7 +405,7 @@
       }
     ]
   },
-  "contentRevision": "91c9e8162ff750e2",
+  "contentRevision": "8dbda7d0db78012b",
   "lesson": {
     "schemaVersion": 1,
     "id": "world-1-5",
@@ -459,6 +459,16 @@
           "C"
         ],
         "blocks": [
+          {
+            "type": "image",
+            "assetId": "world-catalan-atlas-mansa-musa",
+            "alt": "A crowned king sits on a throne holding a gold disk and a scepter. Domed towns, a lake, and lines of red text surround him.",
+            "caption": "Mansa Musa of Mali on the Catalan Atlas, made on the island of Majorca in 1375, about fifty years after his pilgrimage to Mecca.",
+            "look": {
+              "ask": "Why might a European mapmaker draw an African king this way?",
+              "answer": "The gold disk, crown, and throne show that Mali’s wealth was known in the Mediterranean. The mapmaker gave the king symbols that European readers would recognize, so the image tells us about Mali’s reputation as well as its ruler."
+            }
+          },
           {
             "type": "paragraph",
             "text": "Mali expanded in the thirteenth century under Sundiata and later rulers. Its economy depended on farmers and pastoralists as well as commerce. Control over important routes and settlements allowed rulers to draw revenue from exchange, including gold and salt, and support armies and administration."
@@ -660,5 +670,23 @@
       "label": "Class framework: Early Religions + InSPECT, slides 5-17. InSPECT categories inform the reading guide and writing exercise."
     }
   ],
-  "assets": {}
+  "assets": {
+    "world-catalan-atlas-mansa-musa": {
+      "id": "world-catalan-atlas-mansa-musa",
+      "title": "Mansa Musa on the Catalan Atlas",
+      "file": "content/world-history/assets/catalan-atlas-mansa-musa-1107.webp",
+      "width": 1107,
+      "height": 787,
+      "creator": "Attributed to Abraham Cresques, 1375",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "file": "content/world-history/assets/catalan-atlas-mansa-musa-640.webp",
+          "width": 640,
+          "height": 455
+        }
+      ]
+    }
+  }
 }

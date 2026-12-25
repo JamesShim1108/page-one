@@ -770,7 +770,10 @@ async function compileApush({ title = "The End of the Cold War" } = {}) {
     })
       .webp()
       .toFile(join(courseRoot, "assets/fixture-cartoon.webp"));
+    // The course's own images stay, because published lessons use them.
+    const { assets: published } = await import("../docs/content/ap-us-history/assets.js");
     await write("assets.js", "assets", [
+      ...published,
       { ...cartoon, file: "./assets/fixture-cartoon.webp", width: 64, height: 48 },
     ]);
     await write("unit-09/unit.js", "unit", fixtureUnit);

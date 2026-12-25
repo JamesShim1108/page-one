@@ -26,6 +26,8 @@ import { createPrintController } from "./print/controller.js";
 import { createBackupController } from "./backup/controller.js";
 import { createOfflineController } from "./offline/controller.js";
 import { startPolish } from "./polish/index.js";
+import { installMaps } from "./map.js";
+import { installSpotChecks } from "./views/spot-check.js";
 import { installGraphInteractions } from "./graph/interact.js";
 import { installMathKeys, refreshMathKeys } from "./mathkeys/keys.js";
 import {
@@ -1048,6 +1050,8 @@ window.addEventListener("hashchange", () => {
 });
 render();
 startPolish();
+installSpotChecks(main);
+installMaps(main);
 installGraphInteractions();
 installMathKeys();
 installCalculator();

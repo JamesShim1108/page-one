@@ -20,6 +20,18 @@ export const lesson = topicLesson("2.6", {
       "The slave trade and the colonies",
       ["WXT", "SOC", "WOR"],
       [
+        {
+          type: "image",
+          assetId: "apush-brookes-slave-ship",
+          alt: "Diagrams of a ship’s decks, seen from above and from the side, with rows of small human figures packed closely together.",
+          caption:
+            "A plan of the British slave ship Brookes, printed in about 1788. Abolitionists in Britain and the United States circulated versions of it.",
+          look: {
+            ask: "Why did abolitionists choose a diagram instead of a scene?",
+            answer:
+              "A plan looks like a plain fact. By using the exact, unemotional style of a ship’s drawing, it forced viewers to see that slave traders treated people as cargo. It shows the crowding but not the names or voices of the people held there.",
+          },
+        },
         "All the British colonies took part to varying degrees in the Atlantic slave trade. The reasons were an abundance of land, a growing European demand for colonial goods, and a shortage of indentured servants. Enslaved Africans endured the Middle Passage, the forced voyage across the Atlantic, in crowded and unhealthy ships, and many died on the way.",
         "The extent of slavery depended on the economy. Small New England farms used relatively few enslaved laborers, and all port cities held significant minorities of enslaved people. The emerging plantation systems of the Chesapeake and the southern Atlantic coast had large numbers of enslaved workers. The great majority of enslaved Africans, however, were sent to the West Indies.",
       ],

@@ -366,22 +366,42 @@
   }
 }
 
-/* Paragraph toolbar: one quiet row of symbols after each paragraph. On
-   pointer screens it appears on hover or focus; touch screens keep it visible. */
+/* Paragraph toolbar: a small floating row of symbols that takes no space in the
+   text. Pointer screens show it on hover or focus. Touch screens show it after a
+   tap on the paragraph, and keep it for a paragraph that is bookmarked. */
 .reading-block-actions {
+  position: absolute;
+  z-index: 3;
+  top: -2.1rem;
+  right: 0;
   align-items: center;
   gap: 0.2rem;
-  margin: 0.1rem 0 0.9rem;
+  margin: 0;
+  padding: 0.15rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+  box-shadow: var(--lift-shadow);
 }
 
 @media (hover: hover) {
   .reading-block-actions {
     opacity: 0;
+    pointer-events: none;
     transition: opacity var(--dur-hover) ease;
   }
 
   .reading-block:hover .reading-block-actions,
   .reading-block:focus-within .reading-block-actions {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .reading-subsection-heading .reading-heading-actions {
+    opacity: 0;
+    transition: opacity var(--dur-hover) ease;
+  }
+  .concept:hover > .reading-subsection-heading .reading-heading-actions,
+  .reading-subsection-heading:focus-within .reading-heading-actions {
     opacity: 1;
   }
 }
@@ -456,5 +476,27 @@
     width: 44px;
     height: 44px;
     min-height: 44px;
+  }
+}
+
+@media (hover: none) {
+  .reading-block-actions {
+    display: none;
+  }
+  .reading-block.is-tapped .reading-block-actions,
+  .reading-block:focus-within .reading-block-actions,
+  .reading-block:has(.reading-mark-button--icon.is-active) .reading-block-actions {
+    display: flex;
+  }
+  #learn > .reading-section-heading::after {
+    content: "Tap a paragraph to bookmark it, share it, or report a problem.";
+    flex-basis: 100%;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+}
+@media (max-width: 700px) {
+  .reading-subsection-heading .reading-heading-actions {
+    display: none;
   }
 }

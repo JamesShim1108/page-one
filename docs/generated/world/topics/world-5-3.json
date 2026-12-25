@@ -328,7 +328,7 @@
       }
     ]
   },
-  "contentRevision": "546ae48f29f389c9",
+  "contentRevision": "36449ca802b1d063",
   "lesson": {
     "schemaVersion": 1,
     "id": "world-5-3",
@@ -393,6 +393,16 @@
         ],
         "blocks": [
           {
+            "type": "image",
+            "assetId": "world-power-loom-weaving",
+            "alt": "Long rows of power looms fill a factory room. Belts run from the looms to overhead shafts. Women tend the machines, and one man stands in the aisle.",
+            "caption": "Power-loom weaving in a British cotton mill, from a book published in 1835 that praised the cotton industry.",
+            "look": {
+              "ask": "Follow the belts upward. How does this room change the way cloth is made?",
+              "answer": "The belts connect every loom to one power source, so workers come to the machines and keep pace with them. One person can tend several looms at once. The clean, airy room may reflect the book’s favorable view of the mills."
+            }
+          },
+          {
             "type": "paragraph",
             "text": "The spinning jenny and Richard Arkwright's water frame mechanized cotton spinning in the 1760s. Arkwright's mills brought workers under one roof on fixed hours, creating the factory system."
           },
@@ -446,5 +456,23 @@
       "note": "Course scope and learning objectives for Topics 1.1 through 1.7."
     }
   ],
-  "assets": {}
+  "assets": {
+    "world-power-loom-weaving": {
+      "id": "world-power-loom-weaving",
+      "title": "Power-loom weaving in a cotton mill",
+      "file": "content/world-history/assets/power-loom-weaving-1200.webp",
+      "width": 1200,
+      "height": 773,
+      "creator": "Thomas Allom and James Tingle, 1835",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "file": "content/world-history/assets/power-loom-weaving-640.webp",
+          "width": 640,
+          "height": 413
+        }
+      ]
+    }
+  }
 }

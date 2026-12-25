@@ -52,6 +52,18 @@ export const lesson = {
       lenses: ["E", "S", "P"],
       blocks: [
         {
+          type: "image",
+          assetId: "world-tres-riches-heures-october",
+          alt: "Below a white castle with many towers, one worker rides a horse pulling a harrow and another scatters seed on a plowed field while birds eat the grain.",
+          caption:
+            "October, from the Très Riches Heures, a prayer book made in the 1400s for the Duke of Berry. The castle is the Louvre in Paris.",
+          look: {
+            ask: "How does the painter show the social order?",
+            answer:
+              "The castle fills the background and stands behind walls, while the workers do the labor in front of it. The book was made for a duke, so the calm, tidy scene shows farm work as a wealthy owner might like to see it.",
+          },
+        },
+        {
           type: "paragraph",
           text: "Manorialism described economic and social relationships on landed estates. Peasant households cultivated land while supplying rents, produce, or labor to a lord. Many serfs faced inherited obligations and restrictions on movement. Free peasants also existed, so not every farmer was a serf.",
         },

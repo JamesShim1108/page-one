@@ -328,7 +328,7 @@
       }
     ]
   },
-  "contentRevision": "366264d2e04fa27d",
+  "contentRevision": "bbad4575f617dd65",
   "lesson": {
     "schemaVersion": 1,
     "id": "world-5-9",
@@ -356,6 +356,16 @@
           "S"
         ],
         "blocks": [
+          {
+            "type": "image",
+            "assetId": "world-menzel-iron-rolling-mill",
+            "alt": "Workers with long tongs guide a glowing bar of iron through rollers in a dark, smoky mill. At the edges, others wash, drink, and eat.",
+            "caption": "The Iron Rolling Mill, painted by Adolph Menzel in the 1870s after he sketched workers at a mill in Silesia, then part of Germany.",
+            "look": {
+              "ask": "What does the painting show about work and rest for the industrial working class?",
+              "answer": "Men eat and wash a few steps from the hot iron, so the workday seems to have no separate place for rest. The crowd works as a team at the machine’s speed, and the heat, smoke, and crowding suggest danger."
+            }
+          },
           {
             "type": "paragraph",
             "text": "The industrial working class labored in factories and mines for wages, often twelve hours a day or more. A growing middle class of managers, professionals, and shopkeepers gained wealth and influence."
@@ -443,5 +453,23 @@
       "note": "Course scope and learning objectives for Topics 1.1 through 1.7."
     }
   ],
-  "assets": {}
+  "assets": {
+    "world-menzel-iron-rolling-mill": {
+      "id": "world-menzel-iron-rolling-mill",
+      "title": "The Iron Rolling Mill",
+      "file": "content/world-history/assets/menzel-iron-rolling-mill-1200.webp",
+      "width": 1200,
+      "height": 744,
+      "creator": "Adolph Menzel, 1872–1875",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Eisenwalzwerk_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "file": "content/world-history/assets/menzel-iron-rolling-mill-640.webp",
+          "width": 640,
+          "height": 397
+        }
+      ]
+    }
+  }
 }

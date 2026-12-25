@@ -1,3 +1,4 @@
+import { recallView, spotCheckFor, spotCheckView } from "./spot-check.js";
 import { escapeHtml as esc, link, breadcrumbs, contextCrumbs, quizEntry } from "../ui.js";
 import { renderBlocks } from "../blocks.js";
 import { createConceptText, conceptHelp } from "../concepts/text.js";
@@ -72,6 +73,7 @@ function lessonSection(
   sources,
   route,
   reportContext,
+  bank,
 ) {
   const cited = (section.sourceIds || [])
     .map((id) => sources.find((source) => source.id === id)?.label || id)
@@ -80,7 +82,8 @@ function lessonSection(
   return `<div class="concept reading-copy" id="${esc(section.id)}" data-reading-section="${esc(section.id)}">
     <div class="reading-subsection-heading"><h3>${esc(section.title)}</h3><div class="reading-heading-actions">${copySectionAction(route, section.id, "section")}${readingMarkControls({ targetType: "section", targetId: section.id, sectionId: section.id, excerpt: section.takeaway, label: "this section" })}</div></div>${frameworkBadges(section.lenses, framework)}
     ${renderBlocks(section.blocks, assets, reading, section.id, reportContext)}
-    <p class="note"><strong>Remember:</strong> ${reading(section.takeaway)}</p>
+    ${recallView(reading(section.takeaway))}
+    ${spotCheckView(spotCheckFor(bank, section.id))}
     ${cited ? `<p class="source-disclosure"><strong>Section sources:</strong> ${cited}</p>` : ""}
   </div>`;
 }
@@ -154,7 +157,7 @@ export function lessonPage(data, quizController) {
     <div class="big-idea reading-copy"><p class="eyebrow">The big idea</p><p>${reading(lesson.bigIdea)}</p></div>
     <section class="lesson-section reading-copy" id="learn" data-reading-section="learn">${sectionHeading(route, "learn", `<span class="section-number">01 / LEARN</span>${esc(lesson.labels?.learn || "Understand the story.")}`, "section", lesson.bigIdea, reportContext)}
       <p class="note"><strong>${esc(lesson.labels?.context || "Place it in time.")}</strong> ${reading(lesson.context)}</p>
-      ${lesson.sections.map((section) => lessonSection(section, framework, assets, reading, sources, route, reportContext)).join("")}
+      ${lesson.sections.map((section) => lessonSection(section, framework, assets, reading, sources, route, reportContext, bank)).join("")}
     </section>
     ${readingGuide(lesson, framework, reading, route, reportContext)}
     ${

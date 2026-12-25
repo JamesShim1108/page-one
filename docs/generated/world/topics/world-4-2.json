@@ -314,7 +314,7 @@
       }
     ]
   },
-  "contentRevision": "42c3a8424ab194e8",
+  "contentRevision": "5fcfd662ada430fc",
   "lesson": {
     "schemaVersion": 1,
     "id": "world-4-2",
@@ -401,6 +401,16 @@
         ],
         "blocks": [
           {
+            "type": "image",
+            "assetId": "world-waldseemuller-world-map",
+            "alt": "A large printed world map in twelve sheets. The Americas appear at the left as long, narrow lands separated from Asia by an ocean.",
+            "caption": "Martin Waldseemüller’s world map of 1507, printed fifteen years after Columbus’s first voyage. It is the first known map to use the name America.",
+            "look": {
+              "ask": "Compare the Americas with Europe and Africa. What did the mapmaker know well, and what was he guessing?",
+              "answer": "Europe and most of Africa’s coast are close to their real shapes because sailors had charted them. The Americas are thin strips with little inland detail, since Europeans had seen only parts of the eastern coast."
+            }
+          },
+          {
             "type": "paragraph",
             "text": "Christopher Columbus sailed for Spain in 1492, hoping to reach Asia by sailing west, and reached the Caribbean. The Treaty of Tordesillas in 1494 divided newly claimed lands between Spain and Portugal."
           },
@@ -482,5 +492,23 @@
       "note": "Course scope and learning objectives for Topics 1.1 through 1.7."
     }
   ],
-  "assets": {}
+  "assets": {
+    "world-waldseemuller-world-map": {
+      "id": "world-waldseemuller-world-map",
+      "title": "World map of 1507",
+      "file": "content/world-history/assets/waldseemuller-world-map-1200.webp",
+      "width": 1200,
+      "height": 663,
+      "creator": "Martin Waldseemüller, 1507",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waldseemuller_map_2.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "file": "content/world-history/assets/waldseemuller-world-map-640.webp",
+          "width": 640,
+          "height": 353
+        }
+      ]
+    }
+  }
 }

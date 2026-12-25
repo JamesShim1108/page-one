@@ -126,6 +126,12 @@ Add a figure to a section's `blocks` array:
 }
 ```
 
+Add `look: { ask, answer }` to an image block to ask a question the picture can answer. It appears as "Look closer" under the caption, and the answer opens on a tap.
+
+For a map of routes and places, call `routeMap()` from `docs/content/maps/index.js` inside a section's `blocks`. Students tap a place to read its clue, or take a quiz in which the clue is the question, so a clue may not contain the place's name. Coastlines come from Natural Earth (public domain).
+
+Every section ends with two prompts the build adds by itself: the takeaway, hidden until the student tries to recall it, and one question from the topic's bank (`docs/app/views/spot-check.js`). It prefers a question that no quiz uses; otherwise it borrows one from the topic quiz and says that it will return.
+
 Alt text describes useful visual information. The caption connects it to the lesson. Creator, source, and license stay in the manifest, so repeated uses share one credit record. The renderer provides responsive sizes, reserved dimensions, lazy loading, captions, credits, and a full-size link. Include a text equivalent for important information shown in a diagram.
 
 Blocks also support `paragraph`, `callout`, `list`, and `table`. Question `stimulusBlocks` can use the same images and tables. Existing `stimulus` strings remain supported.

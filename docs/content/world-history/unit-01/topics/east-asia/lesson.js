@@ -82,6 +82,18 @@ export const lesson = {
       lenses: ["E", "T", "In"],
       blocks: [
         {
+          type: "image",
+          assetId: "world-qingming-river-bridge",
+          alt: "A crowded arched bridge over a river. Vendors sell goods under umbrellas and mats, porters and donkeys carry loads, and a boat crew struggles in the current below.",
+          caption:
+            "Part of a long silk scroll by Zhang Zeduan, painted in the early 1100s. It is usually read as a view of Kaifeng, the Song capital.",
+          look: {
+            ask: "Find three clues that this is a commercial city.",
+            answer:
+              "You might point to vendors under umbrellas and awnings, porters and pack animals moving goods, and river boats large enough for bulk cargo. Together they show markets and transport supporting a large urban population.",
+          },
+        },
+        {
           type: "paragraph",
           text: "Early-ripening Champa rice reached China from a kingdom in present-day Vietnam. Alongside irrigation, improved tools, and other farming changes, it helped raise food output. In suitable conditions, a shorter growing season allowed more than one harvest a year.",
         },

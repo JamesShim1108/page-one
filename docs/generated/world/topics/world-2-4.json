@@ -605,7 +605,7 @@
       }
     ]
   },
-  "contentRevision": "474f36ed3f85e880",
+  "contentRevision": "ee674ee63cd3ab06",
   "lesson": {
     "schemaVersion": 1,
     "id": "world-2-4",
@@ -635,6 +635,76 @@
           "T"
         ],
         "blocks": [
+          {
+            "type": "map",
+            "title": "Trans-Saharan routes, c. 1200–1450",
+            "caption": "Caravan routes across the Sahara. Routes are approximate and depended on wells. Coastlines: Natural Earth, public domain.",
+            "alt": "Map of North and West Africa with caravan routes between the Mediterranean and the Niger River.",
+            "width": 720,
+            "height": 444,
+            "land": "M654 30L646 37L647 38L647 39L635 44L628 43L626 38L631 38L632 38L633 34L643 34L654 30ZM521 30L527 34L537 34L547 34L545 37L553 35L552 39L533 41L533 38L519 35L521 30ZM420 0L417 8L419 12L416 18L406 13L400 12L383 5L385 0L399 0L399 0L399 0ZM720 0L720 232L718 231L709 218L708 209L709 201L702 187L696 182L689 179L686 171L686 169L682 162L679 159L675 149L666 139L660 129L654 129L657 123L657 118L659 112L658 111L654 116L652 127L649 133L646 136L642 131L636 125L627 106L626 107L631 122L638 135L648 156L653 162L657 170L668 184L665 186L665 195L680 207L682 209L686 222L683 225L685 238L689 254L694 256L700 261L708 277L711 289L718 295L720 297L720 444L340 444L338 439L336 438L336 434L323 439L319 438L314 442L304 441L298 433L293 424L284 414L276 414L265 414L255 417L245 420L226 427L218 431L207 435L196 431L192 431L183 429L176 429L161 431L153 435L140 441L138 439L134 439L122 434L111 424L100 417L93 408L89 407L81 401L74 395L72 390L71 380L65 373L60 367L57 366L54 363L52 357L51 354L48 353L40 346L35 346L33 342L33 340L29 337L28 335L27 324L28 319L23 308L17 305L22 302L28 293L31 286L29 278L33 272L35 260L33 247L32 241L33 234L31 227L23 222L24 217L24 210L29 207L33 200L33 196L37 187L44 178L48 176L51 169L51 162L56 153L63 149L72 136L78 131L89 129L99 120L105 116L115 106L112 89L117 78L118 71L126 63L138 56L148 51L156 38L160 29L168 29L176 35L188 34L200 37L205 37L217 30L231 27L238 22L250 18L271 16L290 14L297 17L309 12L321 12L326 14L334 14L348 8L356 10L356 17L366 12L367 14L361 21L361 27L365 30L364 42L356 48L358 55L365 55L367 61L372 64L387 68L392 67L401 69L417 75L423 86L434 89L452 94L465 101L471 98L477 92L473 81L477 76L487 69L494 68L511 71L515 76L520 76L524 78L536 80L539 84L555 84L567 88L578 92L585 93L594 89L599 85L610 84L619 86L622 93L625 88L635 92L644 92L650 89L654 85L653 84L657 77L659 68L660 64L665 54L671 44L670 34L672 29L669 22L674 17L666 18L655 16L647 24L628 25L619 18L605 17L603 22L594 25L582 17L569 17L561 4L556 0L525 0L525 4L514 1L517 8L510 9L515 21L506 21L497 16L492 5L490 0L428 0L428 0L423 1L423 0L225 0L223 5L215 8L206 17L190 17L178 17L171 22L166 27L160 26L156 21L153 14L140 12L135 16L129 13L123 14L126 4L125 0Z",
+            "routes": [
+              {
+                "label": "Western route",
+                "sea": false,
+                "path": "M179 88C176 97 160 127 159 144C158 161 167 173 171 188C175 203 179 220 183 235C187 250 196 264 195 277C194 290 179 309 176 315"
+              },
+              {
+                "label": "Niger River towns",
+                "sea": false,
+                "path": "M195 277C201 278 226 283 232 284"
+              },
+              {
+                "label": "Route to Egypt",
+                "sea": false,
+                "path": "M232 284C244 275 283 248 305 229C327 210 338 189 366 170C395 152 435 129 476 118C517 107 590 107 613 105"
+              }
+            ],
+            "places": [
+              {
+                "name": "Sijilmasa",
+                "clue": "Caravans gathered at this Moroccan oasis town before the long crossing south.",
+                "x": 179,
+                "y": 88,
+                "side": "right"
+              },
+              {
+                "name": "Taghaza",
+                "clue": "Workers at this desert mine cut slabs of salt that were traded for gold.",
+                "x": 171,
+                "y": 188,
+                "side": "right"
+              },
+              {
+                "name": "Timbuktu",
+                "clue": "This city near the great bend of the Niger River became known for its scholars and books.",
+                "x": 195,
+                "y": 277,
+                "side": "left"
+              },
+              {
+                "name": "Gao",
+                "clue": "This Niger River city later became the capital of the Songhai Empire.",
+                "x": 232,
+                "y": 284,
+                "side": "right"
+              },
+              {
+                "name": "Djenné",
+                "clue": "Gold and farm goods from the south passed through this town on a branch of the Niger.",
+                "x": 176,
+                "y": 315,
+                "side": "left"
+              },
+              {
+                "name": "Cairo",
+                "clue": "Mansa Musa spent so much gold in this city in 1324 that its price fell.",
+                "x": 613,
+                "y": 105,
+                "side": "left"
+              }
+            ]
+          },
           {
             "type": "paragraph",
             "text": "The Sahara contains immense stretches of desert separated by oases and routes with limited water. Camels could travel long distances, tolerate heat, and carry heavy loads. Their usefulness depended on handlers who knew grazing, wells, timing, and route conditions."

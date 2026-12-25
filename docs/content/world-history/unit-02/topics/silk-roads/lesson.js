@@ -1,3 +1,5 @@
+import { routeMap } from "../../../../maps/index.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-2-1",
@@ -27,6 +29,75 @@ export const lesson = {
       conceptTitle: "A network, not one road",
       lenses: ["In", "E"],
       blocks: [
+        routeMap({
+          title: "The Silk Roads, c. 1200",
+          caption:
+            "Main overland routes and stops. Routes are approximate and changed over time. Coastlines: Natural Earth, public domain.",
+          alt: "Map of Asia and the eastern Mediterranean with overland routes from Chang’an to Constantinople.",
+          view: [20, 12, 128, 56],
+          routes: [
+            {
+              label: "Northern route around the Taklamakan Desert",
+              points: [
+                [108.9, 34.3],
+                [103.8, 36.1],
+                [94.7, 40.1],
+                [87, 42.6],
+                [76, 39.5],
+                [67, 39.7],
+                [58, 37],
+                [51.4, 35.7],
+                [44.4, 33.3],
+                [37.2, 36.2],
+                [29, 41],
+              ],
+            },
+            {
+              label: "Southern route around the Taklamakan Desert",
+              points: [
+                [94.7, 40.1],
+                [88, 38.6],
+                [80, 37.1],
+                [76, 39.5],
+              ],
+            },
+          ],
+          places: [
+            {
+              name: "Chang’an",
+              at: [108.9, 34.3],
+              side: "below",
+              clue: "This Chinese city, now called Xi’an, stood at the eastern end of the overland routes.",
+            },
+            {
+              name: "Dunhuang",
+              at: [94.7, 40.1],
+              clue: "At this oasis on the edge of a great desert, the road split into northern and southern branches.",
+            },
+            {
+              name: "Kashgar",
+              at: [76, 39.5],
+              clue: "The desert branches met again at this oasis, below the high Pamir Mountains.",
+            },
+            {
+              name: "Samarkand",
+              at: [67, 39.7],
+              side: "below",
+              clue: "This Central Asian city grew rich where caravans from China, India, and Persia met.",
+            },
+            {
+              name: "Baghdad",
+              at: [44.4, 33.3],
+              side: "below",
+              clue: "This Abbasid capital was a center of trade and learning until the Mongols sacked it in 1258.",
+            },
+            {
+              name: "Constantinople",
+              at: [29, 41],
+              clue: "Goods reached the Mediterranean through this Byzantine capital between two seas.",
+            },
+          ],
+        }),
         {
           type: "paragraph",
           text: "The name Silk Roads describes linked routes across deserts, mountain passes, river valleys, and cities. A shipment could change hands many times; few merchants traveled the entire distance between East Asia and the Mediterranean. This relay pattern allowed local specialists to operate within a wider network.",
