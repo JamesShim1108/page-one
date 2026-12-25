@@ -1,0 +1,783 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-3",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Estimating Limit Values from Graphs",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How to read one-sided and two-sided limits from a graph, and the three ways a limit can fail to exist."
+  },
+  "framework": null,
+  "contentRevision": "c144da655e567d9d",
+  "questions": [
+    {
+      "id": "calcab-1-3-q01",
+      "topicId": "calcab-1-3",
+      "concept": "reading",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The graph of g is shown. What is lim x→2⁻ g(x)?",
+      "choices": [
+        "1",
+        "2",
+        "5",
+        "The limit does not exist."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Moving toward x = 2 along the left piece, the height approaches 5.",
+      "choiceExplanations": [
+        "This is the right-hand limit and also g(2).",
+        "This is the input that x approaches, not an output.",
+        "Moving toward x = 2 along the left piece, the height approaches 5.",
+        "The two-sided limit does not exist, but the left-hand limit does."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The minus sign asks only about the left side.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of g",
+          "alt": "From the left, a line rises to an open circle at (2, 5). From (2, 1), a filled circle, a line rises to the right through (4, 3), where there is an open circle, with a filled circle at (4, 6).",
+          "window": {
+            "x": [
+              -2,
+              7
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x + 3",
+              "domain": [
+                -2,
+                2
+              ],
+              "endpoints": [
+                null,
+                "open"
+              ],
+              "label": "g",
+              "labelAt": -1,
+              "labelPosition": "nw"
+            },
+            {
+              "expr": "x - 1",
+              "domain": [
+                2,
+                7
+              ],
+              "endpoints": [
+                "closed",
+                null
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                4,
+                3
+              ],
+              "open": true
+            },
+            {
+              "at": [
+                4,
+                6
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-1-3-q02",
+      "topicId": "calcab-1-3",
+      "concept": "reading",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The graph of g is shown. What is lim x→4 g(x)?",
+      "choices": [
+        "3",
+        "6",
+        "4",
+        "The limit does not exist."
+      ],
+      "correctAnswer": 0,
+      "explanation": "From both sides the graph heads to the open circle at height 3.",
+      "choiceExplanations": [
+        "From both sides the graph heads to the open circle at height 3.",
+        "This is g(4), shown by the filled circle.",
+        "This is the x-coordinate of the open circle, not its height.",
+        "Both sides head to the same open circle, so the limit exists."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The filled circle gives the function’s value. The curve gives the limit.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of g",
+          "alt": "From the left, a line rises to an open circle at (2, 5). From (2, 1), a filled circle, a line rises to the right through (4, 3), where there is an open circle, with a filled circle at (4, 6).",
+          "window": {
+            "x": [
+              -2,
+              7
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x + 3",
+              "domain": [
+                -2,
+                2
+              ],
+              "endpoints": [
+                null,
+                "open"
+              ],
+              "label": "g",
+              "labelAt": -1,
+              "labelPosition": "nw"
+            },
+            {
+              "expr": "x - 1",
+              "domain": [
+                2,
+                7
+              ],
+              "endpoints": [
+                "closed",
+                null
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                4,
+                3
+              ],
+              "open": true
+            },
+            {
+              "at": [
+                4,
+                6
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-1-3-q03",
+      "topicId": "calcab-1-3",
+      "concept": "no-limit",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "The graph of g is shown. Why does lim x→2 g(x) not exist?",
+      "choices": [
+        "g(2) is not defined.",
+        "The left-hand and right-hand limits are not equal.",
+        "g is unbounded near x = 2.",
+        "g oscillates near x = 2."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The left side approaches 5 and the right side approaches 1.",
+      "choiceExplanations": [
+        "The filled circle at (2, 1) shows that g(2) = 1.",
+        "The left side approaches 5 and the right side approaches 1.",
+        "The values near x = 2 stay between 1 and 5.",
+        "Each side is a straight line and settles on one height."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Even if g(2) were undefined, that would not be a reason for a limit to fail.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of g",
+          "alt": "From the left, a line rises to an open circle at (2, 5). From (2, 1), a filled circle, a line rises to the right through (4, 3), where there is an open circle, with a filled circle at (4, 6).",
+          "window": {
+            "x": [
+              -2,
+              7
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x + 3",
+              "domain": [
+                -2,
+                2
+              ],
+              "endpoints": [
+                null,
+                "open"
+              ],
+              "label": "g",
+              "labelAt": -1,
+              "labelPosition": "nw"
+            },
+            {
+              "expr": "x - 1",
+              "domain": [
+                2,
+                7
+              ],
+              "endpoints": [
+                "closed",
+                null
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                4,
+                3
+              ],
+              "open": true
+            },
+            {
+              "at": [
+                4,
+                6
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-3-q04",
+      "topicId": "calcab-1-3",
+      "concept": "no-limit",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Which function has no limit as x approaches 0 because it oscillates?",
+      "choices": [
+        "f(x) = 1/x",
+        "f(x) = x²/x",
+        "f(x) = |x|/x",
+        "f(x) = sin(2/x)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "As x approaches 0, 2/x grows without bound, so the sine keeps swinging between −1 and 1.",
+      "choiceExplanations": [
+        "This is unbounded near 0 and does not oscillate.",
+        "This equals x for x ≠ 0, so the limit is 0.",
+        "This approaches different values on the two sides.",
+        "As x approaches 0, 2/x grows without bound, so the sine keeps swinging between −1 and 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Both can fail to have a limit, but 1/x fails by growing without bound.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-3-q05",
+      "topicId": "calcab-1-3",
+      "concept": "reading",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The graph of a function f passes through the point (3, 7) with no breaks near it. Which statement is the best conclusion?",
+      "choices": [
+        "lim x→7 f(x) = 3",
+        "lim x→3⁻ f(x) = 7, but lim x→3 f(x) cannot be found",
+        "lim x→3 f(x) = 7",
+        "lim x→3 f(x) does not exist, because f(3) = 7"
+      ],
+      "correctAnswer": 2,
+      "explanation": "With no break, the curve heads to the point (3, 7) from both sides.",
+      "choiceExplanations": [
+        "This switches the input and the output.",
+        "With no breaks nearby, both sides approach the same point.",
+        "With no break, the curve heads to the point (3, 7) from both sides.",
+        "A limit can equal the function’s value."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When a graph has no break at c, the limit is just the height of the graph.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-1-3-q06",
+      "topicId": "calcab-1-3",
+      "concept": "scale",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "On a calculator, the graph of f seems to pass smoothly through (1, 2). Which is the best reason to check further before claiming that lim x→1 f(x) = 2?",
+      "choices": [
+        "The window’s scale may hide a break near x = 1.",
+        "Limits can never be read from a graph.",
+        "A limit at x = 1 requires that f(1) be undefined.",
+        "Calculators graph only polynomials."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Scale can hide important behavior, such as a small jump or a vertical asymptote with a tiny effect.",
+      "choiceExplanations": [
+        "Scale can hide important behavior, such as a small jump or a vertical asymptote with a tiny effect.",
+        "Graphs can be used to estimate limits.",
+        "Limits exist at many inputs where the function is defined.",
+        "Calculators can graph many kinds of functions."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A graph supports an estimate. It does not prove one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-3-q07",
+      "topicId": "calcab-1-3",
+      "concept": "reading",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "The graph of g is shown. What is lim x→4 g(x) + lim x→2⁺ g(x) − g(2)?",
+      "choices": [
+        "6",
+        "3",
+        "7",
+        "The expression is undefined, because lim x→2 g(x) does not exist."
+      ],
+      "correctAnswer": 1,
+      "explanation": "lim x→4 g(x) = 3, lim x→2⁺ g(x) = 1, and g(2) = 1, so the value is 3 + 1 − 1 = 3.",
+      "choiceExplanations": [
+        "This uses g(4) = 6 in place of the limit at 4.",
+        "lim x→4 g(x) = 3, lim x→2⁺ g(x) = 1, and g(2) = 1, so the value is 3 + 1 − 1 = 3.",
+        "This uses the left-hand limit at 2, which is 5, in place of the right-hand limit.",
+        "The expression uses only the right-hand limit at 2, which exists."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Check whether a limit is one-sided before deciding that it does not exist.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of g",
+          "alt": "From the left, a line rises to an open circle at (2, 5). From (2, 1), a filled circle, a line rises to the right through (4, 3), where there is an open circle, with a filled circle at (4, 6).",
+          "window": {
+            "x": [
+              -2,
+              7
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x + 3",
+              "domain": [
+                -2,
+                2
+              ],
+              "endpoints": [
+                null,
+                "open"
+              ],
+              "label": "g",
+              "labelAt": -1,
+              "labelPosition": "nw"
+            },
+            {
+              "expr": "x - 1",
+              "domain": [
+                2,
+                7
+              ],
+              "endpoints": [
+                "closed",
+                null
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                4,
+                3
+              ],
+              "open": true
+            },
+            {
+              "at": [
+                4,
+                6
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-3-q08",
+      "topicId": "calcab-1-3",
+      "concept": "no-limit",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "For which function does lim x→0 f(x) exist?",
+      "choices": [
+        "f(x) = 1/x²",
+        "f(x) = x/|x|",
+        "f(x) = 1 for x ≤ 0, and f(x) = 2 for x > 0",
+        "f(x) = 1 for x ≠ 0, and f(0) = 2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "On both sides of 0 the function equals 1, so the limit is 1. The value f(0) = 2 does not matter.",
+      "choiceExplanations": [
+        "The values grow without bound, so no real number is approached.",
+        "The sides approach −1 and 1.",
+        "The sides approach 1 and 2.",
+        "On both sides of 0 the function equals 1, so the limit is 1. The value f(0) = 2 does not matter."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "One stray point does not affect a limit, but a change that covers a whole side does.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-1-3-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-3",
+      "title": "Topic 1.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-1-3-q01",
+        "calcab-1-3-q02",
+        "calcab-1-3-q03"
+      ]
+    },
+    {
+      "id": "calcab-1-3-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-3",
+      "title": "Estimating Limit Values from Graphs topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-1-3-q04",
+        "calcab-1-3-q05",
+        "calcab-1-3-q06",
+        "calcab-1-3-q07",
+        "calcab-1-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "reading": {
+      "id": "reading",
+      "title": "Trace from the left, and then from the right.",
+      "section": "reading",
+      "topicId": "calcab-1-3"
+    },
+    "no-limit": {
+      "id": "no-limit",
+      "title": "A limit can fail to exist in three ways.",
+      "section": "no-limit",
+      "topicId": "calcab-1-3"
+    },
+    "scale": {
+      "id": "scale",
+      "title": "A graph’s scale can hide things.",
+      "section": "scale",
+      "topicId": "calcab-1-3"
+    }
+  },
+  "assets": {}
+}

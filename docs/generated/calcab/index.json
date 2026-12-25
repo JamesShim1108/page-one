@@ -1,0 +1,427 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks.",
+    "readyTopicCount": 16,
+    "previewTopics": [
+      {
+        "id": "calcab-1-1",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Introducing Calculus: Can Change Occur at an Instant?",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+      },
+      {
+        "id": "calcab-1-2",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "order": 2,
+        "code": "1.2",
+        "title": "Defining Limits and Using Limit Notation",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "What a limit says, how to write it, and why it can differ from the function’s value."
+      },
+      {
+        "id": "calcab-1-3",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "order": 3,
+        "code": "1.3",
+        "title": "Estimating Limit Values from Graphs",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How to read one-sided and two-sided limits from a graph, and the three ways a limit can fail to exist."
+      }
+    ],
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "indexPath": "calcab/index.json",
+    "routesPath": "calcab/routes.json",
+    "customPracticePath": "calcab/custom-practice.json"
+  },
+  "units": [
+    {
+      "schemaVersion": 1,
+      "id": "calcab-1",
+      "courseId": "calcab",
+      "number": 1,
+      "title": "Limits and Continuity",
+      "period": "AP Exam weighting 10–15%",
+      "status": "ready",
+      "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+      "quizzes": [
+        {
+          "id": "calcab-1-practice",
+          "courseId": "calcab",
+          "unitId": "calcab-1",
+          "title": "Unit 1 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "calcab-1-6",
+              "questionIds": [
+                "calcab-1-6-q04"
+              ]
+            },
+            {
+              "topicId": "calcab-1-3",
+              "questionIds": [
+                "calcab-1-3-q07"
+              ]
+            },
+            {
+              "topicId": "calcab-1-11",
+              "questionIds": [
+                "calcab-1-11-q04"
+              ]
+            },
+            {
+              "topicId": "calcab-1-1",
+              "questionIds": [
+                "calcab-1-1-q06"
+              ]
+            },
+            {
+              "topicId": "calcab-1-15",
+              "questionIds": [
+                "calcab-1-15-q04"
+              ]
+            },
+            {
+              "topicId": "calcab-1-8",
+              "questionIds": [
+                "calcab-1-8-q05"
+              ]
+            },
+            {
+              "topicId": "calcab-1-13",
+              "questionIds": [
+                "calcab-1-13-q07"
+              ]
+            },
+            {
+              "topicId": "calcab-1-5",
+              "questionIds": [
+                "calcab-1-5-q08"
+              ]
+            },
+            {
+              "topicId": "calcab-1-16",
+              "questionIds": [
+                "calcab-1-16-q04"
+              ]
+            },
+            {
+              "topicId": "calcab-1-10",
+              "questionIds": [
+                "calcab-1-10-q07"
+              ]
+            },
+            {
+              "topicId": "calcab-1-14",
+              "questionIds": [
+                "calcab-1-14-q03"
+              ]
+            },
+            {
+              "topicId": "calcab-1-7",
+              "questionIds": [
+                "calcab-1-7-q05"
+              ]
+            },
+            {
+              "topicId": "calcab-1-4",
+              "questionIds": [
+                "calcab-1-4-q07"
+              ]
+            },
+            {
+              "topicId": "calcab-1-12",
+              "questionIds": [
+                "calcab-1-12-q08"
+              ]
+            },
+            {
+              "topicId": "calcab-1-9",
+              "questionIds": [
+                "calcab-1-9-q04"
+              ]
+            },
+            {
+              "topicId": "calcab-1-2",
+              "questionIds": [
+                "calcab-1-2-q08"
+              ]
+            },
+            {
+              "topicId": "calcab-1-16",
+              "questionIds": [
+                "calcab-1-16-q07"
+              ]
+            },
+            {
+              "topicId": "calcab-1-15",
+              "questionIds": [
+                "calcab-1-15-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "calcab-1-1-quiz",
+          "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+        },
+        {
+          "id": "calcab-1-2-quiz",
+          "title": "Defining Limits and Using Limit Notation topic quiz"
+        },
+        {
+          "id": "calcab-1-3-quiz",
+          "title": "Estimating Limit Values from Graphs topic quiz"
+        },
+        {
+          "id": "calcab-1-4-quiz",
+          "title": "Estimating Limit Values from Tables topic quiz"
+        },
+        {
+          "id": "calcab-1-5-quiz",
+          "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+        },
+        {
+          "id": "calcab-1-6-quiz",
+          "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+        },
+        {
+          "id": "calcab-1-7-quiz",
+          "title": "Selecting Procedures for Determining Limits topic quiz"
+        },
+        {
+          "id": "calcab-1-8-quiz",
+          "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+        },
+        {
+          "id": "calcab-1-9-quiz",
+          "title": "Connecting Multiple Representations of Limits topic quiz"
+        },
+        {
+          "id": "calcab-1-10-quiz",
+          "title": "Exploring Types of Discontinuities topic quiz"
+        },
+        {
+          "id": "calcab-1-11-quiz",
+          "title": "Defining Continuity at a Point topic quiz"
+        },
+        {
+          "id": "calcab-1-12-quiz",
+          "title": "Confirming Continuity over an Interval topic quiz"
+        },
+        {
+          "id": "calcab-1-13-quiz",
+          "title": "Removing Discontinuities topic quiz"
+        },
+        {
+          "id": "calcab-1-14-quiz",
+          "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+        },
+        {
+          "id": "calcab-1-15-quiz",
+          "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+        },
+        {
+          "id": "calcab-1-16-quiz",
+          "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+        }
+      ],
+      "topicCount": 16,
+      "firstTopic": {
+        "id": "calcab-1-1",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Introducing Calculus: Can Change Occur at an Instant?",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+      },
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "calcab-2",
+      "courseId": "calcab",
+      "number": 2,
+      "title": "Differentiation: Definition and Fundamental Properties",
+      "period": "AP Exam weighting 10–15%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "calcab-3",
+      "courseId": "calcab",
+      "number": 3,
+      "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+      "period": "AP Exam weighting 5–10%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "calcab-4",
+      "courseId": "calcab",
+      "number": 4,
+      "title": "Contextual Applications of Differentiation",
+      "period": "AP Exam weighting 10–15%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "calcab-5",
+      "courseId": "calcab",
+      "number": 5,
+      "title": "Analytical Applications of Differentiation",
+      "period": "AP Exam weighting 15–20%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "calcab-6",
+      "courseId": "calcab",
+      "number": 6,
+      "title": "Integration and Accumulation of Change",
+      "period": "AP Exam weighting 15–20%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "calcab-7",
+      "courseId": "calcab",
+      "number": 7,
+      "title": "Differential Equations",
+      "period": "AP Exam weighting 5–10%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "calcab-8",
+      "courseId": "calcab",
+      "number": 8,
+      "title": "Applications of Integration",
+      "period": "AP Exam weighting 10–15%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    }
+  ]
+}

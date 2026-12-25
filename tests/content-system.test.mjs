@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFile, mkdtemp, rm } from "node:fs/promises";
+import { readFile, mkdtemp, rm, readdir } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -22,10 +22,19 @@ const READY_TOPICS = 71;
 const PRECALCULUS_TOPICS = 44;
 // Ready AP U.S. History topics grow as units are built; update when a unit is added.
 const APUSH_TOPICS = 54;
-const PSYCHOLOGY_TOPICS = 6;
 const QUIZ_ROUTES = 155;
 
 const root = new URL("../", import.meta.url);
+// Courses with a course.js, and topic folders in the courses built with course-kit.js,
+// are counted from the content folders, so adding a course does not break these tests.
+const contentRoot = new URL("docs/content/", root);
+const allFiles = await readdir(contentRoot, { recursive: true });
+const COURSES = allFiles.filter((path) => /^[^/]+\/course\.js$/.test(path)).length;
+const KIT_TOPICS = allFiles.filter((path) =>
+  /^ap-(psychology|calculus-ab|chemistry|environmental-science)\/unit-\d+\/topics\/[^/]+\/lesson\.js$/.test(
+    path,
+  ),
+).length;
 const readGenerated = async (path) =>
   JSON.parse(await readFile(new URL(`docs/generated/${path}`, root), "utf8"));
 
@@ -41,8 +50,7 @@ async function contentFileMap() {
 test("the generated catalog preserves every ready Unit 1 topic and stable route", async () => {
   const catalog = await readGenerated("catalog.json");
   assert.equal(catalog.schemaVersion, 1);
-  // World History, Advanced Algebra 2, AP Precalculus, AP U.S. History, and AP Psychology.
-  assert.equal(catalog.courses.length, 5);
+  assert.equal(catalog.courses.length, COURSES);
   assert.equal(catalog.courses[0].id, "world");
   assert.equal(catalog.courses[0].readyTopicCount, READY_TOPICS);
 
@@ -154,7 +162,7 @@ test("content failures are typed, retryable, and optional practice failures keep
     return true;
   });
   failCatalog = false;
-  assert.equal((await store.catalog()).length, 5);
+  assert.equal((await store.catalog()).length, COURSES);
   const page = await store.page("topic", "world-1-2");
   assert.equal(page.bank, null);
   assert.equal(page.optionalBankError.category, "network");
@@ -569,13 +577,13 @@ test("content compiles from folder discovery rather than a hardcoded topic list"
   assert.equal(output.has("catalog.json"), true);
   assert.equal(
     [...output.keys()].filter((path) => path.includes("/topics/")).length,
-    READY_TOPICS + PRECALCULUS_TOPICS + APUSH_TOPICS + PSYCHOLOGY_TOPICS,
+    READY_TOPICS + PRECALCULUS_TOPICS + APUSH_TOPICS + KIT_TOPICS,
   );
   assert.equal(
     // PSAT/SAT banks are per section, not per topic, so they are counted separately.
     [...output.keys()].filter(
       (path) => path.includes("/banks/") && !path.startsWith("test-prep/"),
     ).length,
-    READY_TOPICS + PRECALCULUS_TOPICS + APUSH_TOPICS + PSYCHOLOGY_TOPICS,
+    READY_TOPICS + PRECALCULUS_TOPICS + APUSH_TOPICS + KIT_TOPICS,
   );
 });

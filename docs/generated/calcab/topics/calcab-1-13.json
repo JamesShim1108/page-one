@@ -1,0 +1,484 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-13",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 13,
+    "code": "1.13",
+    "title": "Removing Discontinuities",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How to fill a hole with the right value, and how to choose a constant so that two pieces meet."
+  },
+  "framework": null,
+  "contentRevision": "1e6d3c20f9cbb2cf",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-1-13",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 13,
+    "code": "1.13",
+    "title": "Removing Discontinuities",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-1-13-parameter",
+        "topicId": "calcab-1-13",
+        "term": "Parameter",
+        "definition": "A constant, such as a or k, whose value you can choose."
+      },
+      {
+        "id": "calcab-1-13-boundary",
+        "topicId": "calcab-1-13",
+        "term": "Boundary",
+        "definition": "An input at which a piecewise function changes formulas."
+      }
+    ],
+    "sections": [
+      {
+        "id": "fill-the-hole",
+        "title": "Fill a hole with the limit.",
+        "conceptTitle": "Fill a hole with the limit.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If lim x→c f(x) exists, then f can be made continuous at c by defining f(c) to equal that limit."
+          },
+          {
+            "type": "paragraph",
+            "text": "Let f(x) = (x² + 2x − 15)/(x − 3) for x ≠ 3, and f(3) = k. What value of k makes f continuous? Factor: (x + 5)(x − 3)/(x − 3) = x + 5, which approaches 8. So k = 8."
+          },
+          {
+            "type": "graph",
+            "caption": "Move the point to fill the hole",
+            "alt": "The line y = x + 5 with an open circle at (3, 8) and a point at (3, k) that a slider moves up and down.",
+            "window": {
+              "x": [
+                -2,
+                7
+              ],
+              "y": [
+                0,
+                13
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "sliders": [
+              {
+                "name": "k",
+                "label": "k, the value of f(3)",
+                "min": 2,
+                "max": 12,
+                "step": 1,
+                "value": 4
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x + 5",
+                "label": "f"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  3,
+                  8
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  3,
+                  "k"
+                ],
+                "label": "(3, {k})",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A jump cannot be repaired this way, because one value cannot match two different one-sided limits. Neither can a vertical asymptote."
+          }
+        ],
+        "takeaway": "Set f(c) equal to the limit. If there is no limit, no value works."
+      },
+      {
+        "id": "solve-for-a-parameter",
+        "title": "Choose a constant so that the pieces meet.",
+        "conceptTitle": "Choose a constant so that the pieces meet.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a piecewise function, continuity at a boundary means that both pieces have the same height there."
+          },
+          {
+            "type": "paragraph",
+            "text": "Let f(x) = ax + 1 for x < 2 and f(x) = x² + a for x ≥ 2. For which a is f continuous at x = 2?"
+          },
+          {
+            "type": "order",
+            "title": "Solve for a",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Left-hand limit at 2: 2a + 1",
+              "Right-hand limit and value at 2: 4 + a",
+              "Set them equal: 2a + 1 = 4 + a",
+              "Solve: a = 3",
+              "Check: both sides equal 7"
+            ],
+            "why": "The equation comes from the definition of continuity: the left limit, the right limit, and the value must agree."
+          },
+          {
+            "type": "graph",
+            "caption": "Slide a until the pieces meet",
+            "alt": "A line on the left of x = 2 and a parabola on the right. A slider changes a. The pieces meet when a is 3.",
+            "window": {
+              "x": [
+                -2,
+                5
+              ],
+              "y": [
+                -2,
+                14
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "sliders": [
+              {
+                "name": "a",
+                "label": "a",
+                "min": 0,
+                "max": 5,
+                "step": 0.5,
+                "value": 1
+              }
+            ],
+            "functions": [
+              {
+                "expr": "a*x + 1",
+                "domain": [
+                  -2,
+                  2
+                ],
+                "endpoints": [
+                  null,
+                  "open"
+                ]
+              },
+              {
+                "expr": "x^2 + a",
+                "domain": [
+                  2,
+                  5
+                ],
+                "endpoints": [
+                  "closed",
+                  null
+                ],
+                "color": 2
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "With two boundaries and two constants, write one equation for each boundary and solve the system."
+          }
+        ],
+        "takeaway": "Set the heights of the pieces equal at the boundary, and solve."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Smooth, and not only connected",
+        "body": "In Unit 2 you will choose constants so that two pieces meet and also have the same slope. That takes a second equation.",
+        "transferQuestion": "Let f(x) = (sin x)/x for x ≠ 0. What value of f(0) makes f continuous at 0?",
+        "feedback": "1, because lim x→0 (sin x)/x = 1."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "How to fill a hole with the right value, and how to choose a constant so that two pieces meet.",
+    "minutes": 9,
+    "learningGoals": [
+      "LIM-2.C Determine values of x or solve for parameters that make discontinuous functions continuous, if possible."
+    ],
+    "bigIdea": "To make a function continuous at c, set its value there equal to its limit there.",
+    "context": "Topic 1.10 said that only one type of break can be repaired by a single value. Here is how to do it."
+  },
+  "bankPath": "calcab/banks/calcab-1-13.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "khan",
+      "label": "Khan Academy: AP Calculus AB, Limits and continuity",
+      "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-limits-new",
+      "note": "Unit outline, checked for the order in which ideas and techniques are introduced."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Calculus Unit 1 overview",
+      "url": "https://fiveable.me/ap-calc/unit-1",
+      "note": "Checked for common mistakes, such as stopping at 0/0."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Calculus AB Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all 16 topics."
+    }
+  ],
+  "assets": {}
+}

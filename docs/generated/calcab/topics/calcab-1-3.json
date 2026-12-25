@@ -1,0 +1,520 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-3",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Estimating Limit Values from Graphs",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How to read one-sided and two-sided limits from a graph, and the three ways a limit can fail to exist."
+  },
+  "framework": null,
+  "contentRevision": "c144da655e567d9d",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-1-3",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Estimating Limit Values from Graphs",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-1-3-unbounded",
+        "topicId": "calcab-1-3",
+        "term": "Unbounded",
+        "definition": "Growing in size without any limit near a point."
+      },
+      {
+        "id": "calcab-1-3-oscillate",
+        "topicId": "calcab-1-3",
+        "term": "Oscillate",
+        "definition": "To move back and forth between values without approaching one."
+      },
+      {
+        "id": "calcab-1-3-does-not-exist",
+        "topicId": "calcab-1-3",
+        "term": "Does not exist",
+        "definition": "Said of a limit when no single real number is approached."
+      }
+    ],
+    "sections": [
+      {
+        "id": "reading",
+        "title": "Trace from the left, and then from the right.",
+        "conceptTitle": "Trace from the left, and then from the right.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Put a finger on the curve to the left of c and move right. The height that you approach is the left-hand limit. Do the same from the right. If the heights match, that is the two-sided limit."
+          },
+          {
+            "type": "graph",
+            "caption": "Graph of f",
+            "alt": "A curve rises to an open circle at (1, 3). To the right of x = 1, a line starts at a filled circle at (1, 1) and rises to an open circle at (4, 4) and beyond. A filled circle sits at (4, 2).",
+            "window": {
+              "x": [
+                -2,
+                7
+              ],
+              "y": [
+                -1,
+                7
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "functions": [
+              {
+                "expr": "x^2 + 2",
+                "domain": [
+                  -2,
+                  1
+                ],
+                "endpoints": [
+                  null,
+                  "open"
+                ],
+                "label": "f",
+                "labelAt": -1.4,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "x",
+                "domain": [
+                  1,
+                  7
+                ],
+                "endpoints": [
+                  "closed",
+                  null
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  4,
+                  4
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  4,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "At x = 1, the left side heads to 3 and the right side heads to 1. The one-sided limits differ, so lim x→1 f(x) does not exist, even though f(1) = 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "At x = 4, both sides head to the open circle at height 4, so lim x→4 f(x) = 4. The filled circle shows that f(4) = 2."
+          },
+          {
+            "type": "callout",
+            "title": "Open and filled circles",
+            "text": "Circles tell you about f(c). The curve tells you about the limit."
+          }
+        ],
+        "takeaway": "Follow the curve, not the dot. The two-sided limit exists when both sides head to the same height."
+      },
+      {
+        "id": "no-limit",
+        "title": "A limit can fail to exist in three ways.",
+        "conceptTitle": "A limit can fail to exist in three ways.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "First, the two sides can approach different heights. This is a jump."
+          },
+          {
+            "type": "paragraph",
+            "text": "Second, the function can be unbounded, so its values grow without limit near c. An example is 1/x² near x = 0."
+          },
+          {
+            "type": "paragraph",
+            "text": "Third, the function can oscillate, swinging back and forth faster and faster without settling. The classic example is sin(1/x) near x = 0."
+          },
+          {
+            "type": "graph",
+            "caption": "Graph of y = sin(1/x)",
+            "alt": "A wave that oscillates between −1 and 1 more and more rapidly as x approaches 0 from either side.",
+            "window": {
+              "x": [
+                -1,
+                1
+              ],
+              "y": [
+                -1.5,
+                1.5
+              ]
+            },
+            "ticks": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "functions": [
+              {
+                "expr": "sin(1/x)",
+                "domain": [
+                  -1,
+                  -0.02
+                ]
+              },
+              {
+                "expr": "sin(1/x)",
+                "domain": [
+                  0.02,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Why is there no limit?",
+            "prompt": "Choose the reason that the limit at x = 0 does not exist.",
+            "bins": [
+              "The sides differ",
+              "Unbounded",
+              "Oscillating"
+            ],
+            "items": [
+              {
+                "text": "f(x) = |x|/x",
+                "bin": 0,
+                "why": "The function is −1 on the left and 1 on the right."
+              },
+              {
+                "text": "f(x) = 1/x²",
+                "bin": 1,
+                "why": "The values grow without bound on both sides."
+              },
+              {
+                "text": "f(x) = cos(1/x)",
+                "bin": 2,
+                "why": "The values swing between −1 and 1 without settling."
+              },
+              {
+                "text": "f(x) = x for x < 0 and x + 3 for x ≥ 0",
+                "bin": 0,
+                "why": "The left side approaches 0, and the right side approaches 3."
+              }
+            ]
+          }
+        ],
+        "takeaway": "No limit: the sides disagree, the function is unbounded, or it oscillates."
+      },
+      {
+        "id": "scale",
+        "title": "A graph’s scale can hide things.",
+        "conceptTitle": "A graph’s scale can hide things.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A graph gives an estimate. A small hole may be invisible on a calculator screen, and a window that is too wide can make a jump look like a steep but connected curve."
+          },
+          {
+            "type": "paragraph",
+            "text": "For example, near x = 0 the graph of y = x + 0.001/x looks like a straight line in a standard window. Zoom in, and it shoots up on one side and down on the other."
+          }
+        ],
+        "takeaway": "Treat a limit read from a graph as an estimate, and zoom in before you trust it."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "The three failures get names",
+        "body": "Topic 1.10 classifies breaks in a graph as removable, jump, or infinite. You have already seen an example of each.",
+        "transferQuestion": "A graph approaches a height of 5 from both sides of x = 2, and there is a filled circle at (2, 9). What are the limit and the value?",
+        "feedback": "lim x→2 f(x) = 5 and f(2) = 9."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "How to read one-sided and two-sided limits from a graph, and the three ways a limit can fail to exist.",
+    "minutes": 10,
+    "learningGoals": [
+      "LIM-1.C Estimate limits of functions."
+    ],
+    "bigIdea": "To read a limit from a graph, walk along the curve toward x = c from each side and note the height you are heading for.",
+    "context": "Topic 1.2 gave limits a notation. Now you read them from pictures, which the AP Exam asks for often."
+  },
+  "bankPath": "calcab/banks/calcab-1-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "khan",
+      "label": "Khan Academy: AP Calculus AB, Limits and continuity",
+      "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-limits-new",
+      "note": "Unit outline, checked for the order in which ideas and techniques are introduced."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Calculus Unit 1 overview",
+      "url": "https://fiveable.me/ap-calc/unit-1",
+      "note": "Checked for common mistakes, such as stopping at 0/0."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Calculus AB Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all 16 topics."
+    }
+  ],
+  "assets": {}
+}

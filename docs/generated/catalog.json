@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "fc5c635500677085",
+  "revision": "e2e2f199cdce5100",
   "courses": [
     {
       "schemaVersion": 1,
@@ -207,13 +207,74 @@
     },
     {
       "schemaVersion": 1,
+      "id": "calcab",
+      "title": "AP Calculus AB",
+      "shortTitle": "AP Calculus AB",
+      "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+      "status": "ready",
+      "period": "Limits, derivatives, and integrals",
+      "order": 5,
+      "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks.",
+      "readyTopicCount": 16,
+      "previewTopics": [
+        {
+          "id": "calcab-1-1",
+          "courseId": "calcab",
+          "unitId": "calcab-1",
+          "order": 1,
+          "code": "1.1",
+          "title": "Introducing Calculus: Can Change Occur at an Instant?",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+        },
+        {
+          "id": "calcab-1-2",
+          "courseId": "calcab",
+          "unitId": "calcab-1",
+          "order": 2,
+          "code": "1.2",
+          "title": "Defining Limits and Using Limit Notation",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "What a limit says, how to write it, and why it can differ from the function’s value."
+        },
+        {
+          "id": "calcab-1-3",
+          "courseId": "calcab",
+          "unitId": "calcab-1",
+          "order": 3,
+          "code": "1.3",
+          "title": "Estimating Limit Values from Graphs",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "How to read one-sided and two-sided limits from a graph, and the three ways a limit can fail to exist."
+        }
+      ],
+      "firstTopic": {
+        "id": "calcab-1-1",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Introducing Calculus: Can Change Occur at an Instant?",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+      },
+      "indexPath": "calcab/index.json",
+      "routesPath": "calcab/routes.json",
+      "customPracticePath": "calcab/custom-practice.json"
+    },
+    {
+      "schemaVersion": 1,
       "id": "psych",
       "title": "AP Psychology",
       "shortTitle": "AP Psychology",
       "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
       "status": "ready",
       "period": "Behavior and mental processes",
-      "order": 5,
+      "order": 6,
       "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea.",
       "readyTopicCount": 6,
       "previewTopics": [

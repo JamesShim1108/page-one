@@ -91,7 +91,7 @@ test("the catalog lists AP Precalculus third, with its ready topics", async () =
   assert.equal(course.readyTopicCount, ALL_TOPIC_IDS.length);
   assert.deepEqual(
     catalog.courses.map((entry) => entry.order),
-    [1, 2, 3, 4, 5],
+    catalog.courses.map((_, index) => index + 1),
   );
 });
 

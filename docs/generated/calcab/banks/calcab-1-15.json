@@ -1,0 +1,527 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-15",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 15,
+    "code": "1.15",
+    "title": "Connecting Limits at Infinity and Horizontal Asymptotes",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "What happens to a function far to the left and right, and how to tell which part of it wins."
+  },
+  "framework": null,
+  "contentRevision": "a3c7c2e7ee105fd3",
+  "questions": [
+    {
+      "id": "calcab-1-15-q01",
+      "topicId": "calcab-1-15",
+      "concept": "rational-functions",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is lim x→∞ (6x² − x + 4)/(2x² + 5)?",
+      "choices": [
+        "0",
+        "3",
+        "4/5",
+        "∞"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The degrees are equal, so the limit is the ratio of the leading coefficients, 6/2 = 3.",
+      "choiceExplanations": [
+        "This would be true if the denominator had the higher degree.",
+        "The degrees are equal, so the limit is the ratio of the leading coefficients, 6/2 = 3.",
+        "This is the ratio of the constant terms, which is the value at x = 0.",
+        "This would be true if the numerator had the higher degree."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Constants matter when x is near 0. Leading terms matter when x is huge.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-15-q02",
+      "topicId": "calcab-1-15",
+      "concept": "horizontal-asymptotes",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "lim x→−∞ f(x) = 4. Which line must be a horizontal asymptote of the graph of f?",
+      "choices": [
+        "x = 4",
+        "x = −4",
+        "y = −4",
+        "y = 4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The outputs approach 4 at the far left, so the graph approaches y = 4 there.",
+      "choiceExplanations": [
+        "This is a vertical line.",
+        "This is a vertical line, and the sign has been changed.",
+        "The outputs approach 4 and not −4.",
+        "The outputs approach 4 at the far left, so the graph approaches y = 4 there."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The limit value is an output, so the asymptote is a horizontal line.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-1-15-q03",
+      "topicId": "calcab-1-15",
+      "concept": "growth",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is lim x→∞ x⁵/eˣ?",
+      "choices": [
+        "0",
+        "1",
+        "5",
+        "∞"
+      ],
+      "correctAnswer": 0,
+      "explanation": "An exponential function eventually grows faster than any power of x, so the ratio approaches 0.",
+      "choiceExplanations": [
+        "An exponential function eventually grows faster than any power of x, so the ratio approaches 0.",
+        "The two functions do not grow at the same rate.",
+        "The exponent is not the limit.",
+        "This is the limit of the reciprocal, eˣ/x⁵."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "x⁵ is larger for some values of x, but a limit at infinity depends on what happens eventually.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-15-q04",
+      "topicId": "calcab-1-15",
+      "concept": "rational-functions",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is lim x→−∞ √(9x² + 2)/x?",
+      "choices": [
+        "3",
+        "9",
+        "−3",
+        "0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For x < 0, √(9x² + 2) is about 3|x| = −3x. Dividing by x gives −3.",
+      "choiceExplanations": [
+        "This is the limit as x→∞.",
+        "This leaves out the square root.",
+        "For x < 0, √(9x² + 2) is about 3|x| = −3x. Dividing by x gives −3.",
+        "The numerator grows as fast as the denominator."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The root is positive and x is negative, so the ratio has to be negative.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-15-q05",
+      "topicId": "calcab-1-15",
+      "concept": "rational-functions",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Which function has y = 0 as a horizontal asymptote?",
+      "choices": [
+        "f(x) = (x² + 1)/(x + 1)",
+        "f(x) = (4x + 1)/(x² + 1)",
+        "f(x) = (4x + 1)/(x + 2)",
+        "f(x) = x/(5x + 1)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The denominator has the higher degree, so the values approach 0.",
+      "choiceExplanations": [
+        "The numerator has the higher degree, so f is unbounded.",
+        "The denominator has the higher degree, so the values approach 0.",
+        "The degrees are equal, so the asymptote is y = 4.",
+        "The degrees are equal, so the asymptote is y = 1/5."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Having a small coefficient is not the same as having a lower degree.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-15-q06",
+      "topicId": "calcab-1-15",
+      "concept": "horizontal-asymptotes",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Which statement about horizontal asymptotes is true?",
+      "choices": [
+        "A graph can never cross its horizontal asymptote.",
+        "Every rational function has one.",
+        "A graph may have two different ones.",
+        "They occur where the denominator is 0."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The limits as x→∞ and x→−∞ can be different numbers. The graph of arctan x has y = π/2 and y = −π/2.",
+      "choiceExplanations": [
+        "Many graphs do, such as (sin x)/x, which crosses y = 0 again and again.",
+        "If the numerator has the higher degree, there is none.",
+        "The limits as x→∞ and x→−∞ can be different numbers. The graph of arctan x has y = π/2 and y = −π/2.",
+        "That is where vertical asymptotes may occur."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "An asymptote describes the ends of a graph, and the middle can do anything.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-15-q07",
+      "topicId": "calcab-1-15",
+      "concept": "growth",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is lim x→∞ (3eˣ + x²)/(2eˣ − 7)?",
+      "choices": [
+        "3/2",
+        "−3/7",
+        "∞",
+        "0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Divide by eˣ: (3 + x²/eˣ)/(2 − 7/eˣ) approaches (3 + 0)/(2 − 0) = 3/2.",
+      "choiceExplanations": [
+        "Divide by eˣ: (3 + x²/eˣ)/(2 − 7/eˣ) approaches (3 + 0)/(2 − 0) = 3/2.",
+        "This compares 3 with −7, which are not both leading terms.",
+        "The bottom grows just as fast as the top.",
+        "This would be true if the bottom grew faster."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The fastest-growing term decides, and here it is eˣ on both the top and the bottom.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-15-q08",
+      "topicId": "calcab-1-15",
+      "concept": "growth",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "For positive functions f and g, lim x→∞ f(x)/g(x) = ∞. Which conclusion is best supported?",
+      "choices": [
+        "g(x) approaches 0 as x→∞.",
+        "f and g grow at the same rate.",
+        "f(x) > g(x) for every x.",
+        "f grows faster than g as x→∞."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The ratio grows without bound, so f eventually becomes many times as large as g.",
+      "choiceExplanations": [
+        "g could be growing too, only more slowly.",
+        "Then the limit would be a positive number.",
+        "f may be smaller for some small values of x.",
+        "The ratio grows without bound, so f eventually becomes many times as large as g."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A limit at infinity describes large x and not every x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-1-15-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-15",
+      "title": "Topic 1.15 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-1-15-q01",
+        "calcab-1-15-q02",
+        "calcab-1-15-q03"
+      ]
+    },
+    {
+      "id": "calcab-1-15-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-15",
+      "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-1-15-q04",
+        "calcab-1-15-q05",
+        "calcab-1-15-q06",
+        "calcab-1-15-q07",
+        "calcab-1-15-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "horizontal-asymptotes": {
+      "id": "horizontal-asymptotes",
+      "title": "Limits at infinity give horizontal asymptotes.",
+      "section": "horizontal-asymptotes",
+      "topicId": "calcab-1-15"
+    },
+    "rational-functions": {
+      "id": "rational-functions",
+      "title": "For rational functions, compare the degrees.",
+      "section": "rational-functions",
+      "topicId": "calcab-1-15"
+    },
+    "growth": {
+      "id": "growth",
+      "title": "Exponentials beat powers, and powers beat logarithms.",
+      "section": "growth",
+      "topicId": "calcab-1-15"
+    }
+  },
+  "assets": {}
+}

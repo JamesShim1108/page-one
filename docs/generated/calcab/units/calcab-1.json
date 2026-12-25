@@ -1,0 +1,406 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topics": [
+    {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    {
+      "id": "calcab-1-2",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 2,
+      "code": "1.2",
+      "title": "Defining Limits and Using Limit Notation",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a limit says, how to write it, and why it can differ from the function’s value."
+    },
+    {
+      "id": "calcab-1-3",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 3,
+      "code": "1.3",
+      "title": "Estimating Limit Values from Graphs",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How to read one-sided and two-sided limits from a graph, and the three ways a limit can fail to exist."
+    },
+    {
+      "id": "calcab-1-4",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 4,
+      "code": "1.4",
+      "title": "Estimating Limit Values from Tables",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How to estimate a limit from a table of values, and when a table can fool you."
+    },
+    {
+      "id": "calcab-1-5",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 5,
+      "code": "1.5",
+      "title": "Determining Limits Using Algebraic Properties of Limits",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "The limit laws, when you can simply substitute, and how to find limits of combined functions."
+    },
+    {
+      "id": "calcab-1-6",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 6,
+      "code": "1.6",
+      "title": "Determining Limits Using Algebraic Manipulation",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What to do with 0/0: factor and cancel, multiply by a conjugate, combine fractions, or use an identity."
+    },
+    {
+      "id": "calcab-1-7",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 7,
+      "code": "1.7",
+      "title": "Selecting Procedures for Determining Limits",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "A short decision path for any limit, and mixed practice in choosing the method."
+    },
+    {
+      "id": "calcab-1-8",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 8,
+      "code": "1.8",
+      "title": "Determining Limits Using the Squeeze Theorem",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How to trap a function between two others, and two famous limits that come from doing so."
+    },
+    {
+      "id": "calcab-1-9",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 9,
+      "code": "1.9",
+      "title": "Connecting Multiple Representations of Limits",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How a graph, a table, a formula, and a sentence can all describe the same limit, and how to move between them."
+    },
+    {
+      "id": "calcab-1-10",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 10,
+      "code": "1.10",
+      "title": "Exploring Types of Discontinuities",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "The three ways a graph can break: a hole, a jump, or a vertical asymptote."
+    },
+    {
+      "id": "calcab-1-11",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 11,
+      "code": "1.11",
+      "title": "Defining Continuity at a Point",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "The three-part definition of continuity at a point, and how to use it in a written justification."
+    },
+    {
+      "id": "calcab-1-12",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 12,
+      "code": "1.12",
+      "title": "Confirming Continuity over an Interval",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How to tell where a function is continuous, using families of functions and their domains."
+    },
+    {
+      "id": "calcab-1-13",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 13,
+      "code": "1.13",
+      "title": "Removing Discontinuities",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How to fill a hole with the right value, and how to choose a constant so that two pieces meet."
+    },
+    {
+      "id": "calcab-1-14",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 14,
+      "code": "1.14",
+      "title": "Connecting Infinite Limits and Vertical Asymptotes",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How to describe unbounded behavior near a vertical asymptote with one-sided limits."
+    },
+    {
+      "id": "calcab-1-15",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 15,
+      "code": "1.15",
+      "title": "Connecting Limits at Infinity and Horizontal Asymptotes",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What happens to a function far to the left and right, and how to tell which part of it wins."
+    },
+    {
+      "id": "calcab-1-16",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 16,
+      "code": "1.16",
+      "title": "Working with the Intermediate Value Theorem (IVT)",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a continuous function cannot skip values, and how to use that fact to prove that a solution exists."
+    }
+  ]
+}

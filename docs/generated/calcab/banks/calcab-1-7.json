@@ -1,0 +1,521 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-7",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Selecting Procedures for Determining Limits",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "A short decision path for any limit, and mixed practice in choosing the method."
+  },
+  "framework": null,
+  "contentRevision": "6c0c0cf286746312",
+  "questions": [
+    {
+      "id": "calcab-1-7-q01",
+      "topicId": "calcab-1-7",
+      "concept": "decision-path",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which is the best first step in finding lim x→2 (x² − 4x + 4)/(x − 2)?",
+      "choices": [
+        "Substitute 2 to see what form results",
+        "Multiply by the conjugate of x − 2",
+        "Conclude that the limit does not exist, because the denominator is 0",
+        "Divide every term by x²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Substitution gives 0/0. That tells you to factor, and (x − 2)²/(x − 2) approaches 0.",
+      "choiceExplanations": [
+        "Substitution gives 0/0. That tells you to factor, and (x − 2)²/(x − 2) approaches 0.",
+        "Conjugates help with square roots, and there is none here.",
+        "The numerator is also 0 at 2, so more work is needed.",
+        "This helps with limits as x→∞ and not as x→2."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A zero denominator settles nothing until you check the numerator.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-7-q02",
+      "topicId": "calcab-1-7",
+      "concept": "matching",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is lim x→4 (x² − 1)/(x + 1)?",
+      "choices": [
+        "5",
+        "15",
+        "3",
+        "0/0, so the expression must be factored"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Substitution works right away: (16 − 1)/(4 + 1) = 3.",
+      "choiceExplanations": [
+        "This cancels incorrectly to get x + 1.",
+        "This is the numerator only.",
+        "Substitution works right away: (16 − 1)/(4 + 1) = 3.",
+        "Substitution gives 15/5, not 0/0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "If you factor, x + 1 cancels and leaves x − 1, which also gives 3.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-7-q03",
+      "topicId": "calcab-1-7",
+      "concept": "decision-path",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is lim x→3 |x − 3|/(x − 3)?",
+      "choices": [
+        "The limit is 1, because the two parts cancel.",
+        "The limit is −1, because x < 3 near 3.",
+        "The limit is 0, because the top approaches 0.",
+        "The limit does not exist."
+      ],
+      "correctAnswer": 3,
+      "explanation": "For x > 3 the expression equals 1, and for x < 3 it equals −1.",
+      "choiceExplanations": [
+        "They cancel to 1 only on the right side.",
+        "This describes only the left side.",
+        "The bottom approaches 0 too, and the ratio is always 1 or −1.",
+        "For x > 3 the expression equals 1, and for x < 3 it equals −1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "An absolute value hides two formulas, so check both sides.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-7-q04",
+      "topicId": "calcab-1-7",
+      "concept": "decision-path",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Substituting c into f(x)/g(x) gives 7/0. What does this show about lim x→c f(x)/g(x), if f and g are continuous?",
+      "choices": [
+        "The limit is 0.",
+        "The limit is not a real number, because the values are unbounded near c.",
+        "The limit is 7.",
+        "The form is indeterminate, so the fraction must be factored."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The numerator stays near 7 while the denominator shrinks toward 0, so the ratio grows without bound in size.",
+      "choiceExplanations": [
+        "Zero over a nonzero number is 0, but this is the reverse.",
+        "The numerator stays near 7 while the denominator shrinks toward 0, so the ratio grows without bound in size.",
+        "The denominator cannot be ignored.",
+        "Only forms such as 0/0 are indeterminate. Here the numerator does not approach 0."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "0/0 needs more work. A nonzero number over 0 already tells you what happens.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-7-q05",
+      "topicId": "calcab-1-7",
+      "concept": "matching",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is lim x→1 (x² − 1)/(√x − 1)?",
+      "choices": [
+        "4",
+        "2",
+        "1",
+        "0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Factor x² − 1 as (√x − 1)(√x + 1)(x + 1). After canceling, the limit is (2)(2) = 4.",
+      "choiceExplanations": [
+        "Factor x² − 1 as (√x − 1)(√x + 1)(x + 1). After canceling, the limit is (2)(2) = 4.",
+        "This is the limit of x + 1 alone and leaves out √x + 1.",
+        "This divides 1 by 1 instead of dealing with 0/0.",
+        "Both x² − 1 and √x − 1 approach 0, so the form is 0/0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Two factors remain after the cancellation, and both approach 2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-7-q06",
+      "topicId": "calcab-1-7",
+      "concept": "matching",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Let f(x) = (x² − 6x + 8)/(x − 4) for x < 4 and f(x) = √x for x ≥ 4. What is lim x→4 f(x)?",
+      "choices": [
+        "0",
+        "The limit does not exist, because the left piece is undefined at 4.",
+        "2",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "On the left, (x − 2)(x − 4)/(x − 4) = x − 2 approaches 2. On the right, √x approaches 2. The sides agree.",
+      "choiceExplanations": [
+        "The left piece is 0/0 at 4, which is not the same as 0.",
+        "A limit does not need the function to be defined at c.",
+        "On the left, (x − 2)(x − 4)/(x − 4) = x − 2 approaches 2. On the right, √x approaches 2. The sides agree.",
+        "This is where x is heading and not where f(x) is heading."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Use each piece only on its own side, and simplify before you substitute.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-7-q07",
+      "topicId": "calcab-1-7",
+      "concept": "matching",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is lim h→0 ((2 + h)³ − 8)/h?",
+      "choices": [
+        "0",
+        "6",
+        "8",
+        "12"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(2 + h)³ − 8 = 12h + 6h² + h³. Dividing by h leaves 12 + 6h + h², which approaches 12.",
+      "choiceExplanations": [
+        "Both parts approach 0, so the form is 0/0.",
+        "This is the coefficient of h² in the expansion.",
+        "This is 2³.",
+        "(2 + h)³ − 8 = 12h + 6h² + h³. Dividing by h leaves 12 + 6h + h², which approaches 12."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Expand completely, and the constant terms cancel before you divide by h.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-7-q08",
+      "topicId": "calcab-1-7",
+      "concept": "decision-path",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "A student writes: “lim x→2 (x² − 4)/(x² − 2x) = 0/0, so the limit does not exist.” What is the best correction?",
+      "choices": [
+        "The limit is 1, because 0/0 = 1.",
+        "The form 0/0 calls for simplifying, and the limit is 2.",
+        "The limit is 0, because the numerator is 0.",
+        "The student is correct, because division by 0 is undefined."
+      ],
+      "correctAnswer": 1,
+      "explanation": "((x − 2)(x + 2))/(x(x − 2)) = (x + 2)/x, which approaches 4/2 = 2.",
+      "choiceExplanations": [
+        "0/0 is undefined and does not equal 1.",
+        "((x − 2)(x + 2))/(x(x − 2)) = (x + 2)/x, which approaches 4/2 = 2.",
+        "The denominator is also 0, so this does not follow.",
+        "The function is undefined at 2, but its limit exists."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "“Undefined at 2” describes the function, and “no limit” would describe nearby values.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-1-7-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-7",
+      "title": "Topic 1.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-1-7-q01",
+        "calcab-1-7-q02",
+        "calcab-1-7-q03"
+      ]
+    },
+    {
+      "id": "calcab-1-7-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-7",
+      "title": "Selecting Procedures for Determining Limits topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-1-7-q04",
+        "calcab-1-7-q05",
+        "calcab-1-7-q06",
+        "calcab-1-7-q07",
+        "calcab-1-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "decision-path": {
+      "id": "decision-path",
+      "title": "Substitute, and then read the result.",
+      "section": "decision-path",
+      "topicId": "calcab-1-7"
+    },
+    "matching": {
+      "id": "matching",
+      "title": "Match the method to the expression.",
+      "section": "matching",
+      "topicId": "calcab-1-7"
+    }
+  },
+  "assets": {}
+}

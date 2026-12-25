@@ -1,0 +1,781 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-9",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 9,
+    "code": "1.9",
+    "title": "Connecting Multiple Representations of Limits",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How a graph, a table, a formula, and a sentence can all describe the same limit, and how to move between them."
+  },
+  "framework": null,
+  "contentRevision": "fb6c0e1f9a4fd7bc",
+  "questions": [
+    {
+      "id": "calcab-1-9-q01",
+      "topicId": "calcab-1-9",
+      "concept": "one-limit-four-ways",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Which graph feature matches lim x→5 f(x) = 2 when f(5) is undefined?",
+      "choices": [
+        "An open circle at (2, 5)",
+        "A filled circle at (5, 2)",
+        "An open circle at (5, 2)",
+        "A vertical asymptote at x = 5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The curve heads to height 2 from both sides, and the open circle shows that there is no value at x = 5.",
+      "choiceExplanations": [
+        "This point has x-coordinate 2 and height 5, which is backward.",
+        "A filled circle would mean that f(5) = 2.",
+        "The curve heads to height 2 from both sides, and the open circle shows that there is no value at x = 5.",
+        "Near an asymptote the values are unbounded and do not approach 2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Open means that the point is missing. Filled means that it is there.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-1-9-q02",
+      "topicId": "calcab-1-9",
+      "concept": "mixing-forms",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Based on the graph of f and the table for g, what is the best estimate of lim x→3 (f(x) + g(x))?",
+      "choices": [
+        "2",
+        "8",
+        "6",
+        "11"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The limit of f is 4, and the values of g approach −2, so the sum approaches 2.",
+      "choiceExplanations": [
+        "The limit of f is 4, and the values of g approach −2, so the sum approaches 2.",
+        "This uses the values f(3) = 1 and g(3) = 7.",
+        "This drops the negative sign on the limit of g.",
+        "This adds the limit of f to the value g(3)."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Neither f(3) nor g(3) belongs in the calculation.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of f",
+          "alt": "A line rises to an open circle at (3, 4) and continues beyond it. A filled circle sits at (3, 1).",
+          "window": {
+            "x": [
+              -1,
+              7
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x + 1",
+              "label": "f"
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                3,
+                4
+              ],
+              "open": true
+            },
+            {
+              "at": [
+                3,
+                1
+              ]
+            }
+          ],
+          "interactive": false
+        },
+        {
+          "type": "table",
+          "caption": "Selected values of g",
+          "columns": [
+            "x",
+            "2.9",
+            "2.99",
+            "3",
+            "3.01",
+            "3.1"
+          ],
+          "rows": [
+            [
+              "g(x)",
+              "−2.3",
+              "−2.03",
+              "7",
+              "−1.97",
+              "−1.7"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-1-9-q03",
+      "topicId": "calcab-1-9",
+      "concept": "one-limit-four-ways",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Which table could describe f(x) = (x² − 4x)/(x − 4) near x = 4?",
+      "choices": [
+        "f(3.99) = −400, f(4.01) = 400",
+        "f(3.99) = 0.01, f(4.01) = −0.01",
+        "f(3.99) = 7.99, f(4.01) = 8.01",
+        "f(3.99) = 3.99, f(4.01) = 4.01"
+      ],
+      "correctAnswer": 3,
+      "explanation": "x(x − 4)/(x − 4) = x for x ≠ 4, so f(3.99) = 3.99 and f(4.01) = 4.01.",
+      "choiceExplanations": [
+        "This would suggest a vertical asymptote, but x − 4 cancels.",
+        "This would suggest a limit of 0.",
+        "This fits x + 4 and not x.",
+        "x(x − 4)/(x − 4) = x for x ≠ 4, so f(3.99) = 3.99 and f(4.01) = 4.01."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Factor x² − 4x as x(x − 4). It is not a difference of squares.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-1-9-q04",
+      "topicId": "calcab-1-9",
+      "concept": "mixing-forms",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Based on the graph of f and the table for g, what is the best estimate of lim x→3 f(x)/(g(x) + x)?",
+      "choices": [
+        "1/10",
+        "4",
+        "−2",
+        "4/5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The numerator approaches 4, and the denominator approaches −2 + 3 = 1, so the limit is about 4.",
+      "choiceExplanations": [
+        "This uses f(3) = 1 and g(3) = 7.",
+        "The numerator approaches 4, and the denominator approaches −2 + 3 = 1, so the limit is about 4.",
+        "This leaves out the x in the denominator.",
+        "This uses 2 for the limit of g instead of −2."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Take the limit of every part, including the plain x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of f",
+          "alt": "A line rises to an open circle at (3, 4) and continues beyond it. A filled circle sits at (3, 1).",
+          "window": {
+            "x": [
+              -1,
+              7
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x + 1",
+              "label": "f"
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                3,
+                4
+              ],
+              "open": true
+            },
+            {
+              "at": [
+                3,
+                1
+              ]
+            }
+          ],
+          "interactive": false
+        },
+        {
+          "type": "table",
+          "caption": "Selected values of g",
+          "columns": [
+            "x",
+            "2.9",
+            "2.99",
+            "3",
+            "3.01",
+            "3.1"
+          ],
+          "rows": [
+            [
+              "g(x)",
+              "−2.3",
+              "−2.03",
+              "7",
+              "−1.97",
+              "−1.7"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-9-q05",
+      "topicId": "calcab-1-9",
+      "concept": "one-limit-four-ways",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A student finds from the formula that lim x→1 f(x) = 3, but a table gives f(0.99) = 2.98 and f(1.01) = 5.02. What is the best conclusion?",
+      "choices": [
+        "The limit is about 4, the average of the two sides.",
+        "The limit is 3, because formulas always outrank tables.",
+        "The two results conflict, so something was misread or miscalculated.",
+        "The limit is 5, because the table is more recent."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The table suggests about 3 from the left and 5 from the right. That conflicts with a two-sided limit of 3, so the work needs checking.",
+      "choiceExplanations": [
+        "Averages of one-sided behavior are not limits.",
+        "The formula may have been misread or simplified wrongly.",
+        "The table suggests about 3 from the left and 5 from the right. That conflicts with a two-sided limit of 3, so the work needs checking.",
+        "The order of the work does not matter."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Correct forms always agree. A conflict means that there is an error to find.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-9-q06",
+      "topicId": "calcab-1-9",
+      "concept": "one-limit-four-ways",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Which formula fits a function whose graph is the line y = 2x + 1 with an open circle at (1, 3)?",
+      "choices": [
+        "f(x) = (2x² − x − 1)/(x − 1)",
+        "f(x) = (2x + 1)/(x − 1)",
+        "f(x) = 2x + 1",
+        "f(x) = (2x² + 3x + 1)/(x + 1)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "2x² − x − 1 = (2x + 1)(x − 1). Canceling x − 1 leaves 2x + 1, with a hole at x = 1.",
+      "choiceExplanations": [
+        "2x² − x − 1 = (2x + 1)(x − 1). Canceling x − 1 leaves 2x + 1, with a hole at x = 1.",
+        "This has a vertical asymptote at x = 1.",
+        "This line has no open circle.",
+        "This has its open circle at x = −1."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The canceled factor shows where the hole is. x − 1 gives x = 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-1-9-q07",
+      "topicId": "calcab-1-9",
+      "concept": "mixing-forms",
+      "difficulty": "hard",
+      "skill": "notation",
+      "prompt": "The table is the only information given about g. Which statement about lim x→3 g(x) uses the most appropriate language?",
+      "choices": [
+        "lim x→3 g(x) = 7, because g(3) = 7",
+        "The table proves that lim x→3 g(x) = −2",
+        "lim x→3 g(x) cannot be estimated from a table",
+        "The table suggests that lim x→3 g(x) is about −2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The nearby values approach −2 from both sides. A table supports an estimate, so “suggests” and “about” are the right words.",
+      "choiceExplanations": [
+        "The value at 3 does not decide the limit.",
+        "A few values cannot prove a limit.",
+        "Tables can be used to estimate limits.",
+        "The nearby values approach −2 from both sides. A table supports an estimate, so “suggests” and “about” are the right words."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The number is the same in both. The difference is between evidence and proof.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of f",
+          "alt": "A line rises to an open circle at (3, 4) and continues beyond it. A filled circle sits at (3, 1).",
+          "window": {
+            "x": [
+              -1,
+              7
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x + 1",
+              "label": "f"
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                3,
+                4
+              ],
+              "open": true
+            },
+            {
+              "at": [
+                3,
+                1
+              ]
+            }
+          ],
+          "interactive": false
+        },
+        {
+          "type": "table",
+          "caption": "Selected values of g",
+          "columns": [
+            "x",
+            "2.9",
+            "2.99",
+            "3",
+            "3.01",
+            "3.1"
+          ],
+          "rows": [
+            [
+              "g(x)",
+              "−2.3",
+              "−2.03",
+              "7",
+              "−1.97",
+              "−1.7"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-1-9-q08",
+      "topicId": "calcab-1-9",
+      "concept": "mixing-forms",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Based on the graph of f, what is lim x→2 f(x² − 1)?",
+      "choices": [
+        "1",
+        "4",
+        "3",
+        "The limit does not exist."
+      ],
+      "correctAnswer": 1,
+      "explanation": "As x→2, x² − 1 approaches 3 without equaling it. Near 3, f approaches the open circle at height 4.",
+      "choiceExplanations": [
+        "This is f(3), but x² − 1 is not equal to 3 for x near 2 with x ≠ 2.",
+        "As x→2, x² − 1 approaches 3 without equaling it. Near 3, f approaches the open circle at height 4.",
+        "This is the limit of the inside, x² − 1.",
+        "From both sides of 2, the inside approaches 3 and f heads to height 4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Two steps: where the inside goes, and then where f goes near there.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of f",
+          "alt": "A line rises to an open circle at (3, 4) and continues beyond it. A filled circle sits at (3, 1).",
+          "window": {
+            "x": [
+              -1,
+              7
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x + 1",
+              "label": "f"
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                3,
+                4
+              ],
+              "open": true
+            },
+            {
+              "at": [
+                3,
+                1
+              ]
+            }
+          ],
+          "interactive": false
+        },
+        {
+          "type": "table",
+          "caption": "Selected values of g",
+          "columns": [
+            "x",
+            "2.9",
+            "2.99",
+            "3",
+            "3.01",
+            "3.1"
+          ],
+          "rows": [
+            [
+              "g(x)",
+              "−2.3",
+              "−2.03",
+              "7",
+              "−1.97",
+              "−1.7"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-1-9-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-9",
+      "title": "Topic 1.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-1-9-q01",
+        "calcab-1-9-q02",
+        "calcab-1-9-q03"
+      ]
+    },
+    {
+      "id": "calcab-1-9-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-9",
+      "title": "Connecting Multiple Representations of Limits topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-1-9-q04",
+        "calcab-1-9-q05",
+        "calcab-1-9-q06",
+        "calcab-1-9-q07",
+        "calcab-1-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "one-limit-four-ways": {
+      "id": "one-limit-four-ways",
+      "title": "One limit, four ways.",
+      "section": "one-limit-four-ways",
+      "topicId": "calcab-1-9"
+    },
+    "mixing-forms": {
+      "id": "mixing-forms",
+      "title": "Combine information from different forms.",
+      "section": "mixing-forms",
+      "topicId": "calcab-1-9"
+    }
+  },
+  "assets": {}
+}

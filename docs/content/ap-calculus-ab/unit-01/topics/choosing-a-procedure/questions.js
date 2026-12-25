@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("1.7", [
+  question(
+    "decision-path",
+    1,
+    "easy",
+    "Which is the best first step in finding lim x→2 (x² − 4x + 4)/(x − 2)?",
+    [
+      ["Substitute 2 to see what form results", null],
+      [
+        "Multiply by the conjugate of x − 2",
+        "Conjugates help with square roots, and there is none here.",
+      ],
+      [
+        "Conclude that the limit does not exist, because the denominator is 0",
+        "The numerator is also 0 at 2, so more work is needed.",
+      ],
+      ["Divide every term by x²", "This helps with limits as x→∞ and not as x→2."],
+    ],
+    "C",
+    "Substitution gives 0/0. That tells you to factor, and (x − 2)²/(x − 2) approaches 0.",
+    "A zero denominator settles nothing until you check the numerator.",
+  ),
+  question(
+    "matching",
+    1,
+    "easy",
+    "What is lim x→4 (x² − 1)/(x + 1)?",
+    [
+      ["5", "This cancels incorrectly to get x + 1."],
+      ["15", "This is the numerator only."],
+      ["3", null],
+      ["0/0, so the expression must be factored", "Substitution gives 15/5, not 0/0."],
+    ],
+    "A",
+    "Substitution works right away: (16 − 1)/(4 + 1) = 3.",
+    "If you factor, x + 1 cancels and leaves x − 1, which also gives 3.",
+  ),
+  question(
+    "decision-path",
+    1,
+    "medium",
+    "What is lim x→3 |x − 3|/(x − 3)?",
+    [
+      [
+        "The limit is 1, because the two parts cancel.",
+        "They cancel to 1 only on the right side.",
+      ],
+      ["The limit is −1, because x < 3 near 3.", "This describes only the left side."],
+      [
+        "The limit is 0, because the top approaches 0.",
+        "The bottom approaches 0 too, and the ratio is always 1 or −1.",
+      ],
+      ["The limit does not exist.", null],
+    ],
+    "A",
+    "For x > 3 the expression equals 1, and for x < 3 it equals −1.",
+    "An absolute value hides two formulas, so check both sides.",
+  ),
+  question(
+    "decision-path",
+    3,
+    "medium",
+    "Substituting c into f(x)/g(x) gives 7/0. What does this show about lim x→c f(x)/g(x), if f and g are continuous?",
+    [
+      ["The limit is 0.", "Zero over a nonzero number is 0, but this is the reverse."],
+      ["The limit is not a real number, because the values are unbounded near c.", null],
+      ["The limit is 7.", "The denominator cannot be ignored."],
+      [
+        "The form is indeterminate, so the fraction must be factored.",
+        "Only forms such as 0/0 are indeterminate. Here the numerator does not approach 0.",
+      ],
+    ],
+    "D",
+    "The numerator stays near 7 while the denominator shrinks toward 0, so the ratio grows without bound in size.",
+    "0/0 needs more work. A nonzero number over 0 already tells you what happens.",
+  ),
+  question(
+    "matching",
+    1,
+    "medium",
+    "What is lim x→1 (x² − 1)/(√x − 1)?",
+    [
+      ["4", null],
+      ["2", "This is the limit of x + 1 alone and leaves out √x + 1."],
+      ["1", "This divides 1 by 1 instead of dealing with 0/0."],
+      ["0", "Both x² − 1 and √x − 1 approach 0, so the form is 0/0."],
+    ],
+    "B",
+    "Factor x² − 1 as (√x − 1)(√x + 1)(x + 1). After canceling, the limit is (2)(2) = 4.",
+    "Two factors remain after the cancellation, and both approach 2.",
+  ),
+  question(
+    "matching",
+    1,
+    "medium",
+    "Let f(x) = (x² − 6x + 8)/(x − 4) for x < 4 and f(x) = √x for x ≥ 4. What is lim x→4 f(x)?",
+    [
+      ["0", "The left piece is 0/0 at 4, which is not the same as 0."],
+      [
+        "The limit does not exist, because the left piece is undefined at 4.",
+        "A limit does not need the function to be defined at c.",
+      ],
+      ["2", null],
+      ["4", "This is where x is heading and not where f(x) is heading."],
+    ],
+    "B",
+    "On the left, (x − 2)(x − 4)/(x − 4) = x − 2 approaches 2. On the right, √x approaches 2. The sides agree.",
+    "Use each piece only on its own side, and simplify before you substitute.",
+  ),
+  question(
+    "matching",
+    1,
+    "hard",
+    "What is lim h→0 ((2 + h)³ − 8)/h?",
+    [
+      ["0", "Both parts approach 0, so the form is 0/0."],
+      ["6", "This is the coefficient of h² in the expansion."],
+      ["8", "This is 2³."],
+      ["12", null],
+    ],
+    "A",
+    "(2 + h)³ − 8 = 12h + 6h² + h³. Dividing by h leaves 12 + 6h + h², which approaches 12.",
+    "Expand completely, and the constant terms cancel before you divide by h.",
+  ),
+  question(
+    "decision-path",
+    3,
+    "hard",
+    "A student writes: “lim x→2 (x² − 4)/(x² − 2x) = 0/0, so the limit does not exist.” What is the best correction?",
+    [
+      ["The limit is 1, because 0/0 = 1.", "0/0 is undefined and does not equal 1."],
+      ["The form 0/0 calls for simplifying, and the limit is 2.", null],
+      [
+        "The limit is 0, because the numerator is 0.",
+        "The denominator is also 0, so this does not follow.",
+      ],
+      [
+        "The student is correct, because division by 0 is undefined.",
+        "The function is undefined at 2, but its limit exists.",
+      ],
+    ],
+    "D",
+    "((x − 2)(x + 2))/(x(x − 2)) = (x + 2)/x, which approaches 4/2 = 2.",
+    "“Undefined at 2” describes the function, and “no limit” would describe nearby values.",
+  ),
+]);

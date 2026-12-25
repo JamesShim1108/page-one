@@ -92,54 +92,18 @@ test("generated search stays compact, reading-only, and honest about Algebra 2",
 });
 
 test("search index loading is on demand and does not fetch question banks", async () => {
+  const read = async (path) =>
+    JSON.parse(await readFile(new URL(`../docs/generated/${path}`, import.meta.url)));
+  const catalog = await read("catalog.json");
   const files = new Map([
-    [
-      "catalog.json",
-      JSON.parse(
-        await readFile(new URL("../docs/generated/catalog.json", import.meta.url)),
-      ),
-    ],
-    [
-      "world/search.json",
-      JSON.parse(
-        await readFile(new URL("../docs/generated/world/search.json", import.meta.url)),
-      ),
-    ],
-    [
-      "precalculus/search.json",
-      JSON.parse(
-        await readFile(
-          new URL("../docs/generated/precalculus/search.json", import.meta.url),
-        ),
-      ),
-    ],
-    [
-      "apush/search.json",
-      JSON.parse(
-        await readFile(new URL("../docs/generated/apush/search.json", import.meta.url)),
-      ),
-    ],
-    [
-      "psych/search.json",
-      JSON.parse(
-        await readFile(new URL("../docs/generated/psych/search.json", import.meta.url)),
-      ),
-    ],
-    [
-      "algebra2/search.json",
-      JSON.parse(
-        await readFile(
-          new URL("../docs/generated/algebra2/search.json", import.meta.url),
-        ),
-      ),
-    ],
-    [
-      "world/routes.json",
-      JSON.parse(
-        await readFile(new URL("../docs/generated/world/routes.json", import.meta.url)),
-      ),
-    ],
+    ["catalog.json", catalog],
+    ["world/routes.json", await read("world/routes.json")],
   ]);
+  for (const { id } of catalog.courses)
+    files.set(`${id}/search.json`, await read(`${id}/search.json`));
+  const searchable = catalog.courses
+    .filter((course) => course.status === "ready")
+    .map((course) => `${course.id}/search.json`);
   const requested = [];
   const store = createContentStore({
     fetchJson: async (path) => {
@@ -148,14 +112,8 @@ test("search index loading is on demand and does not fetch question banks", asyn
     },
   });
   const loaded = await store.searchIndexes();
-  assert.equal(loaded.indexes.length, 4);
-  assert.deepEqual(requested, [
-    "catalog.json",
-    "world/search.json",
-    "precalculus/search.json",
-    "apush/search.json",
-    "psych/search.json",
-  ]);
+  assert.equal(loaded.indexes.length, searchable.length);
+  assert.deepEqual(requested, ["catalog.json", ...searchable]);
 });
 
 test("reading marks only keep passages for review and clear old Read / Understood flags", async () => {

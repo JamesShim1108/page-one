@@ -1,0 +1,649 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-10",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 10,
+    "code": "1.10",
+    "title": "Exploring Types of Discontinuities",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "The three ways a graph can break: a hole, a jump, or a vertical asymptote."
+  },
+  "framework": null,
+  "contentRevision": "3029f96ad93fb45a",
+  "questions": [
+    {
+      "id": "calcab-1-10-q01",
+      "topicId": "calcab-1-10",
+      "concept": "three-types",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "The graph of f is shown. What type of discontinuity does f have at x = −2?",
+      "choices": [
+        "Jump",
+        "Infinite",
+        "Removable",
+        "None, because f(−2) is defined"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The two-sided limit is 1, but f(−2) = 5, so the discontinuity is removable.",
+      "choiceExplanations": [
+        "Both sides approach the same height, 1.",
+        "The values stay close to 1 near x = −2.",
+        "The two-sided limit is 1, but f(−2) = 5, so the discontinuity is removable.",
+        "f(−2) = 5 does not equal the limit, 1."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Being defined is not enough. The value also has to match the limit.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of f",
+          "alt": "A line with an open circle at (−2, 1). At x = 1 the line ends at an open circle at height 4, and a new line begins at a filled circle at height −1. A filled circle at (−2, 5).",
+          "window": {
+            "x": [
+              -6,
+              6
+            ],
+            "y": [
+              -4,
+              7
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x + 3",
+              "domain": [
+                -6,
+                1
+              ],
+              "endpoints": [
+                null,
+                "open"
+              ],
+              "label": "f",
+              "labelAt": -4.5,
+              "labelPosition": "nw"
+            },
+            {
+              "expr": "x - 2",
+              "domain": [
+                1,
+                6
+              ],
+              "endpoints": [
+                "closed",
+                null
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                -2,
+                1
+              ],
+              "open": true
+            },
+            {
+              "at": [
+                -2,
+                5
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-10-q02",
+      "topicId": "calcab-1-10",
+      "concept": "three-types",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "The graph of f is shown. What type of discontinuity does f have at x = 1?",
+      "choices": [
+        "Jump",
+        "Removable",
+        "Infinite",
+        "Oscillating"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The left-hand limit is 4 and the right-hand limit is −1. Both exist, but they differ.",
+      "choiceExplanations": [
+        "The left-hand limit is 4 and the right-hand limit is −1. Both exist, but they differ.",
+        "The two-sided limit does not exist, so no single value can repair the break.",
+        "Both one-sided limits are real numbers.",
+        "Each side is a straight line."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "For a removable break, both sides must head to the same height.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of f",
+          "alt": "A line with an open circle at (−2, 1). At x = 1 the line ends at an open circle at height 4, and a new line begins at a filled circle at height −1. A filled circle at (−2, 5).",
+          "window": {
+            "x": [
+              -6,
+              6
+            ],
+            "y": [
+              -4,
+              7
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x + 3",
+              "domain": [
+                -6,
+                1
+              ],
+              "endpoints": [
+                null,
+                "open"
+              ],
+              "label": "f",
+              "labelAt": -4.5,
+              "labelPosition": "nw"
+            },
+            {
+              "expr": "x - 2",
+              "domain": [
+                1,
+                6
+              ],
+              "endpoints": [
+                "closed",
+                null
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                -2,
+                1
+              ],
+              "open": true
+            },
+            {
+              "at": [
+                -2,
+                5
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-10-q03",
+      "topicId": "calcab-1-10",
+      "concept": "from-formulas",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "At which x-value does f(x) = (x² − 3x)/(x² − 9) have a vertical asymptote?",
+      "choices": [
+        "x = 0",
+        "x = 3",
+        "x = 9",
+        "x = −3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "f(x) = x(x − 3)/((x − 3)(x + 3)). Only x + 3 is left in the denominator.",
+      "choiceExplanations": [
+        "This is a zero of the numerator.",
+        "The factor x − 3 cancels, so there is a hole at x = 3.",
+        "The denominator is 72 at x = 9.",
+        "f(x) = x(x − 3)/((x − 3)(x + 3)). Only x + 3 is left in the denominator."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Both 3 and −3 make the denominator 0. Cancel first to tell them apart.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-10-q04",
+      "topicId": "calcab-1-10",
+      "concept": "from-formulas",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Let g(x) = (x − 5)/(x − 5)³. What type of discontinuity does g have at x = 5?",
+      "choices": [
+        "Removable, because x − 5 cancels",
+        "Infinite, because a factor of x − 5 is left in the denominator",
+        "Jump, because the sides have opposite signs",
+        "None, because g simplifies to a new function that is defined at x = 5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "g(x) = 1/(x − 5)² for x ≠ 5, which is unbounded near 5.",
+      "choiceExplanations": [
+        "Only one of the three factors cancels.",
+        "g(x) = 1/(x − 5)² for x ≠ 5, which is unbounded near 5.",
+        "1/(x − 5)² is positive on both sides.",
+        "The simplified form is 1/(x − 5)², which is still undefined at 5."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A discontinuity is removable only if the factor cancels completely from the denominator.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-10-q05",
+      "topicId": "calcab-1-10",
+      "concept": "three-types",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "lim x→2⁻ h(x) = 6, lim x→2⁺ h(x) = 6, and h(2) = −6. Which statement is true?",
+      "choices": [
+        "h has a jump discontinuity at x = 2",
+        "h is continuous at x = 2",
+        "h has a removable discontinuity at x = 2",
+        "h has a vertical asymptote at x = 2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The two-sided limit is 6, but h(2) = −6. Changing h(2) to 6 would repair the break.",
+      "choiceExplanations": [
+        "A jump needs one-sided limits that differ.",
+        "The value −6 does not match the limit, 6.",
+        "The two-sided limit is 6, but h(2) = −6. Changing h(2) to 6 would repair the break.",
+        "The one-sided limits are finite."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The jump from the curve to the single point is not a jump discontinuity. That name is about the two sides.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-10-q06",
+      "topicId": "calcab-1-10",
+      "concept": "from-formulas",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Let f(x) = x² for x < 1 and f(x) = 4 − x for x ≥ 1. How far does the graph jump at x = 1?",
+      "choices": [
+        "2 units",
+        "3 units",
+        "1 unit",
+        "0 units"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The left-hand limit is 1 and the right-hand limit is 3, a difference of 2.",
+      "choiceExplanations": [
+        "The left-hand limit is 1 and the right-hand limit is 3, a difference of 2.",
+        "This is f(1), the height on the right side.",
+        "This is the height on the left side.",
+        "The one-sided limits are 1 and 3, so there is a jump."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The size of a jump is the difference between the one-sided limits.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-10-q07",
+      "topicId": "calcab-1-10",
+      "concept": "from-formulas",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "How many discontinuities does f(x) = (x² − 4)/((x² − 4)(x + 1)) have, and what types are they?",
+      "choices": [
+        "One: infinite at x = −1",
+        "Three: all infinite",
+        "Two: removable at x = 4 and infinite at x = −1",
+        "Three: removable at x = 2 and x = −2, and infinite at x = −1"
+      ],
+      "correctAnswer": 3,
+      "explanation": "x² − 4 = (x − 2)(x + 2) cancels completely, leaving 1/(x + 1). There are holes at 2 and −2 and an asymptote at −1.",
+      "choiceExplanations": [
+        "The function is also undefined at 2 and −2.",
+        "The factors of x² − 4 cancel, so those two breaks are holes.",
+        "x² − 4 is 0 at 2 and −2, not at 4.",
+        "x² − 4 = (x − 2)(x + 2) cancels completely, leaving 1/(x + 1). There are holes at 2 and −2 and an asymptote at −1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Canceling simplifies the formula, but the original function is still undefined at those inputs.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-10-q08",
+      "topicId": "calcab-1-10",
+      "concept": "three-types",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "Which statement is true of every removable discontinuity at x = c?",
+      "choices": [
+        "f(c) is undefined.",
+        "lim x→c f(x) exists.",
+        "f is a rational function.",
+        "The graph of f has a filled circle above or below the hole."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A discontinuity is removable exactly when the two-sided limit exists, so that a new value could match it.",
+      "choiceExplanations": [
+        "f(c) may be defined but different from the limit.",
+        "A discontinuity is removable exactly when the two-sided limit exists, so that a new value could match it.",
+        "Piecewise functions can also have removable discontinuities.",
+        "Some holes have no filled circle at all."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A missing value is common, but it is not required.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-1-10-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-10",
+      "title": "Topic 1.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-1-10-q01",
+        "calcab-1-10-q02",
+        "calcab-1-10-q03"
+      ]
+    },
+    {
+      "id": "calcab-1-10-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-10",
+      "title": "Exploring Types of Discontinuities topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-1-10-q04",
+        "calcab-1-10-q05",
+        "calcab-1-10-q06",
+        "calcab-1-10-q07",
+        "calcab-1-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "three-types": {
+      "id": "three-types",
+      "title": "Three types of discontinuity.",
+      "section": "three-types",
+      "topicId": "calcab-1-10"
+    },
+    "from-formulas": {
+      "id": "from-formulas",
+      "title": "Find the type from a formula.",
+      "section": "from-formulas",
+      "topicId": "calcab-1-10"
+    }
+  },
+  "assets": {}
+}

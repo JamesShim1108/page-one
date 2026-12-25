@@ -1,0 +1,482 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-12",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 12,
+    "code": "1.12",
+    "title": "Confirming Continuity over an Interval",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How to tell where a function is continuous, using families of functions and their domains."
+  },
+  "framework": null,
+  "contentRevision": "cdc0a19c579561df",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-1-12",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 12,
+    "code": "1.12",
+    "title": "Confirming Continuity over an Interval",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-1-12-continuous-on-an-interval",
+        "topicId": "calcab-1-12",
+        "term": "Continuous on an interval",
+        "definition": "Continuous at every point of the interval, using one-sided limits at included endpoints."
+      },
+      {
+        "id": "calcab-1-12-domain",
+        "topicId": "calcab-1-12",
+        "term": "Domain",
+        "definition": "The set of inputs for which a function is defined."
+      }
+    ],
+    "sections": [
+      {
+        "id": "families",
+        "title": "Familiar functions are continuous on their domains.",
+        "conceptTitle": "Familiar functions are continuous on their domains.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A function is continuous on an interval if it is continuous at every point in the interval."
+          },
+          {
+            "type": "table",
+            "caption": "Where common functions are continuous",
+            "columns": [
+              "Type",
+              "Continuous",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Polynomial",
+                "Everywhere",
+                "x³ − 5x"
+              ],
+              [
+                "Rational",
+                "Where the denominator is not 0",
+                "1/(x − 2), for x ≠ 2"
+              ],
+              [
+                "Even root",
+                "Where the inside is not negative",
+                "√(x − 3), for x ≥ 3"
+              ],
+              [
+                "Exponential",
+                "Everywhere",
+                "eˣ"
+              ],
+              [
+                "Logarithmic",
+                "Where the inside is positive",
+                "ln x, for x > 0"
+              ],
+              [
+                "Sine and cosine",
+                "Everywhere",
+                "sin x"
+              ],
+              [
+                "Tangent",
+                "Where cos x ≠ 0",
+                "tan x, for x ≠ π/2 + kπ, where k is an integer"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Sums, differences, products, and composites of continuous functions are continuous wherever they are defined. So are quotients, wherever the denominator is not 0."
+          },
+          {
+            "type": "paragraph",
+            "text": "For f(x) = ln(x − 1)/(x − 4), the logarithm needs x > 1, and the denominator needs x ≠ 4. So f is continuous on (1, 4) and on (4, ∞)."
+          }
+        ],
+        "takeaway": "Find the domain, and you have found where a familiar function is continuous."
+      },
+      {
+        "id": "endpoints",
+        "title": "At an endpoint, check only one side.",
+        "conceptTitle": "At an endpoint, check only one side.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a closed interval [a, b], f must be continuous at every point inside. At the ends, use one-sided limits: lim x→a⁺ f(x) = f(a) and lim x→b⁻ f(x) = f(b)."
+          },
+          {
+            "type": "graph",
+            "caption": "f(x) = √(4 − x²) on [−2, 2]",
+            "alt": "The upper half of a circle with radius 2, from (−2, 0) to (2, 0).",
+            "window": {
+              "x": [
+                -3,
+                3
+              ],
+              "y": [
+                -1,
+                3
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "functions": [
+              {
+                "expr": "sqrt(4 - x^2)",
+                "domain": [
+                  -2,
+                  2
+                ],
+                "endpoints": [
+                  "closed",
+                  "closed"
+                ],
+                "label": "f",
+                "labelAt": 1.2,
+                "labelPosition": "ne"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The function √(4 − x²) is continuous on [−2, 2]. It is not defined to the left of −2, so there is no left-hand limit to check there."
+          },
+          {
+            "type": "paragraph",
+            "text": "A piecewise function may be continuous inside each piece and still break at a boundary, so check every boundary."
+          },
+          {
+            "type": "sort",
+            "title": "Continuous on [0, 5]?",
+            "prompt": "Decide whether each function is continuous on the whole closed interval.",
+            "bins": [
+              "Continuous on [0, 5]",
+              "Not continuous on [0, 5]"
+            ],
+            "items": [
+              {
+                "text": "x² − 6",
+                "bin": 0,
+                "why": "Polynomials are continuous everywhere."
+              },
+              {
+                "text": "1/(x − 3)",
+                "bin": 1,
+                "why": "It is undefined at 3, which is inside the interval."
+              },
+              {
+                "text": "1/(x + 3)",
+                "bin": 0,
+                "why": "It is undefined only at −3, which is outside the interval."
+              },
+              {
+                "text": "ln x",
+                "bin": 1,
+                "why": "It is undefined at 0, an endpoint of the interval."
+              },
+              {
+                "text": "√x",
+                "bin": 0,
+                "why": "It is defined for x ≥ 0, and at 0 only the right side is needed."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Closed intervals need one-sided continuity at each end. Check every boundary of a piecewise function."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Link",
+        "title": "Why the interval matters",
+        "body": "The theorems you will use need continuity on a specific closed interval. A break outside that interval does no harm.",
+        "transferQuestion": "Can you use a theorem that needs continuity on [1, 2] with f(x) = 1/x?",
+        "feedback": "Yes. The only break is at x = 0, which is not in [1, 2]."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "How to tell where a function is continuous, using families of functions and their domains.",
+    "minutes": 7,
+    "learningGoals": [
+      "LIM-2.B Determine intervals over which a function is continuous."
+    ],
+    "bigIdea": "You do not have to check every point. Familiar functions are continuous everywhere in their domains, so look for the points that are left out.",
+    "context": "Topic 1.11 tested one point at a time. This topic handles whole intervals."
+  },
+  "bankPath": "calcab/banks/calcab-1-12.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "khan",
+      "label": "Khan Academy: AP Calculus AB, Limits and continuity",
+      "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-limits-new",
+      "note": "Unit outline, checked for the order in which ideas and techniques are introduced."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Calculus Unit 1 overview",
+      "url": "https://fiveable.me/ap-calc/unit-1",
+      "note": "Checked for common mistakes, such as stopping at 0/0."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Calculus AB Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all 16 topics."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,521 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-12",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 12,
+    "code": "1.12",
+    "title": "Confirming Continuity over an Interval",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How to tell where a function is continuous, using families of functions and their domains."
+  },
+  "framework": null,
+  "contentRevision": "cdc0a19c579561df",
+  "questions": [
+    {
+      "id": "calcab-1-12-q01",
+      "topicId": "calcab-1-12",
+      "concept": "families",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "On which intervals is f(x) = (x + 1)/(x − 6) continuous?",
+      "choices": [
+        "(−∞, −1) and (−1, ∞)",
+        "(−∞, 6) and (6, ∞)",
+        "(6, ∞) only",
+        "(−∞, ∞)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A rational function is continuous wherever its denominator is not 0, which is every x except 6.",
+      "choiceExplanations": [
+        "At x = −1 the numerator is 0, so f(−1) = 0 and f is continuous there.",
+        "A rational function is continuous wherever its denominator is not 0, which is every x except 6.",
+        "The function is also defined and continuous for x < 6.",
+        "f is undefined at x = 6."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Zeros of the denominator cause breaks. Zeros of the numerator do not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-12-q02",
+      "topicId": "calcab-1-12",
+      "concept": "families",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which function is continuous for all real numbers?",
+      "choices": [
+        "f(x) = tan x",
+        "f(x) = ln x",
+        "f(x) = 1/(x² − 1)",
+        "f(x) = 1/(x² + 1)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "x² + 1 is never 0, so this rational function has no breaks.",
+      "choiceExplanations": [
+        "Tangent is undefined where cos x = 0.",
+        "The logarithm is defined only for x > 0.",
+        "The denominator is 0 at 1 and −1.",
+        "x² + 1 is never 0, so this rational function has no breaks."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "x² − 1 can equal 0, but x² + 1 is always at least 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-12-q03",
+      "topicId": "calcab-1-12",
+      "concept": "families",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "On which interval is f(x) = √(x − 2)/(x − 5) continuous?",
+      "choices": [
+        "[2, 5) and (5, ∞)",
+        "(2, ∞)",
+        "(−∞, 5) and (5, ∞)",
+        "(5, ∞) only"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The square root needs x ≥ 2, and the denominator needs x ≠ 5.",
+      "choiceExplanations": [
+        "The square root needs x ≥ 2, and the denominator needs x ≠ 5.",
+        "This includes 5, where the denominator is 0.",
+        "For x < 2 the square root is not real.",
+        "f is also continuous for inputs from 2 up to 5."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Combine every restriction: one from the root and one from the denominator.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-12-q04",
+      "topicId": "calcab-1-12",
+      "concept": "endpoints",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Why is f(x) = √x continuous on [0, 4], even though lim x→0⁻ √x does not exist?",
+      "choices": [
+        "Because f(0) = 0, and that value is a real number",
+        "Because 0 is an endpoint and so is not in the interval",
+        "Because only the right-hand limit is used at the left endpoint",
+        "Because the left-hand limit at 0 is also equal to 0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At the left endpoint of a closed interval, continuity requires lim x→0⁺ f(x) = f(0), and both are 0.",
+      "choiceExplanations": [
+        "The value alone does not show continuity.",
+        "The bracket shows that 0 is included.",
+        "At the left endpoint of a closed interval, continuity requires lim x→0⁺ f(x) = f(0), and both are 0.",
+        "√x is not real for x < 0, so there is no left-hand limit."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The other side of an endpoint lies outside the interval.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-12-q05",
+      "topicId": "calcab-1-12",
+      "concept": "endpoints",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Let f(x) = x + 4 for x < −1, f(x) = 3 for −1 ≤ x ≤ 2, and f(x) = x² for x > 2. At which boundary is f NOT continuous?",
+      "choices": [
+        "x = −1 only",
+        "x = 2 only",
+        "Both x = −1 and x = 2",
+        "Neither boundary"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At −1, both sides equal 3. At 2, the left side is 3 and the right side approaches 4.",
+      "choiceExplanations": [
+        "The left piece approaches 3 there, which matches the middle piece.",
+        "At −1, both sides equal 3. At 2, the left side is 3 and the right side approaches 4.",
+        "At x = −1 the pieces meet.",
+        "At x = 2 the right piece approaches 4, and the middle piece is 3."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check each boundary separately with the pieces on either side of it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-12-q06",
+      "topicId": "calcab-1-12",
+      "concept": "families",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Which statement justifies that h(x) = eˣ cos x is continuous for all real numbers?",
+      "choices": [
+        "Its graph can be drawn on a calculator without any visible breaks.",
+        "Every product of two functions is continuous for all real numbers.",
+        "h(0) = 1 is defined, and the function has a value at every input near 0.",
+        "Both factors are continuous for all reals, and products of continuous functions are continuous."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Exponential functions and cosine are continuous on all real numbers, and so is their product.",
+      "choiceExplanations": [
+        "Many functions with breaks can be graphed too.",
+        "A product may fail to be continuous if a factor is not.",
+        "One value does not show continuity everywhere.",
+        "Exponential functions and cosine are continuous on all real numbers, and so is their product."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The rule applies only because each factor is continuous.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-12-q07",
+      "topicId": "calcab-1-12",
+      "concept": "families",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "For how many values of x in [0, 2π] is f(x) = 1/(sin x) NOT continuous?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "sin x = 0 at x = 0, π, and 2π. All three are in the closed interval, and f is undefined at each.",
+      "choiceExplanations": [
+        "This counts only π and leaves out the endpoints.",
+        "This counts only the endpoints, or only one endpoint and π.",
+        "sin x = 0 at x = 0, π, and 2π. All three are in the closed interval, and f is undefined at each.",
+        "sin x equals 0 at some inputs in the interval."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Brackets include the endpoints, so check them too.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-1-12-q08",
+      "topicId": "calcab-1-12",
+      "concept": "families",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "On which interval is g(x) = ln(9 − x²) continuous?",
+      "choices": [
+        "(−3, 3)",
+        "[−3, 3]",
+        "(−∞, 3)",
+        "(0, 9)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A logarithm needs a positive input: 9 − x² > 0 when −3 < x < 3.",
+      "choiceExplanations": [
+        "A logarithm needs a positive input: 9 − x² > 0 when −3 < x < 3.",
+        "At ±3 the inside is 0, and ln 0 is undefined.",
+        "For x < −3, 9 − x² is negative.",
+        "This solves 0 < x < 9 rather than 9 − x² > 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The logarithm of 0 is undefined, so the endpoints are left out. For a square root, they would be included.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-1-12-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-12",
+      "title": "Topic 1.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-1-12-q01",
+        "calcab-1-12-q02",
+        "calcab-1-12-q03"
+      ]
+    },
+    {
+      "id": "calcab-1-12-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-12",
+      "title": "Confirming Continuity over an Interval topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-1-12-q04",
+        "calcab-1-12-q05",
+        "calcab-1-12-q06",
+        "calcab-1-12-q07",
+        "calcab-1-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "families": {
+      "id": "families",
+      "title": "Familiar functions are continuous on their domains.",
+      "section": "families",
+      "topicId": "calcab-1-12"
+    },
+    "endpoints": {
+      "id": "endpoints",
+      "title": "At an endpoint, check only one side.",
+      "section": "endpoints",
+      "topicId": "calcab-1-12"
+    }
+  },
+  "assets": {}
+}

@@ -10,7 +10,7 @@ export const course = {
     "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
   status: "ready",
   period: "Behavior and mental processes",
-  order: 5,
+  order: 6,
   previewDescription:
     "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea.",
 };

@@ -1,0 +1,453 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-8",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 8,
+    "code": "1.8",
+    "title": "Determining Limits Using the Squeeze Theorem",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How to trap a function between two others, and two famous limits that come from doing so."
+  },
+  "framework": null,
+  "contentRevision": "d3df18024e4de057",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-1-8",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 8,
+    "code": "1.8",
+    "title": "Determining Limits Using the Squeeze Theorem",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-1-8-squeeze-theorem",
+        "topicId": "calcab-1-8",
+        "term": "Squeeze theorem",
+        "definition": "If a function lies between two functions with the same limit at c, it has that limit too."
+      },
+      {
+        "id": "calcab-1-8-bounds",
+        "topicId": "calcab-1-8",
+        "term": "Bounds",
+        "definition": "Functions that stay below and above another function."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-theorem",
+        "title": "Trap the function.",
+        "conceptTitle": "Trap the function.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The squeeze theorem says: suppose g(x) ≤ f(x) ≤ h(x) for all x near c, except possibly at c. If lim x→c g(x) = L and lim x→c h(x) = L, then lim x→c f(x) = L."
+          },
+          {
+            "type": "paragraph",
+            "text": "Consider lim x→0 x² cos(1/x). The cosine oscillates forever near 0, so its limit does not exist and the product law does not apply. But a cosine is always between −1 and 1."
+          },
+          {
+            "type": "order",
+            "title": "Squeeze x² cos(1/x)",
+            "prompt": "Put the argument in order.",
+            "steps": [
+              "Start with −1 ≤ cos(1/x) ≤ 1 for x ≠ 0",
+              "Multiply by x², which is never negative: −x² ≤ x² cos(1/x) ≤ x²",
+              "Note that −x² and x² both approach 0 as x→0",
+              "Conclude by the squeeze theorem that the limit is 0"
+            ],
+            "why": "The order matters: bound the function, find both outer limits, and then name the theorem."
+          },
+          {
+            "type": "graph",
+            "caption": "x² cos(1/x) trapped between −x² and x²",
+            "alt": "A wave that oscillates between the parabolas y = x squared and y = negative x squared and is pinched to 0 at the origin.",
+            "window": {
+              "x": [
+                -0.5,
+                0.5
+              ],
+              "y": [
+                -0.25,
+                0.25
+              ]
+            },
+            "ticks": {
+              "x": 0.25,
+              "y": 0.125
+            },
+            "functions": [
+              {
+                "expr": "x^2",
+                "color": 2,
+                "dashed": true
+              },
+              {
+                "expr": "-x^2",
+                "color": 2,
+                "dashed": true
+              },
+              {
+                "expr": "x^2 cos(1/x)",
+                "domain": [
+                  -0.5,
+                  -0.02
+                ]
+              },
+              {
+                "expr": "x^2 cos(1/x)",
+                "domain": [
+                  0.02,
+                  0.5
+                ]
+              }
+            ]
+          }
+        ],
+        "takeaway": "Bound the function below and above by functions with the same limit, and it must share that limit."
+      },
+      {
+        "id": "conditions",
+        "title": "Check that the outer limits match.",
+        "conceptTitle": "Check that the outer limits match.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The bounds must meet at the same number. From −1 ≤ cos(1/x) ≤ 1 alone, the outer limits are −1 and 1, so nothing can be concluded."
+          },
+          {
+            "type": "paragraph",
+            "text": "Be careful when you multiply an inequality by x. If x can be negative, the direction flips. Use |x| or x², which are never negative."
+          },
+          {
+            "type": "callout",
+            "title": "On the exam",
+            "text": "Write three things: the inequality, both outer limits, and the words “by the squeeze theorem.”"
+          }
+        ],
+        "takeaway": "Different outer limits give no conclusion."
+      },
+      {
+        "id": "two-famous-limits",
+        "title": "Two limits worth memorizing.",
+        "conceptTitle": "Two limits worth memorizing.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Comparing areas in the unit circle gives cos x ≤ (sin x)/x ≤ 1 for x near 0. Both outer functions approach 1, so the middle one does too."
+          },
+          {
+            "type": "table",
+            "caption": "Special trigonometric limits, with x in radians",
+            "columns": [
+              "Limit",
+              "Value"
+            ],
+            "rows": [
+              [
+                "lim x→0 (sin x)/x",
+                "1"
+              ],
+              [
+                "lim x→0 (1 − cos x)/x",
+                "0"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "To use the first one, the angle and the denominator must match. For lim x→0 sin(5x)/x, multiply by 5/5 to get 5 · sin(5x)/(5x). As x→0, so does 5x, and the limit is 5 · 1 = 5."
+          }
+        ],
+        "takeaway": "(sin x)/x approaches 1. If the angle is kx, build kx in the denominator first."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Where the derivative of sine comes from",
+        "body": "In Unit 2, these two limits are the key step in showing that the derivative of sin x is cos x.",
+        "transferQuestion": "What is lim x→0 sin(3x)/(4x)?",
+        "feedback": "Write it as (3/4) · sin(3x)/(3x). The second factor approaches 1, so the limit is 3/4."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "How to trap a function between two others, and two famous limits that come from doing so.",
+    "minutes": 10,
+    "learningGoals": [
+      "LIM-1.E Determine the limits of functions using equivalent expressions for the function or the squeeze theorem."
+    ],
+    "bigIdea": "If a function is trapped between two others that meet at the same height, it has to go through that height too.",
+    "context": "Factoring and conjugates cannot handle x² cos(1/x) or (sin x)/x. The squeeze theorem can."
+  },
+  "bankPath": "calcab/banks/calcab-1-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "khan",
+      "label": "Khan Academy: AP Calculus AB, Limits and continuity",
+      "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-limits-new",
+      "note": "Unit outline, checked for the order in which ideas and techniques are introduced."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Calculus Unit 1 overview",
+      "url": "https://fiveable.me/ap-calc/unit-1",
+      "note": "Checked for common mistakes, such as stopping at 0/0."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Calculus AB Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all 16 topics."
+    }
+  ],
+  "assets": {}
+}

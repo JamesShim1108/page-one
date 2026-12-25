@@ -1,0 +1,545 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-16",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 16,
+    "code": "1.16",
+    "title": "Working with the Intermediate Value Theorem (IVT)",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Why a continuous function cannot skip values, and how to use that fact to prove that a solution exists."
+  },
+  "framework": null,
+  "contentRevision": "ad7b8f1d004d3de9",
+  "questions": [
+    {
+      "id": "calcab-1-16-q01",
+      "topicId": "calcab-1-16",
+      "concept": "statement",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "A function f is continuous on [2, 5], f(2) = 1, and f(5) = 10. Which value must f take somewhere in (2, 5)?",
+      "choices": [
+        "0",
+        "12",
+        "7",
+        "−5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "By the IVT, f takes every value between 1 and 10, and 7 is one of them.",
+      "choiceExplanations": [
+        "0 is not between 1 and 10.",
+        "12 is not between 1 and 10.",
+        "By the IVT, f takes every value between 1 and 10, and 7 is one of them.",
+        "−5 is not between 1 and 10."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "f might reach 0 or 12, but the theorem does not guarantee it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-16-q02",
+      "topicId": "calcab-1-16",
+      "concept": "statement",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "Which condition must be checked before using the IVT for f on [a, b]?",
+      "choices": [
+        "f is continuous on [a, b].",
+        "f is increasing on [a, b].",
+        "f(a) and f(b) have opposite signs.",
+        "f is a polynomial."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Continuity on the closed interval is the condition that prevents f from skipping values.",
+      "choiceExplanations": [
+        "Continuity on the closed interval is the condition that prevents f from skipping values.",
+        "The function may rise and fall.",
+        "This is needed only when the target value is 0.",
+        "Any continuous function will do."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Opposite signs help to locate zeros, but the theorem works for any value between f(a) and f(b).",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-16-q03",
+      "topicId": "calcab-1-16",
+      "concept": "using-it",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "On which interval does the IVT guarantee a solution of x³ − 2x − 5 = 0?",
+      "choices": [
+        "[0, 1]",
+        "[1, 2]",
+        "[3, 4]",
+        "[2, 3]"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Let f(x) = x³ − 2x − 5. f is a polynomial, so it is continuous. f(2) = −1 and f(3) = 16, and 0 is between them.",
+      "choiceExplanations": [
+        "The values at the ends are −5 and −6, which are both negative.",
+        "The values at the ends are −6 and −1, which are both negative.",
+        "The values at the ends are 16 and 51, which are both positive.",
+        "Let f(x) = x³ − 2x − 5. f is a polynomial, so it is continuous. f(2) = −1 and f(3) = 16, and 0 is between them."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for a sign change from one endpoint to the other.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-16-q04",
+      "topicId": "calcab-1-16",
+      "concept": "using-it",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Based on the table, what is the least number of solutions of f(x) = 2 on [0, 8]?",
+      "choices": [
+        "1",
+        "2",
+        "4",
+        "0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "2 is between −3 and 5, between 5 and 1, between 1 and 4, and between 4 and −2. Each interval guarantees at least one solution.",
+      "choiceExplanations": [
+        "Every pair of neighboring values here has 2 between them.",
+        "There are more than two crossings between neighboring values.",
+        "2 is between −3 and 5, between 5 and 1, between 1 and 4, and between 4 and −2. Each interval guarantees at least one solution.",
+        "2 is between several pairs of neighboring values."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check each pair of neighbors, and not only the first and last values.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Selected values of a continuous function f",
+          "columns": [
+            "x",
+            "0",
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "rows": [
+            [
+              "f(x)",
+              "−3",
+              "5",
+              "1",
+              "4",
+              "−2"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-1-16-q05",
+      "topicId": "calcab-1-16",
+      "concept": "statement",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Let f(x) = 1/x. f(−1) = −1 and f(1) = 1, but there is no c in (−1, 1) with f(c) = 0. Why does this not contradict the IVT?",
+      "choices": [
+        "0 is not between −1 and 1.",
+        "f is not continuous on [−1, 1].",
+        "f is not a polynomial.",
+        "The IVT applies only to increasing functions."
+      ],
+      "correctAnswer": 1,
+      "explanation": "f is undefined at 0, so it is not continuous on the interval, and the theorem does not apply.",
+      "choiceExplanations": [
+        "0 is between −1 and 1.",
+        "f is undefined at 0, so it is not continuous on the interval, and the theorem does not apply.",
+        "The IVT does not require a polynomial.",
+        "The function does not have to be increasing."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "When a theorem’s condition fails, it promises nothing, so it cannot be contradicted.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-16-q06",
+      "topicId": "calcab-1-16",
+      "concept": "using-it",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A student shows that f(1) = 3 and f(4) = −2, and concludes by the IVT that f(c) = 0 for some c in (1, 4). What is missing?",
+      "choices": [
+        "The exact value of c in (1, 4)",
+        "A proof that f is decreasing on [1, 4]",
+        "The value f(0)",
+        "A statement that f is continuous on [1, 4]"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Without continuity, the theorem cannot be used, even if the conclusion happens to be true.",
+      "choiceExplanations": [
+        "The IVT does not give the value of c.",
+        "The function does not have to be decreasing.",
+        "0 is an output here and not an input.",
+        "Without continuity, the theorem cannot be used, even if the conclusion happens to be true."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "An existence theorem lets you conclude that c exists without finding it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-16-q07",
+      "topicId": "calcab-1-16",
+      "concept": "using-it",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "f and g are continuous on [0, 3], with f(0) = 5, f(3) = 2, g(0) = 1, and g(3) = 6. Which statement must be true?",
+      "choices": [
+        "f(c) = g(c) for some c in (0, 3)",
+        "f(c) = 0 for some c in (0, 3)",
+        "f(x) + g(x) is constant on [0, 3]",
+        "f(c) = g(c) for exactly one c in (0, 3)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Let h = f − g, which is continuous. h(0) = 4 and h(3) = −4, so h(c) = 0 for some c, and there f(c) = g(c).",
+      "choiceExplanations": [
+        "Let h = f − g, which is continuous. h(0) = 4 and h(3) = −4, so h(c) = 0 for some c, and there f(c) = g(c).",
+        "0 is not between 2 and 5.",
+        "The sums at the ends are 6 and 8.",
+        "The IVT gives at least one, but there could be more."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "“At least one” is guaranteed. “Exactly one” is not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-16-q08",
+      "topicId": "calcab-1-16",
+      "concept": "statement",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "f is continuous on [−2, 6], f(−2) = 3, and f(6) = 3. Which statement must be true?",
+      "choices": [
+        "f(c) = 0 for some c in (−2, 6), by the IVT",
+        "f(x) = 3 for all x in [−2, 6], because the two endpoints match",
+        "The IVT, applied to these endpoints, does not guarantee any value other than 3",
+        "f is not continuous on [−2, 6], because f(−2) = f(6)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "There are no numbers strictly between 3 and 3, so the theorem says nothing about other values.",
+      "choiceExplanations": [
+        "Nothing shows that f goes as low as 0.",
+        "The function can move away from 3 and come back.",
+        "There are no numbers strictly between 3 and 3, so the theorem says nothing about other values.",
+        "A continuous function can have equal values at two inputs."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Equal endpoints do not make a function constant. They only leave the IVT with nothing to guarantee.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-1-16-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-16",
+      "title": "Topic 1.16 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-1-16-q01",
+        "calcab-1-16-q02",
+        "calcab-1-16-q03"
+      ]
+    },
+    {
+      "id": "calcab-1-16-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "topicId": "calcab-1-16",
+      "title": "Working with the Intermediate Value Theorem (IVT) topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-1-16-q04",
+        "calcab-1-16-q05",
+        "calcab-1-16-q06",
+        "calcab-1-16-q07",
+        "calcab-1-16-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "statement": {
+      "id": "statement",
+      "title": "What the theorem says.",
+      "section": "statement",
+      "topicId": "calcab-1-16"
+    },
+    "using-it": {
+      "id": "using-it",
+      "title": "Show that an equation has a solution.",
+      "section": "using-it",
+      "topicId": "calcab-1-16"
+    }
+  },
+  "assets": {}
+}

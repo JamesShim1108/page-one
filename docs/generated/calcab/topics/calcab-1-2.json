@@ -1,0 +1,473 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-1",
+    "courseId": "calcab",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcab-1-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-1-6",
+            "questionIds": [
+              "calcab-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-3",
+            "questionIds": [
+              "calcab-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-11",
+            "questionIds": [
+              "calcab-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-1",
+            "questionIds": [
+              "calcab-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-8",
+            "questionIds": [
+              "calcab-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-13",
+            "questionIds": [
+              "calcab-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-5",
+            "questionIds": [
+              "calcab-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-10",
+            "questionIds": [
+              "calcab-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-14",
+            "questionIds": [
+              "calcab-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-1-7",
+            "questionIds": [
+              "calcab-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-1-4",
+            "questionIds": [
+              "calcab-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-12",
+            "questionIds": [
+              "calcab-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-9",
+            "questionIds": [
+              "calcab-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-1-2",
+            "questionIds": [
+              "calcab-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-1-16",
+            "questionIds": [
+              "calcab-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-1-15",
+            "questionIds": [
+              "calcab-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcab-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcab-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcab-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcab-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcab-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcab-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcab-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcab-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcab-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcab-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcab-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcab-1-1",
+      "courseId": "calcab",
+      "unitId": "calcab-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-1-2",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Defining Limits and Using Limit Notation",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "What a limit says, how to write it, and why it can differ from the function’s value."
+  },
+  "framework": null,
+  "contentRevision": "96348d7ead80bf80",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-1-2",
+    "courseId": "calcab",
+    "unitId": "calcab-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Defining Limits and Using Limit Notation",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-1-2-limit",
+        "topicId": "calcab-1-2",
+        "term": "Limit",
+        "definition": "The value that a function’s outputs approach as its inputs approach a number."
+      },
+      {
+        "id": "calcab-1-2-left-hand-limit",
+        "topicId": "calcab-1-2",
+        "term": "Left-hand limit",
+        "definition": "The value approached using only inputs less than c, written lim x→c⁻ f(x)."
+      },
+      {
+        "id": "calcab-1-2-right-hand-limit",
+        "topicId": "calcab-1-2",
+        "term": "Right-hand limit",
+        "definition": "The value approached using only inputs greater than c, written lim x→c⁺ f(x)."
+      },
+      {
+        "id": "calcab-1-2-two-sided-limit",
+        "topicId": "calcab-1-2",
+        "term": "Two-sided limit",
+        "definition": "The common value of the left-hand and right-hand limits, when they are equal."
+      }
+    ],
+    "sections": [
+      {
+        "id": "meaning",
+        "title": "A limit is about nearby inputs.",
+        "conceptTitle": "A limit is about nearby inputs.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The statement lim x→c f(x) = R says that f(x) can be made as close to R as you like by taking x close enough to c, but not equal to c. R must be a real number."
+          },
+          {
+            "type": "paragraph",
+            "text": "Read it aloud as “the limit of f of x, as x approaches c, equals R.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "Consider f(x) = (x² − 4)/(x − 2). At x = 2 the formula gives 0/0, so f(2) is undefined. For every other input, f(x) = x + 2. As x gets close to 2, f(x) gets close to 4."
+          },
+          {
+            "type": "graph",
+            "caption": "Graph of f(x) = (x² − 4)/(x − 2)",
+            "alt": "A line with slope 1 and an open circle at (2, 4).",
+            "window": {
+              "x": [
+                -2,
+                6
+              ],
+              "y": [
+                -1,
+                8
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "functions": [
+              {
+                "expr": "(x^2 - 4)/(x - 2)",
+                "label": "f"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  2,
+                  4
+                ],
+                "open": true,
+                "label": "(2, 4)",
+                "position": "nw"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "So lim x→2 f(x) = 4, even though f(2) does not exist. If someone defined f(2) to be 100, the limit would still be 4."
+          }
+        ],
+        "takeaway": "lim x→c f(x) depends on inputs near c and never on f(c)."
+      },
+      {
+        "id": "one-sided-notation",
+        "title": "One-sided limits look from one direction.",
+        "conceptTitle": "One-sided limits look from one direction.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Three kinds of limit statement",
+            "columns": [
+              "Notation",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "lim x→c⁻ f(x)",
+                "The value f(x) approaches as x approaches c from the left, with x < c"
+              ],
+              [
+                "lim x→c⁺ f(x)",
+                "The value f(x) approaches as x approaches c from the right, with x > c"
+              ],
+              [
+                "lim x→c f(x)",
+                "The value f(x) approaches from both sides, if the two sides agree"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The two-sided limit exists only when both one-sided limits exist and are equal."
+          },
+          {
+            "type": "callout",
+            "title": "Watch the superscript",
+            "text": "In x→3⁻, the minus sign means “from the left.” It does not mean that x is negative, and 3⁻ is not −3."
+          },
+          {
+            "type": "callout",
+            "title": "Write it completely",
+            "text": "Keep writing “lim x→c” on each line until you substitute. A line such as “lim = 4” or “(x + 2) = 4” leaves out what is approaching what, and can lose credit."
+          },
+          {
+            "type": "sort",
+            "title": "Limit or function value?",
+            "prompt": "Decide what each statement is about.",
+            "bins": [
+              "The limit at x = 3",
+              "The value f(3)"
+            ],
+            "items": [
+              {
+                "text": "As x gets close to 3, the outputs get close to 7.",
+                "bin": 0,
+                "why": "“Gets close” describes nearby inputs."
+              },
+              {
+                "text": "When x is 3, the output is 7.",
+                "bin": 1,
+                "why": "This is the output at one input."
+              },
+              {
+                "text": "The graph has a filled circle at (3, 7).",
+                "bin": 1,
+                "why": "A filled circle shows the function’s value."
+              },
+              {
+                "text": "The graph heads toward an open circle at (3, 7) from both sides.",
+                "bin": 0,
+                "why": "An open circle can mark a limit even when it is not a function value."
+              }
+            ]
+          }
+        ],
+        "takeaway": "A two-sided limit exists exactly when the left-hand and right-hand limits are equal."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam scope",
+        "title": "The formal definition is optional",
+        "body": "Some classes teach the epsilon-delta definition of a limit. The CED says that it is not assessed on the AP Exam, so Page One leaves it out.",
+        "transferQuestion": "Write in notation: as x approaches −1 from the right, g(x) approaches 5.",
+        "feedback": "lim x→−1⁺ g(x) = 5. The plus sign is a superscript that means “from the right.”"
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "What a limit says, how to write it, and why it can differ from the function’s value.",
+    "minutes": 9,
+    "learningGoals": [
+      "LIM-1.A Represent limits analytically using correct notation.",
+      "LIM-1.B Interpret limits expressed in analytic notation."
+    ],
+    "bigIdea": "A limit describes where a function’s outputs are heading as the inputs get close to a number. What happens at that number itself does not matter.",
+    "context": "Topic 1.1 ended with a number that average rates approach. Here you learn the notation for that idea and use it for any function."
+  },
+  "bankPath": "calcab/banks/calcab-1-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "khan",
+      "label": "Khan Academy: AP Calculus AB, Limits and continuity",
+      "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-limits-new",
+      "note": "Unit outline, checked for the order in which ideas and techniques are introduced."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Calculus Unit 1 overview",
+      "url": "https://fiveable.me/ap-calc/unit-1",
+      "note": "Checked for common mistakes, such as stopping at 0/0."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Calculus AB Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all 16 topics."
+    }
+  ],
+  "assets": {}
+}
