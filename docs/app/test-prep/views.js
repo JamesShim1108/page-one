@@ -54,9 +54,14 @@ function sourcesList(index, ids) {
     .join("")}</ul>`;
 }
 
-function notice(index, ids) {
+function notice(index, ids, extra = "") {
   return `<aside class="tp-notice" aria-label="About this practice">
-    <p>${esc(index.notice || NOT_AFFILIATED)}</p>
+    <p>${esc(index.notice || NOT_AFFILIATED)}</p>${
+      extra
+        ? `
+    <p>${esc(extra)}</p>`
+        : ""
+    }
     <p class="muted">Test formats, timing, score ranges, and skill names follow these official descriptions:</p>
     ${sourcesList(index, ids)}
   </aside>`;
@@ -69,22 +74,59 @@ function testCard(test) {
     <p class="eyebrow">${esc(test.audience)}</p>
     <h2 id="${titleId}">${esc(test.title)}</h2>
     <p class="tp-test-description">${esc(test.description)}</p>
-    <dl class="tp-facts">
-      <div><dt>Score scale</dt><dd>${esc(scale.total)} <span class="muted">(sections ${esc(scale.section)})</span></dd></div>
-      ${test.sections.map((section) => `<div><dt>${esc(section.title)}</dt><dd>${esc(sectionLine(section))}</dd></div>`).join("")}
-    </dl>
-    ${test.scale.family === "psat89" ? `<p class="tp-scale-note">${esc(scaleNote(test))}</p>` : ""}
-    <div class="tp-card-foot">${itemStatus(test.itemCount)}<span class="tp-card-actions">${fullReady(test) ? link(`/test-practice/${test.id}?mode=full`, `Full test ${arrow}`, "btn") : ""}${link(`/test-prep/${test.id}`, `View skills ${arrow}`, "btn secondary")}</span></div>
+    <p class="tp-test-scale"><strong>${esc(scale.total)}</strong> score scale</p>
+    <div class="tp-card-actions">${link(`/test-prep/${test.id}`, `Practice ${arrow}`, "btn")}${fullReady(test) ? link(`/test-practice/${test.id}?mode=full`, "Full test", "text-link") : ""}</div>
+    <p class="tp-test-count">${test.itemCount} practice questions</p>
   </article>`;
+}
+
+// The four tests share one format, so it is drawn once. Blocks are as wide as their time.
+const BREAK_MINUTES = 10;
+function testDay(tests) {
+  const shape = (test) =>
+    JSON.stringify(
+      test.sections.map(({ questions, minutes, modules }) => [
+        questions,
+        minutes,
+        modules,
+      ]),
+    );
+  if (new Set(tests.map(shape)).size !== 1) return "";
+  const { sections } = tests[0];
+  const minutes = sections.reduce((sum, section) => sum + section.minutes, 0);
+  const blocks = sections.map((section, index) => {
+    const each = section.minutes / section.modules;
+    const modules = Array.from(
+      { length: section.modules },
+      (
+        _,
+        module,
+      ) => `<li class="tp-day-block" data-section="${esc(section.id)}" style="--minutes:${each}">
+        <span class="tp-day-name">${esc(section.title)} <span class="tp-day-module">Module ${module + 1}</span></span>
+        <span class="tp-day-facts">${section.questions / section.modules} questions<br>${each} minutes</span></li>`,
+    ).join("");
+    const pause =
+      index < sections.length - 1
+        ? `<li class="tp-day-block is-break" style="--minutes:${BREAK_MINUTES}"><span class="tp-day-name">Break</span><span class="tp-day-facts">${BREAK_MINUTES} min</span></li>`
+        : "";
+    return modules + pause;
+  });
+  return `<section class="tp-day" aria-labelledby="tp-day-title">
+    <h2 id="tp-day-title">What test day looks like</h2>
+    <p>All four tests use the same format: ${Math.floor(minutes / 60)} hours ${minutes % 60} minutes of questions, plus a break.</p>
+    <ol class="tp-day-line">${blocks.join("")}</ol>
+    <p class="muted">Each section adapts. How you do in module 1 decides whether module 2 is easier or harder, so take your time with the first one.</p>
+  </section>`;
 }
 
 export function testPrepIndexPage({ testPrep }) {
   const allSourceIds = testPrep.sources.map((source) => source.id);
   return `<div class="container tp-page">${crumbs()}
     <div class="page-intro"><p class="eyebrow">PSAT / SAT prep</p><h1>Choose your test.</h1>
-      <p>Each test lists its sections, skill domains, and timing. Practice items are written by Page One to match official question types.</p></div>
+      <p>Mixed sets, single skills, timed modules, and full tests, with a reason for every answer choice.</p></div>
     <div class="tp-test-grid">${testPrep.tests.map(testCard).join("")}</div>
-    ${notice(testPrep, allSourceIds)}
+    ${testDay(testPrep.tests)}
+    ${notice(testPrep, allSourceIds, scaleNote(testPrep.tests.find((test) => test.scale.family === "psat89")))}
   </div>`;
 }
 

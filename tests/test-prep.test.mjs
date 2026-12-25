@@ -224,7 +224,8 @@ test("the selection page shows four cards, the scale note, and no affiliation", 
   assert.match(html, /400–1600/);
   assert.match(html, /never shows a PSAT 8\/9 estimate as equal/);
   assert.match(html, /not affiliated with or endorsed by the College Board/);
-  assert.match(html, /\d+ practice items/);
+  assert.match(html, /\d+ practice questions/);
+  assert.equal(html.match(/tp-day-block/g).length, 5, "four modules and a break");
 
   const psat89 = testPrepTestPage({ testPrep: index, test: index.tests[0] });
   assert.match(psat89, /<h3>Geometry<\/h3>/);
