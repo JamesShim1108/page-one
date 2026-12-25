@@ -7252,6 +7252,1359 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s12-001",
+      "skillId": "rw-cross-text",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-nps-raleigh-houses",
+        "tp-p-nps-trenches"
+      ],
+      "stem": "Based on the texts, what difficulty did people studying both Fort Raleigh (Text 1) and Jamestown (Text 2) face?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "They did not have enough workers to dig."
+        },
+        {
+          "id": "B",
+          "text": "They could not tell where the houses had stood."
+        },
+        {
+          "id": "C",
+          "text": "They found that later forts had covered the houses."
+        },
+        {
+          "id": "D",
+          "text": "They found maps that did not agree with one another."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "In Text 1, the house sites “have never been found.” In Text 2, there was no accurate map, so diggers had to cast “a network of exploratory trenches.”",
+      "rationales": {
+        "A": "Neither text says anything about the number of workers.",
+        "C": "Neither text describes a later fort.",
+        "D": "Text 2 says that no accurate map is known to survive, and Text 1 mentions no maps."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-nps-raleigh-houses",
+          "text": "As has been indicated, the house sites of the colonists have never been found. They are described as having been decent dwelling houses near the fort and “about” the fort. They were probably built on the ground without basements or firm footings. This would explain the difficulty of finding traces of them. The location of the fort entrance on the west side would suggest that the main settlement lay west of that point, toward the upper end of the island. A more precise statement than this cannot be made at the present time.",
+          "source": {
+            "author": "Charles W. Porter III",
+            "title": "Fort Raleigh National Historic Site, North Carolina",
+            "year": 1965,
+            "publication": "National Park Service",
+            "url": "https://www.gutenberg.org/ebooks/58610",
+            "basis": "us-government-work",
+            "gutenberg": 58610
+          }
+        },
+        {
+          "id": "tp-p-nps-trenches",
+          "text": "The highlight of archeological discoveries at Jamestown is undoubtedly the long-forgotten buildings themselves, ranging from mansions to simple cottages. Since no accurate map of 17th-century \"James Citty\" is known to survive, and as only a few land tracts, often difficult to adjust to the ground, have come down to us, archeologists found that the best way to discover evidence was to cast a network of exploratory trenches over the area of habitation.",
+          "source": {
+            "author": "John L. Cotter and J. Paul Hudson",
+            "title": "New Discoveries at Jamestown",
+            "year": 1957,
+            "publication": "National Park Service",
+            "url": "https://www.gutenberg.org/ebooks/16277",
+            "basis": "us-government-work",
+            "gutenberg": 16277
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-002",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-usgs-gradient",
+        "tp-p-usgs-boulders"
+      ],
+      "stem": "Based on the texts, what do both authors suggest about a stream that flows down a steep slope?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It is likely to form a broad valley with a flat bottom."
+        },
+        {
+          "id": "B",
+          "text": "It carries more water than a stream on level ground."
+        },
+        {
+          "id": "C",
+          "text": "It has more power to wear away or move rock."
+        },
+        {
+          "id": "D",
+          "text": "It is usually too muddy to see through."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "Text 1 says that fast water on steep slopes has “carved deep V-shaped gorges.” Text 2 says that a stream loses “carrying power” where the slope decreases.",
+      "rationales": {
+        "A": "Text 1 links flat valleys with gentle slopes.",
+        "B": "Both texts discuss speed and slope and not the amount of water.",
+        "D": "Only Text 2 mentions mud, and the mud is far from the mountain."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-usgs-gradient",
+          "text": "Many stretches of the main river valleys in Yellowstone are broad and flat bottomed. In these, the stream gradients range from about 10 to 30 feet per mile, and there is little erosion going on at present (Hayden Valley is a good example, fig. 4). But here and there the gradients are steeper, and the valleys are narrow and rugged. In some places these streams drop 50 or even 100 feet per mile, and the fast-moving waters have carved deep V-shaped gorges.",
+          "source": {
+            "author": "William R. Keefer",
+            "title": "The Geologic Story of Yellowstone National Park",
+            "year": 1972,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/60574",
+            "basis": "us-government-work",
+            "gutenberg": 60574
+          }
+        },
+        {
+          "id": "tp-p-usgs-boulders",
+          "text": "A melt-water stream generally deposits coarse material wherever the slope of the valley floor decreases and the stream loses some of its velocity and carrying power. Only a flood may move the boulders farther downstream. However, the current carries fine material far downstream to deposit it in lakes, in Puget Sound, or in the Pacific Ocean. The Puyallup River, for example, is still very muddy where it enters Puget Sound at Tacoma, more than 40 miles from its source in the glaciers on Mount Rainier.",
+          "source": {
+            "author": "Dwight R. Crandell",
+            "title": "The Geologic Story of Mount Rainier",
+            "year": 1969,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/60234",
+            "basis": "us-government-work",
+            "gutenberg": 60234
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-003",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-nps-gold-rush",
+      "stem": "As used in the text, what does the word “besieged” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "surrounded"
+        },
+        {
+          "id": "B",
+          "text": "defeated"
+        },
+        {
+          "id": "C",
+          "text": "attacked"
+        },
+        {
+          "id": "D",
+          "text": "ignored"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "There were few young women and many unmarried men. The women had suitors on every side.",
+      "rationales": {
+        "B": "Nothing suggests that the women lost a struggle.",
+        "C": "The word can mean this in a war, but these were men who wished to marry.",
+        "D": "The women got a great deal of attention."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-nps-gold-rush",
+        "text": "The California gold rush of 1849 and ensuing years, in addition to being on a much larger scale, was entirely different in character from the earlier Oregon migration. Oregon travelers were families, seeking farms; most of the California emigrants were young men, unmarried or unaccompanied by wives, who were seeking a quick fortune. Young women who did make the hazardous journey were besieged with suitors. There were weddings and honeymoons on the trail. There are also records of gold rush babies born in wagon beds.",
+        "source": {
+          "author": "Merrill J. Mattes",
+          "title": "Scotts Bluff National Monument, Nebraska",
+          "year": 1961,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/58922",
+          "basis": "us-government-work",
+          "gutenberg": 58922
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-004",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-nps-guidebooks",
+      "stem": "As used in the text, what does the word “rough” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "uncomfortable"
+        },
+        {
+          "id": "B",
+          "text": "violent"
+        },
+        {
+          "id": "C",
+          "text": "unpleasant"
+        },
+        {
+          "id": "D",
+          "text": "approximate"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The books gave travelers a general idea of the “whereabouts” of landmarks. They were useful but not exact.",
+      "rationales": {
+        "A": "This is one meaning of the word, but an index cannot be uncomfortable.",
+        "B": "This is one meaning of the word, but nothing violent is described.",
+        "C": "The text says that the guidebooks were “usually adequate” in this respect."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-nps-guidebooks",
+        "text": "The emigrant guidebooks—Hastings, Fremont, Joseph Ware, and others—were usually adequate as a rough index to the whereabouts of obvious landmarks and choice campsites, but they were deficient in sound advice to the tenderfoot. It wasn’t always possible to reach a good campsite, and then one had to camp out on the prairie, conserving the precious water supply and eating a cold supper.",
+        "source": {
+          "author": "Merrill J. Mattes",
+          "title": "Scotts Bluff National Monument, Nebraska",
+          "year": 1961,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/58922",
+          "basis": "us-government-work",
+          "gutenberg": 58922
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-005",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-plug",
+      "stem": "As used in the text, what does the word “telltale” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "enormous"
+        },
+        {
+          "id": "B",
+          "text": "revealing"
+        },
+        {
+          "id": "C",
+          "text": "fragile"
+        },
+        {
+          "id": "D",
+          "text": "mysterious"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "The plug and dikes are “all that remains” of the volcano. They show anyone who sees them that a volcano once stood there.",
+      "rationales": {
+        "A": "The plug is what is left after erosion, and its size is not the point.",
+        "C": "The plug is hard enough to last when the cone is gone.",
+        "D": "The remnant answers a question and does not raise one."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-usgs-plug",
+        "text": "When a composite volcano becomes dormant, erosion begins to destroy the cone. As the cone is stripped away, the hardened magma filling the conduit (the volcanic plug) and fissures (the dikes) becomes exposed, and it too is slowly reduced by erosion. Finally, all that remains is the plug and dike complex projecting above the land surface--a telltale remnant of the vanished volcano.",
+        "source": {
+          "author": "Robert I. Tilling",
+          "title": "Volcanoes",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/46894",
+          "basis": "us-government-work",
+          "gutenberg": 46894
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-006",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-stromboli",
+      "stem": "According to the text, why has Stromboli been called “the lighthouse of the Mediterranean”?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Its glow can be seen by sailors at night."
+        },
+        {
+          "id": "B",
+          "text": "A lighthouse was built on it in Roman times."
+        },
+        {
+          "id": "C",
+          "text": "It warns sailors of storms by erupting."
+        },
+        {
+          "id": "D",
+          "text": "It is the tallest mountain near the sea."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "“At night, sailors in the Mediterranean can see the glow” of the molten material. The nickname follows from this.",
+      "rationales": {
+        "B": "Roman times are when its eruptions are said to have begun.",
+        "C": "The eruption is “nearly continuous,” so it gives no warning.",
+        "D": "The text does not give its height."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-stromboli",
+        "text": "Near the island of Vulcano, the volcano Stromboli has been in a state of nearly continuous, mild eruption since early Roman times. At night, sailors in the Mediterranean can see the glow from the fiery molten material that is hurled into the air. Very appropriately, Stromboli has been called \"the lighthouse of the Mediterranean.\"",
+        "source": {
+          "author": "Robert I. Tilling",
+          "title": "Volcanoes",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/46894",
+          "basis": "us-government-work",
+          "gutenberg": 46894
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-007",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-nps-planters",
+      "stem": "Based on the text, how was the expedition of 1587 different from the one of 1585?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It was larger and better armed."
+        },
+        {
+          "id": "B",
+          "text": "It was led by Raleigh himself."
+        },
+        {
+          "id": "C",
+          "text": "It was the first to reach Virginia."
+        },
+        {
+          "id": "D",
+          "text": "It was more like a real town."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "It “included women and children,” the men were called “planters,” and it was less military. All of these suggest people who meant to stay.",
+      "rationales": {
+        "A": "The text says that its government was “less military,” and it does not compare numbers.",
+        "B": "Raleigh organized it, and a governor and 12 assistants were to direct it.",
+        "C": "The expedition of 1585 came before it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-nps-planters",
+        "text": "In the year 1587, Sir Walter Raleigh organized another colonial expedition consisting of 150 persons. Its truer colonizing character was evidenced by the significant facts that, unlike the expedition of 1585, this one included women and children, and the men were called “planters.” Its government was also less military, since the direction of the enterprise in Virginia was to be in the hands of a syndicate of sub-patentees—a governor and 12 assistants whom Raleigh incorporated as the “Governor and Assistants of the Citie of Ralegh in Virginia.”",
+        "source": {
+          "author": "Charles W. Porter III",
+          "title": "Fort Raleigh National Historic Site, North Carolina",
+          "year": 1965,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/58610",
+          "basis": "us-government-work",
+          "gutenberg": 58610
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-008",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-nps-carpenters",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Settlers built in the English style and adapted it to a land rich in wood."
+        },
+        {
+          "id": "B",
+          "text": "Settlers gave up the English style because Virginia had no stone."
+        },
+        {
+          "id": "C",
+          "text": "Settlers were better carpenters than the people whom they had left behind."
+        },
+        {
+          "id": "D",
+          "text": "Settlers’ first shelters were so rude that none of them has survived."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The first sentence says that the style was English “insofar as local materials permitted.” The rest shows how “vast forests” shaped the work.",
+      "rationales": {
+        "B": "They built “in the same style as those they knew in England,” and stone is not mentioned.",
+        "C": "The text does not compare the two groups.",
+        "D": "The text gives the shelters as examples of skilled work and not of failure."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-nps-carpenters",
+        "text": "Excavated artifacts reveal that the Jamestown colonists built their houses in the same style as those they knew in England, insofar as local materials permitted. There were differences, however, for they were in a land replete with vast forests and untapped natural resources close at hand which they used to advantage. The Virginia known to the first settlers was a carpenter's paradise, and consequently the early buildings were the work of artisans in wood. The first rude shelters, the split-wood fencing, the clapboard roof, puncheon floors, cupboards, benches, stools, and wood plows are all examples of skilled working with wood.",
+        "source": {
+          "author": "John L. Cotter and J. Paul Hudson",
+          "title": "New Discoveries at Jamestown",
+          "year": 1957,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/16277",
+          "basis": "us-government-work",
+          "gutenberg": 16277
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-009",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-nps-landmarks",
+      "stem": "Based on the text, why did the landmarks along the Platte please the emigrants so much?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "They were the first sign that the journey was almost over."
+        },
+        {
+          "id": "B",
+          "text": "They were a welcome change from dull scenery."
+        },
+        {
+          "id": "C",
+          "text": "They were larger than anything in the eastern United States."
+        },
+        {
+          "id": "D",
+          "text": "They were places where travelers could be sure to find food."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The emigrants had been “bored with the flatness” before, and they “would be too exhausted later.” The rocks came at the right moment.",
+      "rationales": {
+        "A": "The Rocky Mountains were still to come.",
+        "C": "The text does not compare their size with that of anything in the East.",
+        "D": "The words “appetizers” and “climax” are figures of speech for sights."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-nps-landmarks",
+        "text": "Today the hills of the North Platte Valley are not accounted among the scenic wonders of the United States; in Oregon Trail days, to emigrants who had been bored with the flatness and drabness of the Platte scenery, and who would be too exhausted later to appreciate the grandeur of the Rocky Mountains, the landmarks along the Platte had a captivating charm. Courthouse Rock and Chimney Rock were the appetizers; Scotts Bluff was the grand climax.",
+        "source": {
+          "author": "Merrill J. Mattes",
+          "title": "Scotts Bluff National Monument, Nebraska",
+          "year": 1961,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/58922",
+          "basis": "us-government-work",
+          "gutenberg": 58922
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-010",
+      "skillId": "rw-central-ideas",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-ice-mountain",
+      "stem": "Based on the text, how did the ice over the Yellowstone Lake basin help itself to grow?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It flowed downhill and gathered smaller glaciers on its way."
+        },
+        {
+          "id": "B",
+          "text": "It blocked rivers, whose water then froze onto it."
+        },
+        {
+          "id": "C",
+          "text": "It rose so high that more snow fell and stayed."
+        },
+        {
+          "id": "D",
+          "text": "It cooled the lake below it, which added ice from underneath."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The ice “became so high that it caused more snow to fall upon itself,” and it was cold enough to keep that snow.",
+      "rationales": {
+        "A": "The text describes height and snow and not the gathering of other glaciers.",
+        "B": "No rivers are mentioned.",
+        "D": "The text says nothing about ice forming from below."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-ice-mountain",
+        "text": "For the next 10,000 years, the ice thickened and spread out over more and more of the Park area. The mass centered over the Yellowstone Lake basin grew to a depth of 3,000 feet or more and dominated the entire scene; it formed a broad “mountain” of ice which became so high that it caused more snow to fall upon itself and was cold enough to prevent much of this snow from melting. Eventually the Pinedale glaciers covered about 90 percent of Yellowstone.",
+        "source": {
+          "author": "William R. Keefer",
+          "title": "The Geologic Story of Yellowstone National Park",
+          "year": 1972,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/60574",
+          "basis": "us-government-work",
+          "gutenberg": 60574
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-011",
+      "skillId": "rw-central-ideas",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-nps-spoons",
+      "stem": "Based on the text, what could archeologists reasonably say about a newly found spoon with an oval bowl and a flat, 4-sided handle?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It was probably made after 1650."
+        },
+        {
+          "id": "B",
+          "text": "It was probably made between 1600 and 1625."
+        },
+        {
+          "id": "C",
+          "text": "It was probably made of silver."
+        },
+        {
+          "id": "D",
+          "text": "It probably belonged to “WC/E.”"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "Spoons “made after 1650 usually have oval bowls and flat, 4-sided handles.” The word “usually” is why the claim should say “probably.”",
+      "rationales": {
+        "B": "This is the date of the spoon with a “rounded bowl.”",
+        "C": "Only 3 of the spoons were silver, and the text does not link the metal with the shape.",
+        "D": "These initials are on a different kind of spoon."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-nps-spoons",
+        "text": "Types of spoons excavated include seal-heads, slipped ends, \"puritans,\" and trifids. The majority were made of either pewter or latten metal (a brasslike alloy), although 3 in the collection were made of silver. The earliest spoons found have rounded bowls and 6-sided stems (handles), whereas those made after 1650 usually have oval bowls and flat, 4-sided handles. One of the silver spoons, with rounded bowl and slipped end, bears the initials of its owner, \"WC/E,\" on the slipped end of the handle. This spoon appears to have been made between 1600 and 1625, and is still in excellent condition.",
+        "source": {
+          "author": "John L. Cotter and J. Paul Hudson",
+          "title": "New Discoveries at Jamestown",
+          "year": 1957,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/16277",
+          "basis": "us-government-work",
+          "gutenberg": 16277
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-012",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-present",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Geologists prefer to study rocks that are forming today."
+        },
+        {
+          "id": "B",
+          "text": "Ancient rocks were formed in ways that no longer occur."
+        },
+        {
+          "id": "C",
+          "text": "Lava and limestone form in much the same way."
+        },
+        {
+          "id": "D",
+          "text": "Geologists use what they see now to explain how ancient rocks formed."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "The saying “the present is the key to the past” comes first. The lava and the limestone then show how the idea is used.",
+      "rationales": {
+        "A": "They watch them in order to understand old ones.",
+        "B": "The text says that the processes “seem to have been operating since the earth’s beginning.”",
+        "C": "These are two separate examples."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-present",
+        "text": "Geologists believe that “the present is the key to the past.” After observing lava erupting from a present-day volcano or limestone forming in marine waters, we infer that similar types of ancient lavas or ancient limestones formed in virtually the same ways. This kind of reasoning is used to interpret the origins of all types of ancient rocks, for all the known geological processes that form rocks seem to have been operating since the earth’s beginning.",
+        "source": {
+          "author": "William R. Keefer",
+          "title": "The Geologic Story of Yellowstone National Park",
+          "year": 1972,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/60574",
+          "basis": "us-government-work",
+          "gutenberg": 60574
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-013",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-mudpots",
+      "blank": "drier in late summer and early fall than they are from winter through early summer.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "drier in late summer and early fall than they are from winter through early summer."
+        },
+        {
+          "id": "B",
+          "text": "hotter in winter than they are in summer."
+        },
+        {
+          "id": "C",
+          "text": "wetter in late summer than at any other time of year."
+        },
+        {
+          "id": "D",
+          "text": "the same in every season, because their water comes from deep underground."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The mud depends on “rain and snow that fall upon the surface.” After the snow has melted and the dry months have passed, there is less water in it.",
+      "rationales": {
+        "B": "The text is about water and does not mention heat.",
+        "C": "“Commonly” wetter weather is not said to come in summer, and this place depends on rain and snow.",
+        "D": "The first sentence says that they differ “from season to season.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-usgs-mudpots",
+        "text": "Mudpot activity differs from season to season throughout the year because of the varying amounts of rain and snow that fall upon the surface to further moisten the mud. Accordingly, mudpots are commonly drier in late summer and early fall than they are from winter through early summer.",
+        "source": {
+          "author": "William R. Keefer",
+          "title": "The Geologic Story of Yellowstone National Park",
+          "year": 1972,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/60574",
+          "basis": "us-government-work",
+          "gutenberg": 60574
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-014",
+      "skillId": "rw-text-structure",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-snowfall",
+      "underline": "We frequently hear the question: “Why are there glaciers on Mount Rainier?”",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It gives an opinion that the author rejects."
+        },
+        {
+          "id": "B",
+          "text": "It introduces the topic that the text explains."
+        },
+        {
+          "id": "C",
+          "text": "It shows that scientists disagree about glaciers."
+        },
+        {
+          "id": "D",
+          "text": "It tells readers how many glaciers there are."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The rest of the text is the answer: more snow falls than melts, because of the height and the cold.",
+      "rationales": {
+        "A": "It is a question, and the author answers it.",
+        "C": "The question is asked by the public, and no disagreement follows.",
+        "D": "The question asks why and not how many."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usgs-snowfall",
+        "text": "We frequently hear the question: “Why are there glaciers on Mount Rainier?” A glacier forms wherever snowfall repeatedly exceeds melting over a period of years. Above 6,500-7,000 feet on Mount Rainier, more than 50 feet of snow falls each winter, and not all of it melts before the next winter. The survival of this snow from one year to the next depends partly on the cooler temperatures at the higher altitudes, and perhaps also on the somewhat deeper snowfalls there.",
+        "source": {
+          "author": "Dwight R. Crandell",
+          "title": "The Geologic Story of Mount Rainier",
+          "year": 1969,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/60234",
+          "basis": "us-government-work",
+          "gutenberg": 60234
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-015",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-santa-cruz",
+      "underline": "The greatest destruction occurred in areas where roads and elevated structures were built on unstable ground underlain by loose, unconsolidated soils.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It offers a reason for a puzzling pattern."
+        },
+        {
+          "id": "B",
+          "text": "It names one more city that suffered in the earthquake."
+        },
+        {
+          "id": "C",
+          "text": "It argues that the earthquake was weaker than reported."
+        },
+        {
+          "id": "D",
+          "text": "It proposes a way to make future buildings safer."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The mountains near the epicenter had little damage, and cities far away had a great deal. The last sentence explains why: the ground was loose.",
+      "rationales": {
+        "B": "It describes a kind of ground and not a city.",
+        "C": "The strength of the earthquake is not questioned.",
+        "D": "It says what happened and gives no advice."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usgs-santa-cruz",
+        "text": "The Loma Prieta earthquake of 1989 demonstrated a wide range of effects. The Santa Cruz mountains suffered little damage from the seismic waves, even though they were close to the epicenter. The central core of the city of Santa Cruz, about 24 kilometers (15 miles) away from the epicenter, was almost completely destroyed. More than 80 kilometers (50 miles) away, the cities of San Francisco and Oakland suffered selective but severe damage, including the loss of more than 40 lives. The greatest destruction occurred in areas where roads and elevated structures were built on unstable ground underlain by loose, unconsolidated soils.",
+        "source": {
+          "author": "Kaye M. Shedlock and Louis C. Pakiser",
+          "title": "Earthquakes",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/47340",
+          "basis": "us-government-work",
+          "gutenberg": 47340
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-016",
+      "skillId": "rw-text-structure",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-osceola",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It compares two mudflows and decides which was larger."
+        },
+        {
+          "id": "B",
+          "text": "It describes a volcano today and then predicts its future."
+        },
+        {
+          "id": "C",
+          "text": "It says that one idea answers two questions and then lays out that idea."
+        },
+        {
+          "id": "D",
+          "text": "It presents an old theory and then gives evidence against it."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The first sentence promises an explanation of the missing top that “also solves” where the mudflow came from. The other sentences tell the story step by step.",
+      "rationales": {
+        "A": "Only the Osceola Mudflow is described.",
+        "B": "The text is about the past.",
+        "D": "The author calls the explanation “our best.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usgs-osceola",
+        "text": "Our best explanation of how the former top of the volcano was removed also solves the problem of finding an adequate source of material for the Osceola Mudflow. Before 5,800 years ago, the topmost part of Mount Rainier probably consisted of rock that had been weakened by hot volcanic fumes and solutions and partly converted to clay. Then, this mass of weak rock was jostled off or pushed off by a volcanic explosion and slid down the northeast side of the volcano. One or more of these mighty avalanches of moist clay and rock resulted in the Osceola Mudflow.",
+        "source": {
+          "author": "Dwight R. Crandell",
+          "title": "The Geologic Story of Mount Rainier",
+          "year": 1969,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/60234",
+          "basis": "us-government-work",
+          "gutenberg": 60234
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-017",
+      "skillId": "rw-boundaries",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The first pencils were made of plain graphite; later makers mixed the graphite with clay, which let them control how dark the line would be.",
+      "blank": "graphite;",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "graphite and,"
+        },
+        {
+          "id": "B",
+          "text": "graphite;"
+        },
+        {
+          "id": "C",
+          "text": "graphite,"
+        },
+        {
+          "id": "D",
+          "text": "graphite"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "“The first pencils were made of plain graphite” is complete, and so is what follows. A semicolon joins the two.",
+      "rationales": {
+        "A": "A comma does not belong after “and” here.",
+        "C": "Both parts are complete sentences, and a comma is too weak to join them.",
+        "D": "Nothing marks the place where one sentence ends and the next begins."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-018",
+      "skillId": "rw-boundaries",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Three things are needed for a fire to burn: fuel, heat, and oxygen. Take away any one of them, and the fire will go out, which is why a blanket can smother flames.",
+      "blank": "burn: fuel, heat,",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "burn, fuel, heat,"
+        },
+        {
+          "id": "B",
+          "text": "burn; fuel, heat,"
+        },
+        {
+          "id": "C",
+          "text": "burn: fuel, heat,"
+        },
+        {
+          "id": "D",
+          "text": "burn fuel, heat,"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "“Three things are needed for a fire to burn” is a complete sentence. A colon can come after it and introduce the list.",
+      "rationales": {
+        "A": "The list has to be introduced by something stronger than a comma.",
+        "B": "A semicolon needs a complete sentence after it, and this is a list.",
+        "D": "This makes it sound as if the fire burns fuel, heat, and oxygen."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-019",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The herd of elephants that crosses the river each evening follows its oldest female, who remembers where water can still be found in very dry years.",
+      "blank": "follows",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "follow"
+        },
+        {
+          "id": "B",
+          "text": "follows"
+        },
+        {
+          "id": "C",
+          "text": "are following"
+        },
+        {
+          "id": "D",
+          "text": "have followed"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "The subject is “herd,” which is singular. “Of elephants” and “that crosses the river” only describe it.",
+      "rationales": {
+        "A": "This would be right for “elephants,” but “elephants” is not the subject.",
+        "C": "This would need a plural subject, and “herd” is singular.",
+        "D": "The subject is one herd."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-020",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Carved from a single block of marble and more than 16 feet tall, Michelangelo’s David was placed in a public square in Florence in 1504, and crowds came to see it at once.",
+      "blank": "Michelangelo’s David was placed in a public square",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Michelangelo’s David was placed in a public square"
+        },
+        {
+          "id": "B",
+          "text": "Michelangelo placed David in a public square"
+        },
+        {
+          "id": "C",
+          "text": "a public square was where Michelangelo’s David stood"
+        },
+        {
+          "id": "D",
+          "text": "there stood in a public square Michelangelo’s David"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The statue is what was “carved from a single block.” So the statue has to come right after the comma.",
+      "rationales": {
+        "B": "This says that Michelangelo was carved from marble.",
+        "C": "This says that the square was carved from marble.",
+        "D": "The opening words should be followed at once by what they describe."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-021",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "Sea otters eat sea urchins, and sea urchins eat kelp. As a result, when otters disappear from a stretch of coast, the kelp there often disappears too.",
+      "blank": "As a result,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nevertheless,"
+        },
+        {
+          "id": "B",
+          "text": "For example,"
+        },
+        {
+          "id": "C",
+          "text": "Likewise,"
+        },
+        {
+          "id": "D",
+          "text": "As a result,"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "With no otters, there are more urchins, and more urchins eat more kelp. The first sentence gives the cause.",
+      "rationales": {
+        "A": "The second sentence follows from the first and is not surprising after it.",
+        "B": "The second sentence is what follows and not a case of otters eating urchins.",
+        "C": "The second sentence is a result and not a second case that is similar."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-022",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Early sailors could find how far north or south they were by the height of the sun. On the other hand, finding how far east or west they were took a clock that kept good time at sea, and nobody had one until the 1700s.",
+      "blank": "On the other hand,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "On the other hand,"
+        },
+        {
+          "id": "B",
+          "text": "In addition,"
+        },
+        {
+          "id": "C",
+          "text": "For this reason,"
+        },
+        {
+          "id": "D",
+          "text": "In particular,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "One measurement was easy, and the other was hard. The transition has to mark the difference.",
+      "rationales": {
+        "B": "The second task is not one more thing that was easy but a harder one.",
+        "C": "The ease of the first task did not cause the difficulty of the second.",
+        "D": "The second sentence is not a detail of the first."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-023",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Bristlecone pines grow high in the mountains of the western United States.\n• Some of them are more than 4,000 years old.\n• Scientists use a thin, hollow drill to take a core from the trunk.\n• The core is about as wide as a pencil, and the hole does not kill the tree.\n• Each ring in the core stands for one year of growth.",
+      "stem": "The student wants to explain how scientists learned the age of a tree without cutting it down. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Some bristlecone pines, which grow in the mountains of the western United States, are more than 4,000 years old."
+        },
+        {
+          "id": "B",
+          "text": "Taking a core that is as wide as a pencil does not kill a bristlecone pine."
+        },
+        {
+          "id": "C",
+          "text": "Scientists drill a thin core from the trunk of a bristlecone pine and count its rings, one for each year."
+        },
+        {
+          "id": "D",
+          "text": "Each ring in a bristlecone pine stands for one year, so a tree with many rings is very old."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "The goal has two parts: how the age is found, and how the tree is spared. Drilling a thin core and counting the rings covers both.",
+      "rationales": {
+        "A": "This gives the age and not the method.",
+        "B": "This tells part of the method and leaves out how the age is found.",
+        "D": "This does not say how the rings are seen in a living tree."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-024",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Mars has two moons, Phobos and Deimos.\n• Both were discovered by Asaph Hall in 1877.\n• Phobos is about 14 miles across.\n• Deimos is about 8 miles across.\n• Phobos circles Mars about three times a day.",
+      "stem": "The student wants to compare the sizes of the two moons of Mars. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Phobos, which is about 14 miles across, is larger than Deimos, which is about 8 miles across."
+        },
+        {
+          "id": "B",
+          "text": "Phobos and Deimos, the two moons of Mars, were both discovered by Asaph Hall in 1877."
+        },
+        {
+          "id": "C",
+          "text": "Phobos is about 14 miles across and circles Mars about three times a day."
+        },
+        {
+          "id": "D",
+          "text": "Mars has two moons, and both of them are very small."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "A comparison of sizes needs the size of each moon and a word such as “larger.”",
+      "rationales": {
+        "B": "This is about their discovery.",
+        "C": "This leaves out Deimos.",
+        "D": "This does not say how the two compare with each other."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s12-025",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Many people believe that Thomas Edison invented the light bulb by himself.\n• Joseph Swan showed an electric lamp in England in the late 1870s.\n• Edison’s laboratory in New Jersey had a large team of workers.\n• The team tested thousands of materials for the thin thread in the bulb.\n• Lewis Latimer patented a better way to make the threads in 1882.",
+      "stem": "The student wants to use an example to challenge the idea that inventions come from a single person. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Thomas Edison’s laboratory in New Jersey tested thousands of materials for the light bulb."
+        },
+        {
+          "id": "B",
+          "text": "Many people believe that Thomas Edison invented the light bulb by himself."
+        },
+        {
+          "id": "C",
+          "text": "Lewis Latimer, who patented a better way to make threads for light bulbs in 1882, deserves to be better known."
+        },
+        {
+          "id": "D",
+          "text": "The light bulb is often credited to Edison alone, but Swan, Latimer, and a large team in New Jersey all helped to develop it."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The goal needs an example and a challenge. This choice names the common belief and then the people whom it leaves out.",
+      "rationales": {
+        "A": "This praises hard work and does not challenge the idea directly.",
+        "B": "This states the idea and does not challenge it.",
+        "C": "This makes a different point, about one other person."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-wic-001",
       "skillId": "rw-words-in-context",
       "difficulty": "medium",

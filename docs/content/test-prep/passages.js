@@ -343,6 +343,20 @@ const farmComputers = government(
   "U.S. Department of Agriculture",
   59316,
 );
+const porter = government(
+  "Charles W. Porter III",
+  "Fort Raleigh National Historic Site, North Carolina",
+  1965,
+  "National Park Service",
+  58610,
+);
+const mattes = government(
+  "Merrill J. Mattes",
+  "Scotts Bluff National Monument, Nebraska",
+  1961,
+  "National Park Service",
+  58922,
+);
 const mansfield = source(
   "Katherine Mansfield",
   "The Garden Party, and Other Stories",
@@ -1769,5 +1783,95 @@ export const passages = [
       "The following text is from Robert S. Ball's 1885 book The Story of the Heavens. Ball is describing a picture of an imaginary volcano on the moon. A rampart is a wall.",
     text: "We shall now attempt to account for the formation of the lunar craters. The most probable views on the subject seem to be those which have been set forth by Mr. Nasmyth . . . . The eruption is here shown in the fulness of its energy, when the internal forces are hurling forth ashes or stones which fall at a considerable distance from the vent. The materials thus accumulated constitute the rampart surrounding the crater.",
     source: ballHeavens,
+  },
+  {
+    id: "tp-p-nps-raleigh-houses",
+    text: "As has been indicated, the house sites of the colonists have never been found. They are described as having been decent dwelling houses near the fort and “about” the fort. They were probably built on the ground without basements or firm footings. This would explain the difficulty of finding traces of them. The location of the fort entrance on the west side would suggest that the main settlement lay west of that point, toward the upper end of the island. A more precise statement than this cannot be made at the present time.",
+    source: porter,
+  },
+  {
+    id: "tp-p-nps-trenches",
+    text: 'The highlight of archeological discoveries at Jamestown is undoubtedly the long-forgotten buildings themselves, ranging from mansions to simple cottages. Since no accurate map of 17th-century "James Citty" is known to survive, and as only a few land tracts, often difficult to adjust to the ground, have come down to us, archeologists found that the best way to discover evidence was to cast a network of exploratory trenches over the area of habitation.',
+    source: cotter,
+  },
+  {
+    id: "tp-p-usgs-gradient",
+    text: "Many stretches of the main river valleys in Yellowstone are broad and flat bottomed. In these, the stream gradients range from about 10 to 30 feet per mile, and there is little erosion going on at present (Hayden Valley is a good example, fig. 4). But here and there the gradients are steeper, and the valleys are narrow and rugged. In some places these streams drop 50 or even 100 feet per mile, and the fast-moving waters have carved deep V-shaped gorges.",
+    source: keefer,
+  },
+  {
+    id: "tp-p-usgs-boulders",
+    text: "A melt-water stream generally deposits coarse material wherever the slope of the valley floor decreases and the stream loses some of its velocity and carrying power. Only a flood may move the boulders farther downstream. However, the current carries fine material far downstream to deposit it in lakes, in Puget Sound, or in the Pacific Ocean. The Puyallup River, for example, is still very muddy where it enters Puget Sound at Tacoma, more than 40 miles from its source in the glaciers on Mount Rainier.",
+    source: crandell,
+  },
+  {
+    id: "tp-p-nps-gold-rush",
+    text: "The California gold rush of 1849 and ensuing years, in addition to being on a much larger scale, was entirely different in character from the earlier Oregon migration. Oregon travelers were families, seeking farms; most of the California emigrants were young men, unmarried or unaccompanied by wives, who were seeking a quick fortune. Young women who did make the hazardous journey were besieged with suitors. There were weddings and honeymoons on the trail. There are also records of gold rush babies born in wagon beds.",
+    source: mattes,
+  },
+  {
+    id: "tp-p-nps-landmarks",
+    text: "Today the hills of the North Platte Valley are not accounted among the scenic wonders of the United States; in Oregon Trail days, to emigrants who had been bored with the flatness and drabness of the Platte scenery, and who would be too exhausted later to appreciate the grandeur of the Rocky Mountains, the landmarks along the Platte had a captivating charm. Courthouse Rock and Chimney Rock were the appetizers; Scotts Bluff was the grand climax.",
+    source: mattes,
+  },
+  {
+    id: "tp-p-nps-guidebooks",
+    text: "The emigrant guidebooks—Hastings, Fremont, Joseph Ware, and others—were usually adequate as a rough index to the whereabouts of obvious landmarks and choice campsites, but they were deficient in sound advice to the tenderfoot. It wasn’t always possible to reach a good campsite, and then one had to camp out on the prairie, conserving the precious water supply and eating a cold supper.",
+    source: mattes,
+  },
+  {
+    id: "tp-p-usgs-mudpots",
+    text: "Mudpot activity differs from season to season throughout the year because of the varying amounts of rain and snow that fall upon the surface to further moisten the mud. Accordingly, mudpots are commonly drier in late summer and early fall than they are from winter through early summer.",
+    source: keefer,
+  },
+  {
+    id: "tp-p-usgs-ice-mountain",
+    text: "For the next 10,000 years, the ice thickened and spread out over more and more of the Park area. The mass centered over the Yellowstone Lake basin grew to a depth of 3,000 feet or more and dominated the entire scene; it formed a broad “mountain” of ice which became so high that it caused more snow to fall upon itself and was cold enough to prevent much of this snow from melting. Eventually the Pinedale glaciers covered about 90 percent of Yellowstone.",
+    source: keefer,
+  },
+  {
+    id: "tp-p-usgs-snowfall",
+    text: "We frequently hear the question: “Why are there glaciers on Mount Rainier?” A glacier forms wherever snowfall repeatedly exceeds melting over a period of years. Above 6,500-7,000 feet on Mount Rainier, more than 50 feet of snow falls each winter, and not all of it melts before the next winter. The survival of this snow from one year to the next depends partly on the cooler temperatures at the higher altitudes, and perhaps also on the somewhat deeper snowfalls there.",
+    source: crandell,
+  },
+  {
+    id: "tp-p-nps-planters",
+    text: "In the year 1587, Sir Walter Raleigh organized another colonial expedition consisting of 150 persons. Its truer colonizing character was evidenced by the significant facts that, unlike the expedition of 1585, this one included women and children, and the men were called “planters.” Its government was also less military, since the direction of the enterprise in Virginia was to be in the hands of a syndicate of sub-patentees—a governor and 12 assistants whom Raleigh incorporated as the “Governor and Assistants of the Citie of Ralegh in Virginia.”",
+    source: porter,
+  },
+  {
+    id: "tp-p-nps-carpenters",
+    text: "Excavated artifacts reveal that the Jamestown colonists built their houses in the same style as those they knew in England, insofar as local materials permitted. There were differences, however, for they were in a land replete with vast forests and untapped natural resources close at hand which they used to advantage. The Virginia known to the first settlers was a carpenter's paradise, and consequently the early buildings were the work of artisans in wood. The first rude shelters, the split-wood fencing, the clapboard roof, puncheon floors, cupboards, benches, stools, and wood plows are all examples of skilled working with wood.",
+    source: cotter,
+  },
+  {
+    id: "tp-p-nps-spoons",
+    text: 'Types of spoons excavated include seal-heads, slipped ends, "puritans," and trifids. The majority were made of either pewter or latten metal (a brasslike alloy), although 3 in the collection were made of silver. The earliest spoons found have rounded bowls and 6-sided stems (handles), whereas those made after 1650 usually have oval bowls and flat, 4-sided handles. One of the silver spoons, with rounded bowl and slipped end, bears the initials of its owner, "WC/E," on the slipped end of the handle. This spoon appears to have been made between 1600 and 1625, and is still in excellent condition.',
+    source: cotter,
+  },
+  {
+    id: "tp-p-usgs-santa-cruz",
+    text: "The Loma Prieta earthquake of 1989 demonstrated a wide range of effects. The Santa Cruz mountains suffered little damage from the seismic waves, even though they were close to the epicenter. The central core of the city of Santa Cruz, about 24 kilometers (15 miles) away from the epicenter, was almost completely destroyed. More than 80 kilometers (50 miles) away, the cities of San Francisco and Oakland suffered selective but severe damage, including the loss of more than 40 lives. The greatest destruction occurred in areas where roads and elevated structures were built on unstable ground underlain by loose, unconsolidated soils.",
+    source: shedlock,
+  },
+  {
+    id: "tp-p-usgs-plug",
+    text: "When a composite volcano becomes dormant, erosion begins to destroy the cone. As the cone is stripped away, the hardened magma filling the conduit (the volcanic plug) and fissures (the dikes) becomes exposed, and it too is slowly reduced by erosion. Finally, all that remains is the plug and dike complex projecting above the land surface--a telltale remnant of the vanished volcano.",
+    source: tilling,
+  },
+  {
+    id: "tp-p-usgs-stromboli",
+    text: 'Near the island of Vulcano, the volcano Stromboli has been in a state of nearly continuous, mild eruption since early Roman times. At night, sailors in the Mediterranean can see the glow from the fiery molten material that is hurled into the air. Very appropriately, Stromboli has been called "the lighthouse of the Mediterranean."',
+    source: tilling,
+  },
+  {
+    id: "tp-p-usgs-osceola",
+    text: "Our best explanation of how the former top of the volcano was removed also solves the problem of finding an adequate source of material for the Osceola Mudflow. Before 5,800 years ago, the topmost part of Mount Rainier probably consisted of rock that had been weakened by hot volcanic fumes and solutions and partly converted to clay. Then, this mass of weak rock was jostled off or pushed off by a volcanic explosion and slid down the northeast side of the volcano. One or more of these mighty avalanches of moist clay and rock resulted in the Osceola Mudflow.",
+    source: crandell,
+  },
+  {
+    id: "tp-p-usgs-present",
+    text: "Geologists believe that “the present is the key to the past.” After observing lava erupting from a present-day volcano or limestone forming in marine waters, we infer that similar types of ancient lavas or ancient limestones formed in virtually the same ways. This kind of reasoning is used to interpret the origins of all types of ancient rocks, for all the known geological processes that form rocks seem to have been operating since the earth’s beginning.",
+    source: keefer,
   },
 ];
