@@ -11692,6 +11692,4358 @@
       "sectionId": "math",
       "domainId": "math-geometry-trig",
       "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-001",
+      "skillId": "math-linear-functions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "−1/2"
+        },
+        {
+          "id": "B",
+          "text": "−2"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "This divides the change in x by the change in y.",
+        "C": "The line falls from left to right, so its slope is negative.",
+        "D": "This is the y-coordinate of the y-intercept."
+      },
+      "stem": "The graph of a linear function is shown. What is the slope of the graph?",
+      "figure": {
+        "type": "plot",
+        "alt": "A line that falls from left to right. It passes through (0, 4) and (6, 1).",
+        "x": {
+          "min": -2,
+          "max": 8,
+          "step": 1
+        },
+        "y": {
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "lines": [
+          {
+            "points": [
+              [
+                -2,
+                5
+              ],
+              [
+                8,
+                0
+              ]
+            ]
+          }
+        ],
+        "points": [
+          [
+            0,
+            4
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "explanation": "The line passes through (0, 4) and (6, 1), so its slope is (1 − 4)/(6 − 0) = −1/2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-002",
+      "skillId": "math-linear-systems",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "The graph shows the two lines of a system of linear equations. The solution to the system is (x, y). What is the value of x + y?",
+      "figure": {
+        "type": "plot",
+        "alt": "Two lines. One rises from (−1, −2) through (3, 2). The other falls from (0, 5) through (3, 2) to (5, 0).",
+        "x": {
+          "min": -2,
+          "max": 7,
+          "step": 1
+        },
+        "y": {
+          "min": -3,
+          "max": 6,
+          "step": 1
+        },
+        "lines": [
+          {
+            "points": [
+              [
+                -2,
+                -3
+              ],
+              [
+                7,
+                6
+              ]
+            ]
+          },
+          {
+            "points": [
+              [
+                -1,
+                6
+              ],
+              [
+                7,
+                -2
+              ]
+            ]
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "5"
+      ],
+      "explanation": "The solution is the point where the lines cross, (3, 2). So x + y = 3 + 2 = 5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-003",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3x + 4y = 12"
+        },
+        {
+          "id": "B",
+          "text": "4x − 3y = −12"
+        },
+        {
+          "id": "C",
+          "text": "3x − 4y = 12"
+        },
+        {
+          "id": "D",
+          "text": "3x − 4y = −12"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This line crosses the x-axis at (4, 0).",
+        "B": "This line crosses the axes at (−3, 0) and (0, 4).",
+        "C": "This line crosses the axes at (4, 0) and (0, −3)."
+      },
+      "stem": "Line m is shown in the xy-plane. Which equation defines line m?",
+      "figure": {
+        "type": "plot",
+        "alt": "A line that rises from left to right. It crosses the x-axis at (−4, 0) and the y-axis at (0, 3).",
+        "x": {
+          "min": -6,
+          "max": 4,
+          "step": 1
+        },
+        "y": {
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "lines": [
+          {
+            "points": [
+              [
+                -6,
+                -1.5
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          }
+        ],
+        "points": [
+          [
+            -4,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      },
+      "explanation": "Check both intercepts. In 3x − 4y = −12, y = 0 gives x = −4, and x = 0 gives y = 3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-004",
+      "skillId": "math-linear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The tank holds 60 gallons when the drain is opened."
+        },
+        {
+          "id": "B",
+          "text": "The water drains at a rate of 12 gallons per minute."
+        },
+        {
+          "id": "C",
+          "text": "The tank is empty 12 minutes after the drain is opened."
+        },
+        {
+          "id": "D",
+          "text": "The tank holds 12 gallons when the drain is closed."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This describes the point where the graph meets the y-axis.",
+        "B": "The rate is 60/12 = 5 gallons per minute, which is the size of the slope.",
+        "D": "At this point the amount of water is 0 gallons, and 12 is a number of minutes."
+      },
+      "stem": "The graph shows the amount of water y, in gallons, in a tank x minutes after a drain is opened. Which statement is the best interpretation of the point where the graph meets the x-axis?",
+      "figure": {
+        "type": "plot",
+        "alt": "A line segment that falls from (0, 60) to (12, 0).",
+        "x": {
+          "min": 0,
+          "max": 14,
+          "step": 2,
+          "label": "Time (minutes)"
+        },
+        "y": {
+          "min": 0,
+          "max": 70,
+          "step": 10,
+          "label": "Water (gallons)"
+        },
+        "lines": [
+          {
+            "points": [
+              [
+                0,
+                60
+              ],
+              [
+                12,
+                0
+              ]
+            ]
+          }
+        ],
+        "points": [
+          [
+            0,
+            60
+          ],
+          [
+            12,
+            0
+          ]
+        ]
+      },
+      "explanation": "The graph meets the x-axis at (12, 0). After 12 minutes, there are 0 gallons in the tank.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-005",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "−3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the value of x where the minimum occurs.",
+        "C": "This is f(0).",
+        "D": "The graph goes below the x-axis, so f(x) takes negative values."
+      },
+      "stem": "The graph of the quadratic function f is shown. What is the minimum value of f(x)?",
+      "figure": {
+        "type": "plot",
+        "alt": "A parabola that opens up. Its lowest point is (2, −3), and it crosses the y-axis at (0, 1).",
+        "x": {
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "min": -4,
+          "max": 6,
+          "step": 1
+        },
+        "points": [
+          [
+            2,
+            -3
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                -1,
+                6
+              ],
+              [
+                -0.95,
+                5.7025
+              ],
+              [
+                -0.9,
+                5.41
+              ],
+              [
+                -0.85,
+                5.1225
+              ],
+              [
+                -0.8,
+                4.84
+              ],
+              [
+                -0.75,
+                4.5625
+              ],
+              [
+                -0.7,
+                4.29
+              ],
+              [
+                -0.65,
+                4.0225
+              ],
+              [
+                -0.6,
+                3.76
+              ],
+              [
+                -0.55,
+                3.5025
+              ],
+              [
+                -0.5,
+                3.25
+              ],
+              [
+                -0.45,
+                3.0025
+              ],
+              [
+                -0.4,
+                2.76
+              ],
+              [
+                -0.35,
+                2.5225
+              ],
+              [
+                -0.3,
+                2.29
+              ],
+              [
+                -0.25,
+                2.0625
+              ],
+              [
+                -0.2,
+                1.84
+              ],
+              [
+                -0.15,
+                1.6225
+              ],
+              [
+                -0.1,
+                1.41
+              ],
+              [
+                -0.05,
+                1.2025
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0.05,
+                0.8025
+              ],
+              [
+                0.1,
+                0.61
+              ],
+              [
+                0.15,
+                0.4225
+              ],
+              [
+                0.2,
+                0.24
+              ],
+              [
+                0.25,
+                0.0625
+              ],
+              [
+                0.3,
+                -0.11
+              ],
+              [
+                0.35,
+                -0.2775
+              ],
+              [
+                0.4,
+                -0.44
+              ],
+              [
+                0.45,
+                -0.5975
+              ],
+              [
+                0.5,
+                -0.75
+              ],
+              [
+                0.55,
+                -0.8975
+              ],
+              [
+                0.6,
+                -1.04
+              ],
+              [
+                0.65,
+                -1.1775
+              ],
+              [
+                0.7,
+                -1.31
+              ],
+              [
+                0.75,
+                -1.4375
+              ],
+              [
+                0.8,
+                -1.56
+              ],
+              [
+                0.85,
+                -1.6775
+              ],
+              [
+                0.9,
+                -1.79
+              ],
+              [
+                0.95,
+                -1.8975
+              ],
+              [
+                1,
+                -2
+              ],
+              [
+                1.05,
+                -2.0975
+              ],
+              [
+                1.1,
+                -2.19
+              ],
+              [
+                1.15,
+                -2.2775
+              ],
+              [
+                1.2,
+                -2.36
+              ],
+              [
+                1.25,
+                -2.4375
+              ],
+              [
+                1.3,
+                -2.51
+              ],
+              [
+                1.35,
+                -2.5775
+              ],
+              [
+                1.4,
+                -2.64
+              ],
+              [
+                1.45,
+                -2.6975
+              ],
+              [
+                1.5,
+                -2.75
+              ],
+              [
+                1.55,
+                -2.7975
+              ],
+              [
+                1.6,
+                -2.84
+              ],
+              [
+                1.65,
+                -2.8775
+              ],
+              [
+                1.7,
+                -2.91
+              ],
+              [
+                1.75,
+                -2.9375
+              ],
+              [
+                1.8,
+                -2.96
+              ],
+              [
+                1.85,
+                -2.9775
+              ],
+              [
+                1.9,
+                -2.99
+              ],
+              [
+                1.95,
+                -2.9975
+              ],
+              [
+                2,
+                -3
+              ],
+              [
+                2.05,
+                -2.9975
+              ],
+              [
+                2.1,
+                -2.99
+              ],
+              [
+                2.15,
+                -2.9775
+              ],
+              [
+                2.2,
+                -2.96
+              ],
+              [
+                2.25,
+                -2.9375
+              ],
+              [
+                2.3,
+                -2.91
+              ],
+              [
+                2.35,
+                -2.8775
+              ],
+              [
+                2.4,
+                -2.84
+              ],
+              [
+                2.45,
+                -2.7975
+              ],
+              [
+                2.5,
+                -2.75
+              ],
+              [
+                2.55,
+                -2.6975
+              ],
+              [
+                2.6,
+                -2.64
+              ],
+              [
+                2.65,
+                -2.5775
+              ],
+              [
+                2.7,
+                -2.51
+              ],
+              [
+                2.75,
+                -2.4375
+              ],
+              [
+                2.8,
+                -2.36
+              ],
+              [
+                2.85,
+                -2.2775
+              ],
+              [
+                2.9,
+                -2.19
+              ],
+              [
+                2.95,
+                -2.0975
+              ],
+              [
+                3,
+                -2
+              ],
+              [
+                3.05,
+                -1.8975
+              ],
+              [
+                3.1,
+                -1.79
+              ],
+              [
+                3.15,
+                -1.6775
+              ],
+              [
+                3.2,
+                -1.56
+              ],
+              [
+                3.25,
+                -1.4375
+              ],
+              [
+                3.3,
+                -1.31
+              ],
+              [
+                3.35,
+                -1.1775
+              ],
+              [
+                3.4,
+                -1.04
+              ],
+              [
+                3.45,
+                -0.8975
+              ],
+              [
+                3.5,
+                -0.75
+              ],
+              [
+                3.55,
+                -0.5975
+              ],
+              [
+                3.6,
+                -0.44
+              ],
+              [
+                3.65,
+                -0.2775
+              ],
+              [
+                3.7,
+                -0.11
+              ],
+              [
+                3.75,
+                0.0625
+              ],
+              [
+                3.8,
+                0.24
+              ],
+              [
+                3.85,
+                0.4225
+              ],
+              [
+                3.9,
+                0.61
+              ],
+              [
+                3.95,
+                0.8025
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4.05,
+                1.2025
+              ],
+              [
+                4.1,
+                1.41
+              ],
+              [
+                4.15,
+                1.6225
+              ],
+              [
+                4.2,
+                1.84
+              ],
+              [
+                4.25,
+                2.0625
+              ],
+              [
+                4.3,
+                2.29
+              ],
+              [
+                4.35,
+                2.5225
+              ],
+              [
+                4.4,
+                2.76
+              ],
+              [
+                4.45,
+                3.0025
+              ],
+              [
+                4.5,
+                3.25
+              ],
+              [
+                4.55,
+                3.5025
+              ],
+              [
+                4.6,
+                3.76
+              ],
+              [
+                4.65,
+                4.0225
+              ],
+              [
+                4.7,
+                4.29
+              ],
+              [
+                4.75,
+                4.5625
+              ],
+              [
+                4.8,
+                4.84
+              ],
+              [
+                4.85,
+                5.1225
+              ],
+              [
+                4.9,
+                5.41
+              ],
+              [
+                4.95,
+                5.7025
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "explanation": "The lowest point of the graph is (2, −3). The minimum value of f(x) is the y-coordinate, −3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-006",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "f(x) = (x − 1)(x + 5)"
+        },
+        {
+          "id": "B",
+          "text": "f(x) = (x − 2)² + 9"
+        },
+        {
+          "id": "C",
+          "text": "f(x) = (x + 1)(x − 5)"
+        },
+        {
+          "id": "D",
+          "text": "f(x) = −(x + 1)(x − 5)"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The zeros of this function are 1 and −5.",
+        "B": "The lowest point of this graph is (2, 9).",
+        "D": "This parabola opens down."
+      },
+      "stem": "Which equation defines the quadratic function f shown in the graph?",
+      "figure": {
+        "type": "plot",
+        "alt": "A parabola that opens up. It crosses the x-axis at (−1, 0) and (5, 0) and the y-axis at (0, −5). Its lowest point is (2, −9).",
+        "x": {
+          "min": -3,
+          "max": 7,
+          "step": 1
+        },
+        "y": {
+          "min": -10,
+          "max": 8,
+          "step": 2
+        },
+        "points": [
+          [
+            -1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            -5
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                -2,
+                7
+              ],
+              [
+                -1.9333,
+                6.4711
+              ],
+              [
+                -1.8667,
+                5.9511
+              ],
+              [
+                -1.8,
+                5.44
+              ],
+              [
+                -1.7333,
+                4.9378
+              ],
+              [
+                -1.6667,
+                4.4444
+              ],
+              [
+                -1.6,
+                3.96
+              ],
+              [
+                -1.5333,
+                3.4844
+              ],
+              [
+                -1.4667,
+                3.0178
+              ],
+              [
+                -1.4,
+                2.56
+              ],
+              [
+                -1.3333,
+                2.1111
+              ],
+              [
+                -1.2667,
+                1.6711
+              ],
+              [
+                -1.2,
+                1.24
+              ],
+              [
+                -1.1333,
+                0.8178
+              ],
+              [
+                -1.0667,
+                0.4044
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                -0.9333,
+                -0.3956
+              ],
+              [
+                -0.8667,
+                -0.7822
+              ],
+              [
+                -0.8,
+                -1.16
+              ],
+              [
+                -0.7333,
+                -1.5289
+              ],
+              [
+                -0.6667,
+                -1.8889
+              ],
+              [
+                -0.6,
+                -2.24
+              ],
+              [
+                -0.5333,
+                -2.5822
+              ],
+              [
+                -0.4667,
+                -2.9156
+              ],
+              [
+                -0.4,
+                -3.24
+              ],
+              [
+                -0.3333,
+                -3.5556
+              ],
+              [
+                -0.2667,
+                -3.8622
+              ],
+              [
+                -0.2,
+                -4.16
+              ],
+              [
+                -0.1333,
+                -4.4489
+              ],
+              [
+                -0.0667,
+                -4.7289
+              ],
+              [
+                0,
+                -5
+              ],
+              [
+                0.0667,
+                -5.2622
+              ],
+              [
+                0.1333,
+                -5.5156
+              ],
+              [
+                0.2,
+                -5.76
+              ],
+              [
+                0.2667,
+                -5.9956
+              ],
+              [
+                0.3333,
+                -6.2222
+              ],
+              [
+                0.4,
+                -6.44
+              ],
+              [
+                0.4667,
+                -6.6489
+              ],
+              [
+                0.5333,
+                -6.8489
+              ],
+              [
+                0.6,
+                -7.04
+              ],
+              [
+                0.6667,
+                -7.2222
+              ],
+              [
+                0.7333,
+                -7.3956
+              ],
+              [
+                0.8,
+                -7.56
+              ],
+              [
+                0.8667,
+                -7.7156
+              ],
+              [
+                0.9333,
+                -7.8622
+              ],
+              [
+                1,
+                -8
+              ],
+              [
+                1.0667,
+                -8.1289
+              ],
+              [
+                1.1333,
+                -8.2489
+              ],
+              [
+                1.2,
+                -8.36
+              ],
+              [
+                1.2667,
+                -8.4622
+              ],
+              [
+                1.3333,
+                -8.5556
+              ],
+              [
+                1.4,
+                -8.64
+              ],
+              [
+                1.4667,
+                -8.7156
+              ],
+              [
+                1.5333,
+                -8.7822
+              ],
+              [
+                1.6,
+                -8.84
+              ],
+              [
+                1.6667,
+                -8.8889
+              ],
+              [
+                1.7333,
+                -8.9289
+              ],
+              [
+                1.8,
+                -8.96
+              ],
+              [
+                1.8667,
+                -8.9822
+              ],
+              [
+                1.9333,
+                -8.9956
+              ],
+              [
+                2,
+                -9
+              ],
+              [
+                2.0667,
+                -8.9956
+              ],
+              [
+                2.1333,
+                -8.9822
+              ],
+              [
+                2.2,
+                -8.96
+              ],
+              [
+                2.2667,
+                -8.9289
+              ],
+              [
+                2.3333,
+                -8.8889
+              ],
+              [
+                2.4,
+                -8.84
+              ],
+              [
+                2.4667,
+                -8.7822
+              ],
+              [
+                2.5333,
+                -8.7156
+              ],
+              [
+                2.6,
+                -8.64
+              ],
+              [
+                2.6667,
+                -8.5556
+              ],
+              [
+                2.7333,
+                -8.4622
+              ],
+              [
+                2.8,
+                -8.36
+              ],
+              [
+                2.8667,
+                -8.2489
+              ],
+              [
+                2.9333,
+                -8.1289
+              ],
+              [
+                3,
+                -8
+              ],
+              [
+                3.0667,
+                -7.8622
+              ],
+              [
+                3.1333,
+                -7.7156
+              ],
+              [
+                3.2,
+                -7.56
+              ],
+              [
+                3.2667,
+                -7.3956
+              ],
+              [
+                3.3333,
+                -7.2222
+              ],
+              [
+                3.4,
+                -7.04
+              ],
+              [
+                3.4667,
+                -6.8489
+              ],
+              [
+                3.5333,
+                -6.6489
+              ],
+              [
+                3.6,
+                -6.44
+              ],
+              [
+                3.6667,
+                -6.2222
+              ],
+              [
+                3.7333,
+                -5.9956
+              ],
+              [
+                3.8,
+                -5.76
+              ],
+              [
+                3.8667,
+                -5.5156
+              ],
+              [
+                3.9333,
+                -5.2622
+              ],
+              [
+                4,
+                -5
+              ],
+              [
+                4.0667,
+                -4.7289
+              ],
+              [
+                4.1333,
+                -4.4489
+              ],
+              [
+                4.2,
+                -4.16
+              ],
+              [
+                4.2667,
+                -3.8622
+              ],
+              [
+                4.3333,
+                -3.5556
+              ],
+              [
+                4.4,
+                -3.24
+              ],
+              [
+                4.4667,
+                -2.9156
+              ],
+              [
+                4.5333,
+                -2.5822
+              ],
+              [
+                4.6,
+                -2.24
+              ],
+              [
+                4.6667,
+                -1.8889
+              ],
+              [
+                4.7333,
+                -1.5289
+              ],
+              [
+                4.8,
+                -1.16
+              ],
+              [
+                4.8667,
+                -0.7822
+              ],
+              [
+                4.9333,
+                -0.3956
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5.0667,
+                0.4044
+              ],
+              [
+                5.1333,
+                0.8178
+              ],
+              [
+                5.2,
+                1.24
+              ],
+              [
+                5.2667,
+                1.6711
+              ],
+              [
+                5.3333,
+                2.1111
+              ],
+              [
+                5.4,
+                2.56
+              ],
+              [
+                5.4667,
+                3.0178
+              ],
+              [
+                5.5333,
+                3.4844
+              ],
+              [
+                5.6,
+                3.96
+              ],
+              [
+                5.6667,
+                4.4444
+              ],
+              [
+                5.7333,
+                4.9378
+              ],
+              [
+                5.8,
+                5.44
+              ],
+              [
+                5.8667,
+                5.9511
+              ],
+              [
+                5.9333,
+                6.4711
+              ],
+              [
+                6,
+                7
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "explanation": "The graph crosses the x-axis at −1 and 5, so x + 1 and x − 5 are factors. It opens up, and f(0) = (1)(−5) = −5 matches the graph.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-007",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The graph of y = f(x) + 5 is shown, where f is an exponential function. What is the value of f(0)?",
+      "figure": {
+        "type": "plot",
+        "alt": "A curve that falls from left to right and levels off just above y = 5. It crosses the y-axis at (0, 8).",
+        "x": {
+          "min": -2,
+          "max": 8,
+          "step": 1
+        },
+        "y": {
+          "min": 0,
+          "max": 14,
+          "step": 1
+        },
+        "points": [
+          [
+            0,
+            8
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                -1.4,
+                12.917
+              ],
+              [
+                -1.3217,
+                12.4986
+              ],
+              [
+                -1.2433,
+                12.1023
+              ],
+              [
+                -1.165,
+                11.727
+              ],
+              [
+                -1.0867,
+                11.3715
+              ],
+              [
+                -1.0083,
+                11.0348
+              ],
+              [
+                -0.93,
+                10.7158
+              ],
+              [
+                -0.8517,
+                10.4138
+              ],
+              [
+                -0.7733,
+                10.1276
+              ],
+              [
+                -0.695,
+                9.8567
+              ],
+              [
+                -0.6167,
+                9.6
+              ],
+              [
+                -0.5383,
+                9.3569
+              ],
+              [
+                -0.46,
+                9.1266
+              ],
+              [
+                -0.3817,
+                8.9085
+              ],
+              [
+                -0.3033,
+                8.702
+              ],
+              [
+                -0.225,
+                8.5063
+              ],
+              [
+                -0.1467,
+                8.321
+              ],
+              [
+                -0.0683,
+                8.1455
+              ],
+              [
+                0.01,
+                7.9793
+              ],
+              [
+                0.0883,
+                7.8218
+              ],
+              [
+                0.1667,
+                7.6727
+              ],
+              [
+                0.245,
+                7.5314
+              ],
+              [
+                0.3233,
+                7.3977
+              ],
+              [
+                0.4017,
+                7.2709
+              ],
+              [
+                0.48,
+                7.1509
+              ],
+              [
+                0.5583,
+                7.0373
+              ],
+              [
+                0.6367,
+                6.9296
+              ],
+              [
+                0.715,
+                6.8276
+              ],
+              [
+                0.7933,
+                6.731
+              ],
+              [
+                0.8717,
+                6.6395
+              ],
+              [
+                0.95,
+                6.5529
+              ],
+              [
+                1.0283,
+                6.4708
+              ],
+              [
+                1.1067,
+                6.3931
+              ],
+              [
+                1.185,
+                6.3195
+              ],
+              [
+                1.2633,
+                6.2497
+              ],
+              [
+                1.3417,
+                6.1837
+              ],
+              [
+                1.42,
+                6.1211
+              ],
+              [
+                1.4983,
+                6.0619
+              ],
+              [
+                1.5767,
+                6.0058
+              ],
+              [
+                1.655,
+                5.9526
+              ],
+              [
+                1.7333,
+                5.9023
+              ],
+              [
+                1.8117,
+                5.8546
+              ],
+              [
+                1.89,
+                5.8094
+              ],
+              [
+                1.9683,
+                5.7666
+              ],
+              [
+                2.0467,
+                5.7261
+              ],
+              [
+                2.125,
+                5.6878
+              ],
+              [
+                2.2033,
+                5.6514
+              ],
+              [
+                2.2817,
+                5.617
+              ],
+              [
+                2.36,
+                5.5844
+              ],
+              [
+                2.4383,
+                5.5535
+              ],
+              [
+                2.5167,
+                5.5242
+              ],
+              [
+                2.595,
+                5.4965
+              ],
+              [
+                2.6733,
+                5.4703
+              ],
+              [
+                2.7517,
+                5.4454
+              ],
+              [
+                2.83,
+                5.4219
+              ],
+              [
+                2.9083,
+                5.3996
+              ],
+              [
+                2.9867,
+                5.3785
+              ],
+              [
+                3.065,
+                5.3585
+              ],
+              [
+                3.1433,
+                5.3395
+              ],
+              [
+                3.2217,
+                5.3216
+              ],
+              [
+                3.3,
+                5.3046
+              ],
+              [
+                3.3783,
+                5.2885
+              ],
+              [
+                3.4567,
+                5.2733
+              ],
+              [
+                3.535,
+                5.2588
+              ],
+              [
+                3.6133,
+                5.2451
+              ],
+              [
+                3.6917,
+                5.2322
+              ],
+              [
+                3.77,
+                5.2199
+              ],
+              [
+                3.8483,
+                5.2083
+              ],
+              [
+                3.9267,
+                5.1973
+              ],
+              [
+                4.005,
+                5.1869
+              ],
+              [
+                4.0833,
+                5.177
+              ],
+              [
+                4.1617,
+                5.1676
+              ],
+              [
+                4.24,
+                5.1588
+              ],
+              [
+                4.3183,
+                5.1504
+              ],
+              [
+                4.3967,
+                5.1424
+              ],
+              [
+                4.475,
+                5.1349
+              ],
+              [
+                4.5533,
+                5.1278
+              ],
+              [
+                4.6317,
+                5.121
+              ],
+              [
+                4.71,
+                5.1146
+              ],
+              [
+                4.7883,
+                5.1086
+              ],
+              [
+                4.8667,
+                5.1028
+              ],
+              [
+                4.945,
+                5.0974
+              ],
+              [
+                5.0233,
+                5.0922
+              ],
+              [
+                5.1017,
+                5.0874
+              ],
+              [
+                5.18,
+                5.0828
+              ],
+              [
+                5.2583,
+                5.0784
+              ],
+              [
+                5.3367,
+                5.0742
+              ],
+              [
+                5.415,
+                5.0703
+              ],
+              [
+                5.4933,
+                5.0666
+              ],
+              [
+                5.5717,
+                5.0631
+              ],
+              [
+                5.65,
+                5.0597
+              ],
+              [
+                5.7283,
+                5.0566
+              ],
+              [
+                5.8067,
+                5.0536
+              ],
+              [
+                5.885,
+                5.0508
+              ],
+              [
+                5.9633,
+                5.0481
+              ],
+              [
+                6.0417,
+                5.0455
+              ],
+              [
+                6.12,
+                5.0431
+              ],
+              [
+                6.1983,
+                5.0409
+              ],
+              [
+                6.2767,
+                5.0387
+              ],
+              [
+                6.355,
+                5.0367
+              ],
+              [
+                6.4333,
+                5.0347
+              ],
+              [
+                6.5117,
+                5.0329
+              ],
+              [
+                6.59,
+                5.0311
+              ],
+              [
+                6.6683,
+                5.0295
+              ],
+              [
+                6.7467,
+                5.0279
+              ],
+              [
+                6.825,
+                5.0265
+              ],
+              [
+                6.9033,
+                5.0251
+              ],
+              [
+                6.9817,
+                5.0237
+              ],
+              [
+                7.06,
+                5.0225
+              ],
+              [
+                7.1383,
+                5.0213
+              ],
+              [
+                7.2167,
+                5.0202
+              ],
+              [
+                7.295,
+                5.0191
+              ],
+              [
+                7.3733,
+                5.0181
+              ],
+              [
+                7.4517,
+                5.0171
+              ],
+              [
+                7.53,
+                5.0162
+              ],
+              [
+                7.6083,
+                5.0154
+              ],
+              [
+                7.6867,
+                5.0146
+              ],
+              [
+                7.765,
+                5.0138
+              ],
+              [
+                7.8433,
+                5.0131
+              ],
+              [
+                7.9217,
+                5.0124
+              ],
+              [
+                8,
+                5.0117
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "3"
+      ],
+      "explanation": "The graph passes through (0, 8), so f(0) + 5 = 8 and f(0) = 3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-008",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The graph shows a system of one linear equation and one quadratic equation. One solution (x, y) has a positive value of x. What is the value of y in this solution?",
+      "figure": {
+        "type": "plot",
+        "alt": "A parabola that opens up with lowest point (0, −4), and a line that rises from left to right. They cross at (−2, 0) and (3, 5).",
+        "x": {
+          "min": -4,
+          "max": 5,
+          "step": 1
+        },
+        "y": {
+          "min": -5,
+          "max": 8,
+          "step": 1
+        },
+        "lines": [
+          {
+            "points": [
+              [
+                -4,
+                -2
+              ],
+              [
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "points": [
+              [
+                -3.4,
+                7.56
+              ],
+              [
+                -3.3433,
+                7.1779
+              ],
+              [
+                -3.2867,
+                6.8022
+              ],
+              [
+                -3.23,
+                6.4329
+              ],
+              [
+                -3.1733,
+                6.07
+              ],
+              [
+                -3.1167,
+                5.7136
+              ],
+              [
+                -3.06,
+                5.3636
+              ],
+              [
+                -3.0033,
+                5.02
+              ],
+              [
+                -2.9467,
+                4.6828
+              ],
+              [
+                -2.89,
+                4.3521
+              ],
+              [
+                -2.8333,
+                4.0278
+              ],
+              [
+                -2.7767,
+                3.7099
+              ],
+              [
+                -2.72,
+                3.3984
+              ],
+              [
+                -2.6633,
+                3.0933
+              ],
+              [
+                -2.6067,
+                2.7947
+              ],
+              [
+                -2.55,
+                2.5025
+              ],
+              [
+                -2.4933,
+                2.2167
+              ],
+              [
+                -2.4367,
+                1.9373
+              ],
+              [
+                -2.38,
+                1.6644
+              ],
+              [
+                -2.3233,
+                1.3979
+              ],
+              [
+                -2.2667,
+                1.1378
+              ],
+              [
+                -2.21,
+                0.8841
+              ],
+              [
+                -2.1533,
+                0.6368
+              ],
+              [
+                -2.0967,
+                0.396
+              ],
+              [
+                -2.04,
+                0.1616
+              ],
+              [
+                -1.9833,
+                -0.0664
+              ],
+              [
+                -1.9267,
+                -0.288
+              ],
+              [
+                -1.87,
+                -0.5031
+              ],
+              [
+                -1.8133,
+                -0.7118
+              ],
+              [
+                -1.7567,
+                -0.9141
+              ],
+              [
+                -1.7,
+                -1.11
+              ],
+              [
+                -1.6433,
+                -1.2995
+              ],
+              [
+                -1.5867,
+                -1.4825
+              ],
+              [
+                -1.53,
+                -1.6591
+              ],
+              [
+                -1.4733,
+                -1.8293
+              ],
+              [
+                -1.4167,
+                -1.9931
+              ],
+              [
+                -1.36,
+                -2.1504
+              ],
+              [
+                -1.3033,
+                -2.3013
+              ],
+              [
+                -1.2467,
+                -2.4458
+              ],
+              [
+                -1.19,
+                -2.5839
+              ],
+              [
+                -1.1333,
+                -2.7156
+              ],
+              [
+                -1.0767,
+                -2.8408
+              ],
+              [
+                -1.02,
+                -2.9596
+              ],
+              [
+                -0.9633,
+                -3.072
+              ],
+              [
+                -0.9067,
+                -3.178
+              ],
+              [
+                -0.85,
+                -3.2775
+              ],
+              [
+                -0.7933,
+                -3.3706
+              ],
+              [
+                -0.7367,
+                -3.4573
+              ],
+              [
+                -0.68,
+                -3.5376
+              ],
+              [
+                -0.6233,
+                -3.6115
+              ],
+              [
+                -0.5667,
+                -3.6789
+              ],
+              [
+                -0.51,
+                -3.7399
+              ],
+              [
+                -0.4533,
+                -3.7945
+              ],
+              [
+                -0.3967,
+                -3.8427
+              ],
+              [
+                -0.34,
+                -3.8844
+              ],
+              [
+                -0.2833,
+                -3.9197
+              ],
+              [
+                -0.2267,
+                -3.9486
+              ],
+              [
+                -0.17,
+                -3.9711
+              ],
+              [
+                -0.1133,
+                -3.9872
+              ],
+              [
+                -0.0567,
+                -3.9968
+              ],
+              [
+                0,
+                -4
+              ],
+              [
+                0.0567,
+                -3.9968
+              ],
+              [
+                0.1133,
+                -3.9872
+              ],
+              [
+                0.17,
+                -3.9711
+              ],
+              [
+                0.2267,
+                -3.9486
+              ],
+              [
+                0.2833,
+                -3.9197
+              ],
+              [
+                0.34,
+                -3.8844
+              ],
+              [
+                0.3967,
+                -3.8427
+              ],
+              [
+                0.4533,
+                -3.7945
+              ],
+              [
+                0.51,
+                -3.7399
+              ],
+              [
+                0.5667,
+                -3.6789
+              ],
+              [
+                0.6233,
+                -3.6115
+              ],
+              [
+                0.68,
+                -3.5376
+              ],
+              [
+                0.7367,
+                -3.4573
+              ],
+              [
+                0.7933,
+                -3.3706
+              ],
+              [
+                0.85,
+                -3.2775
+              ],
+              [
+                0.9067,
+                -3.178
+              ],
+              [
+                0.9633,
+                -3.072
+              ],
+              [
+                1.02,
+                -2.9596
+              ],
+              [
+                1.0767,
+                -2.8408
+              ],
+              [
+                1.1333,
+                -2.7156
+              ],
+              [
+                1.19,
+                -2.5839
+              ],
+              [
+                1.2467,
+                -2.4458
+              ],
+              [
+                1.3033,
+                -2.3013
+              ],
+              [
+                1.36,
+                -2.1504
+              ],
+              [
+                1.4167,
+                -1.9931
+              ],
+              [
+                1.4733,
+                -1.8293
+              ],
+              [
+                1.53,
+                -1.6591
+              ],
+              [
+                1.5867,
+                -1.4825
+              ],
+              [
+                1.6433,
+                -1.2995
+              ],
+              [
+                1.7,
+                -1.11
+              ],
+              [
+                1.7567,
+                -0.9141
+              ],
+              [
+                1.8133,
+                -0.7118
+              ],
+              [
+                1.87,
+                -0.5031
+              ],
+              [
+                1.9267,
+                -0.288
+              ],
+              [
+                1.9833,
+                -0.0664
+              ],
+              [
+                2.04,
+                0.1616
+              ],
+              [
+                2.0967,
+                0.396
+              ],
+              [
+                2.1533,
+                0.6368
+              ],
+              [
+                2.21,
+                0.8841
+              ],
+              [
+                2.2667,
+                1.1378
+              ],
+              [
+                2.3233,
+                1.3979
+              ],
+              [
+                2.38,
+                1.6644
+              ],
+              [
+                2.4367,
+                1.9373
+              ],
+              [
+                2.4933,
+                2.2167
+              ],
+              [
+                2.55,
+                2.5025
+              ],
+              [
+                2.6067,
+                2.7947
+              ],
+              [
+                2.6633,
+                3.0933
+              ],
+              [
+                2.72,
+                3.3984
+              ],
+              [
+                2.7767,
+                3.7099
+              ],
+              [
+                2.8333,
+                4.0278
+              ],
+              [
+                2.89,
+                4.3521
+              ],
+              [
+                2.9467,
+                4.6828
+              ],
+              [
+                3.0033,
+                5.02
+              ],
+              [
+                3.06,
+                5.3636
+              ],
+              [
+                3.1167,
+                5.7136
+              ],
+              [
+                3.1733,
+                6.07
+              ],
+              [
+                3.23,
+                6.4329
+              ],
+              [
+                3.2867,
+                6.8022
+              ],
+              [
+                3.3433,
+                7.1779
+              ],
+              [
+                3.4,
+                7.56
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "5"
+      ],
+      "explanation": "The solutions are the points where the graphs cross, (−2, 0) and (3, 5). The one with a positive value of x is (3, 5), so y = 5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-009",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "One"
+        },
+        {
+          "id": "B",
+          "text": "Three"
+        },
+        {
+          "id": "C",
+          "text": "Four"
+        },
+        {
+          "id": "D",
+          "text": "Two"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The line y = 2 also touches the graph at its peak.",
+        "B": "This is the number of values for which f(x) = 0.",
+        "C": "A horizontal line meets this graph in at most three points."
+      },
+      "stem": "The graph of y = f(x) is shown. For how many values of x does f(x) = 2?",
+      "figure": {
+        "type": "plot",
+        "alt": "A curve that rises from the lower left to a peak at (−1, 2), falls through (0, 0) to a low point at (1, −2), and rises through (2, 2) to the upper right.",
+        "x": {
+          "min": -3,
+          "max": 3,
+          "step": 1
+        },
+        "y": {
+          "min": -5,
+          "max": 5,
+          "step": 1
+        },
+        "points": [
+          [
+            -1,
+            2
+          ],
+          [
+            1,
+            -2
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                -2.25,
+                -4.6406
+              ],
+              [
+                -2.2125,
+                -4.193
+              ],
+              [
+                -2.175,
+                -3.7641
+              ],
+              [
+                -2.1375,
+                -3.3535
+              ],
+              [
+                -2.1,
+                -2.961
+              ],
+              [
+                -2.0625,
+                -2.5862
+              ],
+              [
+                -2.025,
+                -2.2288
+              ],
+              [
+                -1.9875,
+                -1.8884
+              ],
+              [
+                -1.95,
+                -1.5649
+              ],
+              [
+                -1.9125,
+                -1.2578
+              ],
+              [
+                -1.875,
+                -0.9668
+              ],
+              [
+                -1.8375,
+                -0.6916
+              ],
+              [
+                -1.8,
+                -0.432
+              ],
+              [
+                -1.7625,
+                -0.1875
+              ],
+              [
+                -1.725,
+                0.042
+              ],
+              [
+                -1.6875,
+                0.2571
+              ],
+              [
+                -1.65,
+                0.4579
+              ],
+              [
+                -1.6125,
+                0.6447
+              ],
+              [
+                -1.575,
+                0.818
+              ],
+              [
+                -1.5375,
+                0.978
+              ],
+              [
+                -1.5,
+                1.125
+              ],
+              [
+                -1.4625,
+                1.2593
+              ],
+              [
+                -1.425,
+                1.3814
+              ],
+              [
+                -1.3875,
+                1.4913
+              ],
+              [
+                -1.35,
+                1.5896
+              ],
+              [
+                -1.3125,
+                1.6765
+              ],
+              [
+                -1.275,
+                1.7523
+              ],
+              [
+                -1.2375,
+                1.8174
+              ],
+              [
+                -1.2,
+                1.872
+              ],
+              [
+                -1.1625,
+                1.9165
+              ],
+              [
+                -1.125,
+                1.9512
+              ],
+              [
+                -1.0875,
+                1.9764
+              ],
+              [
+                -1.05,
+                1.9924
+              ],
+              [
+                -1.0125,
+                1.9995
+              ],
+              [
+                -0.975,
+                1.9981
+              ],
+              [
+                -0.9375,
+                1.9885
+              ],
+              [
+                -0.9,
+                1.971
+              ],
+              [
+                -0.8625,
+                1.9459
+              ],
+              [
+                -0.825,
+                1.9135
+              ],
+              [
+                -0.7875,
+                1.8741
+              ],
+              [
+                -0.75,
+                1.8281
+              ],
+              [
+                -0.7125,
+                1.7758
+              ],
+              [
+                -0.675,
+                1.7175
+              ],
+              [
+                -0.6375,
+                1.6534
+              ],
+              [
+                -0.6,
+                1.584
+              ],
+              [
+                -0.5625,
+                1.5095
+              ],
+              [
+                -0.525,
+                1.4303
+              ],
+              [
+                -0.4875,
+                1.3466
+              ],
+              [
+                -0.45,
+                1.2589
+              ],
+              [
+                -0.4125,
+                1.1673
+              ],
+              [
+                -0.375,
+                1.0723
+              ],
+              [
+                -0.3375,
+                0.9741
+              ],
+              [
+                -0.3,
+                0.873
+              ],
+              [
+                -0.2625,
+                0.7694
+              ],
+              [
+                -0.225,
+                0.6636
+              ],
+              [
+                -0.1875,
+                0.5559
+              ],
+              [
+                -0.15,
+                0.4466
+              ],
+              [
+                -0.1125,
+                0.3361
+              ],
+              [
+                -0.075,
+                0.2246
+              ],
+              [
+                -0.0375,
+                0.1124
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0.0375,
+                -0.1124
+              ],
+              [
+                0.075,
+                -0.2246
+              ],
+              [
+                0.1125,
+                -0.3361
+              ],
+              [
+                0.15,
+                -0.4466
+              ],
+              [
+                0.1875,
+                -0.5559
+              ],
+              [
+                0.225,
+                -0.6636
+              ],
+              [
+                0.2625,
+                -0.7694
+              ],
+              [
+                0.3,
+                -0.873
+              ],
+              [
+                0.3375,
+                -0.9741
+              ],
+              [
+                0.375,
+                -1.0723
+              ],
+              [
+                0.4125,
+                -1.1673
+              ],
+              [
+                0.45,
+                -1.2589
+              ],
+              [
+                0.4875,
+                -1.3466
+              ],
+              [
+                0.525,
+                -1.4303
+              ],
+              [
+                0.5625,
+                -1.5095
+              ],
+              [
+                0.6,
+                -1.584
+              ],
+              [
+                0.6375,
+                -1.6534
+              ],
+              [
+                0.675,
+                -1.7175
+              ],
+              [
+                0.7125,
+                -1.7758
+              ],
+              [
+                0.75,
+                -1.8281
+              ],
+              [
+                0.7875,
+                -1.8741
+              ],
+              [
+                0.825,
+                -1.9135
+              ],
+              [
+                0.8625,
+                -1.9459
+              ],
+              [
+                0.9,
+                -1.971
+              ],
+              [
+                0.9375,
+                -1.9885
+              ],
+              [
+                0.975,
+                -1.9981
+              ],
+              [
+                1.0125,
+                -1.9995
+              ],
+              [
+                1.05,
+                -1.9924
+              ],
+              [
+                1.0875,
+                -1.9764
+              ],
+              [
+                1.125,
+                -1.9512
+              ],
+              [
+                1.1625,
+                -1.9165
+              ],
+              [
+                1.2,
+                -1.872
+              ],
+              [
+                1.2375,
+                -1.8174
+              ],
+              [
+                1.275,
+                -1.7523
+              ],
+              [
+                1.3125,
+                -1.6765
+              ],
+              [
+                1.35,
+                -1.5896
+              ],
+              [
+                1.3875,
+                -1.4913
+              ],
+              [
+                1.425,
+                -1.3814
+              ],
+              [
+                1.4625,
+                -1.2593
+              ],
+              [
+                1.5,
+                -1.125
+              ],
+              [
+                1.5375,
+                -0.978
+              ],
+              [
+                1.575,
+                -0.818
+              ],
+              [
+                1.6125,
+                -0.6447
+              ],
+              [
+                1.65,
+                -0.4579
+              ],
+              [
+                1.6875,
+                -0.2571
+              ],
+              [
+                1.725,
+                -0.042
+              ],
+              [
+                1.7625,
+                0.1875
+              ],
+              [
+                1.8,
+                0.432
+              ],
+              [
+                1.8375,
+                0.6916
+              ],
+              [
+                1.875,
+                0.9668
+              ],
+              [
+                1.9125,
+                1.2578
+              ],
+              [
+                1.95,
+                1.5649
+              ],
+              [
+                1.9875,
+                1.8884
+              ],
+              [
+                2.025,
+                2.2288
+              ],
+              [
+                2.0625,
+                2.5862
+              ],
+              [
+                2.1,
+                2.961
+              ],
+              [
+                2.1375,
+                3.3535
+              ],
+              [
+                2.175,
+                3.7641
+              ],
+              [
+                2.2125,
+                4.193
+              ],
+              [
+                2.25,
+                4.6406
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "explanation": "Imagine the horizontal line y = 2. It touches the graph at the peak (−1, 2) and crosses it at (2, 2), so there are two values of x.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-010",
+      "skillId": "math-percentages",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "18%"
+        },
+        {
+          "id": "B",
+          "text": "40%"
+        },
+        {
+          "id": "C",
+          "text": "140%"
+        },
+        {
+          "id": "D",
+          "text": "About 29%"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This is the increase in the number of bicycles, 63 − 45.",
+        "C": "April’s sales were 140% of March’s, so the increase was 40%.",
+        "D": "This divides the increase by April’s sales and not by March’s, the starting amount."
+      },
+      "stem": "The bar graph shows the number of bicycles that a shop sold in each of four months. By what percent did sales increase from March to April?",
+      "figure": {
+        "type": "bars",
+        "alt": "Bar graph of bicycles sold: January 40, February 50, March 45, and April 63.",
+        "y": {
+          "min": 0,
+          "max": 70,
+          "step": 10,
+          "label": "Bicycles sold"
+        },
+        "categories": [
+          "Jan (40)",
+          "Feb (50)",
+          "Mar (45)",
+          "Apr (63)"
+        ],
+        "series": [
+          {
+            "name": "Bicycles",
+            "values": [
+              40,
+              50,
+              45,
+              63
+            ]
+          }
+        ]
+      },
+      "explanation": "The increase is 63 − 45 = 18, and 18/45 = 0.40, or 40%.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-011",
+      "skillId": "math-probability",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The bar graph shows the number of ninth-grade and tenth-grade students in three clubs. If one student in the robotics club is selected at random, what is the probability that the student is in tenth grade?",
+      "figure": {
+        "type": "bars",
+        "alt": "Bar graph with two bars for each club. Art: 12 in ninth grade and 8 in tenth. Robotics: 10 in ninth grade and 15 in tenth. Chess: 6 in ninth grade and 9 in tenth.",
+        "y": {
+          "min": 0,
+          "max": 16,
+          "step": 1,
+          "label": "Students"
+        },
+        "categories": [
+          "Art",
+          "Robotics",
+          "Chess"
+        ],
+        "series": [
+          {
+            "name": "Ninth grade",
+            "values": [
+              12,
+              10,
+              6
+            ]
+          },
+          {
+            "name": "Tenth grade",
+            "values": [
+              8,
+              15,
+              9
+            ]
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "0.6",
+        ".6",
+        "3/5"
+      ],
+      "explanation": "The robotics club has 10 + 15 = 25 students, and 15 of them are in tenth grade. The probability is 15/25 = 3/5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-012",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "In the figure, lines k and m are parallel, and line t crosses both. What is the value of x?",
+      "figure": {
+        "type": "shapes",
+        "alt": "Two parallel horizontal lines, k above m, crossed by a slanted line t that rises to the right. Below line k and to the right of t, the angle is 118°. Above line m and to the right of t, the angle is x°.",
+        "width": 12,
+        "height": 8,
+        "segments": [
+          {
+            "from": [
+              0.5,
+              6
+            ],
+            "to": [
+              11.5,
+              6
+            ]
+          },
+          {
+            "from": [
+              0.5,
+              2
+            ],
+            "to": [
+              11.5,
+              2
+            ]
+          },
+          {
+            "from": [
+              3.4,
+              0.2
+            ],
+            "to": [
+              7.7,
+              7.8
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              0.4,
+              6.5
+            ],
+            "text": "k",
+            "italic": true
+          },
+          {
+            "at": [
+              0.4,
+              2.5
+            ],
+            "text": "m",
+            "italic": true
+          },
+          {
+            "at": [
+              8.1,
+              7.6
+            ],
+            "text": "t",
+            "italic": true
+          },
+          {
+            "at": [
+              7.5,
+              5.4
+            ],
+            "text": "118°"
+          },
+          {
+            "at": [
+              5.5,
+              2.5
+            ],
+            "text": "x°"
+          }
+        ],
+        "note": "Figure not drawn to scale."
+      },
+      "acceptedAnswers": [
+        "62"
+      ],
+      "explanation": "The two angles are between the parallel lines and on the same side of t, so they add to 180°. x = 180 − 118 = 62.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-013",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "In the figure, segments AE and BD cross at C, and AB is parallel to DE. If AB = 8, AC = 6, and CE = 9, what is the length of DE?",
+      "figure": {
+        "type": "shapes",
+        "alt": "Two triangles that share the vertex C, like a bow tie. Triangle ABC is on the left with side AB marked 8 and side AC marked 6. Triangle EDC is on the right with side CE marked 9.",
+        "width": 14,
+        "height": 9,
+        "polygons": [
+          {
+            "points": [
+              [
+                0.8,
+                7
+              ],
+              [
+                0.8,
+                1.8
+              ],
+              [
+                5.6,
+                4.6
+              ]
+            ]
+          },
+          {
+            "points": [
+              [
+                12.8,
+                0.9
+              ],
+              [
+                12.8,
+                8.7
+              ],
+              [
+                5.6,
+                4.6
+              ]
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              0.3,
+              7.5
+            ],
+            "text": "A",
+            "italic": true
+          },
+          {
+            "at": [
+              0.3,
+              1.3
+            ],
+            "text": "B",
+            "italic": true
+          },
+          {
+            "at": [
+              5.7,
+              5.5
+            ],
+            "text": "C",
+            "italic": true
+          },
+          {
+            "at": [
+              13.3,
+              8.9
+            ],
+            "text": "D",
+            "italic": true
+          },
+          {
+            "at": [
+              13.3,
+              0.6
+            ],
+            "text": "E",
+            "italic": true
+          },
+          {
+            "at": [
+              0.2,
+              4.4
+            ],
+            "text": "8"
+          },
+          {
+            "at": [
+              3.4,
+              6.5
+            ],
+            "text": "6"
+          },
+          {
+            "at": [
+              9,
+              2.1
+            ],
+            "text": "9"
+          }
+        ],
+        "note": "Figure not drawn to scale."
+      },
+      "acceptedAnswers": [
+        "12"
+      ],
+      "explanation": "AB is parallel to DE, so angle A equals angle E, and the angles at C are vertical angles. The triangles are similar, with DE/AB = CE/AC = 9/6, so DE = 8(1.5) = 12.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-014",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In triangle ABC, point D is on side AC and BD = BC. Angle C measures 70°, and angle ABD measures 25°. What is the measure of angle A, in degrees?",
+      "figure": {
+        "type": "shapes",
+        "alt": "Triangle ABC with B at the top. A segment from B meets side AC at D. Angle C is marked 70°, and the angle between BA and BD is marked 25°.",
+        "width": 12,
+        "height": 8,
+        "polygons": [
+          {
+            "points": [
+              [
+                1,
+                1
+              ],
+              [
+                10.6,
+                1
+              ],
+              [
+                8.2,
+                7
+              ]
+            ]
+          }
+        ],
+        "segments": [
+          {
+            "from": [
+              8.2,
+              7
+            ],
+            "to": [
+              5.8,
+              1
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              0.5,
+              0.9
+            ],
+            "text": "A",
+            "italic": true
+          },
+          {
+            "at": [
+              11.1,
+              0.9
+            ],
+            "text": "C",
+            "italic": true
+          },
+          {
+            "at": [
+              8.2,
+              7.6
+            ],
+            "text": "B",
+            "italic": true
+          },
+          {
+            "at": [
+              5.8,
+              0.3
+            ],
+            "text": "D",
+            "italic": true
+          },
+          {
+            "at": [
+              9.6,
+              1.6
+            ],
+            "text": "70°"
+          },
+          {
+            "at": [
+              6.7,
+              5
+            ],
+            "text": "25°"
+          }
+        ],
+        "note": "Figure not drawn to scale."
+      },
+      "acceptedAnswers": [
+        "45"
+      ],
+      "explanation": "Since BD = BC, angle BDC is also 70°. It is an exterior angle of triangle ABD, so it equals the sum of angles A and ABD. A = 70 − 25 = 45.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-015",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "15/17"
+        },
+        {
+          "id": "B",
+          "text": "8/15"
+        },
+        {
+          "id": "C",
+          "text": "17/8"
+        },
+        {
+          "id": "D",
+          "text": "8/17"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is cos A, the side next to A divided by the hypotenuse.",
+        "B": "This is tan A.",
+        "C": "This turns the ratio upside down."
+      },
+      "stem": "In the right triangle shown, what is the value of sin A?",
+      "figure": {
+        "type": "shapes",
+        "alt": "Right triangle ABC with the right angle at C. Side AC is 15, side BC is 8, and the hypotenuse AB is 17.",
+        "width": 17,
+        "height": 10,
+        "polygons": [
+          {
+            "points": [
+              [
+                1,
+                1
+              ],
+              [
+                16,
+                1
+              ],
+              [
+                16,
+                9
+              ]
+            ]
+          }
+        ],
+        "rightAngles": [
+          {
+            "at": [
+              16,
+              1
+            ],
+            "toward": [
+              [
+                1,
+                1
+              ],
+              [
+                16,
+                9
+              ]
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              0.4,
+              0.8
+            ],
+            "text": "A",
+            "italic": true
+          },
+          {
+            "at": [
+              16.6,
+              0.6
+            ],
+            "text": "C",
+            "italic": true
+          },
+          {
+            "at": [
+              16.6,
+              9.4
+            ],
+            "text": "B",
+            "italic": true
+          },
+          {
+            "at": [
+              8.5,
+              0.2
+            ],
+            "text": "15"
+          },
+          {
+            "at": [
+              16.8,
+              5
+            ],
+            "text": "8"
+          },
+          {
+            "at": [
+              7.6,
+              5.7
+            ],
+            "text": "17"
+          }
+        ]
+      },
+      "explanation": "The sine of an angle is the opposite side divided by the hypotenuse. The side opposite A is 8, so sin A = 8/17.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-016",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In the figure, angle ABC is a right angle, and BD is perpendicular to AC. If AB = 15 and BC = 20, what is the length of BD?",
+      "figure": {
+        "type": "shapes",
+        "alt": "Right triangle ABC with the right angle at B, at the top. The long side AC is at the bottom. A segment from B meets AC at a right angle at D. AB is 15, and BC is 20.",
+        "width": 27,
+        "height": 15,
+        "polygons": [
+          {
+            "points": [
+              [
+                1,
+                1
+              ],
+              [
+                26,
+                1
+              ],
+              [
+                10,
+                13
+              ]
+            ]
+          }
+        ],
+        "segments": [
+          {
+            "from": [
+              10,
+              13
+            ],
+            "to": [
+              10,
+              1
+            ]
+          }
+        ],
+        "rightAngles": [
+          {
+            "at": [
+              10,
+              1
+            ],
+            "toward": [
+              [
+                26,
+                1
+              ],
+              [
+                10,
+                13
+              ]
+            ]
+          },
+          {
+            "at": [
+              10,
+              13
+            ],
+            "toward": [
+              [
+                1,
+                1
+              ],
+              [
+                26,
+                1
+              ]
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              0.2,
+              0.6
+            ],
+            "text": "A",
+            "italic": true
+          },
+          {
+            "at": [
+              26.8,
+              0.6
+            ],
+            "text": "C",
+            "italic": true
+          },
+          {
+            "at": [
+              10,
+              14.3
+            ],
+            "text": "B",
+            "italic": true
+          },
+          {
+            "at": [
+              10,
+              -0.3
+            ],
+            "text": "D",
+            "italic": true
+          },
+          {
+            "at": [
+              4.3,
+              7.6
+            ],
+            "text": "15"
+          },
+          {
+            "at": [
+              19.3,
+              7.6
+            ],
+            "text": "20"
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "12"
+      ],
+      "explanation": "AC = √(15² + 20²) = 25. The area of triangle ABC is (1/2)(15)(20) = 150, and it is also (1/2)(25)(BD). So BD = 300/25 = 12.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-017",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "Points A, B, and C are on the circle with center O. The measure of angle ABC is 35°. What is the measure of angle AOC, in degrees?",
+      "figure": {
+        "type": "shapes",
+        "alt": "A circle with center O. Points A and C are on the lower part of the circle, and point B is at the top. Segments join B to A and C and join O to A and C. The angle at B is marked 35°.",
+        "width": 12,
+        "height": 12,
+        "circles": [
+          {
+            "center": [
+              6,
+              6
+            ],
+            "r": 5
+          }
+        ],
+        "segments": [
+          {
+            "from": [
+              6,
+              11
+            ],
+            "to": [
+              3.13,
+              1.9
+            ]
+          },
+          {
+            "from": [
+              6,
+              11
+            ],
+            "to": [
+              8.87,
+              1.9
+            ]
+          },
+          {
+            "from": [
+              6,
+              6
+            ],
+            "to": [
+              3.13,
+              1.9
+            ]
+          },
+          {
+            "from": [
+              6,
+              6
+            ],
+            "to": [
+              8.87,
+              1.9
+            ]
+          }
+        ],
+        "points": [
+          [
+            6,
+            6
+          ]
+        ],
+        "labels": [
+          {
+            "at": [
+              6,
+              11.7
+            ],
+            "text": "B",
+            "italic": true
+          },
+          {
+            "at": [
+              2.6,
+              1.3
+            ],
+            "text": "A",
+            "italic": true
+          },
+          {
+            "at": [
+              9.4,
+              1.3
+            ],
+            "text": "C",
+            "italic": true
+          },
+          {
+            "at": [
+              6.7,
+              6.4
+            ],
+            "text": "O",
+            "italic": true
+          },
+          {
+            "at": [
+              6,
+              8.6
+            ],
+            "text": "35°"
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "70"
+      ],
+      "explanation": "Angle ABC is an inscribed angle, and angle AOC is the central angle for the same arc. A central angle is twice the inscribed angle, so it measures 70°.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-018",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "In the figure, line PT is tangent to the circle with center O at point T. The radius of the circle is 5, and OP = 13. What is the length of PT?",
+      "figure": {
+        "type": "shapes",
+        "alt": "A circle with center O and radius OT marked 5. A segment from T goes to a point P outside the circle, and segment OP is marked 13.",
+        "width": 19,
+        "height": 11,
+        "circles": [
+          {
+            "center": [
+              5.5,
+              5.5
+            ],
+            "r": 5
+          }
+        ],
+        "segments": [
+          {
+            "from": [
+              5.5,
+              5.5
+            ],
+            "to": [
+              7.42,
+              10.12
+            ]
+          },
+          {
+            "from": [
+              7.42,
+              10.12
+            ],
+            "to": [
+              18.5,
+              5.5
+            ]
+          },
+          {
+            "from": [
+              5.5,
+              5.5
+            ],
+            "to": [
+              18.5,
+              5.5
+            ]
+          }
+        ],
+        "points": [
+          [
+            5.5,
+            5.5
+          ],
+          [
+            7.42,
+            10.12
+          ]
+        ],
+        "labels": [
+          {
+            "at": [
+              4.9,
+              5.2
+            ],
+            "text": "O",
+            "italic": true
+          },
+          {
+            "at": [
+              7.8,
+              10.8
+            ],
+            "text": "T",
+            "italic": true
+          },
+          {
+            "at": [
+              18.7,
+              6.2
+            ],
+            "text": "P",
+            "italic": true
+          },
+          {
+            "at": [
+              5.9,
+              8.1
+            ],
+            "text": "5"
+          },
+          {
+            "at": [
+              13,
+              4.8
+            ],
+            "text": "13"
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "12"
+      ],
+      "explanation": "A tangent line is perpendicular to the radius at the point where it touches the circle, so triangle OTP has a right angle at T. PT = √(13² − 5²) = √144 = 12.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-019",
+      "skillId": "math-circles",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "36π − 36"
+        },
+        {
+          "id": "B",
+          "text": "36π − 72"
+        },
+        {
+          "id": "C",
+          "text": "36π − 144"
+        },
+        {
+          "id": "D",
+          "text": "12π − 72"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This uses 6 as the side of the square, but 6 is half of its diagonal.",
+        "C": "This uses the diameter, 12, as the side of the square.",
+        "D": "This uses the circumference in place of the area of the circle."
+      },
+      "stem": "A square is inscribed in a circle with radius 6, as shown. What is the area of the region that is inside the circle and outside the square?",
+      "figure": {
+        "type": "shapes",
+        "alt": "A circle with a square inside it. All four corners of the square are on the circle. A dashed segment from the center to a corner is marked 6.",
+        "width": 12,
+        "height": 12,
+        "circles": [
+          {
+            "center": [
+              6,
+              6
+            ],
+            "r": 5.6
+          }
+        ],
+        "polygons": [
+          {
+            "points": [
+              [
+                2.04,
+                2.04
+              ],
+              [
+                9.96,
+                2.04
+              ],
+              [
+                9.96,
+                9.96
+              ],
+              [
+                2.04,
+                9.96
+              ]
+            ]
+          }
+        ],
+        "segments": [
+          {
+            "from": [
+              6,
+              6
+            ],
+            "to": [
+              9.96,
+              9.96
+            ],
+            "dashed": true
+          }
+        ],
+        "points": [
+          [
+            6,
+            6
+          ]
+        ],
+        "labels": [
+          {
+            "at": [
+              7.5,
+              8.3
+            ],
+            "text": "6"
+          }
+        ]
+      },
+      "explanation": "The diagonal of the square is a diameter, 12, so its side is 12/√2 and its area is 144/2 = 72. The area of the circle is 36π, so the region has area 36π − 72.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-020",
+      "skillId": "math-area-volume",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "112 − 64π"
+        },
+        {
+          "id": "B",
+          "text": "112 − 8π"
+        },
+        {
+          "id": "C",
+          "text": "44 − 16π"
+        },
+        {
+          "id": "D",
+          "text": "112 − 16π"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This uses the diameter, 8, as the radius.",
+        "B": "This uses the circumference and not the area of the circle.",
+        "C": "This uses the perimeter of the rectangle and not its area."
+      },
+      "stem": "The figure shows a rectangle that is 14 units long and 8 units wide. A circle touches the top and the bottom of the rectangle. What is the area of the part of the rectangle that is outside the circle?",
+      "figure": {
+        "type": "shapes",
+        "alt": "A rectangle that is 14 units long and 8 units high, with a circle inside that touches its top and bottom sides.",
+        "width": 14,
+        "height": 8,
+        "polygons": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                14,
+                8
+              ],
+              [
+                0,
+                8
+              ]
+            ]
+          }
+        ],
+        "circles": [
+          {
+            "center": [
+              7,
+              4
+            ],
+            "r": 4
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              7,
+              -0.8
+            ],
+            "text": "14"
+          },
+          {
+            "at": [
+              14.7,
+              4
+            ],
+            "text": "8"
+          }
+        ]
+      },
+      "explanation": "The area of the rectangle is 14 × 8 = 112. The diameter of the circle is 8, so its radius is 4 and its area is 16π. The part outside the circle has area 112 − 16π.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s8-021",
+      "skillId": "math-area-volume",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In trapezoid ABCD, angles A and D are right angles. AB = 8, DC = 14, and BC = 10. What is the area of the trapezoid?",
+      "figure": {
+        "type": "shapes",
+        "alt": "Trapezoid ABCD with the short side AB, marked 8, at the top and the long side DC, marked 14, at the bottom. The left side AD meets both at right angles. The slanted right side BC is marked 10.",
+        "width": 14,
+        "height": 8,
+        "polygons": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                0,
+                8
+              ]
+            ]
+          }
+        ],
+        "rightAngles": [
+          {
+            "at": [
+              0,
+              0
+            ],
+            "toward": [
+              [
+                14,
+                0
+              ],
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          {
+            "at": [
+              0,
+              8
+            ],
+            "toward": [
+              [
+                8,
+                8
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              -0.6,
+              8.4
+            ],
+            "text": "A",
+            "italic": true
+          },
+          {
+            "at": [
+              8.4,
+              8.5
+            ],
+            "text": "B",
+            "italic": true
+          },
+          {
+            "at": [
+              14.6,
+              -0.3
+            ],
+            "text": "C",
+            "italic": true
+          },
+          {
+            "at": [
+              -0.6,
+              -0.3
+            ],
+            "text": "D",
+            "italic": true
+          },
+          {
+            "at": [
+              4,
+              8.7
+            ],
+            "text": "8"
+          },
+          {
+            "at": [
+              7,
+              -0.8
+            ],
+            "text": "14"
+          },
+          {
+            "at": [
+              11.9,
+              4.4
+            ],
+            "text": "10"
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "88"
+      ],
+      "explanation": "A line from B straight down to DC makes a right triangle with a base of 14 − 8 = 6 and a hypotenuse of 10, so the height is 8. The area is (8 + 14)/2 × 8 = 88.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
     }
   ]
 }

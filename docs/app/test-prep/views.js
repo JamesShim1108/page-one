@@ -602,7 +602,8 @@ function shapesSvg(figure) {
     .join("");
   const marks = (figure.rightAngles || [])
     .map((mark) => {
-      const size = 0.35;
+      // 13 units of the 360-unit drawing, whatever the figure’s own scale is.
+      const size = 13 / scale;
       const unit = (to) => {
         const dx = to[0] - mark.at[0];
         const dy = to[1] - mark.at[1];
