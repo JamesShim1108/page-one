@@ -4,7 +4,7 @@
     "id": "gov",
     "title": "AP U.S. Government and Politics",
     "shortTitle": "AP U.S. Government",
-    "description": "See how the Constitution divides power, and why people still argue about where the lines are. Units 1 to 3 are ready, and two more units are on the way.",
+    "description": "See how the Constitution divides power, and why people still argue about where the lines are. Units 1 to 4 are ready, and the last unit is on the way.",
     "status": "ready",
     "period": "Power, rights, and participation",
     "subject": "Social sciences",
@@ -18,19 +18,337 @@
     "number": 4,
     "title": "American Political Ideologies and Beliefs",
     "period": "AP Exam weighting 10–15%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Where political beliefs come from, how pollsters measure them, and how they turn into policy.",
+    "quizzes": [
+      {
+        "id": "gov-4-practice",
+        "courseId": "gov",
+        "unitId": "gov-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "gov-4-1",
+            "questionIds": [
+              "gov-4-1-q05"
+            ]
+          },
+          {
+            "topicId": "gov-4-5",
+            "questionIds": [
+              "gov-4-5-q03"
+            ]
+          },
+          {
+            "topicId": "gov-4-3",
+            "questionIds": [
+              "gov-4-3-q03"
+            ]
+          },
+          {
+            "topicId": "gov-4-7",
+            "questionIds": [
+              "gov-4-7-q03"
+            ]
+          },
+          {
+            "topicId": "gov-4-9",
+            "questionIds": [
+              "gov-4-9-q03"
+            ]
+          },
+          {
+            "topicId": "gov-4-2",
+            "questionIds": [
+              "gov-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "gov-4-6",
+            "questionIds": [
+              "gov-4-6-q02"
+            ]
+          },
+          {
+            "topicId": "gov-4-8",
+            "questionIds": [
+              "gov-4-8-q03"
+            ]
+          },
+          {
+            "topicId": "gov-4-10",
+            "questionIds": [
+              "gov-4-10-q03"
+            ]
+          },
+          {
+            "topicId": "gov-4-4",
+            "questionIds": [
+              "gov-4-4-q03"
+            ]
+          },
+          {
+            "topicId": "gov-4-5",
+            "questionIds": [
+              "gov-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "gov-4-9",
+            "questionIds": [
+              "gov-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "gov-4-1",
+            "questionIds": [
+              "gov-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "gov-4-7",
+            "questionIds": [
+              "gov-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "gov-4-6",
+            "questionIds": [
+              "gov-4-6-q05"
+            ]
+          },
+          {
+            "topicId": "gov-4-3",
+            "questionIds": [
+              "gov-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "gov-4-10",
+            "questionIds": [
+              "gov-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "gov-4-9",
+            "questionIds": [
+              "gov-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "gov-4-2",
+            "questionIds": [
+              "gov-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "gov-4-6",
+            "questionIds": [
+              "gov-4-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "gov-4-1-quiz",
+        "title": "American Attitudes About Government and Politics topic quiz"
+      },
+      {
+        "id": "gov-4-2-quiz",
+        "title": "Political Socialization topic quiz"
+      },
+      {
+        "id": "gov-4-3-quiz",
+        "title": "Changes in Ideology topic quiz"
+      },
+      {
+        "id": "gov-4-4-quiz",
+        "title": "Influence of Political Events on Ideology topic quiz"
+      },
+      {
+        "id": "gov-4-5-quiz",
+        "title": "Measuring Public Opinion topic quiz"
+      },
+      {
+        "id": "gov-4-6-quiz",
+        "title": "Evaluating Public Opinion Data topic quiz"
+      },
+      {
+        "id": "gov-4-7-quiz",
+        "title": "Ideologies of Political Parties topic quiz"
+      },
+      {
+        "id": "gov-4-8-quiz",
+        "title": "Ideology and Policymaking topic quiz"
+      },
+      {
+        "id": "gov-4-9-quiz",
+        "title": "Ideology and Economic Policy topic quiz"
+      },
+      {
+        "id": "gov-4-10-quiz",
+        "title": "Ideology and Social Policy topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "gov-4-1",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "American Attitudes About Government and Politics",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Most Americans say that they believe in the same few ideas. They disagree about what those ideas ask the government to do."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "gov-4-frq-1",
+        "title": "Trust, then and now",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "gov-4-frq-2",
+        "title": "The poll and the stadium",
+        "partCount": 3,
+        "points": 3,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "gov-4-frq-3",
+        "title": "Markets and rules",
+        "partCount": 4,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "gov-4-1",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "American Attitudes About Government and Politics",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Most Americans say that they believe in the same few ideas. They disagree about what those ideas ask the government to do."
+    },
+    {
+      "id": "gov-4-2",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 2,
+      "code": "4.2",
+      "title": "Political Socialization",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "No one is born with an opinion on taxes. Here is where political views come from."
+    },
+    {
+      "id": "gov-4-3",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 3,
+      "code": "4.3",
+      "title": "Changes in Ideology",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Do people change because they grow older, or because of when they were born? Both, and the exam wants you to tell them apart."
+    },
+    {
+      "id": "gov-4-4",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 4,
+      "code": "4.4",
+      "title": "Influence of Political Events on Ideology",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Wars, scandals, and hard times can change what a whole country expects of its leaders."
+    },
+    {
+      "id": "gov-4-5",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 5,
+      "code": "4.5",
+      "title": "Measuring Public Opinion",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How can 1,000 people speak for more than 260 million adults? Only if they are chosen in the right way."
+    },
+    {
+      "id": "gov-4-6",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 6,
+      "code": "4.6",
+      "title": "Evaluating Public Opinion Data",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Some polls have been famously wrong. Learn to judge a poll, and to explain why polls matter even so."
+    },
+    {
+      "id": "gov-4-7",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 7,
+      "code": "4.7",
+      "title": "Ideologies of Political Parties",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "What liberals, conservatives, and libertarians want, in terms that each group would call fair."
+    },
+    {
+      "id": "gov-4-8",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 8,
+      "code": "4.8",
+      "title": "Ideology and Policymaking",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Laws reflect the beliefs of the people who take part. Many of the hardest fights are between liberty and order."
+    },
+    {
+      "id": "gov-4-9",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 9,
+      "code": "4.9",
+      "title": "Ideology and Economic Policy",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Who steers the economy, with what tools, and why people disagree about how hard to turn the wheel."
+    },
+    {
+      "id": "gov-4-10",
+      "courseId": "gov",
+      "unitId": "gov-4",
+      "order": 10,
+      "code": "4.10",
+      "title": "Ideology and Social Policy",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Schools, health, marriage, and privacy: who should decide, and at which level of government?"
+    }
+  ]
 }

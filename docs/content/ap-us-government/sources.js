@@ -86,4 +86,28 @@ export const sources = [
     url: "https://constitution.congress.gov/browse/essay/intro.9-4-8/ALDE_00000133/",
     note: "The ruling on Hawaii’s law about carrying handguns on private property open to the public.",
   },
+  {
+    id: "fiveable-4",
+    label: "Fiveable: AP U.S. Government Unit 4 review",
+    url: "https://fiveable.me/ap-gov/unit-4",
+    note: "Checked for the topics that students miss most.",
+  },
+  {
+    id: "albert-4",
+    label: "Albert: AP U.S. Government Unit 4 cheat sheet",
+    url: "https://www.albert.io/blog/ap-us-government-and-politics-unit-4-cheat-sheet/",
+    note: "Checked for common mistakes and for the principles of The Wealth of Nations.",
+  },
+  {
+    id: "wealth-of-nations",
+    label: "Project Gutenberg: The Wealth of Nations",
+    url: "https://www.gutenberg.org/ebooks/3300",
+    note: "Text of the excerpts from Adam Smith (1776).",
+  },
+  {
+    id: "pew-trust",
+    label: "Pew Research Center: Public Trust in Government, 1958–2025",
+    url: "https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/",
+    note: "The poll results in the graphs and tables on trust in government.",
+  },
 ];

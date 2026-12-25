@@ -44,6 +44,16 @@ const kit = courseKit({
     3.11: "Government Responses to Social Movements",
     3.12: "Balancing Minority and Majority Rights",
     3.13: "Affirmative Action",
+    4.1: "American Attitudes About Government and Politics",
+    4.2: "Political Socialization",
+    4.3: "Changes in Ideology",
+    4.4: "Influence of Political Events on Ideology",
+    4.5: "Measuring Public Opinion",
+    4.6: "Evaluating Public Opinion Data",
+    4.7: "Ideologies of Political Parties",
+    4.8: "Ideology and Policymaking",
+    4.9: "Ideology and Economic Policy",
+    "4.10": "Ideology and Social Policy",
   },
   frqStyle: {
     exam: "AP U.S. Government and Politics",
@@ -86,4 +96,13 @@ export const image = (assetId, alt, caption, look) => ({
   alt,
   caption,
   ...(look ? { look: { ask: look[0], answer: look[1] } } : {}),
+});
+
+export const graph = (caption, alt, x, y, drawing) => ({
+  type: "graph",
+  caption,
+  alt,
+  window: { x, y },
+  interactive: false,
+  ...drawing,
 });
