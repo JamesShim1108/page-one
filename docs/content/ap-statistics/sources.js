@@ -1,0 +1,30 @@
+// Source records for AP Statistics. Lessons are original explanations organized around
+// the CED. They are not College Board materials and imply no endorsement.
+
+export const sources = [
+  {
+    id: "ced",
+    label:
+      "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+    url: "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+    note: "Units, topics, learning objectives, essential knowledge, and sample scoring.",
+  },
+  {
+    id: "exam",
+    label: "College Board: AP Statistics Exam page",
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics/exam",
+    note: "The format of the May 2027 exam: 42 multiple-choice and 4 free-response questions.",
+  },
+  {
+    id: "fiveable",
+    label: "Fiveable: AP Statistics Unit 1 review",
+    url: "https://fiveable.me/ap-stats/unit-1",
+    note: "Checked for common mistakes, such as confusing stratified and cluster samples.",
+  },
+  {
+    id: "albert",
+    label: "Albert: AP Statistics Unit 1 cheat sheet",
+    url: "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+    note: "Checked for coverage of the unit’s 13 topics and for exam tips.",
+  },
+];

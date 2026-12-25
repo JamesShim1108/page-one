@@ -1,0 +1,521 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-2",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Variables",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Name what you measured, what kind it is, and whether a number describes everyone or a sample."
+  },
+  "framework": null,
+  "contentRevision": "549423a7e378fbb7",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-1-2",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Variables",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-1-2-observational-unit",
+        "topicId": "stats-1-2",
+        "term": "Observational unit",
+        "definition": "One item or individual that data are collected from."
+      },
+      {
+        "id": "stats-1-2-variable",
+        "topicId": "stats-1-2",
+        "term": "Variable",
+        "definition": "A characteristic that can differ from one observational unit to another."
+      },
+      {
+        "id": "stats-1-2-categorical-variable",
+        "topicId": "stats-1-2",
+        "term": "Categorical variable",
+        "definition": "A variable whose values are categories or labels."
+      },
+      {
+        "id": "stats-1-2-quantitative-variable",
+        "topicId": "stats-1-2",
+        "term": "Quantitative variable",
+        "definition": "A variable whose values are numbers that measure or count."
+      },
+      {
+        "id": "stats-1-2-discrete-variable",
+        "topicId": "stats-1-2",
+        "term": "Discrete variable",
+        "definition": "A quantitative variable whose values can be counted."
+      },
+      {
+        "id": "stats-1-2-continuous-variable",
+        "topicId": "stats-1-2",
+        "term": "Continuous variable",
+        "definition": "A quantitative variable that can take any value in an interval."
+      },
+      {
+        "id": "stats-1-2-parameter",
+        "topicId": "stats-1-2",
+        "term": "Parameter",
+        "definition": "A number that describes a population."
+      },
+      {
+        "id": "stats-1-2-statistic",
+        "topicId": "stats-1-2",
+        "term": "Statistic",
+        "definition": "A number that describes a sample."
+      }
+    ],
+    "sections": [
+      {
+        "id": "units-and-variables",
+        "title": "Rows and columns.",
+        "conceptTitle": "Rows and columns.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Picture a spreadsheet. Each row is an observational unit, one person or thing that you collected data from. Each column is a variable, a characteristic that can differ from one unit to the next."
+          },
+          {
+            "type": "table",
+            "caption": "Part of a data set about used cars",
+            "columns": [
+              "Car",
+              "Color",
+              "Doors",
+              "Price ($)",
+              "ZIP code"
+            ],
+            "rows": [
+              [
+                "1",
+                "Blue",
+                "4",
+                "8,200",
+                "78701"
+              ],
+              [
+                "2",
+                "White",
+                "2",
+                "11,450",
+                "78745"
+              ],
+              [
+                "3",
+                "Blue",
+                "4",
+                "6,900",
+                "78701"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The observational units are the cars. The variables are color, number of doors, price, and ZIP code."
+          }
+        ],
+        "takeaway": "Units are the rows. Variables are the columns."
+      },
+      {
+        "id": "kinds",
+        "title": "Categorical or quantitative?",
+        "conceptTitle": "Categorical or quantitative?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A categorical variable puts each unit in a group, such as a color. A quantitative variable is a number that measures or counts something, and it usually has units."
+          },
+          {
+            "type": "callout",
+            "title": "Numbers can be labels",
+            "text": "A ZIP code is made of digits, but it is a label. Test it: would an average make sense? The average of two ZIP codes means nothing, so ZIP code is categorical."
+          },
+          {
+            "type": "paragraph",
+            "text": "Quantitative variables come in two kinds. A discrete variable has values that you can count, with gaps between them, such as 0, 1, or 2 doors. A continuous variable can take any value in an interval, such as a weight of 3.482 kilograms."
+          },
+          {
+            "type": "sort",
+            "title": "What kind of variable?",
+            "prompt": "Choose the best label.",
+            "bins": [
+              "Categorical",
+              "Quantitative, discrete",
+              "Quantitative, continuous"
+            ],
+            "items": [
+              {
+                "text": "The number of siblings a student has",
+                "bin": 1,
+                "why": "You count siblings, and no one has 2.4."
+              },
+              {
+                "text": "The time it takes to run a mile",
+                "bin": 2,
+                "why": "Time can be any value in an interval."
+              },
+              {
+                "text": "A player’s jersey number",
+                "bin": 0,
+                "why": "It is a label. An average would mean nothing."
+              },
+              {
+                "text": "Favorite subject",
+                "bin": 0,
+                "why": "It puts each student in a group."
+              },
+              {
+                "text": "The mass of an apple",
+                "bin": 2,
+                "why": "You measure it, and it can take any value."
+              },
+              {
+                "text": "The number of goals in a match",
+                "bin": 1,
+                "why": "Goals are counted."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Would an average make sense? If not, it is categorical."
+      },
+      {
+        "id": "parameter-statistic",
+        "title": "Parameter or statistic?",
+        "conceptTitle": "Parameter or statistic?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A parameter is a number that describes a population. A statistic is a number that describes a sample. Match the first letters: population with parameter, sample with statistic."
+          },
+          {
+            "type": "table",
+            "caption": "Two numbers about one school",
+            "columns": [
+              "Number",
+              "Which one is it?"
+            ],
+            "rows": [
+              [
+                "The mean age of all 1,400 students",
+                "Parameter"
+              ],
+              [
+                "The mean age of 60 students who were asked",
+                "Statistic"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The parameter is usually unknown. The statistic is what you can calculate, and it changes from sample to sample. Units 3 and 4 are about using a statistic to say something careful about a parameter."
+          }
+        ],
+        "takeaway": "Parameter: population. Statistic: sample."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "The variable chooses the graph",
+        "body": "In Topics 1.3 and 1.4, you will use tables, bar charts, and pie charts for categorical variables. From Topic 1.5 on, you will use histograms, dotplots, and boxplots for quantitative ones. Using the wrong one is a common mistake.",
+        "transferQuestion": "A survey records age as “under 18,” “18 to 64,” or “65 and over.” Is this variable categorical or quantitative?",
+        "feedback": "Categorical. Age itself is quantitative, but here each person is placed in one of three groups."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Name what you measured, what kind it is, and whether a number describes everyone or a sample.",
+    "minutes": 7,
+    "learningGoals": [
+      "1.2.A Identify observational units, variables, parameters, and statistics.",
+      "1.2.B Identify types of variables.",
+      "1.2.C Identify types of quantitative variables."
+    ],
+    "bigIdea": "The kind of variable decides almost everything that follows: which graph to draw, which summary to use, and, later, which test to run.",
+    "context": "Topic 1.1 named the study. Now you name what is inside it."
+  },
+  "bankPath": "stats/banks/stats-1-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Statistics Unit 1 review",
+      "url": "https://fiveable.me/ap-stats/unit-1",
+      "note": "Checked for common mistakes, such as confusing stratified and cluster samples."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Statistics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

@@ -1,6 +1,6 @@
 # The shared course kit
 
-AP Psychology, Calculus AB, Calculus BC, Chemistry, Biology, Environmental Science, and U.S. Government share one set of builders, `docs/content/course-kit.js`. Each topic lists only what is unique to it, and the kit adds identity, ownership, and quiz wiring. World History, U.S. History, and Precalculus were written before the kit and use plain objects.
+AP Psychology, Calculus AB, Calculus BC, Chemistry, Biology, Environmental Science, U.S. Government, and Statistics share one set of builders, `docs/content/course-kit.js`. Each topic lists only what is unique to it, and the kit adds identity, ownership, and quiz wiring. World History, U.S. History, and Precalculus were written before the kit and use plain objects.
 
 ## Courses
 
@@ -12,6 +12,7 @@ AP Psychology, Calculus AB, Calculus BC, Chemistry, Biology, Environmental Scien
 | Chemistry             | `chem`   | `ap-chemistry`             | 1 to 4      | `kit.js` adds `massSpectrum` and `pes` graphs and `well` for energy curves.                               |
 | Biology               | `bio`    | `ap-biology`               | 1           | Drawings are made with one shared look; see `assets.js`.                                                  |
 | U.S. Government       | `gov`    | `ap-us-government`         | 1           | `quote(text, attribution)` in `kit.js` shows a source above a question. Keep both sides of a debate fair. |
+| Statistics            | `stats`  | `ap-statistics`            | 1           | `kit.js` adds `histogram`, `dotplot`, and `boxplots`. Follows the revised course for the May 2027 exam.   |
 | Environmental Science | `apes`   | `ap-environmental-science` | 1 to 4      | Data in graphs is checked against the agency that cites it.                                               |
 
 ## A topic
@@ -53,7 +54,7 @@ Check scope and exclusions in the Course and Exam Description first, and then co
 
 ## Free-response questions
 
-`frq(unit, number, { title, headline, kind, prompt, blocks, parts, alternate, errors })` builds one question for a unit's `writing.js`. Each entry in a part's `points` is worth one point, and the build checks the total against the real exam: 9 for Calculus, 10 or 4 for Chemistry, 9 or 4 for Biology, 3, 4, or 6 for U.S. Government, 10 for Environmental Science, and 7 for Psychology (`FRQ_POINTS` in `scripts/lib/validate.mjs`).
+`frq(unit, number, { title, headline, kind, prompt, blocks, parts, alternate, errors })` builds one question for a unit's `writing.js`. Each entry in a part's `points` is worth one point, and the build checks the total against the real exam: 9 for Calculus, 10 or 4 for Chemistry, 9 or 4 for Biology, 3, 4, or 6 for U.S. Government, 10 for Statistics, 10 for Environmental Science, and 7 for Psychology (`FRQ_POINTS` in `scripts/lib/validate.mjs`).
 
 - Part IDs are `a`, `b`, or `a1`, `a2` for (a) (i) and (a) (ii). Do not change them later, because saved drafts use them.
 - `points` is `[[label, what earns it], ...]`. Say exactly what an answer must contain.

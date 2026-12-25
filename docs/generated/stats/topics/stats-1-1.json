@@ -1,0 +1,475 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-1",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Introducing Statistics: What Can We Learn from Data?",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "What a statistical study is, and what makes a question worth asking of data."
+  },
+  "framework": null,
+  "contentRevision": "a7a528f11581b74b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-1-1",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Introducing Statistics: What Can We Learn from Data?",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-1-1-population",
+        "topicId": "stats-1-1",
+        "term": "Population",
+        "definition": "All of the items or individuals of interest. Its size is N."
+      },
+      {
+        "id": "stats-1-1-sample",
+        "topicId": "stats-1-1",
+        "term": "Sample",
+        "definition": "The part of the population that data are collected from. Its size is n."
+      },
+      {
+        "id": "stats-1-1-datum",
+        "topicId": "stats-1-1",
+        "term": "Datum",
+        "definition": "One piece of information about one item or individual."
+      },
+      {
+        "id": "stats-1-1-data-set",
+        "topicId": "stats-1-1",
+        "term": "Data set",
+        "definition": "A collection of data."
+      },
+      {
+        "id": "stats-1-1-investigative-question",
+        "topicId": "stats-1-1",
+        "term": "Investigative question",
+        "definition": "A question with a clear purpose that can be answered by collecting and analyzing data."
+      }
+    ],
+    "sections": [
+      {
+        "id": "population-and-sample",
+        "title": "All of them, or some of them.",
+        "conceptTitle": "All of them, or some of them.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The population is every person or thing that you want to know about. Its size is written N. The sample is the part that you actually collect data from, and its size is n."
+          },
+          {
+            "type": "table",
+            "caption": "One study, four parts",
+            "columns": [
+              "Part",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Investigative question",
+                "How long do students at Lee High School usually sleep?"
+              ],
+              [
+                "Population",
+                "All 1,400 students at the school (N = 1,400)"
+              ],
+              [
+                "Sample",
+                "The 60 students who were asked (n = 60)"
+              ],
+              [
+                "Data",
+                "The 60 sleep times"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "One piece of information is a datum. Many together are a data set. People use a sample when the population is too large to measure, or when measuring would destroy it, as when a factory tests how long batteries last."
+          }
+        ],
+        "takeaway": "Population: who you want to know about. Sample: who you measured."
+      },
+      {
+        "id": "good-questions",
+        "title": "A question that data can answer.",
+        "conceptTitle": "A question that data can answer.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An investigative question has a clear purpose, and you can collect data to answer it. It expects the answers to vary. “How old is my teacher?” has one answer and needs no statistics. “How old are teachers in this state?” does."
+          },
+          {
+            "type": "sort",
+            "title": "Is it an investigative question?",
+            "prompt": "Ask if data that vary would be needed to answer it.",
+            "bins": [
+              "Yes",
+              "Not yet"
+            ],
+            "items": [
+              {
+                "text": "How much do ninth graders at this school spend on lunch each week?",
+                "bin": 0,
+                "why": "Amounts vary, and you could ask."
+              },
+              {
+                "text": "How many days are in October?",
+                "bin": 1,
+                "why": "There is one answer, and no data are needed."
+              },
+              {
+                "text": "Is music good?",
+                "bin": 1,
+                "why": "Nothing here says what to measure or about whom."
+              },
+              {
+                "text": "Do tomato plants grow taller with this fertilizer than without it?",
+                "bin": 0,
+                "why": "Heights vary, and you could measure them."
+              },
+              {
+                "text": "What time does the library close today?",
+                "bin": 1,
+                "why": "You can look it up."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Decide on the question first",
+            "text": "Choose the question before you see the data, and do not change it to fit what you find. If you hunt through results for something surprising, you will find it by chance alone."
+          }
+        ],
+        "takeaway": "A clear purpose, answers that vary, and data that you could collect."
+      },
+      {
+        "id": "context",
+        "title": "Say it in context.",
+        "conceptTitle": "Say it in context.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "“In context” means that your answer names the real people or things, the variable, and the units. “The average was 7.1” is not in context. “The 60 students in the sample slept an average of 7.1 hours a night” is."
+          },
+          {
+            "type": "order",
+            "title": "Plan a study",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Write the investigative question",
+              "Decide whom to measure and how",
+              "Collect the data",
+              "Make graphs and calculate summaries",
+              "Answer the question in context"
+            ],
+            "why": "This is the whole course in five steps. The four practices on the exam follow the same path."
+          }
+        ],
+        "takeaway": "Name the group, the variable, and the units, every time."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Context earns points",
+        "body": "On free-response questions, a correct number without context often loses the point. Get into the habit now. Reread each answer and ask if a stranger could tell what the study was about.",
+        "transferQuestion": "Improve this answer: “The sample had a higher value.”",
+        "feedback": "One improvement: “The 40 students who ate breakfast scored higher on the quiz, on average, than the 40 who did not.” It names the groups and the variable."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "What a statistical study is, and what makes a question worth asking of data.",
+    "minutes": 6,
+    "learningGoals": [
+      "1.1.A Identify components within a statistical study.",
+      "1.1.B Determine an investigative question within a statistical study."
+    ],
+    "bigIdea": "You can almost never measure everyone. So you measure some, and you use them to answer a question about all.",
+    "context": "This is the first topic of the course. Its four words, population, sample, data, and context, are in every question after it."
+  },
+  "bankPath": "stats/banks/stats-1-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Statistics Unit 1 review",
+      "url": "https://fiveable.me/ap-stats/unit-1",
+      "note": "Checked for common mistakes, such as confusing stratified and cluster samples."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Statistics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

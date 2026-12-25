@@ -1,0 +1,434 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "stats-1-frq-2",
+    "version": 1,
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Practices 1 and 2 · 10 points",
+    "instructions": "A calculator is allowed. Allow about 22 minutes. Show your work, and write every answer in context.",
+    "note": "Original practice question in the AP Statistics free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Stay in context",
+        "text": "Name the variable, the units, and the people or things. “The median is higher” is not enough."
+      },
+      {
+        "label": "Compare with comparing words",
+        "text": "Write “greater than” or “about the same as.” Two separate descriptions are not a comparison."
+      },
+      {
+        "label": "Show the numbers",
+        "text": "Write the setup for a calculation, such as Q3 + 1.5 × IQR, before the result."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Is this an observational study or an experiment? Justify your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-1-10",
+            "sectionId": "watch-or-assign",
+            "label": "Observational study or experiment?"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Describe one confounding variable, and explain how it could account for the difference in mean scores.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-1-10",
+            "sectionId": "confounding",
+            "label": "Why watching cannot prove cause"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Describe how to carry out a completely randomized experiment with these 60 students to investigate the effect of music.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-1-13",
+            "sectionId": "four-principles",
+            "label": "Four things that a good experiment has"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Suppose that the experiment in part (c) shows a difference that is too large to be due to chance. State a conclusion about cause and about the students to whom it applies. Justify both parts.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-1-13",
+            "sectionId": "why-block",
+            "label": "What an experiment can claim"
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "label": "Part (e)",
+        "prompt": "(e) The student plans to run the experiment again with both ninth graders and twelfth graders. Explain one advantage of blocking by grade.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-1-13",
+            "sectionId": "why-block",
+            "label": "Why block?"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Type",
+        "points": 1,
+        "guidance": "Earn the point for observational study."
+      },
+      {
+        "id": "a-p2",
+        "field": "a",
+        "label": "(a) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that the students were not assigned to listen to music or not. They were only asked about their habit."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Variable linked to the habit",
+        "points": 1,
+        "guidance": "Earn the point for a variable with a clear link to listening to music while studying."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Variable linked to the score",
+        "points": 1,
+        "guidance": "Earn the point for explaining how the same variable could affect quiz scores."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Random process",
+        "points": 1,
+        "guidance": "Earn the point for a method that uses chance correctly, such as numbering the students from 1 to 60 and using a random number generator to choose 30 different numbers."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Treatments",
+        "points": 1,
+        "guidance": "Earn the point for saying which group studies with music and which studies without it."
+      },
+      {
+        "id": "c-p3",
+        "field": "c",
+        "label": "(c) Comparison",
+        "points": 1,
+        "guidance": "Earn the point for saying that the mean quiz scores of the two groups are compared at the end."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Cause",
+        "points": 1,
+        "guidance": "Earn the point for saying that music caused the difference, because the treatments were assigned at random."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Scope",
+        "points": 1,
+        "guidance": "Earn the point for saying that the result applies only to students like these, because they were volunteers and not a random sample."
+      },
+      {
+        "id": "e-p1",
+        "field": "e",
+        "label": "(e) Advantage of blocking",
+        "points": 1,
+        "guidance": "Earn the point for explaining that grade level may affect scores, and that blocking separates this variation from the effect of music."
+      }
+    ],
+    "modelResponse": "(a) It is an observational study. The student did not assign anyone to listen to music. She only recorded what each person usually does.\n\n(b) One possible confounding variable is how interested a student is in vocabulary. Students who find it boring may be more likely to turn on music. They may also learn fewer words, whether music is playing or not. So the lower mean could come from less interest and not from music.\n\n(c) Give each student a different number from 1 to 60. Use a random number generator to get 30 different numbers from 1 to 60, and skip repeats. The 30 students with those numbers study the words for 20 minutes with music. The other 30 study the same words for the same time without music. Give everyone the same quiz, and compare the mean scores of the two groups.\n\n(d) Because the students were randomly assigned, it is reasonable to say that the music caused the difference in mean scores. But the 60 students were volunteers and not a random sample, so the conclusion applies only to students like the ones who took part.\n\n(e) Twelfth graders may already know more vocabulary and score higher. If she blocks by grade, music is compared with no music among students in the same grade. The variation from grade is separated out, so the effect of music is easier to see.",
+    "alternateModel": "In (c), you can also put 60 slips of paper in a hat, 30 marked “music” and 30 marked “no music.” Mix them well, and have each student draw one without putting it back.",
+    "commonErrors": [
+      "Naming a variable in part (b) that is linked to only one side. A confounding variable needs both links.",
+      "Writing “randomly split them” in part (c). Say exactly how chance is used and what happens to repeats.",
+      "Mixing up random selection and random assignment in part (d).",
+      "Saying in part (e) that blocking makes the results apply to more people. It makes the comparison more precise."
+    ],
+    "title": "Does music help you study?",
+    "headline": "Judge a study, name a confounding variable, and design a better one.",
+    "prompt": "A student wants to know if listening to music while studying affects scores on a vocabulary quiz. At her school, she posts a notice that asks for people to take part, and 60 students answer it. She asks each one if he or she usually listens to music while studying. All 60 students study the same 30 words for 20 minutes and then take the same quiz. The 35 students who usually listen to music had a lower mean score than the 25 who do not."
+  }
+}

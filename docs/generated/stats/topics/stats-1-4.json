@@ -1,0 +1,452 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-4",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Graphical Representations for One Categorical Variable",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Bar charts and pie charts, and the small choices that make one honest or misleading."
+  },
+  "framework": null,
+  "contentRevision": "cf7894a361250b9e",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-1-4",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Graphical Representations for One Categorical Variable",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-1-4-bar-chart",
+        "topicId": "stats-1-4",
+        "term": "Bar chart",
+        "definition": "A graph that shows the count or proportion in each category as the length of a bar."
+      },
+      {
+        "id": "stats-1-4-pie-chart",
+        "topicId": "stats-1-4",
+        "term": "Pie chart",
+        "definition": "A graph that shows the proportion in each category as a slice of a circle."
+      },
+      {
+        "id": "stats-1-4-side-by-side-bar-chart",
+        "topicId": "stats-1-4",
+        "term": "Side-by-side bar chart",
+        "definition": "A bar chart that shows two or more groups next to each other in each category."
+      }
+    ],
+    "sections": [
+      {
+        "id": "bars-and-pies",
+        "title": "Bars and slices.",
+        "conceptTitle": "Bars and slices.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a bar chart, each category gets a bar, and the height shows its count or its proportion. There are gaps between the bars, because the categories are separate. In a pie chart, each category gets a slice, and the slices make one whole."
+          },
+          {
+            "type": "paragraph",
+            "text": "Use a pie chart only when every unit is in exactly one category. If people could choose more than one answer, the parts add up to more than 100%, and a pie makes no sense."
+          },
+          {
+            "type": "sort",
+            "title": "Which graph can you use?",
+            "prompt": "Decide if a pie chart would be right, or if only a bar chart works.",
+            "bins": [
+              "Bar or pie",
+              "Bar only"
+            ],
+            "items": [
+              {
+                "text": "Blood type of 90 donors",
+                "bin": 0,
+                "why": "Each donor has one blood type."
+              },
+              {
+                "text": "Streaming services used, where people could choose several",
+                "bin": 1,
+                "why": "The percents add to more than 100."
+              },
+              {
+                "text": "The home state of each student in a class",
+                "bin": 0,
+                "why": "Each student has one home state."
+              },
+              {
+                "text": "The percent of adults who like each of five foods",
+                "bin": 1,
+                "why": "One person can like several, so they are not parts of one whole."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Bars compare. Slices show parts of one whole."
+      },
+      {
+        "id": "no-shape",
+        "title": "The order means nothing.",
+        "conceptTitle": "The order means nothing.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You can put the bars in any order: A to Z, or tallest to shortest. So a bar chart of categories has no shape. Words such as “skewed” and “symmetric” do not apply."
+          },
+          {
+            "type": "callout",
+            "title": "Do not call it a histogram",
+            "text": "A histogram is for a quantitative variable. Its bars touch, and their order is fixed by the number line. You will meet it in the next topic."
+          },
+          {
+            "type": "paragraph",
+            "text": "What you can say is which category is most common, which is least common, and how large the difference is, in context."
+          }
+        ],
+        "takeaway": "Describe most, least, and how much. Leave shape out."
+      },
+      {
+        "id": "honest-graphs",
+        "title": "Look at the axis.",
+        "conceptTitle": "Look at the axis.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "stats-bar-axis",
+            "alt": "Two bar charts of the same two values, 52 and 48 percent. On the left, the axis starts at 0 and the bars look almost equal. On the right, the axis starts at 46 and the first bar looks three times as tall.",
+            "caption": "The same two numbers, drawn with different axes.",
+            "look": {
+              "ask": "Which chart is misleading, and why?",
+              "answer": "The right one. Bar height should stand for the whole value, so the axis has to start at 0. Starting at 46 makes a small difference look large."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "To compare two groups of different sizes, put relative frequencies on the axis and not counts. Otherwise, the larger group will have taller bars in almost every category."
+          }
+        ],
+        "takeaway": "Start at 0, and use proportions when the groups differ in size."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "Pictures instead of bars",
+        "body": "Advertisers sometimes replace bars with pictures. If one picture is twice as tall, it is usually twice as wide too, so it covers four times the area. Your eye sees “four times,” though the number only doubled.",
+        "transferQuestion": "How could you show the difference honestly and still use pictures?",
+        "feedback": "Use many small pictures of the same size, each worth a fixed amount. Then twice the value means twice as many pictures."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Bar charts and pie charts, and the small choices that make one honest or misleading.",
+    "minutes": 6,
+    "learningGoals": [
+      "1.4.A Construct graphical representations for categorical data.",
+      "1.4.B Justify a claim about categorical data using graphical representations.",
+      "1.4.C Compare multiple representations of categorical data."
+    ],
+    "bigIdea": "A graph of categories turns counts into lengths or slices. It tells the truth only if the lengths match the numbers.",
+    "context": "Topic 1.3 gave you the numbers. This topic draws them. From Topic 1.5 on, graphs are for quantitative variables, and they are not the same graphs."
+  },
+  "bankPath": "stats/banks/stats-1-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Statistics Unit 1 review",
+      "url": "https://fiveable.me/ap-stats/unit-1",
+      "note": "Checked for common mistakes, such as confusing stratified and cluster samples."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Statistics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "stats-bar-axis": {
+      "id": "stats-bar-axis",
+      "title": "The same data with two axes",
+      "file": "content/ap-statistics/assets/bar-axis-1100.webp",
+      "width": 1100,
+      "height": 520,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/bar-axis-640.webp",
+          "width": 640,
+          "height": 303
+        }
+      ]
+    }
+  }
+}

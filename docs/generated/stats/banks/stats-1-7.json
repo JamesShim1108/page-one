@@ -1,0 +1,629 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-7",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Summary Statistics for One Quantitative Variable",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Mean or median, standard deviation or IQR, and two rules for calling a value an outlier."
+  },
+  "framework": null,
+  "contentRevision": "f318d21b600df560",
+  "questions": [
+    {
+      "id": "stats-1-7-q01",
+      "topicId": "stats-1-7",
+      "concept": "center",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "What is the median of 14, 3, 9, 21, 6, 11?",
+      "choices": [
+        "15",
+        "9",
+        "10",
+        "10.67"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In order: 3, 6, 9, 11, 14, 21. The average of 9 and 11 is 10.",
+      "choiceExplanations": [
+        "Put the values in order before you find the middle.",
+        "With six values, average the two in the middle.",
+        "In order: 3, 6, 9, 11, 14, 21. The average of 9 and 11 is 10.",
+        "This is the mean."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Order first, and then look at the middle.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-1-7-q02",
+      "topicId": "stats-1-7",
+      "concept": "choosing",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Which pair of statistics is resistant to outliers?",
+      "choices": [
+        "Mean and standard deviation",
+        "Mean and range",
+        "Median and range",
+        "Median and IQR"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They depend on positions near the middle and not on how large the extremes are.",
+      "choiceExplanations": [
+        "Both use every value.",
+        "Both change with one extreme value.",
+        "The range uses the most extreme values.",
+        "They depend on positions near the middle and not on how large the extremes are."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask if making the largest value ten times larger would change it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-7-q03",
+      "topicId": "stats-1-7",
+      "concept": "spread",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "What is the IQR of the phone prices?",
+      "choices": [
+        "$90",
+        "$420",
+        "$74",
+        "$50"
+      ],
+      "correctAnswer": 0,
+      "explanation": "IQR = Q3 − Q1 = 200 − 110 = 90.",
+      "choiceExplanations": [
+        "IQR = Q3 − Q1 = 200 − 110 = 90.",
+        "This is the range.",
+        "This is the standard deviation.",
+        "This is Q3 minus the median."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "It uses the quartiles and not the minimum and maximum.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Summary of the prices, in dollars, of 60 used phones (made up for practice)",
+          "columns": [
+            "Mean",
+            "SD",
+            "Min",
+            "Q1",
+            "Median",
+            "Q3",
+            "Max"
+          ],
+          "rows": [
+            [
+              "168",
+              "74",
+              "40",
+              "110",
+              "150",
+              "200",
+              "460"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-1-7-q04",
+      "topicId": "stats-1-7",
+      "concept": "outliers",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "By the 1.5 × IQR rule, which prices are outliers?",
+      "choices": [
+        "Any price above $316",
+        "Any price above $335",
+        "Any price above $285",
+        "Any price above $200"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Q3 + 1.5 × IQR = 200 + 1.5(90) = 335. The lower fence is 110 − 135 = −25, so no price is too low.",
+      "choiceExplanations": [
+        "This uses the rule with 2 standard deviations: 168 + 148.",
+        "Q3 + 1.5 × IQR = 200 + 1.5(90) = 335. The lower fence is 110 − 135 = −25, so no price is too low.",
+        "This adds 135 to the median. Start from Q3.",
+        "This is Q3. A quarter of the phones cost more."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The upper fence is measured from Q3.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Summary of the prices, in dollars, of 60 used phones (made up for practice)",
+          "columns": [
+            "Mean",
+            "SD",
+            "Min",
+            "Q1",
+            "Median",
+            "Q3",
+            "Max"
+          ],
+          "rows": [
+            [
+              "168",
+              "74",
+              "40",
+              "110",
+              "150",
+              "200",
+              "460"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-1-7-q05",
+      "topicId": "stats-1-7",
+      "concept": "choosing",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A list of times in minutes has a mean of 8 and a standard deviation of 1.5. If each time is changed to seconds, what are the new mean and standard deviation?",
+      "choices": [
+        "480 and 1.5",
+        "8 and 90",
+        "480 and 90",
+        "68 and 61.5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Multiplying every value by 60 multiplies both by 60: 8 · 60 = 480, and 1.5 · 60 = 90.",
+      "choiceExplanations": [
+        "The spread is measured in the new units too.",
+        "The mean is measured in the new units too.",
+        "Multiplying every value by 60 multiplies both by 60: 8 · 60 = 480, and 1.5 · 60 = 90.",
+        "Multiply by 60. Do not add it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiplying changes both center and spread. Adding changes only the center.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-1-7-q06",
+      "topicId": "stats-1-7",
+      "concept": "choosing",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Which statistics should be used to describe the center and spread of the phone prices, and why?",
+      "choices": [
+        "The mean and SD, because there are 60 phones",
+        "The median and IQR, because there is a very high price that affects the mean",
+        "The mean and range, because they are the easiest to find",
+        "The median and SD, because one of them is resistant"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The maximum, 460, is an outlier, and the mean is above the median. The median and IQR are resistant.",
+      "choiceExplanations": [
+        "The number of values does not decide this.",
+        "The maximum, 460, is an outlier, and the mean is above the median. The median and IQR are resistant.",
+        "Being easy is not a reason, and neither one is resistant.",
+        "SD is not resistant. Use a matching pair."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Base the choice on the shape and the outliers.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Summary of the prices, in dollars, of 60 used phones (made up for practice)",
+          "columns": [
+            "Mean",
+            "SD",
+            "Min",
+            "Q1",
+            "Median",
+            "Q3",
+            "Max"
+          ],
+          "rows": [
+            [
+              "168",
+              "74",
+              "40",
+              "110",
+              "150",
+              "200",
+              "460"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-7-q07",
+      "topicId": "stats-1-7",
+      "concept": "spread",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Ten classes have a mean of 24 students and a standard deviation of 3 students. What is the best interpretation of the standard deviation?",
+      "choices": [
+        "Every class has from 21 to 27 students.",
+        "The difference between the largest and smallest class is 3.",
+        "Three classes have a number of students other than 24.",
+        "Class sizes typically differ from the mean of 24 by about 3 students."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Standard deviation is a typical distance from the mean.",
+      "choiceExplanations": [
+        "Some classes can be farther from the mean.",
+        "This describes the range.",
+        "It is a distance and not a count of classes.",
+        "Standard deviation is a typical distance from the mean."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for three things: a typical distance, the mean, and the units.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-7-q08",
+      "topicId": "stats-1-7",
+      "concept": "center",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "Eight numbers have a mean of 15. A ninth number is added, and the mean becomes 17. What is the ninth number?",
+      "choices": [
+        "33",
+        "19",
+        "17",
+        "32"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The totals are 8 · 15 = 120 and 9 · 17 = 153, and 153 − 120 = 33.",
+      "choiceExplanations": [
+        "The totals are 8 · 15 = 120 and 9 · 17 = 153, and 153 − 120 = 33.",
+        "The mean goes up by 2 for all nine numbers, and not for one.",
+        "Adding 17 would not raise the mean all the way to 17.",
+        "This is close, but use totals: 9 · 17 − 8 · 15."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Turn each mean into a total.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-1-7-quick",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-7",
+      "title": "Topic 1.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-1-7-q01",
+        "stats-1-7-q02",
+        "stats-1-7-q03"
+      ]
+    },
+    {
+      "id": "stats-1-7-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-7",
+      "title": "Summary Statistics for One Quantitative Variable topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-1-7-q04",
+        "stats-1-7-q05",
+        "stats-1-7-q06",
+        "stats-1-7-q07",
+        "stats-1-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "center": {
+      "id": "center",
+      "title": "Two centers, and positions along the way.",
+      "section": "center",
+      "topicId": "stats-1-7"
+    },
+    "spread": {
+      "id": "spread",
+      "title": "Three measures of spread.",
+      "section": "spread",
+      "topicId": "stats-1-7"
+    },
+    "outliers": {
+      "id": "outliers",
+      "title": "Two rules for outliers.",
+      "section": "outliers",
+      "topicId": "stats-1-7"
+    },
+    "choosing": {
+      "id": "choosing",
+      "title": "Which ones should you use?",
+      "section": "choosing",
+      "topicId": "stats-1-7"
+    }
+  },
+  "assets": {}
+}

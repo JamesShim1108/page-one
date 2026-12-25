@@ -1,0 +1,942 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-5",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 5,
+    "code": "1.5",
+    "title": "Graphical Representations for One Quantitative Variable",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Dotplots, stem-and-leaf plots, and histograms: three ways to see every value or the big picture."
+  },
+  "framework": null,
+  "contentRevision": "510b49daf60dccbe",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-1-5",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 5,
+    "code": "1.5",
+    "title": "Graphical Representations for One Quantitative Variable",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-1-5-distribution",
+        "topicId": "stats-1-5",
+        "term": "Distribution",
+        "definition": "The values of a variable and how often each one occurs."
+      },
+      {
+        "id": "stats-1-5-dotplot",
+        "topicId": "stats-1-5",
+        "term": "Dotplot",
+        "definition": "A graph with one dot above the number line for each value."
+      },
+      {
+        "id": "stats-1-5-stem-and-leaf-plot",
+        "topicId": "stats-1-5",
+        "term": "Stem-and-leaf plot",
+        "definition": "A display that splits each value into a stem and a leaf, usually the last digit."
+      },
+      {
+        "id": "stats-1-5-histogram",
+        "topicId": "stats-1-5",
+        "term": "Histogram",
+        "definition": "A graph that groups quantitative values into bins, with bars that touch."
+      },
+      {
+        "id": "stats-1-5-bin",
+        "topicId": "stats-1-5",
+        "term": "Bin",
+        "definition": "One interval of a histogram. All bins have the same width."
+      }
+    ],
+    "sections": [
+      {
+        "id": "every-value",
+        "title": "Graphs that keep every value.",
+        "conceptTitle": "Graphs that keep every value.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A dotplot puts one dot above the number line for each value. Equal values stack up."
+          },
+          {
+            "type": "graph",
+            "caption": "Number of pets owned by 15 families (made up for practice)",
+            "alt": "A dotplot of the number of pets. There are 4 dots at 0, 5 at 1, 3 at 2, 2 at 3, and 1 at 7.",
+            "window": {
+              "x": [
+                -0.5,
+                8.5
+              ],
+              "y": [
+                0,
+                6.5
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 0,
+                  "label": "0"
+                },
+                {
+                  "at": 1,
+                  "label": "1"
+                },
+                {
+                  "at": 2,
+                  "label": "2"
+                },
+                {
+                  "at": 3,
+                  "label": "3"
+                },
+                {
+                  "at": 4,
+                  "label": "4"
+                },
+                {
+                  "at": 5,
+                  "label": "5"
+                },
+                {
+                  "at": 6,
+                  "label": "6"
+                },
+                {
+                  "at": 7,
+                  "label": "7"
+                },
+                {
+                  "at": 8,
+                  "label": "8"
+                }
+              ],
+              "y": []
+            },
+            "axisLabels": {
+              "x": "pets",
+              "y": ""
+            },
+            "grid": false,
+            "points": [
+              {
+                "at": [
+                  0,
+                  0.75
+                ]
+              },
+              {
+                "at": [
+                  0,
+                  1.75
+                ]
+              },
+              {
+                "at": [
+                  0,
+                  2.75
+                ]
+              },
+              {
+                "at": [
+                  0,
+                  3.75
+                ]
+              },
+              {
+                "at": [
+                  1,
+                  0.75
+                ]
+              },
+              {
+                "at": [
+                  1,
+                  1.75
+                ]
+              },
+              {
+                "at": [
+                  1,
+                  2.75
+                ]
+              },
+              {
+                "at": [
+                  1,
+                  3.75
+                ]
+              },
+              {
+                "at": [
+                  1,
+                  4.75
+                ]
+              },
+              {
+                "at": [
+                  2,
+                  0.75
+                ]
+              },
+              {
+                "at": [
+                  2,
+                  1.75
+                ]
+              },
+              {
+                "at": [
+                  2,
+                  2.75
+                ]
+              },
+              {
+                "at": [
+                  3,
+                  0.75
+                ]
+              },
+              {
+                "at": [
+                  3,
+                  1.75
+                ]
+              },
+              {
+                "at": [
+                  7,
+                  0.75
+                ]
+              }
+            ],
+            "interactive": false,
+            "height": 200
+          },
+          {
+            "type": "paragraph",
+            "text": "A stem-and-leaf plot splits each number. The stem is the first part, and the leaf is the last digit. It needs a key, because 2 | 4 could mean 24 or 2.4."
+          },
+          {
+            "type": "table",
+            "caption": "Ages of 11 people in a chess club. Key: 2 | 4 means 24 years",
+            "columns": [
+              "Stem",
+              "Leaves"
+            ],
+            "rows": [
+              [
+                "1",
+                "6 7 7 9"
+              ],
+              [
+                "2",
+                "1 4 8"
+              ],
+              [
+                "3",
+                "0 5"
+              ],
+              [
+                "4",
+                "none"
+              ],
+              [
+                "5",
+                "2 8"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Keep a stem that has no leaves, such as the 4 here. The empty row shows a gap."
+          }
+        ],
+        "takeaway": "Dotplots and stemplots show every value, so they suit small data sets."
+      },
+      {
+        "id": "histograms",
+        "title": "Histograms group the values.",
+        "conceptTitle": "Histograms group the values.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A histogram cuts the number line into bins of equal width. The height of each bar is the count, or the relative frequency, in that bin. The bars touch, because the bins do."
+          },
+          {
+            "type": "graph",
+            "caption": "Minutes that 30 customers waited (made up for practice)",
+            "alt": "A histogram with bins that are 5 minutes wide from 0 to 40. The counts are 3, 8, 9, 5, 3, 1, 0, and 1.",
+            "window": {
+              "x": [
+                -2.5,
+                47.5
+              ],
+              "y": [
+                0,
+                11
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 0,
+                  "label": "0"
+                },
+                {
+                  "at": 5,
+                  "label": "5"
+                },
+                {
+                  "at": 10,
+                  "label": "10"
+                },
+                {
+                  "at": 15,
+                  "label": "15"
+                },
+                {
+                  "at": 20,
+                  "label": "20"
+                },
+                {
+                  "at": 25,
+                  "label": "25"
+                },
+                {
+                  "at": 30,
+                  "label": "30"
+                },
+                {
+                  "at": 35,
+                  "label": "35"
+                },
+                {
+                  "at": 40,
+                  "label": "40"
+                }
+              ],
+              "y": [
+                {
+                  "at": 2,
+                  "label": "2"
+                },
+                {
+                  "at": 4,
+                  "label": "4"
+                },
+                {
+                  "at": 6,
+                  "label": "6"
+                },
+                {
+                  "at": 8,
+                  "label": "8"
+                },
+                {
+                  "at": 10,
+                  "label": "10"
+                }
+              ]
+            },
+            "axisLabels": {
+              "x": "minutes",
+              "y": "count"
+            },
+            "segments": [
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  40,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  0,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  0,
+                  3
+                ],
+                "to": [
+                  5,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  5,
+                  0
+                ],
+                "to": [
+                  5,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  5,
+                  0
+                ],
+                "to": [
+                  5,
+                  8
+                ]
+              },
+              {
+                "from": [
+                  5,
+                  8
+                ],
+                "to": [
+                  10,
+                  8
+                ]
+              },
+              {
+                "from": [
+                  10,
+                  0
+                ],
+                "to": [
+                  10,
+                  8
+                ]
+              },
+              {
+                "from": [
+                  10,
+                  0
+                ],
+                "to": [
+                  10,
+                  9
+                ]
+              },
+              {
+                "from": [
+                  10,
+                  9
+                ],
+                "to": [
+                  15,
+                  9
+                ]
+              },
+              {
+                "from": [
+                  15,
+                  0
+                ],
+                "to": [
+                  15,
+                  9
+                ]
+              },
+              {
+                "from": [
+                  15,
+                  0
+                ],
+                "to": [
+                  15,
+                  5
+                ]
+              },
+              {
+                "from": [
+                  15,
+                  5
+                ],
+                "to": [
+                  20,
+                  5
+                ]
+              },
+              {
+                "from": [
+                  20,
+                  0
+                ],
+                "to": [
+                  20,
+                  5
+                ]
+              },
+              {
+                "from": [
+                  20,
+                  0
+                ],
+                "to": [
+                  20,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  20,
+                  3
+                ],
+                "to": [
+                  25,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  25,
+                  0
+                ],
+                "to": [
+                  25,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  25,
+                  0
+                ],
+                "to": [
+                  25,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  25,
+                  1
+                ],
+                "to": [
+                  30,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  30,
+                  0
+                ],
+                "to": [
+                  30,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  35,
+                  0
+                ],
+                "to": [
+                  35,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  35,
+                  1
+                ],
+                "to": [
+                  40,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  40,
+                  0
+                ],
+                "to": [
+                  40,
+                  1
+                ]
+              }
+            ],
+            "interactive": false,
+            "height": 240
+          },
+          {
+            "type": "paragraph",
+            "text": "You lose the exact values. This graph tells you that 9 customers waited from 10 up to 15 minutes, but not who waited 11 and who waited 14."
+          },
+          {
+            "type": "callout",
+            "title": "Which bin gets a value on the edge?",
+            "text": "Usually the bin on its right. So a wait of exactly 15 minutes is counted in the bin from 15 to 20."
+          }
+        ],
+        "takeaway": "Histograms suit large data sets and trade detail for the big picture."
+      },
+      {
+        "id": "bin-width",
+        "title": "The width of the bins changes the picture.",
+        "conceptTitle": "The width of the bins changes the picture.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "With very wide bins, everything falls in two or three bars, and the pattern disappears. With very narrow bins, you see many small bumps that mean nothing. Try more than one width before you trust a shape."
+          },
+          {
+            "type": "order",
+            "title": "Draw a histogram by hand",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find the smallest and largest values",
+              "Choose equal bins that cover them all",
+              "Count the values in each bin",
+              "Draw bars that touch, one for each bin",
+              "Label the axes with the variable and its units"
+            ],
+            "why": "The label comes last, but leaving it out costs points. A graph without units is not in context."
+          },
+          {
+            "type": "sort",
+            "title": "Which graph fits best?",
+            "prompt": "Choose the best graph for each job.",
+            "bins": [
+              "Dotplot or stemplot",
+              "Histogram",
+              "Bar chart"
+            ],
+            "items": [
+              {
+                "text": "The heights of 900 trees",
+                "bin": 1,
+                "why": "There are too many values for dots."
+              },
+              {
+                "text": "The quiz scores of 14 students, with every score visible",
+                "bin": 0,
+                "why": "The set is small, and you want each value."
+              },
+              {
+                "text": "The kinds of trees in a park",
+                "bin": 2,
+                "why": "Kind of tree is categorical."
+              },
+              {
+                "text": "The daily rainfall for 365 days",
+                "bin": 1,
+                "why": "This is a large set of measurements."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Equal bins, a sensible width, and labels with units."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Common mistake",
+        "title": "Bar chart or histogram?",
+        "body": "They look alike, but they answer different questions. In a bar chart, each bar is a category. In a histogram, each bar is an interval on a number line, so you cannot change the order, and an empty bin has to stay empty.",
+        "transferQuestion": "A graph has bars for 0–10, 10–20, 20–30, and 40–50 years. What is wrong with it?",
+        "feedback": "The bin from 30 to 40 is missing. It should be on the axis with a height of 0, so that the gap can be seen."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Dotplots, stem-and-leaf plots, and histograms: three ways to see every value or the big picture.",
+    "minutes": 7,
+    "learningGoals": [
+      "1.5.A Construct graphical representations for quantitative data with one variable."
+    ],
+    "bigIdea": "A list of numbers hides its pattern. Put the numbers in order along a line, and you can see where they pile up, where they thin out, and which ones stand alone.",
+    "context": "You are now working with quantitative variables. The order along the axis is fixed, so shape finally means something."
+  },
+  "bankPath": "stats/banks/stats-1-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Statistics Unit 1 review",
+      "url": "https://fiveable.me/ap-stats/unit-1",
+      "note": "Checked for common mistakes, such as confusing stratified and cluster samples."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Statistics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

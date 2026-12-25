@@ -69,7 +69,16 @@ test("AP Environmental Science Unit 4 has all nine CED topics in order", async (
 // Learning tools that every course built with course-kit.js promises.
 test("every kit lesson has an activity, key terms, and a quick check in each course", async () => {
   const catalog = await generated("catalog.json");
-  for (const course of ["psych", "calcab", "calcbc", "chem", "apes", "bio", "gov"]) {
+  for (const course of [
+    "psych",
+    "calcab",
+    "calcbc",
+    "chem",
+    "apes",
+    "bio",
+    "gov",
+    "stats",
+  ]) {
     const entry = catalog.courses.find((item) => item.id === course);
     const codes = [];
     for (let unit = 1; ; unit += 1) {

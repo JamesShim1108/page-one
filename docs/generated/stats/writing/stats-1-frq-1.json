@@ -1,0 +1,747 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "stats-1-frq-1",
+    "version": 1,
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Practices 3 and 4 · 10 points",
+    "instructions": "A calculator is allowed. Allow about 22 minutes. Show your work, and write every answer in context.",
+    "note": "Original practice question in the AP Statistics free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "graph",
+        "caption": "Wait times for two help lines",
+        "alt": "Two boxplots on one scale. Line 1: whiskers at 1 and 14, box from 4 to 8, median 5, and outliers at 17 and 22. Line 2: whiskers at 2 and 12, box from 6 to 9, median 8.",
+        "window": {
+          "x": [
+            0,
+            24
+          ],
+          "y": [
+            0,
+            4.4
+          ]
+        },
+        "ticks": {
+          "x": [
+            {
+              "at": 0,
+              "label": "0"
+            },
+            {
+              "at": 2,
+              "label": "2"
+            },
+            {
+              "at": 4,
+              "label": "4"
+            },
+            {
+              "at": 6,
+              "label": "6"
+            },
+            {
+              "at": 8,
+              "label": "8"
+            },
+            {
+              "at": 10,
+              "label": "10"
+            },
+            {
+              "at": 12,
+              "label": "12"
+            },
+            {
+              "at": 14,
+              "label": "14"
+            },
+            {
+              "at": 16,
+              "label": "16"
+            },
+            {
+              "at": 18,
+              "label": "18"
+            },
+            {
+              "at": 20,
+              "label": "20"
+            },
+            {
+              "at": 22,
+              "label": "22"
+            },
+            {
+              "at": 24,
+              "label": "24"
+            }
+          ],
+          "y": []
+        },
+        "axisLabels": {
+          "x": "minutes",
+          "y": ""
+        },
+        "grid": false,
+        "segments": [
+          {
+            "from": [
+              1,
+              3.2
+            ],
+            "to": [
+              4,
+              3.2
+            ]
+          },
+          {
+            "from": [
+              8,
+              3.2
+            ],
+            "to": [
+              14,
+              3.2
+            ]
+          },
+          {
+            "from": [
+              1,
+              2.95
+            ],
+            "to": [
+              1,
+              3.45
+            ]
+          },
+          {
+            "from": [
+              14,
+              2.95
+            ],
+            "to": [
+              14,
+              3.45
+            ]
+          },
+          {
+            "from": [
+              4,
+              2.6500000000000004
+            ],
+            "to": [
+              8,
+              2.6500000000000004
+            ]
+          },
+          {
+            "from": [
+              4,
+              3.75
+            ],
+            "to": [
+              8,
+              3.75
+            ],
+            "label": "Line 1",
+            "labelAt": 5,
+            "labelPosition": "n"
+          },
+          {
+            "from": [
+              4,
+              2.6500000000000004
+            ],
+            "to": [
+              4,
+              3.75
+            ]
+          },
+          {
+            "from": [
+              8,
+              2.6500000000000004
+            ],
+            "to": [
+              8,
+              3.75
+            ]
+          },
+          {
+            "from": [
+              5,
+              2.6500000000000004
+            ],
+            "to": [
+              5,
+              3.75
+            ]
+          },
+          {
+            "from": [
+              2,
+              1.2
+            ],
+            "to": [
+              6,
+              1.2
+            ]
+          },
+          {
+            "from": [
+              9,
+              1.2
+            ],
+            "to": [
+              12,
+              1.2
+            ]
+          },
+          {
+            "from": [
+              2,
+              0.95
+            ],
+            "to": [
+              2,
+              1.45
+            ]
+          },
+          {
+            "from": [
+              12,
+              0.95
+            ],
+            "to": [
+              12,
+              1.45
+            ]
+          },
+          {
+            "from": [
+              6,
+              0.6499999999999999
+            ],
+            "to": [
+              9,
+              0.6499999999999999
+            ]
+          },
+          {
+            "from": [
+              6,
+              1.75
+            ],
+            "to": [
+              9,
+              1.75
+            ],
+            "label": "Line 2",
+            "labelAt": 8,
+            "labelPosition": "n"
+          },
+          {
+            "from": [
+              6,
+              0.6499999999999999
+            ],
+            "to": [
+              6,
+              1.75
+            ]
+          },
+          {
+            "from": [
+              9,
+              0.6499999999999999
+            ],
+            "to": [
+              9,
+              1.75
+            ]
+          },
+          {
+            "from": [
+              8,
+              0.6499999999999999
+            ],
+            "to": [
+              8,
+              1.75
+            ]
+          }
+        ],
+        "points": [
+          {
+            "at": [
+              17,
+              3.2
+            ]
+          },
+          {
+            "at": [
+              22,
+              3.2
+            ]
+          }
+        ],
+        "interactive": false,
+        "height": 250
+      },
+      {
+        "type": "table",
+        "caption": "Summary of the wait times, in minutes",
+        "columns": [
+          "Line",
+          "Mean",
+          "SD",
+          "Q1",
+          "Median",
+          "Q3"
+        ],
+        "rows": [
+          [
+            "1",
+            "6.4",
+            "3.6",
+            "4",
+            "5",
+            "8"
+          ],
+          [
+            "2",
+            "7.5",
+            "2.1",
+            "6",
+            "8",
+            "9"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Stay in context",
+        "text": "Name the variable, the units, and the people or things. “The median is higher” is not enough."
+      },
+      {
+        "label": "Compare with comparing words",
+        "text": "Write “greater than” or “about the same as.” Two separate descriptions are not a comparison."
+      },
+      {
+        "label": "Show the numbers",
+        "text": "Write the setup for a calculation, such as Q3 + 1.5 × IQR, before the result."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Identify the variable that was recorded for each call, and state whether it is categorical or quantitative.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-1-2",
+            "sectionId": "kinds",
+            "label": "Kinds of variables"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Use the 1.5 × IQR rule to show that a wait of 17 minutes is an outlier for line 1.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-1-7",
+            "sectionId": "outliers",
+            "label": "Two rules for outliers"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Compare the distributions of wait times for the two lines.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-1-9",
+            "sectionId": "two-groups",
+            "label": "Two groups, side by side"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) The manager wants to describe a typical wait on line 1. Should she use the mean or the median? Justify your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-1-7",
+            "sectionId": "choosing",
+            "label": "Which ones should you use?"
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "label": "Part (e)",
+        "prompt": "(e) Can the manager apply these results to all calls to the two lines last month? Explain.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-1-10",
+            "sectionId": "scope",
+            "label": "What may you claim?"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Variable",
+        "points": 1,
+        "guidance": "Earn the point for the wait time, in minutes."
+      },
+      {
+        "id": "a-p2",
+        "field": "a",
+        "label": "(a) Kind",
+        "points": 1,
+        "guidance": "Earn the point for quantitative."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Fence",
+        "points": 1,
+        "guidance": "Earn the point for 8 + 1.5(8 − 4) = 14."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Comparison",
+        "points": 1,
+        "guidance": "Earn the point for saying that 17 is greater than 14, so it is an outlier."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Center",
+        "points": 1,
+        "guidance": "Earn the point for saying that the median wait is longer on line 2 (8 minutes) than on line 1 (5 minutes)."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Spread",
+        "points": 1,
+        "guidance": "Earn the point for a correct comparison, such as a larger IQR on line 1 (4 minutes) than on line 2 (3 minutes)."
+      },
+      {
+        "id": "c-p3",
+        "field": "c",
+        "label": "(c) Shape or unusual features",
+        "points": 1,
+        "guidance": "Earn the point for saying that line 1 is skewed right or has outliers and that line 2 does not."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Choice",
+        "points": 1,
+        "guidance": "Earn the point for the median."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Justification",
+        "points": 1,
+        "guidance": "Earn the point for saying that line 1 is skewed right or has outliers, and that the median is resistant while the mean is pulled up."
+      },
+      {
+        "id": "e-p1",
+        "field": "e",
+        "label": "(e) Generalize",
+        "points": 1,
+        "guidance": "Earn the point for yes, because the calls were randomly selected from all of last month’s calls on each line."
+      }
+    ],
+    "modelResponse": "(a) The variable is the time that the caller waited, in minutes. It is quantitative.\n\n(b) The IQR is 8 − 4 = 4 minutes. The upper fence is 8 + 1.5(4) = 14 minutes. A wait of 17 minutes is greater than 14 minutes, so it is an outlier.\n\n(c) The median wait is longer on line 2 (8 minutes) than on line 1 (5 minutes). Waits on line 1 vary more, with an IQR of 4 minutes, compared with 3 minutes on line 2. The distribution for line 1 is skewed right, with outliers at 17 and 22 minutes, but line 2 has no outliers.\n\n(d) She should use the median. The wait times on line 1 are skewed right with two outliers. These pull the mean up to 6.4 minutes, but the median, 5 minutes, is resistant to them.\n\n(e) Yes. The 200 calls for each line were selected at random from all of last month’s calls to that line, so the results can be applied to them.",
+    "alternateModel": "In (c), you can compare the ranges instead of the IQRs. On line 1, waits go from 1 to 22 minutes, and on line 2, from 2 to 12 minutes, so line 1 again varies more.",
+    "commonErrors": [
+      "Measuring the fence from the median in part (b). It starts at Q3.",
+      "Writing two separate descriptions in part (c) with no comparing words.",
+      "Comparing the mean of one line with the median of the other.",
+      "Leaving out minutes or wait times. Answers without context can lose points."
+    ],
+    "title": "Waiting for help",
+    "headline": "Read two boxplots, test for outliers, and justify a claim.",
+    "prompt": "A company has two help lines. For each line, a manager took a random sample of 200 calls from last month and recorded how long each caller waited, in minutes. The boxplots and the table summarize the wait times. (The data are made up for practice.)"
+  }
+}

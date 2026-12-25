@@ -1,0 +1,551 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-13",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 13,
+    "code": "1.13",
+    "title": "Experimental Design",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Build an experiment that can say “caused,” and choose the right design for it."
+  },
+  "framework": null,
+  "contentRevision": "9cada45dd1dc71b7",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-1-13",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 13,
+    "code": "1.13",
+    "title": "Experimental Design",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-1-13-control-group",
+        "topicId": "stats-1-13",
+        "term": "Control group",
+        "definition": "A group that gives a baseline to compare with, such as a placebo or the usual treatment."
+      },
+      {
+        "id": "stats-1-13-placebo",
+        "topicId": "stats-1-13",
+        "term": "Placebo",
+        "definition": "A fake treatment that looks like the real one."
+      },
+      {
+        "id": "stats-1-13-placebo-effect",
+        "topicId": "stats-1-13",
+        "term": "Placebo effect",
+        "definition": "A response to being treated, even when the treatment is fake."
+      },
+      {
+        "id": "stats-1-13-single-blind",
+        "topicId": "stats-1-13",
+        "term": "Single-blind",
+        "definition": "A design in which either the subjects or the people who measure the response do not know the treatments, but not both."
+      },
+      {
+        "id": "stats-1-13-double-blind",
+        "topicId": "stats-1-13",
+        "term": "Double-blind",
+        "definition": "A design in which neither the subjects nor the people who measure the response know the treatments."
+      },
+      {
+        "id": "stats-1-13-replication",
+        "topicId": "stats-1-13",
+        "term": "Replication",
+        "definition": "Using many experimental units in each treatment group."
+      },
+      {
+        "id": "stats-1-13-extraneous-variable",
+        "topicId": "stats-1-13",
+        "term": "Extraneous variable",
+        "definition": "A variable that is not being studied but can affect the response."
+      },
+      {
+        "id": "stats-1-13-block",
+        "topicId": "stats-1-13",
+        "term": "Block",
+        "definition": "A group of units that are alike in a way that is expected to affect the response."
+      },
+      {
+        "id": "stats-1-13-matched-pairs",
+        "topicId": "stats-1-13",
+        "term": "Matched pairs",
+        "definition": "A block design with two treatments, in which each pair, or each unit, gets both."
+      }
+    ],
+    "sections": [
+      {
+        "id": "four-principles",
+        "title": "Four things that a good experiment has.",
+        "conceptTitle": "Four things that a good experiment has.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "The principles of experimental design",
+            "columns": [
+              "Principle",
+              "What it means",
+              "What it does"
+            ],
+            "rows": [
+              [
+                "Comparison",
+                "Two or more treatment groups",
+                "Shows what would have happened without the treatment"
+              ],
+              [
+                "Random assignment",
+                "Chance decides who gets what",
+                "Balances other variables, even ones that you did not think of"
+              ],
+              [
+                "Replication",
+                "Many units in each group",
+                "Makes chance differences smaller"
+              ],
+              [
+                "Direct control",
+                "Keep other conditions the same",
+                "Removes other reasons for a difference"
+              ]
+            ]
+          },
+          {
+            "type": "order",
+            "title": "Randomly assign 40 subjects to two groups",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Give each subject a different number from 1 to 40",
+              "Use a random number generator to get 20 different numbers",
+              "Those 20 subjects get treatment A",
+              "The other 20 subjects get treatment B",
+              "Compare the response in the two groups"
+            ],
+            "why": "A full answer says how the numbers are chosen, that repeats are skipped, and which group gets which treatment."
+          }
+        ],
+        "takeaway": "Compare, randomize, replicate, and control."
+      },
+      {
+        "id": "blinding",
+        "title": "Placebos and blinding.",
+        "conceptTitle": "Placebos and blinding.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "People often feel better just because they are being treated. This is the placebo effect. A placebo is a fake treatment, such as a pill with no medicine in it, that looks the same as the real one. Giving it to the control group makes the comparison fair."
+          },
+          {
+            "type": "paragraph",
+            "text": "In a single-blind experiment, either the subjects or the people who measure the response do not know who got which treatment, but not both. In a double-blind experiment, neither knows."
+          },
+          {
+            "type": "callout",
+            "title": "Not every control group gets a placebo",
+            "text": "A control group gets a treatment to compare with. It can be a placebo, the usual treatment, or no treatment at all."
+          }
+        ],
+        "takeaway": "Blinding keeps expectations from changing the results."
+      },
+      {
+        "id": "designs",
+        "title": "Three designs.",
+        "conceptTitle": "Three designs.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "stats-designs",
+            "alt": "Three panels. Completely randomized: all units are split by chance into treatments A and B. Randomized block: units are first put in two blocks, and each block is split by chance into A and B. Matched pairs: units are in pairs, and in each pair chance gives one A and the other B.",
+            "caption": "Chance always decides. The designs differ in what happens first."
+          },
+          {
+            "type": "paragraph",
+            "text": "In a completely randomized design, all of the units are assigned at random. In a randomized block design, you first group units that are alike in a way that should affect the response. Then you assign treatments at random within each block."
+          },
+          {
+            "type": "paragraph",
+            "text": "A matched pairs design is a block design with two treatments and blocks of two. The pair can be two similar units, or one unit that gets both treatments in a random order."
+          },
+          {
+            "type": "sort",
+            "title": "Which design?",
+            "prompt": "Look at what happens before chance is used.",
+            "bins": [
+              "Completely randomized",
+              "Randomized block",
+              "Matched pairs"
+            ],
+            "items": [
+              {
+                "text": "Each of 30 runners tries both shoes, in an order decided by a coin.",
+                "bin": 2,
+                "why": "Each runner gets both treatments."
+              },
+              {
+                "text": "60 patients are assigned at random to one of three drugs.",
+                "bin": 0,
+                "why": "There is no grouping first."
+              },
+              {
+                "text": "Plants are grouped by sunny or shady spots. In each group, fertilizer is assigned at random.",
+                "bin": 1,
+                "why": "Sun and shade are the blocks."
+              },
+              {
+                "text": "Twins: in each pair, a coin decides who gets which diet.",
+                "bin": 2,
+                "why": "Each pair of twins is a block of two."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Block first on what you know. Randomize for what you do not."
+      },
+      {
+        "id": "why-block",
+        "title": "Why block?",
+        "conceptTitle": "Why block?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose that a new study method is tested on 20 freshmen and 20 seniors. Seniors will score higher whatever method they use. If you ignore this, the difference between grades makes the scores vary a lot and hides the effect of the method."
+          },
+          {
+            "type": "paragraph",
+            "text": "If you block by grade, you compare freshmen with freshmen and seniors with seniors. The variation from grade is set aside, and the effect of the method is easier to see."
+          },
+          {
+            "type": "callout",
+            "title": "Block on something that matters",
+            "text": "The blocking variable should be related to the response. Blocking by eye color would add work and tell you nothing. Also, blocking does not replace random assignment. It happens first."
+          },
+          {
+            "type": "paragraph",
+            "text": "At the end, remember the two permissions from Topic 1.10. Random assignment lets you say “caused.” If the units were volunteers, the claim is about people like them."
+          }
+        ],
+        "takeaway": "Blocking removes a known source of variation, so the comparison is more precise."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "Strata and blocks",
+        "body": "Both put similar units together first. The difference is the job. Strata are used to choose a sample. Blocks are used to assign treatments. If a question is about selecting, say strata. If it is about an experiment, say blocks.",
+        "transferQuestion": "An experiment tests two brands of tires on 12 cars. Why might each car get one tire of each brand?",
+        "feedback": "Cars and drivers differ. If each car has both brands, the brands are compared under the same conditions. This is matched pairs. Chance should decide which side each brand goes on."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Build an experiment that can say “caused,” and choose the right design for it.",
+    "minutes": 10,
+    "learningGoals": [
+      "1.13.A Identify the elements of a well-designed experiment.",
+      "1.13.B Identify the type of experimental design.",
+      "1.13.C Justify the appropriateness of an experimental design.",
+      "1.13.D Justify the conclusions of an experiment."
+    ],
+    "bigIdea": "Make the groups alike in every way but one. Then, if they end up different, that one thing is the likely reason.",
+    "context": "This topic finishes the unit. Unit 3 and Unit 4 will test if a difference is too large to be chance, but only a good design lets you say what caused it."
+  },
+  "bankPath": "stats/banks/stats-1-13.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Statistics Unit 1 review",
+      "url": "https://fiveable.me/ap-stats/unit-1",
+      "note": "Checked for common mistakes, such as confusing stratified and cluster samples."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Statistics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "stats-designs": {
+      "id": "stats-designs",
+      "title": "Three experimental designs",
+      "file": "content/ap-statistics/assets/designs-1100.webp",
+      "width": 1100,
+      "height": 520,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/designs-640.webp",
+          "width": 640,
+          "height": 303
+        }
+      ]
+    }
+  }
+}

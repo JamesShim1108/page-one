@@ -4,6 +4,7 @@ export const MATH_COURSE_IDS = Object.freeze([
   "algebra2",
   "calcab",
   "calcbc",
+  "stats",
 ]);
 
 export const isMathCourse = (courseId) =>

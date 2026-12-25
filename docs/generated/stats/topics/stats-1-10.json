@@ -1,0 +1,553 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-10",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 10,
+    "code": "1.10",
+    "title": "The Investigative Question Revisited and Data Collection",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Watch or assign? The answer decides if you may say “caused.”"
+  },
+  "framework": null,
+  "contentRevision": "a51080f39ef72861",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-1-10",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 10,
+    "code": "1.10",
+    "title": "The Investigative Question Revisited and Data Collection",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-1-10-experiment",
+        "topicId": "stats-1-10",
+        "term": "Experiment",
+        "definition": "A study in which the researcher assigns treatments to units."
+      },
+      {
+        "id": "stats-1-10-observational-study",
+        "topicId": "stats-1-10",
+        "term": "Observational study",
+        "definition": "A study in which the researcher records data without assigning treatments."
+      },
+      {
+        "id": "stats-1-10-census",
+        "topicId": "stats-1-10",
+        "term": "Census",
+        "definition": "A study that collects data from every member of the population."
+      },
+      {
+        "id": "stats-1-10-explanatory-variable",
+        "topicId": "stats-1-10",
+        "term": "Explanatory variable",
+        "definition": "The variable that may explain a change in the response. In an experiment, it is also called a factor."
+      },
+      {
+        "id": "stats-1-10-response-variable",
+        "topicId": "stats-1-10",
+        "term": "Response variable",
+        "definition": "The variable that is measured to see the effect."
+      },
+      {
+        "id": "stats-1-10-treatment",
+        "topicId": "stats-1-10",
+        "term": "Treatment",
+        "definition": "A condition that is assigned to experimental units."
+      },
+      {
+        "id": "stats-1-10-confounding-variable",
+        "topicId": "stats-1-10",
+        "term": "Confounding variable",
+        "definition": "A variable that is related to both the explanatory variable and the response, so that their effects cannot be told apart."
+      },
+      {
+        "id": "stats-1-10-random-selection",
+        "topicId": "stats-1-10",
+        "term": "Random selection",
+        "definition": "Using chance to choose units from a population."
+      },
+      {
+        "id": "stats-1-10-random-assignment",
+        "topicId": "stats-1-10",
+        "term": "Random assignment",
+        "definition": "Using chance to decide which unit gets which treatment."
+      }
+    ],
+    "sections": [
+      {
+        "id": "watch-or-assign",
+        "title": "Observational study or experiment?",
+        "conceptTitle": "Observational study or experiment?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In an experiment, the researcher decides who gets which treatment. In an observational study, the researcher only records what people or things already do. Look for the word “assigned.”"
+          },
+          {
+            "type": "table",
+            "caption": "Kinds of studies",
+            "columns": [
+              "Study",
+              "What happens"
+            ],
+            "rows": [
+              [
+                "Experiment",
+                "Treatments are assigned to the units"
+              ],
+              [
+                "Survey",
+                "People answer the same set of questions"
+              ],
+              [
+                "Retrospective",
+                "Units are chosen now, and data come from their past"
+              ],
+              [
+                "Prospective",
+                "Units are chosen now and followed into the future"
+              ],
+              [
+                "Census",
+                "Every member of the population is measured"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Which kind of study?",
+            "prompt": "Look for who decides on the treatment.",
+            "bins": [
+              "Experiment",
+              "Observational study"
+            ],
+            "items": [
+              {
+                "text": "Doctors flip a coin to decide who gets the new medicine.",
+                "bin": 0,
+                "why": "The treatment is assigned."
+              },
+              {
+                "text": "Researchers compare the health of people who chose to run with that of people who did not.",
+                "bin": 1,
+                "why": "The people chose for themselves."
+              },
+              {
+                "text": "A school asks 200 students about their sleep.",
+                "bin": 1,
+                "why": "This is a survey. Nothing is assigned."
+              },
+              {
+                "text": "A farmer picks 10 fields at random to get a new fertilizer and 10 to get the old one.",
+                "bin": 0,
+                "why": "The farmer assigned the treatments."
+              },
+              {
+                "text": "Scientists look at old hospital records.",
+                "bin": 1,
+                "why": "This is a retrospective study."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Assigned: experiment. Only recorded: observational study."
+      },
+      {
+        "id": "words",
+        "title": "The parts of an experiment.",
+        "conceptTitle": "The parts of an experiment.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The experimental units are what receive the treatments. People are often called subjects or participants. The explanatory variable, or factor, is what the researcher changes, and its values are the levels. The response variable is what is measured afterward."
+          },
+          {
+            "type": "table",
+            "caption": "An experiment on plants",
+            "columns": [
+              "Part",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Experimental units",
+                "60 bean plants"
+              ],
+              [
+                "Explanatory variable (factor)",
+                "Amount of water"
+              ],
+              [
+                "Levels, which are the treatments",
+                "50 mL, 100 mL, and 150 mL a day"
+              ],
+              [
+                "Response variable",
+                "Height after 4 weeks"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "With two factors, each treatment is a combination. Three amounts of water and two kinds of light make 3 × 2 = 6 treatments."
+          }
+        ],
+        "takeaway": "Units get treatments. The response is measured after."
+      },
+      {
+        "id": "confounding",
+        "title": "Why watching cannot prove cause.",
+        "conceptTitle": "Why watching cannot prove cause.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose that people who drink more coffee have more heart trouble. Coffee might be the cause. But people who drink more coffee may also smoke more, and smoking harms the heart. You cannot tell the two apart. Smoking is a confounding variable."
+          },
+          {
+            "type": "callout",
+            "title": "Name both links",
+            "text": "A confounding variable must be related to the explanatory variable and to the response. On the exam, explain each link: heavy coffee drinkers may be more likely to smoke, and smoking raises the risk of heart trouble."
+          }
+        ],
+        "takeaway": "Confounding: linked to the explanatory variable and to the response."
+      },
+      {
+        "id": "scope",
+        "title": "What may you claim?",
+        "conceptTitle": "What may you claim?",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Two questions, two permissions",
+            "columns": [
+              "If there was…",
+              "You may…"
+            ],
+            "rows": [
+              [
+                "Random selection from a population",
+                "Apply the results to that population"
+              ],
+              [
+                "Random assignment to treatments",
+                "Say that the treatment caused the difference"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The two are separate. A study can have both, one, or neither. If the units were volunteers, the results apply only to people like them."
+          },
+          {
+            "type": "paragraph",
+            "text": "A full investigative question has three parts. It names the variables. It says what will be estimated or compared. And it says to whom the answer will apply. “For adults in this city, does a daily text message increase the mean number of steps, compared with no message?” has all three."
+          }
+        ],
+        "takeaway": "Selection lets you generalize. Assignment lets you say “caused.”"
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "Read a health headline",
+        "body": "“People who eat breakfast are thinner.” Before you change your breakfast, ask if anyone was assigned to eat it. If not, people who eat breakfast may also sleep more, exercise more, or have more regular lives.",
+        "transferQuestion": "Name a confounding variable for breakfast and weight, and give both links.",
+        "feedback": "One example is exercise. People who exercise in the morning may be more likely to eat breakfast, and exercise also affects weight."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Watch or assign? The answer decides if you may say “caused.”",
+    "minutes": 9,
+    "learningGoals": [
+      "1.10.A Identify the components of an investigative question.",
+      "1.10.B Identify a census.",
+      "1.10.C Identify an experiment.",
+      "1.10.D Identify an observational study.",
+      "1.10.E Justify generalizing the results of a study to a population."
+    ],
+    "bigIdea": "How the data were collected decides what you may claim. No calculation can fix a claim that the design does not allow.",
+    "context": "The first half of the unit described data. The second half asks where the data came from. These four topics are worth a lot of points, and there is very little arithmetic in them."
+  },
+  "bankPath": "stats/banks/stats-1-10.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Statistics Unit 1 review",
+      "url": "https://fiveable.me/ap-stats/unit-1",
+      "note": "Checked for common mistakes, such as confusing stratified and cluster samples."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Statistics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

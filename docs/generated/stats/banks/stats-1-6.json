@@ -1,0 +1,1609 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-6",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Descriptions for One Quantitative Variable Distributions",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Shape, center, spread, and anything unusual, always in context."
+  },
+  "framework": null,
+  "contentRevision": "6ba477bc688a3d36",
+  "questions": [
+    {
+      "id": "stats-1-6-q01",
+      "topicId": "stats-1-6",
+      "concept": "shape",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "What is the shape of the distribution of quiz scores?",
+      "choices": [
+        "Skewed left",
+        "Skewed right",
+        "Approximately symmetric",
+        "Approximately uniform"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The longer tail goes toward the low scores.",
+      "choiceExplanations": [
+        "The longer tail goes toward the low scores.",
+        "The tall bars are on the right, but the tail goes to the left.",
+        "The left tail is much longer.",
+        "The bars have very different heights."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Point along the tail. That is the direction of the skew.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Scores of 50 students on a quiz (made up for practice)",
+          "alt": "A histogram with bins that are 10 points wide from 30 to 100. The counts are 1, 2, 3, 6, 10, 15, and 13. The tail goes to the left.",
+          "window": {
+            "x": [
+              25,
+              115
+            ],
+            "y": [
+              0,
+              19
+            ]
+          },
+          "ticks": {
+            "x": [
+              {
+                "at": 30,
+                "label": "30"
+              },
+              {
+                "at": 40,
+                "label": "40"
+              },
+              {
+                "at": 50,
+                "label": "50"
+              },
+              {
+                "at": 60,
+                "label": "60"
+              },
+              {
+                "at": 70,
+                "label": "70"
+              },
+              {
+                "at": 80,
+                "label": "80"
+              },
+              {
+                "at": 90,
+                "label": "90"
+              },
+              {
+                "at": 100,
+                "label": "100"
+              }
+            ],
+            "y": [
+              {
+                "at": 4,
+                "label": "4"
+              },
+              {
+                "at": 8,
+                "label": "8"
+              },
+              {
+                "at": 12,
+                "label": "12"
+              },
+              {
+                "at": 16,
+                "label": "16"
+              }
+            ]
+          },
+          "axisLabels": {
+            "x": "points",
+            "y": "count"
+          },
+          "segments": [
+            {
+              "from": [
+                30,
+                0
+              ],
+              "to": [
+                100,
+                0
+              ]
+            },
+            {
+              "from": [
+                30,
+                0
+              ],
+              "to": [
+                30,
+                1
+              ]
+            },
+            {
+              "from": [
+                30,
+                1
+              ],
+              "to": [
+                40,
+                1
+              ]
+            },
+            {
+              "from": [
+                40,
+                0
+              ],
+              "to": [
+                40,
+                1
+              ]
+            },
+            {
+              "from": [
+                40,
+                0
+              ],
+              "to": [
+                40,
+                2
+              ]
+            },
+            {
+              "from": [
+                40,
+                2
+              ],
+              "to": [
+                50,
+                2
+              ]
+            },
+            {
+              "from": [
+                50,
+                0
+              ],
+              "to": [
+                50,
+                2
+              ]
+            },
+            {
+              "from": [
+                50,
+                0
+              ],
+              "to": [
+                50,
+                3
+              ]
+            },
+            {
+              "from": [
+                50,
+                3
+              ],
+              "to": [
+                60,
+                3
+              ]
+            },
+            {
+              "from": [
+                60,
+                0
+              ],
+              "to": [
+                60,
+                3
+              ]
+            },
+            {
+              "from": [
+                60,
+                0
+              ],
+              "to": [
+                60,
+                6
+              ]
+            },
+            {
+              "from": [
+                60,
+                6
+              ],
+              "to": [
+                70,
+                6
+              ]
+            },
+            {
+              "from": [
+                70,
+                0
+              ],
+              "to": [
+                70,
+                6
+              ]
+            },
+            {
+              "from": [
+                70,
+                0
+              ],
+              "to": [
+                70,
+                10
+              ]
+            },
+            {
+              "from": [
+                70,
+                10
+              ],
+              "to": [
+                80,
+                10
+              ]
+            },
+            {
+              "from": [
+                80,
+                0
+              ],
+              "to": [
+                80,
+                10
+              ]
+            },
+            {
+              "from": [
+                80,
+                0
+              ],
+              "to": [
+                80,
+                15
+              ]
+            },
+            {
+              "from": [
+                80,
+                15
+              ],
+              "to": [
+                90,
+                15
+              ]
+            },
+            {
+              "from": [
+                90,
+                0
+              ],
+              "to": [
+                90,
+                15
+              ]
+            },
+            {
+              "from": [
+                90,
+                0
+              ],
+              "to": [
+                90,
+                13
+              ]
+            },
+            {
+              "from": [
+                90,
+                13
+              ],
+              "to": [
+                100,
+                13
+              ]
+            },
+            {
+              "from": [
+                100,
+                0
+              ],
+              "to": [
+                100,
+                13
+              ]
+            }
+          ],
+          "interactive": false,
+          "height": 240
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-6-q02",
+      "topicId": "stats-1-6",
+      "concept": "unusual",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "A distribution has no values from 20 to 35, though there are values on both sides. What is this called?",
+      "choices": [
+        "An outlier",
+        "A cluster",
+        "A gap",
+        "A peak"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A gap is a stretch with no data between other values.",
+      "choiceExplanations": [
+        "An outlier is a value, and here there are none.",
+        "A cluster is a group of values.",
+        "A gap is a stretch with no data between other values.",
+        "A peak is where values pile up."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "An outlier is something that is there. A gap is where nothing is.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-6-q03",
+      "topicId": "stats-1-6",
+      "concept": "shape",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Which variable would you expect to be skewed right?",
+      "choices": [
+        "Scores on a very easy test",
+        "The last digit of each student’s phone number",
+        "The heights of adult women",
+        "The incomes of all adults in a city"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Most incomes are moderate, and a few are very high, so the tail goes to the right.",
+      "choiceExplanations": [
+        "Most scores would be high, so the tail would go to the left.",
+        "Each digit should be about equally common.",
+        "Heights are usually close to symmetric.",
+        "Most incomes are moderate, and a few are very high, so the tail goes to the right."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask where the few extreme values would be.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-6-q04",
+      "topicId": "stats-1-6",
+      "concept": "unusual",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Which description fits the ages at the swimming class best?",
+      "choices": [
+        "One cluster from 6 to 36 years, with no gaps",
+        "Two clusters, near 7 and near 35, with a gap between",
+        "Skewed right, with one outlier at 36 years and no clusters",
+        "Approximately uniform from 6 to 36 years"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The class seems to have two groups, perhaps children and their parents.",
+      "choiceExplanations": [
+        "There are no ages from 9 to 32.",
+        "The class seems to have two groups, perhaps children and their parents.",
+        "Two people are 36, and they are close to five others.",
+        "Most of the range has no values."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Seven values together are a group and not outliers.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Ages of 16 people at a swimming class (made up for practice)",
+          "alt": "A dotplot of ages. There are 3 dots at 6, 4 at 7, and 2 at 8. Then there are no dots until 2 at 33, 3 at 35, and 2 at 36.",
+          "window": {
+            "x": [
+              2,
+              42
+            ],
+            "y": [
+              0,
+              5.5
+            ]
+          },
+          "ticks": {
+            "x": [
+              {
+                "at": 4,
+                "label": "4"
+              },
+              {
+                "at": 8,
+                "label": "8"
+              },
+              {
+                "at": 12,
+                "label": "12"
+              },
+              {
+                "at": 16,
+                "label": "16"
+              },
+              {
+                "at": 20,
+                "label": "20"
+              },
+              {
+                "at": 24,
+                "label": "24"
+              },
+              {
+                "at": 28,
+                "label": "28"
+              },
+              {
+                "at": 32,
+                "label": "32"
+              },
+              {
+                "at": 36,
+                "label": "36"
+              },
+              {
+                "at": 40,
+                "label": "40"
+              }
+            ],
+            "y": []
+          },
+          "axisLabels": {
+            "x": "years",
+            "y": ""
+          },
+          "grid": false,
+          "points": [
+            {
+              "at": [
+                6,
+                0.75
+              ]
+            },
+            {
+              "at": [
+                6,
+                1.75
+              ]
+            },
+            {
+              "at": [
+                6,
+                2.75
+              ]
+            },
+            {
+              "at": [
+                7,
+                0.75
+              ]
+            },
+            {
+              "at": [
+                7,
+                1.75
+              ]
+            },
+            {
+              "at": [
+                7,
+                2.75
+              ]
+            },
+            {
+              "at": [
+                7,
+                3.75
+              ]
+            },
+            {
+              "at": [
+                8,
+                0.75
+              ]
+            },
+            {
+              "at": [
+                8,
+                1.75
+              ]
+            },
+            {
+              "at": [
+                33,
+                0.75
+              ]
+            },
+            {
+              "at": [
+                33,
+                1.75
+              ]
+            },
+            {
+              "at": [
+                35,
+                0.75
+              ]
+            },
+            {
+              "at": [
+                35,
+                1.75
+              ]
+            },
+            {
+              "at": [
+                35,
+                2.75
+              ]
+            },
+            {
+              "at": [
+                36,
+                0.75
+              ]
+            },
+            {
+              "at": [
+                36,
+                1.75
+              ]
+            }
+          ],
+          "interactive": false,
+          "height": 174
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-6-q05",
+      "topicId": "stats-1-6",
+      "concept": "full-description",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A student writes, “The distribution is skewed left, and the center is about 80.” What is missing from a full description of the quiz scores?",
+      "choices": [
+        "The shape and the center",
+        "The name of each student",
+        "The reason that so many of the students did well",
+        "The spread, any unusual features, and the context"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A full description also says how spread out the scores are and names the variable, the units, and the group.",
+      "choiceExplanations": [
+        "Both are given.",
+        "This is not part of describing a distribution.",
+        "The graph cannot show this.",
+        "A full description also says how spread out the scores are and names the variable, the units, and the group."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check for four parts, and then for context.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Scores of 50 students on a quiz (made up for practice)",
+          "alt": "A histogram with bins that are 10 points wide from 30 to 100. The counts are 1, 2, 3, 6, 10, 15, and 13. The tail goes to the left.",
+          "window": {
+            "x": [
+              25,
+              115
+            ],
+            "y": [
+              0,
+              19
+            ]
+          },
+          "ticks": {
+            "x": [
+              {
+                "at": 30,
+                "label": "30"
+              },
+              {
+                "at": 40,
+                "label": "40"
+              },
+              {
+                "at": 50,
+                "label": "50"
+              },
+              {
+                "at": 60,
+                "label": "60"
+              },
+              {
+                "at": 70,
+                "label": "70"
+              },
+              {
+                "at": 80,
+                "label": "80"
+              },
+              {
+                "at": 90,
+                "label": "90"
+              },
+              {
+                "at": 100,
+                "label": "100"
+              }
+            ],
+            "y": [
+              {
+                "at": 4,
+                "label": "4"
+              },
+              {
+                "at": 8,
+                "label": "8"
+              },
+              {
+                "at": 12,
+                "label": "12"
+              },
+              {
+                "at": 16,
+                "label": "16"
+              }
+            ]
+          },
+          "axisLabels": {
+            "x": "points",
+            "y": "count"
+          },
+          "segments": [
+            {
+              "from": [
+                30,
+                0
+              ],
+              "to": [
+                100,
+                0
+              ]
+            },
+            {
+              "from": [
+                30,
+                0
+              ],
+              "to": [
+                30,
+                1
+              ]
+            },
+            {
+              "from": [
+                30,
+                1
+              ],
+              "to": [
+                40,
+                1
+              ]
+            },
+            {
+              "from": [
+                40,
+                0
+              ],
+              "to": [
+                40,
+                1
+              ]
+            },
+            {
+              "from": [
+                40,
+                0
+              ],
+              "to": [
+                40,
+                2
+              ]
+            },
+            {
+              "from": [
+                40,
+                2
+              ],
+              "to": [
+                50,
+                2
+              ]
+            },
+            {
+              "from": [
+                50,
+                0
+              ],
+              "to": [
+                50,
+                2
+              ]
+            },
+            {
+              "from": [
+                50,
+                0
+              ],
+              "to": [
+                50,
+                3
+              ]
+            },
+            {
+              "from": [
+                50,
+                3
+              ],
+              "to": [
+                60,
+                3
+              ]
+            },
+            {
+              "from": [
+                60,
+                0
+              ],
+              "to": [
+                60,
+                3
+              ]
+            },
+            {
+              "from": [
+                60,
+                0
+              ],
+              "to": [
+                60,
+                6
+              ]
+            },
+            {
+              "from": [
+                60,
+                6
+              ],
+              "to": [
+                70,
+                6
+              ]
+            },
+            {
+              "from": [
+                70,
+                0
+              ],
+              "to": [
+                70,
+                6
+              ]
+            },
+            {
+              "from": [
+                70,
+                0
+              ],
+              "to": [
+                70,
+                10
+              ]
+            },
+            {
+              "from": [
+                70,
+                10
+              ],
+              "to": [
+                80,
+                10
+              ]
+            },
+            {
+              "from": [
+                80,
+                0
+              ],
+              "to": [
+                80,
+                10
+              ]
+            },
+            {
+              "from": [
+                80,
+                0
+              ],
+              "to": [
+                80,
+                15
+              ]
+            },
+            {
+              "from": [
+                80,
+                15
+              ],
+              "to": [
+                90,
+                15
+              ]
+            },
+            {
+              "from": [
+                90,
+                0
+              ],
+              "to": [
+                90,
+                15
+              ]
+            },
+            {
+              "from": [
+                90,
+                0
+              ],
+              "to": [
+                90,
+                13
+              ]
+            },
+            {
+              "from": [
+                90,
+                13
+              ],
+              "to": [
+                100,
+                13
+              ]
+            },
+            {
+              "from": [
+                100,
+                0
+              ],
+              "to": [
+                100,
+                13
+              ]
+            }
+          ],
+          "interactive": false,
+          "height": 240
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-6-q06",
+      "topicId": "stats-1-6",
+      "concept": "unusual",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A histogram of the heights of everyone at a school event has two clear peaks, one near 120 cm and one near 168 cm. What is the most likely reason?",
+      "choices": [
+        "Two groups, children and adults, are in the data.",
+        "All of the heights were measured in the wrong units.",
+        "The bins are all the same width.",
+        "The sample is too large."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Two peaks often mean that two groups have been mixed.",
+      "choiceExplanations": [
+        "Two peaks often mean that two groups have been mixed.",
+        "Wrong units would move all of the values and would not make two peaks.",
+        "Equal bins are correct and do not cause two peaks.",
+        "A large sample does not create a second peak."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask who was at the event.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-6-q07",
+      "topicId": "stats-1-6",
+      "concept": "shape",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "On a histogram, the tallest bar is at the far left, and the bars get shorter as you go to the right. Which statement must be true?",
+      "choices": [
+        "The distribution is skewed left, because the peak is on the left.",
+        "The distribution is symmetric, because the bars change evenly.",
+        "The distribution is skewed right, because the tail is on the right.",
+        "The distribution is bimodal, because it has a high end and a low end."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The long tail goes toward the larger values.",
+      "choiceExplanations": [
+        "The name comes from the tail and not from the peak.",
+        "The two halves are not mirror images.",
+        "The long tail goes toward the larger values.",
+        "There is only one peak."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Tail, not peak.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-6-q08",
+      "topicId": "stats-1-6",
+      "concept": "full-description",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A teacher claims, “Most students did well on this quiz.” If a score of at least 70 is “doing well,” which evidence from the graph best supports her?",
+      "choices": [
+        "The highest bar is from 80 to 90 points.",
+        "38 of the 50 students scored at least 70 points.",
+        "Only 1 student scored below 40 points.",
+        "The scores go from 30 to 100 points."
+      ],
+      "correctAnswer": 1,
+      "explanation": "10 + 15 + 13 = 38, which is 76% of the class.",
+      "choiceExplanations": [
+        "This tells you the most common bin but not what share did well.",
+        "10 + 15 + 13 = 38, which is 76% of the class.",
+        "Students could avoid the lowest bin and still score below 70.",
+        "The range says nothing about most students."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Most” is a claim about a share, so count the students who meet it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Scores of 50 students on a quiz (made up for practice)",
+          "alt": "A histogram with bins that are 10 points wide from 30 to 100. The counts are 1, 2, 3, 6, 10, 15, and 13. The tail goes to the left.",
+          "window": {
+            "x": [
+              25,
+              115
+            ],
+            "y": [
+              0,
+              19
+            ]
+          },
+          "ticks": {
+            "x": [
+              {
+                "at": 30,
+                "label": "30"
+              },
+              {
+                "at": 40,
+                "label": "40"
+              },
+              {
+                "at": 50,
+                "label": "50"
+              },
+              {
+                "at": 60,
+                "label": "60"
+              },
+              {
+                "at": 70,
+                "label": "70"
+              },
+              {
+                "at": 80,
+                "label": "80"
+              },
+              {
+                "at": 90,
+                "label": "90"
+              },
+              {
+                "at": 100,
+                "label": "100"
+              }
+            ],
+            "y": [
+              {
+                "at": 4,
+                "label": "4"
+              },
+              {
+                "at": 8,
+                "label": "8"
+              },
+              {
+                "at": 12,
+                "label": "12"
+              },
+              {
+                "at": 16,
+                "label": "16"
+              }
+            ]
+          },
+          "axisLabels": {
+            "x": "points",
+            "y": "count"
+          },
+          "segments": [
+            {
+              "from": [
+                30,
+                0
+              ],
+              "to": [
+                100,
+                0
+              ]
+            },
+            {
+              "from": [
+                30,
+                0
+              ],
+              "to": [
+                30,
+                1
+              ]
+            },
+            {
+              "from": [
+                30,
+                1
+              ],
+              "to": [
+                40,
+                1
+              ]
+            },
+            {
+              "from": [
+                40,
+                0
+              ],
+              "to": [
+                40,
+                1
+              ]
+            },
+            {
+              "from": [
+                40,
+                0
+              ],
+              "to": [
+                40,
+                2
+              ]
+            },
+            {
+              "from": [
+                40,
+                2
+              ],
+              "to": [
+                50,
+                2
+              ]
+            },
+            {
+              "from": [
+                50,
+                0
+              ],
+              "to": [
+                50,
+                2
+              ]
+            },
+            {
+              "from": [
+                50,
+                0
+              ],
+              "to": [
+                50,
+                3
+              ]
+            },
+            {
+              "from": [
+                50,
+                3
+              ],
+              "to": [
+                60,
+                3
+              ]
+            },
+            {
+              "from": [
+                60,
+                0
+              ],
+              "to": [
+                60,
+                3
+              ]
+            },
+            {
+              "from": [
+                60,
+                0
+              ],
+              "to": [
+                60,
+                6
+              ]
+            },
+            {
+              "from": [
+                60,
+                6
+              ],
+              "to": [
+                70,
+                6
+              ]
+            },
+            {
+              "from": [
+                70,
+                0
+              ],
+              "to": [
+                70,
+                6
+              ]
+            },
+            {
+              "from": [
+                70,
+                0
+              ],
+              "to": [
+                70,
+                10
+              ]
+            },
+            {
+              "from": [
+                70,
+                10
+              ],
+              "to": [
+                80,
+                10
+              ]
+            },
+            {
+              "from": [
+                80,
+                0
+              ],
+              "to": [
+                80,
+                10
+              ]
+            },
+            {
+              "from": [
+                80,
+                0
+              ],
+              "to": [
+                80,
+                15
+              ]
+            },
+            {
+              "from": [
+                80,
+                15
+              ],
+              "to": [
+                90,
+                15
+              ]
+            },
+            {
+              "from": [
+                90,
+                0
+              ],
+              "to": [
+                90,
+                15
+              ]
+            },
+            {
+              "from": [
+                90,
+                0
+              ],
+              "to": [
+                90,
+                13
+              ]
+            },
+            {
+              "from": [
+                90,
+                13
+              ],
+              "to": [
+                100,
+                13
+              ]
+            },
+            {
+              "from": [
+                100,
+                0
+              ],
+              "to": [
+                100,
+                13
+              ]
+            }
+          ],
+          "interactive": false,
+          "height": 240
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-1-6-quick",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-6",
+      "title": "Topic 1.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-1-6-q01",
+        "stats-1-6-q02",
+        "stats-1-6-q03"
+      ]
+    },
+    {
+      "id": "stats-1-6-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-6",
+      "title": "Descriptions for One Quantitative Variable Distributions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-1-6-q04",
+        "stats-1-6-q05",
+        "stats-1-6-q06",
+        "stats-1-6-q07",
+        "stats-1-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "shape": {
+      "id": "shape",
+      "title": "Shape: follow the tail.",
+      "section": "shape",
+      "topicId": "stats-1-6"
+    },
+    "unusual": {
+      "id": "unusual",
+      "title": "What stands out?",
+      "section": "unusual",
+      "topicId": "stats-1-6"
+    },
+    "full-description": {
+      "id": "full-description",
+      "title": "Put it into words.",
+      "section": "full-description",
+      "topicId": "stats-1-6"
+    }
+  },
+  "assets": {}
+}

@@ -903,6 +903,7 @@ const FRQ_POINTS = {
   psych: [7],
   bio: [9, 4],
   gov: [3, 4, 6],
+  stats: [10],
 };
 
 function validateTypedWriting(

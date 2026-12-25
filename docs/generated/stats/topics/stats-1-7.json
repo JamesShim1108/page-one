@@ -1,0 +1,553 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-7",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Summary Statistics for One Quantitative Variable",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Mean or median, standard deviation or IQR, and two rules for calling a value an outlier."
+  },
+  "framework": null,
+  "contentRevision": "f318d21b600df560",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-1-7",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Summary Statistics for One Quantitative Variable",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-1-7-mean",
+        "topicId": "stats-1-7",
+        "term": "Mean",
+        "definition": "The sum of the values divided by how many there are. The mean of a sample is written x̄."
+      },
+      {
+        "id": "stats-1-7-median",
+        "topicId": "stats-1-7",
+        "term": "Median",
+        "definition": "The middle value of the ordered data."
+      },
+      {
+        "id": "stats-1-7-quartiles",
+        "topicId": "stats-1-7",
+        "term": "Quartiles",
+        "definition": "Q1 and Q3, the medians of the lower and upper halves of the data."
+      },
+      {
+        "id": "stats-1-7-percentile",
+        "topicId": "stats-1-7",
+        "term": "Percentile",
+        "definition": "The pth percentile is a value with p percent of the data at or below it."
+      },
+      {
+        "id": "stats-1-7-range",
+        "topicId": "stats-1-7",
+        "term": "Range",
+        "definition": "The maximum minus the minimum."
+      },
+      {
+        "id": "stats-1-7-iqr",
+        "topicId": "stats-1-7",
+        "term": "IQR",
+        "definition": "The interquartile range, Q3 − Q1. It is the spread of the middle half."
+      },
+      {
+        "id": "stats-1-7-standard-deviation",
+        "topicId": "stats-1-7",
+        "term": "Standard deviation",
+        "definition": "A measure of the typical distance of values from the mean."
+      },
+      {
+        "id": "stats-1-7-variance",
+        "topicId": "stats-1-7",
+        "term": "Variance",
+        "definition": "The square of the standard deviation."
+      },
+      {
+        "id": "stats-1-7-resistant",
+        "topicId": "stats-1-7",
+        "term": "Resistant",
+        "definition": "Not changed much by extreme values."
+      }
+    ],
+    "sections": [
+      {
+        "id": "center",
+        "title": "Two centers, and positions along the way.",
+        "conceptTitle": "Two centers, and positions along the way.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "This lesson uses one data set: the minutes that 9 people waited for a table. In order, they are 4, 7, 8, 9, 10, 12, 13, 15, 30."
+          },
+          {
+            "type": "paragraph",
+            "text": "The mean is the sum divided by the count. The sum is 108, so x̄ = 108 ÷ 9 = 12 minutes. The median is the middle value, 10 minutes. With an even number of values, take the average of the two in the middle."
+          },
+          {
+            "type": "paragraph",
+            "text": "The first quartile, Q1, is the median of the lower half: 4, 7, 8, 9. So Q1 = 7.5. The third quartile, Q3, is the median of the upper half: 12, 13, 15, 30. So Q3 = 14. Leave out the median itself when the count is odd."
+          },
+          {
+            "type": "callout",
+            "title": "Percentiles",
+            "text": "The 80th percentile is a value with 80% of the data at or below it. Q1 is the 25th percentile, the median is the 50th, and Q3 is the 75th."
+          }
+        ],
+        "takeaway": "Mean: balance point. Median: middle value. Quartiles: the middles of the halves."
+      },
+      {
+        "id": "spread",
+        "title": "Three measures of spread.",
+        "conceptTitle": "Three measures of spread.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Spread of the nine wait times",
+            "columns": [
+              "Measure",
+              "How",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Range",
+                "Maximum − minimum",
+                "30 − 4 = 26 minutes"
+              ],
+              [
+                "IQR",
+                "Q3 − Q1",
+                "14 − 7.5 = 6.5 minutes"
+              ],
+              [
+                "Standard deviation, s",
+                "Typical distance from the mean",
+                "About 7.5 minutes"
+              ]
+            ]
+          },
+          {
+            "type": "order",
+            "title": "Find a sample standard deviation",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find the mean",
+              "Subtract the mean from each value",
+              "Square each difference and add them",
+              "Divide by n − 1",
+              "Take the square root"
+            ],
+            "why": "Here, the squares add to 452. Then 452 ÷ 8 = 56.5, which is the variance, and √56.5 is about 7.5. On the exam, your calculator does this for you."
+          },
+          {
+            "type": "paragraph",
+            "text": "To interpret it in context, say: “The wait times typically differ from the mean of 12 minutes by about 7.5 minutes.”"
+          }
+        ],
+        "takeaway": "Range uses two values, IQR uses the middle half, and s uses them all."
+      },
+      {
+        "id": "outliers",
+        "title": "Two rules for outliers.",
+        "conceptTitle": "Two rules for outliers.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Do not call a value an outlier because it looks far away. Use a rule, and say which one you used."
+          },
+          {
+            "type": "table",
+            "caption": "Is 30 an outlier?",
+            "columns": [
+              "Rule",
+              "Limits",
+              "Result"
+            ],
+            "rows": [
+              [
+                "More than 1.5 × IQR below Q1 or above Q3",
+                "7.5 − 9.75 = −2.25 and 14 + 9.75 = 23.75",
+                "Yes, 30 > 23.75"
+              ],
+              [
+                "More than 2 standard deviations from the mean",
+                "12 − 15 = −3 and 12 + 15 = 27",
+                "Yes, 30 > 27"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Start from the quartiles",
+            "text": "The fences are measured from Q1 and Q3, and not from the median or the mean. This is the most common slip with the rule."
+          }
+        ],
+        "takeaway": "Fences: Q1 − 1.5 × IQR and Q3 + 1.5 × IQR."
+      },
+      {
+        "id": "choosing",
+        "title": "Which ones should you use?",
+        "conceptTitle": "Which ones should you use?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose that the longest wait was 90 minutes and not 30. The median would still be 10, and the IQR would still be 6.5. But the mean would jump to about 18.7. The median and IQR are resistant to outliers. The mean, standard deviation, and range are not."
+          },
+          {
+            "type": "sort",
+            "title": "Resistant or not?",
+            "prompt": "Would one extreme value change it a lot?",
+            "bins": [
+              "Resistant",
+              "Not resistant"
+            ],
+            "items": [
+              {
+                "text": "Median",
+                "bin": 0,
+                "why": "Only the middle position matters."
+              },
+              {
+                "text": "Mean",
+                "bin": 1,
+                "why": "Every value is part of the sum."
+              },
+              {
+                "text": "IQR",
+                "bin": 0,
+                "why": "It ignores the highest and lowest quarters."
+              },
+              {
+                "text": "Range",
+                "bin": 1,
+                "why": "It uses only the two most extreme values."
+              },
+              {
+                "text": "Standard deviation",
+                "bin": 1,
+                "why": "Large distances are squared, so they count even more."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "So use the median and IQR when the distribution is skewed or has outliers. Use the mean and standard deviation when it is close to symmetric with no outliers."
+          },
+          {
+            "type": "paragraph",
+            "text": "Changing the units changes the statistics. If you multiply every value by 60 to change minutes into seconds, the mean, median, IQR, range, and standard deviation are all multiplied by 60. If you add 5 to every value, the center moves up by 5, and the spread stays the same."
+          }
+        ],
+        "takeaway": "Skewed or outliers: median and IQR. Symmetric: mean and standard deviation."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "Average income",
+        "body": "Reports about income usually give the median. A few very high incomes pull the mean up, so the mean can be far above what a typical person earns.",
+        "transferQuestion": "When would you want the mean income of a town, even though it is not resistant?",
+        "feedback": "When you need a total. The mean multiplied by the number of people gives the total income, which matters for estimating tax money."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Mean or median, standard deviation or IQR, and two rules for calling a value an outlier.",
+    "minutes": 11,
+    "learningGoals": [
+      "1.7.A Calculate measures of center and position for quantitative data.",
+      "1.7.B Calculate measures of variability for quantitative data.",
+      "1.7.C Explain how a change in the units of measurement affects a summary statistic.",
+      "1.7.D Determine outliers.",
+      "1.7.E Compare summary statistics across multiple samples.",
+      "1.7.F Justify the selection of a summary statistic."
+    ],
+    "bigIdea": "Every summary statistic keeps some of the data and throws some away. The good choice depends on the shape and on whether anything extreme is there.",
+    "context": "Topic 1.6 described center and spread by eye. Now you calculate them, and you say why you chose the ones you did."
+  },
+  "bankPath": "stats/banks/stats-1-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Statistics Unit 1 review",
+      "url": "https://fiveable.me/ap-stats/unit-1",
+      "note": "Checked for common mistakes, such as confusing stratified and cluster samples."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Statistics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

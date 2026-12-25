@@ -1,0 +1,728 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-9",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 9,
+    "code": "1.9",
+    "title": "Comparisons of the Distributions for One Quantitative Variable",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Compare two groups with comparing words, and compare two values with z-scores."
+  },
+  "framework": null,
+  "contentRevision": "642d4b23ce2fbb2a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-1-9",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 9,
+    "code": "1.9",
+    "title": "Comparisons of the Distributions for One Quantitative Variable",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-1-9-z-score",
+        "topicId": "stats-1-9",
+        "term": "z-score",
+        "definition": "The number of standard deviations that a value is above or below the mean."
+      },
+      {
+        "id": "stats-1-9-standardize",
+        "topicId": "stats-1-9",
+        "term": "Standardize",
+        "definition": "To change a value into a z-score."
+      },
+      {
+        "id": "stats-1-9-back-to-back-stemplot",
+        "topicId": "stats-1-9",
+        "term": "Back-to-back stemplot",
+        "definition": "A stem-and-leaf plot with one group on each side of the same stems."
+      }
+    ],
+    "sections": [
+      {
+        "id": "two-groups",
+        "title": "Two groups, side by side.",
+        "conceptTitle": "Two groups, side by side.",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Minutes to get to work for people in two offices (made up for practice)",
+            "alt": "Two boxplots on one scale. Office A: whiskers at 10 and 52, box from 18 to 34, median 25. Office B: whiskers at 16 and 64, box from 30 to 45, median 38, and an outlier at 85.",
+            "window": {
+              "x": [
+                0,
+                90
+              ],
+              "y": [
+                0,
+                4.4
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 0,
+                  "label": "0"
+                },
+                {
+                  "at": 10,
+                  "label": "10"
+                },
+                {
+                  "at": 20,
+                  "label": "20"
+                },
+                {
+                  "at": 30,
+                  "label": "30"
+                },
+                {
+                  "at": 40,
+                  "label": "40"
+                },
+                {
+                  "at": 50,
+                  "label": "50"
+                },
+                {
+                  "at": 60,
+                  "label": "60"
+                },
+                {
+                  "at": 70,
+                  "label": "70"
+                },
+                {
+                  "at": 80,
+                  "label": "80"
+                },
+                {
+                  "at": 90,
+                  "label": "90"
+                }
+              ],
+              "y": []
+            },
+            "axisLabels": {
+              "x": "minutes",
+              "y": ""
+            },
+            "grid": false,
+            "segments": [
+              {
+                "from": [
+                  10,
+                  3.2
+                ],
+                "to": [
+                  18,
+                  3.2
+                ]
+              },
+              {
+                "from": [
+                  34,
+                  3.2
+                ],
+                "to": [
+                  52,
+                  3.2
+                ]
+              },
+              {
+                "from": [
+                  10,
+                  2.95
+                ],
+                "to": [
+                  10,
+                  3.45
+                ]
+              },
+              {
+                "from": [
+                  52,
+                  2.95
+                ],
+                "to": [
+                  52,
+                  3.45
+                ]
+              },
+              {
+                "from": [
+                  18,
+                  2.6500000000000004
+                ],
+                "to": [
+                  34,
+                  2.6500000000000004
+                ]
+              },
+              {
+                "from": [
+                  18,
+                  3.75
+                ],
+                "to": [
+                  34,
+                  3.75
+                ],
+                "label": "Office A",
+                "labelAt": 25,
+                "labelPosition": "n"
+              },
+              {
+                "from": [
+                  18,
+                  2.6500000000000004
+                ],
+                "to": [
+                  18,
+                  3.75
+                ]
+              },
+              {
+                "from": [
+                  34,
+                  2.6500000000000004
+                ],
+                "to": [
+                  34,
+                  3.75
+                ]
+              },
+              {
+                "from": [
+                  25,
+                  2.6500000000000004
+                ],
+                "to": [
+                  25,
+                  3.75
+                ]
+              },
+              {
+                "from": [
+                  16,
+                  1.2
+                ],
+                "to": [
+                  30,
+                  1.2
+                ]
+              },
+              {
+                "from": [
+                  45,
+                  1.2
+                ],
+                "to": [
+                  64,
+                  1.2
+                ]
+              },
+              {
+                "from": [
+                  16,
+                  0.95
+                ],
+                "to": [
+                  16,
+                  1.45
+                ]
+              },
+              {
+                "from": [
+                  64,
+                  0.95
+                ],
+                "to": [
+                  64,
+                  1.45
+                ]
+              },
+              {
+                "from": [
+                  30,
+                  0.6499999999999999
+                ],
+                "to": [
+                  45,
+                  0.6499999999999999
+                ]
+              },
+              {
+                "from": [
+                  30,
+                  1.75
+                ],
+                "to": [
+                  45,
+                  1.75
+                ],
+                "label": "Office B",
+                "labelAt": 38,
+                "labelPosition": "n"
+              },
+              {
+                "from": [
+                  30,
+                  0.6499999999999999
+                ],
+                "to": [
+                  30,
+                  1.75
+                ]
+              },
+              {
+                "from": [
+                  45,
+                  0.6499999999999999
+                ],
+                "to": [
+                  45,
+                  1.75
+                ]
+              },
+              {
+                "from": [
+                  38,
+                  0.6499999999999999
+                ],
+                "to": [
+                  38,
+                  1.75
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  85,
+                  1.2
+                ]
+              }
+            ],
+            "interactive": false,
+            "height": 250
+          },
+          {
+            "type": "paragraph",
+            "text": "Compare the same four things that you use to describe one distribution: shape, center, spread, and unusual features. Use words such as “greater than,” “less than,” or “about the same as.”"
+          },
+          {
+            "type": "table",
+            "caption": "Not a comparison, and a comparison",
+            "columns": [
+              "Not yet",
+              "Better"
+            ],
+            "rows": [
+              [
+                "“Office A has a median of 25. Office B has a median of 38.”",
+                "“The median commute is longer at office B (38 minutes) than at office A (25 minutes).”"
+              ],
+              [
+                "“B has an outlier.”",
+                "“Office B has an outlier at 85 minutes, but office A has none.”"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Name both groups, use a comparing word, and stay in context."
+      },
+      {
+        "id": "same-statistic",
+        "title": "Compare like with like.",
+        "conceptTitle": "Compare like with like.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the same statistic for both groups. If either one is skewed or has outliers, compare medians and IQRs. If both are close to symmetric, compare means and standard deviations."
+          },
+          {
+            "type": "sort",
+            "title": "Is it a fair comparison?",
+            "prompt": "Decide if each statement about two groups is a good one.",
+            "bins": [
+              "Good",
+              "Needs work"
+            ],
+            "items": [
+              {
+                "text": "“The median price is higher in the city than in the suburbs.”",
+                "bin": 0,
+                "why": "Same statistic, with a comparing word."
+              },
+              {
+                "text": "“The mean at school A is higher than the median at school B.”",
+                "bin": 1,
+                "why": "It mixes two different statistics."
+              },
+              {
+                "text": "“The IQR is 6 for cats and 11 for dogs.”",
+                "bin": 1,
+                "why": "There is no comparing word. Which one varies more?"
+              },
+              {
+                "text": "“Times vary more on weekends (IQR 14 minutes) than on weekdays (IQR 6 minutes).”",
+                "bin": 0,
+                "why": "It compares the same statistic in context."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Median with median, and IQR with IQR."
+      },
+      {
+        "id": "z-scores",
+        "title": "How unusual is this value?",
+        "conceptTitle": "How unusual is this value?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A z-score says how many standard deviations a value is above or below the mean: z = (value − mean) ÷ standard deviation. If you know the population values μ and σ, use them. If not, use x̄ and s."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mia scored 82 on a history test with a mean of 74 and a standard deviation of 4. She scored 88 on a math test with a mean of 80 and a standard deviation of 8. Which score was better compared with her class?"
+          },
+          {
+            "type": "table",
+            "caption": "Mia’s two scores",
+            "columns": [
+              "Test",
+              "Calculation",
+              "z-score"
+            ],
+            "rows": [
+              [
+                "History",
+                "(82 − 74) ÷ 4",
+                "2.0"
+              ],
+              [
+                "Math",
+                "(88 − 80) ÷ 8",
+                "1.0"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Both scores are 8 points above the mean. But 8 points is 2 standard deviations in history and only 1 in math. History was the stronger result compared with the class."
+          },
+          {
+            "type": "callout",
+            "title": "A z-score has no units",
+            "text": "That is why you can compare a time with a distance, or a score out of 100 with one out of 36. A negative z-score only means below the mean. For a race time, that is good news."
+          }
+        ],
+        "takeaway": "z = (value − mean) ÷ standard deviation."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "z-scores come back",
+        "body": "In Unit 2, you will use z-scores with the normal distribution to find probabilities. In Unit 3, the test statistic for a proportion is a z-score too. It is always the same idea: how far is this from what we expected, in standard deviations?",
+        "transferQuestion": "A sprinter’s time has a z-score of −2.3 compared with the other runners. Is this a good result?",
+        "feedback": "Yes. The time is 2.3 standard deviations below the mean, so it is much shorter than most of the other times."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Compare two groups with comparing words, and compare two values with z-scores.",
+    "minutes": 8,
+    "learningGoals": [
+      "1.9.A Compare graphical representations for multiple quantitative data sets.",
+      "1.9.B Compare summary statistics from graphical representations.",
+      "1.9.C Justify a claim using multiple graphical representations.",
+      "1.9.D Calculate standardized scores (z-scores).",
+      "1.9.E Compare relative positions of values using z-scores."
+    ],
+    "bigIdea": "A comparison needs a comparing word. And to compare values from different scales, count standard deviations instead of points.",
+    "context": "You have all of the tools for one distribution. This topic puts two next to each other, which is where the interesting questions are."
+  },
+  "bankPath": "stats/banks/stats-1-9.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Statistics Unit 1 review",
+      "url": "https://fiveable.me/ap-stats/unit-1",
+      "note": "Checked for common mistakes, such as confusing stratified and cluster samples."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Statistics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

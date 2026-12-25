@@ -11,6 +11,7 @@ const writing = async (folder, unit) =>
 const UNITS = {
   bio: { folder: "ap-biology", topics: { 1: 7 } },
   gov: { folder: "ap-us-government", topics: { 1: 9 } },
+  stats: { folder: "ap-statistics", topics: { 1: 13 } },
 };
 
 test("each ready unit has every CED topic in order, and its writing is complete", async () => {
@@ -35,6 +36,19 @@ const KEYS = {
   "bio-1-3-q04": 120 - 1,
   "bio-1-3-q08": 6 + 9 - 1 - (6 - 1) - (9 - 1),
   "bio-1-6-q05": (100 - 2 * 18) / 2,
+  "stats-1-3-q01": 36 / (54 + 36 + 18 + 12),
+  "stats-1-3-q05": 250 * (1 - 0.44 - 0.36),
+  "stats-1-4-q03": 500 * (90 / 360),
+  "stats-1-5-q01": 4 + 11,
+  "stats-1-5-q05": (7 + 3 + 2) / (4 + 11 + 13 + 7 + 3 + 2),
+  "stats-1-7-q01": (9 + 11) / 2,
+  "stats-1-7-q03": 200 - 110,
+  "stats-1-7-q04": 200 + 1.5 * (200 - 110),
+  "stats-1-7-q08": 9 * 17 - 8 * 15,
+  "stats-1-8-q02": 80 / 2,
+  "stats-1-9-q02": (47 - 35) / 6,
+  "stats-1-9-q08": 40 - 2 * ((52 - 40) / 1.5),
+  "stats-1-10-q07": 4 * 3,
 };
 
 test("calculated keys agree with an independent calculation", async () => {
@@ -80,4 +94,27 @@ test("AP U.S. Government numbers in Unit 1 questions are right", async () => {
   assert.equal(Math.ceil(50 * 0.75), 38, "states needed to ratify");
   assert.equal(Math.ceil((100 * 2) / 3), 67, "senators needed to convict");
   assert.equal(9e6 / 12, 1.5e6 / 2, "House seats follow population in Topic 1.5");
+});
+
+test("AP Statistics worked examples in Unit 1 are right", async () => {
+  const waits = [4, 7, 8, 9, 10, 12, 13, 15, 30];
+  const mean = waits.reduce((sum, value) => sum + value, 0) / waits.length;
+  const squares = waits.reduce((sum, value) => sum + (value - mean) ** 2, 0);
+  assert.equal(mean, 12);
+  assert.equal(squares, 452);
+  assert.ok(Math.abs(Math.sqrt(squares / 8) - 7.5) < 0.05);
+  const [q1, q3] = [(7 + 8) / 2, (13 + 15) / 2];
+  assert.equal(q3 + 1.5 * (q3 - q1), 23.75);
+  assert.equal(q1 - 1.5 * (q3 - q1), -2.25);
+  // Histograms in lessons: the counts match the caption, and the skew matches the text.
+  assert.equal(
+    [3, 8, 9, 5, 3, 1, 0, 1].reduce((a, b) => a + b),
+    30,
+  );
+  const left = [1, 2, 3, 6, 10, 15, 13];
+  const middle = left.reduce((sum, count, at) => sum + count * (35 + 10 * at), 0) / 50;
+  assert.ok(Math.abs(middle - 79) < 1 && middle < 82);
+  const [calls] = await writing("ap-statistics", 1);
+  assert.equal(8 + 1.5 * (8 - 4), 14);
+  assert.match(calls.modelResponse, /8 \+ 1\.5\(4\) = 14 minutes/);
 });

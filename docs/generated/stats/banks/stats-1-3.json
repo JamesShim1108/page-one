@@ -1,0 +1,596 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-3",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Tabular Representation and Summary Statistics for One Categorical Variable",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Counts, proportions, and why comparing counts can fool you."
+  },
+  "framework": null,
+  "contentRevision": "af886a4e3ddfa32a",
+  "questions": [
+    {
+      "id": "stats-1-3-q01",
+      "topicId": "stats-1-3",
+      "concept": "two-tables",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "What is the relative frequency of lemonade?",
+      "choices": [
+        "0.36",
+        "0.30",
+        "0.67",
+        "3.33"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The total is 54 + 36 + 18 + 12 = 120, and 36 ÷ 120 = 0.30.",
+      "choiceExplanations": [
+        "This treats the total as 100. The total is 120.",
+        "The total is 54 + 36 + 18 + 12 = 120, and 36 ÷ 120 = 0.30.",
+        "This compares lemonade with water.",
+        "A relative frequency is never more than 1. Divide by the total."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the total before you divide.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Drinks sold at a stand in one day (made up for practice)",
+          "columns": [
+            "Drink",
+            "Frequency"
+          ],
+          "rows": [
+            [
+              "Water",
+              "54"
+            ],
+            [
+              "Lemonade",
+              "36"
+            ],
+            [
+              "Iced tea",
+              "18"
+            ],
+            [
+              "Juice",
+              "12"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-1-3-q02",
+      "topicId": "stats-1-3",
+      "concept": "two-tables",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "What must the relative frequencies in a table add up to, except for rounding?",
+      "choices": [
+        "The number of categories",
+        "The number of units",
+        "100",
+        "1"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Every unit is in one category, so the parts make one whole.",
+      "choiceExplanations": [
+        "This has no fixed link to the proportions.",
+        "This is the sum of the frequencies.",
+        "This would be the sum of percents.",
+        "Every unit is in one category, so the parts make one whole."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Proportions add to 1. Percents add to 100.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-1-3-q03",
+      "topicId": "stats-1-3",
+      "concept": "same-information",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "In a sample of 40 phones, 14 had a cracked screen. Which statement describes this correctly?",
+      "choices": [
+        "35% of the phones in the sample had a cracked screen.",
+        "14% of the phones in the sample had a cracked screen.",
+        "35 of the phones in the sample had a cracked screen.",
+        "40% of the phones in the sample had a cracked screen."
+      ],
+      "correctAnswer": 0,
+      "explanation": "14 ÷ 40 = 0.35, or 35%.",
+      "choiceExplanations": [
+        "14 ÷ 40 = 0.35, or 35%.",
+        "14 is the count.",
+        "35 is the percent.",
+        "40 is the size of the sample."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Keep the count and the percent apart.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-3-q04",
+      "topicId": "stats-1-3",
+      "concept": "comparing",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Which statement about the two schools is correct?",
+      "choices": [
+        "Clubs are more common at South, because 210 is greater than 180.",
+        "Clubs are equally common at the two schools.",
+        "Clubs are more common at North, because 30% is greater than 21%.",
+        "The schools cannot be compared, because they have different numbers of students."
+      ],
+      "correctAnswer": 2,
+      "explanation": "180 ÷ 600 = 0.30, and 210 ÷ 1,000 = 0.21.",
+      "choiceExplanations": [
+        "South has many more students, so compare proportions.",
+        "30% and 21% are not equal.",
+        "180 ÷ 600 = 0.30, and 210 ÷ 1,000 = 0.21.",
+        "Proportions let you compare them."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“More common” is about the share and not the count.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Students in at least one club at two schools (made up for practice)",
+          "columns": [
+            "School",
+            "In a club",
+            "Total students"
+          ],
+          "rows": [
+            [
+              "North",
+              "180",
+              "600"
+            ],
+            [
+              "South",
+              "210",
+              "1,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-3-q05",
+      "topicId": "stats-1-3",
+      "concept": "two-tables",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A relative frequency table for 250 pets shows dogs 0.44, cats 0.36, and other. How many pets are in the category “other”?",
+      "choices": [
+        "20",
+        "50",
+        "110",
+        "200"
+      ],
+      "correctAnswer": 1,
+      "explanation": "1 − 0.44 − 0.36 = 0.20, and 0.20 × 250 = 50.",
+      "choiceExplanations": [
+        "This is 20%, and the question asks for a count.",
+        "1 − 0.44 − 0.36 = 0.20, and 0.20 × 250 = 50.",
+        "This is the number of dogs.",
+        "This is the number of dogs and cats."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the missing proportion first, and then multiply by the total.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-1-3-q06",
+      "topicId": "stats-1-3",
+      "concept": "comparing",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A town plans to send buses to two schools and needs enough seats for every rider. Which number should it use?",
+      "choices": [
+        "The proportion of students who ride at each school",
+        "The ratio of the two schools’ sizes",
+        "The proportion of students who do not ride",
+        "The number of students who ride at each school"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Seats are filled by people, so the count is what matters here.",
+      "choiceExplanations": [
+        "A proportion does not tell you how many seats are needed.",
+        "This does not say who rides.",
+        "Seats are needed for riders.",
+        "Seats are filled by people, so the count is what matters here."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Decide what the number is for before you choose it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-3-q07",
+      "topicId": "stats-1-3",
+      "concept": "same-information",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "At a clinic, the ratio of patients with insurance to patients without it is 7 to 3. What proportion of patients have insurance?",
+      "choices": [
+        "7/10",
+        "7/3",
+        "3/7",
+        "3/10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For every 10 patients, 7 have insurance.",
+      "choiceExplanations": [
+        "For every 10 patients, 7 have insurance.",
+        "A proportion cannot be greater than 1. The total is 7 + 3.",
+        "This compares the two groups with each other.",
+        "This is the proportion without insurance."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A ratio compares part to part. A proportion compares part to whole.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-1-3-q08",
+      "topicId": "stats-1-3",
+      "concept": "comparing",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A headline says, “Twice as many injuries in soccer as in wrestling at our school.” The school has 90 soccer players and 20 wrestlers. There were 18 injuries in soccer and 9 in wrestling. What is the best response?",
+      "choices": [
+        "The headline is false, because wrestling had more injuries.",
+        "The headline is true, so soccer is the more dangerous sport.",
+        "The headline is true, but a wrestler was more likely to be injured.",
+        "The headline is false, because the teams are different sizes."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The rate is 18 ÷ 90 = 0.20 in soccer and 9 ÷ 20 = 0.45 in wrestling.",
+      "choiceExplanations": [
+        "Soccer had 18, and wrestling had 9.",
+        "The proportion of players who were hurt is higher in wrestling.",
+        "The rate is 18 ÷ 90 = 0.20 in soccer and 9 ÷ 20 = 0.45 in wrestling.",
+        "The count in the headline is correct."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A true count can still give the wrong idea about risk.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-1-3-quick",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-3",
+      "title": "Topic 1.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-1-3-q01",
+        "stats-1-3-q02",
+        "stats-1-3-q03"
+      ]
+    },
+    {
+      "id": "stats-1-3-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-3",
+      "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-1-3-q04",
+        "stats-1-3-q05",
+        "stats-1-3-q06",
+        "stats-1-3-q07",
+        "stats-1-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-tables": {
+      "id": "two-tables",
+      "title": "Count, then divide.",
+      "section": "two-tables",
+      "topicId": "stats-1-3"
+    },
+    "same-information": {
+      "id": "same-information",
+      "title": "One fact, four forms.",
+      "section": "same-information",
+      "topicId": "stats-1-3"
+    },
+    "comparing": {
+      "id": "comparing",
+      "title": "Counts can mislead.",
+      "section": "comparing",
+      "topicId": "stats-1-3"
+    }
+  },
+  "assets": {}
+}

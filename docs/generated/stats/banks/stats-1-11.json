@@ -1,0 +1,545 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-11",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 11,
+    "code": "1.11",
+    "title": "Random Sampling",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Four ways to let chance choose, and when each one is worth the trouble."
+  },
+  "framework": null,
+  "contentRevision": "b125bc265f0e520a",
+  "questions": [
+    {
+      "id": "stats-1-11-q01",
+      "topicId": "stats-1-11",
+      "concept": "other-methods",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "A hospital chooses 10 nurses at random from each of its 6 departments. Which method is this?",
+      "choices": [
+        "Cluster sampling",
+        "Stratified random sampling",
+        "Systematic random sampling",
+        "Simple random sampling"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Some nurses are taken from every department.",
+      "choiceExplanations": [
+        "A cluster sample would use every nurse in some departments.",
+        "Some nurses are taken from every department.",
+        "There is no fixed step after a random start.",
+        "An SRS could have any number from each department."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Every group is used, and only some units are taken from each.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-1-11-q02",
+      "topicId": "stats-1-11",
+      "concept": "other-methods",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "A factory checks the 8th item, chosen at random from the first 25, and then every 25th item after that. Which method is this?",
+      "choices": [
+        "Stratified random sampling",
+        "Cluster sampling",
+        "Simple random sampling",
+        "Systematic random sampling"
+      ],
+      "correctAnswer": 3,
+      "explanation": "There is a random start and then a fixed step.",
+      "choiceExplanations": [
+        "The items are not split into groups of similar units.",
+        "No whole groups are chosen.",
+        "Items next to each other could never both be chosen.",
+        "There is a random start and then a fixed step."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for “every kth.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-1-11-q03",
+      "topicId": "stats-1-11",
+      "concept": "srs",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "What is true of a simple random sample of size 30?",
+      "choices": [
+        "Every group of 30 units has the same chance of being chosen.",
+        "Every 30th unit is chosen.",
+        "Thirty units are chosen from each group.",
+        "The first 30 units to arrive at the study are the ones chosen."
+      ],
+      "correctAnswer": 0,
+      "explanation": "This is the definition of an SRS.",
+      "choiceExplanations": [
+        "This is the definition of an SRS.",
+        "This describes a systematic sample.",
+        "This describes a stratified sample.",
+        "This is a convenience sample."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "It is about groups of 30 and not only about each single unit.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-1-11-q04",
+      "topicId": "stats-1-11",
+      "concept": "other-methods",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A state chooses 12 of its schools at random and tests every student in them. Why might it choose this method instead of an SRS of students?",
+      "choices": [
+        "It makes sure that every school is represented.",
+        "It gives a more precise estimate than an SRS does in every case.",
+        "It takes much less travel to visit only 12 schools.",
+        "It removes the need for random selection."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Cluster sampling saves time and travel.",
+      "choiceExplanations": [
+        "Only 12 schools are used.",
+        "Cluster samples are often less precise.",
+        "Cluster sampling saves time and travel.",
+        "The schools are still chosen at random."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The main reason for clusters is practical.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-1-11-q05",
+      "topicId": "stats-1-11",
+      "concept": "why-choose",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A gym wants to estimate how many hours its members exercise. Members with a basic plan and members with a premium plan are thought to exercise very different amounts. Which method is likely to give the most precise estimate?",
+      "choices": [
+        "An SRS of all of the members",
+        "A sample of the first 50 members who arrive on Monday",
+        "A cluster sample that uses everyone in one plan chosen at random",
+        "A stratified random sample, with the two plans as strata"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The strata differ from each other, and members in the same plan are more alike, so stratifying gives a more precise estimate.",
+      "choiceExplanations": [
+        "This works, but it does not use what is known about the plans.",
+        "This is not random.",
+        "This would leave out one plan completely.",
+        "The strata differ from each other, and members in the same plan are more alike, so stratifying gives a more precise estimate."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Stratify by a variable that is related to what you are measuring.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-1-11-q06",
+      "topicId": "stats-1-11",
+      "concept": "srs",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A student numbers 500 names from 1 to 500 and uses a random number generator to get 25 numbers. The number 118 comes up twice. What should the student do?",
+      "choices": [
+        "Survey person 118 twice, and count both of the answers.",
+        "Ignore the repeat, and choose another random number instead.",
+        "Start again with a new list of names.",
+        "Use person 119 instead of the repeat."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sample needs 25 different people, so repeats are skipped.",
+      "choiceExplanations": [
+        "When sampling without replacement, each person is chosen once.",
+        "The sample needs 25 different people, so repeats are skipped.",
+        "The list is fine. Only the repeat needs to be replaced.",
+        "The next number has to come from chance and not from a rule about neighbors."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Keep chance in charge of every choice.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-1-11-q07",
+      "topicId": "stats-1-11",
+      "concept": "other-methods",
+      "difficulty": "hard",
+      "skill": "collect-data",
+      "prompt": "Clusters and strata are both groups. How should the units inside them usually differ?",
+      "choices": [
+        "Units in a stratum should be alike, and those in a cluster should vary.",
+        "Units in a stratum should be varied, and units in a cluster should be alike.",
+        "Units in both kinds of groups should be exactly alike.",
+        "It does not matter, because both methods use every group."
+      ],
+      "correctAnswer": 0,
+      "explanation": "You take a few from every stratum, so a few can stand for the rest. You take whole clusters, so each one has to look like the population.",
+      "choiceExplanations": [
+        "You take a few from every stratum, so a few can stand for the rest. You take whole clusters, so each one has to look like the population.",
+        "This reverses the two.",
+        "A cluster of identical units would not represent the population.",
+        "A cluster sample uses only some groups."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think about what each group has to stand for.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-1-11-q08",
+      "topicId": "stats-1-11",
+      "concept": "why-choose",
+      "difficulty": "hard",
+      "skill": "collect-data",
+      "prompt": "A librarian chooses every 7th day, starting from a random day, to count visitors. Why could this be a poor plan?",
+      "choices": [
+        "A systematic sample is never random.",
+        "Counting visitors is not a variable.",
+        "Each chosen day will be the same weekday.",
+        "There are too few days in a year for a sample."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The step of 7 matches a weekly pattern, so the count could be all Mondays, or all Saturdays.",
+      "choiceExplanations": [
+        "The random start makes it random.",
+        "The number of visitors is a quantitative variable.",
+        "The step of 7 matches a weekly pattern, so the count could be all Mondays, or all Saturdays.",
+        "About 52 days would be chosen."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Watch for a step that lines up with a cycle in the data.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-1-11-quick",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-11",
+      "title": "Topic 1.11 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-1-11-q01",
+        "stats-1-11-q02",
+        "stats-1-11-q03"
+      ]
+    },
+    {
+      "id": "stats-1-11-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-11",
+      "title": "Random Sampling topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-1-11-q04",
+        "stats-1-11-q05",
+        "stats-1-11-q06",
+        "stats-1-11-q07",
+        "stats-1-11-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "srs": {
+      "id": "srs",
+      "title": "Start with a simple random sample.",
+      "section": "srs",
+      "topicId": "stats-1-11"
+    },
+    "other-methods": {
+      "id": "other-methods",
+      "title": "Three other random methods.",
+      "section": "other-methods",
+      "topicId": "stats-1-11"
+    },
+    "why-choose": {
+      "id": "why-choose",
+      "title": "Why not always use an SRS?",
+      "section": "why-choose",
+      "topicId": "stats-1-11"
+    }
+  },
+  "assets": {}
+}

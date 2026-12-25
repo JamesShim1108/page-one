@@ -1,0 +1,506 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-11",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 11,
+    "code": "1.11",
+    "title": "Random Sampling",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Four ways to let chance choose, and when each one is worth the trouble."
+  },
+  "framework": null,
+  "contentRevision": "b125bc265f0e520a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-1-11",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 11,
+    "code": "1.11",
+    "title": "Random Sampling",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-1-11-simple-random-sample-srs",
+        "topicId": "stats-1-11",
+        "term": "Simple random sample (SRS)",
+        "definition": "A sample chosen so that every group of n units is equally likely."
+      },
+      {
+        "id": "stats-1-11-stratified-random-sample",
+        "topicId": "stats-1-11",
+        "term": "Stratified random sample",
+        "definition": "A sample made by taking an SRS from each of several groups of similar units."
+      },
+      {
+        "id": "stats-1-11-strata",
+        "topicId": "stats-1-11",
+        "term": "Strata",
+        "definition": "Groups of units that are alike in a way that matters to the study. One group is a stratum."
+      },
+      {
+        "id": "stats-1-11-cluster-sample",
+        "topicId": "stats-1-11",
+        "term": "Cluster sample",
+        "definition": "A sample made by choosing whole groups at random and using every unit in them."
+      },
+      {
+        "id": "stats-1-11-systematic-random-sample",
+        "topicId": "stats-1-11",
+        "term": "Systematic random sample",
+        "definition": "A sample made by choosing a random start and then every kth unit."
+      },
+      {
+        "id": "stats-1-11-without-replacement",
+        "topicId": "stats-1-11",
+        "term": "Without replacement",
+        "definition": "Chosen in a way that a unit can be picked only once."
+      }
+    ],
+    "sections": [
+      {
+        "id": "srs",
+        "title": "Start with a simple random sample.",
+        "conceptTitle": "Start with a simple random sample.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a simple random sample, or SRS, every group of n units has the same chance of being the sample. It works like names in a hat."
+          },
+          {
+            "type": "paragraph",
+            "text": "To choose 20 of 350 students, give each student a different number from 1 to 350. Then use a random number generator to pick 20 different numbers. The students with those numbers are the sample."
+          },
+          {
+            "type": "callout",
+            "title": "Say it fully on the exam",
+            "text": "Give each unit a number, say how the numbers are chosen, say what to do about repeats, and say who is in the sample. Leaving out repeats is a common way to lose a point."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sampling without replacement means that a unit can be chosen only once. Sampling with replacement means that it can be chosen again."
+          }
+        ],
+        "takeaway": "Number the units, choose numbers at random, and ignore repeats."
+      },
+      {
+        "id": "other-methods",
+        "title": "Three other random methods.",
+        "conceptTitle": "Three other random methods.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "stats-sampling",
+            "alt": "Three panels, each with four groups of dots. Stratified: a few dots are chosen from every group. Cluster: all of the dots are chosen from one whole group. Systematic: dots in a line are chosen at regular steps after a random start.",
+            "caption": "Filled dots are in the sample.",
+            "look": {
+              "ask": "In which method could a whole group be missing from the sample?",
+              "answer": "Cluster. Only some groups are chosen. In a stratified sample, every group is represented."
+            }
+          },
+          {
+            "type": "table",
+            "caption": "How each method works",
+            "columns": [
+              "Method",
+              "What you do",
+              "Best when"
+            ],
+            "rows": [
+              [
+                "Stratified",
+                "Split into groups of similar units, and take an SRS from each",
+                "Groups differ from one another"
+              ],
+              [
+                "Cluster",
+                "Split into groups that are each like the population, choose some at random, and use everyone in them",
+                "Units are far apart or hard to list"
+              ],
+              [
+                "Systematic",
+                "Choose a random start, and then take every kth unit",
+                "Units arrive in a line"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Which method?",
+            "prompt": "Look at how the groups are used.",
+            "bins": [
+              "Stratified",
+              "Cluster",
+              "Systematic",
+              "SRS"
+            ],
+            "items": [
+              {
+                "text": "A school chooses 15 students at random from each grade.",
+                "bin": 0,
+                "why": "Some are taken from every group."
+              },
+              {
+                "text": "A school chooses 5 homerooms at random and surveys everyone in them.",
+                "bin": 1,
+                "why": "Whole groups are taken."
+              },
+              {
+                "text": "Starting from a random shopper, a store asks every 20th one.",
+                "bin": 2,
+                "why": "There is a fixed step after a random start."
+              },
+              {
+                "text": "A computer picks 60 names from the list of all students.",
+                "bin": 3,
+                "why": "Every group of 60 has the same chance."
+              },
+              {
+                "text": "A city chooses 8 blocks at random and visits every home on them.",
+                "bin": 1,
+                "why": "Whole blocks are taken."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Stratified: some from every group. Cluster: everyone from some groups."
+      },
+      {
+        "id": "why-choose",
+        "title": "Why not always use an SRS?",
+        "conceptTitle": "Why not always use an SRS?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An SRS can, by bad luck, miss a small group. If a school has 40 seniors and 960 others, an SRS of 50 might include no seniors at all. A stratified sample makes sure that they are there."
+          },
+          {
+            "type": "paragraph",
+            "text": "Stratifying also makes estimates more precise when units in the same stratum are alike and the strata differ. If ninth graders and twelfth graders have very different amounts of homework, stratify by grade."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cluster samples are usually chosen to save time and money. Visiting every home on 8 blocks takes far less travel than visiting 100 homes across a city. The cost is precision, unless each cluster looks like the whole population."
+          }
+        ],
+        "takeaway": "Stratify to be precise. Cluster to save time."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Common mistake",
+        "title": "Stratified or cluster?",
+        "body": "Both begin with groups, so they are easy to confuse. Ask two questions. Are all of the groups used, or only some? And from a chosen group, do you take some units, or all of them?",
+        "transferQuestion": "A theater chooses 6 rows at random and surveys everyone in those rows. The people in front paid more than the people in back. What problem might this cause?",
+        "feedback": "The rows differ in price, so each row is not like the whole audience. If most of the chosen rows are in front, the sample will have too many people who paid more. Stratifying by section would be better."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Four ways to let chance choose, and when each one is worth the trouble.",
+    "minutes": 8,
+    "learningGoals": [
+      "1.11.A Identify a sampling method, given a description of a study.",
+      "1.11.B Justify the appropriateness of a sampling method for a given situation."
+    ],
+    "bigIdea": "Chance is fair in a way that people are not. A random sample gives every part of the population a chance to be seen.",
+    "context": "Topic 1.10 said that random selection lets you generalize. This topic shows how to do it."
+  },
+  "bankPath": "stats/banks/stats-1-11.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Statistics Unit 1 review",
+      "url": "https://fiveable.me/ap-stats/unit-1",
+      "note": "Checked for common mistakes, such as confusing stratified and cluster samples."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Statistics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "stats-sampling": {
+      "id": "stats-sampling",
+      "title": "Three random sampling methods",
+      "file": "content/ap-statistics/assets/sampling-1100.webp",
+      "width": 1100,
+      "height": 470,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/sampling-640.webp",
+          "width": 640,
+          "height": 273
+        }
+      ]
+    }
+  }
+}

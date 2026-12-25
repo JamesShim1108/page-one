@@ -1,0 +1,844 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Unit 1 is ready.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-1",
+    "courseId": "stats",
+    "number": 1,
+    "title": "Exploring One-Variable Data and Collecting Data",
+    "period": "AP Exam weighting 20–30%",
+    "status": "ready",
+    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "quizzes": [
+      {
+        "id": "stats-1-practice",
+        "courseId": "stats",
+        "unitId": "stats-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-1-6",
+            "questionIds": [
+              "stats-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-3",
+            "questionIds": [
+              "stats-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-2",
+            "questionIds": [
+              "stats-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "stats-1-5",
+            "questionIds": [
+              "stats-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "stats-1-10",
+            "questionIds": [
+              "stats-1-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-4",
+            "questionIds": [
+              "stats-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-7",
+            "questionIds": [
+              "stats-1-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-13",
+            "questionIds": [
+              "stats-1-13-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-12",
+            "questionIds": [
+              "stats-1-12-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-9",
+            "questionIds": [
+              "stats-1-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-1-1",
+            "questionIds": [
+              "stats-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-1-8",
+            "questionIds": [
+              "stats-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "stats-1-11",
+            "questionIds": [
+              "stats-1-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-1-1-quiz",
+        "title": "Introducing Statistics: What Can We Learn from Data? topic quiz"
+      },
+      {
+        "id": "stats-1-2-quiz",
+        "title": "Variables topic quiz"
+      },
+      {
+        "id": "stats-1-3-quiz",
+        "title": "Tabular Representation and Summary Statistics for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-4-quiz",
+        "title": "Graphical Representations for One Categorical Variable topic quiz"
+      },
+      {
+        "id": "stats-1-5-quiz",
+        "title": "Graphical Representations for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-6-quiz",
+        "title": "Descriptions for One Quantitative Variable Distributions topic quiz"
+      },
+      {
+        "id": "stats-1-7-quiz",
+        "title": "Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-8-quiz",
+        "title": "Graphical Representations of Summary Statistics for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-9-quiz",
+        "title": "Comparisons of the Distributions for One Quantitative Variable topic quiz"
+      },
+      {
+        "id": "stats-1-10-quiz",
+        "title": "The Investigative Question Revisited and Data Collection topic quiz"
+      },
+      {
+        "id": "stats-1-11-quiz",
+        "title": "Random Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-12-quiz",
+        "title": "Potential Problems with Sampling topic quiz"
+      },
+      {
+        "id": "stats-1-13-quiz",
+        "title": "Experimental Design topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "stats-1-1",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "What a statistical study is, and what makes a question worth asking of data."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-1-frq-1",
+        "title": "Waiting for help",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-1-frq-2",
+        "title": "Does music help you study?",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-1-6",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Descriptions for One Quantitative Variable Distributions",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Shape, center, spread, and anything unusual, always in context."
+  },
+  "framework": null,
+  "contentRevision": "6ba477bc688a3d36",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-1-6",
+    "courseId": "stats",
+    "unitId": "stats-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Descriptions for One Quantitative Variable Distributions",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-1-6-skewed-right",
+        "topicId": "stats-1-6",
+        "term": "Skewed right",
+        "definition": "Having a longer tail toward the large values."
+      },
+      {
+        "id": "stats-1-6-skewed-left",
+        "topicId": "stats-1-6",
+        "term": "Skewed left",
+        "definition": "Having a longer tail toward the small values."
+      },
+      {
+        "id": "stats-1-6-symmetric",
+        "topicId": "stats-1-6",
+        "term": "Symmetric",
+        "definition": "Having two halves that are close to mirror images."
+      },
+      {
+        "id": "stats-1-6-unimodal",
+        "topicId": "stats-1-6",
+        "term": "Unimodal",
+        "definition": "Having one main peak."
+      },
+      {
+        "id": "stats-1-6-bimodal",
+        "topicId": "stats-1-6",
+        "term": "Bimodal",
+        "definition": "Having two clear peaks."
+      },
+      {
+        "id": "stats-1-6-uniform",
+        "topicId": "stats-1-6",
+        "term": "Uniform",
+        "definition": "Having about the same frequency everywhere, with no clear peak."
+      },
+      {
+        "id": "stats-1-6-outlier",
+        "topicId": "stats-1-6",
+        "term": "Outlier",
+        "definition": "A value that is unusually small or large compared with the rest."
+      },
+      {
+        "id": "stats-1-6-gap",
+        "topicId": "stats-1-6",
+        "term": "Gap",
+        "definition": "A stretch between two values with no data."
+      },
+      {
+        "id": "stats-1-6-cluster",
+        "topicId": "stats-1-6",
+        "term": "Cluster",
+        "definition": "A group of values that are close together."
+      }
+    ],
+    "sections": [
+      {
+        "id": "shape",
+        "title": "Shape: follow the tail.",
+        "conceptTitle": "Shape: follow the tail.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A distribution is skewed right when its longer tail goes to the right, toward the large values. It is skewed left when the longer tail goes to the left. It is approximately symmetric when the two halves are close to mirror images."
+          },
+          {
+            "type": "graph",
+            "caption": "Skewed right: prices of 40 used bikes (made up for practice)",
+            "alt": "A histogram with bins that are 50 dollars wide from 0 to 400. The counts are 9, 13, 8, 4, 3, 1, 1, and 1. The tail goes to the right.",
+            "window": {
+              "x": [
+                -25,
+                475
+              ],
+              "y": [
+                0,
+                17
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 0,
+                  "label": "0"
+                },
+                {
+                  "at": 50,
+                  "label": "50"
+                },
+                {
+                  "at": 100,
+                  "label": "100"
+                },
+                {
+                  "at": 150,
+                  "label": "150"
+                },
+                {
+                  "at": 200,
+                  "label": "200"
+                },
+                {
+                  "at": 250,
+                  "label": "250"
+                },
+                {
+                  "at": 300,
+                  "label": "300"
+                },
+                {
+                  "at": 350,
+                  "label": "350"
+                },
+                {
+                  "at": 400,
+                  "label": "400"
+                }
+              ],
+              "y": [
+                {
+                  "at": 4,
+                  "label": "4"
+                },
+                {
+                  "at": 8,
+                  "label": "8"
+                },
+                {
+                  "at": 12,
+                  "label": "12"
+                },
+                {
+                  "at": 16,
+                  "label": "16"
+                }
+              ]
+            },
+            "axisLabels": {
+              "x": "dollars",
+              "y": "count"
+            },
+            "segments": [
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  400,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  0,
+                  9
+                ]
+              },
+              {
+                "from": [
+                  0,
+                  9
+                ],
+                "to": [
+                  50,
+                  9
+                ]
+              },
+              {
+                "from": [
+                  50,
+                  0
+                ],
+                "to": [
+                  50,
+                  9
+                ]
+              },
+              {
+                "from": [
+                  50,
+                  0
+                ],
+                "to": [
+                  50,
+                  13
+                ]
+              },
+              {
+                "from": [
+                  50,
+                  13
+                ],
+                "to": [
+                  100,
+                  13
+                ]
+              },
+              {
+                "from": [
+                  100,
+                  0
+                ],
+                "to": [
+                  100,
+                  13
+                ]
+              },
+              {
+                "from": [
+                  100,
+                  0
+                ],
+                "to": [
+                  100,
+                  8
+                ]
+              },
+              {
+                "from": [
+                  100,
+                  8
+                ],
+                "to": [
+                  150,
+                  8
+                ]
+              },
+              {
+                "from": [
+                  150,
+                  0
+                ],
+                "to": [
+                  150,
+                  8
+                ]
+              },
+              {
+                "from": [
+                  150,
+                  0
+                ],
+                "to": [
+                  150,
+                  4
+                ]
+              },
+              {
+                "from": [
+                  150,
+                  4
+                ],
+                "to": [
+                  200,
+                  4
+                ]
+              },
+              {
+                "from": [
+                  200,
+                  0
+                ],
+                "to": [
+                  200,
+                  4
+                ]
+              },
+              {
+                "from": [
+                  200,
+                  0
+                ],
+                "to": [
+                  200,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  200,
+                  3
+                ],
+                "to": [
+                  250,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  250,
+                  0
+                ],
+                "to": [
+                  250,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  250,
+                  0
+                ],
+                "to": [
+                  250,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  250,
+                  1
+                ],
+                "to": [
+                  300,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  300,
+                  0
+                ],
+                "to": [
+                  300,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  300,
+                  0
+                ],
+                "to": [
+                  300,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  300,
+                  1
+                ],
+                "to": [
+                  350,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  350,
+                  0
+                ],
+                "to": [
+                  350,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  350,
+                  0
+                ],
+                "to": [
+                  350,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  350,
+                  1
+                ],
+                "to": [
+                  400,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  400,
+                  0
+                ],
+                "to": [
+                  400,
+                  1
+                ]
+              }
+            ],
+            "interactive": false,
+            "height": 240
+          },
+          {
+            "type": "callout",
+            "title": "The mistake almost everyone makes once",
+            "text": "The name comes from the tail and not from the peak. In this graph, the tall bars are on the left, and the distribution is skewed right."
+          },
+          {
+            "type": "paragraph",
+            "text": "Then count the peaks. One clear peak is unimodal, and two are bimodal. If all of the bars are about the same height, the distribution is approximately uniform."
+          }
+        ],
+        "takeaway": "The tail names the skew."
+      },
+      {
+        "id": "unusual",
+        "title": "What stands out?",
+        "conceptTitle": "What stands out?",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Unusual features",
+            "columns": [
+              "Feature",
+              "What it looks like"
+            ],
+            "rows": [
+              [
+                "Outlier",
+                "A value that is far from the rest"
+              ],
+              [
+                "Gap",
+                "A stretch of the number line with no values"
+              ],
+              [
+                "Cluster",
+                "A group of values close together, often with gaps on each side"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Two clusters are often a sign that two groups have been mixed. The heights of children and their parents in one graph would show two peaks. When you see this, ask who is in the data."
+          },
+          {
+            "type": "sort",
+            "title": "Name the feature",
+            "prompt": "Choose the best word.",
+            "bins": [
+              "Skewed right",
+              "Skewed left",
+              "Bimodal",
+              "Outlier"
+            ],
+            "items": [
+              {
+                "text": "Most people live to an old age, and a few die young.",
+                "bin": 1,
+                "why": "The tail goes toward the small values."
+              },
+              {
+                "text": "Most homes cost about the same, and a few cost ten times more.",
+                "bin": 0,
+                "why": "The tail goes toward the large values."
+              },
+              {
+                "text": "A restaurant is busy at noon and again at 7 p.m.",
+                "bin": 2,
+                "why": "There are two peaks."
+              },
+              {
+                "text": "Nine runners finish in 25 to 30 minutes, and one takes 58.",
+                "bin": 3,
+                "why": "One value is far from the rest."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Look for outliers, gaps, and clusters, and ask why they are there."
+      },
+      {
+        "id": "full-description",
+        "title": "Put it into words.",
+        "conceptTitle": "Put it into words.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Name all four parts, and keep the variable and the units in the sentence. Here is a full description of the bike prices:"
+          },
+          {
+            "type": "paragraph",
+            "text": "“The distribution of prices for the 40 used bikes is skewed right and unimodal. The center is between $50 and $100, near the middle of the data. Prices range from $0 up to about $400, and there are no gaps, though a few bikes cost much more than most.”"
+          },
+          {
+            "type": "table",
+            "caption": "Check your own sentence",
+            "columns": [
+              "Part",
+              "In the example"
+            ],
+            "rows": [
+              [
+                "Shape",
+                "Skewed right and unimodal"
+              ],
+              [
+                "Center",
+                "Between $50 and $100"
+              ],
+              [
+                "Variability (spread)",
+                "From $0 up to about $400"
+              ],
+              [
+                "Unusual features",
+                "No gaps, and a few high prices"
+              ],
+              [
+                "Context",
+                "Prices, in dollars, of 40 used bikes"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Shape, center, spread, unusual features, and context."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Think ahead",
+        "title": "Guess the shape first",
+        "body": "Before you see the data, ask if there is a wall on one side. Incomes and wait times cannot go below 0, but they can be very large, so they are often skewed right. Scores on an easy test pile up near 100 and are often skewed left.",
+        "transferQuestion": "Which shape would you expect for the ages at which people retire?",
+        "feedback": "Probably skewed left. Most people retire in their sixties, some retire much younger, and few wait until they are much older."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Shape, center, spread, and anything unusual, always in context.",
+    "minutes": 8,
+    "learningGoals": [
+      "1.6.A Describe the characteristics of quantitative data distributions.",
+      "1.6.B Justify a claim about quantitative data using graphical representations."
+    ],
+    "bigIdea": "A full description answers four questions: what shape is it, where is the middle, how spread out is it, and does anything stand out?",
+    "context": "You can draw the graph. Now you put it into words. This is one of the most common free-response tasks on the exam."
+  },
+  "bankPath": "stats/banks/stats-1-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Statistics Unit 1 review",
+      "url": "https://fiveable.me/ap-stats/unit-1",
+      "note": "Checked for common mistakes, such as confusing stratified and cluster samples."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Statistics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}
