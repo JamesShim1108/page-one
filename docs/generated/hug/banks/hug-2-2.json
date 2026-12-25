@@ -1,0 +1,587 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "hug",
+    "title": "AP Human Geography",
+    "shortTitle": "AP Human Geography",
+    "description": "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 and 2 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "People, places, and patterns",
+    "subject": "Social sciences",
+    "order": 13,
+    "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "hug-2",
+    "courseId": "hug",
+    "number": 2,
+    "title": "Population and Migration Patterns and Processes",
+    "period": "AP Exam weighting 12–17%",
+    "status": "ready",
+    "description": "Where people live, how populations grow and age, and why people move. Read pyramids, rates, and models along the way.",
+    "quizzes": [
+      {
+        "id": "hug-2-practice",
+        "courseId": "hug",
+        "unitId": "hug-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-6",
+            "questionIds": [
+              "hug-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-9",
+            "questionIds": [
+              "hug-2-9-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-8",
+            "questionIds": [
+              "hug-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-10",
+            "questionIds": [
+              "hug-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-2",
+            "questionIds": [
+              "hug-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-7",
+            "questionIds": [
+              "hug-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "hug-2-1-quiz",
+        "title": "Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-2-quiz",
+        "title": "Consequences of Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-3-quiz",
+        "title": "Population Composition topic quiz"
+      },
+      {
+        "id": "hug-2-4-quiz",
+        "title": "Population Dynamics topic quiz"
+      },
+      {
+        "id": "hug-2-5-quiz",
+        "title": "The Demographic Transition Model topic quiz"
+      },
+      {
+        "id": "hug-2-6-quiz",
+        "title": "Malthusian Theory topic quiz"
+      },
+      {
+        "id": "hug-2-7-quiz",
+        "title": "Population Policies topic quiz"
+      },
+      {
+        "id": "hug-2-8-quiz",
+        "title": "Women and Demographic Change topic quiz"
+      },
+      {
+        "id": "hug-2-9-quiz",
+        "title": "Aging Populations topic quiz"
+      },
+      {
+        "id": "hug-2-10-quiz",
+        "title": "Causes of Migration topic quiz"
+      },
+      {
+        "id": "hug-2-11-quiz",
+        "title": "Forced and Voluntary Migration topic quiz"
+      },
+      {
+        "id": "hug-2-12-quiz",
+        "title": "Effects of Migration topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "hug-2-1",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Population Distribution",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Where people live, why they live there, and three ways to say how crowded it is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "hug-2-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "hug-2-frq-2",
+        "title": "Will there be enough?",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "hug-2-2",
+    "courseId": "hug",
+    "unitId": "hug-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Consequences of Population Distribution",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Crowded or empty, a pattern of people shapes votes, clinics, roads, and rivers."
+  },
+  "framework": null,
+  "contentRevision": "4aeac3f7093aa62b",
+  "questions": [
+    {
+      "id": "hug-2-2-q01",
+      "topicId": "hug-2-2",
+      "concept": "environment",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "What is carrying capacity?",
+      "choices": [
+        "The number of people that an environment can support without lasting damage",
+        "The number of people who live on each square mile of a country’s land",
+        "The number of goods that a port can load or unload in a single day",
+        "The number of children that the average woman has during her life"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It links the size of a population to the resources around it.",
+      "choiceExplanations": [
+        "It links the size of a population to the resources around it.",
+        "This is arithmetic density.",
+        "This is about shipping.",
+        "This is the total fertility rate."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think about a limit and not a count.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-2-q02",
+      "topicId": "hug-2-2",
+      "concept": "society",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "Why does it cost less for each person to supply water to a dense city than to scattered farms?",
+      "choices": [
+        "City residents drink much less water than farmers do.",
+        "Each mile of pipe serves more people.",
+        "Water in cities does not need to be cleaned.",
+        "Cities always have more rain than farms do."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The cost of a pipe is shared by everyone who lives along it.",
+      "choiceExplanations": [
+        "The cost depends on the pipes more than on drinking.",
+        "The cost of a pipe is shared by everyone who lives along it.",
+        "It does.",
+        "Rain has nothing to do with density."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Picture one mile of pipe in each place.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-2-q03",
+      "topicId": "hug-2-2",
+      "concept": "society",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "How does population distribution affect politics in many countries?",
+      "choices": [
+        "Areas with few people have more seats than areas with many.",
+        "Areas with many people are not allowed to vote.",
+        "Areas with more people often have more seats.",
+        "Areas with the most land always choose the leader."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Seats in a legislature are often divided by population.",
+      "choiceExplanations": [
+        "Seats usually follow the number of people.",
+        "They vote and often have the most influence.",
+        "Seats in a legislature are often divided by population.",
+        "In most systems, people are counted and not land."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Land does not vote. People do.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-2-q04",
+      "topicId": "hug-2-2",
+      "concept": "society",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "The interior has more hospitals for each person than the coast. Why might its people still have worse access to care?",
+      "choices": [
+        "The interior’s hospitals serve more people each.",
+        "The interior has more people than the coast.",
+        "The coast’s hospitals are farther apart from one another.",
+        "The hospitals are far from where people live."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The average trip is 55 miles. A hospital that is too far away to reach in time helps few people.",
+      "choiceExplanations": [
+        "Each serves 100,000 people, and each one on the coast serves 200,000.",
+        "It has a tenth as many.",
+        "They are much closer together.",
+        "The average trip is 55 miles. A hospital that is too far away to reach in time helps few people."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at the last column.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Two regions of one country (made up for practice)",
+          "columns": [
+            "Region",
+            "People",
+            "Area (sq mi)",
+            "Hospitals",
+            "Average trip to a hospital"
+          ],
+          "rows": [
+            [
+              "Coast",
+              "6 million",
+              "3,000",
+              "30",
+              "4 miles"
+            ],
+            [
+              "Interior",
+              "600,000",
+              "60,000",
+              "6",
+              "55 miles"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-2-q05",
+      "topicId": "hug-2-2",
+      "concept": "society",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What is the best conclusion from the table about population density?",
+      "choices": [
+        "The coast has 200 times the density of the interior.",
+        "The coast has 10 times the density of the interior.",
+        "The coast and the interior have the same density.",
+        "The interior has 20 times the density of the coast."
+      ],
+      "correctAnswer": 0,
+      "explanation": "6,000,000 ÷ 3,000 = 2,000, and 600,000 ÷ 60,000 = 10. The first is 200 times the second.",
+      "choiceExplanations": [
+        "6,000,000 ÷ 3,000 = 2,000, and 600,000 ÷ 60,000 = 10. The first is 200 times the second.",
+        "It has 10 times the people, but on much less land.",
+        "The coast has 2,000 people per square mile, and the interior has 10.",
+        "It has 20 times the area and far fewer people."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find both densities before you compare them.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Two regions of one country (made up for practice)",
+          "columns": [
+            "Region",
+            "People",
+            "Area (sq mi)",
+            "Hospitals",
+            "Average trip to a hospital"
+          ],
+          "rows": [
+            [
+              "Coast",
+              "6 million",
+              "3,000",
+              "30",
+              "4 miles"
+            ],
+            [
+              "Interior",
+              "600,000",
+              "60,000",
+              "6",
+              "55 miles"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-2-q06",
+      "topicId": "hug-2-2",
+      "concept": "environment",
+      "difficulty": "medium",
+      "skill": "concepts-and-processes",
+      "prompt": "Which change would most likely raise the carrying capacity of a farming region?",
+      "choices": [
+        "A drought that lasts for several years",
+        "Soil that is washed away by heavy rain",
+        "A sudden rise in the number of people",
+        "Irrigation that makes dry land useful"
+      ],
+      "correctAnswer": 3,
+      "explanation": "If more land can grow food, the region can support more people.",
+      "choiceExplanations": [
+        "This would lower it.",
+        "This would lower it.",
+        "This raises the demand and not the capacity.",
+        "If more land can grow food, the region can support more people."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Separate what the land can support from how many people are there.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-2-q07",
+      "topicId": "hug-2-2",
+      "concept": "both-ways",
+      "difficulty": "hard",
+      "skill": "data-analysis",
+      "prompt": "A city uses more electricity than the suburb beside it, but each person in the city uses less. Which explanation fits both facts?",
+      "choices": [
+        "The people in the city must be hiding how much they use.",
+        "The city has many more people, who live in smaller homes.",
+        "The suburb must have a much larger population than the city.",
+        "The two facts contradict each other, so one of them is wrong."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Many people multiplied by a small amount can be more than a few people multiplied by a large one.",
+      "choiceExplanations": [
+        "Nothing suggests this.",
+        "Many people multiplied by a small amount can be more than a few people multiplied by a large one.",
+        "Then the suburb would probably use more in total.",
+        "A total and an amount for each person can point in different directions."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Total = people × use for each person.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-2-q08",
+      "topicId": "hug-2-2",
+      "concept": "environment",
+      "difficulty": "hard",
+      "skill": "spatial-relationships",
+      "prompt": "A country’s population moves from the countryside to a few coastal cities. Which pair of effects is most likely?",
+      "choices": [
+        "More pressure on farmland inland, and cleaner water on the coast",
+        "Lower rents on the coast, and new hospitals inland",
+        "More pollution on the coast, and closing schools inland",
+        "No change on the coast, and no change inland"
+      ],
+      "correctAnswer": 2,
+      "explanation": "People add to the demand where they arrive, and they take pupils and customers from the place that they leave.",
+      "choiceExplanations": [
+        "Both are the reverse of what is likely.",
+        "Demand raises rents on the coast, and services inland tend to close.",
+        "People add to the demand where they arrive, and they take pupils and customers from the place that they leave.",
+        "Moving people changes both the place that they leave and the place that they reach."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Trace the effect at each end of the move.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Spatial relationships",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "hug-2-2-quick",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-2",
+      "title": "Topic 2.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "hug-2-2-q01",
+        "hug-2-2-q02",
+        "hug-2-2-q03"
+      ]
+    },
+    {
+      "id": "hug-2-2-quiz",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-2",
+      "title": "Consequences of Population Distribution topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "hug-2-2-q04",
+        "hug-2-2-q05",
+        "hug-2-2-q06",
+        "hug-2-2-q07",
+        "hug-2-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "society": {
+      "id": "society",
+      "title": "What density does to a society.",
+      "section": "society",
+      "topicId": "hug-2-2"
+    },
+    "environment": {
+      "id": "environment",
+      "title": "What density does to the land.",
+      "section": "environment",
+      "topicId": "hug-2-2"
+    },
+    "both-ways": {
+      "id": "both-ways",
+      "title": "Dense is not always worse.",
+      "section": "both-ways",
+      "topicId": "hug-2-2"
+    }
+  },
+  "assets": {}
+}

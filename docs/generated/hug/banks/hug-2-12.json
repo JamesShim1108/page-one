@@ -1,0 +1,595 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "hug",
+    "title": "AP Human Geography",
+    "shortTitle": "AP Human Geography",
+    "description": "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 and 2 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "People, places, and patterns",
+    "subject": "Social sciences",
+    "order": 13,
+    "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "hug-2",
+    "courseId": "hug",
+    "number": 2,
+    "title": "Population and Migration Patterns and Processes",
+    "period": "AP Exam weighting 12–17%",
+    "status": "ready",
+    "description": "Where people live, how populations grow and age, and why people move. Read pyramids, rates, and models along the way.",
+    "quizzes": [
+      {
+        "id": "hug-2-practice",
+        "courseId": "hug",
+        "unitId": "hug-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-6",
+            "questionIds": [
+              "hug-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-9",
+            "questionIds": [
+              "hug-2-9-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-8",
+            "questionIds": [
+              "hug-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-10",
+            "questionIds": [
+              "hug-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-2",
+            "questionIds": [
+              "hug-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-7",
+            "questionIds": [
+              "hug-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "hug-2-1-quiz",
+        "title": "Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-2-quiz",
+        "title": "Consequences of Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-3-quiz",
+        "title": "Population Composition topic quiz"
+      },
+      {
+        "id": "hug-2-4-quiz",
+        "title": "Population Dynamics topic quiz"
+      },
+      {
+        "id": "hug-2-5-quiz",
+        "title": "The Demographic Transition Model topic quiz"
+      },
+      {
+        "id": "hug-2-6-quiz",
+        "title": "Malthusian Theory topic quiz"
+      },
+      {
+        "id": "hug-2-7-quiz",
+        "title": "Population Policies topic quiz"
+      },
+      {
+        "id": "hug-2-8-quiz",
+        "title": "Women and Demographic Change topic quiz"
+      },
+      {
+        "id": "hug-2-9-quiz",
+        "title": "Aging Populations topic quiz"
+      },
+      {
+        "id": "hug-2-10-quiz",
+        "title": "Causes of Migration topic quiz"
+      },
+      {
+        "id": "hug-2-11-quiz",
+        "title": "Forced and Voluntary Migration topic quiz"
+      },
+      {
+        "id": "hug-2-12-quiz",
+        "title": "Effects of Migration topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "hug-2-1",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Population Distribution",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Where people live, why they live there, and three ways to say how crowded it is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "hug-2-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "hug-2-frq-2",
+        "title": "Will there be enough?",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "hug-2-12",
+    "courseId": "hug",
+    "unitId": "hug-2",
+    "order": 12,
+    "code": "2.12",
+    "title": "Effects of Migration",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Every move changes two places: the one that people reach and the one that they leave."
+  },
+  "framework": null,
+  "contentRevision": "8f4997b95de2e8de",
+  "questions": [
+    {
+      "id": "hug-2-12-q01",
+      "topicId": "hug-2-12",
+      "concept": "two-places",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "What are remittances?",
+      "choices": [
+        "Taxes that migrants pay to the new country",
+        "Laws that limit the number of migrants",
+        "Money that migrants send home",
+        "Neighborhoods where many migrants live"
+      ],
+      "correctAnswer": 2,
+      "explanation": "They flow from the destination back to the origin.",
+      "choiceExplanations": [
+        "This money stays in the destination.",
+        "These are immigration policies.",
+        "They flow from the destination back to the origin.",
+        "These are ethnic enclaves."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow the money: who sends it, and where?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-12-q02",
+      "topicId": "hug-2-12",
+      "concept": "two-places",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "A country loses many of its engineers to jobs abroad. What is this called?",
+      "choices": [
+        "Brain drain",
+        "Chain migration",
+        "Natural decrease",
+        "Transhumance"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Educated people, and what was spent on training them, leave the country.",
+      "choiceExplanations": [
+        "Educated people, and what was spent on training them, leave the country.",
+        "This is about following family or friends.",
+        "This is having more deaths than births.",
+        "This is about herders and animals."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Who is leaving, and what do they know?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-12-q03",
+      "topicId": "hug-2-12",
+      "concept": "three-kinds",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "Which is a cultural effect of migration on a destination?",
+      "choices": [
+        "Rents rise in the center of the city.",
+        "A new party promises stricter border controls.",
+        "Farms find more workers for the harvest.",
+        "New festivals and foods appear in the city."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Festivals and foods are part of culture.",
+      "choiceExplanations": [
+        "This is economic.",
+        "This is political.",
+        "This is economic.",
+        "Festivals and foods are part of culture."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Match the effect to the word in the question.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-12-q04",
+      "topicId": "hug-2-12",
+      "concept": "two-places",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which effect of migration on the village do the data show most clearly?",
+      "choices": [
+        "The village has gained a great many young workers from abroad.",
+        "The village has lost young adults and gained remittances.",
+        "The village has grown richer and larger since 1995.",
+        "The village has more children than its school can hold."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The share aged 20 to 40 fell from 31 to 11 percent, and most homes now receive money from abroad.",
+      "choiceExplanations": [
+        "The share of people aged 20 to 40 fell.",
+        "The share aged 20 to 40 fell from 31 to 11 percent, and most homes now receive money from abroad.",
+        "Its population fell by half.",
+        "The number in school fell from 860 to 140."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for one loss and one gain.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "One village before and after many people moved abroad (made up for practice)",
+          "columns": [
+            "Measure",
+            "1995",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Population",
+              "4,200",
+              "2,100"
+            ],
+            [
+              "Percent aged 20–40",
+              "31",
+              "11"
+            ],
+            [
+              "Children in school",
+              "860",
+              "140"
+            ],
+            [
+              "Homes with money from relatives abroad (%)",
+              "4",
+              "62"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-12-q05",
+      "topicId": "hug-2-12",
+      "concept": "write-it",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Why did the number of children in school fall by more than the total population did?",
+      "choices": [
+        "The school began to charge a fee.",
+        "Older people in the village have no interest in schools.",
+        "People of the age to have children were the ones who left.",
+        "Children were counted in 1995 but not in 2020."
+      ],
+      "correctAnswer": 2,
+      "explanation": "When young adults leave, they take their children along, or they have them somewhere else.",
+      "choiceExplanations": [
+        "The table does not mention a fee.",
+        "This does not explain how many children there are.",
+        "When young adults leave, they take their children along, or they have them somewhere else.",
+        "The table gives a number for both years."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare who left with who has children.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "One village before and after many people moved abroad (made up for practice)",
+          "columns": [
+            "Measure",
+            "1995",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Population",
+              "4,200",
+              "2,100"
+            ],
+            [
+              "Percent aged 20–40",
+              "31",
+              "11"
+            ],
+            [
+              "Children in school",
+              "860",
+              "140"
+            ],
+            [
+              "Homes with money from relatives abroad (%)",
+              "4",
+              "62"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-12-q06",
+      "topicId": "hug-2-12",
+      "concept": "three-kinds",
+      "difficulty": "medium",
+      "skill": "concepts-and-processes",
+      "prompt": "How does an ethnic enclave help new migrants?",
+      "choices": [
+        "It keeps them from ever leaving the neighborhood.",
+        "It removes the need for them to have a visa.",
+        "It gives them the right to vote on the day they arrive.",
+        "It offers jobs, housing, and a shared language."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Newcomers can find help from people who have made the same move.",
+      "choiceExplanations": [
+        "Many move out over time.",
+        "Visas are set by national law.",
+        "Voting depends on citizenship.",
+        "Newcomers can find help from people who have made the same move."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of what a person needs in the first month.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-12-q07",
+      "topicId": "hug-2-12",
+      "concept": "write-it",
+      "difficulty": "hard",
+      "skill": "scale-analysis",
+      "prompt": "Remittances raise a country’s total income, but some of its villages are emptying. Which statement best explains how both can be true?",
+      "choices": [
+        "Effects can differ by scale: the nation gains money while a village loses people.",
+        "One of the two statements must be wrong, since migration has a single effect.",
+        "Remittances are sent only to the capital and never reach any of the villages.",
+        "Villages always become empty when the income of a country begins to increase."
+      ],
+      "correctAnswer": 0,
+      "explanation": "At the national scale, the money adds up. At the local scale, the loss of young people is felt.",
+      "choiceExplanations": [
+        "At the national scale, the money adds up. At the local scale, the loss of young people is felt.",
+        "It has many effects.",
+        "Much of the money goes to families in villages.",
+        "This is not always the case, and it does not mention migration."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Say which scale each fact belongs to.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scale analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "hug-2-12-q08",
+      "topicId": "hug-2-12",
+      "concept": "write-it",
+      "difficulty": "hard",
+      "skill": "concepts-and-processes",
+      "prompt": "Which response best explains a geographic effect of migration on a place of origin?",
+      "choices": [
+        "Many people in the place of origin miss their relatives very much.",
+        "Money from abroad paid for new houses, so the village spread along the main road.",
+        "The city to which they moved now has more shops and places of worship.",
+        "Migration has economic, political, and cultural effects on both of the places."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It names the cause, the place, and what changed in it.",
+      "choiceExplanations": [
+        "This is a feeling and not a change in the place.",
+        "It names the cause, the place, and what changed in it.",
+        "This is about the destination.",
+        "This is too general to earn the point."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check that the answer is about the origin.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "hug-2-12-quick",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-12",
+      "title": "Topic 2.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "hug-2-12-q01",
+        "hug-2-12-q02",
+        "hug-2-12-q03"
+      ]
+    },
+    {
+      "id": "hug-2-12-quiz",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-12",
+      "title": "Effects of Migration topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "hug-2-12-q04",
+        "hug-2-12-q05",
+        "hug-2-12-q06",
+        "hug-2-12-q07",
+        "hug-2-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-places": {
+      "id": "two-places",
+      "title": "Two places, gains and losses.",
+      "section": "two-places",
+      "topicId": "hug-2-12"
+    },
+    "three-kinds": {
+      "id": "three-kinds",
+      "title": "Economic, political, cultural.",
+      "section": "three-kinds",
+      "topicId": "hug-2-12"
+    },
+    "write-it": {
+      "id": "write-it",
+      "title": "Make it geographic.",
+      "section": "write-it",
+      "topicId": "hug-2-12"
+    }
+  },
+  "assets": {}
+}

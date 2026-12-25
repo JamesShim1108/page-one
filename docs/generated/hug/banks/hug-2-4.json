@@ -1,0 +1,637 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "hug",
+    "title": "AP Human Geography",
+    "shortTitle": "AP Human Geography",
+    "description": "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 and 2 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "People, places, and patterns",
+    "subject": "Social sciences",
+    "order": 13,
+    "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "hug-2",
+    "courseId": "hug",
+    "number": 2,
+    "title": "Population and Migration Patterns and Processes",
+    "period": "AP Exam weighting 12–17%",
+    "status": "ready",
+    "description": "Where people live, how populations grow and age, and why people move. Read pyramids, rates, and models along the way.",
+    "quizzes": [
+      {
+        "id": "hug-2-practice",
+        "courseId": "hug",
+        "unitId": "hug-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-6",
+            "questionIds": [
+              "hug-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-9",
+            "questionIds": [
+              "hug-2-9-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-8",
+            "questionIds": [
+              "hug-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-10",
+            "questionIds": [
+              "hug-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-2",
+            "questionIds": [
+              "hug-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-7",
+            "questionIds": [
+              "hug-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "hug-2-1-quiz",
+        "title": "Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-2-quiz",
+        "title": "Consequences of Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-3-quiz",
+        "title": "Population Composition topic quiz"
+      },
+      {
+        "id": "hug-2-4-quiz",
+        "title": "Population Dynamics topic quiz"
+      },
+      {
+        "id": "hug-2-5-quiz",
+        "title": "The Demographic Transition Model topic quiz"
+      },
+      {
+        "id": "hug-2-6-quiz",
+        "title": "Malthusian Theory topic quiz"
+      },
+      {
+        "id": "hug-2-7-quiz",
+        "title": "Population Policies topic quiz"
+      },
+      {
+        "id": "hug-2-8-quiz",
+        "title": "Women and Demographic Change topic quiz"
+      },
+      {
+        "id": "hug-2-9-quiz",
+        "title": "Aging Populations topic quiz"
+      },
+      {
+        "id": "hug-2-10-quiz",
+        "title": "Causes of Migration topic quiz"
+      },
+      {
+        "id": "hug-2-11-quiz",
+        "title": "Forced and Voluntary Migration topic quiz"
+      },
+      {
+        "id": "hug-2-12-quiz",
+        "title": "Effects of Migration topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "hug-2-1",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Population Distribution",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Where people live, why they live there, and three ways to say how crowded it is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "hug-2-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "hug-2-frq-2",
+        "title": "Will there be enough?",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "hug-2-4",
+    "courseId": "hug",
+    "unitId": "hug-2",
+    "order": 4,
+    "code": "2.4",
+    "title": "Population Dynamics",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Births, deaths, and moves. Three things change a population, and a little arithmetic tracks them."
+  },
+  "framework": null,
+  "contentRevision": "cbcfd8fa426082c1",
+  "questions": [
+    {
+      "id": "hug-2-4-q01",
+      "topicId": "hug-2-4",
+      "concept": "rates",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "What does a total fertility rate of 3.2 mean?",
+      "choices": [
+        "The population grows by 3.2 percent each year.",
+        "There are 3.2 births each year for every 1,000 people.",
+        "There are 3.2 children in every family.",
+        "The average woman will have about 3.2 children."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It is the number of children for each woman over her lifetime.",
+      "choiceExplanations": [
+        "This would be a growth rate.",
+        "This would be a crude birth rate.",
+        "It is an average for women and does not count families.",
+        "It is the number of children for each woman over her lifetime."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask “for each what?” Here it is each woman.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-4-q02",
+      "topicId": "hug-2-4",
+      "concept": "growth",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "Which is left out of the rate of natural increase?",
+      "choices": [
+        "Births",
+        "Migration",
+        "Deaths among older people",
+        "Deaths among infants"
+      ],
+      "correctAnswer": 1,
+      "explanation": "“Natural” means births and deaths only.",
+      "choiceExplanations": [
+        "Births are the first part of it.",
+        "“Natural” means births and deaths only.",
+        "All deaths are counted.",
+        "All deaths are counted."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Think about which change does not come from birth or death.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-4-q03",
+      "topicId": "hug-2-4",
+      "concept": "rates",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "What happens if a country’s fertility rate stays below 2.1 for many years with no migration?",
+      "choices": [
+        "Its population will shrink in time.",
+        "Its population will double in 70 years.",
+        "Its population will stay exactly the same size.",
+        "Its population will become younger."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each generation is smaller than the one before it.",
+      "choiceExplanations": [
+        "Each generation is smaller than the one before it.",
+        "It would need to grow by 1 percent each year.",
+        "This happens at replacement level.",
+        "It will become older."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "2.1 is the level at which people replace themselves.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-4-q04",
+      "topicId": "hug-2-4",
+      "concept": "growth",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What is Gala’s rate of natural increase?",
+      "choices": [
+        "28%",
+        "5.6%",
+        "2.8%",
+        "2.6%"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(42 − 14) ÷ 10 = 2.8.",
+      "choiceExplanations": [
+        "The rates are per 1,000. Divide the difference by 10 to get a percent.",
+        "This adds births and deaths.",
+        "(42 − 14) ÷ 10 = 2.8.",
+        "This includes migration."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Use only births and deaths, and then change “per 1,000” to a percent.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Rates for every 1,000 people in one year (made up for practice)",
+          "columns": [
+            "Country",
+            "Births",
+            "Deaths",
+            "People who moved in",
+            "People who moved out"
+          ],
+          "rows": [
+            [
+              "Gala",
+              "42",
+              "14",
+              "1",
+              "3"
+            ],
+            [
+              "Hesk",
+              "9",
+              "12",
+              "8",
+              "2"
+            ],
+            [
+              "Isto",
+              "17",
+              "7",
+              "2",
+              "2"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-4-q05",
+      "topicId": "hug-2-4",
+      "concept": "growth",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which statement about Hesk is correct?",
+      "choices": [
+        "It has a positive rate of natural increase, and it is growing.",
+        "It has a negative rate of natural increase, but it is growing.",
+        "It has a negative rate of natural increase, and it is shrinking.",
+        "It has a rate of natural increase of zero, and it is stable."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Births minus deaths is −3. Moves in minus moves out is +6. The total is +3 for every 1,000 people.",
+      "choiceExplanations": [
+        "It has more deaths than births.",
+        "Births minus deaths is −3. Moves in minus moves out is +6. The total is +3 for every 1,000 people.",
+        "Migration adds 6 for every 1,000, which is more than the loss of 3.",
+        "9 − 12 is −3 and not zero."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Work out natural change first, and then add migration.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Rates for every 1,000 people in one year (made up for practice)",
+          "columns": [
+            "Country",
+            "Births",
+            "Deaths",
+            "People who moved in",
+            "People who moved out"
+          ],
+          "rows": [
+            [
+              "Gala",
+              "42",
+              "14",
+              "1",
+              "3"
+            ],
+            [
+              "Hesk",
+              "9",
+              "12",
+              "8",
+              "2"
+            ],
+            [
+              "Isto",
+              "17",
+              "7",
+              "2",
+              "2"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-4-q06",
+      "topicId": "hug-2-4",
+      "concept": "growth",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "About how long would Isto’s population take to double if it grew only by natural increase?",
+      "choices": [
+        "7 years",
+        "100 years",
+        "35 years",
+        "70 years"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The rate is (17 − 7) ÷ 10 = 1 percent, and 70 ÷ 1 = 70.",
+      "choiceExplanations": [
+        "This divides 70 by 10 and forgets to change the rate to a percent.",
+        "At 1 percent a year, growth builds on itself, so it takes less than 100 years.",
+        "This would need a rate of 2 percent.",
+        "The rate is (17 − 7) ÷ 10 = 1 percent, and 70 ÷ 1 = 70."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the percent, and divide 70 by it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Rates for every 1,000 people in one year (made up for practice)",
+          "columns": [
+            "Country",
+            "Births",
+            "Deaths",
+            "People who moved in",
+            "People who moved out"
+          ],
+          "rows": [
+            [
+              "Gala",
+              "42",
+              "14",
+              "1",
+              "3"
+            ],
+            [
+              "Hesk",
+              "9",
+              "12",
+              "8",
+              "2"
+            ],
+            [
+              "Isto",
+              "17",
+              "7",
+              "2",
+              "2"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-4-q07",
+      "topicId": "hug-2-4",
+      "concept": "causes",
+      "difficulty": "hard",
+      "skill": "concepts-and-processes",
+      "prompt": "A country improves its water supply and vaccinates its children. Which change will most likely come first?",
+      "choices": [
+        "A sharp fall in the birth rate",
+        "A sharp rise in the birth rate",
+        "A sharp fall in the death rate",
+        "A sharp rise in the average age"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Fewer people die of disease almost at once. Birth rates take a generation or more to follow.",
+      "choiceExplanations": [
+        "Families usually change their size later, when they see that more children survive.",
+        "Clean water does not cause people to have more children.",
+        "Fewer people die of disease almost at once. Birth rates take a generation or more to follow.",
+        "With more children surviving, the population becomes younger at first."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask which rate responds directly to health.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-4-q08",
+      "topicId": "hug-2-4",
+      "concept": "rates",
+      "difficulty": "hard",
+      "skill": "data-analysis",
+      "prompt": "A wealthy country has a higher crude death rate than a poorer one. What is the most likely reason?",
+      "choices": [
+        "It has a much larger share of older people, who are more likely to die in any year.",
+        "Its hospitals are worse than those in the poorer country.",
+        "It has more people, so more of them die each year.",
+        "Its infants are more likely to die in their first year."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The crude rate counts everyone. A country with many people over 75 will have more deaths even if it is very healthy.",
+      "choiceExplanations": [
+        "The crude rate counts everyone. A country with many people over 75 will have more deaths even if it is very healthy.",
+        "Wealthy countries usually have better care.",
+        "The rate is per 1,000, so size does not matter.",
+        "Infant mortality is usually lower in wealthy countries."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "“Crude” means that age is not taken into account.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "hug-2-4-quick",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-4",
+      "title": "Topic 2.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "hug-2-4-q01",
+        "hug-2-4-q02",
+        "hug-2-4-q03"
+      ]
+    },
+    {
+      "id": "hug-2-4-quiz",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-4",
+      "title": "Population Dynamics topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "hug-2-4-q04",
+        "hug-2-4-q05",
+        "hug-2-4-q06",
+        "hug-2-4-q07",
+        "hug-2-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "rates": {
+      "id": "rates",
+      "title": "The rates to know.",
+      "section": "rates",
+      "topicId": "hug-2-4"
+    },
+    "growth": {
+      "id": "growth",
+      "title": "How fast is it growing?",
+      "section": "growth",
+      "topicId": "hug-2-4"
+    },
+    "causes": {
+      "id": "causes",
+      "title": "What moves the rates.",
+      "section": "causes",
+      "topicId": "hug-2-4"
+    }
+  },
+  "assets": {}
+}

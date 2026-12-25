@@ -1,0 +1,637 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "hug",
+    "title": "AP Human Geography",
+    "shortTitle": "AP Human Geography",
+    "description": "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 and 2 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "People, places, and patterns",
+    "subject": "Social sciences",
+    "order": 13,
+    "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "hug-2",
+    "courseId": "hug",
+    "number": 2,
+    "title": "Population and Migration Patterns and Processes",
+    "period": "AP Exam weighting 12–17%",
+    "status": "ready",
+    "description": "Where people live, how populations grow and age, and why people move. Read pyramids, rates, and models along the way.",
+    "quizzes": [
+      {
+        "id": "hug-2-practice",
+        "courseId": "hug",
+        "unitId": "hug-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-6",
+            "questionIds": [
+              "hug-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-9",
+            "questionIds": [
+              "hug-2-9-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-8",
+            "questionIds": [
+              "hug-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-10",
+            "questionIds": [
+              "hug-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-2",
+            "questionIds": [
+              "hug-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-7",
+            "questionIds": [
+              "hug-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "hug-2-1-quiz",
+        "title": "Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-2-quiz",
+        "title": "Consequences of Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-3-quiz",
+        "title": "Population Composition topic quiz"
+      },
+      {
+        "id": "hug-2-4-quiz",
+        "title": "Population Dynamics topic quiz"
+      },
+      {
+        "id": "hug-2-5-quiz",
+        "title": "The Demographic Transition Model topic quiz"
+      },
+      {
+        "id": "hug-2-6-quiz",
+        "title": "Malthusian Theory topic quiz"
+      },
+      {
+        "id": "hug-2-7-quiz",
+        "title": "Population Policies topic quiz"
+      },
+      {
+        "id": "hug-2-8-quiz",
+        "title": "Women and Demographic Change topic quiz"
+      },
+      {
+        "id": "hug-2-9-quiz",
+        "title": "Aging Populations topic quiz"
+      },
+      {
+        "id": "hug-2-10-quiz",
+        "title": "Causes of Migration topic quiz"
+      },
+      {
+        "id": "hug-2-11-quiz",
+        "title": "Forced and Voluntary Migration topic quiz"
+      },
+      {
+        "id": "hug-2-12-quiz",
+        "title": "Effects of Migration topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "hug-2-1",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Population Distribution",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Where people live, why they live there, and three ways to say how crowded it is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "hug-2-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "hug-2-frq-2",
+        "title": "Will there be enough?",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "hug-2-1",
+    "courseId": "hug",
+    "unitId": "hug-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Population Distribution",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Where people live, why they live there, and three ways to say how crowded it is."
+  },
+  "framework": null,
+  "contentRevision": "57ecf036f09dcea5",
+  "questions": [
+    {
+      "id": "hug-2-1-q01",
+      "topicId": "hug-2-1",
+      "concept": "three-densities",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "What does physiological density measure?",
+      "choices": [
+        "All people for each unit of land of any kind",
+        "Farmers for each unit of land that can be farmed",
+        "All people for each unit of arable land",
+        "Doctors for each unit of land where people live"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It shows how many people each piece of farmland has to support.",
+      "choiceExplanations": [
+        "This is arithmetic density.",
+        "This is agricultural density.",
+        "It shows how many people each piece of farmland has to support.",
+        "Physiological density has nothing to do with doctors."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check both parts: who is counted, and over which land.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-1-q02",
+      "topicId": "hug-2-1",
+      "concept": "why-there",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "Which is a human factor that affects where people live?",
+      "choices": [
+        "A long and very dry summer season",
+        "A steep mountain slope near the coast",
+        "A wide river with fresh water and fish",
+        "A new factory that is hiring"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Jobs are created by people.",
+      "choiceExplanations": [
+        "Climate is physical.",
+        "Landforms are physical.",
+        "Water is physical.",
+        "Jobs are created by people."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask if it would be there without people.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-1-q03",
+      "topicId": "hug-2-1",
+      "concept": "why-there",
+      "difficulty": "easy",
+      "skill": "spatial-relationships",
+      "prompt": "Why do so few people live in the interior of Greenland?",
+      "choices": [
+        "It is covered with ice.",
+        "Its government does not allow visitors.",
+        "It has too many large cities.",
+        "It is too close to the equator."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Ice and cold make it almost impossible to farm or build there.",
+      "choiceExplanations": [
+        "Ice and cold make it almost impossible to farm or build there.",
+        "It does, and tourists go there.",
+        "It has none.",
+        "It is close to the North Pole."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think of the physical factors first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Spatial relationships",
+      "skillCode": "2"
+    },
+    {
+      "id": "hug-2-1-q04",
+      "topicId": "hug-2-1",
+      "concept": "three-densities",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What is the arithmetic density of Belu, in people per square mile?",
+      "choices": [
+        "2,000",
+        "100",
+        "400",
+        "20"
+      ],
+      "correctAnswer": 1,
+      "explanation": "20,000,000 ÷ 200,000 = 100.",
+      "choiceExplanations": [
+        "This divides by the arable land.",
+        "20,000,000 ÷ 200,000 = 100.",
+        "This divides the farmers by the arable land.",
+        "This divides the farmers by all of the land."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Arithmetic density uses all of the people and all of the land.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Three countries (made up for practice)",
+          "columns": [
+            "Country",
+            "People",
+            "Land (sq mi)",
+            "Arable land (sq mi)",
+            "Farmers"
+          ],
+          "rows": [
+            [
+              "Ardo",
+              "20 million",
+              "200,000",
+              "100,000",
+              "1 million"
+            ],
+            [
+              "Belu",
+              "20 million",
+              "200,000",
+              "10,000",
+              "4 million"
+            ],
+            [
+              "Cato",
+              "5 million",
+              "20,000",
+              "10,000",
+              "200,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-1-q05",
+      "topicId": "hug-2-1",
+      "concept": "read-density",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which country has the most pressure on its farmland?",
+      "choices": [
+        "Ardo, because it has the most arable land",
+        "Cato, because it has the smallest total area",
+        "Belu, because it has 2,000 people for each square mile of arable land",
+        "Ardo and Belu equally, because they have the same number of people and the same area"
+      ],
+      "correctAnswer": 2,
+      "explanation": "20,000,000 ÷ 10,000 = 2,000, which is the highest physiological density of the three.",
+      "choiceExplanations": [
+        "More farmland means less pressure. Its physiological density is 200.",
+        "Its physiological density is 500.",
+        "20,000,000 ÷ 10,000 = 2,000, which is the highest physiological density of the three.",
+        "Their arithmetic densities match, but their farmland does not."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Pressure on farmland is measured by physiological density.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Three countries (made up for practice)",
+          "columns": [
+            "Country",
+            "People",
+            "Land (sq mi)",
+            "Arable land (sq mi)",
+            "Farmers"
+          ],
+          "rows": [
+            [
+              "Ardo",
+              "20 million",
+              "200,000",
+              "100,000",
+              "1 million"
+            ],
+            [
+              "Belu",
+              "20 million",
+              "200,000",
+              "10,000",
+              "4 million"
+            ],
+            [
+              "Cato",
+              "5 million",
+              "20,000",
+              "10,000",
+              "200,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-1-q06",
+      "topicId": "hug-2-1",
+      "concept": "read-density",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which country’s farms probably use the most hand labor?",
+      "choices": [
+        "Ardo, with 10 farmers for each square mile of arable land",
+        "Cato, with 20 farmers for each square mile of arable land",
+        "The table gives no clue about how the farms are worked",
+        "Belu, with 400 farmers for each square mile of arable land"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Many farmers on little land suggests work that is done by hand and not by machines.",
+      "choiceExplanations": [
+        "This is the lowest of the three.",
+        "This is still low.",
+        "Agricultural density is a strong clue.",
+        "Many farmers on little land suggests work that is done by hand and not by machines."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Divide the farmers by the arable land.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Three countries (made up for practice)",
+          "columns": [
+            "Country",
+            "People",
+            "Land (sq mi)",
+            "Arable land (sq mi)",
+            "Farmers"
+          ],
+          "rows": [
+            [
+              "Ardo",
+              "20 million",
+              "200,000",
+              "100,000",
+              "1 million"
+            ],
+            [
+              "Belu",
+              "20 million",
+              "200,000",
+              "10,000",
+              "4 million"
+            ],
+            [
+              "Cato",
+              "5 million",
+              "20,000",
+              "10,000",
+              "200,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-1-q07",
+      "topicId": "hug-2-1",
+      "concept": "why-there",
+      "difficulty": "hard",
+      "skill": "scale-analysis",
+      "prompt": "Climate explains much of the world’s population pattern. Why does it explain little about where people live within one city?",
+      "choices": [
+        "The climate is nearly the same across a city, so other factors matter more.",
+        "City residents never think about the weather when they choose a home to rent.",
+        "Climate has an effect only on people who work as farmers in the countryside.",
+        "Cities are always built in places where the climate is mild through the year."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A factor can explain a pattern only if it varies from place to place.",
+      "choiceExplanations": [
+        "A factor can explain a pattern only if it varies from place to place.",
+        "Some may, but the main reason is that the weather hardly varies.",
+        "It affects everyone, but at a larger scale.",
+        "Many cities have harsh climates."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what differs from one neighborhood to the next.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scale analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "hug-2-1-q08",
+      "topicId": "hug-2-1",
+      "concept": "read-density",
+      "difficulty": "hard",
+      "skill": "concepts-and-processes",
+      "prompt": "Egypt’s arithmetic density is far lower than its physiological density. What does this show?",
+      "choices": [
+        "Egypt has more farmers than people who live in its cities.",
+        "Only a small part of Egypt’s land can be farmed.",
+        "Egypt’s population is falling.",
+        "Most Egyptians live spread out over the desert."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The people are the same in both, so the gap comes from the land: most of it is desert.",
+      "choiceExplanations": [
+        "Neither density tells you this.",
+        "The people are the same in both, so the gap comes from the land: most of it is desert.",
+        "Density at one moment does not show change.",
+        "They live close together along the Nile."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the bottom numbers of the two formulas.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "hug-2-1-quick",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-1",
+      "title": "Topic 2.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "hug-2-1-q01",
+        "hug-2-1-q02",
+        "hug-2-1-q03"
+      ]
+    },
+    {
+      "id": "hug-2-1-quiz",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-1",
+      "title": "Population Distribution topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "hug-2-1-q04",
+        "hug-2-1-q05",
+        "hug-2-1-q06",
+        "hug-2-1-q07",
+        "hug-2-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "why-there": {
+      "id": "why-there",
+      "title": "Why people live where they do.",
+      "section": "why-there",
+      "topicId": "hug-2-1"
+    },
+    "three-densities": {
+      "id": "three-densities",
+      "title": "Three ways to measure crowding.",
+      "section": "three-densities",
+      "topicId": "hug-2-1"
+    },
+    "read-density": {
+      "id": "read-density",
+      "title": "What the numbers say.",
+      "section": "read-density",
+      "topicId": "hug-2-1"
+    }
+  },
+  "assets": {}
+}

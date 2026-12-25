@@ -1,0 +1,649 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "hug",
+    "title": "AP Human Geography",
+    "shortTitle": "AP Human Geography",
+    "description": "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 and 2 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "People, places, and patterns",
+    "subject": "Social sciences",
+    "order": 13,
+    "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "hug-2",
+    "courseId": "hug",
+    "number": 2,
+    "title": "Population and Migration Patterns and Processes",
+    "period": "AP Exam weighting 12–17%",
+    "status": "ready",
+    "description": "Where people live, how populations grow and age, and why people move. Read pyramids, rates, and models along the way.",
+    "quizzes": [
+      {
+        "id": "hug-2-practice",
+        "courseId": "hug",
+        "unitId": "hug-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-6",
+            "questionIds": [
+              "hug-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-9",
+            "questionIds": [
+              "hug-2-9-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-8",
+            "questionIds": [
+              "hug-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-10",
+            "questionIds": [
+              "hug-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-2",
+            "questionIds": [
+              "hug-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-7",
+            "questionIds": [
+              "hug-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "hug-2-1-quiz",
+        "title": "Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-2-quiz",
+        "title": "Consequences of Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-3-quiz",
+        "title": "Population Composition topic quiz"
+      },
+      {
+        "id": "hug-2-4-quiz",
+        "title": "Population Dynamics topic quiz"
+      },
+      {
+        "id": "hug-2-5-quiz",
+        "title": "The Demographic Transition Model topic quiz"
+      },
+      {
+        "id": "hug-2-6-quiz",
+        "title": "Malthusian Theory topic quiz"
+      },
+      {
+        "id": "hug-2-7-quiz",
+        "title": "Population Policies topic quiz"
+      },
+      {
+        "id": "hug-2-8-quiz",
+        "title": "Women and Demographic Change topic quiz"
+      },
+      {
+        "id": "hug-2-9-quiz",
+        "title": "Aging Populations topic quiz"
+      },
+      {
+        "id": "hug-2-10-quiz",
+        "title": "Causes of Migration topic quiz"
+      },
+      {
+        "id": "hug-2-11-quiz",
+        "title": "Forced and Voluntary Migration topic quiz"
+      },
+      {
+        "id": "hug-2-12-quiz",
+        "title": "Effects of Migration topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "hug-2-1",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Population Distribution",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Where people live, why they live there, and three ways to say how crowded it is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "hug-2-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "hug-2-frq-2",
+        "title": "Will there be enough?",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "hug-2-5",
+    "courseId": "hug",
+    "unitId": "hug-2",
+    "order": 5,
+    "code": "2.5",
+    "title": "The Demographic Transition Model",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Death rates fall first, and birth rates follow. The gap between them is where the people come from."
+  },
+  "framework": null,
+  "contentRevision": "bcff2589bed44b43",
+  "questions": [
+    {
+      "id": "hug-2-5-q01",
+      "topicId": "hug-2-5",
+      "concept": "five-stages",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "In which stage of the model does a population grow the fastest?",
+      "choices": [
+        "Stage 1",
+        "Stage 3",
+        "Stage 4",
+        "Stage 2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The death rate has dropped, and the birth rate is still high.",
+      "choiceExplanations": [
+        "High death rates cancel high birth rates.",
+        "The birth rate is falling, so growth is slowing down.",
+        "Both rates are low, so growth is slow.",
+        "The death rate has dropped, and the birth rate is still high."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for the widest gap between births and deaths.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-5-q02",
+      "topicId": "hug-2-5",
+      "concept": "five-stages",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "What usually causes the death rate to fall in stage 2?",
+      "choices": [
+        "Better food, clean water, and medicine",
+        "Couples who decide to have fewer children",
+        "People who move to other countries",
+        "A population that is growing older"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Fewer people die of infection and hunger.",
+      "choiceExplanations": [
+        "Fewer people die of infection and hunger.",
+        "This lowers the birth rate, in stage 3.",
+        "The model does not include migration.",
+        "An older population raises the crude death rate."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for something that keeps people alive.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-5-q03",
+      "topicId": "hug-2-5",
+      "concept": "epidemiological",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "According to the epidemiological transition, what do most people die of in a highly developed country?",
+      "choices": [
+        "Famine and injuries",
+        "Cholera and other water-borne diseases",
+        "Heart disease and cancer",
+        "Diseases of early childhood"
+      ],
+      "correctAnswer": 2,
+      "explanation": "People live long enough to develop the diseases of old age.",
+      "choiceExplanations": [
+        "These are typical of the first stage.",
+        "These fall as water becomes clean.",
+        "People live long enough to develop the diseases of old age.",
+        "These fall early in the transition."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what is left when infections are under control.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-5-q04",
+      "topicId": "hug-2-5",
+      "concept": "which-stage",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "In which stage was the country in 1900?",
+      "choices": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3",
+        "Stage 4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Births were still at 40, and deaths had dropped far below them.",
+      "choiceExplanations": [
+        "The death rate had already fallen from 38 to 22.",
+        "Births were still at 40, and deaths had dropped far below them.",
+        "The birth rate had hardly begun to fall.",
+        "Neither rate was low."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare 1900 with 1850. Which rate changed?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "One country’s rates for every 1,000 people (made up for practice)",
+          "columns": [
+            "Year",
+            "Births",
+            "Deaths"
+          ],
+          "rows": [
+            [
+              "1850",
+              "41",
+              "38"
+            ],
+            [
+              "1900",
+              "40",
+              "22"
+            ],
+            [
+              "1950",
+              "24",
+              "10"
+            ],
+            [
+              "2000",
+              "11",
+              "9"
+            ],
+            [
+              "2020",
+              "8",
+              "11"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-5-q05",
+      "topicId": "hug-2-5",
+      "concept": "which-stage",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What happened between 1900 and 1950?",
+      "choices": [
+        "The death rate rose above the birth rate.",
+        "The country went back from stage 2 to stage 1.",
+        "The birth rate stayed the same.",
+        "The country moved from stage 2 to stage 3."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The birth rate fell from 40 to 24, and the death rate went on falling.",
+      "choiceExplanations": [
+        "This happened between 2000 and 2020.",
+        "Both rates fell, so it moved forward.",
+        "It fell from 40 to 24.",
+        "The birth rate fell from 40 to 24, and the death rate went on falling."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A falling birth rate is the sign of stage 3.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "One country’s rates for every 1,000 people (made up for practice)",
+          "columns": [
+            "Year",
+            "Births",
+            "Deaths"
+          ],
+          "rows": [
+            [
+              "1850",
+              "41",
+              "38"
+            ],
+            [
+              "1900",
+              "40",
+              "22"
+            ],
+            [
+              "1950",
+              "24",
+              "10"
+            ],
+            [
+              "2000",
+              "11",
+              "9"
+            ],
+            [
+              "2020",
+              "8",
+              "11"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-5-q06",
+      "topicId": "hug-2-5",
+      "concept": "which-stage",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Without migration, what happened to the country’s population in 2020?",
+      "choices": [
+        "It shrank by about 0.3 percent.",
+        "It grew by about 0.3 percent.",
+        "It shrank by about 3 percent.",
+        "It stayed the same."
+      ],
+      "correctAnswer": 0,
+      "explanation": "(8 − 11) ÷ 10 = −0.3.",
+      "choiceExplanations": [
+        "(8 − 11) ÷ 10 = −0.3.",
+        "There were more deaths than births.",
+        "The rates are per 1,000. Divide by 10 to get a percent.",
+        "The two rates were not equal."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Subtract, and then change “per 1,000” to a percent.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "One country’s rates for every 1,000 people (made up for practice)",
+          "columns": [
+            "Year",
+            "Births",
+            "Deaths"
+          ],
+          "rows": [
+            [
+              "1850",
+              "41",
+              "38"
+            ],
+            [
+              "1900",
+              "40",
+              "22"
+            ],
+            [
+              "1950",
+              "24",
+              "10"
+            ],
+            [
+              "2000",
+              "11",
+              "9"
+            ],
+            [
+              "2020",
+              "8",
+              "11"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-5-q07",
+      "topicId": "hug-2-5",
+      "concept": "limits",
+      "difficulty": "hard",
+      "skill": "concepts-and-processes",
+      "prompt": "Which is the best criticism of the demographic transition model?",
+      "choices": [
+        "It claims that people in all countries will die of the same disease.",
+        "It cannot be used to describe any country in Europe.",
+        "It is based on Europe and leaves out migration.",
+        "It shows that population growth always speeds up over time."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Countries elsewhere have developed at other speeds, and people who move can change a population quickly.",
+      "choiceExplanations": [
+        "This is not a claim of the model.",
+        "It was built from Europe’s history.",
+        "Countries elsewhere have developed at other speeds, and people who move can change a population quickly.",
+        "It shows growth that slows."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think about where the model came from and what it does not count.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-5-q08",
+      "topicId": "hug-2-5",
+      "concept": "five-stages",
+      "difficulty": "hard",
+      "skill": "concepts-and-processes",
+      "prompt": "Which explanation best accounts for the falling birth rate in stage 3?",
+      "choices": [
+        "Epidemics make it hard for couples to raise children.",
+        "In cities, children cost more and work less, and women have more choices.",
+        "Families are poorer than they were in stage 2, so they cannot marry until late in life.",
+        "Most of the population is now too old to have children, so few babies are born each year."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Children were helpers on a farm. In a city they need schooling and earn little, and women often have jobs of their own.",
+      "choiceExplanations": [
+        "Epidemics have become rare by stage 3.",
+        "Children were helpers on a farm. In a city they need schooling and earn little, and women often have jobs of their own.",
+        "Incomes usually rise by stage 3.",
+        "This is closer to stage 5. In stage 3, the population is still young."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Connect the birth rate to how people live and work.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "hug-2-5-quick",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-5",
+      "title": "Topic 2.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "hug-2-5-q01",
+        "hug-2-5-q02",
+        "hug-2-5-q03"
+      ]
+    },
+    {
+      "id": "hug-2-5-quiz",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-5",
+      "title": "The Demographic Transition Model topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "hug-2-5-q04",
+        "hug-2-5-q05",
+        "hug-2-5-q06",
+        "hug-2-5-q07",
+        "hug-2-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "five-stages": {
+      "id": "five-stages",
+      "title": "Five stages.",
+      "section": "five-stages",
+      "topicId": "hug-2-5"
+    },
+    "which-stage": {
+      "id": "which-stage",
+      "title": "Find the stage from the data.",
+      "section": "which-stage",
+      "topicId": "hug-2-5"
+    },
+    "epidemiological": {
+      "id": "epidemiological",
+      "title": "Why death rates change.",
+      "section": "epidemiological",
+      "topicId": "hug-2-5"
+    },
+    "limits": {
+      "id": "limits",
+      "title": "What the model leaves out.",
+      "section": "limits",
+      "topicId": "hug-2-5"
+    }
+  },
+  "assets": {}
+}

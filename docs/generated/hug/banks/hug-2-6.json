@@ -1,0 +1,593 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "hug",
+    "title": "AP Human Geography",
+    "shortTitle": "AP Human Geography",
+    "description": "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 and 2 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "People, places, and patterns",
+    "subject": "Social sciences",
+    "order": 13,
+    "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "hug-2",
+    "courseId": "hug",
+    "number": 2,
+    "title": "Population and Migration Patterns and Processes",
+    "period": "AP Exam weighting 12–17%",
+    "status": "ready",
+    "description": "Where people live, how populations grow and age, and why people move. Read pyramids, rates, and models along the way.",
+    "quizzes": [
+      {
+        "id": "hug-2-practice",
+        "courseId": "hug",
+        "unitId": "hug-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-6",
+            "questionIds": [
+              "hug-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-9",
+            "questionIds": [
+              "hug-2-9-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-8",
+            "questionIds": [
+              "hug-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-10",
+            "questionIds": [
+              "hug-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-2",
+            "questionIds": [
+              "hug-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-7",
+            "questionIds": [
+              "hug-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "hug-2-1-quiz",
+        "title": "Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-2-quiz",
+        "title": "Consequences of Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-3-quiz",
+        "title": "Population Composition topic quiz"
+      },
+      {
+        "id": "hug-2-4-quiz",
+        "title": "Population Dynamics topic quiz"
+      },
+      {
+        "id": "hug-2-5-quiz",
+        "title": "The Demographic Transition Model topic quiz"
+      },
+      {
+        "id": "hug-2-6-quiz",
+        "title": "Malthusian Theory topic quiz"
+      },
+      {
+        "id": "hug-2-7-quiz",
+        "title": "Population Policies topic quiz"
+      },
+      {
+        "id": "hug-2-8-quiz",
+        "title": "Women and Demographic Change topic quiz"
+      },
+      {
+        "id": "hug-2-9-quiz",
+        "title": "Aging Populations topic quiz"
+      },
+      {
+        "id": "hug-2-10-quiz",
+        "title": "Causes of Migration topic quiz"
+      },
+      {
+        "id": "hug-2-11-quiz",
+        "title": "Forced and Voluntary Migration topic quiz"
+      },
+      {
+        "id": "hug-2-12-quiz",
+        "title": "Effects of Migration topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "hug-2-1",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Population Distribution",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Where people live, why they live there, and three ways to say how crowded it is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "hug-2-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "hug-2-frq-2",
+        "title": "Will there be enough?",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "hug-2-6",
+    "courseId": "hug",
+    "unitId": "hug-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Malthusian Theory",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "In 1798, one man warned that we would run out of food. Why was he wrong, and could he still be right?"
+  },
+  "framework": null,
+  "contentRevision": "1976692a98dd5c62",
+  "questions": [
+    {
+      "id": "hug-2-6-q01",
+      "topicId": "hug-2-6",
+      "concept": "malthus",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "What did Malthus predict?",
+      "choices": [
+        "Food production would grow faster than population.",
+        "Population would stop growing once people moved to cities.",
+        "Population would grow faster than the food supply.",
+        "New technology would allow the population to grow forever."
+      ],
+      "correctAnswer": 2,
+      "explanation": "He thought that people multiply while food only adds.",
+      "choiceExplanations": [
+        "He predicted the reverse.",
+        "He did not make this argument.",
+        "He thought that people multiply while food only adds.",
+        "This is closer to his critics."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Remember which one doubles.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-6-q02",
+      "topicId": "hug-2-6",
+      "concept": "critics",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "Which idea belongs to Ester Boserup?",
+      "choices": [
+        "Famine and disease are needed to limit population.",
+        "A growing population leads people to farm better.",
+        "Governments should limit the number of births.",
+        "The world’s supply of water will run out first."
+      ],
+      "correctAnswer": 1,
+      "explanation": "She argued that need leads to invention.",
+      "choiceExplanations": [
+        "This is closer to Malthus.",
+        "She argued that need leads to invention.",
+        "She did not argue for this.",
+        "This is a neo-Malthusian concern."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "She turned Malthus around.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-6-q03",
+      "topicId": "hug-2-6",
+      "concept": "malthus",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "Which would Malthus call a positive check on population?",
+      "choices": [
+        "A famine",
+        "Later marriage",
+        "A new kind of wheat",
+        "A payment to new parents"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Positive checks raise the death rate.",
+      "choiceExplanations": [
+        "Positive checks raise the death rate.",
+        "This is a preventive check, because it lowers births.",
+        "This increases the food supply.",
+        "This would raise the birth rate."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Positive” does not mean “good” here. It means that something happens to cut the numbers.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-6-q04",
+      "topicId": "hug-2-6",
+      "concept": "critics",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Do the data support Malthus’s prediction?",
+      "choices": [
+        "Yes, because the population of the country more than doubled.",
+        "Yes, because the land in grain hardly changed.",
+        "No, because the population stopped growing after 1990.",
+        "No, because the harvest grew faster than the population."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Grain rose from 0.2 to 0.4 tons for each person.",
+      "choiceExplanations": [
+        "Growth alone does not support him. Food has to fall behind.",
+        "The same land produced far more.",
+        "It went from 70 million to 90 million.",
+        "Grain rose from 0.2 to 0.4 tons for each person."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Divide the grain by the people in each year.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Population and grain in one country (made up for practice)",
+          "columns": [
+            "Year",
+            "Population (millions)",
+            "Grain harvest (million tons)",
+            "Land in grain (million acres)"
+          ],
+          "rows": [
+            [
+              "1960",
+              "40",
+              "8",
+              "10"
+            ],
+            [
+              "1990",
+              "70",
+              "21",
+              "11"
+            ],
+            [
+              "2020",
+              "90",
+              "36",
+              "11"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-6-q05",
+      "topicId": "hug-2-6",
+      "concept": "critics",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What do the data suggest about how the harvest grew?",
+      "choices": [
+        "Farmers cleared a great deal of new land.",
+        "Farmers got more grain from each acre.",
+        "The country bought most of its grain from abroad.",
+        "Fewer people in the country were eating grain."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The yield went from 0.8 tons an acre to more than 3.",
+      "choiceExplanations": [
+        "The land grew by only 1 million acres.",
+        "The yield went from 0.8 tons an acre to more than 3.",
+        "The table shows the country’s own harvest.",
+        "The table does not show who ate it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare the harvest with the land.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Population and grain in one country (made up for practice)",
+          "columns": [
+            "Year",
+            "Population (millions)",
+            "Grain harvest (million tons)",
+            "Land in grain (million acres)"
+          ],
+          "rows": [
+            [
+              "1960",
+              "40",
+              "8",
+              "10"
+            ],
+            [
+              "1990",
+              "70",
+              "21",
+              "11"
+            ],
+            [
+              "2020",
+              "90",
+              "36",
+              "11"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-6-q06",
+      "topicId": "hug-2-6",
+      "concept": "today",
+      "difficulty": "medium",
+      "skill": "concepts-and-processes",
+      "prompt": "How does a neo-Malthusian differ from Malthus?",
+      "choices": [
+        "A neo-Malthusian believes that population growth is always good.",
+        "A neo-Malthusian believes that technology has ended hunger.",
+        "A neo-Malthusian worries about water, energy, and forests, and not only food.",
+        "A neo-Malthusian believes that only wealthy countries should have children."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The basic idea is the same, but the list of limits is longer.",
+      "choiceExplanations": [
+        "Both worry about growth.",
+        "They doubt that technology can solve the problem for long.",
+        "The basic idea is the same, but the list of limits is longer.",
+        "This is not part of the theory."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Neo” means new. Ask what was added.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-6-q07",
+      "topicId": "hug-2-6",
+      "concept": "today",
+      "difficulty": "hard",
+      "skill": "concepts-and-processes",
+      "prompt": "A country exports grain while some of its own people go hungry. Whose argument does this best support?",
+      "choices": [
+        "Critics who say that hunger comes from poverty and not from a lack of food",
+        "Malthus, who said that population would outgrow the supply of food",
+        "Boserup, who said that people improve their farming when they need to",
+        "Neo-Malthusians, who say that the planet will soon run short of resources"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The food exists, but the hungry cannot afford it.",
+      "choiceExplanations": [
+        "The food exists, but the hungry cannot afford it.",
+        "There is enough food to sell abroad.",
+        "The case is about who gets the food and not about how it is grown.",
+        "Nothing in the case shows a shortage."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask if the problem is how much there is or who can buy it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-6-q08",
+      "topicId": "hug-2-6",
+      "concept": "critics",
+      "difficulty": "hard",
+      "skill": "concepts-and-processes",
+      "prompt": "Which two changes that Malthus did not foresee best explain why his prediction has not come true?",
+      "choices": [
+        "Longer wars and more epidemics",
+        "Warmer summers and larger oceans",
+        "Larger families and smaller farms",
+        "Higher crop yields and smaller families"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Food grew faster than he expected, and population grew more slowly than he feared.",
+      "choiceExplanations": [
+        "He expected these to limit population.",
+        "These do not explain the food supply.",
+        "These would make his prediction more likely.",
+        "Food grew faster than he expected, and population grew more slowly than he feared."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "His theory has two sides. Find a change on each one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "hug-2-6-quick",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-6",
+      "title": "Topic 2.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "hug-2-6-q01",
+        "hug-2-6-q02",
+        "hug-2-6-q03"
+      ]
+    },
+    {
+      "id": "hug-2-6-quiz",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-6",
+      "title": "Malthusian Theory topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "hug-2-6-q04",
+        "hug-2-6-q05",
+        "hug-2-6-q06",
+        "hug-2-6-q07",
+        "hug-2-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "malthus": {
+      "id": "malthus",
+      "title": "What Malthus said.",
+      "section": "malthus",
+      "topicId": "hug-2-6"
+    },
+    "critics": {
+      "id": "critics",
+      "title": "What happened instead.",
+      "section": "critics",
+      "topicId": "hug-2-6"
+    },
+    "today": {
+      "id": "today",
+      "title": "Is he still useful?",
+      "section": "today",
+      "topicId": "hug-2-6"
+    }
+  },
+  "assets": {}
+}

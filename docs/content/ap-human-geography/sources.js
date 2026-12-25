@@ -26,4 +26,16 @@ export const sources = [
     url: "https://www.albert.io/blog/?p=129275",
     note: "Checked for coverage of the unit’s seven topics and for exam tips.",
   },
+  {
+    id: "fiveable-2",
+    label: "Fiveable: AP Human Geography Unit 2 review",
+    url: "https://fiveable.me/ap-hug/unit-2/women-demographic-change",
+    note: "Checked for common mistakes, such as confusing refugees with displaced persons.",
+  },
+  {
+    id: "albert-2",
+    label: "Albert: AP Human Geography Unit 2 cheat sheet",
+    url: "https://www.albert.io/blog/?p=129273",
+    note: "Checked for coverage of the unit’s twelve topics and for exam tips.",
+  },
 ];

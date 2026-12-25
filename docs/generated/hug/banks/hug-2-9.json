@@ -1,0 +1,593 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "hug",
+    "title": "AP Human Geography",
+    "shortTitle": "AP Human Geography",
+    "description": "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 and 2 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "People, places, and patterns",
+    "subject": "Social sciences",
+    "order": 13,
+    "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "hug-2",
+    "courseId": "hug",
+    "number": 2,
+    "title": "Population and Migration Patterns and Processes",
+    "period": "AP Exam weighting 12–17%",
+    "status": "ready",
+    "description": "Where people live, how populations grow and age, and why people move. Read pyramids, rates, and models along the way.",
+    "quizzes": [
+      {
+        "id": "hug-2-practice",
+        "courseId": "hug",
+        "unitId": "hug-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-6",
+            "questionIds": [
+              "hug-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-9",
+            "questionIds": [
+              "hug-2-9-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-8",
+            "questionIds": [
+              "hug-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-10",
+            "questionIds": [
+              "hug-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-2",
+            "questionIds": [
+              "hug-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-7",
+            "questionIds": [
+              "hug-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "hug-2-1-quiz",
+        "title": "Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-2-quiz",
+        "title": "Consequences of Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-3-quiz",
+        "title": "Population Composition topic quiz"
+      },
+      {
+        "id": "hug-2-4-quiz",
+        "title": "Population Dynamics topic quiz"
+      },
+      {
+        "id": "hug-2-5-quiz",
+        "title": "The Demographic Transition Model topic quiz"
+      },
+      {
+        "id": "hug-2-6-quiz",
+        "title": "Malthusian Theory topic quiz"
+      },
+      {
+        "id": "hug-2-7-quiz",
+        "title": "Population Policies topic quiz"
+      },
+      {
+        "id": "hug-2-8-quiz",
+        "title": "Women and Demographic Change topic quiz"
+      },
+      {
+        "id": "hug-2-9-quiz",
+        "title": "Aging Populations topic quiz"
+      },
+      {
+        "id": "hug-2-10-quiz",
+        "title": "Causes of Migration topic quiz"
+      },
+      {
+        "id": "hug-2-11-quiz",
+        "title": "Forced and Voluntary Migration topic quiz"
+      },
+      {
+        "id": "hug-2-12-quiz",
+        "title": "Effects of Migration topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "hug-2-1",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Population Distribution",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Where people live, why they live there, and three ways to say how crowded it is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "hug-2-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "hug-2-frq-2",
+        "title": "Will there be enough?",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "hug-2-9",
+    "courseId": "hug",
+    "unitId": "hug-2",
+    "order": 9,
+    "code": "2.9",
+    "title": "Aging Populations",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "More birthdays, fewer babies. What happens when a country grows old?"
+  },
+  "framework": null,
+  "contentRevision": "3b801744fa2cc70d",
+  "questions": [
+    {
+      "id": "hug-2-9-q01",
+      "topicId": "hug-2-9",
+      "concept": "why",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "Which two changes cause a population to age?",
+      "choices": [
+        "Rising birth rates and shorter lives",
+        "Falling birth rates and longer lives",
+        "Rising birth rates and more immigration",
+        "Falling birth rates and shorter lives"
+      ],
+      "correctAnswer": 1,
+      "explanation": "There are fewer young people and more old ones.",
+      "choiceExplanations": [
+        "Both of these would make it younger.",
+        "There are fewer young people and more old ones.",
+        "Both usually make it younger.",
+        "Only the first would make it older."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Think about both ends of the pyramid.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-9-q02",
+      "topicId": "hug-2-9",
+      "concept": "dependency",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "Whom does the dependency ratio count as dependents?",
+      "choices": [
+        "Everyone who does not have a job",
+        "Only people who are 65 and over",
+        "Only children under 15",
+        "People under 15 and over 64"
+      ],
+      "correctAnswer": 3,
+      "explanation": "These are the ages at which most people do not work for pay.",
+      "choiceExplanations": [
+        "It is based on age and not on jobs.",
+        "It also counts children.",
+        "It also counts older people.",
+        "These are the ages at which most people do not work for pay."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Two groups depend on the one in the middle.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-9-q03",
+      "topicId": "hug-2-9",
+      "concept": "effects",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "Which problem is most common in countries with aging populations?",
+      "choices": [
+        "Too few workers",
+        "Too few hospitals for newborn babies",
+        "Too many students in each school",
+        "Too many young people without jobs"
+      ],
+      "correctAnswer": 0,
+      "explanation": "More people retire each year than begin to work.",
+      "choiceExplanations": [
+        "More people retire each year than begin to work.",
+        "They have few births.",
+        "They have few children.",
+        "They have few young people."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the size of the groups that are entering and leaving work.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-9-q04",
+      "topicId": "hug-2-9",
+      "concept": "dependency",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What is Lund’s dependency ratio, for every 100 people of working age?",
+      "choices": [
+        "20",
+        "250",
+        "40",
+        "29"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(10 + 10) ÷ 50 = 0.40, which is 40 for every 100.",
+      "choiceExplanations": [
+        "This counts only one of the two dependent groups.",
+        "This divides the workers by the dependents.",
+        "(10 + 10) ÷ 50 = 0.40, which is 40 for every 100.",
+        "This divides the dependents by the whole population."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Add both groups, and divide by those aged 15 to 64.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Population by age, in millions (made up for practice)",
+          "columns": [
+            "Country",
+            "0–14",
+            "15–64",
+            "65 and over"
+          ],
+          "rows": [
+            [
+              "Jova",
+              "24",
+              "40",
+              "4"
+            ],
+            [
+              "Kell",
+              "8",
+              "40",
+              "20"
+            ],
+            [
+              "Lund",
+              "10",
+              "50",
+              "10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-9-q05",
+      "topicId": "hug-2-9",
+      "concept": "dependency",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Jova and Kell have the same dependency ratio. Which statement about them is best?",
+      "choices": [
+        "They face the same needs, because the ratio is the same.",
+        "Jova needs schools, and Kell needs hospitals and care for its many older people.",
+        "Jova needs care for older people, and Kell needs schools.",
+        "Neither has any needs, because each has 40 million workers."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both ratios are 28 ÷ 40 = 70 for every 100. But Jova’s dependents are mostly children, and Kell’s are mostly old.",
+      "choiceExplanations": [
+        "Their dependents are of very different ages.",
+        "Both ratios are 28 ÷ 40 = 70 for every 100. But Jova’s dependents are mostly children, and Kell’s are mostly old.",
+        "This has the two countries the wrong way around.",
+        "Each worker supports 0.7 other people."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at which column makes up most of the dependents.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Population by age, in millions (made up for practice)",
+          "columns": [
+            "Country",
+            "0–14",
+            "15–64",
+            "65 and over"
+          ],
+          "rows": [
+            [
+              "Jova",
+              "24",
+              "40",
+              "4"
+            ],
+            [
+              "Kell",
+              "8",
+              "40",
+              "20"
+            ],
+            [
+              "Lund",
+              "10",
+              "50",
+              "10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-9-q06",
+      "topicId": "hug-2-9",
+      "concept": "effects",
+      "difficulty": "medium",
+      "skill": "concepts-and-processes",
+      "prompt": "Which policy would add to the number of workers in an aging country the fastest?",
+      "choices": [
+        "Paying couples to have a second child",
+        "Building more elementary schools",
+        "Lowering the age of retirement",
+        "Admitting young adults from abroad"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They can begin work as soon as they arrive.",
+      "choiceExplanations": [
+        "Those children will not work for about 20 years.",
+        "This does not add workers.",
+        "This would reduce the number of workers.",
+        "They can begin work as soon as they arrive."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask how many years pass before each choice adds a worker.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-9-q07",
+      "topicId": "hug-2-9",
+      "concept": "effects",
+      "difficulty": "hard",
+      "skill": "concepts-and-processes",
+      "prompt": "Why might a government in an aging country find it hard to raise the retirement age?",
+      "choices": [
+        "Older people are a large share of the voters.",
+        "Most countries have no retirement age.",
+        "Raising it would add to the cost of pensions.",
+        "Raising it would lower the number of workers."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The change would save money, but the people whom it affects most are the ones who vote in large numbers.",
+      "choiceExplanations": [
+        "The change would save money, but the people whom it affects most are the ones who vote in large numbers.",
+        "Many set an age at which pensions begin.",
+        "It would reduce the cost, because people would collect for fewer years.",
+        "It would keep people at work longer."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "This is a political effect. Ask who would object, and how much power they have.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-9-q08",
+      "topicId": "hug-2-9",
+      "concept": "why",
+      "difficulty": "hard",
+      "skill": "scale-analysis",
+      "prompt": "A country as a whole is growing old, but its largest city is young. What best explains this?",
+      "choices": [
+        "Life expectancy is much shorter in the city than in the country.",
+        "The city does not count its older residents in the census.",
+        "Young adults move to the city for school and work.",
+        "People in the city have the highest birth rate in the country."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Migration inside a country can make one place younger and another older.",
+      "choiceExplanations": [
+        "Cities usually have better health care.",
+        "A census tries to count every age group.",
+        "Migration inside a country can make one place younger and another older.",
+        "Birth rates are usually lower in cities."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "At the local scale, ask who moves in and who moves out.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scale analysis",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "hug-2-9-quick",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-9",
+      "title": "Topic 2.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "hug-2-9-q01",
+        "hug-2-9-q02",
+        "hug-2-9-q03"
+      ]
+    },
+    {
+      "id": "hug-2-9-quiz",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-9",
+      "title": "Aging Populations topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "hug-2-9-q04",
+        "hug-2-9-q05",
+        "hug-2-9-q06",
+        "hug-2-9-q07",
+        "hug-2-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "why": {
+      "id": "why",
+      "title": "Two causes, and one matters more.",
+      "section": "why",
+      "topicId": "hug-2-9"
+    },
+    "dependency": {
+      "id": "dependency",
+      "title": "The dependency ratio.",
+      "section": "dependency",
+      "topicId": "hug-2-9"
+    },
+    "effects": {
+      "id": "effects",
+      "title": "What changes.",
+      "section": "effects",
+      "topicId": "hug-2-9"
+    }
+  },
+  "assets": {}
+}

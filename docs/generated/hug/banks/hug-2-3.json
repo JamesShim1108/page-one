@@ -1,0 +1,593 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "hug",
+    "title": "AP Human Geography",
+    "shortTitle": "AP Human Geography",
+    "description": "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 and 2 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "People, places, and patterns",
+    "subject": "Social sciences",
+    "order": 13,
+    "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "hug-2",
+    "courseId": "hug",
+    "number": 2,
+    "title": "Population and Migration Patterns and Processes",
+    "period": "AP Exam weighting 12–17%",
+    "status": "ready",
+    "description": "Where people live, how populations grow and age, and why people move. Read pyramids, rates, and models along the way.",
+    "quizzes": [
+      {
+        "id": "hug-2-practice",
+        "courseId": "hug",
+        "unitId": "hug-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-6",
+            "questionIds": [
+              "hug-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-9",
+            "questionIds": [
+              "hug-2-9-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-8",
+            "questionIds": [
+              "hug-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-10",
+            "questionIds": [
+              "hug-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-2",
+            "questionIds": [
+              "hug-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "hug-2-7",
+            "questionIds": [
+              "hug-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "hug-2-5",
+            "questionIds": [
+              "hug-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-1",
+            "questionIds": [
+              "hug-2-1-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-4",
+            "questionIds": [
+              "hug-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "hug-2-12",
+            "questionIds": [
+              "hug-2-12-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-3",
+            "questionIds": [
+              "hug-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "hug-2-11",
+            "questionIds": [
+              "hug-2-11-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "hug-2-1-quiz",
+        "title": "Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-2-quiz",
+        "title": "Consequences of Population Distribution topic quiz"
+      },
+      {
+        "id": "hug-2-3-quiz",
+        "title": "Population Composition topic quiz"
+      },
+      {
+        "id": "hug-2-4-quiz",
+        "title": "Population Dynamics topic quiz"
+      },
+      {
+        "id": "hug-2-5-quiz",
+        "title": "The Demographic Transition Model topic quiz"
+      },
+      {
+        "id": "hug-2-6-quiz",
+        "title": "Malthusian Theory topic quiz"
+      },
+      {
+        "id": "hug-2-7-quiz",
+        "title": "Population Policies topic quiz"
+      },
+      {
+        "id": "hug-2-8-quiz",
+        "title": "Women and Demographic Change topic quiz"
+      },
+      {
+        "id": "hug-2-9-quiz",
+        "title": "Aging Populations topic quiz"
+      },
+      {
+        "id": "hug-2-10-quiz",
+        "title": "Causes of Migration topic quiz"
+      },
+      {
+        "id": "hug-2-11-quiz",
+        "title": "Forced and Voluntary Migration topic quiz"
+      },
+      {
+        "id": "hug-2-12-quiz",
+        "title": "Effects of Migration topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "hug-2-1",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Population Distribution",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Where people live, why they live there, and three ways to say how crowded it is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "hug-2-frq-1",
+        "title": "Two countries, two futures",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "hug-2-frq-2",
+        "title": "Will there be enough?",
+        "partCount": 7,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "hug-2-3",
+    "courseId": "hug",
+    "unitId": "hug-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Population Composition",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Read a population pyramid, and you can guess what a country will need in 20 years."
+  },
+  "framework": null,
+  "contentRevision": "9046b100944cedbc",
+  "questions": [
+    {
+      "id": "hug-2-3-q01",
+      "topicId": "hug-2-3",
+      "concept": "how-to-read",
+      "difficulty": "easy",
+      "skill": "data-analysis",
+      "prompt": "What does a very wide base on a population pyramid show?",
+      "choices": [
+        "Many older people",
+        "Many children",
+        "A large country with many cities",
+        "More men than women"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The base holds the youngest age groups.",
+      "choiceExplanations": [
+        "Older people are at the top.",
+        "The base holds the youngest age groups.",
+        "The shape does not show the size of the country.",
+        "This is shown by comparing the two sides."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Start at the bottom, where the ages are lowest.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-3-q02",
+      "topicId": "hug-2-3",
+      "concept": "sex-ratio",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "What is the sex ratio of a population?",
+      "choices": [
+        "The number of males for every 100 females",
+        "The number of births for every 1,000 people",
+        "The number of children for every woman",
+        "The number of workers for every retired person"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A ratio above 100 means that there are more males than females.",
+      "choiceExplanations": [
+        "A ratio above 100 means that there are more males than females.",
+        "This is the crude birth rate.",
+        "This is the total fertility rate.",
+        "This is related to the dependency ratio."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for the choice that compares two sexes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-3-q03",
+      "topicId": "hug-2-3",
+      "concept": "use-it",
+      "difficulty": "easy",
+      "skill": "data-analysis",
+      "prompt": "A country’s pyramid has a wide base. Which need will probably grow first?",
+      "choices": [
+        "Nursing homes",
+        "Pensions for retired workers",
+        "Ships for its navy",
+        "Elementary schools"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The large group of young children will soon be old enough for school.",
+      "choiceExplanations": [
+        "These are for a country with many older people.",
+        "Few people are old enough to retire.",
+        "Age structure does not lead to this.",
+        "The large group of young children will soon be old enough for school."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Move the widest bars up by five years.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-3-q04",
+      "topicId": "hug-2-3",
+      "concept": "how-to-read",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which country most likely has a constrictive pyramid?",
+      "choices": [
+        "Dova, because 42 percent of its people are children",
+        "Elan, because 66 percent of its people are of working age",
+        "Fira, because it has more older people than children",
+        "Dova and Fira, because both have few people of working age"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A constrictive pyramid has a base that is narrower than its middle.",
+      "choiceExplanations": [
+        "This makes a wide base, which is expansive.",
+        "Its base is not far from the size of the groups above it.",
+        "A constrictive pyramid has a base that is narrower than its middle.",
+        "The share of children decides the base, and the two are opposites."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the youngest group with the ones above it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Percent of the population in each age group (made up for practice)",
+          "columns": [
+            "Country",
+            "0–14",
+            "15–64",
+            "65 and over"
+          ],
+          "rows": [
+            [
+              "Dova",
+              "42",
+              "55",
+              "3"
+            ],
+            [
+              "Elan",
+              "19",
+              "66",
+              "15"
+            ],
+            [
+              "Fira",
+              "12",
+              "59",
+              "29"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-3-q05",
+      "topicId": "hug-2-3",
+      "concept": "use-it",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which problem is Fira most likely to face in the next 20 years?",
+      "choices": [
+        "Too few schools for its children",
+        "Too few workers to replace those who retire",
+        "Too many young adults who cannot find a first job",
+        "A rapid rise in the number of births"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The children who will become workers are far fewer than the people who are leaving work.",
+      "choiceExplanations": [
+        "Only 12 percent of its people are children.",
+        "The children who will become workers are far fewer than the people who are leaving work.",
+        "The groups that are about to start work are small.",
+        "With few young people, there will be few parents."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Move each group up by 20 years.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Percent of the population in each age group (made up for practice)",
+          "columns": [
+            "Country",
+            "0–14",
+            "15–64",
+            "65 and over"
+          ],
+          "rows": [
+            [
+              "Dova",
+              "42",
+              "55",
+              "3"
+            ],
+            [
+              "Elan",
+              "19",
+              "66",
+              "15"
+            ],
+            [
+              "Fira",
+              "12",
+              "59",
+              "29"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-3-q06",
+      "topicId": "hug-2-3",
+      "concept": "sex-ratio",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "A Persian Gulf city has three men for every woman between the ages of 25 and 45. What is the best explanation?",
+      "choices": [
+        "Women in the city have a very short life expectancy.",
+        "Many more boys than girls were born there 25 to 45 years ago.",
+        "A war in the city killed most of the women of this age.",
+        "Men have moved there from other countries to work, without bringing their families."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Construction and oil jobs draw men of working age from other countries.",
+      "choiceExplanations": [
+        "This would not affect only these ages.",
+        "Sex ratios at birth are never close to 300.",
+        "Wars more often reduce the number of men.",
+        "Construction and oil jobs draw men of working age from other countries."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When only working ages are unbalanced, think of migration.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-3-q07",
+      "topicId": "hug-2-3",
+      "concept": "how-to-read",
+      "difficulty": "hard",
+      "skill": "data-analysis",
+      "prompt": "A student sees one pyramid with a wide base and writes, “This country’s birth rate is rising.” What is wrong with the claim?",
+      "choices": [
+        "One pyramid shows a single moment and not a change over time.",
+        "A wide base means that the birth rate has been very low for years.",
+        "Pyramids do not show anything about births or young children.",
+        "Birth rates can be found only by asking each family in the country."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The base suggests a high birth rate. To say that it is rising, you need an earlier pyramid to compare.",
+      "choiceExplanations": [
+        "The base suggests a high birth rate. To say that it is rising, you need an earlier pyramid to compare.",
+        "A wide base suggests a high birth rate.",
+        "The base reflects recent births.",
+        "Rates are estimated in many ways."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“High” and “rising” are different claims.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
+    },
+    {
+      "id": "hug-2-3-q08",
+      "topicId": "hug-2-3",
+      "concept": "use-it",
+      "difficulty": "hard",
+      "skill": "scale-analysis",
+      "prompt": "A country has a young population, but one rural district has mostly older people. What most likely explains the difference?",
+      "choices": [
+        "The national data must have been collected incorrectly.",
+        "Older people from the cities have a higher birth rate.",
+        "Young adults have left the district for work in the cities.",
+        "The district has a longer summer than the rest of the country."
+      ],
+      "correctAnswer": 2,
+      "explanation": "When young adults leave, they take their future children with them, and older people make up more of those who remain.",
+      "choiceExplanations": [
+        "Both can be true at different scales.",
+        "This makes no sense for people past the age of having children.",
+        "When young adults leave, they take their future children with them, and older people make up more of those who remain.",
+        "Climate does not explain the ages."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Local composition is shaped by who moves in and out.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scale analysis",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "hug-2-3-quick",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-3",
+      "title": "Topic 2.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "hug-2-3-q01",
+        "hug-2-3-q02",
+        "hug-2-3-q03"
+      ]
+    },
+    {
+      "id": "hug-2-3-quiz",
+      "courseId": "hug",
+      "unitId": "hug-2",
+      "topicId": "hug-2-3",
+      "title": "Population Composition topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "hug-2-3-q04",
+        "hug-2-3-q05",
+        "hug-2-3-q06",
+        "hug-2-3-q07",
+        "hug-2-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "how-to-read": {
+      "id": "how-to-read",
+      "title": "How to read a pyramid.",
+      "section": "how-to-read",
+      "topicId": "hug-2-3"
+    },
+    "sex-ratio": {
+      "id": "sex-ratio",
+      "title": "Bulges, gaps, and sex ratios.",
+      "section": "sex-ratio",
+      "topicId": "hug-2-3"
+    },
+    "use-it": {
+      "id": "use-it",
+      "title": "What the shape predicts.",
+      "section": "use-it",
+      "topicId": "hug-2-3"
+    }
+  },
+  "assets": {}
+}
