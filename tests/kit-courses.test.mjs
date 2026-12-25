@@ -12,6 +12,7 @@ const UNITS = {
   bio: { folder: "ap-biology", topics: { 1: 7 } },
   gov: { folder: "ap-us-government", topics: { 1: 9 } },
   stats: { folder: "ap-statistics", topics: { 1: 13 } },
+  hug: { folder: "ap-human-geography", topics: { 1: 7 } },
 };
 
 test("each ready unit has every CED topic in order, and its writing is complete", async () => {

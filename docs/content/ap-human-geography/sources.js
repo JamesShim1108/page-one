@@ -1,0 +1,29 @@
+// Source records for AP Human Geography. Lessons are original explanations organized
+// around the CED. They are not College Board materials and imply no endorsement.
+
+export const sources = [
+  {
+    id: "ced",
+    label: "College Board: AP Human Geography Course and Exam Description",
+    url: "https://apcentral.collegeboard.org/pdf/ap-human-geography-course-and-exam-description.pdf",
+    note: "Units, topics, learning objectives, and essential knowledge.",
+  },
+  {
+    id: "exam",
+    label: "College Board: AP Human Geography Exam page",
+    url: "https://apcentral.collegeboard.org/courses/ap-human-geography/exam",
+    note: "Question counts, timing, and the three free-response types.",
+  },
+  {
+    id: "fiveable",
+    label: "Fiveable: AP Human Geography Unit 1 review",
+    url: "https://fiveable.me/ap-hug/unit-1/unit-1-overview-thinking-geographically/study-guide/W012kcCD9ok3nPzTQwyO",
+    note: "Checked for common mistakes, such as reversing large scale and small scale.",
+  },
+  {
+    id: "albert",
+    label: "Albert: AP Human Geography Unit 1 cheat sheet",
+    url: "https://www.albert.io/blog/?p=129275",
+    note: "Checked for coverage of the unit’s seven topics and for exam tips.",
+  },
+];
