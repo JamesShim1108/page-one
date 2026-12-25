@@ -11023,6 +11023,674 @@
       "sectionId": "math",
       "domainId": "math-geometry-trig",
       "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-001",
+      "skillId": "math-one-variable-data",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The mean of 5 numbers is 10. When a sixth number is added to the list, the mean becomes 12. What is the sixth number?",
+      "acceptedAnswers": [
+        "22"
+      ],
+      "explanation": "The first five numbers add to 5 × 10 = 50. The six numbers add to 6 × 12 = 72. The sixth number is 72 − 50 = 22.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-002",
+      "skillId": "math-one-variable-data",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mean 24, standard deviation 2"
+        },
+        {
+          "id": "B",
+          "text": "Mean 8, standard deviation 6"
+        },
+        {
+          "id": "C",
+          "text": "Mean 24, standard deviation 6"
+        },
+        {
+          "id": "D",
+          "text": "Mean 11, standard deviation 5"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The values are three times as far from their mean, so the spread also changes.",
+        "B": "Every value is tripled, so the mean is tripled too.",
+        "D": "This adds 3 and does not multiply by it."
+      },
+      "stem": "Data set X has a mean of 8 and a standard deviation of 2. Each value in data set X is multiplied by 3 to create data set Y. What are the mean and the standard deviation of data set Y?",
+      "explanation": "Multiplying every value by 3 multiplies both the mean and the distances from the mean by 3. The mean is 24, and the standard deviation is 6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-003",
+      "skillId": "math-one-variable-data",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "The list shows the number of minutes that 7 students waited for a bus: 14, 9, 22, 17, 9, 30, 11. What is the range of the waiting times, in minutes?",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "explanation": "The range is the greatest value minus the least value: 30 − 9 = 21.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-004",
+      "skillId": "math-statistical-claims",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Exercising in the morning causes people to visit a gym more often."
+        },
+        {
+          "id": "B",
+          "text": "Among all members of the gym, morning exercise is linked to more visits."
+        },
+        {
+          "id": "C",
+          "text": "Among all adults in the city, morning exercise is linked to more visits."
+        },
+        {
+          "id": "D",
+          "text": "Every member who exercises in the morning visits more often than every member who does not."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "Members chose when to exercise, so the study cannot show a cause.",
+        "C": "The sample came only from members of this gym.",
+        "D": "The result compares averages and not single members."
+      },
+      "stem": "A gym selected 400 of its 5,000 members at random. Among those selected, members who exercised in the morning visited the gym more often, on average, than members who exercised in the evening. Which conclusion is best supported?",
+      "explanation": "The sample was random, so the link applies to all members of the gym. Nobody was assigned a time, so the study does not show a cause.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-005",
+      "skillId": "math-inference",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "51.5%"
+        },
+        {
+          "id": "B",
+          "text": "54%"
+        },
+        {
+          "id": "C",
+          "text": "56%"
+        },
+        {
+          "id": "D",
+          "text": "58.5%"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is between 51% and 57%.",
+        "B": "This is the estimate itself.",
+        "C": "This is between 51% and 57%."
+      },
+      "stem": "Based on a random sample of voters in a town, 54% support a new park, with a margin of error of 3 percentage points. Which of these is NOT a plausible percent of all voters in the town who support the park?",
+      "explanation": "The plausible values run from 54% − 3% = 51% to 54% + 3% = 57%. The value 58.5% is outside this interval.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-006",
+      "skillId": "math-inference",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "In a random sample of 80 students at a school, 12 ride a bicycle to school. The school has 2,400 students. Based on the sample, what is the best estimate of the number of students at the school who ride a bicycle to school?",
+      "acceptedAnswers": [
+        "360"
+      ],
+      "explanation": "In the sample, 12/80 = 15% ride a bicycle. Fifteen percent of 2,400 is 360.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-007",
+      "skillId": "math-circles",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5π/6"
+        },
+        {
+          "id": "B",
+          "text": "6π/5"
+        },
+        {
+          "id": "C",
+          "text": "5π/3"
+        },
+        {
+          "id": "D",
+          "text": "150π"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "This turns the fraction 150/180 upside down.",
+        "C": "This divides 150 by 90, but 180° equals π radians.",
+        "D": "The number of degrees must also be divided by 180."
+      },
+      "stem": "An angle measures 150°. What is its measure in radians?",
+      "explanation": "Multiply by π/180: 150π/180 = 5π/6.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-008",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4π"
+        },
+        {
+          "id": "B",
+          "text": "144π"
+        },
+        {
+          "id": "C",
+          "text": "48π"
+        },
+        {
+          "id": "D",
+          "text": "24π"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the length of the arc and not the area of the sector.",
+        "B": "This is the area of the whole circle.",
+        "C": "A 60° angle is one-sixth of a circle and not one-third."
+      },
+      "stem": "The circumference of a circle is 24π. What is the area of a sector of this circle with a central angle of 60°?",
+      "explanation": "The radius is 24π/(2π) = 12, so the area of the circle is 144π. The sector is 60/360 = 1/6 of it, or 24π.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-009",
+      "skillId": "math-circles",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4/3"
+        },
+        {
+          "id": "B",
+          "text": "3/4"
+        },
+        {
+          "id": "C",
+          "text": "−3/4"
+        },
+        {
+          "id": "D",
+          "text": "−4/3"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This is the slope of the radius to (3, 4).",
+        "B": "The slopes of perpendicular lines also have opposite signs.",
+        "D": "This changes the sign of the radius’s slope but does not take the reciprocal."
+      },
+      "stem": "In the xy-plane, a circle has its center at the origin and passes through the point (3, 4). Line t is tangent to the circle at (3, 4). What is the slope of line t?",
+      "explanation": "The radius to (3, 4) has slope 4/3. A tangent line is perpendicular to the radius at that point, so its slope is −3/4.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-010",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In the equation 4(kx − 3) = 20x − 12, k is a constant. If the equation has infinitely many solutions, what is the value of k?",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "explanation": "The left side is 4kx − 12. For the two sides to be equal for every x, 4k must equal 20, so k = 5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-011",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A phone plan costs $28 per month plus $0.06 for each minute of calls to other countries. One month, the bill was $41.20. How many minutes of calls to other countries were on the bill?",
+      "acceptedAnswers": [
+        "220"
+      ],
+      "explanation": "28 + 0.06m = 41.20, so 0.06m = 13.20 and m = 220.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-012",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(4, 5)"
+        },
+        {
+          "id": "B",
+          "text": "(1, 5)"
+        },
+        {
+          "id": "C",
+          "text": "(3, 6)"
+        },
+        {
+          "id": "D",
+          "text": "(0, −1)"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This fails the first inequality, because 5 is not greater than 7.",
+        "C": "This fails the second inequality, because 6 is greater than 5.",
+        "D": "This point is on the line y = 2x − 1, and the inequality does not include the line."
+      },
+      "stem": "Which ordered pair (x, y) is a solution to the system y > 2x − 1 and y ≤ −x + 8?",
+      "explanation": "For (1, 5), 5 > 2(1) − 1 = 1 is true, and 5 ≤ −1 + 8 = 7 is true.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-013",
+      "skillId": "math-linear-functions",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The function f is linear. The table shows some values of x and f(x). What is the value of f(20)?",
+      "table": {
+        "title": "Values of f",
+        "columns": [
+          "x",
+          "f(x)"
+        ],
+        "rows": [
+          [
+            "2",
+            "7"
+          ],
+          [
+            "5",
+            "16"
+          ],
+          [
+            "11",
+            "34"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "acceptedAnswers": [
+        "61"
+      ],
+      "explanation": "The slope is (16 − 7)/(5 − 2) = 3. From x = 2 to x = 20 is 18 more, so f(20) = 7 + 3(18) = 61.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-014",
+      "skillId": "math-linear-systems",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In the system of equations 2x − 3y = 7 and kx + 9y = 4, k is a constant. If the system has no solution, what is the value of k?",
+      "acceptedAnswers": [
+        "-6"
+      ],
+      "explanation": "The lines must be parallel, so the coefficients must be in the same ratio. Since 9 = −3 × (−3), k = −3 × 2 = −6. The constants 7 and 4 are not in that ratio, so the lines are different.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-015",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The number of bacteria is multiplied by 4 every hour."
+        },
+        {
+          "id": "B",
+          "text": "The number of bacteria increases by 4 every 3 hours."
+        },
+        {
+          "id": "C",
+          "text": "The experiment lasts for 4 hours."
+        },
+        {
+          "id": "D",
+          "text": "The number of bacteria is multiplied by 3 every 4 hours."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The number that multiplies is 3, the base.",
+        "B": "The model multiplies by a factor and does not add a fixed amount.",
+        "C": "The function does not say when the experiment ends."
+      },
+      "stem": "The function N(t) = 500(3)^(t/4) models the number of bacteria in a dish t hours after an experiment begins. What does the 4 represent?",
+      "explanation": "When t increases by 4, the exponent t/4 increases by 1, so N is multiplied by 3 one more time.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-016",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In the equation 2x² − 12x + k = 0, k is a constant. If the equation has exactly one real solution, what is the value of k?",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "explanation": "There is exactly one real solution when b² − 4ac = 0. So 144 − 4(2)k = 0, and k = 18.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-017",
+      "skillId": "math-percentages",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "75%"
+        },
+        {
+          "id": "C",
+          "text": "20%"
+        },
+        {
+          "id": "D",
+          "text": "12.5%"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The decrease is taken from a larger price, so 25% of it would be too much.",
+        "B": "This is far too large, since it would leave only a quarter of the new price.",
+        "D": "This takes half of 25%, and nothing in the question calls for that."
+      },
+      "stem": "A store raises the price of a jacket by 25%. By what percent must the new price be decreased to return to the original price?",
+      "explanation": "If the original price is 100, the new price is 125. The decrease is 25 out of 125, which is 20%.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-018",
+      "skillId": "math-ratios-rates",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "Aluminum has a density of 2.7 grams per cubic centimeter. What is the volume, in cubic centimeters, of a block of aluminum with a mass of 540 grams?",
+      "acceptedAnswers": [
+        "200"
+      ],
+      "explanation": "Volume = mass ÷ density = 540/2.7 = 200 cubic centimeters.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-019",
+      "skillId": "math-area-volume",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It is the same."
+        },
+        {
+          "id": "B",
+          "text": "It is 2 times as large."
+        },
+        {
+          "id": "C",
+          "text": "It is 4 times as large."
+        },
+        {
+          "id": "D",
+          "text": "It is half as large."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The radius is squared in the formula, so doubling it does more than halving the height.",
+        "C": "This leaves out the change in height.",
+        "D": "This leaves out the change in radius."
+      },
+      "stem": "The radius of a right circular cylinder is doubled, and its height is cut in half. How does the volume of the new cylinder compare with the volume of the original?",
+      "explanation": "V = πr²h. The new volume is π(2r)²(h/2) = 2πr²h, which is 2 times the original.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-020",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "In triangle ABC, AB = AC, and angle BAC measures 44°. Side BC is extended past C to point D. What is the measure of angle ACD, in degrees?",
+      "acceptedAnswers": [
+        "112"
+      ],
+      "explanation": "The angles at B and C are equal, so each is (180 − 44)/2 = 68°. Angle ACD forms a straight line with angle ACB, so it measures 180 − 68 = 112°.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s7-021",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The height of an equilateral triangle is 9√3. What is the perimeter of the triangle?",
+      "acceptedAnswers": [
+        "54"
+      ],
+      "explanation": "The height divides the triangle into two 30°-60°-90° triangles. The height is (√3/2) times a side, so each side is 18, and the perimeter is 3 × 18 = 54.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
     }
   ]
 }
