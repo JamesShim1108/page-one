@@ -1139,4 +1139,31 @@ export const passages = [
     text: "If the topic be highly abstract, show its nature by concrete examples. If it be unfamiliar, trace some point of analogy in it with the known. If it be inhuman, make it figure as part of a story. If it be difficult, couple its acquisition with some prospect of personal gain. Above all things, make sure that it shall run through certain inner changes, since no unvarying object can possibly hold the mental field for long. Let your pupil wander from one aspect to another of your subject, if you do not wish him to wander from it altogether to something else, variety in unity being the secret of all interesting talk and thought. The relation of all these things to the native genius of the instructor is too obvious to need comment again.",
     source: james,
   },
+  {
+    id: "tp-p-dubois-college",
+    intro:
+      "Text 1 is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. Du Bois is describing Atlanta University.",
+    text: "The riddle of existence is the college curriculum that was laid before the Pharaohs, that was taught in the groves by Plato, that formed the trivium and quadrivium, and is to-day laid before the freedmen's sons by Atlanta University. And this course of study will not change; its methods will grow more deft and effectual, its content richer by toil of scholar and sight of seer; but the true college will ever have one goal,--not to earn meat, but to know the end and aim of that life which meat nourishes.",
+    source: dubois,
+  },
+  {
+    id: "tp-p-james-behavior",
+    intro: "Text 2 is from William James's 1899 book Talks to Teachers on Psychology.",
+    text: "Man is an organism for reacting on impressions: his mind is there to help determine his reactions, and the purpose of his education is to make them numerous and perfect. Our education means, in short, little more than a mass of possibilities of reaction, acquired at home, at school, or in the training of affairs. The teacher's task is that of supervising the acquiring process.",
+    source: james,
+  },
+  {
+    id: "tp-p-darwin-pointers",
+    intro:
+      "Text 1 is from Charles Darwin's 1872 book The Expression of the Emotions in Man and Animals. Pointers and setters are dogs bred for hunting.",
+    text: "Many carnivorous animals, as they crawl towards their prey and prepare to rush or spring on it, lower their heads and crouch, partly, as it would appear, to hide themselves, and partly to get ready for their rush; and this habit in an exaggerated form has become hereditary in our pointers and setters.",
+    source: darwinExpression,
+  },
+  {
+    id: "tp-p-fabre-inborn",
+    intro:
+      "Text 2 is from J. Henri Fabre's The Life of the Spider, translated by Alexander Teixeira de Mattos in 1912. Fabre is discussing a spider and a wasp that each paralyze or kill their prey with one exact strike.",
+    text: "If the instinct of these scientific murderers is not, in both cases, an inborn predisposition, inseparable from the animal, but an acquired habit, then I rack my brain in vain to understand how that habit can have been acquired.",
+    source: fabreSpider,
+  },
 ];

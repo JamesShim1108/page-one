@@ -10472,6 +10472,160 @@
           "gutenberg": 16287
         }
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s6-008",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-dubois-college",
+        "tp-p-james-behavior"
+      ],
+      "stem": "Based on the texts, how do the two authors differ in how they present the aim of education?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Text 1 stresses understanding life, and Text 2 stresses how one reacts to it."
+        },
+        {
+          "id": "B",
+          "text": "Text 1 focuses on preparing students for jobs, and Text 2 focuses on their moral character."
+        },
+        {
+          "id": "C",
+          "text": "Text 1 calls for replacing older subjects, and Text 2 defends the usual course of study."
+        },
+        {
+          "id": "D",
+          "text": "Text 1 describes learning as lifelong, and Text 2 limits it to what happens in school."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "Text 1 says that the true college helps students “know the end and aim” of life. Text 2 says that the purpose of education is to make a person’s reactions “numerous and perfect.”",
+      "rationales": {
+        "B": "Text 1 says that the goal is “not to earn meat,” and Text 2 does not mention morals.",
+        "C": "Text 1 says that “this course of study will not change,” and Text 2 does not discuss subjects.",
+        "D": "Text 2 says that people also learn “at home” and “in the training of affairs.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-dubois-college",
+          "intro": "Text 1 is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. Du Bois is describing Atlanta University.",
+          "text": "The riddle of existence is the college curriculum that was laid before the Pharaohs, that was taught in the groves by Plato, that formed the trivium and quadrivium, and is to-day laid before the freedmen's sons by Atlanta University. And this course of study will not change; its methods will grow more deft and effectual, its content richer by toil of scholar and sight of seer; but the true college will ever have one goal,--not to earn meat, but to know the end and aim of that life which meat nourishes.",
+          "source": {
+            "author": "W. E. B. Du Bois",
+            "title": "The Souls of Black Folk",
+            "year": 1903,
+            "publication": "A. C. McClurg & Co.",
+            "url": "https://www.gutenberg.org/ebooks/408",
+            "basis": "us-pre-1931",
+            "gutenberg": 408
+          }
+        },
+        {
+          "id": "tp-p-james-behavior",
+          "intro": "Text 2 is from William James's 1899 book Talks to Teachers on Psychology.",
+          "text": "Man is an organism for reacting on impressions: his mind is there to help determine his reactions, and the purpose of his education is to make them numerous and perfect. Our education means, in short, little more than a mass of possibilities of reaction, acquired at home, at school, or in the training of affairs. The teacher's task is that of supervising the acquiring process.",
+          "source": {
+            "author": "William James",
+            "title": "Talks to Teachers on Psychology",
+            "year": 1899,
+            "publication": "Henry Holt",
+            "url": "https://www.gutenberg.org/ebooks/16287",
+            "basis": "us-pre-1931",
+            "gutenberg": 16287
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s6-009",
+      "skillId": "rw-cross-text",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-darwin-pointers",
+        "tp-p-fabre-inborn"
+      ],
+      "stem": "Based on the texts, with which statement would Darwin (Text 1) most likely agree and Fabre (Text 2) most likely disagree?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Some animals are good at catching their prey."
+        },
+        {
+          "id": "B",
+          "text": "An animal’s behavior can be observed accurately."
+        },
+        {
+          "id": "C",
+          "text": "A habit can become inborn in later animals."
+        },
+        {
+          "id": "D",
+          "text": "Pointers and setters inherit the way they crouch."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "Text 1 says that a habit “has become hereditary” in some dogs. In Text 2, Fabre looks at a different case and cannot see how a habit so exact “can have been acquired,” so he takes it to be inborn from the start.",
+      "rationales": {
+        "A": "Text 1 describes hunting behavior, and Text 2 calls its animals “scientific murderers,” so both accept this.",
+        "B": "Both authors rely on observed behavior and treat it as evidence.",
+        "D": "Text 1 says that they do, but Text 2 discusses other animals and gives no opinion on dogs."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-darwin-pointers",
+          "intro": "Text 1 is from Charles Darwin's 1872 book The Expression of the Emotions in Man and Animals. Pointers and setters are dogs bred for hunting.",
+          "text": "Many carnivorous animals, as they crawl towards their prey and prepare to rush or spring on it, lower their heads and crouch, partly, as it would appear, to hide themselves, and partly to get ready for their rush; and this habit in an exaggerated form has become hereditary in our pointers and setters.",
+          "source": {
+            "author": "Charles Darwin",
+            "title": "The Expression of the Emotions in Man and Animals",
+            "year": 1872,
+            "publication": "John Murray",
+            "url": "https://www.gutenberg.org/ebooks/1227",
+            "basis": "us-pre-1931",
+            "gutenberg": 1227
+          }
+        },
+        {
+          "id": "tp-p-fabre-inborn",
+          "intro": "Text 2 is from J. Henri Fabre's The Life of the Spider, translated by Alexander Teixeira de Mattos in 1912. Fabre is discussing a spider and a wasp that each paralyze or kill their prey with one exact strike.",
+          "text": "If the instinct of these scientific murderers is not, in both cases, an inborn predisposition, inseparable from the animal, but an acquired habit, then I rack my brain in vain to understand how that habit can have been acquired.",
+          "source": {
+            "author": "J. Henri Fabre, translated by Alexander Teixeira de Mattos",
+            "title": "The Life of the Spider",
+            "year": 1912,
+            "publication": "Dodd, Mead",
+            "url": "https://www.gutenberg.org/ebooks/1887",
+            "basis": "us-pre-1931",
+            "gutenberg": 1887
+          }
+        }
+      ]
     }
   ]
 }

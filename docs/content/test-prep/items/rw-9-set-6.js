@@ -185,4 +185,56 @@ export const items = [
     ],
     "The text is a series of suggestions: use examples, find an analogy, tell a story, and keep varying the subject so that the pupil’s mind does not wander.",
   ),
+
+  item(
+    "008",
+    "cross-text",
+    "medium",
+    { passageIds: ["tp-p-dubois-college", "tp-p-james-behavior"] },
+    "Based on the texts, how do the two authors differ in how they present the aim of education?",
+    "B",
+    [
+      [
+        "Text 1 stresses understanding life, and Text 2 stresses how one reacts to it.",
+        null,
+      ],
+      [
+        "Text 1 focuses on preparing students for jobs, and Text 2 focuses on their moral character.",
+        "Text 1 says that the goal is “not to earn meat,” and Text 2 does not mention morals.",
+      ],
+      [
+        "Text 1 calls for replacing older subjects, and Text 2 defends the usual course of study.",
+        "Text 1 says that “this course of study will not change,” and Text 2 does not discuss subjects.",
+      ],
+      [
+        "Text 1 describes learning as lifelong, and Text 2 limits it to what happens in school.",
+        "Text 2 says that people also learn “at home” and “in the training of affairs.”",
+      ],
+    ],
+    "Text 1 says that the true college helps students “know the end and aim” of life. Text 2 says that the purpose of education is to make a person’s reactions “numerous and perfect.”",
+  ),
+  item(
+    "009",
+    "cross-text",
+    "hard",
+    { passageIds: ["tp-p-darwin-pointers", "tp-p-fabre-inborn"] },
+    "Based on the texts, with which statement would Darwin (Text 1) most likely agree and Fabre (Text 2) most likely disagree?",
+    "D",
+    [
+      [
+        "Some animals are good at catching their prey.",
+        "Text 1 describes hunting behavior, and Text 2 calls its animals “scientific murderers,” so both accept this.",
+      ],
+      [
+        "An animal’s behavior can be observed accurately.",
+        "Both authors rely on observed behavior and treat it as evidence.",
+      ],
+      ["A habit can become inborn in later animals.", null],
+      [
+        "Pointers and setters inherit the way they crouch.",
+        "Text 1 says that they do, but Text 2 discusses other animals and gives no opinion on dogs.",
+      ],
+    ],
+    "Text 1 says that a habit “has become hereditary” in some dogs. In Text 2, Fabre looks at a different case and cannot see how a habit so exact “can have been acquired,” so he takes it to be inborn from the start.",
+  ),
 ];
