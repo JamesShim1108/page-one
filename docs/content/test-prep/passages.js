@@ -343,6 +343,27 @@ const navajo = government(
   "U.S. Government Printing Office",
   59749,
 );
+const coloradoNM = government(
+  "S. W. Lohman",
+  "The Geologic Story of Colorado National Monument",
+  1981,
+  "U.S. Geological Survey",
+  52325,
+);
+const faul = government(
+  "Henry Faul",
+  "Nuclear Clocks",
+  1966,
+  "U.S. Atomic Energy Commission",
+  49070,
+);
+const corliss = government(
+  "William R. Corliss",
+  "Direct Conversion of Energy",
+  1964,
+  "U.S. Atomic Energy Commission",
+  66033,
+);
 const trimble = government(
   "Donald E. Trimble",
   "The Geologic Story of the Great Plains",
@@ -2095,5 +2116,105 @@ export const passages = [
     id: "tp-p-nps-kayenta",
     text: "In these villages the culture of the Kayenta Anasazi reached its peak and then deteriorated swiftly. A combination of circumstances, chief of which probably were soil erosion caused by poor agricultural practices and disease brought about by lack of sanitation, resulted in a rapid loss of population. The remaining Anasazi abandoned the Kayenta region shortly after A. D. 1300.",
     source: navajo,
+  },
+  {
+    id: "tp-p-nps-horses",
+    text: 'As early as 1609 "six mares and two horses" were brought to Jamestown. In 1611, 17 horses and mares arrived, and in 1614, Capt. Samuel Argall brought several more. Six years later in 1620, 20 horses were shipped from England. It is most surprising, therefore, that the census of 1625 recorded only 1 horse for the entire colony! By 1649, however, it was estimated that there were 300 horses in Virginia, and most of the successful farmers and wealthy planters owned them after 1650. During the following years, the number of horses increased greatly.',
+    source: cotter,
+  },
+  {
+    id: "tp-p-nps-tableware",
+    text: "During the early years, many settlers probably ate with wooden spoons out of wooden bowls and trenchers, and drank from mugs made of horn, wood, or leather. . . . None of the perishable woodenware, horn, or leather items have been found at Jamestown, but a large assortment of more durable objects used at the table have been recovered.",
+    source: cotter,
+  },
+  {
+    id: "tp-p-nps-seafood",
+    text: "When the first settlers planted their small colony at Jamestown, the tidewater rivers and bays and the Atlantic Ocean bordering the Virginia coast teemed with many kinds of fish and shellfish which were both edible and palatable. Varieties which the colonists soon learned to eat included sheepshead, shad, sturgeon, herring, sole, white salmon, bass, flounder, pike, bream, perch, rock, and drum, as well as oysters, crabs, and mussels. Seafood was an important source of food for the colonists, and at times, especially during the early years of the settlement, it was the main source.",
+    source: cotter,
+  },
+  {
+    id: "tp-p-nps-emigrant-food",
+    text: "Although some of the better organized companies had ample provisions, many others miscalculated and suffered accordingly. True, buffalo, antelope, and other game were hunted; but the wildlife was frightened by the endless, noisy, dusty column, and the hunters who galloped forth with romantic notions of a dashing buffalo hunt often came back empty-handed.",
+    source: mattes,
+  },
+  {
+    id: "tp-p-usgs-piracy",
+    text: "Then occurred an act of piracy that put to shame the mightiest exploits of Blackbeard and Captain Kidd. In latest Pliocene or earliest Pleistocene time additional uplift of the Uncompahgre arch, an unusually large flood, or both, caused the ancestral Colorado River to overflow its banks and spill across a low shale divide into the headwaters of the tributary. Some ponding may have preceded the spillover. With this enormously increased supply of water, the tributary cut down rapidly through the soft shale and captured the entire flow of the Colorado River, but the ancestral Gunnison River still flowed through Unaweep Canyon. Stream capture of this type is appropriately called “piracy.”",
+    source: coloradoNM,
+  },
+  {
+    id: "tp-p-usgs-dinosaur-tracks",
+    text: "The remains of dinosaurs have been discovered in rocks of this age elsewhere, but near the Monument only their tracks have been found. Some of these, in coal mines along the Book Cliffs and near Cedaredge, are 38 inches across and their placement indicates an incredible stride of 16¼ feet! Had there been highways in Mesaverde time, this bipedal giant could have crossed them in two strides.",
+    source: coloradoNM,
+  },
+  {
+    id: "tp-p-usgs-first-animals",
+    text: "Traces of primitive life have been found in some Proterozoic rocks in the form of lime-secreting algae and casts of worms, but no fossils of more advanced types have been found because at that time the primitive animals seemingly had not yet developed shells or skeletons. The ensuing Paleozoic Era saw the appearance and great development of shellfish, fish, amphibians, reptiles, and primitive plants.",
+    source: coloradoNM,
+  },
+  {
+    id: "tp-p-usgs-small-mammals",
+    text: "The beginning of the Cenozoic Era 65 million years ago—give or take a few million years—marked the beginning of a long span of geologic time during which mammals became the ruling land animals. Remains of some small primitive mammals have been found in Mesozoic rocks, but these tiny newcomers did not have a chance to flourish until the formidable dinosaurs died out.",
+    source: coloradoNM,
+  },
+  {
+    id: "tp-p-usgs-mancos-sea",
+    text: "Still later in the Cretaceous Period the whole region sank beneath the sea and stayed there a long time. Silt and limy mud were piled layer upon layer on the sea floor and hardened into the gray and black Mancos Shale. Thin layers of sand were cemented into sandstone, and layers of calcium-carbonate mud became chalk or limestone. Seashells and bones of sharks and seagoing reptiles have been found in the Mancos in many places.",
+    source: coloradoNM,
+  },
+  {
+    id: "tp-p-usgs-interior-seas",
+    text: "For most of the half billion years from 570 million until about 70 million years ago, shallow seas lay across the interior of our continent. A thick sequence of layered sediments, mostly between 5,000 and 10,000 feet thick, but more in places, was deposited onto the subsiding floor of the interior ocean. These sediments, now consolidated into rock, rest on a floor of very old rocks that are much like the ancient rocks of the Superior Upland.",
+    source: trimble,
+  },
+  {
+    id: "tp-p-aec-tracks",
+    text: "They reasoned that a region so intensely disturbed by the passage of a fission fragment should be etched more easily and deeply than the undisturbed surrounding crystal. That idea turned out to be correct, and fission tracks have now been found in almost every common mineral (since almost all minerals contain small amounts of uranium).",
+    source: faul,
+  },
+  {
+    id: "tp-p-aec-hourglass",
+    text: "As far as anyone can tell, ¹⁴C was produced at a constant rate above the earth for at least 50,000 years before the first atomic bomb was exploded. In other words, the ¹⁴C cycle is like an hourglass in which the sand in the upper part is replenished as fast as it runs out through the hole in the waist. A process of this sort, where production equals decay, is called a SECULAR EQUILIBRIUM.",
+    source: faul,
+  },
+  {
+    id: "tp-p-aec-relative-age",
+    text: "Long-range correlations between beds of the same age, distant halfway around the globe from each other, were made possible as the science of PALEONTOLOGY developed. The relative age of almost any rock containing even poorly preserved fossils could be determined anywhere in the world with precision. That is, the age of rock layers in relation to one another was known. But the real age—the absolute age—remained unknown until knowledge of radioactivity provided the necessary clocks.",
+    source: faul,
+  },
+  {
+    id: "tp-p-aec-fuel-cell",
+    text: "Most of the impetus for developing the fuel cell as a practical device comes from the space program. The cell has admirable properties for space missions that are less than a few months in duration. It is a clean, quiet, vibrationless source of energy. Like the battery it has a high electrical overload capacity for supplying power peaks and is easily controlled. It can even provide potable water for a crew if the Bacon H - O cell is used. For short missions where large fuel supplies are not needed, it is also among the lightest power plants available.",
+    source: corliss,
+  },
+  {
+    id: "tp-p-aec-two-laws",
+    text: "The Law of Conservation of Energy and Mass is also called the First Law of Thermodynamics. It is related to the Second Law of Thermodynamics, which also governs energy transformations. The Second Law says, in effect, that some energy will unavoidably be lost in all heat engines. The first two laws of thermodynamics have been paraphrased as (1) You can’t win; (2) You can’t even break even. Let us look at them further.",
+    source: corliss,
+  },
+  {
+    id: "tp-p-aec-remote",
+    text: "In contrast to the thermocouple wires’ efficiency of less than 1%, SNAP 3 series generators have overall efficiencies exceeding 5%. This value is still low compared to the 35-40% obtained in a modern steam power plant, but SNAP 3 generators can operate unattended in remote localities where steam plants would be totally unacceptable.",
+    source: corliss,
+  },
+  {
+    id: "tp-p-aec-affinities",
+    text: "The battery derives its energy from its complement of chemical fuel. The voltage difference arises because of the different strengths of the chemical bonds. The chemical bond is basically an electrostatic one; some atoms have stronger electrical affinities than others.",
+    source: corliss,
+  },
+  {
+    id: "tp-p-usgs-many-pasts",
+    text: "Colorado National Monument is a land of brightly colored cliff-walled canyons and towering monoliths—a majestic sample of mysterious canyonlands that stretch hundreds of miles to the west and south. Now a desert region more than a mile above the sea, it was not always so. More than a billion years ago the site of the Monument was deep beneath the sea. Later, lofty mountains were pushed up only to be obliterated eventually by the slow but relentless forces of erosion. Millions of years later the earth shook to the stride of 10-ton dinosaurs—then the sea returned again and sharks swam over the region looking for food.",
+    source: coloradoNM,
+  },
+  {
+    id: "tp-p-aec-unexplored",
+    text: "Vast areas of the world are still geologically unexplored. The geologic time scale is still fragmentary and crude. Thousands of important geologic questions remain to be defined, explored, and answered by nuclear age determination. And—as is inevitable in science—many of them will lead to new questions. It is apparent that dating techniques have barely begun to be used and understood by geologists.",
+    source: faul,
+  },
+  {
+    id: "tp-p-nps-candles",
+    text: "The candle, made of either tallow or bayberry wax, was the standard lighting device at Jamestown. Pine torches were often used out of doors, and rushlights and candlewood were undoubtedly used in the humbler dwellings during the very early years of the settlement. Candlesticks unearthed at Jamestown include a large brass pricket holder, one made of English sgraffito-ware, several incomplete earthenware holders, and parts of delftware candlesticks. Many fragments of brass and iron candlesticks, as well as a few candle snuffers, have also been recovered.",
+    source: cotter,
   },
 ];

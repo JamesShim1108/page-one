@@ -11286,6 +11286,1574 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s15-001",
+      "skillId": "rw-cross-text",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-nps-seafood",
+        "tp-p-nps-emigrant-food"
+      ],
+      "stem": "Based on the texts, how did the experience of the Jamestown settlers (Text 1) differ from that of the emigrants (Text 2)?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The settlers found plenty of wild food nearby, and the emigrants often did not."
+        },
+        {
+          "id": "B",
+          "text": "The settlers brought all of their food with them, and the emigrants bought theirs on the way."
+        },
+        {
+          "id": "C",
+          "text": "The settlers refused to eat seafood, and the emigrants refused to eat buffalo."
+        },
+        {
+          "id": "D",
+          "text": "The settlers feared the animals, and the emigrants made pets of them."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "In Text 1, the waters “teemed with” fish. In Text 2, the wildlife was “frightened,” and hunters “often came back empty-handed.”",
+      "rationales": {
+        "B": "Text 1 says that they ate the fish and shellfish around them.",
+        "C": "Text 1 calls seafood “an important source of food.”",
+        "D": "Neither text says this."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-nps-seafood",
+          "text": "When the first settlers planted their small colony at Jamestown, the tidewater rivers and bays and the Atlantic Ocean bordering the Virginia coast teemed with many kinds of fish and shellfish which were both edible and palatable. Varieties which the colonists soon learned to eat included sheepshead, shad, sturgeon, herring, sole, white salmon, bass, flounder, pike, bream, perch, rock, and drum, as well as oysters, crabs, and mussels. Seafood was an important source of food for the colonists, and at times, especially during the early years of the settlement, it was the main source.",
+          "source": {
+            "author": "John L. Cotter and J. Paul Hudson",
+            "title": "New Discoveries at Jamestown",
+            "year": 1957,
+            "publication": "National Park Service",
+            "url": "https://www.gutenberg.org/ebooks/16277",
+            "basis": "us-government-work",
+            "gutenberg": 16277
+          }
+        },
+        {
+          "id": "tp-p-nps-emigrant-food",
+          "text": "Although some of the better organized companies had ample provisions, many others miscalculated and suffered accordingly. True, buffalo, antelope, and other game were hunted; but the wildlife was frightened by the endless, noisy, dusty column, and the hunters who galloped forth with romantic notions of a dashing buffalo hunt often came back empty-handed.",
+          "source": {
+            "author": "Merrill J. Mattes",
+            "title": "Scotts Bluff National Monument, Nebraska",
+            "year": 1961,
+            "publication": "National Park Service",
+            "url": "https://www.gutenberg.org/ebooks/58922",
+            "basis": "us-government-work",
+            "gutenberg": 58922
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-002",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-usgs-mancos-sea",
+        "tp-p-usgs-interior-seas"
+      ],
+      "stem": "Based on the texts, both authors would most likely agree with which statement?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Most of the rock in the middle of the continent came from volcanoes."
+        },
+        {
+          "id": "B",
+          "text": "The sea covered the interior only once, and for a short time."
+        },
+        {
+          "id": "C",
+          "text": "The oldest rocks in the region are the ones that formed on the sea floor."
+        },
+        {
+          "id": "D",
+          "text": "Material that settled in ancient seas became rock that is still there today."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "Text 1 describes silt and mud that “hardened into” shale. Text 2 describes sediments that are “now consolidated into rock.”",
+      "rationales": {
+        "A": "Both texts describe sediment and not lava.",
+        "B": "Text 1 says “a long time,” and Text 2 speaks of about half a billion years.",
+        "C": "Text 2 says that they rest on “very old rocks.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-usgs-mancos-sea",
+          "text": "Still later in the Cretaceous Period the whole region sank beneath the sea and stayed there a long time. Silt and limy mud were piled layer upon layer on the sea floor and hardened into the gray and black Mancos Shale. Thin layers of sand were cemented into sandstone, and layers of calcium-carbonate mud became chalk or limestone. Seashells and bones of sharks and seagoing reptiles have been found in the Mancos in many places.",
+          "source": {
+            "author": "S. W. Lohman",
+            "title": "The Geologic Story of Colorado National Monument",
+            "year": 1981,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/52325",
+            "basis": "us-government-work",
+            "gutenberg": 52325
+          }
+        },
+        {
+          "id": "tp-p-usgs-interior-seas",
+          "text": "For most of the half billion years from 570 million until about 70 million years ago, shallow seas lay across the interior of our continent. A thick sequence of layered sediments, mostly between 5,000 and 10,000 feet thick, but more in places, was deposited onto the subsiding floor of the interior ocean. These sediments, now consolidated into rock, rest on a floor of very old rocks that are much like the ancient rocks of the Superior Upland.",
+          "source": {
+            "author": "Donald E. Trimble",
+            "title": "The Geologic Story of the Great Plains",
+            "year": 1980,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/63396",
+            "basis": "us-government-work",
+            "gutenberg": 63396
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-003",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "easy",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-nps-tableware",
+      "stem": "Which finding, if true, would most directly support the authors’ claim about what many settlers used in the early years?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A silver spoon found at Jamestown was made in London."
+        },
+        {
+          "id": "B",
+          "text": "A letter from 1609 describes a meal eaten from wooden bowls."
+        },
+        {
+          "id": "C",
+          "text": "Trees at Jamestown were cut down to build houses."
+        },
+        {
+          "id": "D",
+          "text": "A list from 1660 names the pottery owned by one family."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "The authors say that settlers “probably” used wood, but no such pieces have been found. A letter from the time would support them.",
+      "rationales": {
+        "A": "The claim is about wooden, horn, and leather things.",
+        "C": "This shows that there was wood but not what it was used for at the table.",
+        "D": "This is about pottery, and the claim is about the early years."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-nps-tableware",
+        "text": "During the early years, many settlers probably ate with wooden spoons out of wooden bowls and trenchers, and drank from mugs made of horn, wood, or leather. . . . None of the perishable woodenware, horn, or leather items have been found at Jamestown, but a large assortment of more durable objects used at the table have been recovered.",
+        "source": {
+          "author": "John L. Cotter and J. Paul Hudson",
+          "title": "New Discoveries at Jamestown",
+          "year": 1957,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/16277",
+          "basis": "us-government-work",
+          "gutenberg": 16277
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-004",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "hard",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-aec-tracks",
+      "stem": "Which finding, if true, would most directly support the physicists’ reasoning about what acid would do to a crystal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The acid left narrow pits where fragments had passed and barely marked the rest."
+        },
+        {
+          "id": "B",
+          "text": "The acid wore away every part of the crystal at the same speed."
+        },
+        {
+          "id": "C",
+          "text": "The acid had no effect on crystals that contained uranium."
+        },
+        {
+          "id": "D",
+          "text": "The acid made the undisturbed parts of the crystal harder."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "They reasoned that a disturbed region “should be etched more easily and deeply” than the crystal around it.",
+      "rationales": {
+        "B": "They expected the disturbed parts to dissolve faster.",
+        "C": "They expected an effect, and uranium is what makes the tracks.",
+        "D": "Their idea is about the disturbed parts."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-aec-tracks",
+        "text": "They reasoned that a region so intensely disturbed by the passage of a fission fragment should be etched more easily and deeply than the undisturbed surrounding crystal. That idea turned out to be correct, and fission tracks have now been found in almost every common mineral (since almost all minerals contain small amounts of uranium).",
+        "source": {
+          "author": "Henry Faul",
+          "title": "Nuclear Clocks",
+          "year": 1966,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/49070",
+          "basis": "us-government-work",
+          "gutenberg": 49070
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-005",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "A baker tested how long bread stays soft when it is kept in different ways. She concluded that the refrigerator is the worst place for it: bread in the refrigerator stayed soft for only 1 day, less than in a paper bag or a tin.",
+      "blank": "bread in the refrigerator stayed soft for only 1 day, less than in a paper bag or a tin.",
+      "stem": "Which choice most effectively uses data from the table to complete the statement?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "bread in a paper bag stayed soft for 3 days, and bread in a tin stayed soft for 5."
+        },
+        {
+          "id": "B",
+          "text": "bread in the refrigerator stayed soft for 5 days, longer than bread in a paper bag."
+        },
+        {
+          "id": "C",
+          "text": "bread in the refrigerator stayed soft for only 1 day, less than in a paper bag or a tin."
+        },
+        {
+          "id": "D",
+          "text": "bread in a tin stayed soft longer than bread that was kept in a paper bag."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "The statement needs the figure for the refrigerator and a comparison with the others. It was 1 day, against 3 and 5.",
+      "rationales": {
+        "A": "These figures are right, but they leave out the refrigerator.",
+        "B": "The table gives 1 day for the refrigerator.",
+        "D": "This is true, but it says nothing about the worst place."
+      },
+      "variant": "quantitative",
+      "table": {
+        "title": "How long bread stayed soft",
+        "columns": [
+          "Kept in",
+          "Days"
+        ],
+        "rows": [
+          [
+            "Paper bag",
+            "3"
+          ],
+          [
+            "Metal tin",
+            "5"
+          ],
+          [
+            "Refrigerator",
+            "1"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-006",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "A farmer claims that watering tomato plants more often always leads to a larger harvest. A student recorded the harvest from plants that were watered on 1, 3, 5, or 7 days each week, and she concluded that the farmer is wrong.",
+      "stem": "Which choice most effectively uses data from the table to support the student’s conclusion?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Plants watered 3 days a week gave more tomatoes than plants watered 1 day a week."
+        },
+        {
+          "id": "B",
+          "text": "Plants watered 5 days a week gave the largest harvest, 8.1 kilograms."
+        },
+        {
+          "id": "C",
+          "text": "Plants watered 1 day a week gave the smallest harvest, 3.2 kilograms."
+        },
+        {
+          "id": "D",
+          "text": "Plants watered 7 days a week gave 5.9 kilograms, less than plants watered 5 days a week."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The farmer says “always.” One case in which more water gave a smaller harvest is enough to show that it is wrong.",
+      "rationales": {
+        "A": "This fits what the farmer says.",
+        "B": "This does not show what happens with more water.",
+        "C": "This also fits what the farmer says, because these plants had the least water."
+      },
+      "variant": "quantitative",
+      "table": {
+        "title": "Harvest per plant",
+        "columns": [
+          "Days watered each week",
+          "Tomatoes (kilograms)"
+        ],
+        "rows": [
+          [
+            "1",
+            "3.2"
+          ],
+          [
+            "3",
+            "6.4"
+          ],
+          [
+            "5",
+            "8.1"
+          ],
+          [
+            "7",
+            "5.9"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-007",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-first-animals",
+      "blank": "developed shells or skeletons",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "learned to live in the sea"
+        },
+        {
+          "id": "B",
+          "text": "grown as large as fish"
+        },
+        {
+          "id": "C",
+          "text": "developed shells or skeletons"
+        },
+        {
+          "id": "D",
+          "text": "spread to other parts of the world"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "Hard parts last long enough to become fossils. The next sentence says that shellfish and fish appeared later, and those have hard parts.",
+      "rationales": {
+        "A": "The text does not say where they lived.",
+        "B": "Size is not mentioned.",
+        "D": "This would not explain why no fossils were left."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-usgs-first-animals",
+        "text": "Traces of primitive life have been found in some Proterozoic rocks in the form of lime-secreting algae and casts of worms, but no fossils of more advanced types have been found because at that time the primitive animals seemingly had not yet developed shells or skeletons. The ensuing Paleozoic Era saw the appearance and great development of shellfish, fish, amphibians, reptiles, and primitive plants.",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Colorado National Monument",
+          "year": 1981,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/52325",
+          "basis": "us-government-work",
+          "gutenberg": 52325
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-008",
+      "skillId": "rw-inferences",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-small-mammals",
+      "blank": "the formidable dinosaurs died out",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "they learned to swim"
+        },
+        {
+          "id": "B",
+          "text": "the formidable dinosaurs died out"
+        },
+        {
+          "id": "C",
+          "text": "they had lost their fur"
+        },
+        {
+          "id": "D",
+          "text": "the weather became much colder"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "The mammals were small and lived beside something that kept them from doing well. After that ended, they became “the ruling land animals.”",
+      "rationales": {
+        "A": "Nothing in the text is about water.",
+        "C": "Fur is not mentioned.",
+        "D": "The text does not speak of the weather."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-usgs-small-mammals",
+        "text": "The beginning of the Cenozoic Era 65 million years ago—give or take a few million years—marked the beginning of a long span of geologic time during which mammals became the ruling land animals. Remains of some small primitive mammals have been found in Mesozoic rocks, but these tiny newcomers did not have a chance to flourish until the formidable dinosaurs died out.",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Colorado National Monument",
+          "year": 1981,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/52325",
+          "basis": "us-government-work",
+          "gutenberg": 52325
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-009",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-aec-remote",
+      "blank": "steam plants would be totally unacceptable",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "electricity is no longer needed"
+        },
+        {
+          "id": "B",
+          "text": "efficiency matters more than anything else"
+        },
+        {
+          "id": "C",
+          "text": "many engineers live close by"
+        },
+        {
+          "id": "D",
+          "text": "steam plants would be totally unacceptable"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "The word “but” sets a strength against the low efficiency. The generators can be used where the more efficient plants cannot.",
+      "rationales": {
+        "A": "Then nobody would need a generator there.",
+        "B": "By that measure, the steam plant would win.",
+        "C": "The generators work “unattended.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-aec-remote",
+        "text": "In contrast to the thermocouple wires’ efficiency of less than 1%, SNAP 3 series generators have overall efficiencies exceeding 5%. This value is still low compared to the 35-40% obtained in a modern steam power plant, but SNAP 3 generators can operate unattended in remote localities where steam plants would be totally unacceptable.",
+        "source": {
+          "author": "William R. Corliss",
+          "title": "Direct Conversion of Energy",
+          "year": 1964,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66033",
+          "basis": "us-government-work",
+          "gutenberg": 66033
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-010",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-aec-affinities",
+      "stem": "As used in the text, what does the word “affinities” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "similarities"
+        },
+        {
+          "id": "B",
+          "text": "attractions"
+        },
+        {
+          "id": "C",
+          "text": "friendships"
+        },
+        {
+          "id": "D",
+          "text": "weights"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The bond is “electrostatic,” a pull between charges. Some atoms pull more strongly than others.",
+      "rationales": {
+        "A": "Two atoms can attract each other without being alike.",
+        "C": "This is a meaning for people, and the text is about atoms.",
+        "D": "The text is about electrical forces and not about mass."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-aec-affinities",
+        "text": "The battery derives its energy from its complement of chemical fuel. The voltage difference arises because of the different strengths of the chemical bonds. The chemical bond is basically an electrostatic one; some atoms have stronger electrical affinities than others.",
+        "source": {
+          "author": "William R. Corliss",
+          "title": "Direct Conversion of Energy",
+          "year": 1964,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66033",
+          "basis": "us-government-work",
+          "gutenberg": 66033
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-011",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-nps-candles",
+      "stem": "As used in the text, what does the word “humbler” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "simpler and poorer"
+        },
+        {
+          "id": "B",
+          "text": "older and larger"
+        },
+        {
+          "id": "C",
+          "text": "more modest about success"
+        },
+        {
+          "id": "D",
+          "text": "farther from the river"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "Rushlights and candlewood took the place of real candles in these houses. The people who lived there had less money.",
+      "rationales": {
+        "B": "The text is about the early years, when no house was old.",
+        "C": "This is a meaning for people, and here the word describes houses.",
+        "D": "The text does not say where the houses stood."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-nps-candles",
+        "text": "The candle, made of either tallow or bayberry wax, was the standard lighting device at Jamestown. Pine torches were often used out of doors, and rushlights and candlewood were undoubtedly used in the humbler dwellings during the very early years of the settlement. Candlesticks unearthed at Jamestown include a large brass pricket holder, one made of English sgraffito-ware, several incomplete earthenware holders, and parts of delftware candlesticks. Many fragments of brass and iron candlesticks, as well as a few candle snuffers, have also been recovered.",
+        "source": {
+          "author": "John L. Cotter and J. Paul Hudson",
+          "title": "New Discoveries at Jamestown",
+          "year": 1957,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/16277",
+          "basis": "us-government-work",
+          "gutenberg": 16277
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-012",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-many-pasts",
+      "stem": "As used in the text, what does the word “obliterated” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "hidden"
+        },
+        {
+          "id": "B",
+          "text": "completely destroyed"
+        },
+        {
+          "id": "C",
+          "text": "slowly raised"
+        },
+        {
+          "id": "D",
+          "text": "split in half"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "Erosion is “slow but relentless.” After it, the mountains were gone, and the sea could return.",
+      "rationales": {
+        "A": "Erosion wears mountains away and does not cover them.",
+        "C": "The mountains were “pushed up” before this happened.",
+        "D": "The text does not say that anything was divided."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-usgs-many-pasts",
+        "text": "Colorado National Monument is a land of brightly colored cliff-walled canyons and towering monoliths—a majestic sample of mysterious canyonlands that stretch hundreds of miles to the west and south. Now a desert region more than a mile above the sea, it was not always so. More than a billion years ago the site of the Monument was deep beneath the sea. Later, lofty mountains were pushed up only to be obliterated eventually by the slow but relentless forces of erosion. Millions of years later the earth shook to the stride of 10-ton dinosaurs—then the sea returned again and sharks swam over the region looking for food.",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Colorado National Monument",
+          "year": 1981,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/52325",
+          "basis": "us-government-work",
+          "gutenberg": 52325
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-013",
+      "skillId": "rw-words-in-context",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-aec-unexplored",
+      "blank": "fragmentary",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "flawless"
+        },
+        {
+          "id": "B",
+          "text": "traditional"
+        },
+        {
+          "id": "C",
+          "text": "fragmentary"
+        },
+        {
+          "id": "D",
+          "text": "controversial"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The text speaks of “unexplored” areas and thousands of open questions. Something that has only some of its pieces is fragmentary.",
+      "rationales": {
+        "A": "It is joined to “crude,” so it cannot be praise.",
+        "B": "The text is about what is missing and not about custom.",
+        "D": "The text says that there are gaps and not that people disagree."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-aec-unexplored",
+        "text": "Vast areas of the world are still geologically unexplored. The geologic time scale is still fragmentary and crude. Thousands of important geologic questions remain to be defined, explored, and answered by nuclear age determination. And—as is inevitable in science—many of them will lead to new questions. It is apparent that dating techniques have barely begun to be used and understood by geologists.",
+        "source": {
+          "author": "Henry Faul",
+          "title": "Nuclear Clocks",
+          "year": 1966,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/49070",
+          "basis": "us-government-work",
+          "gutenberg": 49070
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-014",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-piracy",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To compare the lives of two famous pirates"
+        },
+        {
+          "id": "B",
+          "text": "To warn readers about floods along the Colorado River"
+        },
+        {
+          "id": "C",
+          "text": "To show how one river took over the water of another"
+        },
+        {
+          "id": "D",
+          "text": "To explain why shale is softer than most other rocks"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The text begins with a playful comparison, tells how the Colorado River was captured, and ends by naming the process “piracy.”",
+      "rationales": {
+        "A": "Blackbeard and Captain Kidd are mentioned only for fun.",
+        "B": "The event happened long before there were any people there.",
+        "D": "The text says that the shale is soft but not why."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usgs-piracy",
+        "text": "Then occurred an act of piracy that put to shame the mightiest exploits of Blackbeard and Captain Kidd. In latest Pliocene or earliest Pleistocene time additional uplift of the Uncompahgre arch, an unusually large flood, or both, caused the ancestral Colorado River to overflow its banks and spill across a low shale divide into the headwaters of the tributary. Some ponding may have preceded the spillover. With this enormously increased supply of water, the tributary cut down rapidly through the soft shale and captured the entire flow of the Colorado River, but the ancestral Gunnison River still flowed through Unaweep Canyon. Stream capture of this type is appropriately called “piracy.”",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Colorado National Monument",
+          "year": 1981,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/52325",
+          "basis": "us-government-work",
+          "gutenberg": 52325
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-015",
+      "skillId": "rw-text-structure",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-dinosaur-tracks",
+      "underline": "Had there been highways in Mesaverde time, this bipedal giant could have crossed them in two strides.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It helps readers picture the size of the animal."
+        },
+        {
+          "id": "B",
+          "text": "It argues that the animal once lived near a road."
+        },
+        {
+          "id": "C",
+          "text": "It explains how the tracks were kept in the rock."
+        },
+        {
+          "id": "D",
+          "text": "It gives a reason to doubt the length of the stride."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "A stride of more than 16 feet is hard to imagine. A highway is something that every reader has seen.",
+      "rationales": {
+        "B": "The words “Had there been” show that there were no roads.",
+        "C": "The text does not explain this.",
+        "D": "The sentence builds on the measurement and does not question it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usgs-dinosaur-tracks",
+        "text": "The remains of dinosaurs have been discovered in rocks of this age elsewhere, but near the Monument only their tracks have been found. Some of these, in coal mines along the Book Cliffs and near Cedaredge, are 38 inches across and their placement indicates an incredible stride of 16¼ feet! Had there been highways in Mesaverde time, this bipedal giant could have crossed them in two strides.",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Colorado National Monument",
+          "year": 1981,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/52325",
+          "basis": "us-government-work",
+          "gutenberg": 52325
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-016",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-aec-two-laws",
+      "underline": "The first two laws of thermodynamics have been paraphrased as (1) You can’t win; (2) You can’t even break even.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It offers a reason to reject the two laws."
+        },
+        {
+          "id": "B",
+          "text": "It gives an example of an engine that loses energy."
+        },
+        {
+          "id": "C",
+          "text": "It introduces a third law that corrects the first two."
+        },
+        {
+          "id": "D",
+          "text": "It restates two formal ideas in a short and humorous way."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "“Paraphrased” means put into other words. The language of a game makes the two laws easy to remember.",
+      "rationales": {
+        "A": "The author accepts the laws and is about to explain them further.",
+        "B": "No engine is described.",
+        "C": "It is about the same two laws."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-aec-two-laws",
+        "text": "The Law of Conservation of Energy and Mass is also called the First Law of Thermodynamics. It is related to the Second Law of Thermodynamics, which also governs energy transformations. The Second Law says, in effect, that some energy will unavoidably be lost in all heat engines. The first two laws of thermodynamics have been paraphrased as (1) You can’t win; (2) You can’t even break even. Let us look at them further.",
+        "source": {
+          "author": "William R. Corliss",
+          "title": "Direct Conversion of Energy",
+          "year": 1964,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66033",
+          "basis": "us-government-work",
+          "gutenberg": 66033
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-017",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-aec-hourglass",
+      "underline": "In other words, the ¹⁴C cycle is like an hourglass in which the sand in the upper part is replenished as fast as it runs out through the hole in the waist.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It explains how scientists measured time before clocks."
+        },
+        {
+          "id": "B",
+          "text": "It uses a familiar object to explain a balance between making and losing."
+        },
+        {
+          "id": "C",
+          "text": "It shows that the amount of ¹⁴C above the earth has been falling steadily."
+        },
+        {
+          "id": "D",
+          "text": "It describes what happened to ¹⁴C after the first atomic bomb."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "Sand that is added as fast as it falls stands for ¹⁴C that is produced as fast as it decays.",
+      "rationales": {
+        "A": "The hourglass is a comparison and not a tool that was used.",
+        "C": "The sand is replaced as fast as it runs out, so the amount stays the same.",
+        "D": "The text is about the time before the bomb."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-aec-hourglass",
+        "text": "As far as anyone can tell, ¹⁴C was produced at a constant rate above the earth for at least 50,000 years before the first atomic bomb was exploded. In other words, the ¹⁴C cycle is like an hourglass in which the sand in the upper part is replenished as fast as it runs out through the hole in the waist. A process of this sort, where production equals decay, is called a SECULAR EQUILIBRIUM.",
+        "source": {
+          "author": "Henry Faul",
+          "title": "Nuclear Clocks",
+          "year": 1966,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/49070",
+          "basis": "us-government-work",
+          "gutenberg": 49070
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-018",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-aec-relative-age",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Fossils could show which rocks were older, but only radioactivity could show how old they were."
+        },
+        {
+          "id": "B",
+          "text": "Fossils became useless to scientists after the discovery of radioactivity."
+        },
+        {
+          "id": "C",
+          "text": "Rock layers on opposite sides of the world never have the same age."
+        },
+        {
+          "id": "D",
+          "text": "Scientists still have no way to learn the real age of a rock."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The text sets “relative age,” which fossils gave, against “absolute age,” which had to wait for radioactivity.",
+      "rationales": {
+        "B": "The text praises what fossils made possible.",
+        "C": "The text says that such layers were matched by age.",
+        "D": "Radioactivity “provided the necessary clocks.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-aec-relative-age",
+        "text": "Long-range correlations between beds of the same age, distant halfway around the globe from each other, were made possible as the science of PALEONTOLOGY developed. The relative age of almost any rock containing even poorly preserved fossils could be determined anywhere in the world with precision. That is, the age of rock layers in relation to one another was known. But the real age—the absolute age—remained unknown until knowledge of radioactivity provided the necessary clocks.",
+        "source": {
+          "author": "Henry Faul",
+          "title": "Nuclear Clocks",
+          "year": 1966,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/49070",
+          "basis": "us-government-work",
+          "gutenberg": 49070
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-019",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-nps-horses",
+      "stem": "According to the text, why is the census of 1625 surprising?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It counted more horses than people in the colony."
+        },
+        {
+          "id": "B",
+          "text": "It was the first census ever taken in Virginia."
+        },
+        {
+          "id": "C",
+          "text": "It showed one horse, although dozens had been sent."
+        },
+        {
+          "id": "D",
+          "text": "It showed 300 horses, although few people could ride."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "At least 45 horses had been brought by 1620, and the census “recorded only 1 horse for the entire colony!”",
+      "rationales": {
+        "A": "It counted a single horse.",
+        "B": "The text does not say this.",
+        "D": "The figure of 300 is from 1649."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-nps-horses",
+        "text": "As early as 1609 \"six mares and two horses\" were brought to Jamestown. In 1611, 17 horses and mares arrived, and in 1614, Capt. Samuel Argall brought several more. Six years later in 1620, 20 horses were shipped from England. It is most surprising, therefore, that the census of 1625 recorded only 1 horse for the entire colony! By 1649, however, it was estimated that there were 300 horses in Virginia, and most of the successful farmers and wealthy planters owned them after 1650. During the following years, the number of horses increased greatly.",
+        "source": {
+          "author": "John L. Cotter and J. Paul Hudson",
+          "title": "New Discoveries at Jamestown",
+          "year": 1957,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/16277",
+          "basis": "us-government-work",
+          "gutenberg": 16277
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-020",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-aec-fuel-cell",
+      "stem": "According to the text, what is one advantage of the fuel cell for a short space mission?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It works best on missions that last for years."
+        },
+        {
+          "id": "B",
+          "text": "It can also supply water for the crew to drink."
+        },
+        {
+          "id": "C",
+          "text": "It makes a sound that warns the crew of danger."
+        },
+        {
+          "id": "D",
+          "text": "It needs no fuel of any kind."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The text says that one kind of cell “can even provide potable water for a crew.” “Potable” means safe to drink.",
+      "rationales": {
+        "A": "The text says “less than a few months.”",
+        "C": "The text calls it “quiet.”",
+        "D": "The text speaks of missions where “large fuel supplies are not needed.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-aec-fuel-cell",
+        "text": "Most of the impetus for developing the fuel cell as a practical device comes from the space program. The cell has admirable properties for space missions that are less than a few months in duration. It is a clean, quiet, vibrationless source of energy. Like the battery it has a high electrical overload capacity for supplying power peaks and is easily controlled. It can even provide potable water for a crew if the Bacon H - O cell is used. For short missions where large fuel supplies are not needed, it is also among the lightest power plants available.",
+        "source": {
+          "author": "William R. Corliss",
+          "title": "Direct Conversion of Energy",
+          "year": 1964,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/66033",
+          "basis": "us-government-work",
+          "gutenberg": 66033
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-021",
+      "skillId": "rw-boundaries",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The world’s largest flower can be three feet wide and weigh as much as a young goat; it blooms for less than a week and smells like rotting meat.",
+      "blank": "goat;",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "goat"
+        },
+        {
+          "id": "B",
+          "text": "goat,"
+        },
+        {
+          "id": "C",
+          "text": "goat;"
+        },
+        {
+          "id": "D",
+          "text": "goat and,"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "Both parts are complete sentences with closely related ideas, and a semicolon can join them.",
+      "rationales": {
+        "A": "Nothing separates the two sentences.",
+        "B": "A comma cannot separate two sentences without a word such as “and.”",
+        "D": "The comma would have to come before “and.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-022",
+      "skillId": "rw-boundaries",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "The composer’s last symphony, a work for strings and one trumpet, was found in a kitchen drawer in 1987, sixty years after she had told her publisher that it was lost.",
+      "blank": "symphony, a work for strings and one trumpet,",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "symphony, a work for strings and one trumpet,"
+        },
+        {
+          "id": "B",
+          "text": "symphony, a work for strings and one trumpet"
+        },
+        {
+          "id": "C",
+          "text": "symphony a work for strings and one trumpet,"
+        },
+        {
+          "id": "D",
+          "text": "symphony; a work for strings and one trumpet,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "“A work for strings and one trumpet” adds extra information about the symphony, so it is set off by a pair of commas.",
+      "rationales": {
+        "B": "The description needs a comma at both ends.",
+        "C": "The comma before the description is missing.",
+        "D": "What follows the semicolon is not a complete sentence."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-023",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The comet was expected to rise just before dawn and to fade as soon as the sky grew light. Hoping to see it in the few minutes between, the students set an alarm for four o’clock.",
+      "blank": "the students set an alarm for four o’clock.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the alarm was set for four o’clock by the students."
+        },
+        {
+          "id": "B",
+          "text": "the students set an alarm for four o’clock."
+        },
+        {
+          "id": "C",
+          "text": "four o’clock was the time that the students chose for the alarm."
+        },
+        {
+          "id": "D",
+          "text": "the students’ alarm was set for four o’clock."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The opening words describe someone who was hoping. The students did that, so they have to be the subject.",
+      "rationales": {
+        "A": "The alarm was not the one hoping.",
+        "C": "A time cannot hope to see anything.",
+        "D": "The subject here is the alarm and not the students."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-024",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "A storm drove the small sailboat onto a reef in the first week of March. By the time a rescue boat reached the island, the three sailors had been surviving on coconuts and rainwater for eleven days.",
+      "blank": "had been surviving",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "survive"
+        },
+        {
+          "id": "B",
+          "text": "will have survived"
+        },
+        {
+          "id": "C",
+          "text": "had been surviving"
+        },
+        {
+          "id": "D",
+          "text": "have been surviving"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "One past action, surviving on coconuts, was going on before another, the arrival of the boat. “Had been surviving” shows this order.",
+      "rationales": {
+        "A": "The story is in the past.",
+        "B": "This looks to the future.",
+        "D": "This would mean that they are still there now."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-025",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Most birds have hollow bones, which keep them light enough to fly. Penguins do not fly, and they spend much of their lives under water. Fittingly, their bones are solid and heavy, which helps them to dive.",
+      "blank": "Fittingly,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Fittingly,"
+        },
+        {
+          "id": "B",
+          "text": "Nevertheless,"
+        },
+        {
+          "id": "C",
+          "text": "Meanwhile,"
+        },
+        {
+          "id": "D",
+          "text": "For example,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "Penguins dive, and heavy bones help with diving. The transition has to show that the bones suit the way of life.",
+      "rationales": {
+        "B": "Heavy bones are what a diving bird could use, so there is no contradiction.",
+        "C": "The sentences are not about two things that happen at one time.",
+        "D": "The bones are a match for the way of life and not an example of it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-026",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The bridge was designed to carry 500 cars a day. Today, however, more than 9,000 cars cross it on an ordinary weekday, and the city has begun to plan a second one.",
+      "blank": "Today, however,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Similarly,"
+        },
+        {
+          "id": "B",
+          "text": "Therefore,"
+        },
+        {
+          "id": "C",
+          "text": "In other words,"
+        },
+        {
+          "id": "D",
+          "text": "Today, however,"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "The second sentence sets the present against the plan. The transition has to mark both the time and the contrast.",
+      "rationales": {
+        "A": "The two numbers are very different.",
+        "B": "The design did not cause the heavy traffic.",
+        "C": "The second sentence does not repeat the first."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-027",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• A suspension bridge hangs from cables that pass over tall towers.\n• The cables are fixed to the ground at both ends.\n• A cable-stayed bridge also has towers and cables.\n• Its cables run straight from the towers to the road.\n• Both kinds can cross wide rivers.",
+      "stem": "The student wants to emphasize a difference between the two kinds of bridges. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Suspension bridges and cable-stayed bridges can both cross wide rivers, and both have towers."
+        },
+        {
+          "id": "B",
+          "text": "The cables of a suspension bridge pass over its towers to the ground, but those of a cable-stayed bridge run straight to the road."
+        },
+        {
+          "id": "C",
+          "text": "A suspension bridge has cables that pass over tall towers and are fixed to the ground at both ends."
+        },
+        {
+          "id": "D",
+          "text": "Tall towers and strong cables are used in several kinds of bridges, including cable-stayed ones."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "To show a difference, the sentence has to describe the same part, the cables, in both kinds.",
+      "rationales": {
+        "A": "This gives two things that they share.",
+        "C": "This describes only one kind.",
+        "D": "This does not say how the kinds differ."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s15-028",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Dr. Amara Nwosu studies how hearts heal after an injury.\n• She works with zebrafish, which are about as long as a finger joint.\n• A zebrafish can grow back part of its heart in about two months.\n• Its young are nearly transparent, so the heart can be seen beating.\n• Human hearts form scars instead of growing back.",
+      "stem": "The student wants to explain why the scientist chose zebrafish for her study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Dr. Amara Nwosu studies zebrafish, small animals that are about as long as a finger joint."
+        },
+        {
+          "id": "B",
+          "text": "Unlike a zebrafish, a person who has a heart injury is left with a scar, which Dr. Nwosu studies."
+        },
+        {
+          "id": "C",
+          "text": "Zebrafish let Dr. Nwosu watch an injured heart heal, because it grows back and the young are nearly transparent."
+        },
+        {
+          "id": "D",
+          "text": "In about two months, part of a heart can grow back, and Dr. Nwosu would like to know more about how this happens."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "A reason has to connect what she studies, healing hearts, with what the fish can do and what can be seen in them.",
+      "rationales": {
+        "A": "Size is not given as her reason.",
+        "B": "This compares the two and does not explain the choice.",
+        "D": "This does not mention the fish."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-wic-001",
       "skillId": "rw-words-in-context",
       "difficulty": "medium",

@@ -32,7 +32,8 @@ function normalize(text) {
       .replace(/(?<=\w)\*(?=\s)/g, "") // Footnote marks
       .replace(/_/g, "")
       // Pointers to figures and plates that a practice passage does not show.
-      .replace(/\s?\((?:figs?|pl)\. [^)]*\)/g, "")
+      .replace(/\s?\((?:figs?\.|pl\.|p\.|table) [^)]*\)/g, "")
+      .replace(/, as shown in figure \w+/g, "")
       .replace(/[‘’]/g, "'")
       .replace(/[“”]/g, '"')
       .replace(/—|--/g, "—")
