@@ -1,0 +1,427 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-4",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Carbohydrates",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "One sugar, three very different materials: how links and branches decide the job."
+  },
+  "framework": null,
+  "contentRevision": "a2f2c906f956260b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-1-4",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Carbohydrates",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-1-4-monosaccharide",
+        "topicId": "bio-1-4",
+        "term": "Monosaccharide",
+        "definition": "A single sugar, such as glucose. It is the monomer of carbohydrates."
+      },
+      {
+        "id": "bio-1-4-polysaccharide",
+        "topicId": "bio-1-4",
+        "term": "Polysaccharide",
+        "definition": "A long chain of monosaccharides."
+      },
+      {
+        "id": "bio-1-4-starch",
+        "topicId": "bio-1-4",
+        "term": "Starch",
+        "definition": "A glucose polymer that plants use to store energy."
+      },
+      {
+        "id": "bio-1-4-glycogen",
+        "topicId": "bio-1-4",
+        "term": "Glycogen",
+        "definition": "A highly branched glucose polymer that animals use to store energy."
+      },
+      {
+        "id": "bio-1-4-cellulose",
+        "topicId": "bio-1-4",
+        "term": "Cellulose",
+        "definition": "A straight glucose polymer that strengthens the cell walls of plants."
+      }
+    ],
+    "sections": [
+      {
+        "id": "sugars",
+        "title": "From one sugar to a chain.",
+        "conceptTitle": "From one sugar to a chain.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A monosaccharide is a single sugar, such as glucose or fructose. It is the monomer of carbohydrates. It is polar, so it dissolves in water, and cells break it down for energy."
+          },
+          {
+            "type": "paragraph",
+            "text": "Covalent bonds join monosaccharides into polysaccharides. The chain can be straight, or it can branch."
+          },
+          {
+            "type": "callout",
+            "title": "Not on the exam",
+            "text": "You do not need to draw or memorize the structure of any one carbohydrate. You do need to explain how a structure that you are shown fits its function."
+          }
+        ],
+        "takeaway": "Monosaccharides are the monomers. Polysaccharides are the polymers."
+      },
+      {
+        "id": "three-polymers",
+        "title": "Same unit, different links.",
+        "conceptTitle": "Same unit, different links.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Three polymers of glucose",
+            "columns": [
+              "Polymer",
+              "Made by",
+              "Shape",
+              "Job"
+            ],
+            "rows": [
+              [
+                "Starch",
+                "Plants",
+                "Coiled, some branches",
+                "Stores energy"
+              ],
+              [
+                "Glycogen",
+                "Animals",
+                "Many branches",
+                "Stores energy for quick use"
+              ],
+              [
+                "Cellulose",
+                "Plants",
+                "Straight chains side by side",
+                "Builds cell walls"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In starch and glycogen, the links make the chain curl. In cellulose, every other glucose is flipped over, so the chain stays straight. Straight chains lie side by side, and hydrogen bonds hold them together in strong fibers."
+          },
+          {
+            "type": "sort",
+            "title": "Which polymer?",
+            "prompt": "Use the clue about its shape or its job.",
+            "bins": [
+              "Starch",
+              "Glycogen",
+              "Cellulose"
+            ],
+            "items": [
+              {
+                "text": "Muscle cells break it down during a sprint.",
+                "bin": 1,
+                "why": "Animals store glucose as glycogen."
+              },
+              {
+                "text": "It makes up most of a cotton shirt.",
+                "bin": 2,
+                "why": "Cotton fibers are nearly pure cellulose."
+              },
+              {
+                "text": "A potato stores it for the next season.",
+                "bin": 0,
+                "why": "Plants store glucose as starch."
+              },
+              {
+                "text": "Hydrogen bonds hold its straight chains in fibers.",
+                "bin": 2,
+                "why": "Straight chains can line up."
+              },
+              {
+                "text": "It has the most branches of the three.",
+                "bin": 1,
+                "why": "Many ends mean that glucose can be released quickly."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Curled or branched chains store energy. Straight chains build walls."
+      },
+      {
+        "id": "shape-and-function",
+        "title": "Why the link matters to an enzyme.",
+        "conceptTitle": "Why the link matters to an enzyme.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An enzyme fits one shape. The enzymes that cut starch do not fit the links in cellulose. That is why you can digest a potato but not the paper bag that it came in, though both are made of glucose."
+          },
+          {
+            "type": "paragraph",
+            "text": "Branches matter too. Enzymes remove glucose from the ends of a chain. Glycogen has many branches, so it has many ends, and many units can be released at the same time."
+          },
+          {
+            "type": "callout",
+            "title": "A cow cannot digest cellulose by itself either",
+            "text": "Microbes that live in its stomach have an enzyme that fits the links. The cow lives on what they release."
+          }
+        ],
+        "takeaway": "Structure decides which enzymes fit and how fast glucose comes off."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "Why fiber is good for you",
+        "body": "The “fiber” on a food label is largely cellulose and similar polymers. Your enzymes cannot cut it, so it gives you almost no energy. It still helps to move food along the gut.",
+        "transferQuestion": "Glycogen is stored inside cells as one large molecule instead of thousands of glucose molecules. Suggest one benefit.",
+        "feedback": "Thousands of dissolved glucose molecules would draw water into the cell by osmosis. One large molecule has much less effect. You will study this in Unit 2."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "One sugar, three very different materials: how links and branches decide the job.",
+    "minutes": 7,
+    "learningGoals": [
+      "1.4.A Describe the structure and function of carbohydrates."
+    ],
+    "bigIdea": "Starch, glycogen, and cellulose are all made of glucose. What differs is how the glucose units are linked, and that decides if you can eat it or build a tree with it.",
+    "context": "This is the first of the four groups. For each one, ask the same two questions: what is it made of, and how does its shape fit its job?"
+  },
+  "bankPath": "bio/banks/bio-1-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Biology Unit 1 review",
+      "url": "https://fiveable.me/ap-bio/unit-1",
+      "note": "Checked for common mistakes, such as treating lipids as polymers."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Biology Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

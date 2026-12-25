@@ -1,0 +1,583 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-3",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Introduction to Macromolecules",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Two opposite reactions build and break nearly every large molecule in a cell."
+  },
+  "framework": null,
+  "contentRevision": "35dd8ec4cf01293a",
+  "questions": [
+    {
+      "id": "bio-1-3-q01",
+      "topicId": "bio-1-3",
+      "concept": "building",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "A diagram shows two amino acids joining as a molecule of water is released. Which reaction is shown?",
+      "choices": [
+        "Hydrolysis",
+        "Evaporation",
+        "Dehydration synthesis",
+        "Denaturation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Water comes out, and a bond is made.",
+      "choiceExplanations": [
+        "Hydrolysis uses water and breaks a bond.",
+        "Evaporation is a change of state.",
+        "Water comes out, and a bond is made.",
+        "Denaturation unfolds a protein that has already been made."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check which side of the arrow the water is on.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-1-3-q02",
+      "topicId": "bio-1-3",
+      "concept": "monomers",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which pair correctly matches a polymer with its monomer?",
+      "choices": [
+        "Protein and nucleotide",
+        "Starch and glucose",
+        "DNA and amino acid",
+        "Cellulose and fatty acid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Starch is a long chain of glucose units.",
+      "choiceExplanations": [
+        "Nucleotides build nucleic acids.",
+        "Starch is a long chain of glucose units.",
+        "Amino acids build proteins.",
+        "Cellulose is a chain of glucose."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Say the group first, and then its unit.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-3-q03",
+      "topicId": "bio-1-3",
+      "concept": "breaking",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What happens to the water molecule in hydrolysis?",
+      "choices": [
+        "It is released as a product.",
+        "It stays whole, and it dissolves each of the two monomers.",
+        "It joins the two monomers together.",
+        "Its H goes to one monomer, and its OH goes to the other."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The water splits, and each part fills the place where the bond was.",
+      "choiceExplanations": [
+        "That happens in dehydration synthesis.",
+        "The water takes part in the reaction and is split.",
+        "The bond between them breaks.",
+        "The water splits, and each part fills the place where the bond was."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The word means “split with water.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-3-q04",
+      "topicId": "bio-1-3",
+      "concept": "building",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "A cell builds an unbranched polypeptide from 120 amino acids. How many water molecules are released?",
+      "choices": [
+        "119",
+        "120",
+        "121",
+        "240"
+      ],
+      "correctAnswer": 0,
+      "explanation": "120 amino acids in a row have 119 bonds between them, and each bond releases one water molecule.",
+      "choiceExplanations": [
+        "120 amino acids in a row have 119 bonds between them, and each bond releases one water molecule.",
+        "There is one fewer bond than there are amino acids.",
+        "This adds 1 where you need to subtract 1.",
+        "Each bond releases one water molecule and not two."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count the bonds and not the beads.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-1-3-q05",
+      "topicId": "bio-1-3",
+      "concept": "breaking",
+      "difficulty": "medium",
+      "skill": "questions-and-methods",
+      "prompt": "What is the purpose of tube 2 in this experiment?",
+      "choices": [
+        "To show that the enzyme works on starch",
+        "To show that heat destroys the enzyme",
+        "To show that starch does not break down on its own in an hour",
+        "To show that the enzyme does not contain any sugar"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Tube 2 has everything except the enzyme, so it is a control for the effect of the enzyme.",
+      "choiceExplanations": [
+        "Tube 1 shows this.",
+        "Tube 3 tests this.",
+        "Tube 2 has everything except the enzyme, so it is a control for the effect of the enzyme.",
+        "Tube 4 tests this."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare it with tube 1. The one difference is what it tests.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Four test tubes at 37°C, checked after one hour (data made up for practice)",
+          "columns": [
+            "Tube",
+            "Starch",
+            "Enzyme",
+            "Water",
+            "Sugar found?"
+          ],
+          "rows": [
+            [
+              "1",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "2",
+              "Yes",
+              "No",
+              "Yes",
+              "No"
+            ],
+            [
+              "3",
+              "Yes",
+              "Yes, but boiled",
+              "Yes",
+              "No"
+            ],
+            [
+              "4",
+              "No",
+              "Yes",
+              "Yes",
+              "No"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    },
+    {
+      "id": "bio-1-3-q06",
+      "topicId": "bio-1-3",
+      "concept": "breaking",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Based on the results, which claim about tube 3 is best supported?",
+      "choices": [
+        "Boiling removed all of the water that hydrolysis needs.",
+        "Boiling changed the enzyme so that it no longer worked.",
+        "Boiling turned the starch into a different polymer.",
+        "Boiling used up the sugar as soon as it was made."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tubes 1 and 3 differ only in whether the enzyme was boiled, and only tube 1 made sugar.",
+      "choiceExplanations": [
+        "Tube 3 still had water.",
+        "Tubes 1 and 3 differ only in whether the enzyme was boiled, and only tube 1 made sugar.",
+        "Only the enzyme was boiled.",
+        "The table gives no sign that any sugar was made."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the single thing that differs between tubes 1 and 3.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Four test tubes at 37°C, checked after one hour (data made up for practice)",
+          "columns": [
+            "Tube",
+            "Starch",
+            "Enzyme",
+            "Water",
+            "Sugar found?"
+          ],
+          "rows": [
+            [
+              "1",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "2",
+              "Yes",
+              "No",
+              "Yes",
+              "No"
+            ],
+            [
+              "3",
+              "Yes",
+              "Yes, but boiled",
+              "Yes",
+              "No"
+            ],
+            [
+              "4",
+              "No",
+              "Yes",
+              "Yes",
+              "No"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-1-3-q07",
+      "topicId": "bio-1-3",
+      "concept": "monomers",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A student says, “Fats must be polymers, because they are large and are made by dehydration synthesis.” What is the best response?",
+      "choices": [
+        "The student is right, because every very large molecule in a cell is a polymer.",
+        "The student is wrong, because fats are made by hydrolysis.",
+        "The student is right, because glycerol repeats along the chain.",
+        "The student is wrong, because a fat has no repeating chain of monomers."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The reaction is the right one, but a polymer needs a repeating unit, and a fat has one glycerol and up to three fatty acids.",
+      "choiceExplanations": [
+        "Size alone does not make a polymer.",
+        "Fatty acids are joined to glycerol by dehydration synthesis.",
+        "A fat has one glycerol.",
+        "The reaction is the right one, but a polymer needs a repeating unit, and a fat has one glycerol and up to three fatty acids."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Agree with the part that is true, and find the part that is not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-1-3-q08",
+      "topicId": "bio-1-3",
+      "concept": "building",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "Two short chains, one of 6 monomers and one of 9, are joined end to end by dehydration synthesis. How many water molecules are released in this one step?",
+      "choices": [
+        "1",
+        "13",
+        "14",
+        "15"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Only one new bond forms, so only one water molecule is released.",
+      "choiceExplanations": [
+        "Only one new bond forms, so only one water molecule is released.",
+        "This counts the bonds that were already in the two chains.",
+        "This is the number of bonds in the finished chain.",
+        "This is the number of monomers."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The question asks about this step and not about building the whole chain.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-1-3-quick",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-3",
+      "title": "Topic 1.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-1-3-q01",
+        "bio-1-3-q02",
+        "bio-1-3-q03"
+      ]
+    },
+    {
+      "id": "bio-1-3-quiz",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-3",
+      "title": "Introduction to Macromolecules topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-1-3-q04",
+        "bio-1-3-q05",
+        "bio-1-3-q06",
+        "bio-1-3-q07",
+        "bio-1-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "monomers": {
+      "id": "monomers",
+      "title": "Small units, long chains.",
+      "section": "monomers",
+      "topicId": "bio-1-3"
+    },
+    "building": {
+      "id": "building",
+      "title": "Building: water comes out.",
+      "section": "building",
+      "topicId": "bio-1-3"
+    },
+    "breaking": {
+      "id": "breaking",
+      "title": "Breaking: water goes in.",
+      "section": "breaking",
+      "topicId": "bio-1-3"
+    }
+  },
+  "assets": {}
+}

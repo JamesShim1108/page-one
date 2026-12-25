@@ -1,0 +1,530 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-1",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Structure of Water and Hydrogen Bonding",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Why one small, lopsided molecule lets life work."
+  },
+  "framework": null,
+  "contentRevision": "172052900296b7b1",
+  "questions": [
+    {
+      "id": "bio-1-1-q01",
+      "topicId": "bio-1-1",
+      "concept": "polarity",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "In a model of liquid water, a dashed line joins a hydrogen of one molecule to the oxygen of another. What does the dashed line show?",
+      "choices": [
+        "A covalent bond",
+        "A hydrogen bond",
+        "An ionic bond",
+        "A peptide bond"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The δ+ hydrogen of one molecule is attracted to the δ− oxygen of its neighbor.",
+      "choiceExplanations": [
+        "Covalent bonds join the atoms inside one water molecule.",
+        "The δ+ hydrogen of one molecule is attracted to the δ− oxygen of its neighbor.",
+        "No electron moves from one molecule to the other.",
+        "Peptide bonds join amino acids."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the bond is inside one molecule or between two.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-1-1-q02",
+      "topicId": "bio-1-1",
+      "concept": "sticking",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Water is pulled up the narrow tubes of a plant partly because it sticks to the polar walls of the tubes. What is this property called?",
+      "choices": [
+        "Cohesion",
+        "Surface tension",
+        "Adhesion",
+        "Evaporation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Adhesion is the attraction between water and a different surface.",
+      "choiceExplanations": [
+        "This is water sticking to water.",
+        "This is about the surface of a liquid.",
+        "Adhesion is the attraction between water and a different surface.",
+        "This is liquid turning into gas."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Cohesion is between water molecules. Here, the water sticks to a wall.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-1-q03",
+      "topicId": "bio-1-1",
+      "concept": "heat",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Why does sweating cool the skin?",
+      "choices": [
+        "Sweat is always colder than the air around the body.",
+        "Sweat blocks heat from reaching the skin.",
+        "Hydrogen bonds release heat into the air as they form.",
+        "Water that evaporates takes in heat from the skin."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Breaking hydrogen bonds takes energy, and the energy comes from the skin.",
+      "choiceExplanations": [
+        "Sweat starts out at about body temperature.",
+        "Sweat takes heat away. It does not act as a shield.",
+        "Hydrogen bonds must break for water to evaporate, and that takes in heat.",
+        "Breaking hydrogen bonds takes energy, and the energy comes from the skin."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Follow the heat. Evaporation takes it in, and it comes from the body.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-1-q04",
+      "topicId": "bio-1-1",
+      "concept": "heat",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the data, which liquid is more likely to be water, and why?",
+      "choices": [
+        "Liquid X, because its temperature rose less for the same heat",
+        "Liquid X, because it started at a lower temperature",
+        "Liquid Y, because its temperature rose more for the same heat",
+        "Liquid Y, because it reached a temperature near 60°C first"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In 6 minutes, X warmed by 18°C and Y by 39°C. The one that warms slowly has the higher specific heat.",
+      "choiceExplanations": [
+        "In 6 minutes, X warmed by 18°C and Y by 39°C. The one that warms slowly has the higher specific heat.",
+        "Both liquids started at 20°C.",
+        "A large rise means a low specific heat, and water’s is high.",
+        "Heating quickly is the opposite of what water does."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "High specific heat means a small change in temperature.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Temperature of 100 g of two liquids, heated in the same way (data made up for practice)",
+          "columns": [
+            "Time (min)",
+            "Liquid X (°C)",
+            "Liquid Y (°C)"
+          ],
+          "rows": [
+            [
+              "0",
+              "20",
+              "20"
+            ],
+            [
+              "2",
+              "26",
+              "33"
+            ],
+            [
+              "4",
+              "32",
+              "46"
+            ],
+            [
+              "6",
+              "38",
+              "59"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data",
+      "skillCode": "4"
+    },
+    {
+      "id": "bio-1-1-q05",
+      "topicId": "bio-1-1",
+      "concept": "polarity",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Suppose that oxygen and hydrogen shared electrons equally in water. Which prediction is best supported?",
+      "choices": [
+        "Water would have stronger hydrogen bonds and a higher boiling point.",
+        "Water molecules would split into hydrogen and oxygen gas.",
+        "Water would hold more heat for each degree of warming.",
+        "Water would evaporate more easily, because its molecules would attract less."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Equal sharing means no partial charges, so there would be no hydrogen bonds to hold the molecules in the liquid.",
+      "choiceExplanations": [
+        "Without partial charges, there would be nothing to form hydrogen bonds.",
+        "The covalent bonds would still hold each molecule together.",
+        "High specific heat comes from hydrogen bonds, and they would be gone.",
+        "Equal sharing means no partial charges, so there would be no hydrogen bonds to hold the molecules in the liquid."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Go step by step: equal sharing, no charges, no hydrogen bonds, weak attraction.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-1-1-q06",
+      "topicId": "bio-1-1",
+      "concept": "sticking",
+      "difficulty": "medium",
+      "skill": "questions-and-methods",
+      "prompt": "A student counts how many drops of water fit on a coin before they spill. She then repeats the test with water that has a little soap in it. Which hypothesis does this test?",
+      "choices": [
+        "Soap changes the mass of a water molecule.",
+        "Soap lowers the cohesion between water molecules.",
+        "Soap raises the temperature at which water boils.",
+        "Soap makes water stick to metal and lose its polarity."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Water piles up on a coin because of cohesion. If fewer drops fit with soap, cohesion was reduced.",
+      "choiceExplanations": [
+        "Counting drops does not measure the mass of a molecule.",
+        "Water piles up on a coin because of cohesion. If fewer drops fit with soap, cohesion was reduced.",
+        "Nothing in the test is boiled.",
+        "The test compares how high the water piles up, and soap does not change water’s own polarity."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask what holds the dome of water together. It is water pulling on water.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    },
+    {
+      "id": "bio-1-1-q07",
+      "topicId": "bio-1-1",
+      "concept": "heat",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A city beside a large lake has cooler summers and warmer winters than a city far from water. Which explanation best uses the properties of water?",
+      "choices": [
+        "The lake absorbs heat in summer and releases it in winter, with little change in its own temperature.",
+        "The lake stays at the same temperature all year, so the air above it does too.",
+        "Water has a low specific heat, so the lake quickly matches the temperature of the air.",
+        "Water molecules lose their hydrogen bonds in summer and form covalent bonds in winter."
+      ],
+      "correctAnswer": 0,
+      "explanation": "High specific heat lets the lake take in or give off a great deal of heat while its temperature changes only a little.",
+      "choiceExplanations": [
+        "High specific heat lets the lake take in or give off a great deal of heat while its temperature changes only a little.",
+        "The lake does warm and cool. It just does so slowly.",
+        "Water’s specific heat is high, so the lake lags behind the air.",
+        "Covalent bonds between molecules do not form as water cools."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Changes slowly” is not the same as “never changes.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-1-1-q08",
+      "topicId": "bio-1-1",
+      "concept": "sticking",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "As water evaporates from a leaf, more water is pulled up from the roots. Which sequence explains the pull?",
+      "choices": [
+        "Leaving molecules push the rest of the column upward from below.",
+        "Covalent bonds between water molecules stretch and then shorten.",
+        "Each molecule that leaves pulls on the next one through hydrogen bonds.",
+        "Water molecules repel one another, so the column spreads out and rises."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Cohesion links the molecules into a column, so pulling on the top pulls on the whole column.",
+      "choiceExplanations": [
+        "The pull comes from above, where the water is leaving.",
+        "Water molecules are joined to one another by hydrogen bonds.",
+        "Cohesion links the molecules into a column, so pulling on the top pulls on the whole column.",
+        "Water molecules attract one another."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Name the bond between the molecules. It is the hydrogen bond.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-1-1-quick",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-1",
+      "title": "Topic 1.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-1-1-q01",
+        "bio-1-1-q02",
+        "bio-1-1-q03"
+      ]
+    },
+    {
+      "id": "bio-1-1-quiz",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-1",
+      "title": "Structure of Water and Hydrogen Bonding topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-1-1-q04",
+        "bio-1-1-q05",
+        "bio-1-1-q06",
+        "bio-1-1-q07",
+        "bio-1-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "polarity": {
+      "id": "polarity",
+      "title": "A molecule with two ends.",
+      "section": "polarity",
+      "topicId": "bio-1-1"
+    },
+    "sticking": {
+      "id": "sticking",
+      "title": "Water sticks.",
+      "section": "sticking",
+      "topicId": "bio-1-1"
+    },
+    "heat": {
+      "id": "heat",
+      "title": "Water resists a change in temperature.",
+      "section": "heat",
+      "topicId": "bio-1-1"
+    }
+  },
+  "assets": {}
+}

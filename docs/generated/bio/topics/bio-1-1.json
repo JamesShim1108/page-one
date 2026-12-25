@@ -1,0 +1,457 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-1",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Structure of Water and Hydrogen Bonding",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Why one small, lopsided molecule lets life work."
+  },
+  "framework": null,
+  "contentRevision": "172052900296b7b1",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-1-1",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Structure of Water and Hydrogen Bonding",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-1-1-polar",
+        "topicId": "bio-1-1",
+        "term": "Polar",
+        "definition": "Having a slightly positive end and a slightly negative end."
+      },
+      {
+        "id": "bio-1-1-hydrogen-bond",
+        "topicId": "bio-1-1",
+        "term": "Hydrogen bond",
+        "definition": "A weak attraction between a δ+ hydrogen and a δ− atom, such as oxygen, in another molecule or in another part of a large one."
+      },
+      {
+        "id": "bio-1-1-cohesion",
+        "topicId": "bio-1-1",
+        "term": "Cohesion",
+        "definition": "Water molecules sticking to one another."
+      },
+      {
+        "id": "bio-1-1-adhesion",
+        "topicId": "bio-1-1",
+        "term": "Adhesion",
+        "definition": "Water molecules sticking to a different polar surface."
+      },
+      {
+        "id": "bio-1-1-surface-tension",
+        "topicId": "bio-1-1",
+        "term": "Surface tension",
+        "definition": "The resistance of a liquid’s surface to being broken, caused by cohesion."
+      },
+      {
+        "id": "bio-1-1-specific-heat",
+        "topicId": "bio-1-1",
+        "term": "Specific heat",
+        "definition": "The heat needed to raise the temperature of 1 gram of a substance by 1°C."
+      },
+      {
+        "id": "bio-1-1-heat-of-vaporization",
+        "topicId": "bio-1-1",
+        "term": "Heat of vaporization",
+        "definition": "The heat needed to turn 1 gram of a liquid into a gas."
+      }
+    ],
+    "sections": [
+      {
+        "id": "polarity",
+        "title": "A molecule with two ends.",
+        "conceptTitle": "A molecule with two ends.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a water molecule, oxygen shares electrons with two hydrogens. These are covalent bonds, and they are strong. But the sharing is not even. Oxygen pulls the electrons closer, so it has a small negative charge (δ−), and each hydrogen has a small positive charge (δ+). Water is polar."
+          },
+          {
+            "type": "image",
+            "assetId": "bio-water-bonds",
+            "alt": "Three water molecules. Each has a large oxygen marked delta minus and two small hydrogens marked delta plus. Solid lines join the atoms inside a molecule. Dashed lines run from a hydrogen of one molecule to the oxygen of another.",
+            "caption": "Solid lines are covalent bonds inside a molecule. Dashed lines are hydrogen bonds between molecules.",
+            "look": {
+              "ask": "Which kind of bond breaks when water boils?",
+              "answer": "The dashed ones. The molecules move apart, but each one is still H₂O, so the covalent bonds do not break."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The δ+ hydrogen of one molecule is attracted to the δ− oxygen of another. That attraction is a hydrogen bond. Each one is weak, and each water molecule can have up to four of them."
+          }
+        ],
+        "takeaway": "Covalent bonds are inside a water molecule. Hydrogen bonds are between molecules."
+      },
+      {
+        "id": "sticking",
+        "title": "Water sticks.",
+        "conceptTitle": "Water sticks.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Cohesion is water sticking to water. Adhesion is water sticking to something else that is polar, such as the walls of a plant’s tubes. Together they let a thin column of water climb from the roots of a tree to its leaves without breaking."
+          },
+          {
+            "type": "paragraph",
+            "text": "Surface tension comes from cohesion. Molecules at the surface have no water above them, so they are pulled in and to the side. The surface acts like a thin skin that can hold a small insect."
+          },
+          {
+            "type": "sort",
+            "title": "Cohesion or adhesion?",
+            "prompt": "Ask what the water is sticking to.",
+            "bins": [
+              "Cohesion",
+              "Adhesion"
+            ],
+            "items": [
+              {
+                "text": "Water beads up into a round drop on wax.",
+                "bin": 0,
+                "why": "Water pulls on water. Wax is nonpolar, so water hardly sticks to it."
+              },
+              {
+                "text": "Water creeps up the side of a narrow glass tube.",
+                "bin": 1,
+                "why": "The water is sticking to the glass, which is polar."
+              },
+              {
+                "text": "A water strider stands on a pond.",
+                "bin": 0,
+                "why": "Surface tension comes from water pulling on water."
+              },
+              {
+                "text": "A wet leaf clings to a window.",
+                "bin": 1,
+                "why": "Water sticks to the leaf and to the glass."
+              },
+              {
+                "text": "A column of water in a stem is pulled up without breaking.",
+                "bin": 0,
+                "why": "Each molecule pulls the next one along."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Cohesion: water to water. Adhesion: water to another surface."
+      },
+      {
+        "id": "heat",
+        "title": "Water resists a change in temperature.",
+        "conceptTitle": "Water resists a change in temperature.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Heating water has to do two jobs: loosen hydrogen bonds and make the molecules move faster. Only the second one raises the temperature. So water takes in a lot of heat for a small change. This is its high specific heat."
+          },
+          {
+            "type": "table",
+            "caption": "What each property does for living things",
+            "columns": [
+              "Property",
+              "Because",
+              "So"
+            ],
+            "rows": [
+              [
+                "High specific heat",
+                "Heat goes into loosening hydrogen bonds",
+                "Bodies and lakes change temperature slowly"
+              ],
+              [
+                "High heat of vaporization",
+                "Many hydrogen bonds must break before a molecule escapes",
+                "Sweat carries away a lot of heat"
+              ],
+              [
+                "Cohesion and adhesion",
+                "Hydrogen bonds pull molecules along",
+                "Water rises through plants"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "How sweating works",
+            "text": "The fastest molecules leave first, and they take their energy with them. The water that stays behind is cooler, and it cools the skin."
+          }
+        ],
+        "takeaway": "Hydrogen bonds take in heat, so water warms and evaporates slowly."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Water shapes the cell",
+        "body": "Because water is polar, it pulls on polar molecules and leaves nonpolar ones crowded together. In Topic 1.5 and in Unit 2, this is what makes a membrane form by itself.",
+        "transferQuestion": "Predict what would happen to surface tension if water molecules were not polar.",
+        "feedback": "There would be no hydrogen bonds between them, so cohesion would be much weaker and surface tension would nearly disappear."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Why one small, lopsided molecule lets life work.",
+    "minutes": 8,
+    "learningGoals": [
+      "1.1.A Explain how the properties of water that result from its polarity and hydrogen bonding affect its biological function."
+    ],
+    "bigIdea": "Water is polar, so its molecules pull on one another. Almost everything useful about water comes from those pulls.",
+    "context": "This is the first topic of the course. The same weak pulls, called hydrogen bonds, come back in DNA, in proteins, and in cellulose."
+  },
+  "bankPath": "bio/banks/bio-1-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Biology Unit 1 review",
+      "url": "https://fiveable.me/ap-bio/unit-1",
+      "note": "Checked for common mistakes, such as treating lipids as polymers."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Biology Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-water-bonds": {
+      "id": "bio-water-bonds",
+      "title": "Hydrogen bonds between water molecules",
+      "file": "content/ap-biology/assets/water-bonds-1100.webp",
+      "width": 1100,
+      "height": 520,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/water-bonds-640.webp",
+          "width": 640,
+          "height": 303
+        }
+      ]
+    }
+  }
+}

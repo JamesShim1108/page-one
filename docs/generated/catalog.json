@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "fe84a95025fb7e79",
+  "revision": "9d0ab9bc1faf4e00",
   "courses": [
     {
       "schemaVersion": 1,
@@ -518,6 +518,68 @@
       "indexPath": "apes/index.json",
       "routesPath": "apes/routes.json",
       "customPracticePath": "apes/custom-practice.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "bio",
+      "title": "AP Biology",
+      "shortTitle": "AP Biology",
+      "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+      "status": "ready",
+      "period": "Molecules, cells, and living systems",
+      "subject": "Science",
+      "order": 10,
+      "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for.",
+      "readyTopicCount": 7,
+      "previewTopics": [
+        {
+          "id": "bio-1-1",
+          "courseId": "bio",
+          "unitId": "bio-1",
+          "order": 1,
+          "code": "1.1",
+          "title": "Structure of Water and Hydrogen Bonding",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Why one small, lopsided molecule lets life work."
+        },
+        {
+          "id": "bio-1-2",
+          "courseId": "bio",
+          "unitId": "bio-1",
+          "order": 2,
+          "code": "1.2",
+          "title": "Elements of Life",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "The short list of atoms that living things are built from, and where each one goes."
+        },
+        {
+          "id": "bio-1-3",
+          "courseId": "bio",
+          "unitId": "bio-1",
+          "order": 3,
+          "code": "1.3",
+          "title": "Introduction to Macromolecules",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Two opposite reactions build and break nearly every large molecule in a cell."
+        }
+      ],
+      "firstTopic": {
+        "id": "bio-1-1",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Structure of Water and Hydrogen Bonding",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Why one small, lopsided molecule lets life work."
+      },
+      "indexPath": "bio/index.json",
+      "routesPath": "bio/routes.json",
+      "customPracticePath": "bio/custom-practice.json"
     }
   ]
 }

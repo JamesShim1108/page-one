@@ -31,7 +31,7 @@ const contentRoot = new URL("docs/content/", root);
 const allFiles = await readdir(contentRoot, { recursive: true });
 const COURSES = allFiles.filter((path) => /^[^/]+\/course\.js$/.test(path)).length;
 const KIT_TOPICS = allFiles.filter((path) =>
-  /^ap-(psychology|calculus-ab|calculus-bc|chemistry|environmental-science)\/unit-\d+\/topics\/[^/]+\/lesson\.js$/.test(
+  /^ap-(psychology|calculus-ab|calculus-bc|chemistry|environmental-science|biology|statistics|us-government|human-geography|english-language|english-literature)\/unit-\d+\/topics\/[^/]+\/lesson\.js$/.test(
     path,
   ),
 ).length;

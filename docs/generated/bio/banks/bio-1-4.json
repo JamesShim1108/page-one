@@ -1,0 +1,563 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-4",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Carbohydrates",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "One sugar, three very different materials: how links and branches decide the job."
+  },
+  "framework": null,
+  "contentRevision": "a2f2c906f956260b",
+  "questions": [
+    {
+      "id": "bio-1-4-q01",
+      "topicId": "bio-1-4",
+      "concept": "sugars",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What are the monomers of polysaccharides?",
+      "choices": [
+        "Amino acids",
+        "Fatty acids",
+        "Nucleotides",
+        "Monosaccharides"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The word parts help: mono is one, poly is many, and saccharide means sugar.",
+      "choiceExplanations": [
+        "These are the monomers of proteins.",
+        "These are part of fats, which are not polymers.",
+        "These are the monomers of nucleic acids.",
+        "The word parts help: mono is one, poly is many, and saccharide means sugar."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Fatty acids are chains, but they are not linked into a repeating polymer.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-4-q02",
+      "topicId": "bio-1-4",
+      "concept": "three-polymers",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which carbohydrate do animals use to store energy?",
+      "choices": [
+        "Cellulose",
+        "Glycogen",
+        "Starch",
+        "Cholesterol"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Animals store glucose as glycogen, mostly in the liver and the muscles.",
+      "choiceExplanations": [
+        "Plants use this to strengthen cell walls.",
+        "Animals store glucose as glycogen, mostly in the liver and the muscles.",
+        "Plants use this to store energy.",
+        "This is a lipid."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Starch and glycogen do the same job in different organisms.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-4-q03",
+      "topicId": "bio-1-4",
+      "concept": "three-polymers",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "A model shows long, straight chains of glucose lying side by side with hydrogen bonds between them. What is the most likely function of this molecule?",
+      "choices": [
+        "To support the cell walls of a plant",
+        "To store energy in the cells of a muscle",
+        "To carry genetic information",
+        "To store energy in a seed"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Straight chains that are bonded side by side make strong fibers. This is cellulose.",
+      "choiceExplanations": [
+        "Straight chains that are bonded side by side make strong fibers. This is cellulose.",
+        "This is glycogen, which has many branches.",
+        "This is the job of nucleic acids.",
+        "This is starch, which is coiled."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Storage forms are curled or branched. This one is straight.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-1-4-q04",
+      "topicId": "bio-1-4",
+      "concept": "shape-and-function",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "People can digest starch but not cellulose. Which statement best explains why?",
+      "choices": [
+        "Cellulose is made of amino acids and not of glucose.",
+        "Cellulose is too small for enzymes to hold.",
+        "Human enzymes fit the links in starch but not those in cellulose.",
+        "Human enzymes break hydrogen bonds but cannot break covalent bonds."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The glucose units are the same, but they are linked in different ways, and enzymes fit specific shapes.",
+      "choiceExplanations": [
+        "Both are made of glucose.",
+        "Cellulose is a very long polymer.",
+        "The glucose units are the same, but they are linked in different ways, and enzymes fit specific shapes.",
+        "Digesting starch means breaking covalent bonds."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The difference is in the link and not in the monomer.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-1-4-q05",
+      "topicId": "bio-1-4",
+      "concept": "shape-and-function",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the data, about how many times as much glucose had been released from polymer P as from polymer Q at 10 minutes?",
+      "choices": [
+        "About 2 times",
+        "About 3 times",
+        "About 24 times",
+        "About 51 times"
+      ],
+      "correctAnswer": 1,
+      "explanation": "75 ÷ 24 is about 3.1.",
+      "choiceExplanations": [
+        "This would be 48 mg from polymer P.",
+        "75 ÷ 24 is about 3.1.",
+        "This is the mass from Q and not a ratio.",
+        "This is the difference, 75 − 24, and not a ratio."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "“How many times” asks you to divide.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Glucose released by the same enzyme from equal masses of two polymers (data made up for practice)",
+          "columns": [
+            "Time (min)",
+            "Polymer P (mg)",
+            "Polymer Q (mg)"
+          ],
+          "rows": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "5",
+              "40",
+              "12"
+            ],
+            [
+              "10",
+              "75",
+              "24"
+            ],
+            [
+              "15",
+              "95",
+              "35"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data",
+      "skillCode": "4"
+    },
+    {
+      "id": "bio-1-4-q06",
+      "topicId": "bio-1-4",
+      "concept": "shape-and-function",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "The enzyme removes glucose only from the ends of chains. Which claim about the two polymers do the data best support?",
+      "choices": [
+        "Polymer P has more branches, so it has more ends.",
+        "Polymer P has fewer branches, so it is easier to reach.",
+        "Polymer Q has more ends, so it lasts longer.",
+        "Polymer Q contains no glucose at all."
+      ],
+      "correctAnswer": 0,
+      "explanation": "P released glucose faster from the same mass, which fits a polymer with more ends for the enzyme to work on.",
+      "choiceExplanations": [
+        "P released glucose faster from the same mass, which fits a polymer with more ends for the enzyme to work on.",
+        "Fewer branches means fewer ends, and glucose would come off more slowly.",
+        "With more ends, Q would release glucose faster.",
+        "Q released 35 mg of glucose."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Link the two facts: the enzyme works at ends, and branches make ends.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Glucose released by the same enzyme from equal masses of two polymers (data made up for practice)",
+          "columns": [
+            "Time (min)",
+            "Polymer P (mg)",
+            "Polymer Q (mg)"
+          ],
+          "rows": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "5",
+              "40",
+              "12"
+            ],
+            [
+              "10",
+              "75",
+              "24"
+            ],
+            [
+              "15",
+              "95",
+              "35"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-1-4-q07",
+      "topicId": "bio-1-4",
+      "concept": "three-polymers",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "Which comparison of starch and cellulose is correct?",
+      "choices": [
+        "They have different monomers and the same function.",
+        "They have the same monomer and are found in animals.",
+        "They have different monomers and different functions.",
+        "They have the same monomer but different functions."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both are glucose polymers. The links between the units differ, so their shapes and their jobs differ too.",
+      "choiceExplanations": [
+        "The monomers are the same, and the functions differ.",
+        "Both are made by plants.",
+        "Both are made of glucose.",
+        "Both are glucose polymers. The links between the units differ, so their shapes and their jobs differ too."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check the monomer first, and then the links, and then the job.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-4-q08",
+      "topicId": "bio-1-4",
+      "concept": "shape-and-function",
+      "difficulty": "hard",
+      "skill": "questions-and-methods",
+      "prompt": "A scientist finds a microbe that may be able to digest cellulose. Which setup would best test this?",
+      "choices": [
+        "Grow the microbe with glucose and measure how fast it divides.",
+        "Grow it with starch and cellulose together, and compare it with a dish that has no food.",
+        "Grow it with only cellulose as food, and compare it with a dish that has no food.",
+        "Look at the microbe under a microscope and measure its cell wall."
+      ],
+      "correctAnswer": 2,
+      "explanation": "If the microbe grows only when cellulose is there, it must be getting its carbon from cellulose.",
+      "choiceExplanations": [
+        "Glucose is already a monomer, so this does not test for digestion of cellulose.",
+        "Growth could come from the starch alone.",
+        "If the microbe grows only when cellulose is there, it must be getting its carbon from cellulose.",
+        "This does not show what it can digest."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A good test leaves only one possible source of carbon.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-1-4-quick",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-4",
+      "title": "Topic 1.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-1-4-q01",
+        "bio-1-4-q02",
+        "bio-1-4-q03"
+      ]
+    },
+    {
+      "id": "bio-1-4-quiz",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-4",
+      "title": "Carbohydrates topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-1-4-q04",
+        "bio-1-4-q05",
+        "bio-1-4-q06",
+        "bio-1-4-q07",
+        "bio-1-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "sugars": {
+      "id": "sugars",
+      "title": "From one sugar to a chain.",
+      "section": "sugars",
+      "topicId": "bio-1-4"
+    },
+    "three-polymers": {
+      "id": "three-polymers",
+      "title": "Same unit, different links.",
+      "section": "three-polymers",
+      "topicId": "bio-1-4"
+    },
+    "shape-and-function": {
+      "id": "shape-and-function",
+      "title": "Why the link matters to an enzyme.",
+      "section": "shape-and-function",
+      "topicId": "bio-1-4"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,500 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-7",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Proteins",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How a chain of amino acids folds into a machine, and what makes it fall apart."
+  },
+  "framework": null,
+  "contentRevision": "08db579d6c2bf8bb",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-1-7",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Proteins",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-1-7-amino-acid",
+        "topicId": "bio-1-7",
+        "term": "Amino acid",
+        "definition": "The monomer of proteins. It has an amine group, a carboxyl group, and an R group."
+      },
+      {
+        "id": "bio-1-7-r-group",
+        "topicId": "bio-1-7",
+        "term": "R group",
+        "definition": "The side chain of an amino acid. It can be nonpolar, polar, or ionic."
+      },
+      {
+        "id": "bio-1-7-peptide-bond",
+        "topicId": "bio-1-7",
+        "term": "Peptide bond",
+        "definition": "The covalent bond between two amino acids."
+      },
+      {
+        "id": "bio-1-7-primary-structure",
+        "topicId": "bio-1-7",
+        "term": "Primary structure",
+        "definition": "The order of the amino acids in a chain."
+      },
+      {
+        "id": "bio-1-7-secondary-structure",
+        "topicId": "bio-1-7",
+        "term": "Secondary structure",
+        "definition": "Helices and pleated sheets held by hydrogen bonds in the backbone."
+      },
+      {
+        "id": "bio-1-7-tertiary-structure",
+        "topicId": "bio-1-7",
+        "term": "Tertiary structure",
+        "definition": "The overall 3D shape of one chain, held by interactions between R groups."
+      },
+      {
+        "id": "bio-1-7-quaternary-structure",
+        "topicId": "bio-1-7",
+        "term": "Quaternary structure",
+        "definition": "Two or more chains that work together as one protein."
+      },
+      {
+        "id": "bio-1-7-denaturation",
+        "topicId": "bio-1-7",
+        "term": "Denaturation",
+        "definition": "The loss of a protein’s shape, caused by heat or a change in pH, for example."
+      }
+    ],
+    "sections": [
+      {
+        "id": "amino-acids",
+        "title": "Twenty side chains, one backbone.",
+        "conceptTitle": "Twenty side chains, one backbone.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Every amino acid has a central carbon with four things attached: a hydrogen, an amine group, a carboxyl group, and an R group. The first three are always the same. The R group, or side chain, is what makes one amino acid different from another."
+          },
+          {
+            "type": "table",
+            "caption": "Three kinds of R groups",
+            "columns": [
+              "Kind",
+              "Behavior",
+              "Usual place in a protein in water"
+            ],
+            "rows": [
+              [
+                "Nonpolar",
+                "Hydrophobic",
+                "Tucked inside"
+              ],
+              [
+                "Polar",
+                "Hydrophilic",
+                "On the surface"
+              ],
+              [
+                "Ionic (charged)",
+                "Hydrophilic, and attracts opposite charges",
+                "On the surface, or paired with an opposite charge"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A peptide bond joins the carboxyl group of one amino acid to the amine group of the next. It is a covalent bond, made by dehydration synthesis."
+          }
+        ],
+        "takeaway": "The backbone is always the same. The R groups give a protein its character."
+      },
+      {
+        "id": "four-levels",
+        "title": "Four levels of structure.",
+        "conceptTitle": "Four levels of structure.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "bio-protein-levels",
+            "alt": "Four panels. Primary: a chain of beads. Secondary: a coil and a folded sheet. Tertiary: one chain folded into a compact shape. Quaternary: four folded chains fitted together.",
+            "caption": "Each level is built from the one before it."
+          },
+          {
+            "type": "table",
+            "caption": "What holds each level together",
+            "columns": [
+              "Level",
+              "What it is",
+              "Held by"
+            ],
+            "rows": [
+              [
+                "Primary",
+                "The order of amino acids",
+                "Peptide bonds"
+              ],
+              [
+                "Secondary",
+                "Helices and pleated sheets",
+                "Hydrogen bonds in the backbone"
+              ],
+              [
+                "Tertiary",
+                "The full 3D shape of one chain",
+                "Interactions between R groups"
+              ],
+              [
+                "Quaternary",
+                "Two or more chains together",
+                "Interactions between chains"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "R groups interact in several ways: hydrogen bonds, ionic bonds, and hydrophobic groups that crowd together away from water. Two sulfur-containing R groups can also form a covalent disulfide bridge."
+          },
+          {
+            "type": "sort",
+            "title": "Which level?",
+            "prompt": "Look for the clue in each description.",
+            "bins": [
+              "Primary",
+              "Secondary",
+              "Tertiary",
+              "Quaternary"
+            ],
+            "items": [
+              {
+                "text": "Four chains join to make hemoglobin.",
+                "bin": 3,
+                "why": "More than one chain means quaternary."
+              },
+              {
+                "text": "Hydrogen bonds between backbone atoms make a helix.",
+                "bin": 1,
+                "why": "The backbone, not the R groups, is involved."
+              },
+              {
+                "text": "A mutation swaps the sixth amino acid.",
+                "bin": 0,
+                "why": "The order has changed."
+              },
+              {
+                "text": "Nonpolar R groups gather in the center of the chain.",
+                "bin": 2,
+                "why": "R groups fold one chain into its shape."
+              },
+              {
+                "text": "A disulfide bridge links two parts of one chain.",
+                "bin": 2,
+                "why": "This is an R-group interaction."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Sequence, then local folds, then the full shape, then chains together."
+      },
+      {
+        "id": "changing-shape",
+        "title": "Change the shape, lose the job.",
+        "conceptTitle": "Change the shape, lose the job.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "One changed amino acid can change the fold. If a nonpolar R group takes the place of a charged one on the surface, that spot now avoids water, and the protein may bend or clump."
+          },
+          {
+            "type": "order",
+            "title": "From a changed amino acid to a lost function",
+            "prompt": "Put the chain of reasoning in order.",
+            "steps": [
+              "One amino acid is replaced by another",
+              "The new R group interacts with its neighbors in a different way",
+              "The chain folds into a different shape",
+              "The protein no longer fits the molecule it works on"
+            ],
+            "why": "On the exam, a full explanation goes through every link: sequence, interactions, shape, function."
+          },
+          {
+            "type": "callout",
+            "title": "Denaturation does not cut the chain",
+            "text": "Heat, or a change in pH, breaks the weak bonds that hold the folds. The protein unfolds and stops working. But the peptide bonds stay whole, so the primary structure is the same."
+          }
+        ],
+        "takeaway": "Sequence decides shape, and shape decides function."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "Cooking an egg",
+        "body": "Egg white is water and protein. Heat unfolds the proteins, and they tangle into a solid white mass. Cooling the egg does not make it clear again, because the tangled chains cannot find their way back.",
+        "transferQuestion": "Lemon juice also turns raw fish white and firm, without heat. What is happening to the proteins?",
+        "feedback": "The acid changes the charges on some R groups. The ionic and hydrogen bonds that held the folds break, so the proteins denature."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "How a chain of amino acids folds into a machine, and what makes it fall apart.",
+    "minutes": 10,
+    "learningGoals": [
+      "1.7.A Describe the structure and function of proteins."
+    ],
+    "bigIdea": "The order of the amino acids decides how the chain folds, and the fold decides what the protein can do.",
+    "context": "Proteins are the last group and the most varied. Enzymes, channels, and antibodies are all proteins, so you will use this topic in every unit after this one."
+  },
+  "bankPath": "bio/banks/bio-1-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Biology Unit 1 review",
+      "url": "https://fiveable.me/ap-bio/unit-1",
+      "note": "Checked for common mistakes, such as treating lipids as polymers."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Biology Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-protein-levels": {
+      "id": "bio-protein-levels",
+      "title": "Four levels of protein structure",
+      "file": "content/ap-biology/assets/protein-levels-1100.webp",
+      "width": 1100,
+      "height": 470,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/protein-levels-640.webp",
+          "width": 640,
+          "height": 273
+        }
+      ]
+    }
+  }
+}

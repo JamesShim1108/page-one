@@ -1,0 +1,328 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "bio-1-frq-2",
+    "version": 1,
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Short question · 4 points",
+    "instructions": "A calculator is allowed. Allow about 25 minutes for a long question and 10 for a short one. Write in complete sentences.",
+    "note": "Original practice question in the AP Biology free-response format (4 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Read the verb",
+        "text": "Identify needs a short answer. Describe needs details. Explain needs a reason. Justify needs evidence and reasoning."
+      },
+      {
+        "label": "Name it",
+        "text": "Say which bond, part, or molecule you mean. “It breaks down” is too vague to score."
+      },
+      {
+        "label": "Go from structure to function",
+        "text": "Link each change in structure to what the molecule or cell can no longer do."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Describe the type of bond that joins the amino acids in the chain, and state how many of these bonds enzyme E has.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-1-7",
+            "sectionId": "amino-acids",
+            "label": "Amino acids and peptide bonds"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Explain how the change could affect the tertiary structure of the enzyme.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-1-7",
+            "sectionId": "four-levels",
+            "label": "Four levels of structure"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Predict the effect of replacing the same amino acid with a different one that also has a negatively charged R group.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-1-7",
+            "sectionId": "changing-shape",
+            "label": "Change the shape, lose the job"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Justify your prediction in part (c).",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-1-7",
+            "sectionId": "changing-shape",
+            "label": "Change the shape, lose the job"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Bond and number",
+        "points": 1,
+        "guidance": "Earn the point for a peptide bond, which is covalent, and 209 of them."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Lost interaction",
+        "points": 1,
+        "guidance": "Earn the point for saying that the ionic bond between the two charged R groups can no longer form, so the chain folds differently."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Prediction",
+        "points": 1,
+        "guidance": "Earn the point for saying that the enzyme would likely keep most of its activity."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Justification",
+        "points": 1,
+        "guidance": "Earn the point for saying that the new R group could still form the ionic bond, so the shape would stay nearly the same."
+      }
+    ],
+    "modelResponse": "(a) Peptide bonds, which are covalent, join the amino acids. A chain of 210 amino acids has 209 of them.\n\n(b) In the normal enzyme, the two opposite charges attract and form an ionic bond that helps to hold the fold. The nonpolar R group has no charge, so that bond is lost and the shape changes.\n\n(c) The enzyme would probably keep most of its activity.\n\n(d) The new R group is also negative, so it can still attract the positive R group. The ionic bond that holds the fold would still form, and the shape would stay nearly the same.",
+    "alternateModel": "In (b), you can also earn the point by explaining that the nonpolar R group would move away from water, toward the inside of the protein, and pull the chain into a new shape.",
+    "commonErrors": [
+      "Writing 210 bonds. There is one fewer bond than there are amino acids.",
+      "Saying that the mutation breaks peptide bonds. The chain is whole, but it folds differently.",
+      "Stopping at “the shape changes” without naming the interaction that was lost."
+    ],
+    "title": "One change in a long chain",
+    "headline": "Follow a changed amino acid from sequence to function.",
+    "prompt": "Enzyme E is a single polypeptide of 210 amino acids that works in the watery fluid of a cell. In a mutant form, one amino acid with a negatively charged R group is replaced by one with a nonpolar R group. The mutant enzyme has almost no activity. In the normal enzyme, the negatively charged R group sits next to a positively charged R group in the folded chain."
+  }
+}

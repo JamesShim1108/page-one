@@ -1,0 +1,64 @@
+// AP Biology topic titles and practices, passed to the shared course kit.
+import { courseKit } from "../course-kit.js";
+
+export { order, question, section, sort, stimulus, table } from "../course-kit.js";
+
+const kit = courseKit({
+  courseId: "bio",
+  learn: "Understand the biology.",
+  topics: {
+    1.1: "Structure of Water and Hydrogen Bonding",
+    1.2: "Elements of Life",
+    1.3: "Introduction to Macromolecules",
+    1.4: "Carbohydrates",
+    1.5: "Lipids",
+    1.6: "Nucleic Acids",
+    1.7: "Proteins",
+  },
+  frqStyle: {
+    exam: "AP Biology",
+    instructions:
+      "A calculator is allowed. Allow about 25 minutes for a long question and 10 for a short one. Write in complete sentences.",
+    placeholder: "Answer the verb in the question, and name the structure or bond.",
+    scaffold: [
+      [
+        "Read the verb",
+        "Identify needs a short answer. Describe needs details. Explain needs a reason. Justify needs evidence and reasoning.",
+      ],
+      [
+        "Name it",
+        "Say which bond, part, or molecule you mean. “It breaks down” is too vague to score.",
+      ],
+      [
+        "Go from structure to function",
+        "Link each change in structure to what the molecule or cell can no longer do.",
+      ],
+    ],
+  },
+  skills: {
+    1: "concept-explanation",
+    2: "visual-representations",
+    3: "questions-and-methods",
+    4: "representing-data",
+    5: "data-analysis",
+    6: "argumentation",
+  },
+});
+export const { lesson, bank, mix, frq } = kit;
+
+export const image = (assetId, alt, caption, look) => ({
+  type: "image",
+  assetId: `bio-${assetId}`,
+  alt,
+  caption,
+  ...(look ? { look: { ask: look[0], answer: look[1] } } : {}),
+});
+
+// graph(caption, alt, x window, y window, drawing)
+export const graph = (caption, alt, x, y, drawing) => ({
+  type: "graph",
+  caption,
+  alt,
+  window: { x, y },
+  ...drawing,
+});

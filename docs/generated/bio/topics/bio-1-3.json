@@ -1,0 +1,434 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-3",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Introduction to Macromolecules",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Two opposite reactions build and break nearly every large molecule in a cell."
+  },
+  "framework": null,
+  "contentRevision": "35dd8ec4cf01293a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-1-3",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Introduction to Macromolecules",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-1-3-monomer",
+        "topicId": "bio-1-3",
+        "term": "Monomer",
+        "definition": "A small molecule that can join others like it to make a chain."
+      },
+      {
+        "id": "bio-1-3-polymer",
+        "topicId": "bio-1-3",
+        "term": "Polymer",
+        "definition": "A large molecule made of many monomers joined by covalent bonds."
+      },
+      {
+        "id": "bio-1-3-dehydration-synthesis",
+        "topicId": "bio-1-3",
+        "term": "Dehydration synthesis",
+        "definition": "A reaction that joins two molecules and releases a molecule of water."
+      },
+      {
+        "id": "bio-1-3-hydrolysis",
+        "topicId": "bio-1-3",
+        "term": "Hydrolysis",
+        "definition": "A reaction that uses a molecule of water to break a covalent bond."
+      },
+      {
+        "id": "bio-1-3-polymerization",
+        "topicId": "bio-1-3",
+        "term": "Polymerization",
+        "definition": "Joining many monomers to make a polymer."
+      }
+    ],
+    "sections": [
+      {
+        "id": "monomers",
+        "title": "Small units, long chains.",
+        "conceptTitle": "Small units, long chains.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A monomer is a small molecule that can join others like it. A polymer is a chain of many monomers. Think of beads and a necklace: a few kinds of beads can make a very large number of necklaces."
+          },
+          {
+            "type": "table",
+            "caption": "Monomers and their polymers",
+            "columns": [
+              "Group",
+              "Monomer",
+              "Polymer"
+            ],
+            "rows": [
+              [
+                "Carbohydrates",
+                "Sugar, such as glucose",
+                "Starch, for example"
+              ],
+              [
+                "Proteins",
+                "Amino acid",
+                "Polypeptide"
+              ],
+              [
+                "Nucleic acids",
+                "Nucleotide",
+                "DNA or RNA"
+              ],
+              [
+                "Lipids",
+                "None",
+                "Not polymers"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Lipids are the exception",
+            "text": "A fat is a large molecule made from glycerol and fatty acids. But it is not a chain of one repeating unit, so it is not a polymer."
+          }
+        ],
+        "takeaway": "Carbohydrates, proteins, and nucleic acids are polymers. Lipids are not."
+      },
+      {
+        "id": "building",
+        "title": "Building: water comes out.",
+        "conceptTitle": "Building: water comes out.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In dehydration synthesis, one monomer loses a hydrogen (H) and the other loses a hydroxyl group (OH). The H and the OH join to make water, and a new covalent bond joins the monomers."
+          },
+          {
+            "type": "order",
+            "title": "Join two glucose molecules",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Two monomers line up side by side",
+              "One gives up OH, and the other gives up H",
+              "The OH and the H become a molecule of water",
+              "A covalent bond joins the two monomers"
+            ],
+            "why": "The name says it: dehydration takes out water, and synthesis builds."
+          },
+          {
+            "type": "paragraph",
+            "text": "Each new bond releases one water molecule. A straight chain of 10 monomers has 9 bonds, so building it releases 9 molecules of water."
+          }
+        ],
+        "takeaway": "Dehydration synthesis: one bond made, one water released."
+      },
+      {
+        "id": "breaking",
+        "title": "Breaking: water goes in.",
+        "conceptTitle": "Breaking: water goes in.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Hydrolysis is the reverse. A water molecule splits into H and OH. The covalent bond between two monomers breaks, and one monomer takes the H while the other takes the OH."
+          },
+          {
+            "type": "paragraph",
+            "text": "Digestion is mostly hydrolysis. Your food is made of polymers that are too large to enter your cells, so enzymes use water to cut them into monomers."
+          },
+          {
+            "type": "sort",
+            "title": "Which reaction?",
+            "prompt": "Look for water going in or coming out.",
+            "bins": [
+              "Dehydration synthesis",
+              "Hydrolysis"
+            ],
+            "items": [
+              {
+                "text": "Amino acids are linked into a polypeptide.",
+                "bin": 0,
+                "why": "A bond forms, and water is released."
+              },
+              {
+                "text": "Starch in bread is digested to sugar.",
+                "bin": 1,
+                "why": "Water is used to break the bonds."
+              },
+              {
+                "text": "Water is a product of the reaction.",
+                "bin": 0,
+                "why": "It came from the H and the OH that were removed."
+              },
+              {
+                "text": "Water is a reactant.",
+                "bin": 1,
+                "why": "It supplies the H and the OH."
+              },
+              {
+                "text": "A liver cell stores glucose as glycogen.",
+                "bin": 0,
+                "why": "Many monomers become one polymer."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Hydrolysis: one bond broken, one water used."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Enzymes do the cutting and joining",
+        "body": "These reactions are very slow without help. In Unit 3 you will see how enzymes speed them up, and why a different enzyme is needed for each kind of bond.",
+        "transferQuestion": "A straight chain of 50 glucose units is completely broken down. How many water molecules are used?",
+        "feedback": "It has 49 bonds, and each one takes one water molecule to break. The answer is 49."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Two opposite reactions build and break nearly every large molecule in a cell.",
+    "minutes": 7,
+    "learningGoals": [
+      "1.3.A Describe the chemical reactions that build and break biological macromolecules."
+    ],
+    "bigIdea": "Take water out, and two pieces join. Put water in, and they come apart. The whole cell runs on that one idea.",
+    "context": "You know which atoms are used. This topic is about how small pieces become long chains, and how the chains are taken apart again."
+  },
+  "bankPath": "bio/banks/bio-1-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Biology Unit 1 review",
+      "url": "https://fiveable.me/ap-bio/unit-1",
+      "note": "Checked for common mistakes, such as treating lipids as polymers."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Biology Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

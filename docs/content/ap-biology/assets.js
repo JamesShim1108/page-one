@@ -1,0 +1,48 @@
+// Course images. Each is an original Page One drawing.
+
+export const assets = [
+  {
+    id: "bio-water-bonds",
+    title: "Hydrogen bonds between water molecules",
+    file: "./assets/water-bonds-1100.webp",
+    width: 1100,
+    height: 520,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/water-bonds-640.webp", width: 640, height: 303 }],
+  },
+  {
+    id: "bio-fatty-acids",
+    title: "Saturated and unsaturated tails",
+    file: "./assets/fatty-acids-1100.webp",
+    width: 1100,
+    height: 500,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/fatty-acids-640.webp", width: 640, height: 291 }],
+  },
+  {
+    id: "bio-dna-strands",
+    title: "Two antiparallel strands of DNA",
+    file: "./assets/dna-strands-900.webp",
+    width: 900,
+    height: 620,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/dna-strands-640.webp", width: 640, height: 441 }],
+  },
+  {
+    id: "bio-protein-levels",
+    title: "Four levels of protein structure",
+    file: "./assets/protein-levels-1100.webp",
+    width: 1100,
+    height: 470,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/protein-levels-640.webp", width: 640, height: 273 }],
+  },
+];

@@ -1,0 +1,553 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-5",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 5,
+    "code": "1.5",
+    "title": "Lipids",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Molecules that avoid water, and why a single double bond turns butter into oil."
+  },
+  "framework": null,
+  "contentRevision": "526afc7d26eed31c",
+  "questions": [
+    {
+      "id": "bio-1-5-q01",
+      "topicId": "bio-1-5",
+      "concept": "nonpolar",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Why does oil not mix with water?",
+      "choices": [
+        "Oil molecules are nonpolar, so they cannot form hydrogen bonds with water.",
+        "Oil molecules are strongly polar, so they push away the water molecules around them.",
+        "Oil molecules are too small to be surrounded by water.",
+        "Oil molecules have a full positive charge."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Water molecules pull on one another and leave the nonpolar molecules out.",
+      "choiceExplanations": [
+        "Water molecules pull on one another and leave the nonpolar molecules out.",
+        "Polar molecules are attracted to water.",
+        "Fat molecules are much larger than water molecules.",
+        "Oils have no charge."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Water mixes with what it can bond to. Nonpolar molecules offer nothing to bond to.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-5-q02",
+      "topicId": "bio-1-5",
+      "concept": "saturation",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "A drawing shows a fatty acid tail with a bend in it. What causes the bend?",
+      "choices": [
+        "A hydrogen bond with water",
+        "A phosphate group",
+        "A double bond between two carbons",
+        "An extra hydrogen atom at that point"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A double bond between carbons puts a kink in the chain, so the fatty acid is unsaturated.",
+      "choiceExplanations": [
+        "Fatty acid tails do not form hydrogen bonds with water.",
+        "The phosphate is in the head of a phospholipid.",
+        "A double bond between carbons puts a kink in the chain, so the fatty acid is unsaturated.",
+        "A double bond means fewer hydrogens and not more."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Saturated means full of hydrogen. A tail with a kink is not full.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-1-5-q03",
+      "topicId": "bio-1-5",
+      "concept": "phospholipids",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "In a phospholipid bilayer in water, where are the fatty acid tails?",
+      "choices": [
+        "On the outside, facing toward the water",
+        "In the middle, away from the water",
+        "Spread evenly through the water",
+        "Attached to proteins on each side"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The tails are hydrophobic, so they face each other and are shielded from the water.",
+      "choiceExplanations": [
+        "The polar heads face the water.",
+        "The tails are hydrophobic, so they face each other and are shielded from the water.",
+        "The tails are hydrophobic, so they group together.",
+        "The tails point toward each other and not at proteins on the surface."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Heads are hydrophilic. Tails are hydrophobic.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-5-q04",
+      "topicId": "bio-1-5",
+      "concept": "saturation",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Which statement best describes the pattern in the table?",
+      "choices": [
+        "As the number of carbons increases, the melting point decreases.",
+        "As the number of double bonds increases, the melting point increases.",
+        "The melting point does not depend on the number of double bonds.",
+        "As the number of double bonds increases, the melting point decreases."
+      ],
+      "correctAnswer": 3,
+      "explanation": "With 0, 1, and 2 double bonds, the melting points are 69, 13, and −5°C.",
+      "choiceExplanations": [
+        "All three have 18 carbons.",
+        "The melting point goes from 69 down to −5.",
+        "It changes with each added double bond.",
+        "With 0, 1, and 2 double bonds, the melting points are 69, 13, and −5°C."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Read down both columns at the same time.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Melting points of three fatty acids, each with 18 carbons (rounded)",
+          "columns": [
+            "Fatty acid",
+            "C=C double bonds",
+            "Melting point (°C)"
+          ],
+          "rows": [
+            [
+              "Stearic acid",
+              "0",
+              "69"
+            ],
+            [
+              "Oleic acid",
+              "1",
+              "13"
+            ],
+            [
+              "Linoleic acid",
+              "2",
+              "−5"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data",
+      "skillCode": "4"
+    },
+    {
+      "id": "bio-1-5-q05",
+      "topicId": "bio-1-5",
+      "concept": "saturation",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which explanation best accounts for the data in the table?",
+      "choices": [
+        "Double bonds put kinks in the tails, so the molecules pack less closely and melt more easily.",
+        "Double bonds make the tails longer, so the molecules tangle more and take more heat to melt.",
+        "Double bonds make the tails polar, so the molecules attract water.",
+        "Double bonds are stronger than single bonds, so more heat is needed."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Loose packing means weaker attraction between molecules, so less heat is needed to separate them.",
+      "choiceExplanations": [
+        "Loose packing means weaker attraction between molecules, so less heat is needed to separate them.",
+        "All three are 18 carbons long, and the melting point falls.",
+        "The tails are still nonpolar.",
+        "Melting does not break the bonds inside a molecule."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Melting separates molecules from one another. It does not break them apart.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Melting points of three fatty acids, each with 18 carbons (rounded)",
+          "columns": [
+            "Fatty acid",
+            "C=C double bonds",
+            "Melting point (°C)"
+          ],
+          "rows": [
+            [
+              "Stearic acid",
+              "0",
+              "69"
+            ],
+            [
+              "Oleic acid",
+              "1",
+              "13"
+            ],
+            [
+              "Linoleic acid",
+              "2",
+              "−5"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-1-5-q06",
+      "topicId": "bio-1-5",
+      "concept": "nonpolar",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Which pair correctly matches a lipid with its function?",
+      "choices": [
+        "Fat, stores genetic information",
+        "Cholesterol, speeds up digestion",
+        "Steroid hormone, carries signals between cells",
+        "Phospholipid, gives quick energy during exercise"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Steroid hormones help to control growth, metabolism, and homeostasis.",
+      "choiceExplanations": [
+        "Nucleic acids do this.",
+        "Enzymes do this.",
+        "Steroid hormones help to control growth, metabolism, and homeostasis.",
+        "Glucose and glycogen do this."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Phospholipids are building material for membranes and not a fuel.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-5-q07",
+      "topicId": "bio-1-5",
+      "concept": "phospholipids",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A student changes the phospholipids in an artificial membrane so that more of the tails are saturated. The temperature stays the same. What is the most likely effect?",
+      "choices": [
+        "The membrane becomes more fluid, because the tails have more kinks.",
+        "The membrane becomes less fluid, because the tails pack more closely.",
+        "The membrane dissolves, because the tails become polar.",
+        "The membrane flips, so that the tails face the water."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Straight tails lie close together, so they hold each other in place.",
+      "choiceExplanations": [
+        "Saturated tails have no kinks.",
+        "Straight tails lie close together, so they hold each other in place.",
+        "Saturated tails are still nonpolar.",
+        "The tails are still hydrophobic."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Saturated is straight, and straight packs tightly.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-1-5-q08",
+      "topicId": "bio-1-5",
+      "concept": "saturation",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "Manufacturers can add hydrogen to vegetable oil so that it becomes solid at room temperature. What change in the fatty acids explains this?",
+      "choices": [
+        "Single bonds become double bonds, so the tails bend more.",
+        "The tails break into many short pieces that can dissolve in water.",
+        "Phosphate groups are added, so the tails repel each other.",
+        "Double bonds become single bonds, so the tails straighten and pack."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each added pair of hydrogens turns a double bond into a single bond, and straighter tails pack into a solid.",
+      "choiceExplanations": [
+        "Adding hydrogen removes double bonds.",
+        "Adding hydrogen does not cut the chain.",
+        "Only hydrogen is added.",
+        "Each added pair of hydrogens turns a double bond into a single bond, and straighter tails pack into a solid."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "More hydrogen means more saturated.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-1-5-quick",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-5",
+      "title": "Topic 1.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-1-5-q01",
+        "bio-1-5-q02",
+        "bio-1-5-q03"
+      ]
+    },
+    {
+      "id": "bio-1-5-quiz",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-5",
+      "title": "Lipids topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-1-5-q04",
+        "bio-1-5-q05",
+        "bio-1-5-q06",
+        "bio-1-5-q07",
+        "bio-1-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "nonpolar": {
+      "id": "nonpolar",
+      "title": "Not a polymer, and not fond of water.",
+      "section": "nonpolar",
+      "topicId": "bio-1-5"
+    },
+    "saturation": {
+      "id": "saturation",
+      "title": "One double bond makes a kink.",
+      "section": "saturation",
+      "topicId": "bio-1-5"
+    },
+    "phospholipids": {
+      "id": "phospholipids",
+      "title": "A molecule with two opinions.",
+      "section": "phospholipids",
+      "topicId": "bio-1-5"
+    }
+  },
+  "assets": {}
+}

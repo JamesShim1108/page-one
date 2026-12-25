@@ -1,0 +1,29 @@
+// Source records for AP Biology. Lessons are original explanations organized around the
+// CED. They are not College Board materials and imply no endorsement.
+
+export const sources = [
+  {
+    id: "ced",
+    label: "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+    url: "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+    note: "Units, topics, learning objectives, essential knowledge, and exclusions.",
+  },
+  {
+    id: "exam",
+    label: "College Board: AP Biology Exam page",
+    url: "https://apcentral.collegeboard.org/courses/ap-biology/exam",
+    note: "Question counts, timing, and points for each free-response question.",
+  },
+  {
+    id: "fiveable",
+    label: "Fiveable: AP Biology Unit 1 review",
+    url: "https://fiveable.me/ap-bio/unit-1",
+    note: "Checked for common mistakes, such as treating lipids as polymers.",
+  },
+  {
+    id: "albert",
+    label: "Albert: AP Biology Unit 1 cheat sheet",
+    url: "https://www.albert.io/blog/ap-biology-unit-1-cheat-sheet/",
+    note: "Checked for coverage of the unit’s seven topics and for exam tips.",
+  },
+];

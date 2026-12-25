@@ -1,0 +1,401 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-2",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Elements of Life",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "The short list of atoms that living things are built from, and where each one goes."
+  },
+  "framework": null,
+  "contentRevision": "56c05119b1fd5a04",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-1-2",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Elements of Life",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-1-2-macromolecule",
+        "topicId": "bio-1-2",
+        "term": "Macromolecule",
+        "definition": "A very large molecule, such as a protein or a nucleic acid."
+      },
+      {
+        "id": "bio-1-2-organic-molecule",
+        "topicId": "bio-1-2",
+        "term": "Organic molecule",
+        "definition": "A molecule built on a frame of carbon atoms bonded to hydrogen."
+      },
+      {
+        "id": "bio-1-2-phosphate-group",
+        "topicId": "bio-1-2",
+        "term": "Phosphate group",
+        "definition": "A phosphorus atom bonded to four oxygen atoms. It is found in nucleic acids and phospholipids."
+      }
+    ],
+    "sections": [
+      {
+        "id": "where-atoms-go",
+        "title": "Six elements do most of the work.",
+        "conceptTitle": "Six elements do most of the work.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Carbon, hydrogen, and oxygen are in all four groups of large biological molecules: carbohydrates, lipids, proteins, and nucleic acids. The other three elements are more selective, and that makes them useful clues."
+          },
+          {
+            "type": "table",
+            "caption": "Where each element is used",
+            "columns": [
+              "Element",
+              "Found in"
+            ],
+            "rows": [
+              [
+                "Carbon, hydrogen, oxygen",
+                "All four groups"
+              ],
+              [
+                "Nitrogen",
+                "Proteins and nucleic acids"
+              ],
+              [
+                "Phosphorus",
+                "Nucleic acids and some lipids (phospholipids)"
+              ],
+              [
+                "Sulfur",
+                "Proteins"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Carbon is the frame of these molecules. One carbon atom can form four covalent bonds, so it can make chains, branches, and rings."
+          }
+        ],
+        "takeaway": "C, H, and O are everywhere. N, P, and S tell you which molecule you have."
+      },
+      {
+        "id": "exchange",
+        "title": "Atoms come from outside.",
+        "conceptTitle": "Atoms come from outside.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An organism cannot make carbon or nitrogen. It has to take atoms in. A plant takes carbon from carbon dioxide in the air and nitrogen from the soil. An animal gets both from the molecules in its food."
+          },
+          {
+            "type": "paragraph",
+            "text": "Then it takes those molecules apart and builds its own. The nitrogen in your proteins was in someone else’s proteins before."
+          },
+          {
+            "type": "sort",
+            "title": "What could a cell build less of?",
+            "prompt": "One element runs short. Choose the group that is affected first.",
+            "bins": [
+              "Nucleic acids and phospholipids",
+              "Proteins only",
+              "Proteins and nucleic acids"
+            ],
+            "items": [
+              {
+                "text": "Phosphorus runs short.",
+                "bin": 0,
+                "why": "Both of them contain phosphate groups."
+              },
+              {
+                "text": "Sulfur runs short.",
+                "bin": 1,
+                "why": "Two of the 20 common amino acids contain sulfur."
+              },
+              {
+                "text": "Nitrogen runs short.",
+                "bin": 2,
+                "why": "Amino acids and the bases of nucleotides both contain nitrogen."
+              },
+              {
+                "text": "A field has too little phosphate.",
+                "bin": 0,
+                "why": "Phosphate is how plants take in phosphorus."
+              }
+            ]
+          }
+        ],
+        "takeaway": "To grow, an organism needs a supply of the right atoms."
+      },
+      {
+        "id": "tracing",
+        "title": "Follow a labeled atom.",
+        "conceptTitle": "Follow a labeled atom.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Scientists can feed cells a radioactive form of one element and see where it ends up. Choose the element with care, because it has to be in the molecule you want and not in the others."
+          },
+          {
+            "type": "callout",
+            "title": "A famous example",
+            "text": "Viruses are mostly protein and DNA. Labeled sulfur marks only the protein, and labeled phosphorus marks only the DNA. In 1952, Alfred Hershey and Martha Chase used both to show that DNA is what enters a cell. You will meet this again in Unit 6."
+          }
+        ],
+        "takeaway": "Sulfur marks protein. Phosphorus marks nucleic acid."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "What is in a bag of fertilizer",
+        "body": "The three numbers on a bag of fertilizer stand for nitrogen, phosphorus, and potassium. Two of the three are on the list above. Plants get carbon from the air, so no bag needs to include it.",
+        "transferQuestion": "Why would leaves turn pale and stop growing if a plant had no source of nitrogen?",
+        "feedback": "Without nitrogen, the plant cannot make new amino acids or nucleotides, so it cannot build the proteins and DNA that new cells need."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "The short list of atoms that living things are built from, and where each one goes.",
+    "minutes": 6,
+    "learningGoals": [
+      "1.2.A Describe the composition of macromolecules required by living organisms."
+    ],
+    "bigIdea": "Living things take in atoms and rebuild them into their own molecules. If you know where an element goes, you can follow it.",
+    "context": "Topic 1.1 was about one small molecule. Now you start to build large ones, and first you need the parts."
+  },
+  "bankPath": "bio/banks/bio-1-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Biology Unit 1 review",
+      "url": "https://fiveable.me/ap-bio/unit-1",
+      "note": "Checked for common mistakes, such as treating lipids as polymers."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Biology Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

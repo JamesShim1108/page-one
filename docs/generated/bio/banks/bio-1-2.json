@@ -1,0 +1,541 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-2",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Elements of Life",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "The short list of atoms that living things are built from, and where each one goes."
+  },
+  "framework": null,
+  "contentRevision": "56c05119b1fd5a04",
+  "questions": [
+    {
+      "id": "bio-1-2-q01",
+      "topicId": "bio-1-2",
+      "concept": "where-atoms-go",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which three elements are found in all four groups of biological macromolecules?",
+      "choices": [
+        "Carbon, hydrogen, and oxygen",
+        "Carbon, nitrogen, and sulfur",
+        "Hydrogen, oxygen, and phosphorus",
+        "Nitrogen, oxygen, and phosphorus"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Every group is a carbon frame with hydrogen and oxygen.",
+      "choiceExplanations": [
+        "Every group is a carbon frame with hydrogen and oxygen.",
+        "Carbohydrates have no nitrogen or sulfur.",
+        "Proteins and carbohydrates are not built with phosphorus.",
+        "Most lipids and carbohydrates have no nitrogen."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Phosphorus is only in nucleic acids and phospholipids.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-2-q02",
+      "topicId": "bio-1-2",
+      "concept": "where-atoms-go",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Nitrogen is needed to build which two kinds of molecules?",
+      "choices": [
+        "Starch and structural proteins",
+        "Fats and nucleic acids",
+        "Proteins and nucleic acids",
+        "Starch and fats"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Amino acids have an amine group, and nucleotides have a nitrogenous base.",
+      "choiceExplanations": [
+        "Starch is a carbohydrate, with only C, H, and O.",
+        "Fats have only C, H, and O.",
+        "Amino acids have an amine group, and nucleotides have a nitrogenous base.",
+        "Neither one contains nitrogen."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Both of the right answers carry information or do a job in the cell. Starch only stores energy.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-2-q03",
+      "topicId": "bio-1-2",
+      "concept": "exchange",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Where does an animal get most of the nitrogen in its proteins?",
+      "choices": [
+        "From the air it breathes",
+        "From the water it drinks",
+        "From sunlight on its skin",
+        "From the food it eats"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Proteins in food are broken into amino acids, which are used to build new proteins.",
+      "choiceExplanations": [
+        "Animals breathe in nitrogen gas, but they cannot use it to build molecules.",
+        "Water is only hydrogen and oxygen.",
+        "Light is energy and has no atoms.",
+        "Proteins in food are broken into amino acids, which are used to build new proteins."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Air is mostly nitrogen, but animals cannot take that form into their molecules.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-2-q04",
+      "topicId": "bio-1-2",
+      "concept": "where-atoms-go",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Which claim about the samples is best supported by the table?",
+      "choices": [
+        "Sample 1 must be DNA, and sample 2 must be a protein.",
+        "Sample 1 could be a protein, and sample 2 could be DNA.",
+        "Sample 2 is a fat, and sample 3 is a protein.",
+        "Sample 3 could be DNA that was not purified well."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sulfur points to protein. Nitrogen with phosphorus points to a nucleic acid.",
+      "choiceExplanations": [
+        "DNA contains phosphorus, and sample 1 has none.",
+        "Sulfur points to protein. Nitrogen with phosphorus points to a nucleic acid.",
+        "Fats have no nitrogen, and proteins do.",
+        "DNA has nitrogen and phosphorus, and sample 3 has neither."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for S and P first. They separate protein from DNA.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Elements found in three purified samples (data made up for practice)",
+          "columns": [
+            "Sample",
+            "C",
+            "H",
+            "O",
+            "N",
+            "P",
+            "S"
+          ],
+          "rows": [
+            [
+              "1",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes",
+              "No",
+              "Yes"
+            ],
+            [
+              "2",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes",
+              "No"
+            ],
+            [
+              "3",
+              "Yes",
+              "Yes",
+              "Yes",
+              "No",
+              "No",
+              "No"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data",
+      "skillCode": "4"
+    },
+    {
+      "id": "bio-1-2-q05",
+      "topicId": "bio-1-2",
+      "concept": "tracing",
+      "difficulty": "medium",
+      "skill": "questions-and-methods",
+      "prompt": "A researcher wants to follow only the DNA of a virus made of DNA and protein. Which labeled element should she use?",
+      "choices": [
+        "Carbon",
+        "Sulfur",
+        "Phosphorus",
+        "Nitrogen"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Phosphorus is in every nucleotide and is not part of the amino acids in proteins.",
+      "choiceExplanations": [
+        "Carbon is in both DNA and protein.",
+        "Sulfur is in protein and not in DNA.",
+        "Phosphorus is in every nucleotide and is not part of the amino acids in proteins.",
+        "Nitrogen is in both DNA and protein."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The label must be in one molecule and absent from the other.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    },
+    {
+      "id": "bio-1-2-q06",
+      "topicId": "bio-1-2",
+      "concept": "exchange",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Algae in a pond have plenty of light, water, carbon dioxide, and nitrogen, but almost no phosphorus. Which process will be limited most directly?",
+      "choices": [
+        "Copying DNA before cells divide",
+        "Making starch from glucose",
+        "Taking in water from the pond",
+        "Adding sulfur to amino acids"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Every nucleotide has a phosphate group, so DNA cannot be copied without phosphorus.",
+      "choiceExplanations": [
+        "Every nucleotide has a phosphate group, so DNA cannot be copied without phosphorus.",
+        "Starch contains only C, H, and O.",
+        "Water has no phosphorus, and there is plenty of it.",
+        "This needs sulfur and not phosphorus."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Match the missing element to the molecule that contains it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-1-2-q07",
+      "topicId": "bio-1-2",
+      "concept": "where-atoms-go",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Which feature of carbon makes it a good frame for large molecules?",
+      "choices": [
+        "It forms weak hydrogen bonds with other carbon atoms.",
+        "It is the most common element in the air around us today.",
+        "It gives up electrons easily to form ions.",
+        "It can form four covalent bonds, so chains can branch."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Four bonds let a carbon atom join other carbons and still hold other atoms.",
+      "choiceExplanations": [
+        "Carbon atoms join each other with covalent bonds.",
+        "Air is mostly nitrogen.",
+        "In biological molecules, carbon shares electrons.",
+        "Four bonds let a carbon atom join other carbons and still hold other atoms."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think about how many neighbors one atom can hold at once.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-2-q08",
+      "topicId": "bio-1-2",
+      "concept": "tracing",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Cells are grown with radioactive sulfur. Later, radioactivity is found in the cell’s enzymes but not in its DNA, starch, or fats. Which conclusion is best supported?",
+      "choices": [
+        "Enzymes are the only new molecules that the cells were able to make.",
+        "Enzymes contain sulfur, and the other three molecules do not.",
+        "Radioactive sulfur destroyed the DNA, starch, and fats.",
+        "Enzymes are made of sulfur, with little or no carbon."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A label shows up only in molecules that are built with that element, and most enzymes are proteins.",
+      "choiceExplanations": [
+        "The cells made others too. Those just do not contain sulfur.",
+        "A label shows up only in molecules that are built with that element, and most enzymes are proteins.",
+        "The other molecules were found. They were not radioactive.",
+        "Enzymes are proteins, so carbon is their frame."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Not radioactive” does not mean “not made.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-1-2-quick",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-2",
+      "title": "Topic 1.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-1-2-q01",
+        "bio-1-2-q02",
+        "bio-1-2-q03"
+      ]
+    },
+    {
+      "id": "bio-1-2-quiz",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-2",
+      "title": "Elements of Life topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-1-2-q04",
+        "bio-1-2-q05",
+        "bio-1-2-q06",
+        "bio-1-2-q07",
+        "bio-1-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "where-atoms-go": {
+      "id": "where-atoms-go",
+      "title": "Six elements do most of the work.",
+      "section": "where-atoms-go",
+      "topicId": "bio-1-2"
+    },
+    "exchange": {
+      "id": "exchange",
+      "title": "Atoms come from outside.",
+      "section": "exchange",
+      "topicId": "bio-1-2"
+    },
+    "tracing": {
+      "id": "tracing",
+      "title": "Follow a labeled atom.",
+      "section": "tracing",
+      "topicId": "bio-1-2"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,537 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-6",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Nucleic Acids",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How a chain of four letters stores information, and how to read it in the right direction."
+  },
+  "framework": null,
+  "contentRevision": "36ce6891923c5e9b",
+  "questions": [
+    {
+      "id": "bio-1-6-q01",
+      "topicId": "bio-1-6",
+      "concept": "nucleotides",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which three parts make up a nucleotide?",
+      "choices": [
+        "A sugar, a fatty acid, and a base",
+        "An amine group, a carboxyl group, and an R group",
+        "A sugar, a phosphate, and a base",
+        "Glycerol, a phosphate, and two tails"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Every nucleotide has a five-carbon sugar, a phosphate group, and a nitrogenous base.",
+      "choiceExplanations": [
+        "Fatty acids are part of lipids.",
+        "These are parts of an amino acid.",
+        "Every nucleotide has a five-carbon sugar, a phosphate group, and a nitrogenous base.",
+        "These are the parts of a phospholipid."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the phosphate and the base.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-6-q02",
+      "topicId": "bio-1-6",
+      "concept": "direction",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "In a diagram of DNA, what holds the two strands to each other?",
+      "choices": [
+        "Hydrogen bonds between the bases",
+        "Covalent bonds between the sugars",
+        "Peptide bonds between the bases",
+        "Ionic bonds between the phosphates"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The bases of one strand form hydrogen bonds with the bases of the other.",
+      "choiceExplanations": [
+        "The bases of one strand form hydrogen bonds with the bases of the other.",
+        "Covalent bonds hold each single strand together.",
+        "Peptide bonds are found in proteins.",
+        "The phosphates are all negative, so they repel each other."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Along a strand, the bonds are covalent. Across the strands, they are hydrogen bonds.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-1-6-q03",
+      "topicId": "bio-1-6",
+      "concept": "nucleotides",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "A nucleic acid contains ribose and uracil. What is it?",
+      "choices": [
+        "DNA with two strands",
+        "DNA with one strand",
+        "A polypeptide",
+        "RNA"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Ribose and uracil are both features of RNA.",
+      "choiceExplanations": [
+        "DNA has deoxyribose and thymine.",
+        "The sugar and the base tell you that it is not DNA.",
+        "Polypeptides have no sugar and no bases.",
+        "Ribose and uracil are both features of RNA."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The number of strands is a clue. The sugar and the base are proof.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-1-6-q04",
+      "topicId": "bio-1-6",
+      "concept": "pairing",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "One strand of DNA reads 5′-GATTC-3′. What is the complementary strand, written from 5′ to 3′?",
+      "choices": [
+        "5′-CTAAG-3′",
+        "5′-GAATC-3′",
+        "5′-GATTC-3′",
+        "5′-CUAAG-3′"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Pairing gives 3′-CTAAG-5′. Read from the 5′ end, it is 5′-GAATC-3′.",
+      "choiceExplanations": [
+        "These bases pair, but the direction was not turned around.",
+        "Pairing gives 3′-CTAAG-5′. Read from the 5′ end, it is 5′-GAATC-3′.",
+        "This is the same strand and not its partner.",
+        "DNA has T and not U, and the direction was not turned around."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Mark the ends before you write the bases.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-1-6-q05",
+      "topicId": "bio-1-6",
+      "concept": "pairing",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "A sample of double-stranded DNA is 18% cytosine. What percent of its bases are adenine?",
+      "choices": [
+        "18%",
+        "36%",
+        "32%",
+        "64%"
+      ],
+      "correctAnswer": 2,
+      "explanation": "G is also 18%, so G and C make 36%. The other 64% is split between A and T, so A is 32%.",
+      "choiceExplanations": [
+        "This is the percent of guanine, which pairs with cytosine.",
+        "This is guanine and cytosine together.",
+        "G is also 18%, so G and C make 36%. The other 64% is split between A and T, so A is 32%.",
+        "This is adenine and thymine together."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Pair first, subtract from 100, and then divide by 2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-1-6-q06",
+      "topicId": "bio-1-6",
+      "concept": "nucleotides",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Based on the table, which sample is most likely double-stranded DNA?",
+      "choices": [
+        "Sample 2, because it has four bases",
+        "Sample 3, because it has T and no U",
+        "Samples 2 and 3, because their bases add up to 100%",
+        "Sample 1, because A equals T and G equals C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "T instead of U means DNA, and equal pairs mean two strands.",
+      "choiceExplanations": [
+        "All three samples have four bases, and sample 2 has U.",
+        "This shows that it is DNA, but A and T are not equal.",
+        "Every sample adds up to 100%.",
+        "T instead of U means DNA, and equal pairs mean two strands."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check two things: which bases there are, and whether the partners are equal.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Bases in three samples of nucleic acid, in percent (data made up for practice)",
+          "columns": [
+            "Sample",
+            "A",
+            "T",
+            "U",
+            "G",
+            "C"
+          ],
+          "rows": [
+            [
+              "1",
+              "28",
+              "28",
+              "0",
+              "22",
+              "22"
+            ],
+            [
+              "2",
+              "31",
+              "0",
+              "19",
+              "27",
+              "23"
+            ],
+            [
+              "3",
+              "35",
+              "24",
+              "0",
+              "18",
+              "23"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data",
+      "skillCode": "4"
+    },
+    {
+      "id": "bio-1-6-q07",
+      "topicId": "bio-1-6",
+      "concept": "direction",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A cell is copying DNA. A drug removes the hydroxyl group from the 3′ end of the growing strand. What is the most likely result?",
+      "choices": [
+        "No more nucleotides can be added to that growing strand.",
+        "Nucleotides will be added to the 5′ end instead.",
+        "The strand will pair with RNA bases only.",
+        "The two strands of DNA will become parallel."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The next nucleotide bonds to the 3′ hydroxyl group, so without it the strand stops growing.",
+      "choiceExplanations": [
+        "The next nucleotide bonds to the 3′ hydroxyl group, so without it the strand stops growing.",
+        "Nucleotides are added only at the 3′ end.",
+        "The bases have not changed.",
+        "The direction of the strands does not depend on this group."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The cell cannot simply switch to the other end.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-1-6-q08",
+      "topicId": "bio-1-6",
+      "concept": "pairing",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "DNA from species X separates into single strands at a higher temperature than DNA of the same length from species Y. G–C pairs have three hydrogen bonds, and A–T pairs have two. Which claim is best supported?",
+      "choices": [
+        "The DNA of species X has a higher share of A–T pairs.",
+        "The DNA of species X has stronger covalent bonds.",
+        "The DNA of species X has a higher share of G–C pairs.",
+        "The DNA of species X has uracil in place of thymine."
+      ],
+      "correctAnswer": 2,
+      "explanation": "More G–C pairs mean more hydrogen bonds between the strands, so more heat is needed to separate them.",
+      "choiceExplanations": [
+        "A–T pairs have fewer hydrogen bonds, so the strands would separate at a lower temperature.",
+        "Separating the strands does not break covalent bonds.",
+        "More G–C pairs mean more hydrogen bonds between the strands, so more heat is needed to separate them.",
+        "DNA contains thymine."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "More bonds to break means more heat.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-1-6-quick",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-6",
+      "title": "Topic 1.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-1-6-q01",
+        "bio-1-6-q02",
+        "bio-1-6-q03"
+      ]
+    },
+    {
+      "id": "bio-1-6-quiz",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "topicId": "bio-1-6",
+      "title": "Nucleic Acids topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-1-6-q04",
+        "bio-1-6-q05",
+        "bio-1-6-q06",
+        "bio-1-6-q07",
+        "bio-1-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "nucleotides": {
+      "id": "nucleotides",
+      "title": "One nucleotide has three parts.",
+      "section": "nucleotides",
+      "topicId": "bio-1-6"
+    },
+    "direction": {
+      "id": "direction",
+      "title": "A strand has a front and a back.",
+      "section": "direction",
+      "topicId": "bio-1-6"
+    },
+    "pairing": {
+      "id": "pairing",
+      "title": "Write the partner strand.",
+      "section": "pairing",
+      "topicId": "bio-1-6"
+    }
+  },
+  "assets": {}
+}

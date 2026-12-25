@@ -1,0 +1,463 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-1",
+    "courseId": "bio",
+    "number": 1,
+    "title": "Chemistry of Life",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "quizzes": [
+      {
+        "id": "bio-1-practice",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-1",
+            "questionIds": [
+              "bio-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-3",
+            "questionIds": [
+              "bio-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-1-5",
+            "questionIds": [
+              "bio-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "bio-1-2",
+            "questionIds": [
+              "bio-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-4",
+            "questionIds": [
+              "bio-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-1-6",
+            "questionIds": [
+              "bio-1-6-q08"
+            ]
+          },
+          {
+            "topicId": "bio-1-7",
+            "questionIds": [
+              "bio-1-7-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-1-1-quiz",
+        "title": "Structure of Water and Hydrogen Bonding topic quiz"
+      },
+      {
+        "id": "bio-1-2-quiz",
+        "title": "Elements of Life topic quiz"
+      },
+      {
+        "id": "bio-1-3-quiz",
+        "title": "Introduction to Macromolecules topic quiz"
+      },
+      {
+        "id": "bio-1-4-quiz",
+        "title": "Carbohydrates topic quiz"
+      },
+      {
+        "id": "bio-1-5-quiz",
+        "title": "Lipids topic quiz"
+      },
+      {
+        "id": "bio-1-6-quiz",
+        "title": "Nucleic Acids topic quiz"
+      },
+      {
+        "id": "bio-1-7-quiz",
+        "title": "Proteins topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-1-frq-1",
+        "title": "Oils in cold water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-1-frq-2",
+        "title": "One change in a long chain",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-1-6",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Nucleic Acids",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How a chain of four letters stores information, and how to read it in the right direction."
+  },
+  "framework": null,
+  "contentRevision": "36ce6891923c5e9b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-1-6",
+    "courseId": "bio",
+    "unitId": "bio-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Nucleic Acids",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-1-6-nucleotide",
+        "topicId": "bio-1-6",
+        "term": "Nucleotide",
+        "definition": "The monomer of nucleic acids: a five-carbon sugar, a phosphate, and a nitrogenous base."
+      },
+      {
+        "id": "bio-1-6-nitrogenous-base",
+        "topicId": "bio-1-6",
+        "term": "Nitrogenous base",
+        "definition": "The part of a nucleotide that differs: A, T, G, C, or U."
+      },
+      {
+        "id": "bio-1-6-5-end",
+        "topicId": "bio-1-6",
+        "term": "5′ end",
+        "definition": "The end of a strand with a free phosphate group."
+      },
+      {
+        "id": "bio-1-6-3-end",
+        "topicId": "bio-1-6",
+        "term": "3′ end",
+        "definition": "The end of a strand with a free hydroxyl group. New nucleotides are added here."
+      },
+      {
+        "id": "bio-1-6-antiparallel",
+        "topicId": "bio-1-6",
+        "term": "Antiparallel",
+        "definition": "Side by side and running in opposite directions, as the two strands of DNA do."
+      },
+      {
+        "id": "bio-1-6-base-pairing",
+        "topicId": "bio-1-6",
+        "term": "Base pairing",
+        "definition": "A with T, or with U in RNA, and G with C, held by hydrogen bonds."
+      }
+    ],
+    "sections": [
+      {
+        "id": "nucleotides",
+        "title": "One nucleotide has three parts.",
+        "conceptTitle": "One nucleotide has three parts.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Each nucleotide has a sugar with five carbons, a phosphate group, and a nitrogenous base. The sugar and phosphate are the same in every nucleotide of a strand. Only the base changes, so the order of the bases carries the information."
+          },
+          {
+            "type": "table",
+            "caption": "DNA and RNA",
+            "columns": [
+              "Feature",
+              "DNA",
+              "RNA"
+            ],
+            "rows": [
+              [
+                "Sugar",
+                "Deoxyribose",
+                "Ribose"
+              ],
+              [
+                "Bases",
+                "A, T, G, C",
+                "A, U, G, C"
+              ],
+              [
+                "Strands",
+                "Usually two",
+                "Usually one"
+              ],
+              [
+                "Main job",
+                "Stores information",
+                "Carries and uses it"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Not on the exam",
+            "text": "You do not need to memorize the molecular structure of the bases or of any one nucleotide."
+          }
+        ],
+        "takeaway": "Sugar, phosphate, base. The order of the bases is the message."
+      },
+      {
+        "id": "direction",
+        "title": "A strand has a front and a back.",
+        "conceptTitle": "A strand has a front and a back.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The two ends of a strand are different. One ends in a phosphate and is called the 5′ end (say “five prime”). The other ends in a hydroxyl group (OH) and is called the 3′ end. New nucleotides are added only at the 3′ end."
+          },
+          {
+            "type": "image",
+            "assetId": "bio-dna-strands",
+            "alt": "Two strands of DNA side by side. The left strand runs from 5 prime at the top to 3 prime at the bottom, and the right strand runs the other way. A pairs with T with two dashed lines, and G pairs with C with three.",
+            "caption": "The two strands are antiparallel. Dashed lines are hydrogen bonds.",
+            "look": {
+              "ask": "Read the right strand from its 5′ end. What does it say?",
+              "answer": "5′-TGCT-3′. Its 5′ end is at the bottom right, so start there and read up. The left strand is 5′-AGCA-3′, read down."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "In DNA, two strands lie side by side and run in opposite directions. They are antiparallel. Covalent bonds hold each strand together, and hydrogen bonds between the bases hold the two strands to each other."
+          }
+        ],
+        "takeaway": "Grow at the 3′ end. The two strands run in opposite directions."
+      },
+      {
+        "id": "pairing",
+        "title": "Write the partner strand.",
+        "conceptTitle": "Write the partner strand.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A pairs with T, and G pairs with C. In RNA, A pairs with U. So if you know one strand, you know the other."
+          },
+          {
+            "type": "order",
+            "title": "Write the partner of 5′-ATGC-3′",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Mark the ends of the partner in the opposite direction: 3′ and 5′",
+              "Pair each base: T, A, C, G",
+              "Read the result as 3′-TACG-5′",
+              "Turn it around to write it from 5′: 5′-GCAT-3′"
+            ],
+            "why": "Mark the ends first. The most common mistake is to write both strands from 5′ to 3′ without turning one around."
+          },
+          {
+            "type": "sort",
+            "title": "Covalent bond or hydrogen bond?",
+            "prompt": "Which kind of bond does each fact describe?",
+            "bins": [
+              "Covalent",
+              "Hydrogen"
+            ],
+            "items": [
+              {
+                "text": "Joins one nucleotide to the next along a strand",
+                "bin": 0,
+                "why": "The backbone is strong and does not come apart easily."
+              },
+              {
+                "text": "Holds A to T across the two strands",
+                "bin": 1,
+                "why": "The bases are held by weak bonds."
+              },
+              {
+                "text": "Breaks when DNA is gently heated and the strands separate",
+                "bin": 1,
+                "why": "The strands stay whole, so the backbone did not break."
+              },
+              {
+                "text": "Forms when a nucleotide is added to the 3′ end",
+                "bin": 0,
+                "why": "This is dehydration synthesis."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Weak bonds between the strands are useful. The cell can open the DNA to copy it without breaking the message."
+          }
+        ],
+        "takeaway": "A with T (or U), G with C, and turn the partner around."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Counting bases",
+        "body": "In double-stranded DNA, every A has a T and every G has a C. So the amounts of A and T are equal, and so are the amounts of G and C. This does not have to hold for RNA, because it usually has one strand.",
+        "transferQuestion": "A double-stranded DNA sample is 30% A. What percent is G?",
+        "feedback": "T is also 30%, so A and T make 60%. The other 40% is split evenly between G and C, so G is 20%."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "How a chain of four letters stores information, and how to read it in the right direction.",
+    "minutes": 9,
+    "learningGoals": [
+      "1.6.A Describe the structure and function of DNA and RNA."
+    ],
+    "bigIdea": "The order of the bases is the message. Everything else about DNA protects the message or helps to copy it.",
+    "context": "Units 5 and 6 are about how this message is passed on and used. They will go more easily if you know the two ends of a strand now."
+  },
+  "bankPath": "bio/banks/bio-1-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Biology Unit 1 review",
+      "url": "https://fiveable.me/ap-bio/unit-1",
+      "note": "Checked for common mistakes, such as treating lipids as polymers."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Biology Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s seven topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-dna-strands": {
+      "id": "bio-dna-strands",
+      "title": "Two antiparallel strands of DNA",
+      "file": "content/ap-biology/assets/dna-strands-900.webp",
+      "width": 900,
+      "height": 620,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/dna-strands-640.webp",
+          "width": 640,
+          "height": 441
+        }
+      ]
+    }
+  }
+}
