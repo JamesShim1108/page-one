@@ -1009,3 +1009,435 @@ button.tp-word-choice {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* ---------- Two ways in: learn a skill, or take any problem ---------- */
+.tp-ways {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: -1.5rem 0 3rem;
+}
+.tp-way {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.2rem 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  color: var(--ink);
+  text-decoration: none;
+}
+.tp-way:hover {
+  border-color: var(--green);
+}
+.tp-way svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--green);
+}
+.tp-way strong {
+  display: block;
+  font: 600 1.15rem/1.3 var(--serif);
+}
+.tp-way strong + span {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+/* ---------- Random problems ---------- */
+.tp-filters {
+  max-width: 720px;
+  margin-bottom: 1rem;
+}
+.tp-filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.tp-filter-selects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.2rem;
+  align-items: center;
+  margin-top: 0.75rem;
+  font-size: 0.88rem;
+}
+.tp-filter-selects label {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  min-width: 0;
+}
+.tp-filter-selects select {
+  min-width: 0;
+  max-width: 17rem;
+  min-height: 44px;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm, 8px);
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+}
+.tp-tally {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  min-height: 1.6rem;
+  margin: 0 0 0.9rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.tp-tally strong {
+  color: var(--ink);
+}
+.tp-streak strong {
+  color: var(--green);
+}
+
+/* ---------- Learn ---------- */
+.tp-learn-next {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 3rem;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 3rem;
+  padding: 1.8rem 2rem;
+  border-radius: var(--radius-md);
+  background: var(--soft);
+}
+.tp-learn-next > div:first-child {
+  flex: 1 1 18rem;
+}
+.tp-learn-next h2 {
+  margin: 0.2rem 0 1rem;
+}
+.tp-learn-next p {
+  margin: 0;
+}
+.tp-learn-next .actions {
+  flex-wrap: wrap;
+  margin: 0;
+}
+.tp-learn-bar {
+  height: 8px;
+  max-width: 26rem;
+  margin-bottom: 0.6rem;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--line);
+}
+.tp-learn-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--green);
+}
+.tp-learn-section {
+  margin-bottom: 3rem;
+}
+.tp-learn-section > h2 {
+  margin: 0 0 1.4rem;
+}
+.tp-learn-units {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem 2.5rem;
+}
+.tp-learn-unit h3 {
+  margin: 0 0 0.4rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--ink);
+  font-size: 1.1rem;
+}
+.tp-lesson-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tp-lesson-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.9rem;
+  align-items: center;
+  min-height: 4rem;
+  padding: 0.6rem 0.25rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+.tp-lesson-row:hover strong {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+/* The ring fills as the parts of a lesson are finished. */
+.tp-lesson-number {
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 50%;
+  background: conic-gradient(var(--green) var(--share), var(--line) 0);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.tp-lesson-number > span {
+  display: grid;
+  place-items: center;
+  width: calc(100% - 5px);
+  height: calc(100% - 5px);
+  border-radius: 50%;
+  background: var(--paper);
+}
+.tp-lesson-row[data-state="done"] .tp-lesson-number > span {
+  background: var(--green);
+  color: #f2f6f1;
+}
+.tp-lesson-name {
+  min-width: 0;
+}
+.tp-lesson-name strong {
+  display: block;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.tp-lesson-name .muted {
+  font-size: 0.8rem;
+}
+
+/* ---------- A lesson ---------- */
+.tp-lesson-lead {
+  max-width: 60ch;
+  font-size: 1.1rem;
+}
+.tp-lesson-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.tp-contents ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.tp-contents button {
+  min-height: 44px;
+  padding: 0.45rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--ink);
+  font: 500 0.86rem/1.25 var(--sans);
+  text-align: left;
+  cursor: pointer;
+}
+.tp-contents button:hover {
+  border-color: var(--green);
+}
+.tp-contents .is-done button::before {
+  content: "✓ ";
+  color: var(--green);
+  font-weight: 700;
+}
+.tp-lesson-part {
+  position: relative;
+  max-width: 720px;
+  margin: 0 0 3.25rem;
+}
+.tp-part-number {
+  margin: 0;
+  color: var(--green);
+  font: 600 1rem/1 var(--serif);
+}
+.tp-lesson-part h2 {
+  margin: 0.35rem 0 1rem;
+}
+.tp-lesson-part h2:focus,
+.tp-lesson-quiz h2:focus,
+.tp-guide-grid:focus,
+.tp-quiz-done:focus,
+.tp-example li:focus {
+  outline: none;
+}
+.tp-lesson-part .tp-figure {
+  margin: 1.4rem 0;
+}
+.tp-lesson-reading {
+  margin: 1.25rem 0;
+  padding: 1rem 1.3rem;
+  border-left: 3px solid var(--green);
+  background: var(--soft);
+  font: 400 1.05rem/1.7 var(--serif);
+}
+.tp-lesson-reading p {
+  margin: 0;
+}
+.tp-example {
+  margin: 1.5rem 0;
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--white);
+}
+.tp-example h4 {
+  margin: 0.2rem 0 0.6rem;
+}
+.tp-example-prompt {
+  font: 500 1.05rem/1.6 var(--serif);
+}
+.tp-example ol {
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.tp-example li {
+  padding: 0.7rem 0 0.7rem 1rem;
+  border-left: 2px solid var(--green);
+}
+.tp-example li[hidden] {
+  display: none;
+}
+.tp-example li strong {
+  display: block;
+  font-size: 0.9rem;
+}
+.tp-example li + li {
+  margin-top: 0.35rem;
+}
+.tp-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 1.4rem 0;
+}
+.tp-pair > div {
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-top: 3px solid #c9806f;
+  border-radius: var(--radius-sm, 8px);
+  background: var(--white);
+}
+.tp-pair > .tp-pair-right {
+  border-top-color: var(--green);
+}
+.tp-pair p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+.tp-pair .tp-pair-label {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.tp-pair .tp-pair-text {
+  margin: 0.4rem 0 0.6rem;
+  font: 500 1.05rem/1.55 var(--serif);
+}
+.tp-check-card {
+  margin: 1.75rem 0 0;
+  padding: 1.25rem 1.4rem;
+  border-radius: var(--radius-md);
+  background: var(--soft);
+}
+.tp-check-prompt {
+  margin: 0.2rem 0 0.9rem;
+  font-weight: 600;
+}
+.tp-step-option.is-right {
+  border-color: var(--green);
+  background: var(--green);
+  color: #f2f6f1;
+  opacity: 1;
+}
+.tp-check-card .activity-note {
+  margin: 0.9rem 0 0;
+}
+.tp-lesson-quiz {
+  margin: 3.5rem 0 2.5rem;
+  scroll-margin-top: 6rem;
+}
+.tp-lesson-quiz > .muted {
+  margin: 0.5rem 0 1.2rem;
+}
+.tp-lesson-quiz .tp-dots {
+  max-width: 720px;
+}
+.tp-quiz-done {
+  max-width: 720px;
+  padding: 1.6rem 1.75rem;
+  border-radius: var(--radius-md);
+  background: var(--soft);
+}
+.tp-quiz-score {
+  margin: 0 0 0.4rem;
+  font: 600 1.5rem/1.3 var(--serif);
+}
+.tp-recap {
+  margin: 1rem 0 1.4rem;
+}
+.tp-quiz-done .actions {
+  flex-wrap: wrap;
+}
+.tp-more-practice {
+  margin-bottom: 2.5rem;
+}
+.tp-more-practice h2 {
+  margin: 0 0 1rem;
+}
+.tp-check-card .activity-kind,
+.tp-example .activity-kind {
+  margin: 0;
+  color: var(--green);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .tp-ways,
+  .tp-learn-units,
+  .tp-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tp-ways {
+    margin-top: -1.75rem;
+  }
+  .tp-learn-next {
+    padding: 1.4rem 1.25rem;
+  }
+  .tp-filter-chips {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+  }
+  .tp-filter-chips .tp-chip {
+    padding: 0.45rem 0.9rem;
+  }
+  .tp-filter-selects {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+  }
+  .tp-filter-selects label span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .tp-filter-selects select {
+    width: 100%;
+  }
+  .tp-example,
+  .tp-check-card {
+    padding: 1.1rem 1.05rem;
+  }
+}

@@ -1,0 +1,2056 @@
+{
+  "schemaVersion": 1,
+  "sectionId": "rw",
+  "lessons": [
+    {
+      "skillId": "rw-central-ideas",
+      "minutes": 7,
+      "lead": "Each reading question has one short text, usually under 150 words. The skill is to see what the whole text is for, and to find a detail without rereading everything.",
+      "parts": [
+        {
+          "title": "Every sentence has a job.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A main idea is the point that the other sentences help with. To find it, ask of each sentence: is this the point, or is it here to support, explain, or set up the point?"
+            },
+            {
+              "type": "reading",
+              "text": "Octopuses have no bones, so they rarely leave fossils. For years, that left scientists guessing about their past. Then a few rare finds, pressed flat in fine limestone, showed bodies in surprising detail. Those fossils now anchor much of what is known about how octopuses changed over time."
+            },
+            {
+              "type": "sort",
+              "title": "What is each sentence doing?",
+              "prompt": "Use the reading above.",
+              "bins": [
+                "Sets up a problem",
+                "Gives the main point"
+              ],
+              "items": [
+                {
+                  "text": "Octopuses have no bones, so they rarely leave fossils.",
+                  "bin": 0,
+                  "why": "It explains why the evidence is so thin."
+                },
+                {
+                  "text": "For years, that left scientists guessing.",
+                  "bin": 0,
+                  "why": "It says what the problem led to."
+                },
+                {
+                  "text": "Those fossils now anchor much of what is known.",
+                  "bin": 1,
+                  "why": "Everything before it leads here."
+                },
+                {
+                  "text": "A few rare finds showed bodies in detail.",
+                  "bin": 1,
+                  "why": "This is the turn that solves the problem, so it is half of the point."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which choice best states the main idea of the text about octopuses?",
+            "options": [
+              {
+                "text": "Octopuses are difficult to study because they have no bones",
+                "why": "This covers the first two sentences and leaves out the finds."
+              },
+              {
+                "text": "A small number of detailed fossils taught scientists much about the octopus’s past",
+                "why": null
+              },
+              {
+                "text": "Fine limestone preserves animals better than any other rock",
+                "why": "The text never compares limestone with other rock."
+              }
+            ],
+            "explanation": "It covers both the problem (rare fossils) and what solved it."
+          }
+        },
+        {
+          "title": "Three wrong answers you will see every time.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Wrong answers are built in a few common ways. Name the kind, and it stops being tempting."
+            },
+            {
+              "type": "table",
+              "caption": "How a main-idea choice goes wrong",
+              "columns": [
+                "Kind",
+                "What it does",
+                "How to catch it"
+              ],
+              "rows": [
+                [
+                  "Too narrow",
+                  "States one detail that is true",
+                  "Ask what the other sentences are for"
+                ],
+                [
+                  "Too broad",
+                  "Says more than the text did",
+                  "Look for “all,” “most,” “best,” “only”"
+                ],
+                [
+                  "Off to the side",
+                  "Uses words from the text for a new idea",
+                  "Find the sentence that says it. There is none"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "A text describes how one library lends tools, and says that borrowing has doubled. Which choice is too broad?",
+            "options": [
+              {
+                "text": "Libraries everywhere should lend tools",
+                "why": null
+              },
+              {
+                "text": "One library’s tool lending has become more popular",
+                "why": "This says exactly as much as the text does."
+              },
+              {
+                "text": "A library lends tools as well as books",
+                "why": "This is narrow, but it does not claim more than the text."
+              }
+            ],
+            "explanation": "The text is about one library and never says what others should do."
+          }
+        },
+        {
+          "title": "Detail questions: go back and point.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "When a question says “according to the text,” the answer is stated. Do not work from memory. Find the sentence, put your finger on it, and choose the option that says the same thing in other words."
+            },
+            {
+              "type": "example",
+              "title": "Point to it",
+              "prompt": "The bakery opened at four each morning, though its first customers rarely came before six. The owner used the quiet hours to test new recipes.\nAccording to the text, why did the owner value the early hours?",
+              "steps": [
+                {
+                  "move": "Name what you need.",
+                  "why": "A reason. Look for what the owner did with that time."
+                },
+                {
+                  "move": "Point.",
+                  "why": "“used the quiet hours to test new recipes”"
+                },
+                {
+                  "move": "Say it in other words.",
+                  "why": "She could try new things before customers came."
+                },
+                {
+                  "move": "Reject the near miss.",
+                  "why": "“She served her first customers then” is wrong, because they came at six."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "In the bakery text, when did customers usually begin to arrive?",
+            "options": [
+              {
+                "text": "At about four",
+                "why": "That is when the bakery opened."
+              },
+              {
+                "text": "The text does not say",
+                "why": "The first sentence says it. Look for “rarely.”"
+              },
+              {
+                "text": "At about six or later",
+                "why": null
+              }
+            ],
+            "explanation": "They “rarely came before six.”"
+          }
+        }
+      ],
+      "recap": [
+        "Say the point in eight words before you read the choices.",
+        "Too narrow, too broad, off to the side: name the wrong ones.",
+        "For a detail, put your finger on the sentence."
+      ]
+    },
+    {
+      "skillId": "rw-command-of-evidence",
+      "minutes": 8,
+      "lead": "You get a claim and four findings, quotations, or readings of a graph. All four may be true. Only one does the job.",
+      "parts": [
+        {
+          "title": "Take the claim apart.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A claim links two things. Before you look at the choices, name both. Evidence has to touch both of them, and in the right direction."
+            },
+            {
+              "type": "example",
+              "title": "Two parts",
+              "prompt": "Claim: Bees visit a garden more often when its flowers bloom at different times.",
+              "steps": [
+                {
+                  "move": "Name the first part.",
+                  "why": "Flowers that bloom at different times"
+                },
+                {
+                  "move": "Name the second part.",
+                  "why": "More visits from bees"
+                },
+                {
+                  "move": "Picture good evidence.",
+                  "why": "A comparison: one garden with mixed bloom times, one without, and a count of bees in each."
+                },
+                {
+                  "move": "Now read the choices.",
+                  "why": "Look for that comparison. Skip anything about honey, color, or garden size."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which finding would best support the claim about bees?",
+            "options": [
+              {
+                "text": "Gardens with staggered blooms had twice as many bee visits as gardens that bloomed all at once",
+                "why": null
+              },
+              {
+                "text": "Bees can see colors that people cannot",
+                "why": "This is about bees, but it says nothing about bloom times."
+              },
+              {
+                "text": "Gardens with staggered blooms needed less water",
+                "why": "This has the first part, but not the visits."
+              }
+            ],
+            "explanation": "It compares the two kinds of garden and counts the visits, so it touches both parts."
+          }
+        },
+        {
+          "title": "Support, weaken, or neither.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Some questions ask for evidence that would weaken the claim. The same rule holds: it has to touch both parts, and this time it points the other way."
+            },
+            {
+              "type": "sort",
+              "title": "What does it do to the claim?",
+              "prompt": "Claim: Reading on paper leads to better recall than reading on a screen.",
+              "bins": [
+                "Supports",
+                "Weakens",
+                "Neither"
+              ],
+              "items": [
+                {
+                  "text": "Paper readers remembered more facts than screen readers did",
+                  "bin": 0,
+                  "why": "It links paper to better recall."
+                },
+                {
+                  "text": "Both groups recalled the same number of facts",
+                  "bin": 1,
+                  "why": "If the claim were true, paper readers would recall more."
+                },
+                {
+                  "text": "Most students say that they prefer paper",
+                  "bin": 2,
+                  "why": "A preference is not recall."
+                },
+                {
+                  "text": "Screen readers finished sooner",
+                  "bin": 2,
+                  "why": "Speed is not recall."
+                },
+                {
+                  "text": "Screen readers scored higher on a memory quiz",
+                  "bin": 1,
+                  "why": "This is the opposite of the claim."
+                },
+                {
+                  "text": "When paper readers switched to screens, they recalled less",
+                  "bin": 0,
+                  "why": "The same people did worse on screens."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Claim: The new crosswalk made the street safer. Which finding would weaken it?",
+            "options": [
+              {
+                "text": "Drivers say that the crosswalk is easy to see",
+                "why": "This hints at safety. It does not weaken the claim."
+              },
+              {
+                "text": "The crosswalk cost less than expected",
+                "why": "Cost has nothing to do with safety."
+              },
+              {
+                "text": "There were as many accidents in the year after it was built as in the year before",
+                "why": null
+              }
+            ],
+            "explanation": "A safer street should have fewer accidents, and this one did not."
+          }
+        },
+        {
+          "title": "Quotations from literature.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "With a story or a poem, the claim is about a character or a feeling. Choose the lines that show it, even if they do not use the same word. Do not choose lines only because they share a word with the claim."
+            },
+            {
+              "type": "pair",
+              "wrong": {
+                "text": "Claim: Ada hides her worry.\n“Ada worried about the harvest every year.”",
+                "why": "It has the word worry, but nothing is hidden."
+              },
+              "right": {
+                "text": "Claim: Ada hides her worry.\n“Ada laughed, and folded the letter small before anyone could ask.”",
+                "why": "The laugh and the folded letter show that she is hiding something."
+              }
+            }
+          ],
+          "check": {
+            "prompt": "Claim: The narrator finds the city lonely. Which line best shows this?",
+            "options": [
+              {
+                "text": "“The city had more than two million people.”",
+                "why": "This gives a size and not a feeling."
+              },
+              {
+                "text": "“I passed a thousand faces, and not one turned toward mine.”",
+                "why": null
+              },
+              {
+                "text": "“I had come to the city alone, on purpose, and I was glad.”",
+                "why": "It says “alone,” but the narrator is glad."
+              }
+            ],
+            "explanation": "It shows the narrator unseen in a crowd, which is loneliness without the word."
+          }
+        },
+        {
+          "title": "Tables and graphs.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The graph may hold thirty numbers, and you need two or three. Let the sentence tell you which ones. Then check the choice for accuracy, and check that it finishes the sentence’s point."
+            },
+            {
+              "type": "table",
+              "caption": "Books borrowed at a school library (made up for practice)",
+              "columns": [
+                "Year",
+                "Printed books",
+                "Audiobooks"
+              ],
+              "rows": [
+                [
+                  "2022",
+                  "900",
+                  "100"
+                ],
+                [
+                  "2023",
+                  "880",
+                  "240"
+                ],
+                [
+                  "2024",
+                  "870",
+                  "410"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Suppose the text says: “Audiobooks did not replace printed books. They added to them.” You need two facts: printed books hardly changed, and audiobooks grew."
+            }
+          ],
+          "check": {
+            "prompt": "Which choice best completes the example? “From 2022 to 2024, …”",
+            "options": [
+              {
+                "text": "audiobooks grew from 100 to 410",
+                "why": "This is true, but it leaves out printed books, so it does not show that they were not replaced."
+              },
+              {
+                "text": "printed books fell from 900 to 870",
+                "why": "This is true, but alone it sounds like the opposite of the point."
+              },
+              {
+                "text": "audiobooks rose by 310 while printed books fell by only 30",
+                "why": null
+              }
+            ],
+            "explanation": "It has both facts, so it shows growth with almost no loss."
+          }
+        }
+      ],
+      "recap": [
+        "Name both parts of the claim first.",
+        "True is not enough. The evidence must touch both parts.",
+        "On a graph, let the sentence tell you which numbers matter."
+      ]
+    },
+    {
+      "skillId": "rw-inferences",
+      "minutes": 6,
+      "lead": "The text ends with a blank, and you supply the last step. It feels like guessing. It is closer to arithmetic: the facts are given, and one conclusion follows.",
+      "parts": [
+        {
+          "title": "Add up the facts.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "List what you know in the order it is given. Then ask what must be true if every line is true. The best answer needs no new fact."
+            },
+            {
+              "type": "example",
+              "title": "Add them up",
+              "prompt": "A museum’s old map shows a river west of the town. Letters from 1820 say that the river ran along the town’s eastern edge. The map has no date, but its paper was made after 1850.",
+              "steps": [
+                {
+                  "move": "Fact 1.",
+                  "why": "In 1820, the river was east of the town."
+                },
+                {
+                  "move": "Fact 2.",
+                  "why": "On the map, the river is west of the town."
+                },
+                {
+                  "move": "Fact 3.",
+                  "why": "The map was made after 1850."
+                },
+                {
+                  "move": "So…",
+                  "why": "between 1820 and the time of the map, the river may have changed its course. That uses all three facts and adds nothing."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Why is “the letters were written by someone who had never seen the river” a poor conclusion here?",
+            "options": [
+              {
+                "text": "It contradicts the map",
+                "why": "It fits the map. The trouble is somewhere else."
+              },
+              {
+                "text": "Nothing in the text is about who wrote the letters",
+                "why": null
+              },
+              {
+                "text": "It is too careful",
+                "why": "It is not careful at all. It makes up a reason."
+              }
+            ],
+            "explanation": "It needs a new fact. The dates already explain the difference with no guess about the writer."
+          }
+        },
+        {
+          "title": "Choose the smallest step.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If two choices seem possible, take the one that claims less. Words such as may, some, and likely are easy to defend. Words such as all, never, and only are hard to defend."
+            },
+            {
+              "type": "sort",
+              "title": "Small step, or leap?",
+              "prompt": "Fact: In one study, birds near a noisy road sang at a higher pitch than birds in a quiet forest.",
+              "bins": [
+                "A small step",
+                "A leap"
+              ],
+              "items": [
+                {
+                  "text": "Noise may affect how some birds sing",
+                  "bin": 0,
+                  "why": "It says “may” and “some.”"
+                },
+                {
+                  "text": "All birds change their songs in cities",
+                  "bin": 1,
+                  "why": "One study of some birds cannot show “all.”"
+                },
+                {
+                  "text": "The birds by the road could be adjusting to be heard",
+                  "bin": 0,
+                  "why": "“Could be” leaves room for other reasons."
+                },
+                {
+                  "text": "Forest birds are unable to sing high notes",
+                  "bin": 1,
+                  "why": "They sang lower. That does not mean that they cannot sing higher."
+                },
+                {
+                  "text": "Road noise is the only thing that shapes birdsong",
+                  "bin": 1,
+                  "why": "“Only” rules out everything else."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Fact: A plant that grew poorly in shade recovered within a week after it was moved to a window. What follows?",
+            "options": [
+              {
+                "text": "The plant may have needed more light",
+                "why": null
+              },
+              {
+                "text": "Every plant needs direct sun",
+                "why": "One plant cannot tell you about every plant."
+              },
+              {
+                "text": "The soil in the first spot was poor",
+                "why": "Nothing was said about soil."
+              }
+            ],
+            "explanation": "Light is the one thing the text says changed, and “may” keeps the claim small."
+          }
+        },
+        {
+          "title": "Follow the direction.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Many of these texts run on a turn: something was expected, and something else happened. The blank explains the gap. Watch for however, but, and yet. They tell you which way the answer goes."
+            },
+            {
+              "type": "order",
+              "title": "Build the reasoning",
+              "prompt": "Put these sentences in an order that leads to a conclusion.",
+              "steps": [
+                "Coins usually stay close to the place where they were made.",
+                "But coins from one coastal town have turned up in villages far inland.",
+                "The villages had salt from the same coast.",
+                "So the town and the villages probably traded with each other."
+              ],
+              "why": "First comes what is normal, then what is surprising, then a second clue, and last the smallest explanation that fits."
+            }
+          ],
+          "check": {
+            "prompt": "“Owls hunt mostly at night. Yet the owls on this island hunt at noon. The island’s mice are active only in daylight. This suggests that the owls ______”",
+            "options": [
+              {
+                "text": "have lost the ability to see at night",
+                "why": "Nothing was said about their eyesight."
+              },
+              {
+                "text": "came to the island recently",
+                "why": "Nothing was said about when they came."
+              },
+              {
+                "text": "may have changed their hours to match their food",
+                "why": null
+              }
+            ],
+            "explanation": "The mice are the clue. They are out in the day, and so are the owls."
+          }
+        }
+      ],
+      "recap": [
+        "List the facts. Use them all, and add none.",
+        "Between two choices, take the smaller claim.",
+        "But, yet, and however tell you which way the answer goes."
+      ]
+    },
+    {
+      "skillId": "rw-words-in-context",
+      "minutes": 7,
+      "lead": "These come first in every module. The sentence always has a clue that proves the answer, so you are reading more than you are remembering definitions.",
+      "parts": [
+        {
+          "title": "Make your own word first.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Cover the choices. Read the text and put a plain word of your own in the blank. Then look for the choice that is closest. This keeps four fancy words from pulling you around."
+            },
+            {
+              "type": "example",
+              "title": "Your word, then theirs",
+              "prompt": "The two reports were nearly ______: they used the same data, the same charts, and even the same title.",
+              "steps": [
+                {
+                  "move": "Find the clue.",
+                  "why": "After the colon, “the same” appears three times."
+                },
+                {
+                  "move": "Say your own word.",
+                  "why": "“the same”"
+                },
+                {
+                  "move": "Compare the choices.",
+                  "why": "identical, persuasive, lengthy, accurate"
+                },
+                {
+                  "move": "Match.",
+                  "why": "“Identical” means the same. The others could describe a report, but nothing here points to them."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "“The trail was so ______ that even experienced hikers needed a map to follow it.” Which word fits best?",
+            "options": [
+              {
+                "text": "scenic",
+                "why": "A beautiful trail does not need a map."
+              },
+              {
+                "text": "faint",
+                "why": null
+              },
+              {
+                "text": "popular",
+                "why": "A popular trail would be easy to follow."
+              }
+            ],
+            "explanation": "The clue is that people could not follow it, so the trail was hard to see."
+          }
+        },
+        {
+          "title": "Four kinds of clue.",
+          "blocks": [
+            {
+              "type": "sort",
+              "title": "Which kind of clue is it?",
+              "prompt": "Look at how the sentence points to the missing word.",
+              "bins": [
+                "Restates it",
+                "Contrasts with it",
+                "Gives a cause or result"
+              ],
+              "items": [
+                {
+                  "text": "Her answer was ______: just three words.",
+                  "bin": 0,
+                  "why": "The colon explains the word. It means short."
+                },
+                {
+                  "text": "Although usually talkative, he was ______ all evening.",
+                  "bin": 1,
+                  "why": "“Although” turns it around. It means quiet."
+                },
+                {
+                  "text": "The bridge was so ______ that it was closed at once.",
+                  "bin": 2,
+                  "why": "The result tells you that it was unsafe."
+                },
+                {
+                  "text": "Unlike his ______ brother, Omar planned every detail.",
+                  "bin": 1,
+                  "why": "“Unlike” makes it the opposite of careful."
+                },
+                {
+                  "text": "The soup was ______, with almost no flavor at all.",
+                  "bin": 0,
+                  "why": "The end of the sentence says what it means."
+                },
+                {
+                  "text": "Because the evidence was ______, the judge ended the case.",
+                  "bin": 2,
+                  "why": "The result tells you that it was weak."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Colons and dashes usually restate. Although, unlike, but, and rather than contrast. So, because, and therefore show cause and result."
+            }
+          ],
+          "check": {
+            "prompt": "“Rather than ______ the new rule, the coach explained why it would help the team.” Which word fits best?",
+            "options": [
+              {
+                "text": "defending",
+                "why": "Explaining why it helps is defending it. You need a contrast."
+              },
+              {
+                "text": "announcing",
+                "why": "This does not contrast with explaining."
+              },
+              {
+                "text": "criticizing",
+                "why": null
+              }
+            ],
+            "explanation": "“Rather than” calls for the opposite of explaining why the rule helps."
+          }
+        },
+        {
+          "title": "Common words with a second meaning.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The test likes ordinary words used in a less ordinary way. Never answer from the meaning you know best. Put each choice back into the sentence."
+            },
+            {
+              "type": "table",
+              "caption": "Words that change jobs",
+              "columns": [
+                "Word",
+                "You may think of",
+                "In a formal text"
+              ],
+              "rows": [
+                [
+                  "qualify",
+                  "meet the standard",
+                  "limit or soften a claim"
+                ],
+                [
+                  "reservation",
+                  "a booked table",
+                  "a doubt"
+                ],
+                [
+                  "measured",
+                  "sized with a tool",
+                  "calm and careful"
+                ],
+                [
+                  "novel",
+                  "a long book",
+                  "new"
+                ],
+                [
+                  "yield",
+                  "let someone pass",
+                  "produce"
+                ],
+                [
+                  "check",
+                  "look at",
+                  "hold back or limit"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "“She supported the plan with one reservation: its cost.” What does “reservation” mean here?",
+            "options": [
+              {
+                "text": "A doubt",
+                "why": null
+              },
+              {
+                "text": "A booking",
+                "why": "That is the everyday meaning. A cost is not a booking."
+              },
+              {
+                "text": "A reward",
+                "why": "The cost is a worry and not a benefit."
+              }
+            ],
+            "explanation": "The colon says what it was: the cost worried her."
+          }
+        }
+      ],
+      "recap": [
+        "Cover the choices and say your own word.",
+        "Find the clue: restates, contrasts, or shows cause.",
+        "Do not trust the meaning that comes to mind first."
+      ]
+    },
+    {
+      "skillId": "rw-text-structure",
+      "minutes": 7,
+      "lead": "These questions ask what a text is doing, not what it is saying. You will label the job of each sentence and choose the answer with the right verb.",
+      "parts": [
+        {
+          "title": "Saying and doing.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“Bats sleep in the day” is what a sentence says. “It gives background” is what it does. Purpose and structure questions are always about the second one."
+            },
+            {
+              "type": "table",
+              "caption": "Common jobs",
+              "columns": [
+                "Job",
+                "What it looks like"
+              ],
+              "rows": [
+                [
+                  "Introduces a topic",
+                  "General facts before the main point"
+                ],
+                [
+                  "Makes a claim",
+                  "Something that a person could disagree with"
+                ],
+                [
+                  "Gives an example",
+                  "One case, often after “for instance”"
+                ],
+                [
+                  "Raises an objection",
+                  "“Some argue,” “but critics”"
+                ],
+                [
+                  "Explains a cause",
+                  "Why or how something happened"
+                ],
+                [
+                  "Draws a conclusion",
+                  "What the earlier sentences add up to"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "“Many people think that deserts are always hot. The Gobi, however, has freezing winters.” What does the second sentence do?",
+            "options": [
+              {
+                "text": "It describes the Gobi’s plants",
+                "why": "It says nothing about plants."
+              },
+              {
+                "text": "It corrects a common belief",
+                "why": null
+              },
+              {
+                "text": "It explains why deserts are hot",
+                "why": "It shows that a desert can be cold."
+              }
+            ],
+            "explanation": "“However” turns against what many people think, and the Gobi is the counterexample."
+          }
+        },
+        {
+          "title": "Map a whole text.",
+          "blocks": [
+            {
+              "type": "reading",
+              "text": "For a century, a certain blue pigment was thought to be lost. Painters had described it, but no recipe survived. In a recent project, chemists heated copper and sand in different amounts until one mixture matched the old descriptions. The result does not prove that ancient workers used this method, but it shows that they could have."
+            },
+            {
+              "type": "order",
+              "title": "Put the jobs in order",
+              "prompt": "Which job comes first in the text above?",
+              "steps": [
+                "Presents a mystery",
+                "Says why it was hard to solve",
+                "Describes an experiment",
+                "Says what the experiment does and does not show"
+              ],
+              "why": "An overall-structure answer lists these jobs in the same order. If a choice has them in another order, it is wrong."
+            }
+          ],
+          "check": {
+            "prompt": "Which choice best describes the overall structure of that text?",
+            "options": [
+              {
+                "text": "It describes a problem and then an effort to solve it",
+                "why": null
+              },
+              {
+                "text": "It compares two ancient recipes",
+                "why": "No recipe survived, so there is nothing to compare."
+              },
+              {
+                "text": "It makes a claim and then rejects it",
+                "why": "The last sentence limits the result. It does not reject it."
+              }
+            ],
+            "explanation": "The lost pigment is the problem, and the chemists’ project is the effort."
+          }
+        },
+        {
+          "title": "Check the verb first.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Choices for these questions begin with a verb: to argue, to describe, to criticize, to compare. The verb alone removes about half of them."
+            },
+            {
+              "type": "sort",
+              "title": "Does the text do this?",
+              "prompt": "Think about the text on the blue pigment.",
+              "bins": [
+                "Yes",
+                "No"
+              ],
+              "items": [
+                {
+                  "text": "Describe",
+                  "bin": 0,
+                  "why": "It tells what chemists did."
+                },
+                {
+                  "text": "Criticize",
+                  "bin": 1,
+                  "why": "It finds no fault with anyone."
+                },
+                {
+                  "text": "Explain",
+                  "bin": 0,
+                  "why": "It says what the result shows and does not show."
+                },
+                {
+                  "text": "Celebrate",
+                  "bin": 1,
+                  "why": "The tone is careful, not excited."
+                },
+                {
+                  "text": "Argue against a theory",
+                  "bin": 1,
+                  "why": "No theory is attacked."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "title": "Underlined sentences",
+              "text": "If the question asks about one underlined sentence, read the one before it and the one after it. The job is about how it connects them."
+            }
+          ],
+          "check": {
+            "prompt": "A text explains how a tax works, with no opinion. Which purpose can you reject by the verb alone?",
+            "options": [
+              {
+                "text": "To describe how a tax is collected",
+                "why": "Describing fits a text with no opinion."
+              },
+              {
+                "text": "To explain the steps in a process",
+                "why": "Explaining fits a text with no opinion."
+              },
+              {
+                "text": "To argue that a tax is unfair",
+                "why": null
+              }
+            ],
+            "explanation": "A text with no opinion does not argue."
+          }
+        }
+      ],
+      "recap": [
+        "Ask what the sentence does, not what it says.",
+        "Label the jobs in order, and then match the order.",
+        "Check the verb in each choice first."
+      ]
+    },
+    {
+      "skillId": "rw-cross-text",
+      "minutes": 7,
+      "lead": "Two short texts on one topic, and one question about how they relate. There are only a few on a test, and a simple note after each text makes them some of the more predictable ones.",
+      "parts": [
+        {
+          "title": "One note for each text.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Stop after Text 1 and write its claim in about five words. Then read Text 2 with one question in mind: what would this author say about that claim?"
+            },
+            {
+              "type": "reading",
+              "text": "Text 1: Homework builds discipline. Students who do some every night learn to plan their time, and that habit lasts."
+            },
+            {
+              "type": "reading",
+              "text": "Text 2: Homework can teach planning, but only when there is a reasonable amount of it. Past two hours a night, students stop planning and start copying."
+            },
+            {
+              "type": "example",
+              "title": "Take the notes",
+              "prompt": "Use the two texts above.",
+              "steps": [
+                {
+                  "move": "Text 1, in five words.",
+                  "why": "Homework teaches lasting planning habits"
+                },
+                {
+                  "move": "Text 2, about that claim.",
+                  "why": "True, but only up to a point"
+                },
+                {
+                  "move": "Name the relationship.",
+                  "why": "Text 2 agrees and adds a limit. It is not a full disagreement."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "How would the author of Text 2 most likely respond to the claim in Text 1?",
+            "options": [
+              {
+                "text": "By saying that homework has no value",
+                "why": "Text 2 says that it can teach planning."
+              },
+              {
+                "text": "By agreeing, but adding that too much homework undoes the benefit",
+                "why": null
+              },
+              {
+                "text": "By saying that discipline cannot be taught",
+                "why": "Text 2 never says this."
+              }
+            ],
+            "explanation": "The word “but” brings in the limit: only a reasonable amount."
+          }
+        },
+        {
+          "title": "Four ways two texts relate.",
+          "blocks": [
+            {
+              "type": "sort",
+              "title": "Name the relationship",
+              "prompt": "Text 1 says that city parks lower stress. What does each Text 2 do?",
+              "bins": [
+                "Agrees",
+                "Disagrees",
+                "Adds a condition"
+              ],
+              "items": [
+                {
+                  "text": "People in the study slept better after walks in the park.",
+                  "bin": 0,
+                  "why": "It is more evidence on the same side."
+                },
+                {
+                  "text": "Parks help only when people feel safe in them.",
+                  "bin": 2,
+                  "why": "It is true under one condition."
+                },
+                {
+                  "text": "Stress fell just as much for people who stayed home.",
+                  "bin": 1,
+                  "why": "If so, the park did nothing."
+                },
+                {
+                  "text": "The effect is real, but it fades within an hour.",
+                  "bin": 2,
+                  "why": "It agrees and then limits how long."
+                },
+                {
+                  "text": "The study’s park visitors were already less stressed.",
+                  "bin": 1,
+                  "why": "It gives another reason for the result."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Complete agreement is rare on the test, and so is complete disagreement. Expect “yes, but.”"
+            }
+          ],
+          "check": {
+            "prompt": "Text 1: “The new drug works.” Text 2: “The drug was tested on only 12 people.” How are they related?",
+            "options": [
+              {
+                "text": "Text 2 questions how strong the evidence for Text 1 is",
+                "why": null
+              },
+              {
+                "text": "Text 2 proves that Text 1 is false",
+                "why": "A small test is weak evidence. It does not show that the drug fails."
+              },
+              {
+                "text": "Text 2 gives an example of Text 1",
+                "why": "It points to a weakness, not an example."
+              }
+            ],
+            "explanation": "Twelve people is a small number, so the claim may be too confident."
+          }
+        },
+        {
+          "title": "Keep the authors apart.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The most tempting wrong choice has a real idea from one text and gives it to the other author. When you have picked an answer, point to the line in the correct text."
+            },
+            {
+              "type": "pair",
+              "wrong": {
+                "text": "“The author of Text 2 would say that homework builds a habit that lasts.”",
+                "why": "That is Text 1’s idea. Text 2 never says that the habit lasts."
+              },
+              "right": {
+                "text": "“The author of Text 2 would say that the benefit depends on the amount.”",
+                "why": "Point to it: “only when there is a reasonable amount of it.”"
+              }
+            }
+          ],
+          "check": {
+            "prompt": "Both homework texts would agree with which statement?",
+            "options": [
+              {
+                "text": "More homework is always better",
+                "why": "Text 2 sets a limit at two hours."
+              },
+              {
+                "text": "Homework often leads to copying",
+                "why": "Only Text 2 mentions copying."
+              },
+              {
+                "text": "Homework can help students learn to plan",
+                "why": null
+              }
+            ],
+            "explanation": "Text 1 says that students “learn to plan,” and Text 2 says that homework “can teach planning.”"
+          }
+        }
+      ],
+      "recap": [
+        "Write a five-word note after Text 1.",
+        "Expect “yes, but” more than a full disagreement.",
+        "Point to the line, and make sure that it is in the right text."
+      ]
+    },
+    {
+      "skillId": "rw-rhetorical-synthesis",
+      "minutes": 6,
+      "lead": "You see a list of notes and a goal. The notes are long, and the goal is short. Read the goal first, and these become some of the fastest points in the section.",
+      "parts": [
+        {
+          "title": "The goal is the question.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Every question of this kind says, “The student wants to…” Everything after those words is a checklist. Break it into parts, and the right answer has every part."
+            },
+            {
+              "type": "example",
+              "title": "Make a checklist",
+              "prompt": "“The student wants to compare the lengths of the two bridges.”",
+              "steps": [
+                {
+                  "move": "Part 1.",
+                  "why": "“compare”: the answer must put two things side by side."
+                },
+                {
+                  "move": "Part 2.",
+                  "why": "“lengths”: it must be about length, not age or cost."
+                },
+                {
+                  "move": "Part 3.",
+                  "why": "“the two bridges”: both have to be there."
+                },
+                {
+                  "move": "Now read the choices.",
+                  "why": "You can judge each one before you read a single note."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Goal: compare the lengths of the two bridges. Which choice does it?",
+            "options": [
+              {
+                "text": "The Alder Bridge, built in 1931, is 900 feet long.",
+                "why": "Only one bridge is here."
+              },
+              {
+                "text": "The Alder Bridge is older than the Finch Bridge.",
+                "why": "This compares ages and not lengths."
+              },
+              {
+                "text": "At 1,400 feet, the Finch Bridge is longer than the 900-foot Alder Bridge.",
+                "why": null
+              }
+            ],
+            "explanation": "It has both bridges, both lengths, and the word “longer.”"
+          }
+        },
+        {
+          "title": "Know what each goal looks like.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Goal words and what to look for",
+              "columns": [
+                "The goal says",
+                "Look for"
+              ],
+              "rows": [
+                [
+                  "emphasize a similarity",
+                  "both, like, also, share"
+                ],
+                [
+                  "emphasize a difference",
+                  "but, while, unlike, whereas"
+                ],
+                [
+                  "introduce to an audience unfamiliar with it",
+                  "a short explanation of who or what it is"
+                ],
+                [
+                  "present the study and its findings",
+                  "what was done and what was found"
+                ],
+                [
+                  "give an example",
+                  "one case, with a name or a number"
+                ],
+                [
+                  "make a generalization",
+                  "a statement about the whole group"
+                ]
+              ]
+            },
+            {
+              "type": "sort",
+              "title": "Which goal does it meet?",
+              "prompt": "Notes: two composers from Ohio, Ines Vale and Tom Roe (invented for practice).",
+              "bins": [
+                "Similarity",
+                "Difference",
+                "Introduction"
+              ],
+              "items": [
+                {
+                  "text": "Both Vale and Roe were born in Ohio.",
+                  "bin": 0,
+                  "why": "“Both” shows what they share."
+                },
+                {
+                  "text": "Vale wrote operas, while Roe wrote only songs.",
+                  "bin": 1,
+                  "why": "“While” sets them against each other."
+                },
+                {
+                  "text": "Ines Vale was an Ohio composer known for her operas.",
+                  "bin": 2,
+                  "why": "It tells a new reader who she was."
+                },
+                {
+                  "text": "Like Vale, Roe taught himself the piano.",
+                  "bin": 0,
+                  "why": "“Like” shows what they share."
+                },
+                {
+                  "text": "Unlike Roe, Vale worked with an orchestra.",
+                  "bin": 1,
+                  "why": "“Unlike” shows a difference."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Goal: introduce Ines Vale to an audience unfamiliar with her. Which is best?",
+            "options": [
+              {
+                "text": "Vale’s third opera was longer than her second.",
+                "why": "A new reader does not yet know who she is."
+              },
+              {
+                "text": "Ines Vale, a composer from Ohio, wrote operas about farm life.",
+                "why": null
+              },
+              {
+                "text": "Unlike Roe, Vale wrote operas.",
+                "why": "This needs a reader who already knows both."
+              }
+            ],
+            "explanation": "It says who she was and what she did."
+          }
+        },
+        {
+          "title": "Audience is part of the goal.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If the audience already knows the subject, the answer should not explain it again. If the audience does not, the answer must. It is a small word in the question, and it decides between two good choices."
+            },
+            {
+              "type": "pair",
+              "wrong": {
+                "text": "For readers who know the kakapo: “The kakapo, a flightless parrot from New Zealand, has recovered to over 200 birds.”",
+                "why": "They already know what a kakapo is, so the description is wasted."
+              },
+              "right": {
+                "text": "For readers who know the kakapo: “The kakapo has recovered to over 200 birds.”",
+                "why": "It goes straight to the news."
+              }
+            }
+          ],
+          "check": {
+            "prompt": "Goal: tell an audience familiar with the kakapo about its recovery. What should you reject?",
+            "options": [
+              {
+                "text": "A choice that explains what a kakapo is",
+                "why": null
+              },
+              {
+                "text": "A choice that gives the number of birds",
+                "why": "That number is the news about the recovery."
+              },
+              {
+                "text": "A choice that leaves out the bird’s home country",
+                "why": "A familiar audience already knows it."
+              }
+            ],
+            "explanation": "A familiar audience does not need the explanation."
+          }
+        }
+      ],
+      "recap": [
+        "Goal first, choices second, notes last.",
+        "Turn the goal into a checklist, and find the choice with every part.",
+        "Familiar audience: skip the explanation. Unfamiliar: include it."
+      ]
+    },
+    {
+      "skillId": "rw-transitions",
+      "minutes": 7,
+      "lead": "A transition is a sign on the road between two sentences. Work out where the road goes, and only one sign will fit.",
+      "parts": [
+        {
+          "title": "Two sentences, one relationship.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Cover the choices. Read the sentence before the blank and the sentence after it. Say in plain words how the second relates to the first: but, so, also, for example, or then."
+            },
+            {
+              "type": "example",
+              "title": "Say it plainly",
+              "prompt": "The factory cut its water use by half. ______ its costs fell by a third.",
+              "steps": [
+                {
+                  "move": "Sentence 1.",
+                  "why": "It uses less water."
+                },
+                {
+                  "move": "Sentence 2.",
+                  "why": "It spends less."
+                },
+                {
+                  "move": "In plain words.",
+                  "why": "“so”: the first led to the second."
+                },
+                {
+                  "move": "Match.",
+                  "why": "As a result, consequently, or therefore. Not however, and not for example."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "“Most ferns grow in shade. ______ a few kinds live in full desert sun.” Which fits?",
+            "options": [
+              {
+                "text": "Therefore,",
+                "why": "Living in the sun is not a result of growing in shade."
+              },
+              {
+                "text": "Similarly,",
+                "why": "Sun and shade are opposites."
+              },
+              {
+                "text": "However,",
+                "why": null
+              }
+            ],
+            "explanation": "The second sentence goes against the first, so the plain word is “but.”"
+          }
+        },
+        {
+          "title": "The families.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If two choices mean the same thing, neither can be right, because there is only one answer. Knowing the families lets you cross out two at once."
+            },
+            {
+              "type": "table",
+              "caption": "Same family, same job",
+              "columns": [
+                "Plain word",
+                "Family"
+              ],
+              "rows": [
+                [
+                  "but",
+                  "however, nevertheless, still, by contrast, on the other hand"
+                ],
+                [
+                  "so",
+                  "therefore, thus, consequently, as a result, accordingly"
+                ],
+                [
+                  "also",
+                  "moreover, furthermore, in addition, similarly, likewise"
+                ],
+                [
+                  "for example",
+                  "for instance, specifically, in particular"
+                ],
+                [
+                  "then",
+                  "next, subsequently, later, finally, meanwhile"
+                ],
+                [
+                  "in other words",
+                  "that is, in short, in sum"
+                ]
+              ]
+            },
+            {
+              "type": "sort",
+              "title": "Which family?",
+              "prompt": "Say the plain word first.",
+              "bins": [
+                "but",
+                "so",
+                "also",
+                "for example"
+              ],
+              "items": [
+                {
+                  "text": "consequently",
+                  "bin": 1,
+                  "why": "It means as a result."
+                },
+                {
+                  "text": "nevertheless",
+                  "bin": 0,
+                  "why": "It means in spite of that."
+                },
+                {
+                  "text": "moreover",
+                  "bin": 2,
+                  "why": "It adds another point."
+                },
+                {
+                  "text": "for instance",
+                  "bin": 3,
+                  "why": "It gives one case."
+                },
+                {
+                  "text": "thus",
+                  "bin": 1,
+                  "why": "It gives a result."
+                },
+                {
+                  "text": "likewise",
+                  "bin": 2,
+                  "why": "It adds something that is alike."
+                },
+                {
+                  "text": "by contrast",
+                  "bin": 0,
+                  "why": "It sets two things against each other."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "The choices are thus, therefore, however, and as a result. What do you know before reading?",
+            "options": [
+              {
+                "text": "The answer is “however”",
+                "why": null
+              },
+              {
+                "text": "The answer is “thus”",
+                "why": "Three choices mean “so.” They cannot all be right, so none is."
+              },
+              {
+                "text": "Nothing yet",
+                "why": "Look for choices that mean the same thing."
+              }
+            ],
+            "explanation": "Three belong to the “so” family. Only “however” is different. Still read the text to make sure."
+          }
+        },
+        {
+          "title": "The close ones.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Hard questions use transitions that are nearly right. A few pairs are worth learning."
+            },
+            {
+              "type": "table",
+              "caption": "Easy to mix up",
+              "columns": [
+                "Word",
+                "Use it when"
+              ],
+              "rows": [
+                [
+                  "specifically",
+                  "the second sentence gives the exact detail of the first"
+                ],
+                [
+                  "for example",
+                  "the second sentence gives one case of many"
+                ],
+                [
+                  "still, nevertheless",
+                  "the second is true in spite of the first"
+                ],
+                [
+                  "by contrast",
+                  "two different things are being compared"
+                ],
+                [
+                  "instead",
+                  "one thing happened in place of another"
+                ],
+                [
+                  "meanwhile",
+                  "both happened at the same time"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "wrong": {
+                "text": "“The team did not fly home. By contrast, it took a train.”",
+                "why": "Nothing is being compared. One plan took the place of another."
+              },
+              "right": {
+                "text": "“The team did not fly home. Instead, it took a train.”",
+                "why": "“Instead” is for one thing in place of another."
+              }
+            }
+          ],
+          "check": {
+            "prompt": "“The committee studied three designs. ______ it chose the smallest one.” Which fits best?",
+            "options": [
+              {
+                "text": "For example,",
+                "why": "The choice is not one case of studying."
+              },
+              {
+                "text": "Ultimately,",
+                "why": null
+              },
+              {
+                "text": "Nevertheless,",
+                "why": "Choosing one is the expected end of studying them."
+              }
+            ],
+            "explanation": "The second sentence is where the process ended."
+          }
+        }
+      ],
+      "recap": [
+        "Read both sentences, and say but, so, also, or for example.",
+        "Two choices from one family are both wrong.",
+        "“Instead” replaces. “By contrast” compares. “Still” means in spite of that."
+      ]
+    },
+    {
+      "skillId": "rw-boundaries",
+      "minutes": 9,
+      "lead": "Punctuation questions look like matters of taste. They are not. Each mark has a rule about what may stand on its left and on its right.",
+      "parts": [
+        {
+          "title": "Can it stand alone?",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A complete sentence has a subject and a verb, and it does not begin with a word that makes it depend on something else, such as because, although, when, or which. Test each side of the blank."
+            },
+            {
+              "type": "sort",
+              "title": "Complete, or not?",
+              "prompt": "Could it stand alone with a period?",
+              "bins": [
+                "Complete",
+                "Not complete"
+              ],
+              "items": [
+                {
+                  "text": "The rain stopped",
+                  "bin": 0,
+                  "why": "It has a subject and a verb, and nothing makes it depend on another part."
+                },
+                {
+                  "text": "When the rain stopped",
+                  "bin": 1,
+                  "why": "“When” makes you wait for the rest."
+                },
+                {
+                  "text": "Which surprised everyone",
+                  "bin": 1,
+                  "why": "“Which” attaches it to something before it."
+                },
+                {
+                  "text": "It surprised everyone",
+                  "bin": 0,
+                  "why": "“It” is the subject, and “surprised” is the verb."
+                },
+                {
+                  "text": "The painter, known for her murals",
+                  "bin": 1,
+                  "why": "There is no main verb. What did the painter do?"
+                },
+                {
+                  "text": "However, the show went on",
+                  "bin": 0,
+                  "why": "“However” does not make it depend on another sentence."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which one is a complete sentence?",
+            "options": [
+              {
+                "text": "Because the bridge was closed",
+                "why": "“Because” leaves you waiting for the rest."
+              },
+              {
+                "text": "The bridge closing for repairs",
+                "why": "“Closing” alone is not a main verb."
+              },
+              {
+                "text": "The bridge was closed",
+                "why": null
+              }
+            ],
+            "explanation": "It has a subject, “the bridge,” and a full verb, “was closed.”"
+          }
+        },
+        {
+          "title": "Join two sentences.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Two complete sentences: what may go between them",
+              "columns": [
+                "Mark",
+                "Allowed?",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "Period",
+                  "Yes",
+                  "It rained. We stayed in."
+                ],
+                [
+                  "Semicolon",
+                  "Yes",
+                  "It rained; we stayed in."
+                ],
+                [
+                  "Comma + and, but, so, or, yet",
+                  "Yes",
+                  "It rained, so we stayed in."
+                ],
+                [
+                  "Colon",
+                  "Yes, if the second explains the first",
+                  "We had one choice: we stayed in."
+                ],
+                [
+                  "Comma alone",
+                  "Never",
+                  "✗ It rained, we stayed in."
+                ],
+                [
+                  "Nothing",
+                  "Never",
+                  "✗ It rained we stayed in."
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "title": "A useful shortcut",
+              "text": "A period and a semicolon do the same job on this test. If two choices differ only in that way, neither is the answer."
+            }
+          ],
+          "check": {
+            "prompt": "“The comet was bright ______ people stopped their cars to watch.” Which joins these correctly?",
+            "options": [
+              {
+                "text": "bright, people",
+                "why": "A comma alone cannot join two complete sentences."
+              },
+              {
+                "text": "bright; people",
+                "why": null
+              },
+              {
+                "text": "bright people",
+                "why": "This runs them together."
+              }
+            ],
+            "explanation": "Both sides can stand alone, so a semicolon works."
+          }
+        },
+        {
+          "title": "Extra information needs a matching pair.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If you can lift a phrase out and the sentence still works, it is extra. Put the same mark on both sides: two commas, two dashes, or two parentheses. Never mix them."
+            },
+            {
+              "type": "pair",
+              "wrong": {
+                "text": "“The mayor, a former teacher — visited the school.”",
+                "why": "It opens with a comma and closes with a dash."
+              },
+              "right": {
+                "text": "“The mayor, a former teacher, visited the school.”",
+                "why": "Lift it out: “The mayor visited the school.” It still works."
+              }
+            },
+            {
+              "type": "callout",
+              "title": "When not to use commas",
+              "text": "If the words tell you which one, they are not extra. In “the poet Rita Dove read,” the name says which poet, so there are no commas. In “My oldest brother, Sam, read,” there is only one oldest brother, so the name is extra."
+            }
+          ],
+          "check": {
+            "prompt": "“The museum’s newest room ______ is open to visitors.” The missing part is “a gallery of maps,” and it is extra. Which is correct?",
+            "options": [
+              {
+                "text": "room, a gallery of maps, is",
+                "why": null
+              },
+              {
+                "text": "room, a gallery of maps is",
+                "why": "The extra part needs a comma on both sides."
+              },
+              {
+                "text": "room a gallery of maps, is",
+                "why": "The extra part needs a comma on both sides."
+              }
+            ],
+            "explanation": "Lift out the extra part, and “The museum’s newest room is open to visitors” still works."
+          }
+        },
+        {
+          "title": "Colons, and marks that do not belong.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A colon needs a complete sentence before it. After it, anything goes: a list, one word, or another sentence. And no single mark should come between a subject and its verb, or between a verb and its object."
+            },
+            {
+              "type": "pair",
+              "wrong": {
+                "text": "“The kit includes: a rope, a map, and a light.”",
+                "why": "“The kit includes” is not complete. The colon cuts the verb off from its object."
+              },
+              "right": {
+                "text": "“The kit includes three things: a rope, a map, and a light.”",
+                "why": "Now the part before the colon can stand alone."
+              }
+            }
+          ],
+          "check": {
+            "prompt": "Which sentence uses punctuation correctly?",
+            "options": [
+              {
+                "text": "The scientists who found the cave, returned in May.",
+                "why": "One comma stands between the subject and its verb."
+              },
+              {
+                "text": "The scientists found: a cave, a river, and a lake.",
+                "why": "“The scientists found” is not complete."
+              },
+              {
+                "text": "The scientists found one more thing: a cave.",
+                "why": null
+              }
+            ],
+            "explanation": "“The scientists found one more thing” can stand alone, so the colon is allowed."
+          }
+        }
+      ],
+      "recap": [
+        "Test each side: can it stand alone?",
+        "Two sentences: period, semicolon, or comma with and, but, so.",
+        "Extra information gets the same mark on both sides."
+      ]
+    },
+    {
+      "skillId": "rw-form-structure-sense",
+      "minutes": 9,
+      "lead": "Verbs, pronouns, apostrophes, and phrases that must sit next to the right word. The choices tell you which rule is being tested, so look at them first.",
+      "parts": [
+        {
+          "title": "Match the verb to its subject.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A singular subject takes a singular verb: the box is, the boxes are. The test puts other nouns in between to distract you. Cross out everything between the subject and the verb, and read what is left."
+            },
+            {
+              "type": "example",
+              "title": "Cross it out",
+              "prompt": "The list of the museum’s oldest paintings and drawings (is / are) on the wall.",
+              "steps": [
+                {
+                  "move": "Find the verb.",
+                  "why": "is or are"
+                },
+                {
+                  "move": "Ask who or what.",
+                  "why": "What is on the wall? The list."
+                },
+                {
+                  "move": "Cross out the middle.",
+                  "why": "Without “of the museum’s oldest paintings and drawings,” it says “The list … on the wall.”"
+                },
+                {
+                  "move": "Choose.",
+                  "why": "“List” is singular, so the verb is “is.”"
+                }
+              ]
+            },
+            {
+              "type": "sort",
+              "title": "Singular or plural?",
+              "prompt": "Which verb does the subject need?",
+              "bins": [
+                "is",
+                "are"
+              ],
+              "items": [
+                {
+                  "text": "Each of the players ___ ready",
+                  "bin": 0,
+                  "why": "“Each” is singular. “Of the players” is in the middle."
+                },
+                {
+                  "text": "The players on the team ___ ready",
+                  "bin": 1,
+                  "why": "The subject is “players.”"
+                },
+                {
+                  "text": "Neither of the answers ___ right",
+                  "bin": 0,
+                  "why": "“Neither” is singular."
+                },
+                {
+                  "text": "Maya and her sister ___ here",
+                  "bin": 1,
+                  "why": "Two people joined by “and” are plural."
+                },
+                {
+                  "text": "There ___ three reasons",
+                  "bin": 1,
+                  "why": "The subject comes after the verb: “reasons.”"
+                },
+                {
+                  "text": "The team ___ on the bus",
+                  "bin": 0,
+                  "why": "One team is singular in American English."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "“The effects of the storm on the coastal town ______ still visible.”",
+            "options": [
+              {
+                "text": "is",
+                "why": "The subject is “effects,” not “town” or “storm.”"
+              },
+              {
+                "text": "are",
+                "why": null
+              },
+              {
+                "text": "has been",
+                "why": "This is singular too."
+              }
+            ],
+            "explanation": "Cross out the middle: “The effects are still visible.”"
+          }
+        },
+        {
+          "title": "Verb tense follows the time.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Look for a clue about time, such as a year, “since,” or “by the time.” Then match the verbs nearby. Do not switch tense without a reason."
+            },
+            {
+              "type": "table",
+              "caption": "Clues and tenses",
+              "columns": [
+                "Clue",
+                "Tense",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "In 1912, last year",
+                  "Simple past",
+                  "The ship sank in 1912."
+                ],
+                [
+                  "Since 1990, for ten years",
+                  "Present perfect",
+                  "She has lived here since 1990."
+                ],
+                [
+                  "By the time it ended",
+                  "Past perfect",
+                  "By then, we had left."
+                ],
+                [
+                  "Facts, and what books say",
+                  "Present",
+                  "In the novel, Ana leaves home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "“Since it opened in 2010, the center ______ more than a million visitors.”",
+            "options": [
+              {
+                "text": "welcomes",
+                "why": "“Since” reaches from the past until now."
+              },
+              {
+                "text": "had welcomed",
+                "why": "This stops at some point in the past."
+              },
+              {
+                "text": "has welcomed",
+                "why": null
+              }
+            ],
+            "explanation": "“Since 2010” covers past time up to now, so use “has” with the verb."
+          }
+        },
+        {
+          "title": "The next noun must be the one doing it.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "When a sentence opens with a describing phrase, the noun right after the comma is the one being described. Ask who or what is doing it, and make sure that it comes next."
+            },
+            {
+              "type": "pair",
+              "wrong": {
+                "text": "“Walking to school, the rain soaked Leo.”",
+                "why": "The rain was not walking to school."
+              },
+              "right": {
+                "text": "“Walking to school, Leo was soaked by the rain.”",
+                "why": "Leo was walking, and Leo comes right after the comma."
+              }
+            }
+          ],
+          "check": {
+            "prompt": "“Trained as an engineer, ______” Which choice completes the sentence?",
+            "options": [
+              {
+                "text": "Amara Obi designed sets that could fold in half.",
+                "why": null
+              },
+              {
+                "text": "the sets that Amara Obi designed could fold in half.",
+                "why": "The sets were not trained as an engineer."
+              },
+              {
+                "text": "Amara Obi’s sets could fold in half.",
+                "why": "The noun here is “sets.” “Amara Obi’s” only says whose they are."
+              }
+            ],
+            "explanation": "Amara Obi was trained as an engineer, so her name comes right after the comma."
+          }
+        },
+        {
+          "title": "Pronouns and apostrophes.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A pronoun must match the noun it stands for. An apostrophe in a noun shows that something belongs to it. But possessive pronouns, such as its, their, and whose, never have one."
+            },
+            {
+              "type": "table",
+              "caption": "Sound the same, mean different things",
+              "columns": [
+                "Write",
+                "When you mean"
+              ],
+              "rows": [
+                [
+                  "its",
+                  "belonging to it"
+                ],
+                [
+                  "it’s",
+                  "it is, or it has"
+                ],
+                [
+                  "their",
+                  "belonging to them"
+                ],
+                [
+                  "they’re",
+                  "they are"
+                ],
+                [
+                  "the artist’s work",
+                  "one artist"
+                ],
+                [
+                  "the artists’ work",
+                  "two or more artists"
+                ],
+                [
+                  "the artists work",
+                  "no apostrophe: the artists do some work"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "title": "Read it out",
+              "text": "Say “it is” in place of the word. If the sentence still makes sense, write it’s. If not, write its."
+            }
+          ],
+          "check": {
+            "prompt": "“The two ______ paintings hang side by side.” Each painting is by a different sister.",
+            "options": [
+              {
+                "text": "sister’s",
+                "why": "This means one sister."
+              },
+              {
+                "text": "sisters’",
+                "why": null
+              },
+              {
+                "text": "sisters",
+                "why": "Something belongs to them, so an apostrophe is needed."
+              }
+            ],
+            "explanation": "There are two sisters, so write the plural first and then add the apostrophe."
+          }
+        }
+      ],
+      "recap": [
+        "Look at what changes in the choices. That is the rule being tested.",
+        "Cross out the words between the subject and the verb.",
+        "After an opening phrase and a comma, the doer comes next."
+      ]
+    }
+  ]
+}

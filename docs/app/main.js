@@ -427,6 +427,7 @@ async function selectPage(route, data, generation) {
     const { testPrepIndexPage, testPrepTestPage, enhanceTestPage } =
       await import("./test-prep/views.js");
     const { createProgressStore } = await import("./test-prep/progress.js");
+    const { createLessonStore } = await import("./test-prep/lesson-progress.js");
     if (generation !== routeGeneration) return null;
     const store = createProgressStore();
     let transfer = {};
@@ -437,6 +438,7 @@ async function selectPage(route, data, generation) {
         testPrepTestPage({
           ...data,
           progress: store.value,
+          lessons: createLessonStore().value,
           now: store.now(),
           transfer,
         });
@@ -448,13 +450,27 @@ async function selectPage(route, data, generation) {
       selected.html = () => testPrepIndexPage(data);
     }
   } else if (route.type === "test-skill") {
-    const { createSkillPage } = await import("./test-prep/skill.js");
+    const [{ createSkillPage }, extra] = await Promise.all([
+      import("./test-prep/skill.js"),
+      content.testLesson(data.test, route.params.get("skill")),
+    ]);
     if (generation !== routeGeneration) return null;
-    const skill = createSkillPage({ ...data, params: route.params, repaint });
+    const skill = createSkillPage({ ...data, ...extra, params: route.params, repaint });
     selected.title = skill.title;
-    selected.description = `How to recognize and solve ${skill.title} questions, with a worked example.`;
+    selected.description = `A lesson on ${skill.title}: short sections, worked examples, and a quiz.`;
     selected.html = skill.page;
     selected.enhance = skill.enhance;
+  } else if (route.type === "test-learn") {
+    const { learnPage } = await import("./test-prep/learn.js");
+    const { createLessonStore } = await import("./test-prep/lesson-progress.js");
+    const { createProgressStore } = await import("./test-prep/progress.js");
+    if (generation !== routeGeneration) return null;
+    const lessons = createLessonStore();
+    const progress = createProgressStore();
+    selected.title = `Learn · ${data.test.title}`;
+    selected.description = `A short lesson for every skill on the ${data.test.title}, each with checks and a quiz.`;
+    selected.html = () =>
+      learnPage({ ...data, lessons: lessons.value, progress: progress.value });
   } else if (route.type === "test-kinds") {
     const { createMethodDrill } = await import("./test-prep/methods.js");
     if (generation !== routeGeneration) return null;
@@ -773,6 +789,7 @@ async function render(focus = false) {
             "test-prep",
             "test-practice",
             "test-skill",
+            "test-learn",
             "test-words",
             "test-kinds",
           ].includes(route.type),

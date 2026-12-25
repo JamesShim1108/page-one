@@ -82,6 +82,7 @@ export function createContentStore({ fetchJson = readJson } = {}) {
       return { courses };
     if (type === "test-prep") return id ? testPracticePage(id) : testPrepPage();
     if (type === "test-skill") return testSkillPage(id);
+    if (type === "test-learn") return id ? testPrepPage(id) : null;
     if (type === "test-words") return testWordsPage(id);
     if (type === "test-kinds") return testKindsPage(id);
     if (type === "test-practice") return testPracticePage(id);
@@ -159,6 +160,22 @@ export function createContentStore({ fetchJson = readJson } = {}) {
     if (!page?.test) return null;
     const { guides } = await load("test-prep/guides.json");
     return { ...page, guides };
+  }
+
+  // One skill's lesson and the questions for its quiz.
+  async function testLesson(test, skillId) {
+    const section = test.sections.find((entry) =>
+      entry.domains.some((domain) => domain.skills.some((skill) => skill.id === skillId)),
+    );
+    if (!section) return { lesson: null, items: [] };
+    const [{ lessons }, bank] = await Promise.all([
+      load(`test-prep/lessons/${section.id}.json`),
+      section.bankPath ? load(section.bankPath) : { items: [] },
+    ]);
+    return {
+      lesson: lessons.find((entry) => entry.skillId === skillId) || null,
+      items: bank.items,
+    };
   }
 
   async function testKindsPage(testId = "") {
@@ -256,6 +273,7 @@ export function createContentStore({ fetchJson = readJson } = {}) {
     catalog,
     page,
     testPrepBank,
+    testLesson,
     sessionData,
     sessionContent,
     searchIndexes,

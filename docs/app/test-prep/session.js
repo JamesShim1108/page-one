@@ -3,6 +3,7 @@
 //   smart:    a short mixed set chosen from the student's progress
 //   missed:   questions last answered incorrectly
 //   endless:  generated math questions for one skill, until the student stops
+//   random:   any question on the test, checked as soon as a choice is tapped
 //   module:   a timed set drawn by the test's domain mix, scored at the end
 // Answers live in this tab only. What each answer says about a skill is saved by
 // progress.js in this browser.
@@ -24,6 +25,13 @@ import {
 } from "./progress.js";
 import { buildSmartSet, REASON_LABELS, SMART_SIZES, testSkills } from "./smart-set.js";
 import { generateForSkill, templatesFor } from "./generators.js";
+import {
+  filterBar,
+  filterQuery,
+  pickRandom,
+  randomTally,
+  readFilters,
+} from "./random-problem.js";
 import {
   drawModule,
   formatClock,
@@ -87,7 +95,9 @@ function reviewState(item, response) {
   };
 }
 
-const LIVE_MODES = ["smart", "missed", "endless"];
+const LIVE_MODES = ["smart", "missed", "endless", "random"];
+// A tap or a click checks a random problem at once. Arrow keys only move the choice.
+const TAP_MS = 800;
 
 export function createTestPrepSession({
   testPrep,
@@ -105,6 +115,13 @@ export function createTestPrepSession({
   const wanted = params.get("mode");
   const mode = wanted === "module" ? "module" : "practice";
   const kind = LIVE_MODES.includes(wanted) ? wanted : "scope";
+  // These two go on until the student stops, one new question at a time.
+  const unending = kind === "endless" || kind === "random";
+  let filters = readFilters(test, {
+    section: params.get("section"),
+    skill: params.get("skill"),
+    level: params.get("level"),
+  });
   const skillsById = new Map(testSkills(test).map((skill) => [skill.id, skill]));
   const byId = new Map(items.map((item) => [item.id, item]));
   const label =
@@ -117,7 +134,9 @@ export function createTestPrepSession({
           )
         : kind === "missed"
           ? "Missed questions"
-          : scopeLabel(test, scope);
+          : kind === "random"
+            ? "Random problem"
+            : scopeLabel(test, scope);
   const section = test.sections.find((entry) => entry.id === scope.section);
   let pendingFocus = "";
 
@@ -132,8 +151,23 @@ export function createTestPrepSession({
     if (item) byId.set(item.id, item);
     return item;
   }
+  function nextRandom(shownIds) {
+    const next = pickRandom({
+      items,
+      test,
+      filters,
+      shown: shownIds,
+      progress: progress.value,
+      canGenerate: (skillId) => templatesFor(skillId, test.id).length > 0,
+    });
+    return next?.generate ? newQuestion(next.generate)?.id : next?.id;
+  }
   function pickIds() {
     if (mode === "module") return [];
+    if (kind === "random") {
+      const first = nextRandom([]);
+      return first ? [first] : [];
+    }
     if (kind === "smart") {
       const size = Number(params.get("size"));
       const set = buildSmartSet({
@@ -332,6 +366,8 @@ export function createTestPrepSession({
   }
 
   function progressBar() {
+    if (kind === "random")
+      return `${filterBar(test, items, filters)}${randomTally(ids.filter((id) => states.get(id).checked).map((id) => states.get(id).result?.correct === true))}`;
     if (kind === "endless") {
       const checked = [...states.values()].filter((entry) => entry.checked);
       const right = checked.filter((entry) => entry.result?.correct).length;
@@ -351,6 +387,8 @@ export function createTestPrepSession({
   }
 
   function practiceActive() {
+    if (!ids.length && kind === "random")
+      return `${filterBar(test, items, filters)}<section class="empty-state"><h2>No problems match.</h2><p>Choose another level or skill.</p></section>`;
     if (!ids.length) return emptyPractice();
     const item = current();
     const state = states.get(item.id);
@@ -358,23 +396,24 @@ export function createTestPrepSession({
     const last = index === ids.length - 1;
     const previous = index > 0 ? button("prev", "Previous", { secondary: true }) : "";
     const forward =
-      kind === "endless" && last
-        ? `${button("finish", "Stop here", { secondary: true })}${button("more", `Next question ${arrow}`)}`
+      unending && last
+        ? `${button("finish", "Stop here", { secondary: true })}${button("more", `${kind === "random" ? "Next" : "Next question"} ${arrow}`)}`
         : last
           ? button("finish", `See results ${arrow}`)
           : button("next", `Next ${arrow}`);
     const skip =
-      kind === "endless"
+      unending && last
         ? button("more", "Skip", { secondary: true })
         : button(last ? "finish" : "next", last ? "Finish" : "Skip", { secondary: true });
     const footer = state.checked
       ? `${previous}${forward}`
-      : `${kind === "endless" ? "" : previous}${skip}`;
+      : `${unending ? "" : previous}${skip}`;
     const guess = `<label class="tp-guess"><input type="checkbox" data-tp-guess ${guesses.has(item.id) ? "checked" : ""}> I’m guessing</label>`;
     return `${progressBar()}
       ${itemView(item, state, {
         number: index + 1,
-        total: kind === "endless" ? null : ids.length,
+        total: unending ? null : ids.length,
+        instant: kind === "random",
         footer,
         tag: item.generated ? "New numbers" : REASON_LABELS[reasons[item.id]] || "",
         before: guess,
@@ -410,7 +449,7 @@ export function createTestPrepSession({
   }
 
   function practiceResults() {
-    const shown = kind === "endless" ? ids.filter((id) => states.get(id).checked) : ids;
+    const shown = unending ? ids.filter((id) => states.get(id).checked) : ids;
     const set = shown.map((id) => byId.get(id));
     const checkedResponses = Object.fromEntries(
       shown.map((id) => [id, states.get(id).checked ? states.get(id).response : ""]),
@@ -478,10 +517,18 @@ export function createTestPrepSession({
       return focusAfter(QUESTION_TOP);
     }
     if (action === "more" || action === "similar") {
-      const item = newQuestion(current().skillId);
-      if (!item) return undefined;
-      ids = [...ids.slice(0, index + 1), item.id, ...ids.slice(index + 1)];
-      states.set(item.id, retry());
+      const id =
+        action === "more" && kind === "random"
+          ? nextRandom(ids)
+          : newQuestion(current().skillId)?.id;
+      if (!id) return undefined;
+      // A skipped problem leaves the list, so it can come up again later.
+      const kept =
+        kind === "random" ? ids.filter((entry) => states.get(entry).checked) : ids;
+      const at = kind === "random" ? kept.length : index + 1;
+      ids = [...kept.slice(0, at), id, ...kept.slice(at)];
+      index = at - 1;
+      states.set(id, retry());
       index += 1;
       return focusAfter(QUESTION_TOP);
     }
@@ -520,6 +567,44 @@ export function createTestPrepSession({
     return undefined;
   }
 
+  function setFilter(name, value) {
+    // Choosing another section clears a skill that belongs to the old one.
+    filters = readFilters(test, {
+      ...filters,
+      ...(name === "section" ? { skill: "" } : {}),
+      [name]: value,
+    });
+    globalThis.history?.replaceState?.(
+      null,
+      "",
+      `#/test-practice/${test.id}?${filterQuery(filters)}`,
+    );
+    const kept = ids.filter((id) => states.get(id)?.checked);
+    const next = nextRandom(kept);
+    ids = next ? [...kept, next] : [];
+    index = Math.max(0, ids.length - 1);
+    if (next) states.set(next, retry());
+  }
+
+  // Checks the question on screen and saves what it says about the skill.
+  function grade(id) {
+    const next = check(byId.get(id), states.get(id));
+    states.set(id, next);
+    if (next.checked) {
+      // Only the first try is timed. A retry starts from the explanation.
+      const time = seconds.has(id) ? null : (Date.now() - shown.at) / 1000;
+      if (time) seconds.set(id, time);
+      const { skillId } = byId.get(id);
+      progress.record(byId.get(id), {
+        correct: next.result.correct,
+        guessed: guesses.has(id),
+        seconds: time,
+        sectionId: skillsById.get(skillId)?.sectionId,
+      });
+    }
+    return next.checked;
+  }
+
   function enhance() {
     const root = document.getElementById("main");
     if (!root) return () => {};
@@ -541,11 +626,23 @@ export function createTestPrepSession({
       const header = document.querySelector(".site-header")?.offsetHeight || 0;
       const opens = [QUESTION_TOP, "#tp-results-title", "#tp-review-title", "h1"];
       const lowest = window.innerHeight * (opens.includes(pendingFocus) ? 0.6 : 0.95);
-      if (target && (top < header + 12 || top > lowest))
+      // An explanation opens in the middle of the screen, with the choices still in view.
+      if (pendingFocus === ".answer-feedback" && top > window.innerHeight * 0.55)
+        window.scrollTo({ top: window.scrollY + top - window.innerHeight * 0.45 });
+      else if (target && (top < header + 12 || top > lowest))
         window.scrollTo({ top: window.scrollY + top - header - 28 });
       pendingFocus = "";
     }
+    let tappedAt = 0;
+    const onPointer = () => (tappedAt = Date.now());
     const onClick = (event) => {
+      const chip = event.target.closest?.("button[data-tp-filter]");
+      if (chip) {
+        setFilter(chip.dataset.tpFilter, chip.dataset.value);
+        return focusAfter(
+          `[data-tp-filter="section"][data-value="${CSS.escape(chip.dataset.value)}"]`,
+        );
+      }
       const target = event.target.closest?.("[data-tp-session]");
       const why = event.target.closest?.("[data-tp-why]");
       if (why) {
@@ -559,6 +656,11 @@ export function createTestPrepSession({
       }
     };
     const onChange = (event) => {
+      if (event.target.matches?.("select[data-tp-filter]")) {
+        const name = event.target.dataset.tpFilter;
+        setFilter(name, event.target.value);
+        return focusAfter(`select[data-tp-filter="${name}"]`);
+      }
       if (event.target.matches?.('[data-tp-session-toggle="timed"]')) {
         timed = event.target.checked;
         return;
@@ -573,6 +675,8 @@ export function createTestPrepSession({
       if (mode === "module") responses[id] = event.target.value;
       else {
         states.set(id, respond(event.target.value));
+        if (kind === "random" && Date.now() - tappedAt < TAP_MS && grade(id))
+          return focusAfter(".answer-feedback");
         focusAfter(`[data-tp-choice][value="${CSS.escape(event.target.value)}"]`);
       }
     };
@@ -603,22 +707,9 @@ export function createTestPrepSession({
         return;
       }
       const id = ids[index];
-      const next = check(byId.get(id), states.get(id));
-      states.set(id, next);
-      if (next.checked) {
-        // Only the first try is timed. A retry starts from the explanation.
-        const time = seconds.has(id) ? null : (Date.now() - shown.at) / 1000;
-        if (time) seconds.set(id, time);
-        const { skillId } = byId.get(id);
-        progress.record(byId.get(id), {
-          correct: next.result.correct,
-          guessed: guesses.has(id),
-          seconds: time,
-          sectionId: skillsById.get(skillId)?.sectionId,
-        });
-      }
-      focusAfter(next.checked ? ".answer-feedback" : "[data-tp-entry]");
+      focusAfter(grade(id) ? ".answer-feedback" : "[data-tp-entry]");
     };
+    root.addEventListener("pointerup", onPointer);
     root.addEventListener("click", onClick);
     root.addEventListener("change", onChange);
     root.addEventListener("input", onInput);
@@ -651,6 +742,7 @@ export function createTestPrepSession({
       window.removeEventListener("resize", placeBar);
       clearInterval(timer);
       window.removeEventListener("beforeunload", onLeave);
+      root.removeEventListener("pointerup", onPointer);
       root.removeEventListener("click", onClick);
       root.removeEventListener("change", onChange);
       root.removeEventListener("input", onInput);
@@ -665,6 +757,7 @@ export function createTestPrepSession({
     // Exposed for tests.
     debug: () => ({ phase, ids: [...ids], index, responses: { ...responses } }),
     act,
+    setFilter,
     setResponse: (value) => {
       if (mode === "module") responses[ids[index]] = value;
       else states.set(ids[index], respond(value));

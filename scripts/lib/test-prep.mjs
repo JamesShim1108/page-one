@@ -18,6 +18,7 @@ import {
   NOT_AFFILIATED,
   gridInEntryProblem,
 } from "../../docs/app/test-prep/engine.js";
+import { compileLessons } from "./test-prep-lessons.mjs";
 import { labs } from "../../docs/app/test-prep/labs.js";
 
 export const TEST_IDS = Object.freeze(["psat89", "psat10", "psatnmsqt", "sat"]);
@@ -1489,6 +1490,8 @@ export async function compileTestPrep({
     ),
   });
 
+  const lessons = await compileLessons({ root, skills, emit, readModule, exists });
+
   const count = (testId, predicate) =>
     items.filter(({ place }) => place.tests.includes(testId) && predicate(place)).length;
   const bankPaths = {};
@@ -1559,6 +1562,7 @@ export async function compileTestPrep({
                   title: skill.title,
                   ...(skill.variants ? { variants: skill.variants } : {}),
                   itemCount: count(test.id, (place) => place.skill.id === skill.id),
+                  lesson: lessons[skill.id],
                 })),
             }))
             .filter((domain) => domain.skills.length),

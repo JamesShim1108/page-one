@@ -15,6 +15,8 @@ import {
   week,
 } from "./progress.js";
 import { targetPace } from "./practice.js";
+import { lessonStatus, readLessons } from "./lesson-progress.js";
+import { icon } from "../icons.js";
 import { mountTransfer, transferPanel } from "./transfer.js";
 
 export const FORMAT_LABELS = {
@@ -79,7 +81,7 @@ function testCard(test) {
     <h2 id="${titleId}">${esc(test.title)}</h2>
     <p class="tp-test-description">${esc(test.description)}</p>
     <p class="tp-test-scale"><strong>${esc(scale.total)}</strong> score scale</p>
-    <div class="tp-card-actions">${link(`/test-prep/${test.id}`, `Practice ${arrow}`, "btn")}${fullReady(test) ? link(`/test-practice/${test.id}?mode=full`, "Full test", "text-link") : ""}</div>
+    <div class="tp-card-actions">${link(`/test-prep/${test.id}`, `Practice ${arrow}`, "btn")}${link(`/test-learn/${test.id}`, "Learn", "text-link")}${fullReady(test) ? link(`/test-practice/${test.id}?mode=full`, "Full test", "text-link") : ""}</div>
     <p class="tp-test-count">${test.itemCount} practice questions</p>
   </article>`;
 }
@@ -127,7 +129,7 @@ export function testPrepIndexPage({ testPrep }) {
   const allSourceIds = testPrep.sources.map((source) => source.id);
   return `<div class="container tp-page">${crumbs()}
     <div class="page-intro"><p class="eyebrow">PSAT / SAT prep</p><h1>Choose your test.</h1>
-      <p>Mixed sets, single skills, timed modules, and full tests, with a reason for every answer choice.</p></div>
+      <p>Lessons for every skill, random problems, mixed sets, timed modules, and full tests, with a reason for every answer choice.</p></div>
     <div class="tp-test-grid">${testPrep.tests.map(testCard).join("")}</div>
     ${testDay(testPrep.tests)}
     ${notice(testPrep, allSourceIds, scaleNote(testPrep.tests.find((test) => test.scale.family === "psat89")))}
@@ -247,6 +249,20 @@ function todayCard(test, items, progress, now) {
   </section>`;
 }
 
+// Learn a skill step by step, or answer whatever comes up.
+function waysIn(test, lessons) {
+  const skills = test.sections.flatMap((section) =>
+    section.domains.flatMap((domain) => domain.skills),
+  );
+  const done = skills.filter(
+    (skill) => lessonStatus(lessons, skill).state === "done",
+  ).length;
+  return `<div class="tp-ways">
+    <a class="tp-way" href="#/test-learn/${esc(test.id)}">${icon("book")}<span><strong>Learn</strong><span>${done ? `${done} of ${skills.length} lessons finished. Pick up where you stopped.` : `${skills.length} short lessons, one for every skill, with checks and a quiz in each.`}</span></span>${arrow}</a>
+    <a class="tp-way" href="#${esc(practicePath(test, "mode=random"))}">${icon("shuffle")}<span><strong>Random problem</strong><span>Tap an answer and see right away if it is correct, and why. Then get another one.</span></span>${arrow}</a>
+  </div>`;
+}
+
 // What the student's own misses and times show. It appears once there is enough to say.
 function patternsCard(test, progress) {
   const reasons = missReasonCounts(progress);
@@ -285,6 +301,7 @@ export function testPrepTestPage({
   test,
   items = [],
   progress = emptyProgress(),
+  lessons = readLessons(null),
   now = Date.now(),
   transfer = {},
 }) {
@@ -294,6 +311,7 @@ export function testPrepTestPage({
     <div class="page-intro tp-test-intro"><p class="eyebrow">${esc(test.audience)}</p><h1>${esc(test.title)}</h1><p>${esc(test.description)}</p>
       <p class="tp-scale" role="note"><strong>${esc(scale.total)}</strong> total, ${esc(scale.section)} per section. <span class="muted">${esc(scaleNote(test))}</span></p></div>
     ${todayCard(test, items, progress, now)}
+    ${waysIn(test, lessons)}
     ${patternsCard(test, progress)}
     ${test.sections.map((section) => sectionBlock(test, section, progress)).join("")}
     ${fullTestCard(test)}
@@ -747,6 +765,7 @@ export function itemView(
     tag = "",
     before = "",
     after = "",
+    instant = false,
   } = {},
 ) {
   const checked = state.checked === true;
@@ -772,10 +791,17 @@ export function itemView(
         ? "Read the explanation, then continue."
         : item.format === "grid-in"
           ? "Type your answer, then check it."
-          : "Choose an answer, then check it.";
+          : instant
+            ? "Tap an answer to check it."
+            : "Choose an answer, then check it.";
+  // A tap already checks a choice. The button is for the keyboard and for typed answers.
+  const checkButton =
+    instant && item.format !== "grid-in" && !canCheck
+      ? ""
+      : `<button type="submit" class="btn" ${canCheck ? "" : "disabled"}>Check answer</button>`;
   const buttons =
     mode === "practice" && !checked
-      ? `<button type="submit" class="btn" ${canCheck ? "" : "disabled"}>Check answer</button>${footer || ""}`
+      ? `${checkButton}${footer || ""}`
       : (footer ??
         (mode === "practice"
           ? `<button type="button" class="btn secondary" data-tp-action="retry">Try again</button>`

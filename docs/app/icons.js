@@ -13,6 +13,8 @@ const paths = {
     '<rect x="8" y="4" width="12" height="13" rx="2"/><path d="M4 8v10a2 2 0 0 0 2 2h10"/>',
   map: '<path d="M9 5 3.5 7v12L9 17l6 2 5.5-2V5L15 7 9 5z"/><path d="M9 5v12M15 7v12"/>',
   list: '<path d="M9 6.5h11M9 12h11M9 17.5h11"/><circle cx="4.5" cy="6.5" r=".9"/><circle cx="4.5" cy="12" r=".9"/><circle cx="4.5" cy="17.5" r=".9"/>',
+  shuffle:
+    '<path d="M4 7h3.5c5 0 5 10 10 10H20"/><path d="M4 17h3.5c1.6 0 2.7-1 3.6-2.3M13.4 9.3C14.4 8 15.6 7 17.5 7H20"/><path d="m17.5 4.5 2.5 2.5-2.5 2.5M17.5 14.5l2.5 2.5-2.5 2.5"/>',
   refresh:
     '<path d="M19.5 12a7.5 7.5 0 0 1-13 5.1"/><path d="M4.5 12a7.5 7.5 0 0 1 13-5.1"/><path d="M18.5 3.5v3.5H15M5.5 20.5V17H9"/>',
   unlock:
