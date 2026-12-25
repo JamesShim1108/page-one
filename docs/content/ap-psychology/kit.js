@@ -37,6 +37,11 @@ const kit = courseKit({
     4.5: "Social-Cognitive and Trait Theories of Personality",
     4.6: "Motivation",
     4.7: "Emotion",
+    5.1: "Introduction to Health Psychology",
+    5.2: "Positive Psychology",
+    5.3: "Explaining and Classifying Psychological Disorders",
+    5.4: "Selection of Categories of Psychological Disorders",
+    5.5: "Treatment of Psychological Disorders",
   },
   frqStyle: {
     exam: "AP Psychology",

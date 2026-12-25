@@ -48,12 +48,20 @@ const UNIT_4 = [
   "Emotion",
 ];
 
-const TOPICS = [UNIT_1, UNIT_2, UNIT_3, UNIT_4].flatMap((titles, unit) =>
+const UNIT_5 = [
+  "Introduction to Health Psychology",
+  "Positive Psychology",
+  "Explaining and Classifying Psychological Disorders",
+  "Selection of Categories of Psychological Disorders",
+  "Treatment of Psychological Disorders",
+];
+
+const TOPICS = [UNIT_1, UNIT_2, UNIT_3, UNIT_4, UNIT_5].flatMap((titles, unit) =>
   titles.map((_, index) => `${unit + 1}-${index + 1}`),
 );
 
-test("AP Psychology Units 1 to 4 have every CED topic, and later units are marked as coming", async () => {
-  for (const [index, titles] of [UNIT_1, UNIT_2, UNIT_3, UNIT_4].entries()) {
+test("AP Psychology has every CED topic in all five units", async () => {
+  for (const [index, titles] of [UNIT_1, UNIT_2, UNIT_3, UNIT_4, UNIT_5].entries()) {
     const unit = await generated(`psych/units/psych-${index + 1}.json`);
     assert.deepEqual(
       unit.topics.map((topic) => topic.title),

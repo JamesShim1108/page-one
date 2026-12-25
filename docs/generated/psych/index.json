@@ -4,13 +4,13 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 to 4 are ready, and one more units are on the way.",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. All five units are ready.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
     "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea.",
-    "readyTopicCount": 30,
+    "readyTopicCount": 35,
     "previewTopics": [
       {
         "id": "psych-1-1",
@@ -807,19 +807,190 @@
       "number": 5,
       "title": "Mental and Physical Health",
       "period": "AP Exam weighting 15–25%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Learn what stress does, what helps people live well, how disorders are defined, and which treatments work.",
+      "quizzes": [
+        {
+          "id": "psych-5-practice",
+          "courseId": "psych",
+          "unitId": "psych-5",
+          "title": "Unit 5 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "psych-5-4",
+              "questionIds": [
+                "psych-5-4-q06"
+              ]
+            },
+            {
+              "topicId": "psych-5-1",
+              "questionIds": [
+                "psych-5-1-q05"
+              ]
+            },
+            {
+              "topicId": "psych-5-5",
+              "questionIds": [
+                "psych-5-5-q04"
+              ]
+            },
+            {
+              "topicId": "psych-5-3",
+              "questionIds": [
+                "psych-5-3-q04"
+              ]
+            },
+            {
+              "topicId": "psych-5-4",
+              "questionIds": [
+                "psych-5-4-q08"
+              ]
+            },
+            {
+              "topicId": "psych-5-2",
+              "questionIds": [
+                "psych-5-2-q05"
+              ]
+            },
+            {
+              "topicId": "psych-5-5",
+              "questionIds": [
+                "psych-5-5-q05"
+              ]
+            },
+            {
+              "topicId": "psych-5-3",
+              "questionIds": [
+                "psych-5-3-q06"
+              ]
+            },
+            {
+              "topicId": "psych-5-4",
+              "questionIds": [
+                "psych-5-4-q04"
+              ]
+            },
+            {
+              "topicId": "psych-5-1",
+              "questionIds": [
+                "psych-5-1-q06"
+              ]
+            },
+            {
+              "topicId": "psych-5-5",
+              "questionIds": [
+                "psych-5-5-q06"
+              ]
+            },
+            {
+              "topicId": "psych-5-4",
+              "questionIds": [
+                "psych-5-4-q09"
+              ]
+            },
+            {
+              "topicId": "psych-5-3",
+              "questionIds": [
+                "psych-5-3-q05"
+              ]
+            },
+            {
+              "topicId": "psych-5-2",
+              "questionIds": [
+                "psych-5-2-q09"
+              ]
+            },
+            {
+              "topicId": "psych-5-5",
+              "questionIds": [
+                "psych-5-5-q08"
+              ]
+            },
+            {
+              "topicId": "psych-5-4",
+              "questionIds": [
+                "psych-5-4-q12"
+              ]
+            },
+            {
+              "topicId": "psych-5-1",
+              "questionIds": [
+                "psych-5-1-q09"
+              ]
+            },
+            {
+              "topicId": "psych-5-3",
+              "questionIds": [
+                "psych-5-3-q09"
+              ]
+            },
+            {
+              "topicId": "psych-5-4",
+              "questionIds": [
+                "psych-5-4-q13"
+              ]
+            },
+            {
+              "topicId": "psych-5-5",
+              "questionIds": [
+                "psych-5-5-q12"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "psych-5-1-quiz",
+          "title": "Introduction to Health Psychology topic quiz"
+        },
+        {
+          "id": "psych-5-2-quiz",
+          "title": "Positive Psychology topic quiz"
+        },
+        {
+          "id": "psych-5-3-quiz",
+          "title": "Explaining and Classifying Psychological Disorders topic quiz"
+        },
+        {
+          "id": "psych-5-4-quiz",
+          "title": "Selection of Categories of Psychological Disorders topic quiz"
+        },
+        {
+          "id": "psych-5-5-quiz",
+          "title": "Treatment of Psychological Disorders topic quiz"
+        }
+      ],
+      "topicCount": 5,
+      "firstTopic": {
+        "id": "psych-5-1",
+        "courseId": "psych",
+        "unitId": "psych-5",
+        "order": 1,
+        "code": "5.1",
+        "title": "Introduction to Health Psychology",
+        "period": "Unit 5",
+        "status": "ready",
+        "summary": "What stress does to the body, and what people do about it."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "psych-5-frq-1",
+          "title": "EBQ: Exercise and stress",
+          "partCount": 5,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     }
   ]
 }

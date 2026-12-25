@@ -1,6 +1,6 @@
 # AP Psychology
 
-Course ID `psych`, folder `docs/content/ap-psychology/`. Units 1 to 4 are ready. Unit 5 is a `status: "soon"` shell. The builders are described in [The shared course kit](course-kit.md).
+Course ID `psych`, folder `docs/content/ap-psychology/`. All five units are ready. The builders are described in [The shared course kit](course-kit.md).
 
 ## Adding a topic
 
@@ -17,4 +17,4 @@ Check scope against the Course and Exam Description before writing. It lists con
 
 ## Sources
 
-Units 1 to 4 were written from the CED and checked against Fiveable and Albert. The Princeton Review page describes the exam as it was before fall 2024, so it was not used for format. The Khan Academy course page could not be read by the tools used, so it is not cited.
+The five units were written from the CED and checked against Fiveable and Albert. The Princeton Review page describes the exam as it was before fall 2024, so it was not used for format. The Khan Academy course page could not be read by the tools used, so it is not cited.
