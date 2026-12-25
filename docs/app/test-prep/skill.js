@@ -52,7 +52,7 @@ export function createSkillPage({ test, guides, params, repaint }) {
     const endless = templatesFor(skill.id, test.id).length
       ? link(`${base}&mode=endless`, "Endless, new numbers", "btn secondary")
       : "";
-    return `<div class="actions tp-skill-actions">${skill.itemCount ? link(base, `Practice ${skill.itemCount} ${skill.itemCount === 1 ? "question" : "questions"} ${arrow}`, "btn") : ""}${endless}</div>`;
+    return `<div class="actions tp-skill-actions">${skill.itemCount ? link(base, `Practice ${skill.itemCount} ${skill.itemCount === 1 ? "question" : "questions"} ${arrow}`, "btn") : ""}${endless}${skill.id === "rw-words-in-context" ? link(`/test-words/${test.id}`, "Word gym", "btn secondary") : ""}</div>`;
   }
 
   function page() {

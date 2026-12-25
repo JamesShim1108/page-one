@@ -1318,6 +1318,47 @@ function publicItem(item, place, passages) {
   };
 }
 
+// Word gym entries: one blank, a clue that is really in the sentence, and three other
+// words that the grammar around the blank does not rule out.
+export function validateWords(words, location) {
+  requireValue(Array.isArray(words) && words.length >= 20, location, "add 20 words");
+  const seen = new Set();
+  const sentences = new Set();
+  for (const word of words) {
+    const at = `${location} ${word.id}`;
+    requireId(word.id, at);
+    requireValue(!seen.has(word.id), at, "is listed twice");
+    seen.add(word.id);
+    requireText(word.meaning, at);
+    requireValue(
+      word.sentence.split("___").length === 2 && !/___\w/.test(word.sentence),
+      at,
+      "the sentence needs one ___, with no letters attached",
+    );
+    requireValue(!sentences.has(word.sentence), at, "repeats a sentence");
+    sentences.add(word.sentence);
+    requireValue(
+      word.sentence.includes(word.clue),
+      at,
+      "the clue is not in the sentence",
+    );
+    requireValue(!word.clue.includes("___"), at, "the clue includes the blank");
+    requireValue(word.others?.length === 3, at, "needs three other words");
+    const choices = [word.id, ...word.others.map((other) => other.word)];
+    requireValue(new Set(choices).size === 4, at, "repeats a choice");
+    word.others.forEach((other) => requireText(other.meaning, at));
+    const article = word.sentence.match(/\b(an?) ___/i)?.[1].toLowerCase();
+    if (article)
+      for (const choice of choices)
+        requireValue(
+          /^[aeiou]/.test(choice) === (article === "an"),
+          at,
+          `"${article}" before the blank rules out ${choice}`,
+        );
+  }
+  return words;
+}
+
 // Skill guides: one per skill, short, with a worked example the student steps
 // through. Limits keep them from growing into long readings.
 export function validateGuides(guides, skills, location, labIds = []) {
@@ -1431,6 +1472,13 @@ export async function compileTestPrep({
       `test-prep ${section.id} items`,
     );
 
+  emit("test-prep/words.json", {
+    schemaVersion: 1,
+    words: validateWords(
+      await readModule(join(root, "words.js"), "words"),
+      "test-prep/words.js",
+    ),
+  });
   emit("test-prep/guides.json", {
     schemaVersion: 1,
     guides: validateGuides(

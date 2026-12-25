@@ -82,6 +82,7 @@ export function createContentStore({ fetchJson = readJson } = {}) {
       return { courses };
     if (type === "test-prep") return id ? testPracticePage(id) : testPrepPage();
     if (type === "test-skill") return testSkillPage(id);
+    if (type === "test-words") return testWordsPage(id);
     if (type === "test-practice") return testPracticePage(id);
     // Course IDs have no hyphens; content IDs begin with the owning course ID.
     const courseId = type === "course" ? id : id?.split("-")[0];
@@ -157,6 +158,13 @@ export function createContentStore({ fetchJson = readJson } = {}) {
     if (!page?.test) return null;
     const { guides } = await load("test-prep/guides.json");
     return { ...page, guides };
+  }
+
+  async function testWordsPage(testId = "") {
+    const page = await testPrepPage(testId);
+    if (!page?.test) return null;
+    const { words } = await load("test-prep/words.json");
+    return { ...page, words };
   }
 
   async function searchIndexes(courseId = "") {

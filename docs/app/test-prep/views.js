@@ -15,6 +15,7 @@ import {
   week,
 } from "./progress.js";
 import { targetPace } from "./practice.js";
+import { mountTransfer, transferPanel } from "./transfer.js";
 
 export const FORMAT_LABELS = {
   "single-select": "Multiple choice",
@@ -164,6 +165,7 @@ function sectionBlock(test, section, progress) {
     <div class="section-heading"><div><h2 id="tp-section-${esc(section.id)}">${esc(section.title)}</h2>
       <p class="muted">${esc(sectionLine(section))}</p></div>${itemStatus(section.itemCount)}</div>
     ${sectionActions(test, section)}
+    ${section.id === "rw" ? wordGymCard(test) : ""}
     <div class="tp-domain-grid">${section.domains
       .map(
         (
@@ -174,6 +176,9 @@ function sectionBlock(test, section, progress) {
       .join("")}</div>
   </section>`;
 }
+
+const wordGymCard = (test) =>
+  `<a class="tp-gym-card" href="#/test-words/${esc(test.id)}"><span><strong>Word gym</strong> Eight words in context, about three minutes. Words come back until you know them.</span>${arrow}</a>`;
 
 const fullReady = (test) => test.sections.every((section) => section.fullReady);
 
@@ -265,6 +270,7 @@ export function testPrepTestPage({
   items = [],
   progress = emptyProgress(),
   now = Date.now(),
+  transfer = {},
 }) {
   const scale = scaleLabel(test);
   const others = testPrep.tests.filter((item) => item.id !== test.id);
@@ -276,19 +282,28 @@ export function testPrepTestPage({
     ${test.sections.map((section) => sectionBlock(test, section, progress)).join("")}
     ${fullTestCard(test)}
     ${howItWorks()}
+    ${transferPanel(transfer)}
     <nav class="tp-other-tests" aria-label="Other tests"><p class="eyebrow">Other tests</p>${others.map((item) => link(`/test-prep/${item.id}`, esc(item.title), "text-link")).join("")}</nav>
     ${notice(testPrep, test.sourceIds)}
   </div>`;
 }
 
-export function enhanceTestPage(root, store, repaint) {
+export function enhanceTestPage(root, store, repaint, setTransfer = () => {}) {
+  const stopTransfer = mountTransfer(root, (state) => {
+    store.reload();
+    setTransfer(state);
+    repaint();
+  });
   const onChange = (event) => {
     if (!event.target.matches?.("[data-tp-test-date]")) return;
     store.setTestDate(event.target.value);
     repaint();
   };
   root.addEventListener("change", onChange);
-  return () => root.removeEventListener("change", onChange);
+  return () => {
+    stopTransfer();
+    root.removeEventListener("change", onChange);
+  };
 }
 
 const RESEARCH = [

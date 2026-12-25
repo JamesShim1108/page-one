@@ -559,7 +559,7 @@ test("compiled banks strip verification and update counts", async () => {
     const source = fileURLToPath(new URL("docs/content/test-prep/", root));
     const target = join(temp, "test-prep");
     await mkdir(join(target, "items"), { recursive: true });
-    for (const file of ["tests.js", "taxonomy.js", "sources.js", "guides.js"])
+    for (const file of ["tests.js", "taxonomy.js", "sources.js", "guides.js", "words.js"])
       await copyFile(join(source, file), join(target, file));
     // Every passage must belong to an item, so the fixture build has none.
     await writeFile(join(target, "passages.js"), "export const passages = [];\n");

@@ -4,19 +4,20 @@ A separate section at `#/test-prep` for PSAT 8/9, PSAT 10, PSAT/NMSQT, and SAT. 
 
 ## Pages
 
-| Route                                             | Page                                                         |
-| ------------------------------------------------- | ------------------------------------------------------------ |
-| `#/test-prep`                                     | Test selection: four cards                                   |
-| `#/test-prep/<test>`                              | One test's sections, domains, skills, and item counts        |
-| `#/test-practice/<test>?skill=<id>`               | Skill practice, one item at a time, with feedback            |
-| `#/test-practice/<test>?domain=<id>`              | Domain practice                                              |
-| `#/test-practice/<test>?section=<rw or math>`     | Every item in a section                                      |
-| `#/test-practice/<test>?section=<id>&mode=module` | Timed module, scored at the end with a practice estimate     |
-| `#/test-practice/<test>?mode=full`                | Full-length adaptive practice test                           |
-| `#/test-practice/<test>?mode=smart`               | Mixed set of 10 (`size=5` or `20`, optional `section`)       |
-| `#/test-practice/<test>?mode=missed`              | Questions last answered incorrectly                          |
-| `#/test-practice/<test>?skill=<id>&mode=endless`  | Generated math questions for one skill                       |
-| `#/test-skill/<test>?skill=<id>`                  | Skill guide: spot it, three moves, trap, worked example, lab |
+| Route                                             | Page                                                           |
+| ------------------------------------------------- | -------------------------------------------------------------- |
+| `#/test-prep`                                     | Test selection: four cards                                     |
+| `#/test-prep/<test>`                              | One test's sections, domains, skills, and item counts          |
+| `#/test-practice/<test>?skill=<id>`               | Skill practice, one item at a time, with feedback              |
+| `#/test-practice/<test>?domain=<id>`              | Domain practice                                                |
+| `#/test-practice/<test>?section=<rw or math>`     | Every item in a section                                        |
+| `#/test-practice/<test>?section=<id>&mode=module` | Timed module, scored at the end with a practice estimate       |
+| `#/test-practice/<test>?mode=full`                | Full-length adaptive practice test                             |
+| `#/test-practice/<test>?mode=smart`               | Mixed set of 10 (`size=5` or `20`, optional `section`)         |
+| `#/test-practice/<test>?mode=missed`              | Questions last answered incorrectly                            |
+| `#/test-practice/<test>?skill=<id>&mode=endless`  | Generated math questions for one skill                         |
+| `#/test-skill/<test>?skill=<id>`                  | Skill guide: spot it, three moves, trap, worked example, lab   |
+| `#/test-words/<test>`                             | Word gym: rounds of eight words in context, with spaced review |
 
 Test IDs are `psat89`, `psat10`, `psatnmsqt`, and `sat`. Practice and single modules keep answers in the open tab only. The full-length test saves its progress in the browser (`localStorage`, key `page-one:test-prep:full:<test>`), pauses the timer while the page is closed, and offers to resume.
 
@@ -151,3 +152,15 @@ A module draws each domain's count from `moduleDomains` at random. Reading and W
 Results show the correct count by domain and a practice estimate band on that test's own section scale. For a single module, the band is the share correct mapped onto the section scale, plus or minus 7% of the scale width. For the full-length test, each module counts half, an easier Module 2 earns at most 80% credit (so it cannot reach the top of the scale), the band is plus or minus 5%, and the total band adds the two section bands. It is labeled "Practice estimate" and "Not an official score", because official scoring uses two adaptive modules and question difficulty. Skill practice reports accuracy only.
 
 Each test has a scale family (`psat89`, `psat`, `sat`); `sameScaleFamily` must be true before two estimates are ever compared, so a PSAT 8/9 estimate is never shown as equal to a PSAT or SAT score. Page One is not affiliated with the College Board.
+
+## Word gym
+
+Words are in `docs/content/test-prep/words.js`, and the page is `docs/app/test-prep/words.js`. Each entry has a meaning, an original sentence with one `___`, the clue in that sentence, and three other words with their meanings. The build checks that the clue is in the sentence and that the article before the blank fits every choice.
+
+When you add a word, read the sentence with each of the other three words. If one of them could also be right, change the sentence until the clue rules it out. Do not rename an ID, because saved progress uses it.
+
+A word answered correctly returns after 1, 3, 7, 16, and then 35 days, or sooner when a test date is near. A missed word returns after ten minutes.
+
+## Saved progress
+
+Progress is in `localStorage` under keys that start with `page-one:test-prep:`. `docs/app/test-prep/transfer.js` saves it to a file, loads a file, and clears it. A loaded file is treated as untrusted: only known fields are kept, and newer work on the device wins. "Clear all" in Settings also clears these keys. If you add a key, keep the prefix so that it is cleared too.

@@ -429,12 +429,19 @@ async function selectPage(route, data, generation) {
     const { createProgressStore } = await import("./test-prep/progress.js");
     if (generation !== routeGeneration) return null;
     const store = createProgressStore();
+    let transfer = {};
     if (data.test) {
       selected.title = `${data.test.title} prep`;
       selected.description = `Sections, skill domains, and timing for ${data.test.title} practice.`;
       selected.html = () =>
-        testPrepTestPage({ ...data, progress: store.value, now: store.now() });
-      selected.enhance = () => enhanceTestPage(main, store, repaint);
+        testPrepTestPage({
+          ...data,
+          progress: store.value,
+          now: store.now(),
+          transfer,
+        });
+      selected.enhance = () =>
+        enhanceTestPage(main, store, repaint, (state) => (transfer = state));
     } else {
       selected.title = "PSAT / SAT prep";
       selected.description = "Choose PSAT 8/9, PSAT 10, PSAT/NMSQT, or SAT practice.";
@@ -448,6 +455,15 @@ async function selectPage(route, data, generation) {
     selected.description = `How to recognize and solve ${skill.title} questions, with a worked example.`;
     selected.html = skill.page;
     selected.enhance = skill.enhance;
+  } else if (route.type === "test-words") {
+    const { createWordGym } = await import("./test-prep/words.js");
+    if (generation !== routeGeneration) return null;
+    const gym = createWordGym({ ...data, repaint });
+    selected.title = gym.title;
+    selected.description =
+      "Short rounds of academic vocabulary in context, with spaced review.";
+    selected.html = gym.page;
+    selected.enhance = gym.enhance;
   } else if (route.type === "test-practice" && route.params.get("mode") === "full") {
     const { createFullTest } = await import("./test-prep/full-test.js");
     if (generation !== routeGeneration) return null;
@@ -745,7 +761,7 @@ async function render(focus = false) {
         ["nav-courses", courseRoute],
         [
           "nav-test-prep",
-          ["test-prep", "test-practice", "test-skill"].includes(route.type),
+          ["test-prep", "test-practice", "test-skill", "test-words"].includes(route.type),
         ],
         ["nav-history", route.type === "history"],
         ["nav-search", route.type === "search"],
@@ -987,7 +1003,12 @@ document.addEventListener("click", (event) => {
       persistence
         .clearScope(scope)
         .then((result) => {
-          if (scope === "all") forgetCalculator();
+          if (scope === "all") {
+            forgetCalculator();
+            import("./test-prep/transfer.js").then(({ clearTestPrep }) =>
+              clearTestPrep(),
+            );
+          }
           const reloaded =
             scope === "preferences"
               ? readingPreferences.reload()

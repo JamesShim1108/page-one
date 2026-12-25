@@ -240,7 +240,7 @@ export function missReasonCounts(progress) {
     .sort((left, right) => right.count - left.count);
 }
 
-function browserStorage() {
+export function browserStorage() {
   try {
     return globalThis.localStorage || null;
   } catch {
@@ -252,13 +252,15 @@ export function createProgressStore({
   storage = browserStorage(),
   now = () => Date.now(),
 } = {}) {
-  let value = emptyProgress();
+  const load = () => {
+    try {
+      return readProgress(JSON.parse(storage?.getItem(PROGRESS_KEY) || "null"));
+    } catch {
+      return emptyProgress();
+    }
+  };
+  let value = load();
   let saved = true;
-  try {
-    value = readProgress(JSON.parse(storage?.getItem(PROGRESS_KEY) || "null"));
-  } catch {
-    value = emptyProgress();
-  }
   function save(next) {
     value = next;
     try {
@@ -278,6 +280,7 @@ export function createProgressStore({
       return saved;
     },
     now,
+    reload: () => (value = load()),
     record: (item, result) =>
       save(recordAnswer(value, item, { ...result, now: result.now ?? now() })),
     explainMiss: (itemId, why) => save(setMissReason(value, itemId, why)),
