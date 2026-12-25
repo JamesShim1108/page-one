@@ -289,12 +289,13 @@ export function quizPage(data, attempt, engine, storageState, conflict = null, u
   if (!attempt)
     return `<div class="quiz-page">${pageCrumbs(data, "Quiz")}<div class="empty-state">
     <p class="eyebrow">${esc(label)}</p><h1>Ready when you are.</h1>
-    <p>${quiz.questionIds.length} questions, one at a time. Choose whether you want feedback as you go or at the end.</p>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}${printLink}
+    <p>${quiz.questionIds.length} questions, one at a time. Choose when you want feedback.</p>
     <div class="quiz-mode-grid" aria-label="Choose quiz mode">
-      <div class="quiz-mode-card"><h2>Practice</h2><p>Check each answer and read the existing explanation before moving on.</p>${quizButton(`Start Practice ${arrow}`, "start-practice", quiz.id)}</div>
-      <div class="quiz-mode-card"><h2>Test</h2><p>Save editable choices and see correctness only after you finish.</p>${quizButton(`Start Test ${arrow}`, "start-test", quiz.id, { secondary: true })}</div>
+      <div class="quiz-mode-card"><h2>Practice</h2><p>See why after each answer.</p>${quizButton(`Start Practice ${arrow}`, "start-practice", quiz.id)}</div>
+      <div class="quiz-mode-card"><h2>Test</h2><p>Change your answers until you finish, and then see your results.</p>${quizButton(`Start Test ${arrow}`, "start-test", quiz.id, { secondary: true })}</div>
     </div>
     ${quiz.quizType === "unit" ? "<p>This review reuses selected topic-quiz questions.</p>" : ""}
+    <details class="lesson-tools quiz-tools"><summary>Print or share</summary>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}${printLink}</details>
   </div></div>`;
   const storageNote =
     storageState === "conflict"
