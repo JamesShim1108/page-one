@@ -1,0 +1,654 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-4",
+    "courseId": "lang",
+    "number": 4,
+    "title": "Introductions, Conclusions, and Methods",
+    "period": "Skills 1.A, 2.A, 3.B, 4.B, 5.C, and 6.C",
+    "status": "ready",
+    "description": "Read how Du Bois, Thoreau, Twain, and Chesterton open, close, compare, and define, and use the same methods in your own essays.",
+    "quizzes": [
+      {
+        "id": "lang-4-practice",
+        "courseId": "lang",
+        "unitId": "lang-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q09"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-4-1-quiz",
+        "title": "Beginnings and Endings topic quiz"
+      },
+      {
+        "id": "lang-4-2-quiz",
+        "title": "What a Thesis Promises topic quiz"
+      },
+      {
+        "id": "lang-4-3-quiz",
+        "title": "Comparison and Contrast topic quiz"
+      },
+      {
+        "id": "lang-4-4-quiz",
+        "title": "Definition and Description topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-4-1",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Beginnings and Endings",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to open so that a reader goes on, and how to close so that the reader remembers."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-4-frq-1",
+        "title": "A piece of chalk",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-4-frq-2",
+        "title": "The price of a thing",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-4-1",
+    "courseId": "lang",
+    "unitId": "lang-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Beginnings and Endings",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to open so that a reader goes on, and how to close so that the reader remembers."
+  },
+  "framework": null,
+  "contentRevision": "fa67c2969091e0a8",
+  "questions": [
+    {
+      "id": "lang-4-1-q01",
+      "topicId": "lang-4-1",
+      "concept": "openings",
+      "difficulty": "easy",
+      "skill": "situation-reading",
+      "prompt": "What are the two main jobs of an introduction?",
+      "choices": [
+        "To define every important term and to list every source",
+        "To gain attention and to point toward the argument",
+        "To apologize for the subject and to thank the reader for his time",
+        "To summarize the evidence and to answer objections"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A reader has to want to go on and has to know where the text is going.",
+      "choiceExplanations": [
+        "Few readers would go on after that.",
+        "A reader has to want to go on and has to know where the text is going.",
+        "Neither one helps an argument.",
+        "These belong in the body of the text."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask what a reader needs first, before any of the proof.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-4-1-q02",
+      "topicId": "lang-4-1",
+      "concept": "openings",
+      "difficulty": "easy",
+      "skill": "situation-reading",
+      "prompt": "How does Du Bois begin?",
+      "choices": [
+        "With a number that surprises the reader",
+        "With a law that he wants to change",
+        "With the way that people behave when they meet him",
+        "With the story of a battle that he fought in"
+      ],
+      "correctAnswer": 2,
+      "explanation": "He describes how they “approach,” “eye me curiously,” and say something other than what they mean.",
+      "choiceExplanations": [
+        "There are no figures in the passage.",
+        "No law is mentioned.",
+        "He describes how they “approach,” “eye me curiously,” and say something other than what they mean.",
+        "Someone else mentions the battle."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look at who does most of the talking in the passage.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dubois-question",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 2.A: introductions",
+          "ced_review": "pending",
+          "attribution": "W. E. B. Du Bois, from the opening of The Souls of Black Folk, 1903. Du Bois was a Black historian and sociologist. Many of his readers were white.",
+          "citation": "W. E. B. Du Bois, The Souls of Black Folk (1903). Project Gutenberg eBook #408.",
+          "text": "Between me and the other world there is ever an unasked question: unasked by some through feelings of delicacy; by others through the difficulty of rightly framing it. All, nevertheless, flutter round it. They approach me in a half-hesitant sort of way, eye me curiously or compassionately, and then, instead of saying directly, How does it feel to be a problem? they say, I know an excellent colored man in my town; or, I fought at Mechanicsville; or, Do not these Southern outrages make your blood boil? At these I smile, or am interested, or reduce the boiling to a simmer, as the occasion may require. To the real question, How does it feel to be a problem? I answer seldom a word.",
+          "note": "“Delicacy” here means a wish not to offend. Mechanicsville was a battle in the Civil War. “Outrages” are acts of violence. “Colored” was a common word for Black Americans at the time."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-4-1-q03",
+      "topicId": "lang-4-1",
+      "concept": "endings",
+      "difficulty": "easy",
+      "skill": "situation-writing",
+      "prompt": "Which last sentence adds the most to an essay in favor of a night bus?",
+      "choices": [
+        "In conclusion, this essay has been about the night bus.",
+        "As I said in my first paragraph, the city needs a night bus.",
+        "There are many different opinions about the night bus.",
+        "A city that never sleeps should be able to get its workers home."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It makes the subject larger. The bus becomes a question of what a city owes the people who keep it running.",
+      "choiceExplanations": [
+        "This tells the reader nothing.",
+        "This only repeats.",
+        "This backs away from the argument.",
+        "It makes the subject larger. The bus becomes a question of what a city owes the people who keep it running."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for the sentence that could not have been written before the argument was made.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    },
+    {
+      "id": "lang-4-1-q04",
+      "topicId": "lang-4-1",
+      "concept": "openings",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "Why does Du Bois wait to give the question that nobody asks?",
+      "choices": [
+        "He wants readers to feel how it is avoided.",
+        "He has forgotten what the question was.",
+        "He thinks that the question is foolish.",
+        "He does not want readers to know his subject."
+      ],
+      "correctAnswer": 0,
+      "explanation": "We watch people “flutter round it” and speak of other things. The delay copies their behavior.",
+      "choiceExplanations": [
+        "We watch people “flutter round it” and speak of other things. The delay copies their behavior.",
+        "He states it twice.",
+        "He calls it “the real question.”",
+        "The first sentence names the question as his subject."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask what the reader goes through while waiting.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dubois-question",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 2.A: introductions",
+          "ced_review": "pending",
+          "attribution": "W. E. B. Du Bois, from the opening of The Souls of Black Folk, 1903. Du Bois was a Black historian and sociologist. Many of his readers were white.",
+          "citation": "W. E. B. Du Bois, The Souls of Black Folk (1903). Project Gutenberg eBook #408.",
+          "text": "Between me and the other world there is ever an unasked question: unasked by some through feelings of delicacy; by others through the difficulty of rightly framing it. All, nevertheless, flutter round it. They approach me in a half-hesitant sort of way, eye me curiously or compassionately, and then, instead of saying directly, How does it feel to be a problem? they say, I know an excellent colored man in my town; or, I fought at Mechanicsville; or, Do not these Southern outrages make your blood boil? At these I smile, or am interested, or reduce the boiling to a simmer, as the occasion may require. To the real question, How does it feel to be a problem? I answer seldom a word.",
+          "note": "“Delicacy” here means a wish not to offend. Mechanicsville was a battle in the Civil War. “Outrages” are acts of violence. “Colored” was a common word for Black Americans at the time."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-4-1-q05",
+      "topicId": "lang-4-1",
+      "concept": "openings",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "Many of Du Bois’s readers were white. What does the passage most likely do to such a reader?",
+      "choices": [
+        "It praises them for asking honest questions.",
+        "It lets them recognize their own polite remarks.",
+        "It tells them that the subject is not their concern.",
+        "It proves that they have read his other books."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A reader who has said “I know an excellent colored man in my town” now hears how it sounds from the other side.",
+      "choiceExplanations": [
+        "The people in it do not ask honestly.",
+        "A reader who has said “I know an excellent colored man in my town” now hears how it sounds from the other side.",
+        "It draws them close to it.",
+        "Nothing depends on that."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Put yourself in the place of one of the visitors.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dubois-question",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 2.A: introductions",
+          "ced_review": "pending",
+          "attribution": "W. E. B. Du Bois, from the opening of The Souls of Black Folk, 1903. Du Bois was a Black historian and sociologist. Many of his readers were white.",
+          "citation": "W. E. B. Du Bois, The Souls of Black Folk (1903). Project Gutenberg eBook #408.",
+          "text": "Between me and the other world there is ever an unasked question: unasked by some through feelings of delicacy; by others through the difficulty of rightly framing it. All, nevertheless, flutter round it. They approach me in a half-hesitant sort of way, eye me curiously or compassionately, and then, instead of saying directly, How does it feel to be a problem? they say, I know an excellent colored man in my town; or, I fought at Mechanicsville; or, Do not these Southern outrages make your blood boil? At these I smile, or am interested, or reduce the boiling to a simmer, as the occasion may require. To the real question, How does it feel to be a problem? I answer seldom a word.",
+          "note": "“Delicacy” here means a wish not to offend. Mechanicsville was a battle in the Civil War. “Outrages” are acts of violence. “Colored” was a common word for Black Americans at the time."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-4-1-q06",
+      "topicId": "lang-4-1",
+      "concept": "straight-in",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "Why is it useful for Thoreau to begin by agreeing with a well-known motto?",
+      "choices": [
+        "It shows that he has no ideas of his own.",
+        "It ends the argument before anyone has had time to object.",
+        "It hides from the reader that he is angry with the government.",
+        "It gives him common ground with readers who may resist him."
+      ],
+      "correctAnswer": 3,
+      "explanation": "People who already accept the saying will follow him for a few steps before they notice where he is going.",
+      "choiceExplanations": [
+        "He goes on to take the idea much further.",
+        "The argument has only begun.",
+        "His second paragraph is open about it.",
+        "People who already accept the saying will follow him for a few steps before they notice where he is going."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think about the audience and not only about the writer.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "walden-motto",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 2.A: introductions",
+          "ced_review": "pending",
+          "attribution": "Henry David Thoreau, from the opening of an essay known as “Civil Disobedience,” 1849. Thoreau opposed slavery and the war with Mexico and had refused to pay a tax that supported them.",
+          "citation": "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+          "text": "I heartily accept the motto,--\"That government is best which governs least\"; and I should like to see it acted up to more rapidly and systematically. . . .\n\nGovernment is at best but an expedient; but most governments are usually, and all governments are sometimes, inexpedient. The objections which have been brought against a standing army, and they are many and weighty, and deserve to prevail, may also at last be brought against a standing government. The standing army is only an arm of the standing government. The government itself, which is only the mode which the people have chosen to execute their will, is equally liable to be abused and perverted before the people can act through it. Witness the present Mexican war, the work of comparatively a few individuals using the standing government as their tool; for, in the outset, the people would not have consented to this measure.",
+          "note": "An “expedient” is a useful tool for the moment. “Perverted” here means turned to a wrong use."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-4-1-q07",
+      "topicId": "lang-4-1",
+      "concept": "endings",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "What does Thoreau’s ending do with the idea of the dawn?",
+      "choices": [
+        "It explains why the sun rises when it does.",
+        "It warns the reader to get up earlier in the morning.",
+        "It turns a time of day into a way of being awake.",
+        "It admits that the book has not been a success."
+      ],
+      "correctAnswer": 2,
+      "explanation": "“Only that day dawns to which we are awake.” The morning now depends on us and not on the clock.",
+      "choiceExplanations": [
+        "He is not writing about astronomy.",
+        "The dawn has come to mean more than an hour.",
+        "“Only that day dawns to which we are awake.” The morning now depends on us and not on the clock.",
+        "The tone is hopeful."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask whether “dawn” still means what it means on a calendar.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "walden-dawn",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Book",
+          "source": "CED Unit 4, skill 2.A: conclusions",
+          "ced_review": "pending",
+          "attribution": "Henry David Thoreau, the last lines of Walden, 1854. The book describes two years in a small house that he built near a pond. An early chapter praises the morning as the time when a person is most awake.",
+          "citation": "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+          "text": "I do not say that John or Jonathan will realize all this; but such is the character of that morrow which mere lapse of time can never make to dawn. The light which puts out our eyes is darkness to us. Only that day dawns to which we are awake. There is more day to dawn. The sun is but a morning star.",
+          "note": "“John or Jonathan” means the ordinary Englishman or American. “Morrow” means tomorrow. A “morning star” is a bright light that comes before the dawn."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-4-1-q08",
+      "topicId": "lang-4-1",
+      "concept": "openings",
+      "difficulty": "medium",
+      "skill": "situation-writing",
+      "prompt": "Which sentence would best replace sentences 1 and 2 of the draft?",
+      "choices": [
+        "Webster’s dictionary defines “pool” as a small body of water.",
+        "Last July, on the hottest day in ten years, 340 people stood in line for the Mill Street pool.",
+        "Swimming has been popular in many countries for thousands of years, and it is still popular today.",
+        "I am going to write about a pool, and I hope that you will find my essay interesting."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It shows this pool, in this city, on a day when people needed it. It leads straight to sentence 3.",
+      "choiceExplanations": [
+        "Readers know what a pool is.",
+        "It shows this pool, in this city, on a day when people needed it. It leads straight to sentence 3.",
+        "This has the same problem as the draft: it could begin any essay about swimming.",
+        "It announces the essay and does not begin it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The best opening could belong to this essay only.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-start",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 4, skill 2.A: introductions and conclusions",
+          "ced_review": "pending",
+          "attribution": "The first and last paragraphs of a student’s essay. The student argues that a city should keep its only swimming pool open. The city and the numbers are made up for practice.",
+          "text": "(1) Since the beginning of time, people have liked to swim. (2) Swimming is a sport, a hobby, and a way to cool off. (3) Our city should keep the Mill Street pool open.\n\n(4) In conclusion, our city should keep the Mill Street pool open. (5) I have shown that it teaches children to swim, that it costs each family four dollars a year, and that there is no other pool for twenty miles."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    },
+    {
+      "id": "lang-4-1-q09",
+      "topicId": "lang-4-1",
+      "concept": "endings",
+      "difficulty": "hard",
+      "skill": "situation-writing",
+      "prompt": "Which change would most improve the last paragraph of the draft?",
+      "choices": [
+        "Add two more sentences that list the evidence in greater detail",
+        "Begin with “To sum up” in place of “In conclusion”",
+        "Say that some people may disagree and that this is fine",
+        "End with what children will lose if the only pool for twenty miles is closed"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It uses a fact from the essay to answer “so what?” and leaves the reader with a picture of the cost.",
+      "choiceExplanations": [
+        "The reader has just read the evidence.",
+        "The words are different, and the paragraph still only repeats.",
+        "This gives up the position at the last moment.",
+        "It uses a fact from the essay to answer “so what?” and leaves the reader with a picture of the cost."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The draft tells us what was said. Ask which choice tells us why it matters.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-start",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 4, skill 2.A: introductions and conclusions",
+          "ced_review": "pending",
+          "attribution": "The first and last paragraphs of a student’s essay. The student argues that a city should keep its only swimming pool open. The city and the numbers are made up for practice.",
+          "text": "(1) Since the beginning of time, people have liked to swim. (2) Swimming is a sport, a hobby, and a way to cool off. (3) Our city should keep the Mill Street pool open.\n\n(4) In conclusion, our city should keep the Mill Street pool open. (5) I have shown that it teaches children to swim, that it costs each family four dollars a year, and that there is no other pool for twenty miles."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    },
+    {
+      "id": "lang-4-1-q10",
+      "topicId": "lang-4-1",
+      "concept": "straight-in",
+      "difficulty": "hard",
+      "skill": "situation-reading",
+      "prompt": "Thoreau first sets the government beside a “standing army.” How does this comparison serve his purpose?",
+      "choices": [
+        "It moves a doubt that readers already have about one thing onto another.",
+        "It shows that the government is as brave as its soldiers.",
+        "It proves that an army is the best tool that a people can have.",
+        "It reminds readers that they have a duty to serve in the war."
+      ],
+      "correctAnswer": 0,
+      "explanation": "He says that the objections to a standing army “may also at last be brought against a standing government.” The repeated word “standing” makes the step feel short.",
+      "choiceExplanations": [
+        "He says that the objections to a standing army “may also at last be brought against a standing government.” The repeated word “standing” makes the step feel short.",
+        "He uses the army as an example of something that can be misused.",
+        "He says that the objections to it “deserve to prevail.”",
+        "He calls the war the work of “a few individuals.”"
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for the word “also,” and ask what is being carried from one side to the other.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "walden-motto",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 2.A: introductions",
+          "ced_review": "pending",
+          "attribution": "Henry David Thoreau, from the opening of an essay known as “Civil Disobedience,” 1849. Thoreau opposed slavery and the war with Mexico and had refused to pay a tax that supported them.",
+          "citation": "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+          "text": "I heartily accept the motto,--\"That government is best which governs least\"; and I should like to see it acted up to more rapidly and systematically. . . .\n\nGovernment is at best but an expedient; but most governments are usually, and all governments are sometimes, inexpedient. The objections which have been brought against a standing army, and they are many and weighty, and deserve to prevail, may also at last be brought against a standing government. The standing army is only an arm of the standing government. The government itself, which is only the mode which the people have chosen to execute their will, is equally liable to be abused and perverted before the people can act through it. Witness the present Mexican war, the work of comparatively a few individuals using the standing government as their tool; for, in the outset, the people would not have consented to this measure.",
+          "note": "An “expedient” is a useful tool for the moment. “Perverted” here means turned to a wrong use."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-4-1-quick",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "topicId": "lang-4-1",
+      "title": "Topic 4.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-4-1-q01",
+        "lang-4-1-q02",
+        "lang-4-1-q03"
+      ]
+    },
+    {
+      "id": "lang-4-1-quiz",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "topicId": "lang-4-1",
+      "title": "Beginnings and Endings topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-4-1-q04",
+        "lang-4-1-q05",
+        "lang-4-1-q06",
+        "lang-4-1-q07",
+        "lang-4-1-q08",
+        "lang-4-1-q09",
+        "lang-4-1-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "openings": {
+      "id": "openings",
+      "title": "An opening has two jobs.",
+      "section": "openings",
+      "topicId": "lang-4-1"
+    },
+    "straight-in": {
+      "id": "straight-in",
+      "title": "You can also walk straight in.",
+      "section": "straight-in",
+      "topicId": "lang-4-1"
+    },
+    "endings": {
+      "id": "endings",
+      "title": "An ending should add something.",
+      "section": "endings",
+      "topicId": "lang-4-1"
+    }
+  },
+  "assets": {}
+}

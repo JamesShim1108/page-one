@@ -1,0 +1,640 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-4",
+    "courseId": "lang",
+    "number": 4,
+    "title": "Introductions, Conclusions, and Methods",
+    "period": "Skills 1.A, 2.A, 3.B, 4.B, 5.C, and 6.C",
+    "status": "ready",
+    "description": "Read how Du Bois, Thoreau, Twain, and Chesterton open, close, compare, and define, and use the same methods in your own essays.",
+    "quizzes": [
+      {
+        "id": "lang-4-practice",
+        "courseId": "lang",
+        "unitId": "lang-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q09"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-4-1-quiz",
+        "title": "Beginnings and Endings topic quiz"
+      },
+      {
+        "id": "lang-4-2-quiz",
+        "title": "What a Thesis Promises topic quiz"
+      },
+      {
+        "id": "lang-4-3-quiz",
+        "title": "Comparison and Contrast topic quiz"
+      },
+      {
+        "id": "lang-4-4-quiz",
+        "title": "Definition and Description topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-4-1",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Beginnings and Endings",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to open so that a reader goes on, and how to close so that the reader remembers."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-4-frq-1",
+        "title": "A piece of chalk",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-4-frq-2",
+        "title": "The price of a thing",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-4-3",
+    "courseId": "lang",
+    "unitId": "lang-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Comparison and Contrast",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to set two things side by side so that the reader sees something new."
+  },
+  "framework": null,
+  "contentRevision": "f65608e29be42fd2",
+  "questions": [
+    {
+      "id": "lang-4-3-q01",
+      "topicId": "lang-4-3",
+      "concept": "same-questions",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "What makes a comparison clear and fair?",
+      "choices": [
+        "It looks at the same categories on both sides.",
+        "It says more good things about one side.",
+        "It gives each side the same number of words.",
+        "It uses two things that have nothing in common."
+      ],
+      "correctAnswer": 0,
+      "explanation": "If both subjects answer the same questions, the reader can set the answers side by side.",
+      "choiceExplanations": [
+        "If both subjects answer the same questions, the reader can set the answers side by side.",
+        "This can be persuasive, but it is neither clear nor fair.",
+        "Length is not what matters.",
+        "Then there would be little to compare."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think about the questions that are asked and not about the space that is given.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-3-q02",
+      "topicId": "lang-4-3",
+      "concept": "same-questions",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "What does the floating log mean to Twain after he becomes a pilot?",
+      "choices": [
+        "That the sunset will be beautiful",
+        "That the river is rising",
+        "That another boat has been wrecked",
+        "That he is close to home"
+      ],
+      "correctAnswer": 1,
+      "explanation": "“That floating log means that the river is rising, small thanks to it.”",
+      "choiceExplanations": [
+        "This belongs to his first view.",
+        "“That floating log means that the river is rising, small thanks to it.”",
+        "It is the slanting mark that warns of wrecks.",
+        "The log tells him nothing about distance."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look in the part that begins “This sun means.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "twain-river",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Memoir",
+          "source": "CED Unit 4, skill 5.C: comparison and contrast",
+          "ced_review": "pending",
+          "attribution": "Mark Twain, from Life on the Mississippi, 1883. As a young man, Twain trained as the pilot of a steamboat, and he had to learn every sign on the surface of the river.",
+          "citation": "Mark Twain, Life on the Mississippi (1883). Project Gutenberg eBook #245.",
+          "text": "But I had lost something, too. I had lost something which could never be restored to me while I lived. All the grace, the beauty, the poetry had gone out of the majestic river! . . .\n\nA broad expanse of the river was turned to blood; in the middle distance the red hue brightened into gold, through which a solitary log came floating, black and conspicuous; in one place a long, slanting mark lay sparkling upon the water; . . .\n\nI stood like one bewitched. I drank it in, in a speechless rapture. . . .\n\nThis sun means that we are going to have wind to-morrow; that floating log means that the river is rising, small thanks to it; that slanting mark on the water refers to a bluff reef which is going to kill somebody's steamboat one of these nights, if it keeps on stretching out like that; . . .\n\nNo, the romance and the beauty were all gone from the river. All the value any feature of it had for me now was the amount of usefulness it could furnish toward compassing the safe piloting of a steamboat.",
+          "note": "“Rapture” is great joy. A “bluff reef” is a hidden ridge of sand that can wreck a boat. “Compassing” means achieving."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-3-q03",
+      "topicId": "lang-4-3",
+      "concept": "two-plans",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "An essay has one paragraph on the cost of trains and planes, one on their speed, and one on the pollution they cause. How is it arranged?",
+      "choices": [
+        "In a block plan",
+        "In order of time",
+        "From cause to effect",
+        "Point by point"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each paragraph takes one category and covers both subjects in it.",
+      "choiceExplanations": [
+        "Then all of the facts about trains would come first.",
+        "Nothing here happens in time.",
+        "The paragraphs compare, and they do not explain causes.",
+        "Each paragraph takes one category and covers both subjects in it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at what each paragraph is about: a subject, or a category?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-3-q04",
+      "topicId": "lang-4-3",
+      "concept": "same-questions",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "Why does Twain return to the sun, the log, and the slanting mark in the second half?",
+      "choices": [
+        "To show that the river itself has changed since he was young",
+        "To correct mistakes that he made in the first half",
+        "To let the reader see the same things with different eyes",
+        "To prove that he has a good memory for details"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Because the details stay the same, the only thing that can explain the difference is the person who looks at them.",
+      "choiceExplanations": [
+        "The river is the same, and he has changed.",
+        "The first view was not a mistake.",
+        "Because the details stay the same, the only thing that can explain the difference is the person who looks at them.",
+        "His memory is not the subject."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what stays the same between the halves and what does not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "twain-river",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Memoir",
+          "source": "CED Unit 4, skill 5.C: comparison and contrast",
+          "ced_review": "pending",
+          "attribution": "Mark Twain, from Life on the Mississippi, 1883. As a young man, Twain trained as the pilot of a steamboat, and he had to learn every sign on the surface of the river.",
+          "citation": "Mark Twain, Life on the Mississippi (1883). Project Gutenberg eBook #245.",
+          "text": "But I had lost something, too. I had lost something which could never be restored to me while I lived. All the grace, the beauty, the poetry had gone out of the majestic river! . . .\n\nA broad expanse of the river was turned to blood; in the middle distance the red hue brightened into gold, through which a solitary log came floating, black and conspicuous; in one place a long, slanting mark lay sparkling upon the water; . . .\n\nI stood like one bewitched. I drank it in, in a speechless rapture. . . .\n\nThis sun means that we are going to have wind to-morrow; that floating log means that the river is rising, small thanks to it; that slanting mark on the water refers to a bluff reef which is going to kill somebody's steamboat one of these nights, if it keeps on stretching out like that; . . .\n\nNo, the romance and the beauty were all gone from the river. All the value any feature of it had for me now was the amount of usefulness it could furnish toward compassing the safe piloting of a steamboat.",
+          "note": "“Rapture” is great joy. A “bluff reef” is a hidden ridge of sand that can wreck a boat. “Compassing” means achieving."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-3-q05",
+      "topicId": "lang-4-3",
+      "concept": "same-questions",
+      "difficulty": "medium",
+      "skill": "reasoning-writing",
+      "prompt": "What is the main weakness of the draft?",
+      "choices": [
+        "It gives no opinion about the buses.",
+        "It compares the buses in different categories.",
+        "It has too many facts for one short paragraph.",
+        "It uses numbers that no one can check."
+      ],
+      "correctAnswer": 1,
+      "explanation": "We learn the fuel cost of one bus and the noise of the other, the smoke of one and the charging of the other. No two facts can be set side by side.",
+      "choiceExplanations": [
+        "The first sentence states one.",
+        "We learn the fuel cost of one bus and the noise of the other, the smoke of one and the charging of the other. No two facts can be set side by side.",
+        "It has four short facts.",
+        "A cost per mile can be checked."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Make a table with two columns. Look for the empty boxes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-buses",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 4, skill 6.C: use comparison to advance an argument",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who wants a town to buy electric buses instead of diesel ones. The town and the numbers are made up for practice.",
+          "text": "(1) The town should replace its diesel buses with electric ones. (2) A diesel bus costs the town 90 cents a mile in fuel. (3) An electric bus is quiet. (4) A diesel bus fills the street outside the school with smoke. (5) An electric bus can be charged at night. (6) Clearly, electric buses are better."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-4-3-q06",
+      "topicId": "lang-4-3",
+      "concept": "same-questions",
+      "difficulty": "medium",
+      "skill": "reasoning-writing",
+      "prompt": "Which sentence should replace sentence 3 of the draft?",
+      "choices": [
+        "An electric bus costs 30 cents a mile to charge.",
+        "An electric bus is painted green in most towns.",
+        "Diesel buses have been used for many years.",
+        "Fuel costs are important to every town."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Sentence 2 gives the cost of one kind of bus. The reader now needs the cost of the other.",
+      "choiceExplanations": [
+        "Sentence 2 gives the cost of one kind of bus. The reader now needs the cost of the other.",
+        "This has no connection with sentence 2.",
+        "This adds nothing to compare.",
+        "This comments on the category but gives no figure for the electric bus."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Fill the empty box next to “90 cents a mile.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-buses",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 4, skill 6.C: use comparison to advance an argument",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph by a student who wants a town to buy electric buses instead of diesel ones. The town and the numbers are made up for practice.",
+          "text": "(1) The town should replace its diesel buses with electric ones. (2) A diesel bus costs the town 90 cents a mile in fuel. (3) An electric bus is quiet. (4) A diesel bus fills the street outside the school with smoke. (5) An electric bus can be charged at night. (6) Clearly, electric buses are better."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-4-3-q07",
+      "topicId": "lang-4-3",
+      "concept": "two-plans",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "Why does the block plan suit Twain’s purpose?",
+      "choices": [
+        "It lets him leave out the facts that do not fit.",
+        "It makes the passage much easier for a new pilot to use as a guide to the river.",
+        "It gives the reader time to enjoy the sunset before it is taken away.",
+        "It keeps the reader from knowing which view is his own."
+      ],
+      "correctAnswer": 2,
+      "explanation": "If he had moved back and forth, we would never have been under the spell. The loss is felt because the beauty came first and was whole.",
+      "choiceExplanations": [
+        "Leaving things out is possible in any plan.",
+        "He is not writing a guide.",
+        "If he had moved back and forth, we would never have been under the spell. The loss is felt because the beauty came first and was whole.",
+        "Both views are his, at different times."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Imagine the passage point by point, and ask what would be gone.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "twain-river",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Memoir",
+          "source": "CED Unit 4, skill 5.C: comparison and contrast",
+          "ced_review": "pending",
+          "attribution": "Mark Twain, from Life on the Mississippi, 1883. As a young man, Twain trained as the pilot of a steamboat, and he had to learn every sign on the surface of the river.",
+          "citation": "Mark Twain, Life on the Mississippi (1883). Project Gutenberg eBook #245.",
+          "text": "But I had lost something, too. I had lost something which could never be restored to me while I lived. All the grace, the beauty, the poetry had gone out of the majestic river! . . .\n\nA broad expanse of the river was turned to blood; in the middle distance the red hue brightened into gold, through which a solitary log came floating, black and conspicuous; in one place a long, slanting mark lay sparkling upon the water; . . .\n\nI stood like one bewitched. I drank it in, in a speechless rapture. . . .\n\nThis sun means that we are going to have wind to-morrow; that floating log means that the river is rising, small thanks to it; that slanting mark on the water refers to a bluff reef which is going to kill somebody's steamboat one of these nights, if it keeps on stretching out like that; . . .\n\nNo, the romance and the beauty were all gone from the river. All the value any feature of it had for me now was the amount of usefulness it could furnish toward compassing the safe piloting of a steamboat.",
+          "note": "“Rapture” is great joy. A “bluff reef” is a hidden ridge of sand that can wreck a boat. “Compassing” means achieving."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-3-q08",
+      "topicId": "lang-4-3",
+      "concept": "so-what",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "What does the contrast in the passage help to prove?",
+      "choices": [
+        "That steamboats were a dangerous way to travel",
+        "That beginners make better pilots than experts do",
+        "That sunsets were more beautiful in the past",
+        "That learning a skill can take something away"
+      ],
+      "correctAnswer": 3,
+      "explanation": "“I had lost something which could never be restored to me.” Everything after that sentence shows what it was.",
+      "choiceExplanations": [
+        "Danger is mentioned, but it is not his point.",
+        "A beginner would miss the reef.",
+        "He says that he would not notice one now.",
+        "“I had lost something which could never be restored to me.” Everything after that sentence shows what it was."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the claim at the beginning that the details are there to support.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "twain-river",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Memoir",
+          "source": "CED Unit 4, skill 5.C: comparison and contrast",
+          "ced_review": "pending",
+          "attribution": "Mark Twain, from Life on the Mississippi, 1883. As a young man, Twain trained as the pilot of a steamboat, and he had to learn every sign on the surface of the river.",
+          "citation": "Mark Twain, Life on the Mississippi (1883). Project Gutenberg eBook #245.",
+          "text": "But I had lost something, too. I had lost something which could never be restored to me while I lived. All the grace, the beauty, the poetry had gone out of the majestic river! . . .\n\nA broad expanse of the river was turned to blood; in the middle distance the red hue brightened into gold, through which a solitary log came floating, black and conspicuous; in one place a long, slanting mark lay sparkling upon the water; . . .\n\nI stood like one bewitched. I drank it in, in a speechless rapture. . . .\n\nThis sun means that we are going to have wind to-morrow; that floating log means that the river is rising, small thanks to it; that slanting mark on the water refers to a bluff reef which is going to kill somebody's steamboat one of these nights, if it keeps on stretching out like that; . . .\n\nNo, the romance and the beauty were all gone from the river. All the value any feature of it had for me now was the amount of usefulness it could furnish toward compassing the safe piloting of a steamboat.",
+          "note": "“Rapture” is great joy. A “bluff reef” is a hidden ridge of sand that can wreck a boat. “Compassing” means achieving."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-3-q09",
+      "topicId": "lang-4-3",
+      "concept": "so-what",
+      "difficulty": "hard",
+      "skill": "reasoning-writing",
+      "prompt": "Which sentence best turns a comparison into an argument?",
+      "choices": [
+        "Paper books and electronic books are alike in some ways and different in others.",
+        "A paper book weighs more than an electronic one, but an electronic one needs to be charged.",
+        "Because readers remember more from paper, a school should think twice before it sells its books.",
+        "Some people prefer paper books, while other people prefer electronic ones."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It uses one difference, how much readers remember, to support a claim about what a school should do.",
+      "choiceExplanations": [
+        "This is true of any two things.",
+        "These are two facts in different categories, and they lead nowhere.",
+        "It uses one difference, how much readers remember, to support a claim about what a school should do.",
+        "This reports a difference and takes no position."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for the word that joins the difference to a decision.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-4-3-q10",
+      "topicId": "lang-4-3",
+      "concept": "so-what",
+      "difficulty": "hard",
+      "skill": "style-reading",
+      "prompt": "Which sentence about the passage would be the strongest in an essay?",
+      "choices": [
+        "Twain uses comparison and contrast, imagery, and repetition to describe the river.",
+        "Twain describes a sunset, and then he describes what the same signs mean to a pilot.",
+        "Twain’s descriptions of the river are beautiful, and they make the reader want to visit it.",
+        "By turning each lovely detail into a warning, Twain makes the pilot’s knowledge feel like a kind of blindness."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It names a choice, says exactly how it works, and explains what it makes the reader feel.",
+      "choiceExplanations": [
+        "This is a list of devices.",
+        "This is a summary.",
+        "The second half does not do this, and the sentence ignores it.",
+        "It names a choice, says exactly how it works, and explains what it makes the reader feel."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask which sentence could be the first line of a whole paragraph.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "twain-river",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Memoir",
+          "source": "CED Unit 4, skill 5.C: comparison and contrast",
+          "ced_review": "pending",
+          "attribution": "Mark Twain, from Life on the Mississippi, 1883. As a young man, Twain trained as the pilot of a steamboat, and he had to learn every sign on the surface of the river.",
+          "citation": "Mark Twain, Life on the Mississippi (1883). Project Gutenberg eBook #245.",
+          "text": "But I had lost something, too. I had lost something which could never be restored to me while I lived. All the grace, the beauty, the poetry had gone out of the majestic river! . . .\n\nA broad expanse of the river was turned to blood; in the middle distance the red hue brightened into gold, through which a solitary log came floating, black and conspicuous; in one place a long, slanting mark lay sparkling upon the water; . . .\n\nI stood like one bewitched. I drank it in, in a speechless rapture. . . .\n\nThis sun means that we are going to have wind to-morrow; that floating log means that the river is rising, small thanks to it; that slanting mark on the water refers to a bluff reef which is going to kill somebody's steamboat one of these nights, if it keeps on stretching out like that; . . .\n\nNo, the romance and the beauty were all gone from the river. All the value any feature of it had for me now was the amount of usefulness it could furnish toward compassing the safe piloting of a steamboat.",
+          "note": "“Rapture” is great joy. A “bluff reef” is a hidden ridge of sand that can wreck a boat. “Compassing” means achieving."
+        }
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-4-3-quick",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "topicId": "lang-4-3",
+      "title": "Topic 4.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-4-3-q01",
+        "lang-4-3-q02",
+        "lang-4-3-q03"
+      ]
+    },
+    {
+      "id": "lang-4-3-quiz",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "topicId": "lang-4-3",
+      "title": "Comparison and Contrast topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-4-3-q04",
+        "lang-4-3-q05",
+        "lang-4-3-q06",
+        "lang-4-3-q07",
+        "lang-4-3-q08",
+        "lang-4-3-q09",
+        "lang-4-3-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "same-questions": {
+      "id": "same-questions",
+      "title": "Ask both sides the same questions.",
+      "section": "same-questions",
+      "topicId": "lang-4-3"
+    },
+    "two-plans": {
+      "id": "two-plans",
+      "title": "Two ways to arrange it.",
+      "section": "two-plans",
+      "topicId": "lang-4-3"
+    },
+    "so-what": {
+      "id": "so-what",
+      "title": "A comparison has to lead somewhere.",
+      "section": "so-what",
+      "topicId": "lang-4-3"
+    }
+  },
+  "assets": {}
+}

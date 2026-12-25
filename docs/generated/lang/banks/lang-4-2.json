@@ -1,0 +1,602 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-4",
+    "courseId": "lang",
+    "number": 4,
+    "title": "Introductions, Conclusions, and Methods",
+    "period": "Skills 1.A, 2.A, 3.B, 4.B, 5.C, and 6.C",
+    "status": "ready",
+    "description": "Read how Du Bois, Thoreau, Twain, and Chesterton open, close, compare, and define, and use the same methods in your own essays.",
+    "quizzes": [
+      {
+        "id": "lang-4-practice",
+        "courseId": "lang",
+        "unitId": "lang-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q09"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-4-1-quiz",
+        "title": "Beginnings and Endings topic quiz"
+      },
+      {
+        "id": "lang-4-2-quiz",
+        "title": "What a Thesis Promises topic quiz"
+      },
+      {
+        "id": "lang-4-3-quiz",
+        "title": "Comparison and Contrast topic quiz"
+      },
+      {
+        "id": "lang-4-4-quiz",
+        "title": "Definition and Description topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-4-1",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Beginnings and Endings",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to open so that a reader goes on, and how to close so that the reader remembers."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-4-frq-1",
+        "title": "A piece of chalk",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-4-frq-2",
+        "title": "The price of a thing",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-4-2",
+    "courseId": "lang",
+    "unitId": "lang-4",
+    "order": 2,
+    "code": "4.2",
+    "title": "What a Thesis Promises",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "What a thesis tells the reader about the shape of the argument to come."
+  },
+  "framework": null,
+  "contentRevision": "e252586ec093c646",
+  "questions": [
+    {
+      "id": "lang-4-2-q01",
+      "topicId": "lang-4-2",
+      "concept": "preview",
+      "difficulty": "easy",
+      "skill": "claims-writing",
+      "prompt": "What is a closed thesis?",
+      "choices": [
+        "A thesis that comes at the end of a text",
+        "A thesis that nobody would ever be able to disagree with",
+        "A thesis that names the main points of the argument",
+        "A thesis that the writer decides to leave out"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It lists what the argument will cover, so the reader knows the plan.",
+      "choiceExplanations": [
+        "Position has nothing to do with it.",
+        "Then it would not be a thesis.",
+        "It lists what the argument will cover, so the reader knows the plan.",
+        "This describes an implied thesis."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Closed” is about how much of the plan the sentence shows.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-4-2-q02",
+      "topicId": "lang-4-2",
+      "concept": "preview",
+      "difficulty": "easy",
+      "skill": "claims-reading",
+      "prompt": "What does Bacon’s first sentence tell the reader to expect?",
+      "choices": [
+        "A discussion of three uses of studies",
+        "A story about his own school days",
+        "An attack on people who read all day long",
+        "A list of the best books to read"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It names “delight,” “ornament,” and “ability,” and the next sentence explains each one.",
+      "choiceExplanations": [
+        "It names “delight,” “ornament,” and “ability,” and the next sentence explains each one.",
+        "He never mentions them.",
+        "He warns against too much, and he does not attack reading.",
+        "No books are named."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Count the items in the first sentence.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bacon-studies",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 3.B: thesis and structure",
+          "ced_review": "pending",
+          "attribution": "Francis Bacon, from “Of Studies,” a short essay from the late 1500s, enlarged in 1625. By “studies” Bacon means reading and learning.",
+          "citation": "Francis Bacon, Essays (1625 text). Project Gutenberg eBook #575.",
+          "text": "STUDIES serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business. . . .\n\nTo spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humor of a scholar. . . .\n\nReading maketh a full man; conference a ready man; and writing an exact man.",
+          "note": "“Privateness” means being alone. “Discourse” and “conference” mean conversation. “Disposition” means management. “Sloth” is laziness. “Affectation” is showing off. “Humor” here means a habit of mind."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-4-2-q03",
+      "topicId": "lang-4-2",
+      "concept": "choose",
+      "difficulty": "easy",
+      "skill": "claims-writing",
+      "prompt": "Which sentence is a thesis?",
+      "choices": [
+        "The city has eleven parks, and only two of them have lights.",
+        "In this essay, I will talk about parks at night.",
+        "Many people have opinions about parks at night.",
+        "A park that closes at dark belongs to half the city."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It takes a position that some readers would dispute, and it has to be defended.",
+      "choiceExplanations": [
+        "Nobody could argue with this.",
+        "This announces a subject.",
+        "This takes no side.",
+        "It takes a position that some readers would dispute, and it has to be defended."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask which sentence somebody could argue against.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-4-2-q04",
+      "topicId": "lang-4-2",
+      "concept": "preview",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "How is the last sentence of the passage related to the first one?",
+      "choices": [
+        "It gives the same three uses again in other words.",
+        "It uses the same pattern of three to make a new point.",
+        "It takes back what the first sentence claimed.",
+        "It gives an example of studying too much."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The rhythm is the same, and the reader is used to it by now. The content is new: what reading, talking, and writing each do for a person.",
+      "choiceExplanations": [
+        "Reading, conference, and writing are three activities and not the three uses.",
+        "The rhythm is the same, and the reader is used to it by now. The content is new: what reading, talking, and writing each do for a person.",
+        "Nothing is taken back.",
+        "That was the subject of the sentence before."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Separate the shape of the sentence from what it says.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bacon-studies",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 3.B: thesis and structure",
+          "ced_review": "pending",
+          "attribution": "Francis Bacon, from “Of Studies,” a short essay from the late 1500s, enlarged in 1625. By “studies” Bacon means reading and learning.",
+          "citation": "Francis Bacon, Essays (1625 text). Project Gutenberg eBook #575.",
+          "text": "STUDIES serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business. . . .\n\nTo spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humor of a scholar. . . .\n\nReading maketh a full man; conference a ready man; and writing an exact man.",
+          "note": "“Privateness” means being alone. “Discourse” and “conference” mean conversation. “Disposition” means management. “Sloth” is laziness. “Affectation” is showing off. “Humor” here means a habit of mind."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-4-2-q05",
+      "topicId": "lang-4-2",
+      "concept": "keep",
+      "difficulty": "medium",
+      "skill": "reasoning-writing",
+      "prompt": "A thesis says, “The town should buy the farm to protect its water, its history, and its children.” Which topic sentence should begin the second body paragraph?",
+      "choices": [
+        "The river that we drink from starts in the farm’s north field.",
+        "The barn is older than the state, and it is still standing.",
+        "Every spring, four hundred students visit the farm to see the lambs.",
+        "The town should also think about buying the old mill by the river."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The second thing that the thesis names is history.",
+      "choiceExplanations": [
+        "Water comes first in the thesis.",
+        "The second thing that the thesis names is history.",
+        "Children come last in the thesis.",
+        "The mill is not part of the promise."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow the order in the thesis: water, history, children.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-4-2-q06",
+      "topicId": "lang-4-2",
+      "concept": "choose",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "What is one risk of a closed thesis on a timed essay?",
+      "choices": [
+        "The scorer will not give credit for it.",
+        "It cannot be defended with evidence from the writer’s own life.",
+        "It makes a promise that you may not have time to keep.",
+        "It must be placed in the last paragraph."
+      ],
+      "correctAnswer": 2,
+      "explanation": "If it names three points and the essay covers two, the reader will miss the third.",
+      "choiceExplanations": [
+        "Either kind can earn the point.",
+        "It is defended point by point.",
+        "If it names three points and the essay covers two, the reader will miss the third.",
+        "It can go anywhere, and it usually comes early."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think about what happens when the clock runs out.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-4-2-q07",
+      "topicId": "lang-4-2",
+      "concept": "preview",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "Which sentence best states the overall claim of the passage?",
+      "choices": [
+        "A government is a tool, and people can use it badly before the public can stop them.",
+        "An army should be kept ready at all times so that a country is safe.",
+        "The people of the United States chose freely to go to war with Mexico.",
+        "All governments are always harmful and should be ended at once."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Government is “the mode which the people have chosen,” and it is “liable to be abused” before they can act.",
+      "choiceExplanations": [
+        "Government is “the mode which the people have chosen,” and it is “liable to be abused” before they can act.",
+        "He says that the objections to a standing army are “many and weighty.”",
+        "He says that they “would not have consented.”",
+        "He says that “most” are “usually” inexpedient, which is more careful."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Check the size of the claim. Words such as “most” and “sometimes” matter.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "walden-motto",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 2.A: introductions",
+          "ced_review": "pending",
+          "attribution": "Henry David Thoreau, from the opening of an essay known as “Civil Disobedience,” 1849. Thoreau opposed slavery and the war with Mexico and had refused to pay a tax that supported them.",
+          "citation": "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+          "text": "I heartily accept the motto,--\"That government is best which governs least\"; and I should like to see it acted up to more rapidly and systematically. . . .\n\nGovernment is at best but an expedient; but most governments are usually, and all governments are sometimes, inexpedient. The objections which have been brought against a standing army, and they are many and weighty, and deserve to prevail, may also at last be brought against a standing government. The standing army is only an arm of the standing government. The government itself, which is only the mode which the people have chosen to execute their will, is equally liable to be abused and perverted before the people can act through it. Witness the present Mexican war, the work of comparatively a few individuals using the standing government as their tool; for, in the outset, the people would not have consented to this measure.",
+          "note": "An “expedient” is a useful tool for the moment. “Perverted” here means turned to a wrong use."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-4-2-q08",
+      "topicId": "lang-4-2",
+      "concept": "choose",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "Which open thesis works best for an essay on whether towns should allow street musicians?",
+      "choices": [
+        "Street musicians play many instruments, such as guitars, drums, and violins.",
+        "Towns should allow street musicians because they bring visitors, joy, and business.",
+        "There are good reasons both to allow street musicians and to ban them.",
+        "A street without music is only a way to get to the next street."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It takes a side in a memorable way and leaves the reasons for the body of the essay.",
+      "choiceExplanations": [
+        "This is a fact with examples.",
+        "This is a good thesis, but it lists its points, so it is closed.",
+        "This takes no position.",
+        "It takes a side in a memorable way and leaves the reasons for the body of the essay."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Two of the choices are positions. Only one of them does not list its reasons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-4-2-q09",
+      "topicId": "lang-4-2",
+      "concept": "keep",
+      "difficulty": "hard",
+      "skill": "reasoning-writing",
+      "prompt": "While writing, a student finds that her third point is much stronger than the first two. What should she do?",
+      "choices": [
+        "Leave the essay alone, because a thesis should never be changed",
+        "Take out the third point, because it does not match the other two points at all",
+        "Rewrite the thesis so that it leads to that point, and move the point last",
+        "Add a sentence that tells the reader to skip the first two points"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The thesis should promise the argument that she can really make. The strongest point usually gains from coming last.",
+      "choiceExplanations": [
+        "A thesis is a plan, and plans can be improved.",
+        "She would lose her best reason.",
+        "The thesis should promise the argument that she can really make. The strongest point usually gains from coming last.",
+        "Then they should not be there at all."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Fix the promise so that it fits the essay, and not the other way around.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-4-2-q10",
+      "topicId": "lang-4-2",
+      "concept": "preview",
+      "difficulty": "hard",
+      "skill": "claims-reading",
+      "prompt": "Bacon praises studies and then says that too much time spent on them is “sloth.” What does this do to his thesis?",
+      "choices": [
+        "It narrows the claim: studies are good in the right amount.",
+        "It reverses the claim: studies are a waste of time.",
+        "It leaves the claim behind and starts a new subject.",
+        "It shows that he had not decided what he thought."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each use has its own excess: time, show, and rules. The structure of the praise becomes the structure of the warning.",
+      "choiceExplanations": [
+        "Each use has its own excess: time, show, and rules. The structure of the praise becomes the structure of the warning.",
+        "He warns against “too much” and not against all.",
+        "The three warnings match the three uses.",
+        "The matching order shows careful planning."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Match the three warnings with the three uses.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "bacon-studies",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 3.B: thesis and structure",
+          "ced_review": "pending",
+          "attribution": "Francis Bacon, from “Of Studies,” a short essay from the late 1500s, enlarged in 1625. By “studies” Bacon means reading and learning.",
+          "citation": "Francis Bacon, Essays (1625 text). Project Gutenberg eBook #575.",
+          "text": "STUDIES serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business. . . .\n\nTo spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humor of a scholar. . . .\n\nReading maketh a full man; conference a ready man; and writing an exact man.",
+          "note": "“Privateness” means being alone. “Discourse” and “conference” mean conversation. “Disposition” means management. “Sloth” is laziness. “Affectation” is showing off. “Humor” here means a habit of mind."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-4-2-quick",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "topicId": "lang-4-2",
+      "title": "Topic 4.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-4-2-q01",
+        "lang-4-2-q02",
+        "lang-4-2-q03"
+      ]
+    },
+    {
+      "id": "lang-4-2-quiz",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "topicId": "lang-4-2",
+      "title": "What a Thesis Promises topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-4-2-q04",
+        "lang-4-2-q05",
+        "lang-4-2-q06",
+        "lang-4-2-q07",
+        "lang-4-2-q08",
+        "lang-4-2-q09",
+        "lang-4-2-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "preview": {
+      "id": "preview",
+      "title": "Some theses show the route.",
+      "section": "preview",
+      "topicId": "lang-4-2"
+    },
+    "choose": {
+      "id": "choose",
+      "title": "Neither kind is better on its own.",
+      "section": "choose",
+      "topicId": "lang-4-2"
+    },
+    "keep": {
+      "id": "keep",
+      "title": "Keep the promise.",
+      "section": "keep",
+      "topicId": "lang-4-2"
+    }
+  },
+  "assets": {}
+}

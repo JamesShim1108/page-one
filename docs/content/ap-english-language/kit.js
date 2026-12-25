@@ -20,6 +20,10 @@ const kit = courseKit({
     3.2: "When Reasoning Breaks",
     3.3: "Using and Crediting Sources",
     3.4: "Cause and Effect, and Stories",
+    4.1: "Beginnings and Endings",
+    4.2: "What a Thesis Promises",
+    4.3: "Comparison and Contrast",
+    4.4: "Definition and Description",
   },
   frqStyle: {
     exam: "AP English Language",

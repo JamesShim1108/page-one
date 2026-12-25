@@ -276,6 +276,27 @@ export const EXCERPT_SOURCES = Object.freeze({
     label:
       "Project Gutenberg #2542 (Henrik Ibsen, A Doll’s House, in English translation)",
   },
+  "walden-": {
+    files: ["thoreau-walden.txt"],
+    label:
+      "Project Gutenberg #205 (Henry David Thoreau, Walden, and On the Duty of Civil Disobedience)",
+  },
+  "bacon-": {
+    files: ["bacon-essays.txt"],
+    label: "Project Gutenberg #575 (Francis Bacon, Essays)",
+  },
+  "twain-": {
+    files: ["twain-mississippi.txt"],
+    label: "Project Gutenberg #245 (Mark Twain, Life on the Mississippi)",
+  },
+  "dubois-": {
+    files: ["dubois-souls.txt"],
+    label: "Project Gutenberg #408 (W. E. B. Du Bois, The Souls of Black Folk)",
+  },
+  "tremendous-": {
+    files: ["chesterton-tremendous.txt"],
+    label: "Project Gutenberg #8092 (G. K. Chesterton, Tremendous Trifles)",
+  },
   "chopin-": {
     files: ["chopin-awakening-stories.txt"],
     label:

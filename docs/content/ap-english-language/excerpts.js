@@ -301,4 +301,135 @@ export const excerpts = {
       "A draft of a paragraph for a synthesis essay. The student argues that towns should plant trees along their main streets. The sources and the numbers are made up for practice.",
     text: "(1) Trees are an investment and not a decoration. (2) “Shaded sidewalks were nine degrees cooler on summer afternoons” (Source A). (3) People stay longer on a street that is shaded, and they spend more. (4) According to Source B, a group of store owners, sales rose by 6 percent in the two years after trees were planted. (5) A street that brings in more money can pay for its own trees. (6) Source C says that roots can crack a sidewalk.",
   },
+  thoreauMotto: {
+    id: "walden-motto",
+    type: "source",
+    sourceType: "primary",
+    kind: "Essay",
+    source: "CED Unit 4, skill 2.A: introductions",
+    ced_review: "pending",
+    attribution:
+      "Henry David Thoreau, from the opening of an essay known as “Civil Disobedience,” 1849. Thoreau opposed slavery and the war with Mexico and had refused to pay a tax that supported them.",
+    citation:
+      "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+    text: 'I heartily accept the motto,--"That government is best which governs least"; and I should like to see it acted up to more rapidly and systematically. . . .\n\nGovernment is at best but an expedient; but most governments are usually, and all governments are sometimes, inexpedient. The objections which have been brought against a standing army, and they are many and weighty, and deserve to prevail, may also at last be brought against a standing government. The standing army is only an arm of the standing government. The government itself, which is only the mode which the people have chosen to execute their will, is equally liable to be abused and perverted before the people can act through it. Witness the present Mexican war, the work of comparatively a few individuals using the standing government as their tool; for, in the outset, the people would not have consented to this measure.',
+    note: "An “expedient” is a useful tool for the moment. “Perverted” here means turned to a wrong use.",
+  },
+  duboisQuestion: {
+    id: "dubois-question",
+    type: "source",
+    sourceType: "primary",
+    kind: "Essay",
+    source: "CED Unit 4, skill 2.A: introductions",
+    ced_review: "pending",
+    attribution:
+      "W. E. B. Du Bois, from the opening of The Souls of Black Folk, 1903. Du Bois was a Black historian and sociologist. Many of his readers were white.",
+    citation:
+      "W. E. B. Du Bois, The Souls of Black Folk (1903). Project Gutenberg eBook #408.",
+    text: "Between me and the other world there is ever an unasked question: unasked by some through feelings of delicacy; by others through the difficulty of rightly framing it. All, nevertheless, flutter round it. They approach me in a half-hesitant sort of way, eye me curiously or compassionately, and then, instead of saying directly, How does it feel to be a problem? they say, I know an excellent colored man in my town; or, I fought at Mechanicsville; or, Do not these Southern outrages make your blood boil? At these I smile, or am interested, or reduce the boiling to a simmer, as the occasion may require. To the real question, How does it feel to be a problem? I answer seldom a word.",
+    note: "“Delicacy” here means a wish not to offend. Mechanicsville was a battle in the Civil War. “Outrages” are acts of violence. “Colored” was a common word for Black Americans at the time.",
+  },
+  thoreauDawn: {
+    id: "walden-dawn",
+    type: "source",
+    sourceType: "primary",
+    kind: "Book",
+    source: "CED Unit 4, skill 2.A: conclusions",
+    ced_review: "pending",
+    attribution:
+      "Henry David Thoreau, the last lines of Walden, 1854. The book describes two years in a small house that he built near a pond. An early chapter praises the morning as the time when a person is most awake.",
+    citation:
+      "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+    text: "I do not say that John or Jonathan will realize all this; but such is the character of that morrow which mere lapse of time can never make to dawn. The light which puts out our eyes is darkness to us. Only that day dawns to which we are awake. There is more day to dawn. The sun is but a morning star.",
+    note: "“John or Jonathan” means the ordinary Englishman or American. “Morrow” means tomorrow. A “morning star” is a bright light that comes before the dawn.",
+  },
+  baconStudies: {
+    id: "bacon-studies",
+    type: "source",
+    sourceType: "primary",
+    kind: "Essay",
+    source: "CED Unit 4, skill 3.B: thesis and structure",
+    ced_review: "pending",
+    attribution:
+      "Francis Bacon, from “Of Studies,” a short essay from the late 1500s, enlarged in 1625. By “studies” Bacon means reading and learning.",
+    citation: "Francis Bacon, Essays (1625 text). Project Gutenberg eBook #575.",
+    text: "STUDIES serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business. . . .\n\nTo spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humor of a scholar. . . .\n\nReading maketh a full man; conference a ready man; and writing an exact man.",
+    note: "“Privateness” means being alone. “Discourse” and “conference” mean conversation. “Disposition” means management. “Sloth” is laziness. “Affectation” is showing off. “Humor” here means a habit of mind.",
+  },
+  twainRiver: {
+    id: "twain-river",
+    type: "source",
+    sourceType: "primary",
+    kind: "Memoir",
+    source: "CED Unit 4, skill 5.C: comparison and contrast",
+    ced_review: "pending",
+    attribution:
+      "Mark Twain, from Life on the Mississippi, 1883. As a young man, Twain trained as the pilot of a steamboat, and he had to learn every sign on the surface of the river.",
+    citation: "Mark Twain, Life on the Mississippi (1883). Project Gutenberg eBook #245.",
+    text: "But I had lost something, too. I had lost something which could never be restored to me while I lived. All the grace, the beauty, the poetry had gone out of the majestic river! . . .\n\nA broad expanse of the river was turned to blood; in the middle distance the red hue brightened into gold, through which a solitary log came floating, black and conspicuous; in one place a long, slanting mark lay sparkling upon the water; . . .\n\nI stood like one bewitched. I drank it in, in a speechless rapture. . . .\n\nThis sun means that we are going to have wind to-morrow; that floating log means that the river is rising, small thanks to it; that slanting mark on the water refers to a bluff reef which is going to kill somebody's steamboat one of these nights, if it keeps on stretching out like that; . . .\n\nNo, the romance and the beauty were all gone from the river. All the value any feature of it had for me now was the amount of usefulness it could furnish toward compassing the safe piloting of a steamboat.",
+    note: "“Rapture” is great joy. A “bluff reef” is a hidden ridge of sand that can wreck a boat. “Compassing” means achieving.",
+  },
+  thoreauCost: {
+    id: "walden-cost",
+    type: "source",
+    sourceType: "primary",
+    kind: "Book",
+    source: "CED Unit 4, skill 5.C: definition",
+    ced_review: "pending",
+    attribution:
+      "Henry David Thoreau, from the chapter “Economy” in Walden, 1854. Thoreau asks whether a large house is worth its price.",
+    citation:
+      "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+    text: ". . . the cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run. An average house in this neighborhood costs perhaps eight hundred dollars, and to lay up this sum will take from ten to fifteen years of the laborer's life, even if he is not encumbered with a family--estimating the pecuniary value of every man's labor at one dollar a day . . .",
+    note: "“Encumbered with a family” means having a family to support. “Pecuniary” means having to do with money.",
+  },
+  thoreauLake: {
+    id: "walden-lake",
+    type: "source",
+    sourceType: "primary",
+    kind: "Book",
+    source: "CED Unit 4, skill 5.C: description",
+    ced_review: "pending",
+    attribution: "Henry David Thoreau, from the chapter “The Ponds” in Walden, 1854",
+    citation:
+      "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+    text: "A lake is the landscape's most beautiful and expressive feature. It is earth's eye; looking into which the beholder measures the depth of his own nature. The fluviatile trees next the shore are the slender eyelashes which fringe it, and the wooded hills and cliffs around are its overhanging brows.",
+    note: "“Fluviatile” means growing in or near water. “Eyelashes,” “brows,” and the rest belong to one long comparison.",
+  },
+  chestertonChalk: {
+    id: "tremendous-chalk",
+    type: "source",
+    sourceType: "primary",
+    kind: "Essay",
+    source: "CED Unit 4, skill 1.A: rhetorical situation",
+    ced_review: "pending",
+    attribution:
+      "G. K. Chesterton, from “A Piece of Chalk,” an essay in a collection published in 1909. Chesterton, a well-known newspaper writer, has gone to the hills of southern England to draw on brown paper with colored chalks. He finds that he has left the white one at home.",
+    citation:
+      "G. K. Chesterton, “A Piece of Chalk,” in Tremendous Trifles (London, 1909). Project Gutenberg eBook #8092.",
+    text: "One of the wise and awful truths which this brown-paper art reveals, is this, that white is a colour. It is not a mere absence of colour; it is a shining and affirmative thing, as fierce as red, as definite as black. When, so to speak, your pencil grows red-hot, it draws roses; when it grows white-hot, it draws stars. . . .\n\nVirtue is not the absence of vices or the avoidance of moral dangers; virtue is a vivid and separate thing, like pain or a particular smell. Mercy does not mean not being cruel or sparing people revenge or punishment; it means a plain and positive thing like the sun, which one has either seen or not seen. . . .\n\nI sat on the hill in a sort of despair. There was no town nearer than Chichester at which it was even remotely probable that there would be such a thing as an artist's colourman. And yet, without white, my absurd little pictures would be as pointless as the world would be if there were no good people in it. I stared stupidly round, racking my brain for expedients. Then I suddenly stood up and roared with laughter, again and again, so that the cows stared at me and called a committee. . . .\n\nI was sitting on an immense warehouse of white chalk. The landscape was made entirely out of white chalk. White chalk was piled more miles until it met the sky. I stooped and broke a piece off the rock I sat on; it did not mark so well as the shop chalks do; but it gave the effect. And I stood there in a trance of pleasure, realising that this Southern England is not only a grand peninsula, and a tradition and a civilisation; it is something even more admirable. It is a piece of chalk.",
+    note: "“Awful” here means full of awe. “Affirmative” means positive. An “artist’s colourman” sells paints and chalks. The hills of southern England are made of chalk rock.",
+  },
+  draftStart: {
+    id: "original-draft-start",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 4, skill 2.A: introductions and conclusions",
+    ced_review: "pending",
+    attribution:
+      "The first and last paragraphs of a student’s essay. The student argues that a city should keep its only swimming pool open. The city and the numbers are made up for practice.",
+    text: "(1) Since the beginning of time, people have liked to swim. (2) Swimming is a sport, a hobby, and a way to cool off. (3) Our city should keep the Mill Street pool open.\n\n(4) In conclusion, our city should keep the Mill Street pool open. (5) I have shown that it teaches children to swim, that it costs each family four dollars a year, and that there is no other pool for twenty miles.",
+  },
+  draftBuses: {
+    id: "original-draft-buses",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 4, skill 6.C: use comparison to advance an argument",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph by a student who wants a town to buy electric buses instead of diesel ones. The town and the numbers are made up for practice.",
+    text: "(1) The town should replace its diesel buses with electric ones. (2) A diesel bus costs the town 90 cents a mile in fuel. (3) An electric bus is quiet. (4) A diesel bus fills the street outside the school with smoke. (5) An electric bus can be charged at night. (6) Clearly, electric buses are better.",
+  },
 };

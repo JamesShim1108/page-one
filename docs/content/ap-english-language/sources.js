@@ -52,4 +52,16 @@ export const sources = [
     url: "https://www.nps.gov/aboutus/visitation-numbers.htm",
     note: "Recreation visits by year, for the graph in the synthesis essay.",
   },
+  {
+    id: "fiveable-4",
+    label: "Fiveable: AP English Language Unit 4 review",
+    url: "https://fiveable.me/ap-lang/unit-4",
+    note: "Checked for coverage of introductions, conclusions, theses, and methods, and for common mistakes.",
+  },
+  {
+    id: "albert-4",
+    label: "Albert: Methods of development in arguments",
+    url: "https://www.albert.io/blog/methods-of-development-in-arguments-ap-english-language-review/",
+    note: "Checked for how comparison, definition, and description serve an argument.",
+  },
 ];

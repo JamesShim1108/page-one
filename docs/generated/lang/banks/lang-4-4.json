@@ -1,0 +1,658 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-4",
+    "courseId": "lang",
+    "number": 4,
+    "title": "Introductions, Conclusions, and Methods",
+    "period": "Skills 1.A, 2.A, 3.B, 4.B, 5.C, and 6.C",
+    "status": "ready",
+    "description": "Read how Du Bois, Thoreau, Twain, and Chesterton open, close, compare, and define, and use the same methods in your own essays.",
+    "quizzes": [
+      {
+        "id": "lang-4-practice",
+        "courseId": "lang",
+        "unitId": "lang-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q09"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-4-1-quiz",
+        "title": "Beginnings and Endings topic quiz"
+      },
+      {
+        "id": "lang-4-2-quiz",
+        "title": "What a Thesis Promises topic quiz"
+      },
+      {
+        "id": "lang-4-3-quiz",
+        "title": "Comparison and Contrast topic quiz"
+      },
+      {
+        "id": "lang-4-4-quiz",
+        "title": "Definition and Description topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-4-1",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Beginnings and Endings",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to open so that a reader goes on, and how to close so that the reader remembers."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-4-frq-1",
+        "title": "A piece of chalk",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-4-frq-2",
+        "title": "The price of a thing",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-4-4",
+    "courseId": "lang",
+    "unitId": "lang-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Definition and Description",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How deciding what a word means can win an argument, and how a picture can help."
+  },
+  "framework": null,
+  "contentRevision": "d3248058e5ab2dbc",
+  "questions": [
+    {
+      "id": "lang-4-4-q01",
+      "topicId": "lang-4-4",
+      "concept": "redefine",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "How does Thoreau define the cost of a thing?",
+      "choices": [
+        "As the money that a seller asks for it",
+        "As the amount of life that you give for it",
+        "As the use that you get out of it",
+        "As the amount of work that it took to build it"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is “the amount of what I will call life which is required to be exchanged for it.”",
+      "choiceExplanations": [
+        "This is the usual meaning, and he replaces it.",
+        "It is “the amount of what I will call life which is required to be exchanged for it.”",
+        "This is closer to its value.",
+        "He counts the buyer’s life and not the builder’s."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the words right after “the cost of a thing is.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "walden-cost",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Book",
+          "source": "CED Unit 4, skill 5.C: definition",
+          "ced_review": "pending",
+          "attribution": "Henry David Thoreau, from the chapter “Economy” in Walden, 1854. Thoreau asks whether a large house is worth its price.",
+          "citation": "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+          "text": ". . . the cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run. An average house in this neighborhood costs perhaps eight hundred dollars, and to lay up this sum will take from ten to fifteen years of the laborer's life, even if he is not encumbered with a family--estimating the pecuniary value of every man's labor at one dollar a day . . .",
+          "note": "“Encumbered with a family” means having a family to support. “Pecuniary” means having to do with money."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-4-q02",
+      "topicId": "lang-4-4",
+      "concept": "describe",
+      "difficulty": "easy",
+      "skill": "reasoning-reading",
+      "prompt": "In the passage, what are the trees along the shore compared to?",
+      "choices": [
+        "Eyebrows",
+        "Mirrors",
+        "Fingers",
+        "Eyelashes"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They are “the slender eyelashes which fringe it.”",
+      "choiceExplanations": [
+        "Those are the hills and cliffs.",
+        "The passage does not mention a mirror.",
+        "The comparison is with a face and not a hand.",
+        "They are “the slender eyelashes which fringe it.”"
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Two parts of the eye are named. Match each one to its feature.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "walden-lake",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Book",
+          "source": "CED Unit 4, skill 5.C: description",
+          "ced_review": "pending",
+          "attribution": "Henry David Thoreau, from the chapter “The Ponds” in Walden, 1854",
+          "citation": "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+          "text": "A lake is the landscape's most beautiful and expressive feature. It is earth's eye; looking into which the beholder measures the depth of his own nature. The fluviatile trees next the shore are the slender eyelashes which fringe it, and the wooded hills and cliffs around are its overhanging brows.",
+          "note": "“Fluviatile” means growing in or near water. “Eyelashes,” “brows,” and the rest belong to one long comparison."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-4-q03",
+      "topicId": "lang-4-4",
+      "concept": "use-it",
+      "difficulty": "easy",
+      "skill": "reasoning-writing",
+      "prompt": "When is it most useful to define a word in an essay?",
+      "choices": [
+        "When the argument depends on what the word means",
+        "When the essay needs a first sentence",
+        "When the word is long and hard to spell",
+        "When every reader already agrees on what it means"
+      ],
+      "correctAnswer": 0,
+      "explanation": "If two people mean different things by “fair,” they cannot settle whether a rule is fair.",
+      "choiceExplanations": [
+        "If two people mean different things by “fair,” they cannot settle whether a rule is fair.",
+        "A definition from a dictionary is a weak way to begin.",
+        "Length is not a reason.",
+        "Then there is nothing to explain."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask whether the argument would change if the word meant something else.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-4-4-q04",
+      "topicId": "lang-4-4",
+      "concept": "redefine",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "What does the figure of “ten to fifteen years” add to Thoreau’s definition?",
+      "choices": [
+        "It shows how long a well-built house will last.",
+        "It proves that most laborers of the time were paid unfairly.",
+        "It turns an idea about cost into a price that can be felt.",
+        "It explains why he needed so long to write the book."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The definition is general. The arithmetic shows what it means for one laborer: a large part of a lifetime for a house.",
+      "choiceExplanations": [
+        "It is about paying for the house.",
+        "He uses their pay in his arithmetic, and he does not judge it here.",
+        "The definition is general. The arithmetic shows what it means for one laborer: a large part of a lifetime for a house.",
+        "The passage is about houses."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "First he says what cost is. Ask what he does with it next.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "walden-cost",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Book",
+          "source": "CED Unit 4, skill 5.C: definition",
+          "ced_review": "pending",
+          "attribution": "Henry David Thoreau, from the chapter “Economy” in Walden, 1854. Thoreau asks whether a large house is worth its price.",
+          "citation": "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+          "text": ". . . the cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run. An average house in this neighborhood costs perhaps eight hundred dollars, and to lay up this sum will take from ten to fifteen years of the laborer's life, even if he is not encumbered with a family--estimating the pecuniary value of every man's labor at one dollar a day . . .",
+          "note": "“Encumbered with a family” means having a family to support. “Pecuniary” means having to do with money."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-4-q05",
+      "topicId": "lang-4-4",
+      "concept": "describe",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "What idea does the comparison of the lake to an eye allow Thoreau to express?",
+      "choices": [
+        "That a lake can be dangerous to a swimmer",
+        "That a person who looks into nature also sees himself",
+        "That lakes are all the same shape and size",
+        "That people have watched over the lake for many centuries"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Someone who looks into earth’s eye “measures the depth of his own nature.”",
+      "choiceExplanations": [
+        "Nothing in the passage is about danger.",
+        "Someone who looks into earth’s eye “measures the depth of his own nature.”",
+        "Their shape is not his subject.",
+        "The lake is the one that looks back."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the words about the beholder, the person who is looking.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "walden-lake",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Book",
+          "source": "CED Unit 4, skill 5.C: description",
+          "ced_review": "pending",
+          "attribution": "Henry David Thoreau, from the chapter “The Ponds” in Walden, 1854",
+          "citation": "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+          "text": "A lake is the landscape's most beautiful and expressive feature. It is earth's eye; looking into which the beholder measures the depth of his own nature. The fluviatile trees next the shore are the slender eyelashes which fringe it, and the wooded hills and cliffs around are its overhanging brows.",
+          "note": "“Fluviatile” means growing in or near water. “Eyelashes,” “brows,” and the rest belong to one long comparison."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-4-q06",
+      "topicId": "lang-4-4",
+      "concept": "redefine",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "Chesterton says that white “is not a mere absence of colour; it is a shining and affirmative thing.” What method does he use here?",
+      "choices": [
+        "Cause and effect, to show why the chalk in the hills is white",
+        "Narration, to tell how he lost his chalk",
+        "Definition, by saying what white is not and then what it is",
+        "Comparison, to show that white is better than red"
+      ],
+      "correctAnswer": 2,
+      "explanation": "He takes away the usual idea, that white is nothing, and puts a new one in its place.",
+      "choiceExplanations": [
+        "He does not explain where the color comes from.",
+        "The story comes later.",
+        "He takes away the usual idea, that white is nothing, and puts a new one in its place.",
+        "He says that white is as fierce as red, and he does not rank them."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look at the shape of the sentence: “It is not … ; it is …”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "tremendous-chalk",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 1.A: rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "G. K. Chesterton, from “A Piece of Chalk,” an essay in a collection published in 1909. Chesterton, a well-known newspaper writer, has gone to the hills of southern England to draw on brown paper with colored chalks. He finds that he has left the white one at home.",
+          "citation": "G. K. Chesterton, “A Piece of Chalk,” in Tremendous Trifles (London, 1909). Project Gutenberg eBook #8092.",
+          "text": "One of the wise and awful truths which this brown-paper art reveals, is this, that white is a colour. It is not a mere absence of colour; it is a shining and affirmative thing, as fierce as red, as definite as black. When, so to speak, your pencil grows red-hot, it draws roses; when it grows white-hot, it draws stars. . . .\n\nVirtue is not the absence of vices or the avoidance of moral dangers; virtue is a vivid and separate thing, like pain or a particular smell. Mercy does not mean not being cruel or sparing people revenge or punishment; it means a plain and positive thing like the sun, which one has either seen or not seen. . . .\n\nI sat on the hill in a sort of despair. There was no town nearer than Chichester at which it was even remotely probable that there would be such a thing as an artist's colourman. And yet, without white, my absurd little pictures would be as pointless as the world would be if there were no good people in it. I stared stupidly round, racking my brain for expedients. Then I suddenly stood up and roared with laughter, again and again, so that the cows stared at me and called a committee. . . .\n\nI was sitting on an immense warehouse of white chalk. The landscape was made entirely out of white chalk. White chalk was piled more miles until it met the sky. I stooped and broke a piece off the rock I sat on; it did not mark so well as the shop chalks do; but it gave the effect. And I stood there in a trance of pleasure, realising that this Southern England is not only a grand peninsula, and a tradition and a civilisation; it is something even more admirable. It is a piece of chalk.",
+          "note": "“Awful” here means full of awe. “Affirmative” means positive. An “artist’s colourman” sells paints and chalks. The hills of southern England are made of chalk rock."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-4-q07",
+      "topicId": "lang-4-4",
+      "concept": "redefine",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "Why does Chesterton move from the color white to virtue and mercy?",
+      "choices": [
+        "He uses the color to argue that goodness is something positive.",
+        "He wants to change the subject from art to law.",
+        "He has decided that drawing is a waste of a good day and wants to stop.",
+        "He believes that good people should wear white."
+      ],
+      "correctAnswer": 0,
+      "explanation": "White is not an absence, and in the same way virtue “is not the absence of vices.” The color prepares the reader for the larger claim.",
+      "choiceExplanations": [
+        "White is not an absence, and in the same way virtue “is not the absence of vices.” The color prepares the reader for the larger claim.",
+        "Law is not mentioned.",
+        "He enjoys it to the end.",
+        "He does not speak of clothes in this passage."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Set the sentence about white beside the sentence about virtue. They have the same shape.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "tremendous-chalk",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 1.A: rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "G. K. Chesterton, from “A Piece of Chalk,” an essay in a collection published in 1909. Chesterton, a well-known newspaper writer, has gone to the hills of southern England to draw on brown paper with colored chalks. He finds that he has left the white one at home.",
+          "citation": "G. K. Chesterton, “A Piece of Chalk,” in Tremendous Trifles (London, 1909). Project Gutenberg eBook #8092.",
+          "text": "One of the wise and awful truths which this brown-paper art reveals, is this, that white is a colour. It is not a mere absence of colour; it is a shining and affirmative thing, as fierce as red, as definite as black. When, so to speak, your pencil grows red-hot, it draws roses; when it grows white-hot, it draws stars. . . .\n\nVirtue is not the absence of vices or the avoidance of moral dangers; virtue is a vivid and separate thing, like pain or a particular smell. Mercy does not mean not being cruel or sparing people revenge or punishment; it means a plain and positive thing like the sun, which one has either seen or not seen. . . .\n\nI sat on the hill in a sort of despair. There was no town nearer than Chichester at which it was even remotely probable that there would be such a thing as an artist's colourman. And yet, without white, my absurd little pictures would be as pointless as the world would be if there were no good people in it. I stared stupidly round, racking my brain for expedients. Then I suddenly stood up and roared with laughter, again and again, so that the cows stared at me and called a committee. . . .\n\nI was sitting on an immense warehouse of white chalk. The landscape was made entirely out of white chalk. White chalk was piled more miles until it met the sky. I stooped and broke a piece off the rock I sat on; it did not mark so well as the shop chalks do; but it gave the effect. And I stood there in a trance of pleasure, realising that this Southern England is not only a grand peninsula, and a tradition and a civilisation; it is something even more admirable. It is a piece of chalk.",
+          "note": "“Awful” here means full of awe. “Affirmative” means positive. An “artist’s colourman” sells paints and chalks. The hills of southern England are made of chalk rock."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-4-q08",
+      "topicId": "lang-4-4",
+      "concept": "use-it",
+      "difficulty": "medium",
+      "skill": "reasoning-writing",
+      "prompt": "A student argues that video games are a sport. Which sentence would best begin the key paragraph?",
+      "choices": [
+        "The dictionary says that a sport is “an athletic activity.”",
+        "Video games are played by millions of people of all ages.",
+        "Some people think that video games are a sport, and other people do not agree with them at all.",
+        "If a sport is a contest of skill that takes years to master, then the word has room for games."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It offers a definition and shows at once what follows from it.",
+      "choiceExplanations": [
+        "This works against the claim, and it settles nothing.",
+        "Being popular does not make something a sport.",
+        "This takes no side.",
+        "It offers a definition and shows at once what follows from it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a sentence that both defines the word and uses the definition.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-4-4-q09",
+      "topicId": "lang-4-4",
+      "concept": "redefine",
+      "difficulty": "hard",
+      "skill": "reasoning-reading",
+      "prompt": "A critic says, “Thoreau’s arithmetic is correct, but his argument fails.” What would the critic most likely reject?",
+      "choices": [
+        "The average price of a house in the neighborhood",
+        "The wage of one dollar a day for a laborer",
+        "The number of years that it takes a laborer to save the money",
+        "The idea that time spent working is life given away"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The argument stands on the definition. Someone who finds meaning in work would say that those years were lived and not spent.",
+      "choiceExplanations": [
+        "This is part of the arithmetic.",
+        "This is part of the arithmetic too.",
+        "This follows from the price and the wage.",
+        "The argument stands on the definition. Someone who finds meaning in work would say that those years were lived and not spent."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Three of the choices are numbers. The definition is not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "walden-cost",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Book",
+          "source": "CED Unit 4, skill 5.C: definition",
+          "ced_review": "pending",
+          "attribution": "Henry David Thoreau, from the chapter “Economy” in Walden, 1854. Thoreau asks whether a large house is worth its price.",
+          "citation": "Henry David Thoreau, Walden, and On the Duty of Civil Disobedience (1854 and 1849). Project Gutenberg eBook #205.",
+          "text": ". . . the cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run. An average house in this neighborhood costs perhaps eight hundred dollars, and to lay up this sum will take from ten to fifteen years of the laborer's life, even if he is not encumbered with a family--estimating the pecuniary value of every man's labor at one dollar a day . . .",
+          "note": "“Encumbered with a family” means having a family to support. “Pecuniary” means having to do with money."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-4-4-q10",
+      "topicId": "lang-4-4",
+      "concept": "describe",
+      "difficulty": "hard",
+      "skill": "style-reading",
+      "prompt": "What is the effect of ending the passage with “It is a piece of chalk”?",
+      "choices": [
+        "It shows that he has lost interest in the hills.",
+        "It uses the plainest words for the thing that he admires most.",
+        "It admits that his drawings were a failure.",
+        "It tells the reader where to buy the best chalk."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sentence before builds up through “peninsula,” “tradition,” and “civilisation.” Then come six short words, and the small thing turns out to be the largest.",
+      "choiceExplanations": [
+        "He is in “a trance of pleasure.”",
+        "The sentence before builds up through “peninsula,” “tradition,” and “civilisation.” Then come six short words, and the small thing turns out to be the largest.",
+        "The rock “gave the effect” that he wanted.",
+        "He says that shop chalk marks better, and this is not his point."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare the length of the last sentence with the one before it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "tremendous-chalk",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 4, skill 1.A: rhetorical situation",
+          "ced_review": "pending",
+          "attribution": "G. K. Chesterton, from “A Piece of Chalk,” an essay in a collection published in 1909. Chesterton, a well-known newspaper writer, has gone to the hills of southern England to draw on brown paper with colored chalks. He finds that he has left the white one at home.",
+          "citation": "G. K. Chesterton, “A Piece of Chalk,” in Tremendous Trifles (London, 1909). Project Gutenberg eBook #8092.",
+          "text": "One of the wise and awful truths which this brown-paper art reveals, is this, that white is a colour. It is not a mere absence of colour; it is a shining and affirmative thing, as fierce as red, as definite as black. When, so to speak, your pencil grows red-hot, it draws roses; when it grows white-hot, it draws stars. . . .\n\nVirtue is not the absence of vices or the avoidance of moral dangers; virtue is a vivid and separate thing, like pain or a particular smell. Mercy does not mean not being cruel or sparing people revenge or punishment; it means a plain and positive thing like the sun, which one has either seen or not seen. . . .\n\nI sat on the hill in a sort of despair. There was no town nearer than Chichester at which it was even remotely probable that there would be such a thing as an artist's colourman. And yet, without white, my absurd little pictures would be as pointless as the world would be if there were no good people in it. I stared stupidly round, racking my brain for expedients. Then I suddenly stood up and roared with laughter, again and again, so that the cows stared at me and called a committee. . . .\n\nI was sitting on an immense warehouse of white chalk. The landscape was made entirely out of white chalk. White chalk was piled more miles until it met the sky. I stooped and broke a piece off the rock I sat on; it did not mark so well as the shop chalks do; but it gave the effect. And I stood there in a trance of pleasure, realising that this Southern England is not only a grand peninsula, and a tradition and a civilisation; it is something even more admirable. It is a piece of chalk.",
+          "note": "“Awful” here means full of awe. “Affirmative” means positive. An “artist’s colourman” sells paints and chalks. The hills of southern England are made of chalk rock."
+        }
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-4-4-quick",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "topicId": "lang-4-4",
+      "title": "Topic 4.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-4-4-q01",
+        "lang-4-4-q02",
+        "lang-4-4-q03"
+      ]
+    },
+    {
+      "id": "lang-4-4-quiz",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "topicId": "lang-4-4",
+      "title": "Definition and Description topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-4-4-q04",
+        "lang-4-4-q05",
+        "lang-4-4-q06",
+        "lang-4-4-q07",
+        "lang-4-4-q08",
+        "lang-4-4-q09",
+        "lang-4-4-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "redefine": {
+      "id": "redefine",
+      "title": "A definition can move the ground.",
+      "section": "redefine",
+      "topicId": "lang-4-4"
+    },
+    "describe": {
+      "id": "describe",
+      "title": "A description can carry an idea.",
+      "section": "describe",
+      "topicId": "lang-4-4"
+    },
+    "use-it": {
+      "id": "use-it",
+      "title": "Define only what you need.",
+      "section": "use-it",
+      "topicId": "lang-4-4"
+    }
+  },
+  "assets": {}
+}

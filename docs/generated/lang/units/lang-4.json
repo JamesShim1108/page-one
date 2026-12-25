@@ -4,7 +4,7 @@
     "id": "lang",
     "title": "AP English Language and Composition",
     "shortTitle": "AP English Language",
-    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 3 are ready, and six more units are on the way.",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 4 are ready, and five more units are on the way.",
     "status": "ready",
     "period": "Reading and writing arguments",
     "subject": "English",
@@ -19,19 +19,215 @@
     "number": 4,
     "title": "Introductions, Conclusions, and Methods",
     "period": "Skills 1.A, 2.A, 3.B, 4.B, 5.C, and 6.C",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Read how Du Bois, Thoreau, Twain, and Chesterton open, close, compare, and define, and use the same methods in your own essays.",
+    "quizzes": [
+      {
+        "id": "lang-4-practice",
+        "courseId": "lang",
+        "unitId": "lang-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-4-1",
+            "questionIds": [
+              "lang-4-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-4-3",
+            "questionIds": [
+              "lang-4-3-q09"
+            ]
+          },
+          {
+            "topicId": "lang-4-4",
+            "questionIds": [
+              "lang-4-4-q09"
+            ]
+          },
+          {
+            "topicId": "lang-4-2",
+            "questionIds": [
+              "lang-4-2-q10"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "lang-4-1-quiz",
+        "title": "Beginnings and Endings topic quiz"
+      },
+      {
+        "id": "lang-4-2-quiz",
+        "title": "What a Thesis Promises topic quiz"
+      },
+      {
+        "id": "lang-4-3-quiz",
+        "title": "Comparison and Contrast topic quiz"
+      },
+      {
+        "id": "lang-4-4-quiz",
+        "title": "Definition and Description topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-4-1",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Beginnings and Endings",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to open so that a reader goes on, and how to close so that the reader remembers."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "lang-4-frq-1",
+        "title": "A piece of chalk",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-4-frq-2",
+        "title": "The price of a thing",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "lang-4-1",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Beginnings and Endings",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to open so that a reader goes on, and how to close so that the reader remembers."
+    },
+    {
+      "id": "lang-4-2",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "order": 2,
+      "code": "4.2",
+      "title": "What a Thesis Promises",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "What a thesis tells the reader about the shape of the argument to come."
+    },
+    {
+      "id": "lang-4-3",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "order": 3,
+      "code": "4.3",
+      "title": "Comparison and Contrast",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to set two things side by side so that the reader sees something new."
+    },
+    {
+      "id": "lang-4-4",
+      "courseId": "lang",
+      "unitId": "lang-4",
+      "order": 4,
+      "code": "4.4",
+      "title": "Definition and Description",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How deciding what a word means can win an argument, and how a picture can help."
+    }
+  ]
 }
