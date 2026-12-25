@@ -4,13 +4,13 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 and 2 are ready, and three more units are on the way.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
     "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea.",
-    "readyTopicCount": 6,
+    "readyTopicCount": 14,
     "previewTopics": [
       {
         "id": "psych-1-1",
@@ -198,17 +198,179 @@
       "number": 2,
       "title": "Cognition",
       "period": "AP Exam weighting 15–25%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Find out how people perceive, think, remember, and forget, and use what you learn to study better.",
+      "quizzes": [
+        {
+          "id": "psych-2-practice",
+          "courseId": "psych",
+          "unitId": "psych-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "psych-2-7",
+              "questionIds": [
+                "psych-2-7-q05"
+              ]
+            },
+            {
+              "topicId": "psych-2-2",
+              "questionIds": [
+                "psych-2-2-q09"
+              ]
+            },
+            {
+              "topicId": "psych-2-4",
+              "questionIds": [
+                "psych-2-4-q06"
+              ]
+            },
+            {
+              "topicId": "psych-2-1",
+              "questionIds": [
+                "psych-2-1-q06"
+              ]
+            },
+            {
+              "topicId": "psych-2-6",
+              "questionIds": [
+                "psych-2-6-q05"
+              ]
+            },
+            {
+              "topicId": "psych-2-3",
+              "questionIds": [
+                "psych-2-3-q10"
+              ]
+            },
+            {
+              "topicId": "psych-2-8",
+              "questionIds": [
+                "psych-2-8-q06"
+              ]
+            },
+            {
+              "topicId": "psych-2-5",
+              "questionIds": [
+                "psych-2-5-q08"
+              ]
+            },
+            {
+              "topicId": "psych-2-7",
+              "questionIds": [
+                "psych-2-7-q07"
+              ]
+            },
+            {
+              "topicId": "psych-2-1",
+              "questionIds": [
+                "psych-2-1-q09"
+              ]
+            },
+            {
+              "topicId": "psych-2-4",
+              "questionIds": [
+                "psych-2-4-q10"
+              ]
+            },
+            {
+              "topicId": "psych-2-2",
+              "questionIds": [
+                "psych-2-2-q06"
+              ]
+            },
+            {
+              "topicId": "psych-2-6",
+              "questionIds": [
+                "psych-2-6-q10"
+              ]
+            },
+            {
+              "topicId": "psych-2-3",
+              "questionIds": [
+                "psych-2-3-q07"
+              ]
+            },
+            {
+              "topicId": "psych-2-8",
+              "questionIds": [
+                "psych-2-8-q09"
+              ]
+            },
+            {
+              "topicId": "psych-2-5",
+              "questionIds": [
+                "psych-2-5-q09"
+              ]
+            },
+            {
+              "topicId": "psych-2-4",
+              "questionIds": [
+                "psych-2-4-q07"
+              ]
+            },
+            {
+              "topicId": "psych-2-2",
+              "questionIds": [
+                "psych-2-2-q05"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "psych-2-1-quiz",
+          "title": "Perception topic quiz"
+        },
+        {
+          "id": "psych-2-2-quiz",
+          "title": "Thinking, Problem-Solving, Judgments, and Decision-Making topic quiz"
+        },
+        {
+          "id": "psych-2-3-quiz",
+          "title": "Introduction to Memory topic quiz"
+        },
+        {
+          "id": "psych-2-4-quiz",
+          "title": "Encoding Memories topic quiz"
+        },
+        {
+          "id": "psych-2-5-quiz",
+          "title": "Storing Memories topic quiz"
+        },
+        {
+          "id": "psych-2-6-quiz",
+          "title": "Retrieving Memories topic quiz"
+        },
+        {
+          "id": "psych-2-7-quiz",
+          "title": "Forgetting and Other Memory Challenges topic quiz"
+        },
+        {
+          "id": "psych-2-8-quiz",
+          "title": "Intelligence and Achievement topic quiz"
+        }
+      ],
+      "topicCount": 8,
+      "firstTopic": {
+        "id": "psych-2-1",
+        "courseId": "psych",
+        "unitId": "psych-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Perception",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "How the brain turns sensations into a meaningful world, and why it sometimes gets that world wrong."
+      },
       "hasGuide": false,
       "writingQuizzes": []
     },

@@ -588,11 +588,12 @@
 }
 @media (max-width: 600px) {
   .table-wrap.content-table :is(th, td) {
-    padding: 0.6rem 0.5rem;
+    padding: 0.6rem 0.42rem;
     font-size: 0.9rem;
     hyphens: auto;
   }
   .table-wrap.content-table tbody th {
     min-width: 0;
+    font-size: 0.84rem;
   }
 }

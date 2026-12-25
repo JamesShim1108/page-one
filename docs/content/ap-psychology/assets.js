@@ -64,4 +64,55 @@ export const assets = [
       },
     ],
   },
+  {
+    id: "psych-gestalt",
+    title: "Four Gestalt principles",
+    file: "./assets/gestalt-1000.webp",
+    width: 1000,
+    height: 760,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [
+      {
+        file: "./assets/gestalt-640.webp",
+        width: 640,
+        height: 486,
+      },
+    ],
+  },
+  {
+    id: "psych-depth-cues",
+    title: "Five monocular depth cues",
+    file: "./assets/depth-cues-1000.webp",
+    width: 1000,
+    height: 560,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [
+      {
+        file: "./assets/depth-cues-640.webp",
+        width: 640,
+        height: 358,
+      },
+    ],
+  },
+  {
+    id: "psych-memory-stores",
+    title: "The multi-store model of memory",
+    file: "./assets/memory-stores-700.webp",
+    width: 700,
+    height: 640,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [
+      {
+        file: "./assets/memory-stores-640.webp",
+        width: 640,
+        height: 585,
+      },
+    ],
+  },
 ];

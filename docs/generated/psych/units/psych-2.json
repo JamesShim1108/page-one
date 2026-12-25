@@ -4,7 +4,7 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 and 2 are ready, and three more units are on the way.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
@@ -18,19 +18,270 @@
     "number": 2,
     "title": "Cognition",
     "period": "AP Exam weighting 15–25%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Find out how people perceive, think, remember, and forget, and use what you learn to study better.",
+    "quizzes": [
+      {
+        "id": "psych-2-practice",
+        "courseId": "psych",
+        "unitId": "psych-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-2-7",
+            "questionIds": [
+              "psych-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "psych-2-2",
+            "questionIds": [
+              "psych-2-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-2-4",
+            "questionIds": [
+              "psych-2-4-q06"
+            ]
+          },
+          {
+            "topicId": "psych-2-1",
+            "questionIds": [
+              "psych-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "psych-2-6",
+            "questionIds": [
+              "psych-2-6-q05"
+            ]
+          },
+          {
+            "topicId": "psych-2-3",
+            "questionIds": [
+              "psych-2-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-2-8",
+            "questionIds": [
+              "psych-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "psych-2-5",
+            "questionIds": [
+              "psych-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "psych-2-7",
+            "questionIds": [
+              "psych-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "psych-2-1",
+            "questionIds": [
+              "psych-2-1-q09"
+            ]
+          },
+          {
+            "topicId": "psych-2-4",
+            "questionIds": [
+              "psych-2-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-2-2",
+            "questionIds": [
+              "psych-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "psych-2-6",
+            "questionIds": [
+              "psych-2-6-q10"
+            ]
+          },
+          {
+            "topicId": "psych-2-3",
+            "questionIds": [
+              "psych-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "psych-2-8",
+            "questionIds": [
+              "psych-2-8-q09"
+            ]
+          },
+          {
+            "topicId": "psych-2-5",
+            "questionIds": [
+              "psych-2-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-2-4",
+            "questionIds": [
+              "psych-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "psych-2-2",
+            "questionIds": [
+              "psych-2-2-q05"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "psych-2-1-quiz",
+        "title": "Perception topic quiz"
+      },
+      {
+        "id": "psych-2-2-quiz",
+        "title": "Thinking, Problem-Solving, Judgments, and Decision-Making topic quiz"
+      },
+      {
+        "id": "psych-2-3-quiz",
+        "title": "Introduction to Memory topic quiz"
+      },
+      {
+        "id": "psych-2-4-quiz",
+        "title": "Encoding Memories topic quiz"
+      },
+      {
+        "id": "psych-2-5-quiz",
+        "title": "Storing Memories topic quiz"
+      },
+      {
+        "id": "psych-2-6-quiz",
+        "title": "Retrieving Memories topic quiz"
+      },
+      {
+        "id": "psych-2-7-quiz",
+        "title": "Forgetting and Other Memory Challenges topic quiz"
+      },
+      {
+        "id": "psych-2-8-quiz",
+        "title": "Intelligence and Achievement topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "psych-2-1",
+      "courseId": "psych",
+      "unitId": "psych-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Perception",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How the brain turns sensations into a meaningful world, and why it sometimes gets that world wrong."
+    },
     "hasGuide": false,
     "writingQuizzes": []
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "psych-2-1",
+      "courseId": "psych",
+      "unitId": "psych-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Perception",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How the brain turns sensations into a meaningful world, and why it sometimes gets that world wrong."
+    },
+    {
+      "id": "psych-2-2",
+      "courseId": "psych",
+      "unitId": "psych-2",
+      "order": 2,
+      "code": "2.2",
+      "title": "Thinking, Problem-Solving, Judgments, and Decision-Making",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How people form concepts, solve problems, and decide, and the shortcuts that lead them astray."
+    },
+    {
+      "id": "psych-2-3",
+      "courseId": "psych",
+      "unitId": "psych-2",
+      "order": 3,
+      "code": "2.3",
+      "title": "Introduction to Memory",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The kinds of memory you have, the biology behind them, and three models of how memory works."
+    },
+    {
+      "id": "psych-2-4",
+      "courseId": "psych",
+      "unitId": "psych-2",
+      "order": 4,
+      "code": "2.4",
+      "title": "Encoding Memories",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Strategies that help information get into memory, and why spacing and order matter."
+    },
+    {
+      "id": "psych-2-5",
+      "courseId": "psych",
+      "unitId": "psych-2",
+      "order": 5,
+      "code": "2.5",
+      "title": "Storing Memories",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How long each kind of memory lasts, how rehearsal helps it stay, and what happens when storage is damaged."
+    },
+    {
+      "id": "psych-2-6",
+      "courseId": "psych",
+      "unitId": "psych-2",
+      "order": 6,
+      "code": "2.6",
+      "title": "Retrieving Memories",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How memories are brought back, why matching conditions help, and why testing yourself works."
+    },
+    {
+      "id": "psych-2-7",
+      "courseId": "psych",
+      "unitId": "psych-2",
+      "order": 7,
+      "code": "2.7",
+      "title": "Forgetting and Other Memory Challenges",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Why we forget, why old and new memories get in each other’s way, and how a confident memory can be false."
+    },
+    {
+      "id": "psych-2-8",
+      "courseId": "psych",
+      "unitId": "psych-2",
+      "order": 8,
+      "code": "2.8",
+      "title": "Intelligence and Achievement",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "What psychologists mean by intelligence, how they test it, and why scores need careful interpretation."
+    }
+  ]
 }

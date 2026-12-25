@@ -38,4 +38,28 @@ export const sources = [
     url: "https://www.albert.io/blog/science-of-sleep-ap-psychology-review.md",
     note: "Checked for sleep stages, disorders, and common mistakes.",
   },
+  {
+    id: "fiveable-unit-2",
+    label: "Fiveable: AP Psych Unit 2 overview",
+    url: "https://fiveable.me/ap-psych-revised/unit-2",
+    note: "Checked for common mistakes, such as swapping proactive and retroactive interference.",
+  },
+  {
+    id: "fiveable-2-6",
+    label: "Fiveable: AP Psych 2.6, Retrieving Memories",
+    url: "https://fiveable.me/ap-psych-revised/unit-2/6-retrieving-memories/study-guide/fbgbPlf4G5r8b52K",
+    note: "Checked for the three kinds of matching conditions.",
+  },
+  {
+    id: "fiveable-2-7",
+    label: "Fiveable: AP Psych 2.7, Forgetting and Other Memory Challenges",
+    url: "https://fiveable.me/ap-psych-revised/unit-2/7-forgetting-and-other-memory-challenges/study-guide/Nc5yYMuimH6LqneX",
+    note: "Checked for the difference between encoding failure and retrieval failure.",
+  },
+  {
+    id: "albert-unit-2",
+    label: "Albert: AP Psychology Unit 2 cheat sheet",
+    url: "https://www.albert.io/blog/ap-psychology-unit-2-cheat-sheet/",
+    note: "Checked for coverage of all eight topics.",
+  },
 ];
