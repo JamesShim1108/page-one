@@ -8461,6 +8461,986 @@
       "sectionId": "math",
       "domainId": "math-geometry-trig",
       "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-001",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(1, 1) and (2, 6)"
+        },
+        {
+          "id": "B",
+          "text": "(1, 2) and (2, 5)"
+        },
+        {
+          "id": "C",
+          "text": "(1, 2) and (2, 6)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 0) and (2, 4)"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "At x = 1 the line is at y = 1, so (1, 1) is on the line and not above it.",
+        "B": "At x = 2 the line is at y = 5, so (2, 5) is on the line and not above it.",
+        "D": "Both points are below the line, so they satisfy y < 4x − 3."
+      },
+      "stem": "For which pair of points are both points solutions to the inequality y > 4x − 3?",
+      "explanation": "Find the line’s height at each x-value: 4(1) − 3 = 1 and 4(2) − 3 = 5. Each point must be above that height, and only 2 > 1 and 6 > 5 both work.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-002",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The length of a rectangular garden is 5 feet more than twice its width. The perimeter of the garden is at most 94 feet. What is the greatest possible width, in feet, of the garden?",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "explanation": "With width w, the length is 2w + 5 and the perimeter is 2(w + 2w + 5) = 6w + 10. From 6w + 10 ≤ 94, w ≤ 14.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-003",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "Notebooks cost $4 each and binders cost $7 each. Nora wants to buy at least 12 of these items and spend no more than $60, not including tax. If she buys exactly 4 binders, how many notebooks must she buy?",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "She needs at least 12 − 4 = 8 notebooks. The money left is 60 − 28 = 32 dollars, which buys at most 8. Only 8 meets both limits.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-004",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "66 ≤ t ≤ 74"
+        },
+        {
+          "id": "B",
+          "text": "66 < t < 74"
+        },
+        {
+          "id": "C",
+          "text": "t ≥ 74"
+        },
+        {
+          "id": "D",
+          "text": "t ≤ 66"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "The words “at least” and “no more than” include 66 and 74.",
+        "C": "This gives only temperatures at or above the upper limit.",
+        "D": "This gives only temperatures at or below the lower limit."
+      },
+      "stem": "A greenhouse must be kept at a temperature of at least 66 degrees and no more than 74 degrees Fahrenheit. Which inequality represents every allowed temperature, t, in degrees Fahrenheit?",
+      "explanation": "“At least 66” means t ≥ 66, and “no more than 74” means t ≤ 74. Together they give 66 ≤ t ≤ 74.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-005",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The point (x, y) is a solution to the system of inequalities y ≤ 3x + 1 and x + y ≥ 9. What is the least possible value of x?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "explanation": "The second inequality gives y ≥ 9 − x. For some y to work, 9 − x must be no more than 3x + 1. So 8 ≤ 4x, and x ≥ 2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-006",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "A shop sells small prints for $2 each and large prints for $5 each. The equation 2s + 5g = 41 represents an order of s small prints and g large prints. If the order has 3 large prints, how many small prints does it have?",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "explanation": "Substitute 3 for g: 2s + 15 = 41. Then 2s = 26, and s = 13.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-007",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2/5"
+        },
+        {
+          "id": "B",
+          "text": "−2/5"
+        },
+        {
+          "id": "C",
+          "text": "5/2"
+        },
+        {
+          "id": "D",
+          "text": "−5/2"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This is the slope of line p, so a line with this slope is parallel to p.",
+        "B": "This changes the sign of the slope but does not take the reciprocal.",
+        "C": "This takes the reciprocal but does not change the sign."
+      },
+      "stem": "In the xy-plane, line p has equation 2x − 5y = 10. Line q is perpendicular to line p. What is the slope of line q?",
+      "explanation": "Solving for y gives y = (2/5)x − 2, so line p has slope 2/5. A perpendicular line has the opposite reciprocal, −5/2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-008",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The table shows two values of x and their corresponding values of y, where k is a constant. The graph of the linear relationship between x and y passes through both points. What is the slope of the line?",
+      "table": {
+        "title": "Two points on a line",
+        "columns": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "k",
+            "13"
+          ],
+          [
+            "k + 7",
+            "−15"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "acceptedAnswers": [
+        "-4"
+      ],
+      "explanation": "The change in y is −15 − 13 = −28. The change in x is (k + 7) − k = 7, whatever k is. The slope is −28/7 = −4.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-009",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The graph of 3x + 4y = 24 in the xy-plane is translated down 2 units. What is the x-coordinate of the x-intercept of the resulting graph?",
+      "acceptedAnswers": [
+        "16/3",
+        "5.333"
+      ],
+      "explanation": "Moving a graph down 2 units replaces y with y + 2, so the new equation is 3x + 4(y + 2) = 24, or 3x + 4y = 16. When y = 0, x = 16/3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-010",
+      "skillId": "math-one-variable-data",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The median decreases, and the range stays the same."
+        },
+        {
+          "id": "B",
+          "text": "The median stays the same at 5 hours, and the range decreases."
+        },
+        {
+          "id": "C",
+          "text": "The median and the range both decrease."
+        },
+        {
+          "id": "D",
+          "text": "The median and the range both stay the same."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "The value 9 is the maximum, so removing it must shrink the range.",
+        "C": "The middle values are still 5 after 9 is removed.",
+        "D": "The range falls from 9 − 3 = 6 to 6 − 3 = 3."
+      },
+      "stem": "The dot plot shows the number of hours that each of 11 students slept last night. If the value 9 is removed from the data set, how do the median and the range change?",
+      "figure": {
+        "type": "plot",
+        "alt": "Dot plot of hours slept: one dot at 3, three dots at 4, four dots at 5, two dots at 6, and one dot at 9.",
+        "x": {
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "label": "Hours slept"
+        },
+        "y": {
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Number of students"
+        },
+        "points": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      "explanation": "With 11 values, the median is the 6th, which is 5. With 10 values, the 5th and 6th are both 5, so the median is still 5. The range drops from 6 to 3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-011",
+      "skillId": "math-one-variable-data",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The mean of a list of 20 numbers is 14. One of the numbers was recorded as 6 but should have been recorded as 26. What is the mean of the list after this error is corrected?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "Correcting the error adds 26 − 6 = 20 to the sum. Spread over 20 numbers, that raises the mean by 1, from 14 to 15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-012",
+      "skillId": "math-one-variable-data",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "29"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "41"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "Only 7 members are 29 or younger, and the median is the 8th age.",
+        "C": "This is in the interval 20–29, which holds only the 4th through 7th ages.",
+        "D": "This is in the last interval, which holds the 13th through 15th ages."
+      },
+      "stem": "The histogram summarizes the ages, in whole years, of 15 members of a chess club. Which of the following could be the median age of the members?",
+      "figure": {
+        "type": "bars",
+        "alt": "Histogram of ages: 3 members are 10 to 19, 4 members are 20 to 29, 5 members are 30 to 39, and 3 members are 40 to 49.",
+        "y": {
+          "min": 0,
+          "max": 6,
+          "step": 1,
+          "label": "Number of members"
+        },
+        "categories": [
+          "10–19",
+          "20–29",
+          "30–39",
+          "40–49"
+        ],
+        "series": [
+          {
+            "name": "Members",
+            "values": [
+              3,
+              4,
+              5,
+              3
+            ]
+          }
+        ]
+      },
+      "explanation": "The median of 15 ages is the 8th in order. The first two intervals hold 3 + 4 = 7 ages, so the 8th falls in the interval 30–39. Only 33 is in that interval.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-013",
+      "skillId": "math-one-variable-data",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Both increase by $2."
+        },
+        {
+          "id": "B",
+          "text": "The mean stays the same, and the standard deviation increases."
+        },
+        {
+          "id": "C",
+          "text": "Neither one changes."
+        },
+        {
+          "id": "D",
+          "text": "The mean increases, and the standard deviation stays the same."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "Every wage moves by the same amount, so the wages are no more spread out than before.",
+        "B": "Adding $2 to every wage raises the average by $2.",
+        "C": "The sum of the wages rises by $18, so the mean must rise."
+      },
+      "stem": "Each of the 9 employees at a store is paid a different hourly wage. If every employee gets a raise of $2 per hour, how do the mean and the standard deviation of the hourly wages change?",
+      "explanation": "Adding 2 to every value slides the whole data set up by 2. The center moves with it, but the distances from the mean do not change, so the standard deviation stays the same.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-014",
+      "skillId": "math-two-variable-data",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "As age increases, price tends to increase."
+        },
+        {
+          "id": "B",
+          "text": "As the age of a car increases, its price tends to decrease."
+        },
+        {
+          "id": "C",
+          "text": "Price is the same at every age."
+        },
+        {
+          "id": "D",
+          "text": "There is no clear relationship between age and price."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The points go down from left to right, not up.",
+        "C": "The prices run from about 22 to about 7 thousand dollars.",
+        "D": "The points lie close to a straight line, which is a clear pattern."
+      },
+      "stem": "The scatterplot shows the age, in years, and the price, in thousands of dollars, of 8 used cars of the same model. Which statement best describes the relationship between age and price?",
+      "figure": {
+        "type": "plot",
+        "alt": "Scatterplot of price against age. The points fall steadily from (1, 22) to (8, 7).",
+        "x": {
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Age (years)"
+        },
+        "y": {
+          "min": 0,
+          "max": 24,
+          "step": 4,
+          "label": "Price (thousands of dollars)"
+        },
+        "points": [
+          [
+            1,
+            22
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            7
+          ]
+        ]
+      },
+      "explanation": "The points fall from left to right, so older cars in this group tend to have lower prices. That is a negative association.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-015",
+      "skillId": "math-two-variable-data",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The scatterplot shows the number of weeks since a bird feeder was filled and the number of cups of seed left in it, along with a line of best fit. At 6 weeks, how many more cups of seed were in the feeder than the line of best fit predicts?",
+      "figure": {
+        "type": "plot",
+        "alt": "Scatterplot with a line of best fit from (0, 20) to (10, 0). The points are (1, 17), (2, 17), (3, 13), (4, 12), (6, 11), (7, 5), (8, 4), and (9, 1).",
+        "x": {
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Weeks"
+        },
+        "y": {
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "label": "Cups of seed"
+        },
+        "points": [
+          [
+            1,
+            17
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                0,
+                20
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "3"
+      ],
+      "explanation": "At 6 weeks the point is at 11 and the line is at 20 − 2(6) = 8. The actual number is 11 − 8 = 3 more than the prediction.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-016",
+      "skillId": "math-two-variable-data",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It increases by 300 residents each year."
+        },
+        {
+          "id": "B",
+          "text": "It decreases by 45 residents each year."
+        },
+        {
+          "id": "C",
+          "text": "It increases by 3% each year."
+        },
+        {
+          "id": "D",
+          "text": "It increases by 3% of 5,000 residents each year."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "A constant amount each year is linear growth.",
+        "B": "A constant amount lost each year is a linear decrease.",
+        "D": "Three percent of 5,000 is always 150, so this is a constant amount."
+      },
+      "stem": "A town has 5,000 residents. Which description of the town’s population would be best modeled by an exponential function rather than a linear function?",
+      "explanation": "Growing by 3% of the current population multiplies it by 1.03 every year, and repeated multiplication is exponential. In the other descriptions, the same number is added or subtracted each year.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-017",
+      "skillId": "math-two-variable-data",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "y = 1.5x + 2"
+        },
+        {
+          "id": "B",
+          "text": "y = 1.5x − 2"
+        },
+        {
+          "id": "C",
+          "text": "y = 0.5x + 2"
+        },
+        {
+          "id": "D",
+          "text": "y = −1.5x + 16"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "This has the right steepness but passes well below every point.",
+        "C": "This starts at a reasonable height but rises far too slowly.",
+        "D": "This falls from left to right, but the points rise."
+      },
+      "stem": "The scatterplot shows the relationship between two variables, x and y. Which equation is the most appropriate linear model for the data?",
+      "figure": {
+        "type": "plot",
+        "alt": "Scatterplot of points that rise from (1, 3) to (9, 15).",
+        "x": {
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "x"
+        },
+        "y": {
+          "min": 0,
+          "max": 18,
+          "step": 2,
+          "label": "y"
+        },
+        "points": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5.5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            8.5
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            11.5
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            14.5
+          ],
+          [
+            9,
+            15
+          ]
+        ]
+      },
+      "explanation": "From (1, 3) to (9, 15) the points rise about 12 over 8 units, a slope of about 1.5. A line with that slope that passes among the points meets the y-axis near 2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-018",
+      "skillId": "math-two-variable-data",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The graph shows the depth of water, in inches, in a tank x minutes after a valve is opened. What is the average rate of change in the depth, in inches per minute, from x = 2 to x = 8?",
+      "figure": {
+        "type": "plot",
+        "alt": "A curve that rises more and more steeply, passing through (0, 4), (2, 5), (4, 8), (6, 14), and (8, 23).",
+        "x": {
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Time (minutes)"
+        },
+        "y": {
+          "min": 0,
+          "max": 26,
+          "step": 1,
+          "label": "Depth (inches)"
+        },
+        "points": [
+          [
+            2,
+            5
+          ],
+          [
+            8,
+            23
+          ]
+        ],
+        "lines": [
+          {
+            "smooth": true,
+            "points": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                4.3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                6.2
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                10.6
+              ],
+              [
+                6,
+                14
+              ],
+              [
+                7,
+                18.1
+              ],
+              [
+                8,
+                23
+              ]
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              2,
+              6.6
+            ],
+            "text": "(2, 5)"
+          },
+          {
+            "at": [
+              7,
+              23.6
+            ],
+            "text": "(8, 23)"
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "3"
+      ],
+      "explanation": "The average rate of change is the change in depth divided by the change in time: (23 − 5)/(8 − 2) = 18/6 = 3 inches per minute.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s4-019",
+      "skillId": "math-two-variable-data",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A runner who does no weekly training has a predicted time of 0.6 minute."
+        },
+        {
+          "id": "B",
+          "text": "For each additional minute in 5-kilometer time, predicted weekly training falls by 0.6 mile."
+        },
+        {
+          "id": "C",
+          "text": "For each additional mile of weekly training, the predicted time falls by 0.6%."
+        },
+        {
+          "id": "D",
+          "text": "For each additional mile of weekly training, the predicted time falls by 0.6 minute."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "The predicted time at x = 0 is the constant 31, not the slope.",
+        "B": "This switches the two variables, because x is miles and y is minutes.",
+        "C": "A slope is a constant amount of change and not a percent."
+      },
+      "stem": "For a group of runners, the line of best fit y = −0.6x + 31 models a runner’s 5-kilometer time, y, in minutes, and the runner’s weekly training, x, in miles. What is the best interpretation of −0.6 in this context?",
+      "explanation": "Slope is the change in y for each increase of 1 in x. Here y is minutes and x is miles, so each additional weekly mile goes with a predicted time that is 0.6 minute less.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
     }
   ]
 }
