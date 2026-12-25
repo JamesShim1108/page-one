@@ -18,6 +18,7 @@ A separate section at `#/test-prep` for PSAT 8/9, PSAT 10, PSAT/NMSQT, and SAT. 
 | `#/test-practice/<test>?skill=<id>&mode=endless`  | Generated math questions for one skill                         |
 | `#/test-skill/<test>?skill=<id>`                  | Skill guide: spot it, three moves, trap, worked example, lab   |
 | `#/test-words/<test>`                             | Word gym: rounds of eight words in context, with spaced review |
+| `#/test-kinds/<test>`                             | Name the kind of math question, ten at a time                  |
 
 Test IDs are `psat89`, `psat10`, `psatnmsqt`, and `sat`. Practice and single modules keep answers in the open tab only. The full-length test saves its progress in the browser (`localStorage`, key `page-one:test-prep:full:<test>`), pauses the timer while the page is closed, and offers to resume.
 
@@ -160,6 +161,10 @@ Words are in `docs/content/test-prep/words.js`, and the page is `docs/app/test-p
 When you add a word, read the sentence with each of the other three words. If one of them could also be right, change the sentence until the clue rules it out. Do not rename an ID, because saved progress uses it.
 
 A word answered correctly returns after 1, 3, 7, 16, and then 35 days, or sooner when a test date is near. A missed word returns after ten minutes.
+
+## What kind is it?
+
+`#/test-kinds/<test>` shows ten math questions, and the student names the kind of each one without solving it. It is built from the math bank and the skill guides, so it needs no content of its own (`docs/app/test-prep/methods.js`). Questions with a table or a figure are left out. `OVERLAPS` lists kinds that could both describe one question, such as linear functions and linear equations in two variables. They are never offered against each other. If a round offers two answers that are both fair, add the pair there.
 
 ## Saved progress
 

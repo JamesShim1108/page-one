@@ -983,3 +983,29 @@ button.tp-word-choice {
 .tp-transfer-message:empty {
   display: none;
 }
+
+.tp-kind-stem {
+  margin-bottom: 1.3rem;
+  font: 400 1.15rem/1.6 var(--sans);
+}
+.tp-kind-stem:focus {
+  outline: none;
+}
+.tp-kind-stem p {
+  margin: 0 0 0.6rem;
+}
+.tp-kind-missed {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  list-style: none;
+}
+.tp-kind-choices .tp-word-choice b {
+  font-weight: 500;
+}
+@media (max-width: 560px) {
+  .tp-kind-choices {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

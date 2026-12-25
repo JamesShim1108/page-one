@@ -455,6 +455,14 @@ async function selectPage(route, data, generation) {
     selected.description = `How to recognize and solve ${skill.title} questions, with a worked example.`;
     selected.html = skill.page;
     selected.enhance = skill.enhance;
+  } else if (route.type === "test-kinds") {
+    const { createMethodDrill } = await import("./test-prep/methods.js");
+    if (generation !== routeGeneration) return null;
+    const drill = createMethodDrill({ ...data, repaint });
+    selected.title = drill.title;
+    selected.description = "Name the kind of math question before you solve it.";
+    selected.html = drill.page;
+    selected.enhance = drill.enhance;
   } else if (route.type === "test-words") {
     const { createWordGym } = await import("./test-prep/words.js");
     if (generation !== routeGeneration) return null;
@@ -761,7 +769,13 @@ async function render(focus = false) {
         ["nav-courses", courseRoute],
         [
           "nav-test-prep",
-          ["test-prep", "test-practice", "test-skill", "test-words"].includes(route.type),
+          [
+            "test-prep",
+            "test-practice",
+            "test-skill",
+            "test-words",
+            "test-kinds",
+          ].includes(route.type),
         ],
         ["nav-history", route.type === "history"],
         ["nav-search", route.type === "search"],

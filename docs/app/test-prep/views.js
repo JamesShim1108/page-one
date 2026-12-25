@@ -165,7 +165,7 @@ function sectionBlock(test, section, progress) {
     <div class="section-heading"><div><h2 id="tp-section-${esc(section.id)}">${esc(section.title)}</h2>
       <p class="muted">${esc(sectionLine(section))}</p></div>${itemStatus(section.itemCount)}</div>
     ${sectionActions(test, section)}
-    ${section.id === "rw" ? wordGymCard(test) : ""}
+    ${quickDrillCard(test, section)}
     <div class="tp-domain-grid">${section.domains
       .map(
         (
@@ -177,8 +177,24 @@ function sectionBlock(test, section, progress) {
   </section>`;
 }
 
-const wordGymCard = (test) =>
-  `<a class="tp-gym-card" href="#/test-words/${esc(test.id)}"><span><strong>Word gym</strong> Eight words in context, about three minutes. Words come back until you know them.</span>${arrow}</a>`;
+// One short drill for each section, for a few spare minutes.
+const QUICK_DRILLS = {
+  rw: [
+    "test-words",
+    "Word gym",
+    "Eight words in context, about three minutes. Words come back until you know them.",
+  ],
+  math: [
+    "test-kinds",
+    "What kind is it?",
+    "Ten questions to recognize and not to solve, about two minutes.",
+  ],
+};
+function quickDrillCard(test, section) {
+  if (!QUICK_DRILLS[section.id] || !section.itemCount) return "";
+  const [route, title, text] = QUICK_DRILLS[section.id];
+  return `<a class="tp-gym-card" href="#/${route}/${esc(test.id)}"><span><strong>${esc(title)}</strong> ${esc(text)}</span>${arrow}</a>`;
+}
 
 const fullReady = (test) => test.sections.every((section) => section.fullReady);
 
