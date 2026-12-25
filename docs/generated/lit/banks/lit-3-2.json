@@ -1,0 +1,624 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-3",
+    "courseId": "lit",
+    "number": 3,
+    "title": "Longer Fiction or Drama I",
+    "period": "Multiple-choice weighting 15–18% with Units 6 and 9",
+    "status": "ready",
+    "description": "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Follow a character through a whole work, and learn to write the essay that gives you no passage.",
+    "quizzes": [
+      {
+        "id": "lit-3-practice",
+        "courseId": "lit",
+        "unitId": "lit-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-3-1-quiz",
+        "title": "Characters and Expectations topic quiz"
+      },
+      {
+        "id": "lit-3-2-quiz",
+        "title": "Characters Who Change topic quiz"
+      },
+      {
+        "id": "lit-3-3-quiz",
+        "title": "Setting as a World topic quiz"
+      },
+      {
+        "id": "lit-3-4-quiz",
+        "title": "Events and Conflicts topic quiz"
+      },
+      {
+        "id": "lit-3-5-quiz",
+        "title": "Writing About a Whole Work topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-3-1",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Characters and Expectations",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "A long work teaches you to expect something from a character, and then it tests you."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-3-frq-1",
+        "title": "Joe says goodbye",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-3-frq-2",
+        "title": "What is left unsaid",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-3-2",
+    "courseId": "lit",
+    "unitId": "lit-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Characters Who Change",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Who changes, who does not, and why it matters to the ending."
+  },
+  "framework": null,
+  "contentRevision": "ea0f11acf7df67f2",
+  "questions": [
+    {
+      "id": "lit-3-2-q01",
+      "topicId": "lit-3-2",
+      "concept": "outside-inside",
+      "difficulty": "easy",
+      "skill": "character",
+      "prompt": "Which change is internal?",
+      "choices": [
+        "A farmer loses his house and all of his land in a flood.",
+        "A soldier comes home with a limp.",
+        "A daughter stops believing what her father tells her.",
+        "A clerk is given a better job."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Her belief changes, and nothing about her situation has to change with it.",
+      "choiceExplanations": [
+        "His situation changes.",
+        "This is a change in the body.",
+        "Her belief changes, and nothing about her situation has to change with it.",
+        "This is a change in position."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether a stranger could see the change from across the street.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-2-q02",
+      "topicId": "lit-3-2",
+      "concept": "outside-inside",
+      "difficulty": "easy",
+      "skill": "character",
+      "prompt": "What changes in Pip during the card game?",
+      "choices": [
+        "He begins to see himself through Estella’s eyes.",
+        "He learns the right names for the cards.",
+        "He decides that he will never play cards with her again.",
+        "He grows angry at Miss Havisham."
+      ],
+      "correctAnswer": 0,
+      "explanation": "He had “never thought of being ashamed,” and now he thinks that his hands are “a very indifferent pair.”",
+      "choiceExplanations": [
+        "He had “never thought of being ashamed,” and now he thinks that his hands are “a very indifferent pair.”",
+        "The word is only what starts the insult.",
+        "He goes on and deals.",
+        "The passage does not say this."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for the sentence that has the word “before” in it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dickens-expectations-hands",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Charles Dickens, from Great Expectations, 1861. The narrator is Pip, an orphan raised by a blacksmith. He has been sent to play with Estella, a girl who lives in a rich and strange house.",
+          "citation": "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+          "text": "\"He calls the knaves Jacks, this boy!\" said Estella with disdain, before our first game was out. \"And what coarse hands he has! And what thick boots!\"\n\nI had never thought of being ashamed of my hands before; but I began to consider them a very indifferent pair. Her contempt for me was so strong, that it became infectious, and I caught it.\n\nShe won the game, and I dealt. I misdealt, as was only natural, when I knew she was lying in wait for me to do wrong; and she denounced me for a stupid, clumsy laboring-boy.",
+          "note": "A “knave” and a “Jack” are two names for the same playing card. “Disdain” is a feeling that someone is beneath you. “Indifferent” here means not very good."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-2-q03",
+      "topicId": "lit-3-2",
+      "concept": "steady",
+      "difficulty": "easy",
+      "skill": "character",
+      "prompt": "What is one useful job that an unchanging character can do in a novel?",
+      "choices": [
+        "Make the plot move faster",
+        "Tell the reader what the author thinks",
+        "Remove the need for a conflict",
+        "Show how far someone else has moved"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A character who stays in place gives the reader something to measure other people against.",
+      "choiceExplanations": [
+        "Speed comes from events and not from a steady person.",
+        "No character is sure to speak for the author.",
+        "Steady characters are often part of the conflict.",
+        "A character who stays in place gives the reader something to measure other people against."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think of a tree that you use to judge whether a boat is moving.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-2-q04",
+      "topicId": "lit-3-2",
+      "concept": "outside-inside",
+      "difficulty": "medium",
+      "skill": "figurative-language",
+      "prompt": "What does the word “infectious” add to Pip’s account?",
+      "choices": [
+        "It shows that Estella is ill during the game.",
+        "It makes her contempt seem like something he took in without choosing to.",
+        "It shows that Pip hopes to make her feel as ashamed as he does himself.",
+        "It makes the insult sound like a joke between two friends."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nobody chooses to catch an illness. The comparison explains how her opinion of him became his own.",
+      "choiceExplanations": [
+        "The word is a comparison.",
+        "Nobody chooses to catch an illness. The comparison explains how her opinion of him became his own.",
+        "The feeling passes from her to him.",
+        "He calls the contempt “so strong.”"
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask in which direction an infection travels here.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dickens-expectations-hands",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Charles Dickens, from Great Expectations, 1861. The narrator is Pip, an orphan raised by a blacksmith. He has been sent to play with Estella, a girl who lives in a rich and strange house.",
+          "citation": "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+          "text": "\"He calls the knaves Jacks, this boy!\" said Estella with disdain, before our first game was out. \"And what coarse hands he has! And what thick boots!\"\n\nI had never thought of being ashamed of my hands before; but I began to consider them a very indifferent pair. Her contempt for me was so strong, that it became infectious, and I caught it.\n\nShe won the game, and I dealt. I misdealt, as was only natural, when I knew she was lying in wait for me to do wrong; and she denounced me for a stupid, clumsy laboring-boy.",
+          "note": "A “knave” and a “Jack” are two names for the same playing card. “Disdain” is a feeling that someone is beneath you. “Indifferent” here means not very good."
+        }
+      ],
+      "skillLabel": "Word choice, imagery, and symbols",
+      "skillCode": "5"
+    },
+    {
+      "id": "lit-3-2-q05",
+      "topicId": "lit-3-2",
+      "concept": "measure",
+      "difficulty": "medium",
+      "skill": "character",
+      "prompt": "Why does Pip dread the visit?",
+      "choices": [
+        "He thinks that Joe will ask him for money.",
+        "He has quarreled with Joe, and he expects the two of them to argue again.",
+        "He is afraid that someone he despises will look down on Joe.",
+        "He believes that Herbert will be unkind to Joe."
+      ],
+      "correctAnswer": 2,
+      "explanation": "His “sharpest” worry is that Drummle, “whom I held in contempt,” will see Joe.",
+      "choiceExplanations": [
+        "He would pay to keep Joe away, but Joe has asked for nothing.",
+        "No quarrel is mentioned.",
+        "His “sharpest” worry is that Drummle, “whom I held in contempt,” will see Joe.",
+        "He has “little objection” to Herbert’s seeing him."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "He names several people. Find the one whose opinion hurts most.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dickens-expectations-joe-coming",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Charles Dickens, from Great Expectations, 1861. Pip has come into money and lives in London as a gentleman. He has just read that Joe, the blacksmith who raised him, is coming to visit.",
+          "citation": "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+          "text": "Let me confess exactly with what feelings I looked forward to Joe's coming.\n\nNot with pleasure, though I was bound to him by so many ties; no; with considerable disturbance, some mortification, and a keen sense of incongruity. If I could have kept him away by paying money, I certainly would have paid money. My greatest reassurance was that he was coming to Barnard's Inn, not to Hammersmith, and consequently would not fall in Bentley Drummle's way. I had little objection to his being seen by Herbert or his father, for both of whom I had a respect; but I had the sharpest sensitiveness as to his being seen by Drummle, whom I held in contempt. So, throughout life, our worst weaknesses and meannesses are usually committed for the sake of the people whom we most despise.",
+          "note": "“Mortification” is shame. “Incongruity” means things that do not fit together. Drummle is a rude, rich young man whom Pip knows. “Contempt” is a complete lack of respect."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-2-q06",
+      "topicId": "lit-3-2",
+      "concept": "measure",
+      "difficulty": "medium",
+      "skill": "narration",
+      "prompt": "In the last sentence of the passage, “our worst weaknesses and meannesses,” whose voice do we hear?",
+      "choices": [
+        "Joe’s, as Pip imagines it",
+        "Drummle’s, making fun of Pip",
+        "The young Pip’s, as he waits for Joe to come up the stairs",
+        "The older Pip’s, looking back and judging himself"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The sentence begins, “So, throughout life,” and that is the view of someone who has seen a good deal more of it.",
+      "choiceExplanations": [
+        "Joe has not arrived, and he does not speak in this way.",
+        "Drummle is only mentioned.",
+        "The young Pip is too worried to draw a lesson.",
+        "The sentence begins, “So, throughout life,” and that is the view of someone who has seen a good deal more of it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The narrator is the same person at a later age. Listen for the distance.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dickens-expectations-joe-coming",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Charles Dickens, from Great Expectations, 1861. Pip has come into money and lives in London as a gentleman. He has just read that Joe, the blacksmith who raised him, is coming to visit.",
+          "citation": "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+          "text": "Let me confess exactly with what feelings I looked forward to Joe's coming.\n\nNot with pleasure, though I was bound to him by so many ties; no; with considerable disturbance, some mortification, and a keen sense of incongruity. If I could have kept him away by paying money, I certainly would have paid money. My greatest reassurance was that he was coming to Barnard's Inn, not to Hammersmith, and consequently would not fall in Bentley Drummle's way. I had little objection to his being seen by Herbert or his father, for both of whom I had a respect; but I had the sharpest sensitiveness as to his being seen by Drummle, whom I held in contempt. So, throughout life, our worst weaknesses and meannesses are usually committed for the sake of the people whom we most despise.",
+          "note": "“Mortification” is shame. “Incongruity” means things that do not fit together. Drummle is a rude, rich young man whom Pip knows. “Contempt” is a complete lack of respect."
+        }
+      ],
+      "skillLabel": "Narrator or speaker",
+      "skillCode": "4"
+    },
+    {
+      "id": "lit-3-2-q07",
+      "topicId": "lit-3-2",
+      "concept": "measure",
+      "difficulty": "medium",
+      "skill": "character",
+      "prompt": "How does the last sentence of the passage show a change in Pip?",
+      "choices": [
+        "He judges himself by how he treated Joe.",
+        "He decides that Joe was never good to him.",
+        "He wishes that he had never met Magwitch.",
+        "He believes that he has been a better man than Magwitch."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Earlier he was ashamed of Joe. Now he compares himself with a convict and finds that he comes out worse.",
+      "choiceExplanations": [
+        "Earlier he was ashamed of Joe. Now he compares himself with a convict and finds that he comes out worse.",
+        "The sentence praises Joe and blames Pip.",
+        "He now sees Magwitch as a good man.",
+        "He says the opposite."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Read “better man than I had been to Joe” slowly, and ask who is being judged.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "dickens-expectations-magwitch",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Charles Dickens, from Great Expectations, 1861. Pip has learned that his money came from Magwitch, a convict whom he once helped. At first Pip was horrified by him. Magwitch has now been hurt and captured, and Pip sits beside him.",
+          "citation": "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+          "text": "For now, my repugnance to him had all melted away; and in the hunted, wounded, shackled creature who held my hand in his, I only saw a man who had meant to be my benefactor, and who had felt affectionately, gratefully, and generously, towards me with great constancy through a series of years. I only saw in him a much better man than I had been to Joe.",
+          "note": "“Repugnance” is strong dislike or disgust. A “benefactor” is someone who gives help or money. “Constancy” is being faithful over time."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-2-q08",
+      "topicId": "lit-3-2",
+      "concept": "steady",
+      "difficulty": "hard",
+      "skill": "character",
+      "prompt": "What does Helmer’s line about “lesson-time” show?",
+      "choices": [
+        "He has understood Nora and wants to learn from her.",
+        "He agrees to change and keeps the same place above her.",
+        "He believes that the children should go to a better school.",
+        "He has given up all hope of saving the marriage."
+      ],
+      "correctAnswer": 1,
+      "explanation": "He says that things “shall be different.” Yet he moves from playing with her to teaching her, and in both he is in charge.",
+      "choiceExplanations": [
+        "He means to be the teacher.",
+        "He says that things “shall be different.” Yet he moves from playing with her to teaching her, and in both he is in charge.",
+        "The lessons are for Nora too.",
+        "He speaks of “the future” as if she will stay."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare what he promises with the part that he gives himself.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "ibsen-doll-playroom",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Henrik Ibsen, from the last scene of A Doll’s House, 1879. Nora once broke the law in secret to save Helmer’s life. When he found out, he thought only of his own name. Now the danger is over and he has forgiven her.",
+          "citation": "Henrik Ibsen, A Doll’s House (1879), in English translation. Project Gutenberg eBook #2542.",
+          "text": "Nora (shaking her head). You have never loved me. You have only thought it pleasant to be in love with me.\n\nHelmer. Nora, what do I hear you saying?\n\nNora. It is perfectly true, Torvald. When I was at home with papa, he told me his opinion about everything, and so I had the same opinions; and if I differed from him I concealed the fact, because he would not have liked it. He called me his doll-child, and he played with me just as I used to play with my dolls. . . .\n\nNora. No, only merry. And you have always been so kind to me. But our home has been nothing but a playroom. I have been your doll-wife, just as at home I was papa's doll-child; and here the children have been my dolls. I thought it great fun when you played with me, just as they thought it great fun when I played with them. That is what our marriage has been, Torvald. . . .\n\nHelmer. There is some truth in what you say--exaggerated and strained as your view of it is. But for the future it shall be different. Playtime shall be over, and lesson-time shall begin.\n\nNora. Whose lessons? Mine, or the children's?\n\nHelmer. Both yours and the children's, my darling Nora.\n\nNora. Alas, Torvald, you are not the man to educate me into being a proper wife for you.\n\nHelmer. And you can say that!\n\nNora. And I--how am I fitted to bring up the children?\n\nHelmer. Nora!\n\nNora. Didn't you say so yourself a little while ago--that you dare not trust me to bring them up?\n\nHelmer. In a moment of anger! Why do you pay any heed to that?\n\nNora. Indeed, you were perfectly right. I am not fit for the task. There is another task I must undertake first. I must try and educate myself--you are not the man to help me in that. I must do that for myself. And that is why I am going to leave you now.",
+          "note": "“Papa” is Nora’s father. “Concealed” means hid."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-2-q09",
+      "topicId": "lit-3-2",
+      "concept": "choices",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "Which claim best explains the function of Nora’s change in the play?",
+      "choices": [
+        "Nora is a dynamic character because she is different at the end of the play.",
+        "Nora changes a great deal, and many people in the audience were surprised by it.",
+        "By leaving to educate herself, Nora turns the play from the story of a secret into a question about marriage.",
+        "Nora tells Helmer that she has been his doll, and then she tells him that she is going to leave him."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It names the choice and says what the choice does to the meaning of the whole play.",
+      "choiceExplanations": [
+        "It defines a term and stops.",
+        "The reaction of an audience is not what the change does in the play.",
+        "It names the choice and says what the choice does to the meaning of the whole play.",
+        "This is a summary of the scene."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the sentence that goes from what happens to why it matters.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "ibsen-doll-playroom",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Henrik Ibsen, from the last scene of A Doll’s House, 1879. Nora once broke the law in secret to save Helmer’s life. When he found out, he thought only of his own name. Now the danger is over and he has forgiven her.",
+          "citation": "Henrik Ibsen, A Doll’s House (1879), in English translation. Project Gutenberg eBook #2542.",
+          "text": "Nora (shaking her head). You have never loved me. You have only thought it pleasant to be in love with me.\n\nHelmer. Nora, what do I hear you saying?\n\nNora. It is perfectly true, Torvald. When I was at home with papa, he told me his opinion about everything, and so I had the same opinions; and if I differed from him I concealed the fact, because he would not have liked it. He called me his doll-child, and he played with me just as I used to play with my dolls. . . .\n\nNora. No, only merry. And you have always been so kind to me. But our home has been nothing but a playroom. I have been your doll-wife, just as at home I was papa's doll-child; and here the children have been my dolls. I thought it great fun when you played with me, just as they thought it great fun when I played with them. That is what our marriage has been, Torvald. . . .\n\nHelmer. There is some truth in what you say--exaggerated and strained as your view of it is. But for the future it shall be different. Playtime shall be over, and lesson-time shall begin.\n\nNora. Whose lessons? Mine, or the children's?\n\nHelmer. Both yours and the children's, my darling Nora.\n\nNora. Alas, Torvald, you are not the man to educate me into being a proper wife for you.\n\nHelmer. And you can say that!\n\nNora. And I--how am I fitted to bring up the children?\n\nHelmer. Nora!\n\nNora. Didn't you say so yourself a little while ago--that you dare not trust me to bring them up?\n\nHelmer. In a moment of anger! Why do you pay any heed to that?\n\nNora. Indeed, you were perfectly right. I am not fit for the task. There is another task I must undertake first. I must try and educate myself--you are not the man to help me in that. I must do that for myself. And that is why I am going to leave you now.",
+          "note": "“Papa” is Nora’s father. “Concealed” means hid."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lit-3-2-quick",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "topicId": "lit-3-2",
+      "title": "Topic 3.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lit-3-2-q01",
+        "lit-3-2-q02",
+        "lit-3-2-q03"
+      ]
+    },
+    {
+      "id": "lit-3-2-quiz",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "topicId": "lit-3-2",
+      "title": "Characters Who Change topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lit-3-2-q04",
+        "lit-3-2-q05",
+        "lit-3-2-q06",
+        "lit-3-2-q07",
+        "lit-3-2-q08",
+        "lit-3-2-q09"
+      ]
+    }
+  ],
+  "concepts": {
+    "outside-inside": {
+      "id": "outside-inside",
+      "title": "Change on the outside, change on the inside.",
+      "section": "outside-inside",
+      "topicId": "lit-3-2"
+    },
+    "measure": {
+      "id": "measure",
+      "title": "Measure the change by comparing two moments.",
+      "section": "measure",
+      "topicId": "lit-3-2"
+    },
+    "steady": {
+      "id": "steady",
+      "title": "Some characters stay the same, and that is a choice too.",
+      "section": "steady",
+      "topicId": "lit-3-2"
+    },
+    "choices": {
+      "id": "choices",
+      "title": "A changed character makes a different choice.",
+      "section": "choices",
+      "topicId": "lit-3-2"
+    }
+  },
+  "assets": {}
+}

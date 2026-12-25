@@ -40,4 +40,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-english-literature-poetry-cheat-sheet/",
     note: "Checked for coverage of speaker, shifts, lines, and comparisons, and for exam tips.",
   },
+  {
+    id: "fiveable-3",
+    label: "Fiveable: AP English Literature Unit 3 review",
+    url: "https://fiveable.me/ap-lit/unit-3",
+    note: "Checked for common mistakes, such as calling a character dynamic without saying why it matters.",
+  },
+  {
+    id: "albert-3",
+    label: "Albert: AP English Literature cheat sheets",
+    url: "https://www.albert.io/blog/ap-english-literature-cheat-sheets/",
+    note: "Checked for coverage of character, conflict, and the literary argument essay.",
+  },
 ];

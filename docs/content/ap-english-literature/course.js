@@ -7,7 +7,7 @@ export const course = {
   title: "AP English Literature and Composition",
   shortTitle: "AP English Literature",
   description:
-    "Read stories, poems, and plays closely, and say what their details do. Units 1 and 2 are ready, and seven more units are on the way.",
+    "Read stories, poems, and plays closely, and say what their details do. Units 1 to 3 are ready, and six more units are on the way.",
   status: "ready",
   period: "Fiction, poetry, and drama",
   subject: "English",

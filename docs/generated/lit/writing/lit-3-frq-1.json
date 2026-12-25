@@ -1,0 +1,320 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-3",
+    "courseId": "lit",
+    "number": 3,
+    "title": "Longer Fiction or Drama I",
+    "period": "Multiple-choice weighting 15–18% with Units 6 and 9",
+    "status": "ready",
+    "description": "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Follow a character through a whole work, and learn to write the essay that gives you no passage.",
+    "quizzes": [
+      {
+        "id": "lit-3-practice",
+        "courseId": "lit",
+        "unitId": "lit-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-3-1-quiz",
+        "title": "Characters and Expectations topic quiz"
+      },
+      {
+        "id": "lit-3-2-quiz",
+        "title": "Characters Who Change topic quiz"
+      },
+      {
+        "id": "lit-3-3-quiz",
+        "title": "Setting as a World topic quiz"
+      },
+      {
+        "id": "lit-3-4-quiz",
+        "title": "Events and Conflicts topic quiz"
+      },
+      {
+        "id": "lit-3-5-quiz",
+        "title": "Writing About a Whole Work topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-3-1",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Characters and Expectations",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "A long work teaches you to expect something from a character, and then it tests you."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-3-frq-1",
+        "title": "Joe says goodbye",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-3-frq-2",
+        "title": "What is left unsaid",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "lit-3-frq-1",
+    "version": 1,
+    "courseId": "lit",
+    "unitId": "lit-3",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Prose fiction analysis · 6 points",
+    "instructions": "Allow about 40 minutes. Read the passage twice, plan for five minutes, and then write. Your thesis goes in the first box and the rest of your essay in the second.",
+    "note": "Original practice question in the AP English Literature free-response format (6 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "id": "dickens-expectations-partings",
+        "type": "source",
+        "sourceType": "primary",
+        "kind": "Novel",
+        "source": "CED Unit 3: Longer Fiction or Drama I",
+        "ced_review": "pending",
+        "attribution": "Charles Dickens, from Great Expectations, 1861",
+        "citation": "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+        "text": "\"But you are not going now, Joe?\"\n\n\"Yes I am,\" said Joe.\n\n\"But you are coming back to dinner, Joe?\"\n\n\"No I am not,\" said Joe.\n\nOur eyes met, and all the \"Sir\" melted out of that manly heart as he gave me his hand.\n\n\"Pip, dear old chap, life is made of ever so many partings welded together, as I may say, and one man's a blacksmith, and one's a whitesmith, and one's a goldsmith, and one's a coppersmith. Diwisions among such must come, and must be met as they come. If there's been any fault at all to-day, it's mine. You and me is not two figures to be together in London; nor yet anywheres else but what is private, and beknown, and understood among friends. It ain't that I am proud, but that I want to be right, as you shall never see me no more in these clothes. I'm wrong in these clothes. I'm wrong out of the forge, the kitchen, or off th' meshes. You won't find half so much fault in me if you think of me in my forge dress, with my hammer in my hand, or even my pipe. You won't find half so much fault in me if, supposing as you should ever wish to see me, you come and put your head in at the forge window and see Joe the blacksmith, there, at the old anvil, in the old burnt apron, sticking to the old work. I'm awful dull, but I hope I've beat out something nigh the rights of this at last. And so GOD bless you, dear old Pip, old chap, GOD bless you!\"\n\nI had not been mistaken in my fancy that there was a simple dignity in him. The fashion of his dress could no more come in its way when he spoke these words than it could come in its way in Heaven. He touched me gently on the forehead, and went out. As soon as I could recover myself sufficiently, I hurried out after him and looked for him in the neighboring streets; but he was gone.",
+        "note": "Joe’s spelling shows his accent. A whitesmith works with tin. “Diwisions” means divisions. “Beknown” means known. “Th’ meshes” are the marshes near Pip’s old home. A forge is a blacksmith’s workshop."
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Offer an interpretation",
+        "text": "Your thesis has to say what the passage means and not only what happens."
+      },
+      {
+        "label": "Quote a few words at a time",
+        "text": "Then say why those words and not others. That is where the points are."
+      },
+      {
+        "label": "Do not retell the story",
+        "text": "Your reader knows it. If a sentence only says what happened, cut it or explain it."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Write your thesis. Say what is complex about the relationship.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Make a point, quote a few words, and say what they show.",
+        "review": [
+          {
+            "topicId": "lit-3-5",
+            "sectionId": "prompt",
+            "label": "The two halves of a prompt"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write the rest of your essay. Use at least two paragraphs, each with evidence and commentary.",
+        "required": true,
+        "rows": 12,
+        "placeholder": "Make a point, quote a few words, and say what they show.",
+        "review": [
+          {
+            "topicId": "lit-3-2",
+            "sectionId": "measure",
+            "label": "Compare two moments"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Thesis",
+        "points": 1,
+        "guidance": "Earn the point for an interpretation of the relationship that you can defend. “Pip and Joe have grown apart” is too simple, because the passage also shows how close they are."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Evidence",
+        "points": 1,
+        "guidance": "Earn the point if you give specific evidence from the passage, such as quoted words."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Some commentary",
+        "points": 1,
+        "guidance": "Earn the point if you also explain how some of the evidence relates to your thesis."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) A line of reasoning",
+        "points": 1,
+        "guidance": "Earn the point if every claim has specific evidence, and your paragraphs build one line of reasoning."
+      },
+      {
+        "id": "b-p4",
+        "field": "b",
+        "label": "(b) Consistent commentary",
+        "points": 1,
+        "guidance": "Earn the point if you explain throughout how the evidence supports your reasoning, and how more than one technique adds to the meaning."
+      },
+      {
+        "id": "b-p5",
+        "field": "b",
+        "label": "(b) Sophistication",
+        "points": 1,
+        "guidance": "Earn the point if the whole essay shows a deeper understanding, for example by exploring how the older Pip who tells the story judges the younger one. One good sentence is not enough."
+      }
+    ],
+    "modelResponse": "(a) Dickens shows that Joe understands the distance between them better than Pip does: by taking the blame for it and by choosing to go, Joe proves in the moment of parting that he is the finer gentleman of the two.\n\n(b) The passage begins with a wall between the two men, and the wall is made of manners. Pip’s questions are polite and a little late: “you are not going now, Joe?” Joe’s answers are as plain as they can be. “Yes I am.” “No I am not.” Then “all the ‘Sir’ melted out of that manly heart.” The verb is well chosen for a man who works with fire. The formal word has been something hard and cold, and it gives way to the warmth that was under it all the time. Joe does not decide to drop it. It melts when he gives Pip his hand.\n\nWhat he says next comes from the only world that he knows. Life is “ever so many partings welded together,” and one man is a blacksmith, one a goldsmith. The metaphor is surprising, because welding joins things. Partings are what hold a life together, Joe seems to say, and he says it to comfort Pip and not himself. His spelling, with its “Diwisions,” would make a man like Pip’s London friends smile. Dickens puts his wisest sentence into this accent, so that the reader who smiles at Joe has made the same mistake as Pip.\n\nJoe then does something more generous. “If there’s been any fault at all to-day, it’s mine.” We know that this is not true, and Pip knows it too. Joe moves the blame from Pip’s heart to his own clothes: “I’m wrong in these clothes.” He repeats the word “wrong” until it covers everything that Pip ought to feel. But he also draws a picture of the place in which he is right, with his “hammer in my hand,” at “the old anvil, in the old burnt apron.” The repeated “old” is loving. He is not ashamed of the forge. He is offering Pip a way back, and he asks only that Pip “put your head in at the forge window.”\n\nPip sees all of this too late. He grants that there was “a simple dignity” in Joe, and that the “fashion of his dress” had nothing to do with it. This is the voice of the older Pip, who has learned what clothes are worth. The younger one needs time to “recover myself sufficiently,” and by then the street is empty. The last words, “but he was gone,” are as plain as Joe’s own. The man who apologized for not belonging in London has left, and it is Pip who now looks out of place there.",
+    "alternateModel": "You could organize the essay around clothing. One paragraph could show how clothes make Joe seem small, another how he turns them into a description of his real place, and a third how Pip finally sees past them.",
+    "commonErrors": [
+      "Calling Joe simple or uneducated and stopping there. His speech contains the best thinking in the passage.",
+      "Believing Joe when he says that the fault is his. Ask why he says it.",
+      "Forgetting that there are two Pips: one in the room, and an older one who tells the story.",
+      "Writing about other parts of the novel. This essay is about the passage."
+    ],
+    "title": "Joe says goodbye",
+    "headline": "Explain what a short visit shows about a long friendship.",
+    "prompt": "The passage below is from Charles Dickens’s novel Great Expectations (1861). Pip, the narrator, was raised by Joe, a blacksmith. Pip is now a gentleman in London, and Joe has come to bring him a message. During the visit, Joe has been nervous and has called him “sir.” Read the passage carefully. Then, in a well-written essay, analyze how Dickens uses literary elements and techniques to convey the complex relationship between Pip and Joe."
+  }
+}

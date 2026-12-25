@@ -1,0 +1,526 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-3",
+    "courseId": "lit",
+    "number": 3,
+    "title": "Longer Fiction or Drama I",
+    "period": "Multiple-choice weighting 15–18% with Units 6 and 9",
+    "status": "ready",
+    "description": "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Follow a character through a whole work, and learn to write the essay that gives you no passage.",
+    "quizzes": [
+      {
+        "id": "lit-3-practice",
+        "courseId": "lit",
+        "unitId": "lit-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-3-1-quiz",
+        "title": "Characters and Expectations topic quiz"
+      },
+      {
+        "id": "lit-3-2-quiz",
+        "title": "Characters Who Change topic quiz"
+      },
+      {
+        "id": "lit-3-3-quiz",
+        "title": "Setting as a World topic quiz"
+      },
+      {
+        "id": "lit-3-4-quiz",
+        "title": "Events and Conflicts topic quiz"
+      },
+      {
+        "id": "lit-3-5-quiz",
+        "title": "Writing About a Whole Work topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-3-1",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Characters and Expectations",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "A long work teaches you to expect something from a character, and then it tests you."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-3-frq-1",
+        "title": "Joe says goodbye",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-3-frq-2",
+        "title": "What is left unsaid",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-3-5",
+    "courseId": "lit",
+    "unitId": "lit-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Writing About a Whole Work",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to write the third essay, with no passage in front of you."
+  },
+  "framework": null,
+  "contentRevision": "5ddfc14051cc8533",
+  "questions": [
+    {
+      "id": "lit-3-5-q01",
+      "topicId": "lit-3-5",
+      "concept": "prompt",
+      "difficulty": "easy",
+      "skill": "literary-argument",
+      "prompt": "What does “the work as a whole” ask you to do in the third essay?",
+      "choices": [
+        "Summarize the plot in order from the beginning to the end",
+        "Say what the detail you chose means for the entire work",
+        "Mention every important character at least once",
+        "Compare the work with other novels or plays by the same author"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It asks you to connect one part, such as a secret or a journey, to an interpretation of the complete novel or play.",
+      "choiceExplanations": [
+        "The reader already knows the plot.",
+        "It asks you to connect one part, such as a secret or a journey, to an interpretation of the complete novel or play.",
+        "Two or three are enough.",
+        "The essay is about one work."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Whole” is about meaning. It is not about covering everything.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-3-5-q02",
+      "topicId": "lit-3-5",
+      "concept": "evidence",
+      "difficulty": "easy",
+      "skill": "literary-argument",
+      "prompt": "Which is the most specific piece of evidence?",
+      "choices": [
+        "The main character suffers a great deal and is often misunderstood.",
+        "The setting is dark and sad.",
+        "The ending surprises the reader.",
+        "Nora hides a bag of macaroons before she calls her husband."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It names a person, an object, and an action, and it could come only from A Doll’s House.",
+      "choiceExplanations": [
+        "This is true of hundreds of works.",
+        "Say which place, and what makes it so.",
+        "Say what happens.",
+        "It names a person, an object, and an action, and it could come only from A Doll’s House."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask whether someone who had not read the work could have written the sentence.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-3-5-q03",
+      "topicId": "lit-3-5",
+      "concept": "reasoning",
+      "difficulty": "easy",
+      "skill": "literary-argument",
+      "prompt": "How can you tell that an essay has a line of reasoning?",
+      "choices": [
+        "Its paragraphs could not trade places without a loss.",
+        "Each of its paragraphs has the same length.",
+        "It names at least one literary device in every paragraph.",
+        "Its first sentence repeats the words of the prompt."
+      ],
+      "correctAnswer": 0,
+      "explanation": "In an argument, each claim depends on the one before it, so the order matters.",
+      "choiceExplanations": [
+        "In an argument, each claim depends on the one before it, so the order matters.",
+        "Length has nothing to do with it.",
+        "Naming devices is not reasoning.",
+        "That shows only that you read it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A list can be shuffled. An argument cannot.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-3-5-q04",
+      "topicId": "lit-3-5",
+      "concept": "prompt",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "A prompt asks about a character who returns to a place from the past. Which thesis best answers both halves?",
+      "choices": [
+        "In many novels, characters return to places from their past, and they learn something new about themselves.",
+        "Pip returns several times to the forge where he grew up and to Miss Havisham’s house.",
+        "Each time Pip goes home and avoids the forge, Dickens measures how much his fine new life has cost him.",
+        "Dickens uses imagery, symbolism, and setting to describe the places to which Pip returns."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It names the return and says what the returns do for the meaning of the novel.",
+      "choiceExplanations": [
+        "It does not name a work.",
+        "This answers the first half and has nothing about meaning.",
+        "It names the return and says what the returns do for the meaning of the novel.",
+        "This is a list of devices."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check for two parts: the thing, and what it shows.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-3-5-q05",
+      "topicId": "lit-3-5",
+      "concept": "evidence",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "Which sentence is commentary?",
+      "choices": [
+        "Miss Havisham still wears her wedding dress.",
+        "The dress she never takes off has become a kind of prison.",
+        "Miss Havisham has stopped all of the clocks in the house at one time.",
+        "Pip first meets her when he is a boy."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It says what the dress means. The other sentences give facts from the plot.",
+      "choiceExplanations": [
+        "This is a fact from the novel.",
+        "It says what the dress means. The other sentences give facts from the plot.",
+        "This is evidence that needs an explanation.",
+        "This is a detail of the plot."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Commentary is the part that you could not look up in the book.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-3-5-q06",
+      "topicId": "lit-3-5",
+      "concept": "reasoning",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "Which sentence would best begin the third paragraph of an essay on Trifles, after a paragraph about the men’s jokes?",
+      "choices": [
+        "Another example of a trifle is the birdcage.",
+        "The birdcage is found in a cupboard by the two women.",
+        "Susan Glaspell was born in Iowa in 1876 and worked for a newspaper.",
+        "Because the men laugh at the kitchen, they leave the birdcage to the women."
+      ],
+      "correctAnswer": 3,
+      "explanation": "“Because” ties the new point to the last one, so the argument moves forward.",
+      "choiceExplanations": [
+        "“Another example” makes a list.",
+        "This is plot.",
+        "This leaves the argument behind.",
+        "“Because” ties the new point to the last one, so the argument moves forward."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the sentence that needs the paragraph before it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-3-5-q07",
+      "topicId": "lit-3-5",
+      "concept": "evidence",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "A student writes, “Then Helmer reads the letter. Then he gets angry. Then the second letter comes.” What is the best advice?",
+      "choices": [
+        "Stop after one event and say what it shows.",
+        "Add more events, so that the reader can follow.",
+        "Copy a longer quotation from the scene.",
+        "Put the events in the past tense."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Three events in a row with no comment are a summary. One event with an explanation is evidence.",
+      "choiceExplanations": [
+        "Three events in a row with no comment are a summary. One event with an explanation is evidence.",
+        "The reader knows them.",
+        "Length does not turn plot into argument.",
+        "Essays about literature usually use the present tense, and the tense is not the problem."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Repeated “then” is a sign that the plot is leading the essay.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-3-5-q08",
+      "topicId": "lit-3-5",
+      "concept": "prompt",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "Which thesis about Frankenstein is the most defensible and the most interesting?",
+      "choices": [
+        "Victor Frankenstein is a scientist who makes a creature, and he regrets it for the rest of his life.",
+        "Frankenstein proves that science always leads to disaster and that people should not study it.",
+        "Victor’s crime is less that he makes a life than that he looks at it once and runs away.",
+        "Mary Shelley wrote Frankenstein when she was very young, and this explains the strong feelings in it."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It takes a position that some readers would dispute, and many scenes could support it.",
+      "choiceExplanations": [
+        "Nobody could disagree with this, so there is nothing to prove.",
+        "One novel cannot prove “always,” and the claim goes beyond the text.",
+        "It takes a position that some readers would dispute, and many scenes could support it.",
+        "This is about the author and not about the meaning of the novel."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A good claim is one that a careful reader could argue with and that you could defend.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-3-5-q09",
+      "topicId": "lit-3-5",
+      "concept": "reasoning",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "An essay claims that Nora leaves because she has stopped believing in Helmer. Which evidence supports this claim best?",
+      "choices": [
+        "She sends the children away from her in the second act.",
+        "She expected him to take the blame on himself, and he thought only of his name.",
+        "She has known Mrs. Linde since the two of them were at school together.",
+        "She likes pretty clothes and spends a good deal of money at Christmas."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The claim is about belief. This evidence shows exactly what she believed and the moment when it failed.",
+      "choiceExplanations": [
+        "She does this because she fears that she will harm them.",
+        "The claim is about belief. This evidence shows exactly what she believed and the moment when it failed.",
+        "This has no bearing on what she thinks of Helmer.",
+        "This is true at the beginning, and it does not explain the end."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Match the evidence to the key word in the claim, which is “believing.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lit-3-5-quick",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "topicId": "lit-3-5",
+      "title": "Topic 3.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lit-3-5-q01",
+        "lit-3-5-q02",
+        "lit-3-5-q03"
+      ]
+    },
+    {
+      "id": "lit-3-5-quiz",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "topicId": "lit-3-5",
+      "title": "Writing About a Whole Work topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lit-3-5-q04",
+        "lit-3-5-q05",
+        "lit-3-5-q06",
+        "lit-3-5-q07",
+        "lit-3-5-q08",
+        "lit-3-5-q09"
+      ]
+    }
+  ],
+  "concepts": {
+    "prompt": {
+      "id": "prompt",
+      "title": "The prompt has two halves. Answer both.",
+      "section": "prompt",
+      "topicId": "lit-3-5"
+    },
+    "evidence": {
+      "id": "evidence",
+      "title": "Evidence from memory can still be specific.",
+      "section": "evidence",
+      "topicId": "lit-3-5"
+    },
+    "reasoning": {
+      "id": "reasoning",
+      "title": "Put your claims in an order that goes somewhere.",
+      "section": "reasoning",
+      "topicId": "lit-3-5"
+    },
+    "prepare": {
+      "id": "prepare",
+      "title": "Prepare four works, not forty.",
+      "section": "prepare",
+      "topicId": "lit-3-5"
+    }
+  },
+  "assets": {}
+}

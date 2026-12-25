@@ -20,6 +20,11 @@ const kit = courseKit({
     2.4: "Words That Do More",
     2.5: "Simile and Metaphor",
     2.6: "Writing About a Poem",
+    3.1: "Characters and Expectations",
+    3.2: "Characters Who Change",
+    3.3: "Setting as a World",
+    3.4: "Events and Conflicts",
+    3.5: "Writing About a Whole Work",
   },
   frqStyle: {
     exam: "AP English Literature",

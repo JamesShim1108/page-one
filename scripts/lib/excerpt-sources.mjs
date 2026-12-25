@@ -259,6 +259,23 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["chesterton-things.txt"],
     label: "Project Gutenberg #11505 (G. K. Chesterton, All Things Considered)",
   },
+  "shelley-frankenstein-": {
+    files: ["shelley-frankenstein.txt"],
+    label: "Project Gutenberg #84 (Mary Shelley, Frankenstein)",
+  },
+  "dickens-expectations-": {
+    files: ["dickens-expectations.txt"],
+    label: "Project Gutenberg #1400 (Charles Dickens, Great Expectations)",
+  },
+  "glaspell-trifles-": {
+    files: ["glaspell-plays.txt"],
+    label: "Project Gutenberg #10623 (Susan Glaspell, Plays)",
+  },
+  "ibsen-doll-": {
+    files: ["ibsen-dolls-house.txt"],
+    label:
+      "Project Gutenberg #2542 (Henrik Ibsen, A Doll’s House, in English translation)",
+  },
   "chopin-": {
     files: ["chopin-awakening-stories.txt"],
     label:

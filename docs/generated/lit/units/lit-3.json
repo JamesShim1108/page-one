@@ -4,7 +4,7 @@
     "id": "lit",
     "title": "AP English Literature and Composition",
     "shortTitle": "AP English Literature",
-    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 and 2 are ready, and seven more units are on the way.",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 to 3 are ready, and six more units are on the way.",
     "status": "ready",
     "period": "Fiction, poetry, and drama",
     "subject": "English",
@@ -19,19 +19,230 @@
     "number": 3,
     "title": "Longer Fiction or Drama I",
     "period": "Multiple-choice weighting 15–18% with Units 6 and 9",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Follow a character through a whole work, and learn to write the essay that gives you no passage.",
+    "quizzes": [
+      {
+        "id": "lit-3-practice",
+        "courseId": "lit",
+        "unitId": "lit-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "lit-3-1-quiz",
+        "title": "Characters and Expectations topic quiz"
+      },
+      {
+        "id": "lit-3-2-quiz",
+        "title": "Characters Who Change topic quiz"
+      },
+      {
+        "id": "lit-3-3-quiz",
+        "title": "Setting as a World topic quiz"
+      },
+      {
+        "id": "lit-3-4-quiz",
+        "title": "Events and Conflicts topic quiz"
+      },
+      {
+        "id": "lit-3-5-quiz",
+        "title": "Writing About a Whole Work topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-3-1",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Characters and Expectations",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "A long work teaches you to expect something from a character, and then it tests you."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "lit-3-frq-1",
+        "title": "Joe says goodbye",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-3-frq-2",
+        "title": "What is left unsaid",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "lit-3-1",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Characters and Expectations",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "A long work teaches you to expect something from a character, and then it tests you."
+    },
+    {
+      "id": "lit-3-2",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 2,
+      "code": "3.2",
+      "title": "Characters Who Change",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Who changes, who does not, and why it matters to the ending."
+    },
+    {
+      "id": "lit-3-3",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 3,
+      "code": "3.3",
+      "title": "Setting as a World",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Setting is more than a place. It is also a set of rules about who may do what."
+    },
+    {
+      "id": "lit-3-4",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 4,
+      "code": "3.4",
+      "title": "Events and Conflicts",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to explain why an event matters, and what is really fighting with what."
+    },
+    {
+      "id": "lit-3-5",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 5,
+      "code": "3.5",
+      "title": "Writing About a Whole Work",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to write the third essay, with no passage in front of you."
+    }
+  ]
 }

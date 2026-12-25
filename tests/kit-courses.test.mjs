@@ -15,7 +15,7 @@ const UNITS = {
   stats: { folder: "ap-statistics", topics: { 1: 13, 2: 12, 3: 15 } },
   hug: { folder: "ap-human-geography", topics: { 1: 7, 2: 12, 3: 8 } },
   lang: { folder: "ap-english-language", topics: { 1: 3, 2: 3, 3: 4 } },
-  lit: { folder: "ap-english-literature", topics: { 1: 5, 2: 6 } },
+  lit: { folder: "ap-english-literature", topics: { 1: 5, 2: 6, 3: 5 } },
 };
 
 test("each ready unit has every CED topic in order, and its writing is complete", async () => {

@@ -1,0 +1,632 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-3",
+    "courseId": "lit",
+    "number": 3,
+    "title": "Longer Fiction or Drama I",
+    "period": "Multiple-choice weighting 15–18% with Units 6 and 9",
+    "status": "ready",
+    "description": "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Follow a character through a whole work, and learn to write the essay that gives you no passage.",
+    "quizzes": [
+      {
+        "id": "lit-3-practice",
+        "courseId": "lit",
+        "unitId": "lit-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-3-1-quiz",
+        "title": "Characters and Expectations topic quiz"
+      },
+      {
+        "id": "lit-3-2-quiz",
+        "title": "Characters Who Change topic quiz"
+      },
+      {
+        "id": "lit-3-3-quiz",
+        "title": "Setting as a World topic quiz"
+      },
+      {
+        "id": "lit-3-4-quiz",
+        "title": "Events and Conflicts topic quiz"
+      },
+      {
+        "id": "lit-3-5-quiz",
+        "title": "Writing About a Whole Work topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-3-1",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Characters and Expectations",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "A long work teaches you to expect something from a character, and then it tests you."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-3-frq-1",
+        "title": "Joe says goodbye",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-3-frq-2",
+        "title": "What is left unsaid",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-3-1",
+    "courseId": "lit",
+    "unitId": "lit-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Characters and Expectations",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "A long work teaches you to expect something from a character, and then it tests you."
+  },
+  "framework": null,
+  "contentRevision": "449fea038de0d0b4",
+  "questions": [
+    {
+      "id": "lit-3-1-q01",
+      "topicId": "lit-3-1",
+      "concept": "first-look",
+      "difficulty": "easy",
+      "skill": "character",
+      "prompt": "In the passage, what has the being done before Victor calls him horrible?",
+      "choices": [
+        "He has tried to speak to Victor.",
+        "He has opened an eye, breathed, and moved his limbs.",
+        "He has knocked over the instruments.",
+        "He has followed Victor out of the room and down the stairs."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The first paragraph lists an eye that opens, hard breathing, and moving limbs.",
+      "choiceExplanations": [
+        "He makes no sound except for breathing.",
+        "The first paragraph lists an eye that opens, hard breathing, and moving limbs.",
+        "The instruments are only collected by Victor.",
+        "The passage ends before anyone leaves."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for verbs whose subject is the being and not Victor.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "shelley-frankenstein-wake",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Mary Shelley, from Frankenstein, 1818. The speaker is Victor Frankenstein, a student who has built a body and is trying to give it life.",
+          "citation": "Mary Shelley, Frankenstein; or, The Modern Prometheus (1818, revised 1831). Project Gutenberg eBook #84.",
+          "text": "It was on a dreary night of November that I beheld the accomplishment of my toils. With an anxiety that almost amounted to agony, I collected the instruments of life around me, that I might infuse a spark of being into the lifeless thing that lay at my feet. It was already one in the morning; the rain pattered dismally against the panes, and my candle was nearly burnt out, when, by the glimmer of the half-extinguished light, I saw the dull yellow eye of the creature open; it breathed hard, and a convulsive motion agitated its limbs. . . .\n\nHis limbs were in proportion, and I had selected his features as beautiful. Beautiful! Great God! His yellow skin scarcely covered the work of muscles and arteries beneath; his hair was of a lustrous black, and flowing; his teeth of a pearly whiteness; but these luxuriances only formed a more horrid contrast with his watery eyes, that seemed almost of the same colour as the dun-white sockets in which they were set, his shrivelled complexion and straight black lips. . . .\n\nI had desired it with an ardour that far exceeded moderation; but now that I had finished, the beauty of the dream vanished, and breathless horror and disgust filled my heart.",
+          "note": "“Lustrous” means shining. “Luxuriances” are rich, beautiful features. “Ardour” means strong desire."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-1-q02",
+      "topicId": "lit-3-1",
+      "concept": "whose-eyes",
+      "difficulty": "easy",
+      "skill": "character",
+      "prompt": "When one character describes another, what should a reader keep in mind?",
+      "choices": [
+        "The description may reveal the speaker as well as the person described.",
+        "The description tells you exactly what the author thinks about the character.",
+        "The description is false unless another character repeats it.",
+        "The description matters only if it is about how someone looks."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A speaker chooses what to notice and which words to use, and these choices show how he or she sees the world.",
+      "choiceExplanations": [
+        "A speaker chooses what to notice and which words to use, and these choices show how he or she sees the world.",
+        "Authors often give a speaker opinions that they do not share.",
+        "One person can be right, and a group can be wrong.",
+        "Words about actions and habits matter as much."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Keep the character who speaks apart from the author who wrote the speech.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-1-q03",
+      "topicId": "lit-3-1",
+      "concept": "act-or-not",
+      "difficulty": "easy",
+      "skill": "character",
+      "prompt": "What does the stage direction about the macaroons show?",
+      "choices": [
+        "Nora has bought a gift for Helmer.",
+        "Nora is worried about the price of food.",
+        "Nora wants Helmer to come in and eat with her.",
+        "Nora is hiding something small from Helmer."
+      ],
+      "correctAnswer": 3,
+      "explanation": "She puts the bag in her pocket and wipes her mouth just before she asks him to come in.",
+      "choiceExplanations": [
+        "She hides the bag from him.",
+        "Nothing is said about what they cost.",
+        "She puts them out of sight before she calls him.",
+        "She puts the bag in her pocket and wipes her mouth just before she asks him to come in."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The order matters. She hides the evidence first and calls him second.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "ibsen-doll-lark",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Henrik Ibsen, from the opening of A Doll’s House, a play first performed in 1879. Nora has come home with Christmas shopping. Helmer, her husband, is in his study. The words in parentheses are stage directions.",
+          "citation": "Henrik Ibsen, A Doll’s House (1879), in English translation. Project Gutenberg eBook #2542.",
+          "text": "(Still humming, she goes to the table on the right.)\n\nHelmer (calls out from his room). Is that my little lark twittering out there?\n\nNora (busy opening some of the parcels). Yes, it is!\n\nHelmer. Is it my little squirrel bustling about?\n\nNora. Yes!\n\nHelmer. When did my squirrel come home?\n\nNora. Just now. (Puts the bag of macaroons into her pocket and wipes her mouth.) Come in here, Torvald, and see what I have bought.\n\nHelmer. Don't disturb me. (A little later, he opens the door and looks into the room, pen in hand.) Bought, did you say? All these things? Has my little spendthrift been wasting money again?",
+          "note": "A “spendthrift” is a person who wastes money. A macaroon is a small cookie. Later in the play we learn that Helmer has told Nora not to eat them."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-1-q04",
+      "topicId": "lit-3-1",
+      "concept": "first-look",
+      "difficulty": "medium",
+      "skill": "figurative-language",
+      "prompt": "What is the effect of putting “lustrous” and “pearly whiteness” beside “watery eyes” and “shrivelled complexion”?",
+      "choices": [
+        "It shows that Victor has grown used to the being.",
+        "It proves that the being is more beautiful than Victor.",
+        "The lovely parts make the whole seem worse.",
+        "It hides the being’s face from the reader."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Victor says that the fine features “only formed a more horrid contrast” with the rest.",
+      "choiceExplanations": [
+        "He is meeting the living being for the first time.",
+        "Victor never compares himself with the being.",
+        "Victor says that the fine features “only formed a more horrid contrast” with the rest.",
+        "The details bring the face closer."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the sentence in which Victor explains the contrast himself.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "shelley-frankenstein-wake",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Mary Shelley, from Frankenstein, 1818. The speaker is Victor Frankenstein, a student who has built a body and is trying to give it life.",
+          "citation": "Mary Shelley, Frankenstein; or, The Modern Prometheus (1818, revised 1831). Project Gutenberg eBook #84.",
+          "text": "It was on a dreary night of November that I beheld the accomplishment of my toils. With an anxiety that almost amounted to agony, I collected the instruments of life around me, that I might infuse a spark of being into the lifeless thing that lay at my feet. It was already one in the morning; the rain pattered dismally against the panes, and my candle was nearly burnt out, when, by the glimmer of the half-extinguished light, I saw the dull yellow eye of the creature open; it breathed hard, and a convulsive motion agitated its limbs. . . .\n\nHis limbs were in proportion, and I had selected his features as beautiful. Beautiful! Great God! His yellow skin scarcely covered the work of muscles and arteries beneath; his hair was of a lustrous black, and flowing; his teeth of a pearly whiteness; but these luxuriances only formed a more horrid contrast with his watery eyes, that seemed almost of the same colour as the dun-white sockets in which they were set, his shrivelled complexion and straight black lips. . . .\n\nI had desired it with an ardour that far exceeded moderation; but now that I had finished, the beauty of the dream vanished, and breathless horror and disgust filled my heart.",
+          "note": "“Lustrous” means shining. “Luxuriances” are rich, beautiful features. “Ardour” means strong desire."
+        }
+      ],
+      "skillLabel": "Word choice, imagery, and symbols",
+      "skillCode": "5"
+    },
+    {
+      "id": "lit-3-1-q05",
+      "topicId": "lit-3-1",
+      "concept": "whose-eyes",
+      "difficulty": "medium",
+      "skill": "figurative-language",
+      "prompt": "What does the being mean when he says that he “ought to be thy Adam”?",
+      "choices": [
+        "He wants Victor to give him a new name and a place to live.",
+        "He believes that he should have been loved by his maker.",
+        "He thinks that he is stronger than any man.",
+        "He plans to start a new race of people."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Adam was cared for by his creator. The being says that he has been driven away “for no misdeed.”",
+      "choiceExplanations": [
+        "The point is how he is treated and not what he is called.",
+        "Adam was cared for by his creator. The being says that he has been driven away “for no misdeed.”",
+        "He does not mention strength in this passage.",
+        "Nothing in the passage mentions this."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare the two halves of the sentence. Adam is what he should be, and “fallen angel” is what he is.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "shelley-frankenstein-creature",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Mary Shelley, from Frankenstein, 1818. Some time later, on a mountain, the being that Victor made speaks to him for the first time. Victor has just called him a devil and threatened to kill him.",
+          "citation": "Mary Shelley, Frankenstein; or, The Modern Prometheus (1818, revised 1831). Project Gutenberg eBook #84.",
+          "text": "\"I expected this reception,\" said the dæmon. \"All men hate the wretched; how, then, must I be hated, who am miserable beyond all living things! Yet you, my creator, detest and spurn me, thy creature, to whom thou art bound by ties only dissoluble by the annihilation of one of us. . . .\n\nOh, Frankenstein, be not equitable to every other and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous.\" . . .\n\n\"Begone! I will not hear you. There can be no community between you and me; we are enemies. Begone, or let us try our strength in a fight, in which one must fall.\"",
+          "note": "“Dæmon” is an old spelling of “demon.” “Spurn” means reject. “Annihilation” is complete destruction. “Equitable” means fair. “Clemency” is mercy. “Thy Adam” refers to the first man in the Bible. “Irrevocably” means in a way that cannot be undone."
+        }
+      ],
+      "skillLabel": "Word choice, imagery, and symbols",
+      "skillCode": "5"
+    },
+    {
+      "id": "lit-3-1-q06",
+      "topicId": "lit-3-1",
+      "concept": "whose-eyes",
+      "difficulty": "medium",
+      "skill": "character",
+      "prompt": "Which statement best describes the conversation in the passage?",
+      "choices": [
+        "Both speakers want the same thing, but they use different words to ask for it.",
+        "Victor explains his reasons, and the being refuses to listen.",
+        "The being threatens Victor, and Victor tries to calm him.",
+        "The being claims a bond between them, and Victor denies that there is one."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The being speaks of “ties” and calls himself “thy creature.” Victor answers that there can be “no community” between them.",
+      "choiceExplanations": [
+        "One asks for kindness, and the other asks for a fight.",
+        "It is Victor who says, “I will not hear you.”",
+        "In this passage the threat of a fight comes from Victor.",
+        "The being speaks of “ties” and calls himself “thy creature.” Victor answers that there can be “no community” between them."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check who asks to be heard and who refuses.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "shelley-frankenstein-creature",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Mary Shelley, from Frankenstein, 1818. Some time later, on a mountain, the being that Victor made speaks to him for the first time. Victor has just called him a devil and threatened to kill him.",
+          "citation": "Mary Shelley, Frankenstein; or, The Modern Prometheus (1818, revised 1831). Project Gutenberg eBook #84.",
+          "text": "\"I expected this reception,\" said the dæmon. \"All men hate the wretched; how, then, must I be hated, who am miserable beyond all living things! Yet you, my creator, detest and spurn me, thy creature, to whom thou art bound by ties only dissoluble by the annihilation of one of us. . . .\n\nOh, Frankenstein, be not equitable to every other and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous.\" . . .\n\n\"Begone! I will not hear you. There can be no community between you and me; we are enemies. Begone, or let us try our strength in a fight, in which one must fall.\"",
+          "note": "“Dæmon” is an old spelling of “demon.” “Spurn” means reject. “Annihilation” is complete destruction. “Equitable” means fair. “Clemency” is mercy. “Thy Adam” refers to the first man in the Bible. “Irrevocably” means in a way that cannot be undone."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-1-q07",
+      "topicId": "lit-3-1",
+      "concept": "act-or-not",
+      "difficulty": "medium",
+      "skill": "character",
+      "prompt": "What do Helmer’s names for Nora suggest about how he sees her?",
+      "choices": [
+        "As someone charming who does not need to be taken seriously",
+        "As someone whose good advice he depends on every day of his life",
+        "As a stranger whom he does not trust in his house",
+        "As a rival who is better than he is with money"
+      ],
+      "correctAnswer": 0,
+      "explanation": "“Little lark,” “little squirrel,” and “little spendthrift” are affectionate, and they make her small.",
+      "choiceExplanations": [
+        "“Little lark,” “little squirrel,” and “little spendthrift” are affectionate, and they make her small.",
+        "He asks her nothing that would need advice.",
+        "The names are fond, and he says “my.”",
+        "He calls her a “spendthrift.”"
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Notice two repeated words: “my” and “little.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "ibsen-doll-lark",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Henrik Ibsen, from the opening of A Doll’s House, a play first performed in 1879. Nora has come home with Christmas shopping. Helmer, her husband, is in his study. The words in parentheses are stage directions.",
+          "citation": "Henrik Ibsen, A Doll’s House (1879), in English translation. Project Gutenberg eBook #2542.",
+          "text": "(Still humming, she goes to the table on the right.)\n\nHelmer (calls out from his room). Is that my little lark twittering out there?\n\nNora (busy opening some of the parcels). Yes, it is!\n\nHelmer. Is it my little squirrel bustling about?\n\nNora. Yes!\n\nHelmer. When did my squirrel come home?\n\nNora. Just now. (Puts the bag of macaroons into her pocket and wipes her mouth.) Come in here, Torvald, and see what I have bought.\n\nHelmer. Don't disturb me. (A little later, he opens the door and looks into the room, pen in hand.) Bought, did you say? All these things? Has my little spendthrift been wasting money again?",
+          "note": "A “spendthrift” is a person who wastes money. A macaroon is a small cookie. Later in the play we learn that Helmer has told Nora not to eat them."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-1-q08",
+      "topicId": "lit-3-1",
+      "concept": "whose-eyes",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "Which claim about the being is best supported by “I was benevolent and good; misery made me a fiend”?",
+      "choices": [
+        "He denies that he has ever done anything wrong to anyone.",
+        "He believes that evil was in him from the beginning.",
+        "He admits what he has become and blames how he was treated.",
+        "He is proud of having become a fiend."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The sentence has two halves. The first claims a good beginning, and the second gives a cause for the change.",
+      "choiceExplanations": [
+        "The word “fiend” admits it.",
+        "He says that he was good at first.",
+        "The sentence has two halves. The first claims a good beginning, and the second gives a cause for the change.",
+        "He asks for a way to be virtuous again."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A claim has to fit both halves of the sentence.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "shelley-frankenstein-creature",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Mary Shelley, from Frankenstein, 1818. Some time later, on a mountain, the being that Victor made speaks to him for the first time. Victor has just called him a devil and threatened to kill him.",
+          "citation": "Mary Shelley, Frankenstein; or, The Modern Prometheus (1818, revised 1831). Project Gutenberg eBook #84.",
+          "text": "\"I expected this reception,\" said the dæmon. \"All men hate the wretched; how, then, must I be hated, who am miserable beyond all living things! Yet you, my creator, detest and spurn me, thy creature, to whom thou art bound by ties only dissoluble by the annihilation of one of us. . . .\n\nOh, Frankenstein, be not equitable to every other and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous.\" . . .\n\n\"Begone! I will not hear you. There can be no community between you and me; we are enemies. Begone, or let us try our strength in a fight, in which one must fall.\"",
+          "note": "“Dæmon” is an old spelling of “demon.” “Spurn” means reject. “Annihilation” is complete destruction. “Equitable” means fair. “Clemency” is mercy. “Thy Adam” refers to the first man in the Bible. “Irrevocably” means in a way that cannot be undone."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-3-1-q09",
+      "topicId": "lit-3-1",
+      "concept": "act-or-not",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "A student writes, “Nora is a cheerful person.” Which revision makes the strongest use of the opening scene?",
+      "choices": [
+        "Nora is a cheerful person who hums and has bought many things for Christmas.",
+        "Nora’s cheerfulness is partly a performance, because she hides the truth before she lets Helmer see her.",
+        "Nora is a dishonest person who lies to her husband about everything that she does all day.",
+        "Nora is cheerful because women at that time had few worries and were looked after by their husbands."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It uses the humming and the hidden macaroons together, and it says what the two add up to.",
+      "choiceExplanations": [
+        "This adds details without saying what they mean.",
+        "It uses the humming and the hidden macaroons together, and it says what the two add up to.",
+        "One bag of cookies does not prove “everything.”",
+        "This is a claim about history, and the scene does not support it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the sentence explains something or only reports it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "ibsen-doll-lark",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Henrik Ibsen, from the opening of A Doll’s House, a play first performed in 1879. Nora has come home with Christmas shopping. Helmer, her husband, is in his study. The words in parentheses are stage directions.",
+          "citation": "Henrik Ibsen, A Doll’s House (1879), in English translation. Project Gutenberg eBook #2542.",
+          "text": "(Still humming, she goes to the table on the right.)\n\nHelmer (calls out from his room). Is that my little lark twittering out there?\n\nNora (busy opening some of the parcels). Yes, it is!\n\nHelmer. Is it my little squirrel bustling about?\n\nNora. Yes!\n\nHelmer. When did my squirrel come home?\n\nNora. Just now. (Puts the bag of macaroons into her pocket and wipes her mouth.) Come in here, Torvald, and see what I have bought.\n\nHelmer. Don't disturb me. (A little later, he opens the door and looks into the room, pen in hand.) Bought, did you say? All these things? Has my little spendthrift been wasting money again?",
+          "note": "A “spendthrift” is a person who wastes money. A macaroon is a small cookie. Later in the play we learn that Helmer has told Nora not to eat them."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lit-3-1-quick",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "topicId": "lit-3-1",
+      "title": "Topic 3.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lit-3-1-q01",
+        "lit-3-1-q02",
+        "lit-3-1-q03"
+      ]
+    },
+    {
+      "id": "lit-3-1-quiz",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "topicId": "lit-3-1",
+      "title": "Characters and Expectations topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lit-3-1-q04",
+        "lit-3-1-q05",
+        "lit-3-1-q06",
+        "lit-3-1-q07",
+        "lit-3-1-q08",
+        "lit-3-1-q09"
+      ]
+    }
+  ],
+  "concepts": {
+    "first-look": {
+      "id": "first-look",
+      "title": "A description is also a prediction.",
+      "section": "first-look",
+      "topicId": "lit-3-1"
+    },
+    "whose-eyes": {
+      "id": "whose-eyes",
+      "title": "Ask whose eyes you are using.",
+      "section": "whose-eyes",
+      "topicId": "lit-3-1"
+    },
+    "act-or-not": {
+      "id": "act-or-not",
+      "title": "Watch what a character does, and what he does not do.",
+      "section": "act-or-not",
+      "topicId": "lit-3-1"
+    }
+  },
+  "assets": {}
+}

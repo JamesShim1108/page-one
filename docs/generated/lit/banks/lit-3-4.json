@@ -1,0 +1,618 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-3",
+    "courseId": "lit",
+    "number": 3,
+    "title": "Longer Fiction or Drama I",
+    "period": "Multiple-choice weighting 15–18% with Units 6 and 9",
+    "status": "ready",
+    "description": "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Follow a character through a whole work, and learn to write the essay that gives you no passage.",
+    "quizzes": [
+      {
+        "id": "lit-3-practice",
+        "courseId": "lit",
+        "unitId": "lit-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-3-1-quiz",
+        "title": "Characters and Expectations topic quiz"
+      },
+      {
+        "id": "lit-3-2-quiz",
+        "title": "Characters Who Change topic quiz"
+      },
+      {
+        "id": "lit-3-3-quiz",
+        "title": "Setting as a World topic quiz"
+      },
+      {
+        "id": "lit-3-4-quiz",
+        "title": "Events and Conflicts topic quiz"
+      },
+      {
+        "id": "lit-3-5-quiz",
+        "title": "Writing About a Whole Work topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-3-1",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Characters and Expectations",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "A long work teaches you to expect something from a character, and then it tests you."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-3-frq-1",
+        "title": "Joe says goodbye",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-3-frq-2",
+        "title": "What is left unsaid",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lit-3-4",
+    "courseId": "lit",
+    "unitId": "lit-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Events and Conflicts",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "How to explain why an event matters, and what is really fighting with what."
+  },
+  "framework": null,
+  "contentRevision": "59a232adc4d801b6",
+  "questions": [
+    {
+      "id": "lit-3-4-q01",
+      "topicId": "lit-3-4",
+      "concept": "values",
+      "difficulty": "easy",
+      "skill": "structure",
+      "prompt": "Which one is an internal conflict?",
+      "choices": [
+        "Two brothers fight over who will own the farm.",
+        "A crew tries to bring a ship through a storm.",
+        "A judge wants to be fair and also wants to save her son.",
+        "A teacher argues with the whole town about a book that it has banned."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Both wishes are inside the judge, and she cannot satisfy both of them.",
+      "choiceExplanations": [
+        "This is between two people.",
+        "This is with nature.",
+        "Both wishes are inside the judge, and she cannot satisfy both of them.",
+        "This is between a person and a society."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Count the people. An internal conflict needs only one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-3-4-q02",
+      "topicId": "lit-3-4",
+      "concept": "events",
+      "difficulty": "easy",
+      "skill": "character",
+      "prompt": "What do the women do when they hear steps outside?",
+      "choices": [
+        "They hide the box.",
+        "They call for help.",
+        "They run upstairs.",
+        "They open the window."
+      ],
+      "correctAnswer": 0,
+      "explanation": "“MRS HALE slips box under quilt pieces, and sinks into her chair.”",
+      "choiceExplanations": [
+        "“MRS HALE slips box under quilt pieces, and sinks into her chair.”",
+        "They keep silent about what they found.",
+        "The men come down to them.",
+        "No window is mentioned."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The answer is in the stage direction and not in a speech.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "glaspell-trifles-bird",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Susan Glaspell, from Trifles, 1916. The men are upstairs. The women have already found an empty birdcage with a broken door. Now they look through Mrs. Wright’s sewing basket. Mrs. Wright’s husband was strangled with a rope.",
+          "citation": "Susan Glaspell, Trifles (1916), in Plays (Boston, 1920). Project Gutenberg eBook #10623.",
+          "text": "MRS HALE: Here's some red. I expect this has got sewing things in it. (brings out a fancy box) What a pretty box. Looks like something somebody would give you. Maybe her scissors are in here. (Opens box. Suddenly puts her hand to her nose) Why--(MRS PETERS bends nearer, then turns her face away) There's something wrapped up in this piece of silk.\n\nMRS PETERS: Why, this isn't her scissors.\n\nMRS HALE: (lifting the silk) Oh, Mrs Peters--it's--\n\n(MRS PETERS bends closer.)\n\nMRS PETERS: It's the bird.\n\nMRS HALE: (jumping up) But, Mrs Peters--look at it! It's neck! Look at its neck!\n\nIt's all--other side to.\n\nMRS PETERS: Somebody--wrung--its--neck.\n\n(Their eyes meet. A look of growing comprehension, of horror. Steps are heard outside. MRS HALE slips box under quilt pieces, and sinks into her chair. Enter SHERIFF and COUNTY ATTORNEY. MRS PETERS rises.)\n\nCOUNTY ATTORNEY: (as one turning from serious things to little pleasantries) Well ladies, have you decided whether she was going to quilt it or knot it?\n\nMRS PETERS: We think she was going to--knot it.\n\nCOUNTY ATTORNEY: Well, that's interesting, I'm sure. (seeing the birdcage) Has the bird flown?\n\nMRS HALE: (putting more quilt pieces over the box) We think the--cat got it.",
+          "note": "“Pleasantries” are light, friendly remarks. To “quilt” or to “knot” is to choose one of two ways to finish a quilt."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-4-q03",
+      "topicId": "lit-3-4",
+      "concept": "values",
+      "difficulty": "easy",
+      "skill": "structure",
+      "prompt": "Which statement names the values in a conflict?",
+      "choices": [
+        "The captain does not get along with the doctor.",
+        "The captain and the doctor have a long argument about the crew in chapter 9.",
+        "The captain is stronger than the doctor.",
+        "The captain puts the mission first, and the doctor puts the crew first."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It says what each person cares about most, and it shows why they cannot agree.",
+      "choiceExplanations": [
+        "It names two people.",
+        "It names an event.",
+        "It compares them.",
+        "It says what each person cares about most, and it shows why they cannot agree."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for something that each side believes in.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-3-4-q04",
+      "topicId": "lit-3-4",
+      "concept": "events",
+      "difficulty": "medium",
+      "skill": "structure",
+      "prompt": "Why is the discovery of the bird a turning point?",
+      "choices": [
+        "It proves that Mrs. Wright was away from home on that night.",
+        "It gives the women knowledge that they must reveal or hide.",
+        "It shows the women that the cat was dangerous.",
+        "It gives the men the evidence that they needed."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Before this, they were only guessing. Now they hold a possible motive, and they have to decide what to do with it.",
+      "choiceExplanations": [
+        "It suggests the opposite.",
+        "Before this, they were only guessing. Now they hold a possible motive, and they have to decide what to do with it.",
+        "The cat is an excuse that they make up.",
+        "The men never see it."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask what the women can no longer say after this moment.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "glaspell-trifles-bird",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Susan Glaspell, from Trifles, 1916. The men are upstairs. The women have already found an empty birdcage with a broken door. Now they look through Mrs. Wright’s sewing basket. Mrs. Wright’s husband was strangled with a rope.",
+          "citation": "Susan Glaspell, Trifles (1916), in Plays (Boston, 1920). Project Gutenberg eBook #10623.",
+          "text": "MRS HALE: Here's some red. I expect this has got sewing things in it. (brings out a fancy box) What a pretty box. Looks like something somebody would give you. Maybe her scissors are in here. (Opens box. Suddenly puts her hand to her nose) Why--(MRS PETERS bends nearer, then turns her face away) There's something wrapped up in this piece of silk.\n\nMRS PETERS: Why, this isn't her scissors.\n\nMRS HALE: (lifting the silk) Oh, Mrs Peters--it's--\n\n(MRS PETERS bends closer.)\n\nMRS PETERS: It's the bird.\n\nMRS HALE: (jumping up) But, Mrs Peters--look at it! It's neck! Look at its neck!\n\nIt's all--other side to.\n\nMRS PETERS: Somebody--wrung--its--neck.\n\n(Their eyes meet. A look of growing comprehension, of horror. Steps are heard outside. MRS HALE slips box under quilt pieces, and sinks into her chair. Enter SHERIFF and COUNTY ATTORNEY. MRS PETERS rises.)\n\nCOUNTY ATTORNEY: (as one turning from serious things to little pleasantries) Well ladies, have you decided whether she was going to quilt it or knot it?\n\nMRS PETERS: We think she was going to--knot it.\n\nCOUNTY ATTORNEY: Well, that's interesting, I'm sure. (seeing the birdcage) Has the bird flown?\n\nMRS HALE: (putting more quilt pieces over the box) We think the--cat got it.",
+          "note": "“Pleasantries” are light, friendly remarks. To “quilt” or to “knot” is to choose one of two ways to finish a quilt."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-3-4-q05",
+      "topicId": "lit-3-4",
+      "concept": "events",
+      "difficulty": "medium",
+      "skill": "narration",
+      "prompt": "What creates the dramatic irony at the end of the passage?",
+      "choices": [
+        "The County Attorney asks about the bird, and the audience knows where it is.",
+        "The County Attorney knows more about quilts than he is willing to say.",
+        "The women do not know why the bird was put into the box.",
+        "The Sheriff has seen the box and decides not to mention it."
+      ],
+      "correctAnswer": 0,
+      "explanation": "He asks, “Has the bird flown?” as a joke. The women and the audience know the answer, and it is not funny.",
+      "choiceExplanations": [
+        "He asks, “Has the bird flown?” as a joke. The women and the audience know the answer, and it is not funny.",
+        "He asks because he finds the subject amusing.",
+        "Their looks show that they are beginning to understand.",
+        "It was hidden before he came in."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare what he knows with what we know at that moment.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "glaspell-trifles-bird",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Susan Glaspell, from Trifles, 1916. The men are upstairs. The women have already found an empty birdcage with a broken door. Now they look through Mrs. Wright’s sewing basket. Mrs. Wright’s husband was strangled with a rope.",
+          "citation": "Susan Glaspell, Trifles (1916), in Plays (Boston, 1920). Project Gutenberg eBook #10623.",
+          "text": "MRS HALE: Here's some red. I expect this has got sewing things in it. (brings out a fancy box) What a pretty box. Looks like something somebody would give you. Maybe her scissors are in here. (Opens box. Suddenly puts her hand to her nose) Why--(MRS PETERS bends nearer, then turns her face away) There's something wrapped up in this piece of silk.\n\nMRS PETERS: Why, this isn't her scissors.\n\nMRS HALE: (lifting the silk) Oh, Mrs Peters--it's--\n\n(MRS PETERS bends closer.)\n\nMRS PETERS: It's the bird.\n\nMRS HALE: (jumping up) But, Mrs Peters--look at it! It's neck! Look at its neck!\n\nIt's all--other side to.\n\nMRS PETERS: Somebody--wrung--its--neck.\n\n(Their eyes meet. A look of growing comprehension, of horror. Steps are heard outside. MRS HALE slips box under quilt pieces, and sinks into her chair. Enter SHERIFF and COUNTY ATTORNEY. MRS PETERS rises.)\n\nCOUNTY ATTORNEY: (as one turning from serious things to little pleasantries) Well ladies, have you decided whether she was going to quilt it or knot it?\n\nMRS PETERS: We think she was going to--knot it.\n\nCOUNTY ATTORNEY: Well, that's interesting, I'm sure. (seeing the birdcage) Has the bird flown?\n\nMRS HALE: (putting more quilt pieces over the box) We think the--cat got it.",
+          "note": "“Pleasantries” are light, friendly remarks. To “quilt” or to “knot” is to choose one of two ways to finish a quilt."
+        }
+      ],
+      "skillLabel": "Narrator or speaker",
+      "skillCode": "4"
+    },
+    {
+      "id": "lit-3-4-q06",
+      "topicId": "lit-3-4",
+      "concept": "crossing",
+      "difficulty": "medium",
+      "skill": "character",
+      "prompt": "Why does “We think she was going to--knot it” matter for Mrs. Peters?",
+      "choices": [
+        "She shows that she knows more about sewing than Mrs. Hale does.",
+        "She tells the men that they should look at the quilt.",
+        "She chooses to answer lightly and keep the secret.",
+        "She admits that Mrs. Wright killed her husband."
+      ],
+      "correctAnswer": 2,
+      "explanation": "She is the Sheriff’s wife, and she could speak. Instead she gives a small answer to a small question.",
+      "choiceExplanations": [
+        "Sewing is only the subject on the surface.",
+        "She keeps their attention on something harmless.",
+        "She is the Sheriff’s wife, and she could speak. Instead she gives a small answer to a small question.",
+        "The men hear nothing of the kind."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What she leaves out matters more than what she says.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "glaspell-trifles-bird",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Susan Glaspell, from Trifles, 1916. The men are upstairs. The women have already found an empty birdcage with a broken door. Now they look through Mrs. Wright’s sewing basket. Mrs. Wright’s husband was strangled with a rope.",
+          "citation": "Susan Glaspell, Trifles (1916), in Plays (Boston, 1920). Project Gutenberg eBook #10623.",
+          "text": "MRS HALE: Here's some red. I expect this has got sewing things in it. (brings out a fancy box) What a pretty box. Looks like something somebody would give you. Maybe her scissors are in here. (Opens box. Suddenly puts her hand to her nose) Why--(MRS PETERS bends nearer, then turns her face away) There's something wrapped up in this piece of silk.\n\nMRS PETERS: Why, this isn't her scissors.\n\nMRS HALE: (lifting the silk) Oh, Mrs Peters--it's--\n\n(MRS PETERS bends closer.)\n\nMRS PETERS: It's the bird.\n\nMRS HALE: (jumping up) But, Mrs Peters--look at it! It's neck! Look at its neck!\n\nIt's all--other side to.\n\nMRS PETERS: Somebody--wrung--its--neck.\n\n(Their eyes meet. A look of growing comprehension, of horror. Steps are heard outside. MRS HALE slips box under quilt pieces, and sinks into her chair. Enter SHERIFF and COUNTY ATTORNEY. MRS PETERS rises.)\n\nCOUNTY ATTORNEY: (as one turning from serious things to little pleasantries) Well ladies, have you decided whether she was going to quilt it or knot it?\n\nMRS PETERS: We think she was going to--knot it.\n\nCOUNTY ATTORNEY: Well, that's interesting, I'm sure. (seeing the birdcage) Has the bird flown?\n\nMRS HALE: (putting more quilt pieces over the box) We think the--cat got it.",
+          "note": "“Pleasantries” are light, friendly remarks. To “quilt” or to “knot” is to choose one of two ways to finish a quilt."
+        }
+      ],
+      "skillLabel": "Character",
+      "skillCode": "1"
+    },
+    {
+      "id": "lit-3-4-q07",
+      "topicId": "lit-3-4",
+      "concept": "values",
+      "difficulty": "medium",
+      "skill": "structure",
+      "prompt": "Which pair of values is in conflict in this scene?",
+      "choices": [
+        "Being wealthy and being poor",
+        "Youth and old age",
+        "Speaking honestly and having good manners",
+        "Being cared for and being a full person"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Nora admits that Helmer has “always been so kind.” She leaves because kindness of that sort has kept her a doll.",
+      "choiceExplanations": [
+        "Money is not the subject of this scene.",
+        "Their ages are not mentioned.",
+        "Both speak plainly. The question is who Nora may become.",
+        "Nora admits that Helmer has “always been so kind.” She leaves because kindness of that sort has kept her a doll."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Each side should be something that a person might want. Helmer offers one, and Nora chooses the other.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "ibsen-doll-playroom",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Henrik Ibsen, from the last scene of A Doll’s House, 1879. Nora once broke the law in secret to save Helmer’s life. When he found out, he thought only of his own name. Now the danger is over and he has forgiven her.",
+          "citation": "Henrik Ibsen, A Doll’s House (1879), in English translation. Project Gutenberg eBook #2542.",
+          "text": "Nora (shaking her head). You have never loved me. You have only thought it pleasant to be in love with me.\n\nHelmer. Nora, what do I hear you saying?\n\nNora. It is perfectly true, Torvald. When I was at home with papa, he told me his opinion about everything, and so I had the same opinions; and if I differed from him I concealed the fact, because he would not have liked it. He called me his doll-child, and he played with me just as I used to play with my dolls. . . .\n\nNora. No, only merry. And you have always been so kind to me. But our home has been nothing but a playroom. I have been your doll-wife, just as at home I was papa's doll-child; and here the children have been my dolls. I thought it great fun when you played with me, just as they thought it great fun when I played with them. That is what our marriage has been, Torvald. . . .\n\nHelmer. There is some truth in what you say--exaggerated and strained as your view of it is. But for the future it shall be different. Playtime shall be over, and lesson-time shall begin.\n\nNora. Whose lessons? Mine, or the children's?\n\nHelmer. Both yours and the children's, my darling Nora.\n\nNora. Alas, Torvald, you are not the man to educate me into being a proper wife for you.\n\nHelmer. And you can say that!\n\nNora. And I--how am I fitted to bring up the children?\n\nHelmer. Nora!\n\nNora. Didn't you say so yourself a little while ago--that you dare not trust me to bring them up?\n\nHelmer. In a moment of anger! Why do you pay any heed to that?\n\nNora. Indeed, you were perfectly right. I am not fit for the task. There is another task I must undertake first. I must try and educate myself--you are not the man to help me in that. I must do that for myself. And that is why I am going to leave you now.",
+          "note": "“Papa” is Nora’s father. “Concealed” means hid."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-3-4-q08",
+      "topicId": "lit-3-4",
+      "concept": "values",
+      "difficulty": "hard",
+      "skill": "structure",
+      "prompt": "In this passage, how does the being turn a fight between two people into a conflict of values?",
+      "choices": [
+        "He asks for a fair fight, and he promises to accept the result.",
+        "He speaks of justice and of what a maker owes to the one he makes.",
+        "He explains that Victor has misunderstood the laws of nature.",
+        "He reminds Victor that all men are cruel to those who are different."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The words “justice,” “bound by ties,” and “thy Adam” move the question from who is stronger to who has failed in a duty.",
+      "choiceExplanations": [
+        "It is Victor who offers a fight.",
+        "The words “justice,” “bound by ties,” and “thy Adam” move the question from who is stronger to who has failed in a duty.",
+        "He talks about duty and not about science.",
+        "He does say that men hate the wretched, but his case against Victor is a special one."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for the words that a judge might use.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "shelley-frankenstein-creature",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Novel",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Mary Shelley, from Frankenstein, 1818. Some time later, on a mountain, the being that Victor made speaks to him for the first time. Victor has just called him a devil and threatened to kill him.",
+          "citation": "Mary Shelley, Frankenstein; or, The Modern Prometheus (1818, revised 1831). Project Gutenberg eBook #84.",
+          "text": "\"I expected this reception,\" said the dæmon. \"All men hate the wretched; how, then, must I be hated, who am miserable beyond all living things! Yet you, my creator, detest and spurn me, thy creature, to whom thou art bound by ties only dissoluble by the annihilation of one of us. . . .\n\nOh, Frankenstein, be not equitable to every other and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous.\" . . .\n\n\"Begone! I will not hear you. There can be no community between you and me; we are enemies. Begone, or let us try our strength in a fight, in which one must fall.\"",
+          "note": "“Dæmon” is an old spelling of “demon.” “Spurn” means reject. “Annihilation” is complete destruction. “Equitable” means fair. “Clemency” is mercy. “Thy Adam” refers to the first man in the Bible. “Irrevocably” means in a way that cannot be undone."
+        }
+      ],
+      "skillLabel": "Plot and structure",
+      "skillCode": "3"
+    },
+    {
+      "id": "lit-3-4-q09",
+      "topicId": "lit-3-4",
+      "concept": "crossing",
+      "difficulty": "hard",
+      "skill": "literary-argument",
+      "prompt": "Which claim about the bird is the strongest?",
+      "choices": [
+        "The bird is a symbol that Glaspell uses to make her play more interesting to the audience.",
+        "The bird is a symbol of freedom, because birds are able to fly wherever they like.",
+        "The bird is evidence of a crime, and it is also the only thing in the house that still sang.",
+        "The bird is dead, and Mrs. Wright wrapped it up in silk and put it into a pretty box."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It keeps the ordinary meaning, a clue, and adds a second one that comes from the details of this house.",
+      "choiceExplanations": [
+        "It does not say what the bird means.",
+        "This bird lived in a cage. The claim is about birds in general.",
+        "It keeps the ordinary meaning, a clue, and adds a second one that comes from the details of this house.",
+        "This repeats the plot."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A strong claim about a symbol could be made about this work only.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "glaspell-trifles-bird",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Play",
+          "source": "CED Unit 3: Longer Fiction or Drama I",
+          "ced_review": "pending",
+          "attribution": "Susan Glaspell, from Trifles, 1916. The men are upstairs. The women have already found an empty birdcage with a broken door. Now they look through Mrs. Wright’s sewing basket. Mrs. Wright’s husband was strangled with a rope.",
+          "citation": "Susan Glaspell, Trifles (1916), in Plays (Boston, 1920). Project Gutenberg eBook #10623.",
+          "text": "MRS HALE: Here's some red. I expect this has got sewing things in it. (brings out a fancy box) What a pretty box. Looks like something somebody would give you. Maybe her scissors are in here. (Opens box. Suddenly puts her hand to her nose) Why--(MRS PETERS bends nearer, then turns her face away) There's something wrapped up in this piece of silk.\n\nMRS PETERS: Why, this isn't her scissors.\n\nMRS HALE: (lifting the silk) Oh, Mrs Peters--it's--\n\n(MRS PETERS bends closer.)\n\nMRS PETERS: It's the bird.\n\nMRS HALE: (jumping up) But, Mrs Peters--look at it! It's neck! Look at its neck!\n\nIt's all--other side to.\n\nMRS PETERS: Somebody--wrung--its--neck.\n\n(Their eyes meet. A look of growing comprehension, of horror. Steps are heard outside. MRS HALE slips box under quilt pieces, and sinks into her chair. Enter SHERIFF and COUNTY ATTORNEY. MRS PETERS rises.)\n\nCOUNTY ATTORNEY: (as one turning from serious things to little pleasantries) Well ladies, have you decided whether she was going to quilt it or knot it?\n\nMRS PETERS: We think she was going to--knot it.\n\nCOUNTY ATTORNEY: Well, that's interesting, I'm sure. (seeing the birdcage) Has the bird flown?\n\nMRS HALE: (putting more quilt pieces over the box) We think the--cat got it.",
+          "note": "“Pleasantries” are light, friendly remarks. To “quilt” or to “knot” is to choose one of two ways to finish a quilt."
+        }
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lit-3-4-quick",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "topicId": "lit-3-4",
+      "title": "Topic 3.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lit-3-4-q01",
+        "lit-3-4-q02",
+        "lit-3-4-q03"
+      ]
+    },
+    {
+      "id": "lit-3-4-quiz",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "topicId": "lit-3-4",
+      "title": "Events and Conflicts topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lit-3-4-q04",
+        "lit-3-4-q05",
+        "lit-3-4-q06",
+        "lit-3-4-q07",
+        "lit-3-4-q08",
+        "lit-3-4-q09"
+      ]
+    }
+  ],
+  "concepts": {
+    "values": {
+      "id": "values",
+      "title": "Name the two values, not the two people.",
+      "section": "values",
+      "topicId": "lit-3-4"
+    },
+    "events": {
+      "id": "events",
+      "title": "Some events change what can happen next.",
+      "section": "events",
+      "topicId": "lit-3-4"
+    },
+    "crossing": {
+      "id": "crossing",
+      "title": "Watch for two conflicts in one scene.",
+      "section": "crossing",
+      "topicId": "lit-3-4"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,327 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lit",
+    "title": "AP English Literature and Composition",
+    "shortTitle": "AP English Literature",
+    "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 to 3 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Fiction, poetry, and drama",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 15,
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lit-3",
+    "courseId": "lit",
+    "number": 3,
+    "title": "Longer Fiction or Drama I",
+    "period": "Multiple-choice weighting 15–18% with Units 6 and 9",
+    "status": "ready",
+    "description": "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Follow a character through a whole work, and learn to write the essay that gives you no passage.",
+    "quizzes": [
+      {
+        "id": "lit-3-practice",
+        "courseId": "lit",
+        "unitId": "lit-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-1",
+            "questionIds": [
+              "lit-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "lit-3-4",
+            "questionIds": [
+              "lit-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-3",
+            "questionIds": [
+              "lit-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-3-2",
+            "questionIds": [
+              "lit-3-2-q09"
+            ]
+          },
+          {
+            "topicId": "lit-3-5",
+            "questionIds": [
+              "lit-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lit-3-1-quiz",
+        "title": "Characters and Expectations topic quiz"
+      },
+      {
+        "id": "lit-3-2-quiz",
+        "title": "Characters Who Change topic quiz"
+      },
+      {
+        "id": "lit-3-3-quiz",
+        "title": "Setting as a World topic quiz"
+      },
+      {
+        "id": "lit-3-4-quiz",
+        "title": "Events and Conflicts topic quiz"
+      },
+      {
+        "id": "lit-3-5-quiz",
+        "title": "Writing About a Whole Work topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-3-1",
+      "courseId": "lit",
+      "unitId": "lit-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Characters and Expectations",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "A long work teaches you to expect something from a character, and then it tests you."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lit-3-frq-1",
+        "title": "Joe says goodbye",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-3-frq-2",
+        "title": "What is left unsaid",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "lit-3-frq-2",
+    "version": 1,
+    "courseId": "lit",
+    "unitId": "lit-3",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Literary argument · 6 points",
+    "instructions": "Allow about 40 minutes. Read the passage twice, plan for five minutes, and then write. Your thesis goes in the first box and the rest of your essay in the second.",
+    "note": "Original practice question in the AP English Literature free-response format (6 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "list",
+        "title": "You may choose a work from this list or another work of equal quality.",
+        "items": [
+          "The Awakening",
+          "Beloved",
+          "A Doll’s House",
+          "Frankenstein",
+          "Great Expectations",
+          "The Great Gatsby",
+          "Hamlet",
+          "Jane Eyre",
+          "Othello",
+          "The Scarlet Letter",
+          "Their Eyes Were Watching God",
+          "Things Fall Apart",
+          "Trifles"
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Offer an interpretation",
+        "text": "Your thesis has to say what the passage means and not only what happens."
+      },
+      {
+        "label": "Quote a few words at a time",
+        "text": "Then say why those words and not others. That is where the points are."
+      },
+      {
+        "label": "Do not retell the story",
+        "text": "Your reader knows it. If a sentence only says what happened, cut it or explain it."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Name the work and write your thesis. Say what the silence means for the work as a whole.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Make a point, quote a few words, and say what they show.",
+        "review": [
+          {
+            "topicId": "lit-3-5",
+            "sectionId": "prompt",
+            "label": "The two halves of a prompt"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write the rest of your essay. Use at least two paragraphs, each with evidence and commentary.",
+        "required": true,
+        "rows": 12,
+        "placeholder": "Make a point, quote a few words, and say what they show.",
+        "review": [
+          {
+            "topicId": "lit-3-5",
+            "sectionId": "reasoning",
+            "label": "Put your claims in order"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Thesis",
+        "points": 1,
+        "guidance": "Earn the point for a defensible interpretation of the work that answers the prompt. A thesis that only says who is silent, or about what, does not earn it."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Evidence",
+        "points": 1,
+        "guidance": "Earn the point if you give specific evidence from the work, such as a scene, an object, or a choice."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Some commentary",
+        "points": 1,
+        "guidance": "Earn the point if you also explain how some of the evidence relates to your thesis."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) A line of reasoning",
+        "points": 1,
+        "guidance": "Earn the point if every claim has specific evidence, and your paragraphs build one line of reasoning."
+      },
+      {
+        "id": "b-p4",
+        "field": "b",
+        "label": "(b) Consistent commentary",
+        "points": 1,
+        "guidance": "Earn the point if you explain throughout how the evidence supports your reasoning, and how the silence builds an interpretation of the whole work."
+      },
+      {
+        "id": "b-p5",
+        "field": "b",
+        "label": "(b) Sophistication",
+        "points": 1,
+        "guidance": "Earn the point if the whole essay shows a deeper understanding, for example by exploring how the silence is both a kindness and a lie, or by placing the play in a time when few women could serve on juries. One good sentence is not enough."
+      }
+    ],
+    "modelResponse": "(a) In Susan Glaspell’s Trifles, the women’s silence about the dead bird is not only a way to protect a neighbor: it is the first verdict that they have ever been free to give, and the play asks whether justice can be heard by people who do not listen.\n\n(b) At the beginning of the play, the women are quiet because nobody asks them anything. The men have come to a farmhouse to find out why a wife might have killed her husband. They look at the kitchen, decide that it holds nothing but kitchen things, and go upstairs. When the women worry about some frozen jars of fruit, one of the men remarks that women are used to worrying over trifles. The two women say little and move closer together. This is the first silence, and it is the kind that is forced on people. The men do not hush the women. They simply do not expect to hear anything of use.\n\nBecause they are left alone with the trifles, the women learn what the men cannot. They notice a line of wild, uneven stitches in a quilt that is otherwise neat, and they read it as one reads a face. They find a birdcage with a broken door. At last, in a pretty box, they find the bird, with its neck wrung. Each of these things speaks to them, because they too have lived in kitchens. Mrs. Hale remembers that the accused woman used to sing before she was married, and she connects the singer with the bird. The silence of the house begins to have a history: a cheerful girl married a hard, quiet man, and one by one the voices around her stopped.\n\nSo when the women hide the box, their silence is no longer the same silence. Now they have something to say, and they choose not to say it. This matters most for Mrs. Peters, who is the Sheriff’s wife and who has already told Mrs. Hale that the law is the law. She knows what she is doing. She has also remembered her own losses, among them a child who died, and she knows what stillness is. For her to keep quiet is to break with her husband in his own hearing, and he does not notice.\n\nThe play does not tell us that they are right. A man has been killed, and the two women are hiding evidence from the law. But Glaspell makes us see that the men have already refused this evidence. They walked past it. The County Attorney even jokes about the quilt in the last moments, and Mrs. Hale answers with her hand on the pocket that holds the bird: they call it “knot it.” It sounds like a word about sewing. It is also a door closing. The women have been treated for the whole play as people with nothing to say, and at the end they use this as a hiding place. In a world that will not listen, Glaspell suggests, silence may be the only honest testimony that is left, and that is a judgment on the world as much as on the wife.",
+    "alternateModel": "A Doll’s House also works well. Nora is silent about the loan, and her silence protects Helmer’s pride. When the truth comes out, his reaction shows her that it was never safe to speak in that house.",
+    "commonErrors": [
+      "Choosing a work that you remember only in outline. Pick the one with three scenes that you can describe.",
+      "Writing a page about the plot before the first claim.",
+      "Saying that the silence “adds suspense” and nothing more. Say what it means.",
+      "Leaving out the ending. “The work as a whole” includes it."
+    ],
+    "title": "What is left unsaid",
+    "headline": "Choose a long work and argue that a silence shapes its meaning.",
+    "prompt": "In many novels and plays, a character keeps silent about something important. The character may hide the truth, hold back a warning, or let others believe what is false. Choose a work of fiction in which a character’s silence is significant. Then, in a well-written essay, analyze how the silence contributes to an interpretation of the work as a whole. Do not merely summarize the plot."
+  }
+}

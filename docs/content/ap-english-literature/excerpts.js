@@ -307,4 +307,157 @@ export const excerpts = {
       "Edna St. Vincent Millay, A Few Figs from Thistles (New York, 1922). Project Gutenberg eBook #4399.",
     text: "Safe upon the solid rock the ugly houses stand:\nCome and see my shining palace built upon the sand!",
   },
+  frankWake: {
+    id: "shelley-frankenstein-wake",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution:
+      "Mary Shelley, from Frankenstein, 1818. The speaker is Victor Frankenstein, a student who has built a body and is trying to give it life.",
+    citation:
+      "Mary Shelley, Frankenstein; or, The Modern Prometheus (1818, revised 1831). Project Gutenberg eBook #84.",
+    text: "It was on a dreary night of November that I beheld the accomplishment of my toils. With an anxiety that almost amounted to agony, I collected the instruments of life around me, that I might infuse a spark of being into the lifeless thing that lay at my feet. It was already one in the morning; the rain pattered dismally against the panes, and my candle was nearly burnt out, when, by the glimmer of the half-extinguished light, I saw the dull yellow eye of the creature open; it breathed hard, and a convulsive motion agitated its limbs. . . .\n\nHis limbs were in proportion, and I had selected his features as beautiful. Beautiful! Great God! His yellow skin scarcely covered the work of muscles and arteries beneath; his hair was of a lustrous black, and flowing; his teeth of a pearly whiteness; but these luxuriances only formed a more horrid contrast with his watery eyes, that seemed almost of the same colour as the dun-white sockets in which they were set, his shrivelled complexion and straight black lips. . . .\n\nI had desired it with an ardour that far exceeded moderation; but now that I had finished, the beauty of the dream vanished, and breathless horror and disgust filled my heart.",
+    note: "“Lustrous” means shining. “Luxuriances” are rich, beautiful features. “Ardour” means strong desire.",
+  },
+  frankCreature: {
+    id: "shelley-frankenstein-creature",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution:
+      "Mary Shelley, from Frankenstein, 1818. Some time later, on a mountain, the being that Victor made speaks to him for the first time. Victor has just called him a devil and threatened to kill him.",
+    citation:
+      "Mary Shelley, Frankenstein; or, The Modern Prometheus (1818, revised 1831). Project Gutenberg eBook #84.",
+    text: '"I expected this reception," said the dæmon. "All men hate the wretched; how, then, must I be hated, who am miserable beyond all living things! Yet you, my creator, detest and spurn me, thy creature, to whom thou art bound by ties only dissoluble by the annihilation of one of us. . . .\n\nOh, Frankenstein, be not equitable to every other and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous." . . .\n\n"Begone! I will not hear you. There can be no community between you and me; we are enemies. Begone, or let us try our strength in a fight, in which one must fall."',
+    note: "“Dæmon” is an old spelling of “demon.” “Spurn” means reject. “Annihilation” is complete destruction. “Equitable” means fair. “Clemency” is mercy. “Thy Adam” refers to the first man in the Bible. “Irrevocably” means in a way that cannot be undone.",
+  },
+  pipHands: {
+    id: "dickens-expectations-hands",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution:
+      "Charles Dickens, from Great Expectations, 1861. The narrator is Pip, an orphan raised by a blacksmith. He has been sent to play with Estella, a girl who lives in a rich and strange house.",
+    citation:
+      "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+    text: '"He calls the knaves Jacks, this boy!" said Estella with disdain, before our first game was out. "And what coarse hands he has! And what thick boots!"\n\nI had never thought of being ashamed of my hands before; but I began to consider them a very indifferent pair. Her contempt for me was so strong, that it became infectious, and I caught it.\n\nShe won the game, and I dealt. I misdealt, as was only natural, when I knew she was lying in wait for me to do wrong; and she denounced me for a stupid, clumsy laboring-boy.',
+    note: "A “knave” and a “Jack” are two names for the same playing card. “Disdain” is a feeling that someone is beneath you. “Indifferent” here means not very good.",
+  },
+  pipJoe: {
+    id: "dickens-expectations-joe-coming",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution:
+      "Charles Dickens, from Great Expectations, 1861. Pip has come into money and lives in London as a gentleman. He has just read that Joe, the blacksmith who raised him, is coming to visit.",
+    citation:
+      "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+    text: "Let me confess exactly with what feelings I looked forward to Joe's coming.\n\nNot with pleasure, though I was bound to him by so many ties; no; with considerable disturbance, some mortification, and a keen sense of incongruity. If I could have kept him away by paying money, I certainly would have paid money. My greatest reassurance was that he was coming to Barnard's Inn, not to Hammersmith, and consequently would not fall in Bentley Drummle's way. I had little objection to his being seen by Herbert or his father, for both of whom I had a respect; but I had the sharpest sensitiveness as to his being seen by Drummle, whom I held in contempt. So, throughout life, our worst weaknesses and meannesses are usually committed for the sake of the people whom we most despise.",
+    note: "“Mortification” is shame. “Incongruity” means things that do not fit together. Drummle is a rude, rich young man whom Pip knows. “Contempt” is a complete lack of respect.",
+  },
+  pipMagwitch: {
+    id: "dickens-expectations-magwitch",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution:
+      "Charles Dickens, from Great Expectations, 1861. Pip has learned that his money came from Magwitch, a convict whom he once helped. At first Pip was horrified by him. Magwitch has now been hurt and captured, and Pip sits beside him.",
+    citation:
+      "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+    text: "For now, my repugnance to him had all melted away; and in the hunted, wounded, shackled creature who held my hand in his, I only saw a man who had meant to be my benefactor, and who had felt affectionately, gratefully, and generously, towards me with great constancy through a series of years. I only saw in him a much better man than I had been to Joe.",
+    note: "“Repugnance” is strong dislike or disgust. A “benefactor” is someone who gives help or money. “Constancy” is being faithful over time.",
+  },
+  pipClocks: {
+    id: "dickens-expectations-clocks",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution:
+      "Charles Dickens, from Great Expectations, 1861. As a boy, Pip meets Miss Havisham, who was left by the man she was about to marry many years before. She still wears her wedding dress.",
+    citation:
+      "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+    text: 'It was when I stood before her, avoiding her eyes, that I took note of the surrounding objects in detail, and saw that her watch had stopped at twenty minutes to nine, and that a clock in the room had stopped at twenty minutes to nine.\n\n"Look at me," said Miss Havisham. "You are not afraid of a woman who has never seen the sun since you were born?"\n\nI regret to state that I was not afraid of telling the enormous lie comprehended in the answer "No."\n\n"Do you know what I touch here?" she said, laying her hands, one upon the other, on her left side.\n\n"Yes, ma\'am." (It made me think of the young man.)\n\n"What do I touch?"\n\n"Your heart."\n\n"Broken!"\n\nShe uttered the word with an eager look, and with strong emphasis, and with a weird smile that had a kind of boast in it. Afterwards she kept her hands there for a little while, and slowly took them away as if they were heavy.',
+    note: "“Comprehended” here means contained.",
+  },
+  pipPartings: {
+    id: "dickens-expectations-partings",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution: "Charles Dickens, from Great Expectations, 1861",
+    citation:
+      "Charles Dickens, Great Expectations (1861). Project Gutenberg eBook #1400.",
+    text: "\"But you are not going now, Joe?\"\n\n\"Yes I am,\" said Joe.\n\n\"But you are coming back to dinner, Joe?\"\n\n\"No I am not,\" said Joe.\n\nOur eyes met, and all the \"Sir\" melted out of that manly heart as he gave me his hand.\n\n\"Pip, dear old chap, life is made of ever so many partings welded together, as I may say, and one man's a blacksmith, and one's a whitesmith, and one's a goldsmith, and one's a coppersmith. Diwisions among such must come, and must be met as they come. If there's been any fault at all to-day, it's mine. You and me is not two figures to be together in London; nor yet anywheres else but what is private, and beknown, and understood among friends. It ain't that I am proud, but that I want to be right, as you shall never see me no more in these clothes. I'm wrong in these clothes. I'm wrong out of the forge, the kitchen, or off th' meshes. You won't find half so much fault in me if you think of me in my forge dress, with my hammer in my hand, or even my pipe. You won't find half so much fault in me if, supposing as you should ever wish to see me, you come and put your head in at the forge window and see Joe the blacksmith, there, at the old anvil, in the old burnt apron, sticking to the old work. I'm awful dull, but I hope I've beat out something nigh the rights of this at last. And so GOD bless you, dear old Pip, old chap, GOD bless you!\"\n\nI had not been mistaken in my fancy that there was a simple dignity in him. The fashion of his dress could no more come in its way when he spoke these words than it could come in its way in Heaven. He touched me gently on the forehead, and went out. As soon as I could recover myself sufficiently, I hurried out after him and looked for him in the neighboring streets; but he was gone.",
+    note: "Joe’s spelling shows his accent. A whitesmith works with tin. “Diwisions” means divisions. “Beknown” means known. “Th’ meshes” are the marshes near Pip’s old home. A forge is a blacksmith’s workshop.",
+  },
+  triflesKitchen: {
+    id: "glaspell-trifles-kitchen",
+    type: "source",
+    sourceType: "primary",
+    kind: "Play",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution:
+      "Susan Glaspell, from Trifles, a one-act play first performed in 1916. John Wright, a farmer, has been killed, and his wife is in jail. Three men have come to the farmhouse to find a motive. Two women have come to collect some clothes for Mrs. Wright.",
+    citation:
+      "Susan Glaspell, Trifles (1916), in Plays (Boston, 1920). Project Gutenberg eBook #10623.",
+    text: "COUNTY ATTORNEY: (looking around) I guess we'll go upstairs first--and then out to the barn and around there, (to the SHERIFF) You're convinced that there was nothing important here--nothing that would point to any motive.\n\nSHERIFF: Nothing here but kitchen things. . . .\n\nMRS PETERS: (to the other woman) Oh, her fruit; it did freeze, (to the LAWYER) She worried about that when it turned so cold. She said the fire'd go out and her jars would break.\n\nSHERIFF: Well, can you beat the women! Held for murder and worryin' about her preserves.\n\nCOUNTY ATTORNEY: I guess before we're through she may have something more serious than preserves to worry about.\n\nHALE: Well, women are used to worrying over trifles.\n\n(The two women move a little closer together.) . . .\n\nCOUNTY ATTORNEY: (with the gallantry of a young politician) And yet, for all their worries, what would we do without the ladies? (the women do not unbend. He goes to the sink, takes a dipperful of water from the pail and pouring it into a basin, washes his hands. Starts to wipe them on the roller-towel, turns it for a cleaner place) Dirty towels! (kicks his foot against the pans under the sink) Not much of a housekeeper, would you say, ladies?\n\nMRS HALE: (stiffly) There's a great deal of work to be done on a farm.\n\nCOUNTY ATTORNEY: To be sure. And yet (with a little bow to her) I know there are some Dickson county farmhouses which do not have such roller towels. (He gives it a pull to expose its length again.)\n\nMRS HALE: Those towels get dirty awful quick. Men's hands aren't always as clean as they might be.",
+    note: "“Preserves” are fruit kept in jars. “Trifles” are things of no importance. “Gallantry” is showy politeness toward women. Mrs. Wright’s jars of fruit have frozen and burst.",
+  },
+  triflesBird: {
+    id: "glaspell-trifles-bird",
+    type: "source",
+    sourceType: "primary",
+    kind: "Play",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution:
+      "Susan Glaspell, from Trifles, 1916. The men are upstairs. The women have already found an empty birdcage with a broken door. Now they look through Mrs. Wright’s sewing basket. Mrs. Wright’s husband was strangled with a rope.",
+    citation:
+      "Susan Glaspell, Trifles (1916), in Plays (Boston, 1920). Project Gutenberg eBook #10623.",
+    text: "MRS HALE: Here's some red. I expect this has got sewing things in it. (brings out a fancy box) What a pretty box. Looks like something somebody would give you. Maybe her scissors are in here. (Opens box. Suddenly puts her hand to her nose) Why--(MRS PETERS bends nearer, then turns her face away) There's something wrapped up in this piece of silk.\n\nMRS PETERS: Why, this isn't her scissors.\n\nMRS HALE: (lifting the silk) Oh, Mrs Peters--it's--\n\n(MRS PETERS bends closer.)\n\nMRS PETERS: It's the bird.\n\nMRS HALE: (jumping up) But, Mrs Peters--look at it! It's neck! Look at its neck!\n\nIt's all--other side to.\n\nMRS PETERS: Somebody--wrung--its--neck.\n\n(Their eyes meet. A look of growing comprehension, of horror. Steps are heard outside. MRS HALE slips box under quilt pieces, and sinks into her chair. Enter SHERIFF and COUNTY ATTORNEY. MRS PETERS rises.)\n\nCOUNTY ATTORNEY: (as one turning from serious things to little pleasantries) Well ladies, have you decided whether she was going to quilt it or knot it?\n\nMRS PETERS: We think she was going to--knot it.\n\nCOUNTY ATTORNEY: Well, that's interesting, I'm sure. (seeing the birdcage) Has the bird flown?\n\nMRS HALE: (putting more quilt pieces over the box) We think the--cat got it.",
+    note: "“Pleasantries” are light, friendly remarks. To “quilt” or to “knot” is to choose one of two ways to finish a quilt.",
+  },
+  noraLark: {
+    id: "ibsen-doll-lark",
+    type: "source",
+    sourceType: "primary",
+    kind: "Play",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution:
+      "Henrik Ibsen, from the opening of A Doll’s House, a play first performed in 1879. Nora has come home with Christmas shopping. Helmer, her husband, is in his study. The words in parentheses are stage directions.",
+    citation:
+      "Henrik Ibsen, A Doll’s House (1879), in English translation. Project Gutenberg eBook #2542.",
+    text: "(Still humming, she goes to the table on the right.)\n\nHelmer (calls out from his room). Is that my little lark twittering out there?\n\nNora (busy opening some of the parcels). Yes, it is!\n\nHelmer. Is it my little squirrel bustling about?\n\nNora. Yes!\n\nHelmer. When did my squirrel come home?\n\nNora. Just now. (Puts the bag of macaroons into her pocket and wipes her mouth.) Come in here, Torvald, and see what I have bought.\n\nHelmer. Don't disturb me. (A little later, he opens the door and looks into the room, pen in hand.) Bought, did you say? All these things? Has my little spendthrift been wasting money again?",
+    note: "A “spendthrift” is a person who wastes money. A macaroon is a small cookie. Later in the play we learn that Helmer has told Nora not to eat them.",
+  },
+  noraDoll: {
+    id: "ibsen-doll-playroom",
+    type: "source",
+    sourceType: "primary",
+    kind: "Play",
+    source: "CED Unit 3: Longer Fiction or Drama I",
+    ced_review: "pending",
+    attribution:
+      "Henrik Ibsen, from the last scene of A Doll’s House, 1879. Nora once broke the law in secret to save Helmer’s life. When he found out, he thought only of his own name. Now the danger is over and he has forgiven her.",
+    citation:
+      "Henrik Ibsen, A Doll’s House (1879), in English translation. Project Gutenberg eBook #2542.",
+    text: "Nora (shaking her head). You have never loved me. You have only thought it pleasant to be in love with me.\n\nHelmer. Nora, what do I hear you saying?\n\nNora. It is perfectly true, Torvald. When I was at home with papa, he told me his opinion about everything, and so I had the same opinions; and if I differed from him I concealed the fact, because he would not have liked it. He called me his doll-child, and he played with me just as I used to play with my dolls. . . .\n\nNora. No, only merry. And you have always been so kind to me. But our home has been nothing but a playroom. I have been your doll-wife, just as at home I was papa's doll-child; and here the children have been my dolls. I thought it great fun when you played with me, just as they thought it great fun when I played with them. That is what our marriage has been, Torvald. . . .\n\nHelmer. There is some truth in what you say--exaggerated and strained as your view of it is. But for the future it shall be different. Playtime shall be over, and lesson-time shall begin.\n\nNora. Whose lessons? Mine, or the children's?\n\nHelmer. Both yours and the children's, my darling Nora.\n\nNora. Alas, Torvald, you are not the man to educate me into being a proper wife for you.\n\nHelmer. And you can say that!\n\nNora. And I--how am I fitted to bring up the children?\n\nHelmer. Nora!\n\nNora. Didn't you say so yourself a little while ago--that you dare not trust me to bring them up?\n\nHelmer. In a moment of anger! Why do you pay any heed to that?\n\nNora. Indeed, you were perfectly right. I am not fit for the task. There is another task I must undertake first. I must try and educate myself--you are not the man to help me in that. I must do that for myself. And that is why I am going to leave you now.",
+    note: "“Papa” is Nora’s father. “Concealed” means hid.",
+  },
 };
