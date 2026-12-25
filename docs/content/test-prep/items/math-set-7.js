@@ -268,10 +268,11 @@ export const items = [
     values: ["((125 - 100) / 125) * 100", ["25", "75", "20", "12.5"]],
   }),
   typed("018", "ratios-rates", "medium", {
-    stem: "Aluminum has a density of 2.7 grams per cubic centimeter. What is the volume, in cubic centimeters, of a block of aluminum with a mass of 540 grams?",
-    acceptedAnswers: ["200"],
-    compute: "R(540).div(R(27, 10))",
-    explanation: "Volume = mass ÷ density = 540/2.7 = 200 cubic centimeters.",
+    stem: "A cyclist rides at a constant speed of 18 miles per hour. What is this speed in feet per second? (1 mile = 5,280 feet)",
+    acceptedAnswers: ["26.4", "132/5"],
+    compute: "R(18).mul(R(5280)).div(R(3600))",
+    explanation:
+      "18 miles is 18 × 5,280 = 95,040 feet, and 1 hour is 3,600 seconds. 95,040/3,600 = 26.4 feet per second.",
   }),
 
   // ---------- Geometry ----------
@@ -299,10 +300,10 @@ export const items = [
       "The angles at B and C are equal, so each is (180 − 44)/2 = 68°. Angle ACD forms a straight line with angle ACB, so it measures 180 − 68 = 112°.",
   }),
   typed("021", "right-triangles-trig", "hard", {
-    stem: "The height of an equilateral triangle is 9√3. What is the perimeter of the triangle?",
-    acceptedAnswers: ["54"],
-    compute: "Math.round(3 * ((9 * Math.sqrt(3) * 2) / Math.sqrt(3)))",
+    stem: "In triangle ABC, angle C is a right angle, tan A = 5/12, and the length of the hypotenuse is 39. What is the length of side BC?",
+    acceptedAnswers: ["15"],
+    compute: "39 * (5 / Math.sqrt(5 * 5 + 12 * 12))",
     explanation:
-      "The height divides the triangle into two 30°-60°-90° triangles. The height is (√3/2) times a side, so each side is 18, and the perimeter is 3 × 18 = 54.",
+      "Since tan A = 5/12, the sides are in the ratio 5 to 12 to 13. The hypotenuse is 39 = 3 × 13, and BC is opposite angle A, so BC = 3 × 5 = 15.",
   }),
 ];

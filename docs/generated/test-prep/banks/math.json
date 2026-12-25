@@ -11593,11 +11593,12 @@
       "skillId": "math-ratios-rates",
       "difficulty": "medium",
       "format": "grid-in",
-      "stem": "Aluminum has a density of 2.7 grams per cubic centimeter. What is the volume, in cubic centimeters, of a block of aluminum with a mass of 540 grams?",
+      "stem": "A cyclist rides at a constant speed of 18 miles per hour. What is this speed in feet per second? (1 mile = 5,280 feet)",
       "acceptedAnswers": [
-        "200"
+        "26.4",
+        "132/5"
       ],
-      "explanation": "Volume = mass ÷ density = 540/2.7 = 200 cubic centimeters.",
+      "explanation": "18 miles is 18 × 5,280 = 95,040 feet, and 1 hour is 3,600 seconds. 95,040/3,600 = 26.4 feet per second.",
       "tests": [
         "psat89",
         "psat10",
@@ -11678,11 +11679,11 @@
       "skillId": "math-right-triangles-trig",
       "difficulty": "hard",
       "format": "grid-in",
-      "stem": "The height of an equilateral triangle is 9√3. What is the perimeter of the triangle?",
+      "stem": "In triangle ABC, angle C is a right angle, tan A = 5/12, and the length of the hypotenuse is 39. What is the length of side BC?",
       "acceptedAnswers": [
-        "54"
+        "15"
       ],
-      "explanation": "The height divides the triangle into two 30°-60°-90° triangles. The height is (√3/2) times a side, so each side is 18, and the perimeter is 3 × 18 = 54.",
+      "explanation": "Since tan A = 5/12, the sides are in the ratio 5 to 12 to 13. The hypotenuse is 39 = 3 × 13, and BC is opposite angle A, so BC = 3 × 5 = 15.",
       "tests": [
         "psat10",
         "psatnmsqt",
