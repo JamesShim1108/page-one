@@ -10064,6 +10064,414 @@
       "sectionId": "rw",
       "domainId": "rw-expression-ideas",
       "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s6-001",
+      "skillId": "rw-text-structure",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-darwin-crab",
+      "underline": "In turning down the edges, it actually punched many small holes quite through the tin!",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It adds a detail that makes the crab’s strength more striking."
+        },
+        {
+          "id": "B",
+          "text": "It explains why the captain wanted to capture the crab."
+        },
+        {
+          "id": "C",
+          "text": "It describes the damage that the crab did to its own pincers."
+        },
+        {
+          "id": "D",
+          "text": "It suggests that the box was too weak to be a fair test."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The story shows “the wonderful strength of the front pair of pincers.” The crab not only escaped but also pierced the metal, which adds to the effect.",
+      "rationales": {
+        "B": "The text says that the crab was confined to show its strength and gives no other motive.",
+        "C": "The holes were in the tin and not in the pincers.",
+        "D": "The text calls the box “strong” and says that the lid was wired shut."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-darwin-crab",
+        "intro": "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is describing a large crab that lives on coral islands and eats coconuts.",
+        "text": "To show the wonderful strength of the front pair of pincers, I may mention, that Captain Moresby confined one in a strong tin-box, which had held biscuits, the lid being secured with wire; but the crab turned down the edges and escaped. In turning down the edges, it actually punched many small holes quite through the tin!",
+        "source": {
+          "author": "Charles Darwin",
+          "title": "The Voyage of the Beagle",
+          "year": 1845,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/944",
+          "basis": "us-pre-1931",
+          "gutenberg": 944
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s6-002",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-james-toy",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Children cry when toys are taken from them, because they do not understand rules."
+        },
+        {
+          "id": "B",
+          "text": "Adults should give children toys only on special occasions."
+        },
+        {
+          "id": "C",
+          "text": "Experience can replace a child’s natural reaction with a new one."
+        },
+        {
+          "id": "D",
+          "text": "Children learn to beg because they enjoy imitating adults."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "James describes a single “cycle of training.” The child first snatches, then begs and is rewarded, and so “the new reaction of ‘begging’” takes the place of snatching.",
+      "rationales": {
+        "A": "Crying is one step in the example, and the text does not blame a lack of understanding.",
+        "B": "The toy is a present in this example, and the text gives no rule about when to give toys.",
+        "D": "The child does imitate, but the new behavior takes hold because the child receives the toy."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-james-toy",
+        "intro": "The following text is from William James's 1899 book Talks to Teachers on Psychology.",
+        "text": "Suppose now you appear before the child with a new toy intended as a present for him. No sooner does he see the toy than he seeks to snatch it. You slap the hand; it is withdrawn, and the child cries. You then hold up the toy, smiling and saying, \"Beg for it nicely,--so!\" The child stops crying, imitates you, receives the toy, and crows with pleasure; and that little cycle of training is complete. You have substituted the new reaction of 'begging' for the native reaction of snatching, when that kind of impression comes.",
+        "source": {
+          "author": "William James",
+          "title": "Talks to Teachers on Psychology",
+          "year": 1899,
+          "publication": "Henry Holt",
+          "url": "https://www.gutenberg.org/ebooks/16287",
+          "basis": "us-pre-1931",
+          "gutenberg": 16287
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s6-003",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-darwin-stfe",
+      "blank": "much greater than I should have expected.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "less noticeable than the travelers had been told."
+        },
+        {
+          "id": "B",
+          "text": "limited to the kinds of birds that lived there."
+        },
+        {
+          "id": "C",
+          "text": "typical of places so close together."
+        },
+        {
+          "id": "D",
+          "text": "much greater than I should have expected."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The places are close, similar, and not divided by any natural boundary, so one would expect them to be alike. Darwin says that he was surprised by how different they were.",
+      "rationales": {
+        "A": "The text does not mention what the travelers had been told.",
+        "B": "Darwin also mentions people, trees, cacti, and other plants.",
+        "C": "He is “surprised” by the change, so it cannot be typical."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-darwin-stfe",
+        "intro": "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is traveling in South America.",
+        "text": "In the morning we arrived at St. Fe. I was surprised to observe how great a change of climate a difference of only three degrees of latitude between this place and Buenos Ayres had caused. This was evident from the dress and complexion of the men--from the increased size of the ombu-trees--the number of new cacti and other plants--and especially from the birds. In the course of an hour I remarked half-a-dozen birds, which I had never seen at Buenos Ayres. Considering that there is no natural boundary between the two places, and that the character of the country is nearly similar, the difference was much greater than I should have expected.",
+        "source": {
+          "author": "Charles Darwin",
+          "title": "The Voyage of the Beagle",
+          "year": 1845,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/944",
+          "basis": "us-pre-1931",
+          "gutenberg": 944
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s6-004",
+      "skillId": "rw-words-in-context",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-james-genius",
+      "stem": "As used in the text, what does the word “divination” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "insightful guessing"
+        },
+        {
+          "id": "B",
+          "text": "religious prophecy"
+        },
+        {
+          "id": "C",
+          "text": "careful measurement"
+        },
+        {
+          "id": "D",
+          "text": "strict control"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The teacher senses, through sympathy, what a pupil’s mind “is likely to be already spontaneously engaged” with. This is a guess based on insight.",
+      "rationales": {
+        "B": "The word can have this meaning, but here a teacher is working out what interests a pupil.",
+        "C": "The author calls this a matter of “genius” and sympathy, and not of measuring.",
+        "D": "The teacher finds out what the pupil’s mind is already engaged with and does not control it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-james-genius",
+        "intro": "The following text is from William James's 1899 book Talks to Teachers on Psychology.",
+        "text": "The genius of the interesting teacher consists in sympathetic divination of the sort of material with which the pupil's mind is likely to be already spontaneously engaged, and in the ingenuity which discovers paths of connection from that material to the matters to be newly learned. The principle is easy to grasp, but the accomplishment is difficult in the extreme. And a knowledge of such psychology as this which I am recalling can no more make a good teacher than a knowledge of the laws of perspective can make a landscape painter of effective skill.",
+        "source": {
+          "author": "William James",
+          "title": "Talks to Teachers on Psychology",
+          "year": 1899,
+          "publication": "Henry Holt",
+          "url": "https://www.gutenberg.org/ebooks/16287",
+          "basis": "us-pre-1931",
+          "gutenberg": 16287
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s6-005",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-dubois-atlanta",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It contrasts the city’s past with predictions about its future."
+        },
+        {
+          "id": "B",
+          "text": "It places the city on a map and then follows it as it wakes."
+        },
+        {
+          "id": "C",
+          "text": "It lists the city’s problems and then suggests how to solve them."
+        },
+        {
+          "id": "D",
+          "text": "It describes the author’s arrival and then his reasons for leaving."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The first sentence says where the city lies. The second follows a morning, from “gray and still” to smoke, bells, and finally “the seething whirl of the city.”",
+      "rationales": {
+        "A": "The first sentence mentions the past and the future, but the text goes on to describe one morning.",
+        "C": "No problems or solutions are given.",
+        "D": "The author watches the city and does not say that he arrives or leaves."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-dubois-atlanta",
+        "intro": "The following text is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. The City of a Hundred Hills is Atlanta, Georgia.",
+        "text": "South of the North, yet north of the South, lies the City of a Hundred Hills, peering out from the shadows of the past into the promise of the future. I have seen her in the morning, when the first flush of day had half-roused her; she lay gray and still on the crimson soil of Georgia; then the blue smoke began to curl from her chimneys, the tinkle of bell and scream of whistle broke the silence, the rattle and roar of busy life slowly gathered and swelled, until the seething whirl of the city seemed a strange thing in a sleepy land.",
+        "source": {
+          "author": "W. E. B. Du Bois",
+          "title": "The Souls of Black Folk",
+          "year": 1903,
+          "publication": "A. C. McClurg & Co.",
+          "url": "https://www.gutenberg.org/ebooks/408",
+          "basis": "us-pre-1931",
+          "gutenberg": 408
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s6-006",
+      "skillId": "rw-central-ideas",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-dubois-commissioner",
+      "stem": "Based on the text, what does the meal reveal to the author?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "That the commissioner did not intend to give him the job"
+        },
+        {
+          "id": "B",
+          "text": "That he had misunderstood the invitation to dinner"
+        },
+        {
+          "id": "C",
+          "text": "That the commissioner preferred to discuss business alone"
+        },
+        {
+          "id": "D",
+          "text": "That racial separation continued in spite of the friendly welcome"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The commissioner is welcoming, and the author thinks, “this is lucky.” But the white men “ate first, then I—alone,” which he describes as “the awful shadow of the Veil.”",
+      "rationales": {
+        "A": "The commissioner has approved the certificate and asked about pay.",
+        "B": "The commissioner told him to stay, and he did eat there.",
+        "C": "They had already discussed the job before the meal."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-dubois-commissioner",
+        "intro": "The following text is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. As a college student, Du Bois is looking for a summer job teaching in Tennessee. The Veil is his term for the separation between Black and white Americans.",
+        "text": "I secured the school. I remember the day I rode horseback out to the commissioner's house with a pleasant young white fellow who wanted the white school. The road ran down the bed of a stream; the sun laughed and the water jingled, and we rode on. \"Come in,\" said the commissioner,--\"come in. Have a seat. Yes, that certificate will do. Stay to dinner. What do you want a month?\" \"Oh,\" thought I, \"this is lucky\"; but even then fell the awful shadow of the Veil, for they ate first, then I--alone.",
+        "source": {
+          "author": "W. E. B. Du Bois",
+          "title": "The Souls of Black Folk",
+          "year": 1903,
+          "publication": "A. C. McClurg & Co.",
+          "url": "https://www.gutenberg.org/ebooks/408",
+          "basis": "us-pre-1931",
+          "gutenberg": 408
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s6-007",
+      "skillId": "rw-text-structure",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-james-attention",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To argue that difficult topics should be left out of school"
+        },
+        {
+          "id": "B",
+          "text": "To describe why some pupils learn more slowly than others"
+        },
+        {
+          "id": "C",
+          "text": "To give teachers practical ways to keep pupils interested"
+        },
+        {
+          "id": "D",
+          "text": "To show that a lesson should stay on one point without changing"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "The text is a series of suggestions: use examples, find an analogy, tell a story, and keep varying the subject so that the pupil’s mind does not wander.",
+      "rationales": {
+        "A": "The author explains how to teach such topics and does not suggest leaving them out.",
+        "B": "The text does not compare pupils.",
+        "D": "The author says the opposite: the lesson should have “variety in unity.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-james-attention",
+        "intro": "The following text is from William James's 1899 book Talks to Teachers on Psychology. James is discussing how to hold a pupil's attention.",
+        "text": "If the topic be highly abstract, show its nature by concrete examples. If it be unfamiliar, trace some point of analogy in it with the known. If it be inhuman, make it figure as part of a story. If it be difficult, couple its acquisition with some prospect of personal gain. Above all things, make sure that it shall run through certain inner changes, since no unvarying object can possibly hold the mental field for long. Let your pupil wander from one aspect to another of your subject, if you do not wish him to wander from it altogether to something else, variety in unity being the secret of all interesting talk and thought. The relation of all these things to the native genius of the instructor is too obvious to need comment again.",
+        "source": {
+          "author": "William James",
+          "title": "Talks to Teachers on Psychology",
+          "year": 1899,
+          "publication": "Henry Holt",
+          "url": "https://www.gutenberg.org/ebooks/16287",
+          "basis": "us-pre-1931",
+          "gutenberg": 16287
+        }
+      }
     }
   ]
 }

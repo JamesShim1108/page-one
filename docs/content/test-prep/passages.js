@@ -1090,4 +1090,53 @@ export const passages = [
     text: "It is very important that teachers should realize the importance of habit, and psychology helps us greatly at this point. We speak, it is true, of good habits and of bad habits; but, when people use the word 'habit,' in the majority of instances it is a bad habit which they have in mind. They talk of the smoking-habit and the swearing-habit and the drinking-habit, but not of the abstention-habit or the moderation-habit or the courage-habit. But the fact is that our virtues are habits as much as our vices. All our life, so far as it has definite form, is but a mass of habits,--practical, emotional, and intellectual,--systematically organized for our weal or woe, and bearing us irresistibly toward our destiny, whatever the latter may be.",
     source: james,
   },
+  {
+    id: "tp-p-darwin-crab",
+    intro:
+      "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is describing a large crab that lives on coral islands and eats coconuts.",
+    text: "To show the wonderful strength of the front pair of pincers, I may mention, that Captain Moresby confined one in a strong tin-box, which had held biscuits, the lid being secured with wire; but the crab turned down the edges and escaped. In turning down the edges, it actually punched many small holes quite through the tin!",
+    source: darwinBeagle,
+  },
+  {
+    id: "tp-p-james-toy",
+    intro:
+      "The following text is from William James's 1899 book Talks to Teachers on Psychology.",
+    text: "Suppose now you appear before the child with a new toy intended as a present for him. No sooner does he see the toy than he seeks to snatch it. You slap the hand; it is withdrawn, and the child cries. You then hold up the toy, smiling and saying, \"Beg for it nicely,--so!\" The child stops crying, imitates you, receives the toy, and crows with pleasure; and that little cycle of training is complete. You have substituted the new reaction of 'begging' for the native reaction of snatching, when that kind of impression comes.",
+    source: james,
+  },
+  {
+    id: "tp-p-darwin-stfe",
+    intro:
+      "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is traveling in South America.",
+    text: "In the morning we arrived at St. Fe. I was surprised to observe how great a change of climate a difference of only three degrees of latitude between this place and Buenos Ayres had caused. This was evident from the dress and complexion of the men--from the increased size of the ombu-trees--the number of new cacti and other plants--and especially from the birds. In the course of an hour I remarked half-a-dozen birds, which I had never seen at Buenos Ayres. Considering that there is no natural boundary between the two places, and that the character of the country is nearly similar, the difference was much greater than I should have expected.",
+    source: darwinBeagle,
+  },
+  {
+    id: "tp-p-james-genius",
+    intro:
+      "The following text is from William James's 1899 book Talks to Teachers on Psychology.",
+    text: "The genius of the interesting teacher consists in sympathetic divination of the sort of material with which the pupil's mind is likely to be already spontaneously engaged, and in the ingenuity which discovers paths of connection from that material to the matters to be newly learned. The principle is easy to grasp, but the accomplishment is difficult in the extreme. And a knowledge of such psychology as this which I am recalling can no more make a good teacher than a knowledge of the laws of perspective can make a landscape painter of effective skill.",
+    source: james,
+  },
+  {
+    id: "tp-p-dubois-atlanta",
+    intro:
+      "The following text is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. The City of a Hundred Hills is Atlanta, Georgia.",
+    text: "South of the North, yet north of the South, lies the City of a Hundred Hills, peering out from the shadows of the past into the promise of the future. I have seen her in the morning, when the first flush of day had half-roused her; she lay gray and still on the crimson soil of Georgia; then the blue smoke began to curl from her chimneys, the tinkle of bell and scream of whistle broke the silence, the rattle and roar of busy life slowly gathered and swelled, until the seething whirl of the city seemed a strange thing in a sleepy land.",
+    source: dubois,
+  },
+  {
+    id: "tp-p-dubois-commissioner",
+    intro:
+      "The following text is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. As a college student, Du Bois is looking for a summer job teaching in Tennessee. The Veil is his term for the separation between Black and white Americans.",
+    text: 'I secured the school. I remember the day I rode horseback out to the commissioner\'s house with a pleasant young white fellow who wanted the white school. The road ran down the bed of a stream; the sun laughed and the water jingled, and we rode on. "Come in," said the commissioner,--"come in. Have a seat. Yes, that certificate will do. Stay to dinner. What do you want a month?" "Oh," thought I, "this is lucky"; but even then fell the awful shadow of the Veil, for they ate first, then I--alone.',
+    source: dubois,
+  },
+  {
+    id: "tp-p-james-attention",
+    intro:
+      "The following text is from William James's 1899 book Talks to Teachers on Psychology. James is discussing how to hold a pupil's attention.",
+    text: "If the topic be highly abstract, show its nature by concrete examples. If it be unfamiliar, trace some point of analogy in it with the known. If it be inhuman, make it figure as part of a story. If it be difficult, couple its acquisition with some prospect of personal gain. Above all things, make sure that it shall run through certain inner changes, since no unvarying object can possibly hold the mental field for long. Let your pupil wander from one aspect to another of your subject, if you do not wish him to wander from it altogether to something else, variety in unity being the secret of all interesting talk and thought. The relation of all these things to the native genius of the instructor is too obvious to need comment again.",
+    source: james,
+  },
 ];

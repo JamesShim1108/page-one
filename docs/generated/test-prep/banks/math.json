@@ -10548,6 +10548,481 @@
       "sectionId": "math",
       "domainId": "math-data-analysis",
       "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-001",
+      "skillId": "math-probability",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "50/120"
+        },
+        {
+          "id": "B",
+          "text": "50/72"
+        },
+        {
+          "id": "C",
+          "text": "50/70"
+        },
+        {
+          "id": "D",
+          "text": "22/72"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This divides by all of the students, but the selection is only from those who buy lunch.",
+        "C": "This divides by the number of students in grade 10, which answers a different question.",
+        "D": "This is the probability that the student is in grade 9."
+      },
+      "stem": "The table shows the lunch choices of 120 students. If one of the students who buy lunch is selected at random, what is the probability that the student is in grade 10?",
+      "table": {
+        "title": "Lunch choices of 120 students",
+        "columns": [
+          "Grade",
+          "Brings lunch",
+          "Buys lunch",
+          "Total"
+        ],
+        "rows": [
+          [
+            "9",
+            "28",
+            "22",
+            "50"
+          ],
+          [
+            "10",
+            "20",
+            "50",
+            "70"
+          ],
+          [
+            "Total",
+            "48",
+            "72",
+            "120"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "explanation": "There are 72 students who buy lunch, and 50 of them are in grade 10. The probability is 50/72.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-002",
+      "skillId": "math-probability",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A bag contains red, blue, and green tiles. The probability of selecting a red tile at random is 0.35, and the probability of selecting a blue tile at random is 0.4. If there are 15 green tiles in the bag, how many tiles are in the bag?",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "explanation": "The probability of green is 1 − 0.35 − 0.4 = 0.25. If 25% of the tiles is 15, the total is 15/0.25 = 60.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-003",
+      "skillId": "math-probability",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3/10"
+        },
+        {
+          "id": "B",
+          "text": "7/20"
+        },
+        {
+          "id": "C",
+          "text": "7/10"
+        },
+        {
+          "id": "D",
+          "text": "1/6"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "This counts 14 as well, but 14 is not greater than 14.",
+        "C": "This is the probability of rolling 14 or less.",
+        "D": "This is one out of the six numbers greater than 14, but the die has 20 sides."
+      },
+      "stem": "Each side of a fair 20-sided die shows a different whole number from 1 to 20. What is the probability of rolling a number greater than 14?",
+      "explanation": "The numbers from 15 to 20 are greater than 14. There are 6 of them, so the probability is 6/20 = 3/10.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-004",
+      "skillId": "math-inference",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "300"
+        },
+        {
+          "id": "D",
+          "text": "120"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This is the number in the sample and not in the whole day’s production.",
+        "B": "This is how many times as large the day’s production is as the sample.",
+        "C": "This uses 5% where the sample shows 5 out of 250, or 2%."
+      },
+      "stem": "A random sample of 250 of the 6,000 light bulbs made in one day at a factory includes 5 that are defective. Based on the sample, which is the best estimate of the number of defective bulbs made that day?",
+      "explanation": "In the sample, 5/250 = 2% are defective. Two percent of 6,000 is 120.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-005",
+      "skillId": "math-inference",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researcher B measured fewer trees than Researcher A did."
+        },
+        {
+          "id": "B",
+          "text": "The trees that Researcher B measured were half as tall."
+        },
+        {
+          "id": "C",
+          "text": "Researcher B measured more trees than Researcher A did."
+        },
+        {
+          "id": "D",
+          "text": "Researcher A made mistakes when measuring the trees."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "A smaller sample usually leads to a larger margin of error.",
+        "B": "The margin of error depends on variation and sample size and not on the mean itself.",
+        "D": "Margin of error comes from sampling and not from mistakes in measuring."
+      },
+      "stem": "Two researchers each used a random sample to estimate the mean height of trees in the same forest. Researcher A used 50 trees and found a margin of error of 1.2 meters. Researcher B found a margin of error of 0.6 meter. If both used the same method and the same level of confidence, what is the most likely reason for the difference?",
+      "explanation": "With the same method and population, a larger random sample gives a smaller margin of error.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-006",
+      "skillId": "math-statistical-claims",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The new warm-up will cause any swimmer in the country to improve more."
+        },
+        {
+          "id": "B",
+          "text": "The new warm-up caused greater improvement among these volunteers, on average."
+        },
+        {
+          "id": "C",
+          "text": "The new warm-up is linked to improvement, but nothing can be said about cause."
+        },
+        {
+          "id": "D",
+          "text": "The new warm-up caused every volunteer in the group to improve."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "The volunteers came from one club, so the result cannot be extended to all swimmers.",
+        "C": "The volunteers were assigned at random, which does allow a conclusion about cause.",
+        "D": "The result describes an average and not each swimmer."
+      },
+      "stem": "A swim coach had 60 volunteers from her club. She assigned 30 of them at random to do a new warm-up and 30 to do the usual one. After two months, the new warm-up group had improved significantly more. Which conclusion is best supported?",
+      "explanation": "Random assignment supports a conclusion about cause. Because the swimmers were volunteers and not a random sample, the conclusion applies to swimmers like them.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-007",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3x² + 9x − 10"
+        },
+        {
+          "id": "B",
+          "text": "3x² + 13x − 10"
+        },
+        {
+          "id": "C",
+          "text": "3x² + 17x − 10"
+        },
+        {
+          "id": "D",
+          "text": "3x² − 4x − 10"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "This expands the product but does not subtract 4x.",
+        "C": "This adds 4x, but the expression subtracts it.",
+        "D": "This leaves out the two middle terms of the product, 15x and −2x."
+      },
+      "stem": "Which expression is equivalent to (3x − 2)(x + 5) − 4x?",
+      "explanation": "Expand: 3x² + 15x − 2x − 10 = 3x² + 13x − 10. Subtracting 4x gives 3x² + 9x − 10.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-008",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The expression 4x² + bx + 25 is equivalent to (2x + c)², where b and c are positive constants. What is the value of b?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "explanation": "(2x + c)² = 4x² + 4cx + c². Since c² = 25 and c is positive, c = 5. Then b = 4c = 20.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-009",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2/5"
+        },
+        {
+          "id": "B",
+          "text": "5/2"
+        },
+        {
+          "id": "C",
+          "text": "−2/5"
+        },
+        {
+          "id": "D",
+          "text": "−5/2"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This is the slope of line k, so it would belong to a parallel line.",
+        "B": "Perpendicular slopes are opposite in sign as well as reciprocals.",
+        "C": "This changes the sign but does not take the reciprocal."
+      },
+      "stem": "Line k is defined by 2x − 5y = 20. Line m is perpendicular to line k in the xy-plane. What is the slope of line m?",
+      "explanation": "Solving for y gives y = (2/5)x − 4, so line k has slope 2/5. The slope of a perpendicular line is the negative reciprocal, −5/2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-010",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It must decrease by 3."
+        },
+        {
+          "id": "B",
+          "text": "It must decrease by 1."
+        },
+        {
+          "id": "C",
+          "text": "It must decrease by 9."
+        },
+        {
+          "id": "D",
+          "text": "It must increase by 9."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This would keep the number of plants the same, but the plants have different prices.",
+        "B": "This reverses the ratio of the prices: one rose costs as much as three tulips.",
+        "D": "Buying more roses leaves less money for tulips."
+      },
+      "stem": "A gardener spends exactly $180 on roses that cost $12 each and tulips that cost $4 each. The equation 12r + 4t = 180 represents this situation. If the gardener buys 3 more roses, how must the number of tulips change so that the total stays the same?",
+      "explanation": "Three more roses cost 3 × $12 = $36. To make up for it, the gardener must buy 36/4 = 9 fewer tulips.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-011",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8/17"
+        },
+        {
+          "id": "B",
+          "text": "15/17"
+        },
+        {
+          "id": "C",
+          "text": "8/15"
+        },
+        {
+          "id": "D",
+          "text": "15/8"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is sin R, the side opposite angle R over the hypotenuse.",
+        "C": "This is tan R, the opposite side over the adjacent side.",
+        "D": "This is tan P."
+      },
+      "stem": "In right triangle PQR, angle Q is the right angle, PQ = 8, and QR = 15. What is the value of cos R?",
+      "explanation": "The hypotenuse is √(8² + 15²) = 17. The side adjacent to angle R is QR = 15, so cos R = 15/17.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s6-012",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In triangle ABC, angle C is a right angle and sin A = 0.28. What is the value of cos B?",
+      "acceptedAnswers": [
+        "0.28",
+        ".28",
+        "7/25"
+      ],
+      "explanation": "Angles A and B add to 90°, so the cosine of one equals the sine of the other. cos B = sin A = 0.28.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
     }
   ]
 }
