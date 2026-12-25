@@ -13,6 +13,9 @@ const kit = courseKit({
     1.1: "The Rhetorical Situation",
     1.2: "Claims and Evidence",
     1.3: "Writing a Paragraph with a Claim and Evidence",
+    2.1: "Writing for What an Audience Believes",
+    2.2: "Choosing Evidence with a Purpose",
+    2.3: "The Thesis",
   },
   frqStyle: {
     exam: "AP English Language",

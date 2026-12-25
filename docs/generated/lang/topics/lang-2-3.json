@@ -1,0 +1,403 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-2",
+    "courseId": "lang",
+    "number": 2,
+    "title": "Knowing Your Audience and Writing a Thesis",
+    "period": "Skills 1.B, 2.B, 3.A, 3.B, 4.A, and 4.B",
+    "status": "ready",
+    "description": "Learn how writers use what an audience believes, how they choose evidence for it, and how a thesis holds everything together.",
+    "quizzes": [
+      {
+        "id": "lang-2-practice",
+        "courseId": "lang",
+        "unitId": "lang-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q09"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q09"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-2-1-quiz",
+        "title": "Writing for What an Audience Believes topic quiz"
+      },
+      {
+        "id": "lang-2-2-quiz",
+        "title": "Choosing Evidence with a Purpose topic quiz"
+      },
+      {
+        "id": "lang-2-3-quiz",
+        "title": "The Thesis topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-2-1",
+      "courseId": "lang",
+      "unitId": "lang-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Writing for What an Audience Believes",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Find out what your readers already care about, and begin there."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-2-frq-1",
+        "title": "Washington reads the room",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-2-frq-2",
+        "title": "Should we ever be told what not to do?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-2-3",
+    "courseId": "lang",
+    "unitId": "lang-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "The Thesis",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "One claim that all the others work for. Find it in what you read, and state it in what you write."
+  },
+  "framework": null,
+  "contentRevision": "cd3affd7e75dc109",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "lang-2-3",
+    "courseId": "lang",
+    "unitId": "lang-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "The Thesis",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Read like a writer.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "lang-2-3-thesis",
+        "topicId": "lang-2-3",
+        "term": "Thesis",
+        "definition": "The main claim of an argument, which all the other claims support."
+      },
+      {
+        "id": "lang-2-3-thesis-statement",
+        "topicId": "lang-2-3",
+        "term": "Thesis statement",
+        "definition": "A sentence, or a few close together, that states the thesis directly."
+      },
+      {
+        "id": "lang-2-3-implied-thesis",
+        "topicId": "lang-2-3",
+        "term": "Implied thesis",
+        "definition": "A main claim that a writer never states but leads readers to see."
+      },
+      {
+        "id": "lang-2-3-preview",
+        "topicId": "lang-2-3",
+        "term": "Preview",
+        "definition": "A hint in the thesis about how the argument will be organized."
+      },
+      {
+        "id": "lang-2-3-defensible",
+        "topicId": "lang-2-3",
+        "term": "Defensible",
+        "definition": "Able to be supported with evidence, and open to disagreement."
+      }
+    ],
+    "sections": [
+      {
+        "id": "find-it",
+        "title": "Find the thesis.",
+        "conceptTitle": "Find the thesis.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The thesis is the main claim of a text, the one that every other part supports. When a writer states it in a sentence, that sentence is the thesis statement. It may come first, last, or in the middle. Sometimes a writer never states it, and you have to put it into words yourself."
+          },
+          {
+            "id": "chesterton-hat",
+            "type": "source",
+            "sourceType": "primary",
+            "kind": "Essay",
+            "source": "CED Unit 2, skill 3.B: identify and describe an overarching thesis",
+            "ced_review": "pending",
+            "attribution": "G. K. Chesterton, an English journalist, in an essay for newspaper readers, collected in a book in 1908",
+            "citation": "G. K. Chesterton, “On Running After One’s Hat,” in All Things Considered (London, 1908). Project Gutenberg eBook #11505.",
+            "text": "But in the case of all such annoyances, as I have said, everything depends upon the emotional point of view. You can safely apply the test to almost every one of the things that are currently talked of as the typical nuisance of daily life.\n\nFor instance, there is a current impression that it is unpleasant to have to run after one's hat. Why should it be unpleasant to the well-ordered and pious mind? Not merely because it is running, and running exhausts one. The same people run much faster in games and sports. . . . There is an idea that it is humiliating to run after one's hat; and when people say it is humiliating they mean that it is comic. It certainly is comic; but man is a very comic creature, and most of the things he does are comic--eating, for instance.",
+            "note": "“A current impression” is a common belief."
+          },
+          {
+            "type": "paragraph",
+            "text": "The first sentence states the thesis of this part: “everything depends upon the emotional point of view.” The hat is an example. A student who writes that the essay “is about hats” has mistaken the example for the point."
+          },
+          {
+            "type": "order",
+            "title": "From smallest to largest",
+            "prompt": "Order these statements from the most specific detail to the most general claim.",
+            "steps": [
+              "People run faster in games than they do after a hat",
+              "Running is not what makes chasing a hat unpleasant",
+              "Chasing a hat is unpleasant only because of how we think of it",
+              "Most daily annoyances depend on our point of view"
+            ],
+            "why": "The last one is the thesis. Each of the others is a step toward it."
+          }
+        ],
+        "takeaway": "Ask which claim all the others are working for."
+      },
+      {
+        "id": "write-it",
+        "title": "Write one that needs a defense.",
+        "conceptTitle": "Write one that needs a defense.",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Does it earn the point?",
+            "prompt": "The prompt asks if schools should give letter grades.",
+            "bins": [
+              "Earns it",
+              "Does not earn it"
+            ],
+            "items": [
+              {
+                "text": "Schools should replace letter grades with written comments, because comments tell students what to do next.",
+                "bin": 0,
+                "why": "It takes a side and gives a reason."
+              },
+              {
+                "text": "Schools have used letter grades for more than a hundred years.",
+                "bin": 1,
+                "why": "It is a fact."
+              },
+              {
+                "text": "There are many opinions about letter grades.",
+                "bin": 1,
+                "why": "It takes no side."
+              },
+              {
+                "text": "Letter grades are flawed, but they are fairer than comments, which depend on a teacher’s mood.",
+                "bin": 0,
+                "why": "It weighs both and still chooses."
+              },
+              {
+                "text": "This essay will discuss whether schools should give letter grades.",
+                "bin": 1,
+                "why": "It announces a topic."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Do not only repeat the prompt",
+            "text": "If the prompt says “argue your position on letter grades,” then “I have a position on letter grades” earns nothing. Neither does the prompt with “I agree” in front of it. Say what you think and why."
+          }
+        ],
+        "takeaway": "Take a side that a sensible person could question."
+      },
+      {
+        "id": "preview",
+        "title": "A thesis can be a map.",
+        "conceptTitle": "A thesis can be a map.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A thesis may hint at how the essay will be built. This is allowed and often helpful, but it is not required."
+          },
+          {
+            "type": "table",
+            "caption": "Three theses for one essay",
+            "columns": [
+              "Thesis",
+              "What it previews"
+            ],
+            "rows": [
+              [
+                "Boredom is worth keeping.",
+                "Nothing yet, but it can be defended"
+              ],
+              [
+                "Boredom is worth keeping, because it makes us choose.",
+                "One main reason"
+              ],
+              [
+                "Though it is unpleasant, boredom is worth keeping: it makes us choose, and it lets us think.",
+                "A concession and two reasons, in that order"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "If you give a map, follow it",
+            "text": "When a thesis names two reasons, the essay should give both, in the same order. If your ideas change while you write, go back and change the thesis."
+          }
+        ],
+        "takeaway": "The order of the thesis should be the order of the essay."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Write now",
+        "title": "Fix three theses",
+        "body": "Prompt: Should cities make public transportation free? Three students wrote: (1) “Many cities have buses and trains.” (2) “Free transportation has good and bad sides.” (3) “Cities should definitely make public transportation free because it would be good.”",
+        "transferQuestion": "Improve the one that is closest to working.",
+        "feedback": "The third is closest, because it takes a side. Its reason is empty. One revision: “Cities should make public transportation free, because fares keep the people who need jobs most from reaching them.”"
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "exam",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "One claim that all the others work for. Find it in what you read, and state it in what you write.",
+    "minutes": 8,
+    "learningGoals": [
+      "3.B (CLE-1) Identify and describe the overarching thesis of an argument, and any indication it provides of the argument’s structure.",
+      "4.B (CLE-1) Write a thesis statement that requires proof or defense and that may preview the structure of the argument."
+    ],
+    "bigIdea": "A thesis is a promise. The rest of the essay keeps it.",
+    "context": "The thesis is worth one of the six points on every essay. It is the easiest point to earn and one of the easiest to miss."
+  },
+  "bankPath": "lang/banks/lang-2-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP English Language and Composition Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-english-language-and-composition-course-and-exam-description.pdf",
+      "note": "Units, skills, and essential knowledge."
+    },
+    {
+      "id": "exam",
+      "label": "College Board: AP English Language and Composition Exam page",
+      "url": "https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam",
+      "note": "Question counts, timing, and the three essays."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP English Language Unit 2 review",
+      "url": "https://fiveable.me/ap-lang/unit-2",
+      "note": "Checked for coverage of audience, strategic evidence, and thesis statements."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP English Language claims and evidence cheat sheet",
+      "url": "https://www.albert.io/blog/?p=132117",
+      "note": "Checked for what makes a thesis defensible and for exam tips."
+    }
+  ],
+  "assets": {}
+}

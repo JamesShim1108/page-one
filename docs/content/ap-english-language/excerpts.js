@@ -60,6 +60,60 @@ export const excerpts = {
     text: "The desire of the schoolteachers for a completer professional training, and their aspiration toward the 'professional' spirit in their work, have led them more and more to turn to us for light on fundamental principles. And in these few hours which we are to spend together you look to me, I am sure, for information concerning the mind's operations, which may enable you to labor more easily and effectively in the several schoolrooms over which you preside.\n\nFar be it from me to disclaim for psychology all title to such hopes. Psychology ought certainly to give the teacher radical help. And yet I confess that, acquainted as I am with the height of some of your expectations, I feel a little anxious lest, at the end of these simple talks of mine, not a few of you may experience some disappointment at the net results.",
     note: "“Us” means psychologists. “Radical” here means deep or basic. “Lest” means “for fear that.”",
   },
+  washingtonAtlanta: {
+    id: "washington-atlanta-loyalty",
+    type: "source",
+    sourceType: "primary",
+    kind: "Speech",
+    source:
+      "CED Unit 2, skill 1.B: explain how an argument shows an understanding of an audience",
+    ced_review: "pending",
+    attribution:
+      "Booker T. Washington, the head of a school for Black students in Alabama, speaking in Atlanta, Georgia, in 1895 at a fair that promoted Southern business. The audience was mostly white. In this part, he asks white employers to hire Black Southerners instead of immigrants.",
+    citation:
+      "Booker T. Washington, Up from Slavery (New York, 1901), chap. 14. Project Gutenberg eBook #2376.",
+    text: "Cast down your bucket among these people who have, without strikes and labour wars, tilled your fields, cleared your forests, builded your railroads and cities, and brought forth treasures from the bowels of the earth, and helped make possible this magnificent representation of the progress of the South. . . . As we have proved our loyalty to you in the past, nursing your children, watching by the sick-bed of your mothers and fathers, and often following them with tear-dimmed eyes to their graves, so in the future, in our humble way, we shall stand by you with a devotion that no foreigner can approach . . . .",
+    note: "“Cast down your bucket” means “use what is already near you.” “This magnificent representation” is the fair. Some Black leaders, such as W. E. B. Du Bois, later said that the speech gave up too much.",
+  },
+  jamesArt: {
+    id: "james-talks-art",
+    type: "source",
+    sourceType: "primary",
+    kind: "Lecture",
+    source: "CED Unit 2, skill 3.B: identify and describe an overarching thesis",
+    ced_review: "pending",
+    attribution:
+      "William James, a psychologist and Harvard professor, speaking to schoolteachers, published in 1899",
+    citation:
+      "William James, Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals (New York, 1899), chap. 1. Project Gutenberg eBook #16287.",
+    text: "I say moreover that you make a great, a very great mistake, if you think that psychology, being the science of the mind's laws, is something from which you can deduce definite programmes and schemes and methods of instruction for immediate schoolroom use. Psychology is a science, and teaching is an art; and sciences never generate arts directly out of themselves. An intermediary inventive mind must make the application, by using its originality. The science of logic never made a man reason rightly, and the science of ethics (if there be such a thing) never made a man behave rightly. The most such sciences can do is to help us to catch ourselves up and check ourselves, if we start to reason or to behave wrongly . . . .",
+    note: "“Deduce” means work out. “Ethics” is the study of right and wrong.",
+  },
+  chestertonHat: {
+    id: "chesterton-hat",
+    type: "source",
+    sourceType: "primary",
+    kind: "Essay",
+    source: "CED Unit 2, skill 3.B: identify and describe an overarching thesis",
+    ced_review: "pending",
+    attribution:
+      "G. K. Chesterton, an English journalist, in an essay for newspaper readers, collected in a book in 1908",
+    citation:
+      "G. K. Chesterton, “On Running After One’s Hat,” in All Things Considered (London, 1908). Project Gutenberg eBook #11505.",
+    text: "But in the case of all such annoyances, as I have said, everything depends upon the emotional point of view. You can safely apply the test to almost every one of the things that are currently talked of as the typical nuisance of daily life.\n\nFor instance, there is a current impression that it is unpleasant to have to run after one's hat. Why should it be unpleasant to the well-ordered and pious mind? Not merely because it is running, and running exhausts one. The same people run much faster in games and sports. . . . There is an idea that it is humiliating to run after one's hat; and when people say it is humiliating they mean that it is comic. It certainly is comic; but man is a very comic creature, and most of the things he does are comic--eating, for instance.",
+    note: "“A current impression” is a common belief.",
+  },
+  draftLibrary: {
+    id: "original-draft-library",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 2, skills 2.B and 4.A: write for an audience, and choose evidence",
+    ced_review: "pending",
+    attribution:
+      "A draft of a letter by a student who wants the town council to keep the library open on Sundays. The council has said that its main worry is cost. The student, the town, and the numbers are made up for practice.",
+    text: "(1) I am writing about the library’s Sunday hours. (2) I love the library, and I have gone there since I was four. (3) Last year, 212 people came on an average Sunday, more than on any weekday. (4) If the council closes it, that will prove that you do not care about children. (5) The library also has a very nice fish tank.",
+  },
   draftGarden: {
     id: "original-draft-garden",
     type: "source",

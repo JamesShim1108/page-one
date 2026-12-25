@@ -211,6 +211,14 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["james-talks.txt"],
     label: "Project Gutenberg #16287 (William James, Talks to Teachers on Psychology)",
   },
+  "washington-atlanta-": {
+    files: ["washington-slavery.txt"],
+    label: "Project Gutenberg #2376 (Booker T. Washington, Up from Slavery)",
+  },
+  "chesterton-": {
+    files: ["chesterton-things.txt"],
+    label: "Project Gutenberg #11505 (G. K. Chesterton, All Things Considered)",
+  },
   "chopin-": {
     files: ["chopin-awakening-stories.txt"],
     label:

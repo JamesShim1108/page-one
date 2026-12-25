@@ -72,11 +72,15 @@ export const lesson = build("2.1", {
         ),
         table(
           "The three formulas",
-          ["Density", "People", "Land", "What it tells you"],
+          ["Density", "Divide", "What it tells you"],
           [
-            ["Arithmetic", "All", "All", "How spread out people are"],
-            ["Physiological", "All", "Arable", "How much pressure there is on farmland"],
-            ["Agricultural", "Farmers", "Arable", "How much labor farming takes"],
+            ["Arithmetic", "All people ÷ all land", "How spread out people are"],
+            [
+              "Physiological",
+              "All people ÷ arable land",
+              "How much pressure there is on farmland",
+            ],
+            ["Agricultural", "Farmers ÷ arable land", "How much labor farming takes"],
           ],
         ),
         "Arable land is land that can be used to grow crops.",

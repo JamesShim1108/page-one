@@ -1,0 +1,610 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-2",
+    "courseId": "lang",
+    "number": 2,
+    "title": "Knowing Your Audience and Writing a Thesis",
+    "period": "Skills 1.B, 2.B, 3.A, 3.B, 4.A, and 4.B",
+    "status": "ready",
+    "description": "Learn how writers use what an audience believes, how they choose evidence for it, and how a thesis holds everything together.",
+    "quizzes": [
+      {
+        "id": "lang-2-practice",
+        "courseId": "lang",
+        "unitId": "lang-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q09"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q09"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-2-1-quiz",
+        "title": "Writing for What an Audience Believes topic quiz"
+      },
+      {
+        "id": "lang-2-2-quiz",
+        "title": "Choosing Evidence with a Purpose topic quiz"
+      },
+      {
+        "id": "lang-2-3-quiz",
+        "title": "The Thesis topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-2-1",
+      "courseId": "lang",
+      "unitId": "lang-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Writing for What an Audience Believes",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Find out what your readers already care about, and begin there."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-2-frq-1",
+        "title": "Washington reads the room",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-2-frq-2",
+        "title": "Should we ever be told what not to do?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-2-1",
+    "courseId": "lang",
+    "unitId": "lang-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Writing for What an Audience Believes",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Find out what your readers already care about, and begin there."
+  },
+  "framework": null,
+  "contentRevision": "fb30a4f3bcc12e71",
+  "questions": [
+    {
+      "id": "lang-2-1-q01",
+      "topicId": "lang-2-1",
+      "concept": "appeals",
+      "difficulty": "easy",
+      "skill": "situation-reading",
+      "prompt": "“I have flown planes for 22 years, and I would not board this one.” Which appeal is the strongest here?",
+      "choices": [
+        "Logos",
+        "Ethos",
+        "Pathos",
+        "Exigence"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The years of experience give us a reason to trust the speaker.",
+      "choiceExplanations": [
+        "No data or chain of reasoning is given.",
+        "The years of experience give us a reason to trust the speaker.",
+        "It may cause fear, but it works because of who is speaking.",
+        "This is part of the rhetorical situation and not an appeal."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Take away “for 22 years,” and see what is left.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-2-1-q02",
+      "topicId": "lang-2-1",
+      "concept": "know-them",
+      "difficulty": "easy",
+      "skill": "situation-reading",
+      "prompt": "What is common ground in an argument?",
+      "choices": [
+        "A fact that nobody has heard before",
+        "The place where a speech is given",
+        "The weakest point of the case that the other side makes",
+        "A belief that the writer and the audience share"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It gives the argument a place to start that no one will reject.",
+      "choiceExplanations": [
+        "New facts may help, but this is not what the term means.",
+        "This belongs to the context.",
+        "This is something to attack and not to share.",
+        "It gives the argument a place to start that no one will reject."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "“Common” means shared.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-2-1-q03",
+      "topicId": "lang-2-1",
+      "concept": "know-them",
+      "difficulty": "easy",
+      "skill": "situation-writing",
+      "prompt": "A student wants a store owner to put up a bicycle rack. Which reason best fits the owner’s needs?",
+      "choices": [
+        "More customers will be able to stop and shop.",
+        "Bicycles are fun to ride on sunny afternoons.",
+        "The student has always wanted a place to park.",
+        "Bicycles were invented in the nineteenth century."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A store owner needs sales, so the reason has to lead there.",
+      "choiceExplanations": [
+        "A store owner needs sales, so the reason has to lead there.",
+        "This matters to riders and not to a store.",
+        "This is the student’s need.",
+        "This is a fact with no link to the owner."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask what the audience wants, and not what the writer wants.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    },
+    {
+      "id": "lang-2-1-q04",
+      "topicId": "lang-2-1",
+      "concept": "watch-one",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "Why does Washington mention that Black workers have worked “without strikes and labour wars”?",
+      "choices": [
+        "To show that he plans to lead a strike",
+        "To complain that they have been paid too little",
+        "To appeal to employers who want steady, peaceful labor",
+        "To remind the audience of a strike in which he took part"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Employers in the 1890s feared strikes, so he names a benefit that they would value.",
+      "choiceExplanations": [
+        "He offers the reverse as a promise.",
+        "He does not raise the subject of pay here.",
+        "Employers in the 1890s feared strikes, so he names a benefit that they would value.",
+        "Nothing suggests that he did."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what this audience was worried about.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "washington-atlanta-loyalty",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 2, skill 1.B: explain how an argument shows an understanding of an audience",
+          "ced_review": "pending",
+          "attribution": "Booker T. Washington, the head of a school for Black students in Alabama, speaking in Atlanta, Georgia, in 1895 at a fair that promoted Southern business. The audience was mostly white. In this part, he asks white employers to hire Black Southerners instead of immigrants.",
+          "citation": "Booker T. Washington, Up from Slavery (New York, 1901), chap. 14. Project Gutenberg eBook #2376.",
+          "text": "Cast down your bucket among these people who have, without strikes and labour wars, tilled your fields, cleared your forests, builded your railroads and cities, and brought forth treasures from the bowels of the earth, and helped make possible this magnificent representation of the progress of the South. . . . As we have proved our loyalty to you in the past, nursing your children, watching by the sick-bed of your mothers and fathers, and often following them with tear-dimmed eyes to their graves, so in the future, in our humble way, we shall stand by you with a devotion that no foreigner can approach . . . .",
+          "note": "“Cast down your bucket” means “use what is already near you.” “This magnificent representation” is the fair. Some Black leaders, such as W. E. B. Du Bois, later said that the speech gave up too much."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-2-1-q05",
+      "topicId": "lang-2-1",
+      "concept": "watch-one",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "What is the main effect of the images of nursing children and sitting by sick-beds?",
+      "choices": [
+        "They prove that Washington was trained as a doctor.",
+        "They warn the audience about the spread of disease.",
+        "They show that the audience has been unkind to its own families.",
+        "They call up feelings of trust and debt toward Black Southerners."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Listeners may remember people who cared for their own families, and feel that loyalty should be returned.",
+      "choiceExplanations": [
+        "He speaks of what his people have done.",
+        "Illness is mentioned only to show care.",
+        "This would insult the people whom he hopes to win over.",
+        "Listeners may remember people who cared for their own families, and feel that loyalty should be returned."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Name the feeling, and then what it might lead them to do.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "washington-atlanta-loyalty",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 2, skill 1.B: explain how an argument shows an understanding of an audience",
+          "ced_review": "pending",
+          "attribution": "Booker T. Washington, the head of a school for Black students in Alabama, speaking in Atlanta, Georgia, in 1895 at a fair that promoted Southern business. The audience was mostly white. In this part, he asks white employers to hire Black Southerners instead of immigrants.",
+          "citation": "Booker T. Washington, Up from Slavery (New York, 1901), chap. 14. Project Gutenberg eBook #2376.",
+          "text": "Cast down your bucket among these people who have, without strikes and labour wars, tilled your fields, cleared your forests, builded your railroads and cities, and brought forth treasures from the bowels of the earth, and helped make possible this magnificent representation of the progress of the South. . . . As we have proved our loyalty to you in the past, nursing your children, watching by the sick-bed of your mothers and fathers, and often following them with tear-dimmed eyes to their graves, so in the future, in our humble way, we shall stand by you with a devotion that no foreigner can approach . . . .",
+          "note": "“Cast down your bucket” means “use what is already near you.” “This magnificent representation” is the fair. Some Black leaders, such as W. E. B. Du Bois, later said that the speech gave up too much."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-2-1-q06",
+      "topicId": "lang-2-1",
+      "concept": "watch-one",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "The phrase “a devotion that no foreigner can approach” suggests that Washington believes which of the following about his audience?",
+      "choices": [
+        "Many of its members have recently come from other countries.",
+        "Some of its members distrust immigrant workers.",
+        "Most of its members have never hired anyone.",
+        "All of its members already agree with him."
+      ],
+      "correctAnswer": 1,
+      "explanation": "He sets Black Southerners, whom the audience knows, against strangers, whom it may fear.",
+      "choiceExplanations": [
+        "Then the phrase would offend them.",
+        "He sets Black Southerners, whom the audience knows, against strangers, whom it may fear.",
+        "He speaks to them as employers.",
+        "He is working hard to persuade them."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A comparison shows what a writer thinks the audience prefers.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "washington-atlanta-loyalty",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 2, skill 1.B: explain how an argument shows an understanding of an audience",
+          "ced_review": "pending",
+          "attribution": "Booker T. Washington, the head of a school for Black students in Alabama, speaking in Atlanta, Georgia, in 1895 at a fair that promoted Southern business. The audience was mostly white. In this part, he asks white employers to hire Black Southerners instead of immigrants.",
+          "citation": "Booker T. Washington, Up from Slavery (New York, 1901), chap. 14. Project Gutenberg eBook #2376.",
+          "text": "Cast down your bucket among these people who have, without strikes and labour wars, tilled your fields, cleared your forests, builded your railroads and cities, and brought forth treasures from the bowels of the earth, and helped make possible this magnificent representation of the progress of the South. . . . As we have proved our loyalty to you in the past, nursing your children, watching by the sick-bed of your mothers and fathers, and often following them with tear-dimmed eyes to their graves, so in the future, in our humble way, we shall stand by you with a devotion that no foreigner can approach . . . .",
+          "note": "“Cast down your bucket” means “use what is already near you.” “This magnificent representation” is the fair. Some Black leaders, such as W. E. B. Du Bois, later said that the speech gave up too much."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-2-1-q07",
+      "topicId": "lang-2-1",
+      "concept": "know-them",
+      "difficulty": "medium",
+      "skill": "situation-writing",
+      "prompt": "Which sentence of the draft best answers the council’s main worry?",
+      "choices": [
+        "Sentence 3",
+        "Sentence 1",
+        "Sentence 2",
+        "Sentence 5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "If more people come on Sundays than on weekdays, then the money for Sundays is well spent.",
+      "choiceExplanations": [
+        "If more people come on Sundays than on weekdays, then the money for Sundays is well spent.",
+        "This names the subject and gives no reason.",
+        "This is about the writer’s feelings.",
+        "This does not matter to the council’s decision."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The council worries about cost. Which sentence helps it to judge what it gets for the money?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-library",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 2, skills 2.B and 4.A: write for an audience, and choose evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a letter by a student who wants the town council to keep the library open on Sundays. The council has said that its main worry is cost. The student, the town, and the numbers are made up for practice.",
+          "text": "(1) I am writing about the library’s Sunday hours. (2) I love the library, and I have gone there since I was four. (3) Last year, 212 people came on an average Sunday, more than on any weekday. (4) If the council closes it, that will prove that you do not care about children. (5) The library also has a very nice fish tank."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    },
+    {
+      "id": "lang-2-1-q08",
+      "topicId": "lang-2-1",
+      "concept": "know-them",
+      "difficulty": "medium",
+      "skill": "situation-writing",
+      "prompt": "Why is sentence 4 a poor choice for this audience?",
+      "choices": [
+        "It uses words that the council will not understand.",
+        "It gives too many numbers and dates for a short letter.",
+        "It accuses the people whom the writer wants to persuade.",
+        "It does not make clear how the writer feels."
+      ],
+      "correctAnswer": 2,
+      "explanation": "People who feel insulted defend themselves and stop listening.",
+      "choiceExplanations": [
+        "The words are simple.",
+        "It gives none.",
+        "People who feel insulted defend themselves and stop listening.",
+        "It makes this very clear."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Read it as if you were on the council.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-library",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 2, skills 2.B and 4.A: write for an audience, and choose evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a letter by a student who wants the town council to keep the library open on Sundays. The council has said that its main worry is cost. The student, the town, and the numbers are made up for practice.",
+          "text": "(1) I am writing about the library’s Sunday hours. (2) I love the library, and I have gone there since I was four. (3) Last year, 212 people came on an average Sunday, more than on any weekday. (4) If the council closes it, that will prove that you do not care about children. (5) The library also has a very nice fish tank."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    },
+    {
+      "id": "lang-2-1-q09",
+      "topicId": "lang-2-1",
+      "concept": "appeals",
+      "difficulty": "hard",
+      "skill": "situation-writing",
+      "prompt": "The writer wants to revise sentence 4 so that it appeals to a value the council shares. Which is best?",
+      "choices": [
+        "Everyone knows that closing the library is wrong.",
+        "We all want children to have a safe place to go on Sunday.",
+        "The council should be ashamed of even thinking about closing it.",
+        "I will be very upset if the library is closed on Sundays."
+      ],
+      "correctAnswer": 1,
+      "explanation": "“We all want” puts the writer and the council on the same side.",
+      "choiceExplanations": [
+        "This claims agreement instead of building it.",
+        "“We all want” puts the writer and the council on the same side.",
+        "This is another attack.",
+        "This is about the writer’s own feelings."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for common ground.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-library",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 2, skills 2.B and 4.A: write for an audience, and choose evidence",
+          "ced_review": "pending",
+          "attribution": "A draft of a letter by a student who wants the town council to keep the library open on Sundays. The council has said that its main worry is cost. The student, the town, and the numbers are made up for practice.",
+          "text": "(1) I am writing about the library’s Sunday hours. (2) I love the library, and I have gone there since I was four. (3) Last year, 212 people came on an average Sunday, more than on any weekday. (4) If the council closes it, that will prove that you do not care about children. (5) The library also has a very nice fish tank."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    },
+    {
+      "id": "lang-2-1-q10",
+      "topicId": "lang-2-1",
+      "concept": "watch-one",
+      "difficulty": "hard",
+      "skill": "situation-reading",
+      "prompt": "Which sentence would be the best commentary on the passage in a rhetorical analysis?",
+      "choices": [
+        "Washington uses ethos, pathos, and logos to appeal to the audience.",
+        "Washington was born into slavery and later became the head of a school.",
+        "Washington should not have flattered people who denied his rights.",
+        "By recalling shared grief, Washington asks listeners to see workers as family."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It names a choice, says what it does to this audience, and links it to his purpose.",
+      "choiceExplanations": [
+        "This could be said of nearly any speech.",
+        "This is background.",
+        "This judges him and does not explain how the speech works.",
+        "It names a choice, says what it does to this audience, and links it to his purpose."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a choice and an effect on particular people.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "washington-atlanta-loyalty",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 2, skill 1.B: explain how an argument shows an understanding of an audience",
+          "ced_review": "pending",
+          "attribution": "Booker T. Washington, the head of a school for Black students in Alabama, speaking in Atlanta, Georgia, in 1895 at a fair that promoted Southern business. The audience was mostly white. In this part, he asks white employers to hire Black Southerners instead of immigrants.",
+          "citation": "Booker T. Washington, Up from Slavery (New York, 1901), chap. 14. Project Gutenberg eBook #2376.",
+          "text": "Cast down your bucket among these people who have, without strikes and labour wars, tilled your fields, cleared your forests, builded your railroads and cities, and brought forth treasures from the bowels of the earth, and helped make possible this magnificent representation of the progress of the South. . . . As we have proved our loyalty to you in the past, nursing your children, watching by the sick-bed of your mothers and fathers, and often following them with tear-dimmed eyes to their graves, so in the future, in our humble way, we shall stand by you with a devotion that no foreigner can approach . . . .",
+          "note": "“Cast down your bucket” means “use what is already near you.” “This magnificent representation” is the fair. Some Black leaders, such as W. E. B. Du Bois, later said that the speech gave up too much."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-2-1-quick",
+      "courseId": "lang",
+      "unitId": "lang-2",
+      "topicId": "lang-2-1",
+      "title": "Topic 2.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-2-1-q01",
+        "lang-2-1-q02",
+        "lang-2-1-q03"
+      ]
+    },
+    {
+      "id": "lang-2-1-quiz",
+      "courseId": "lang",
+      "unitId": "lang-2",
+      "topicId": "lang-2-1",
+      "title": "Writing for What an Audience Believes topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-2-1-q04",
+        "lang-2-1-q05",
+        "lang-2-1-q06",
+        "lang-2-1-q07",
+        "lang-2-1-q08",
+        "lang-2-1-q09",
+        "lang-2-1-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "know-them": {
+      "id": "know-them",
+      "title": "Beliefs, values, needs.",
+      "section": "know-them",
+      "topicId": "lang-2-1"
+    },
+    "appeals": {
+      "id": "appeals",
+      "title": "Three ways to reach people.",
+      "section": "appeals",
+      "topicId": "lang-2-1"
+    },
+    "watch-one": {
+      "id": "watch-one",
+      "title": "Watch a speaker read the room.",
+      "section": "watch-one",
+      "topicId": "lang-2-1"
+    }
+  },
+  "assets": {}
+}

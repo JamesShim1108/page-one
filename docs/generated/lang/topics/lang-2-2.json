@@ -1,0 +1,418 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-2",
+    "courseId": "lang",
+    "number": 2,
+    "title": "Knowing Your Audience and Writing a Thesis",
+    "period": "Skills 1.B, 2.B, 3.A, 3.B, 4.A, and 4.B",
+    "status": "ready",
+    "description": "Learn how writers use what an audience believes, how they choose evidence for it, and how a thesis holds everything together.",
+    "quizzes": [
+      {
+        "id": "lang-2-practice",
+        "courseId": "lang",
+        "unitId": "lang-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q09"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q09"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-2-1-quiz",
+        "title": "Writing for What an Audience Believes topic quiz"
+      },
+      {
+        "id": "lang-2-2-quiz",
+        "title": "Choosing Evidence with a Purpose topic quiz"
+      },
+      {
+        "id": "lang-2-3-quiz",
+        "title": "The Thesis topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-2-1",
+      "courseId": "lang",
+      "unitId": "lang-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Writing for What an Audience Believes",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Find out what your readers already care about, and begin there."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-2-frq-1",
+        "title": "Washington reads the room",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-2-frq-2",
+        "title": "Should we ever be told what not to do?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-2-2",
+    "courseId": "lang",
+    "unitId": "lang-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Choosing Evidence with a Purpose",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Evidence is not a pile. Each piece has a job, and you should know what it is."
+  },
+  "framework": null,
+  "contentRevision": "e6ee1e053f1d2810",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "lang-2-2",
+    "courseId": "lang",
+    "unitId": "lang-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Choosing Evidence with a Purpose",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Read like a writer.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "lang-2-2-relevant-evidence",
+        "topicId": "lang-2-2",
+        "term": "Relevant evidence",
+        "definition": "Evidence that bears directly on the claim."
+      },
+      {
+        "id": "lang-2-2-sufficient-evidence",
+        "topicId": "lang-2-2",
+        "term": "Sufficient evidence",
+        "definition": "Evidence that is strong enough, and that there is enough of, to support a claim."
+      },
+      {
+        "id": "lang-2-2-credibility",
+        "topicId": "lang-2-2",
+        "term": "Credibility",
+        "definition": "The quality of being believed or trusted."
+      },
+      {
+        "id": "lang-2-2-illustrate",
+        "topicId": "lang-2-2",
+        "term": "Illustrate",
+        "definition": "To show what an idea looks like through a case or a picture."
+      },
+      {
+        "id": "lang-2-2-amplify",
+        "topicId": "lang-2-2",
+        "term": "Amplify",
+        "definition": "To make a point seem larger or more important."
+      }
+    ],
+    "sections": [
+      {
+        "id": "jobs",
+        "title": "What evidence can do.",
+        "conceptTitle": "What evidence can do.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Six jobs for evidence",
+            "columns": [
+              "Job",
+              "Example, in an essay on noise"
+            ],
+            "rows": [
+              [
+                "Illustrate",
+                "A day in the life of a nurse who lives by an airport"
+              ],
+              [
+                "Clarify",
+                "“Sixty decibels is about as loud as conversation”"
+              ],
+              [
+                "Set a mood",
+                "Rain on a roof, before the highway was built"
+              ],
+              [
+                "Give an example",
+                "One city that moved its truck route"
+              ],
+              [
+                "Associate",
+                "Noise is to sleep what smoke is to breath"
+              ],
+              [
+                "Amplify",
+                "And it is not one night, but every night, for years"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "What is it doing?",
+            "prompt": "Choose the main job.",
+            "bins": [
+              "Clarify",
+              "Illustrate",
+              "Amplify"
+            ],
+            "items": [
+              {
+                "text": "“An acre is a little smaller than a football field.”",
+                "bin": 0,
+                "why": "It makes a hard idea easy to picture."
+              },
+              {
+                "text": "“Take Rosa, who has worked two jobs since she was sixteen.”",
+                "bin": 1,
+                "why": "One person shows what the idea looks like in life."
+              },
+              {
+                "text": "“Not ten families. Not a hundred. Eleven thousand.”",
+                "bin": 2,
+                "why": "It makes the point grow."
+              },
+              {
+                "text": "“A ‘living wage’ means enough for food, rent, and a bus pass.”",
+                "bin": 0,
+                "why": "It explains a term."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Before you add evidence, finish the sentence “I am using this to…”"
+      },
+      {
+        "id": "right-fit",
+        "title": "Relevant, strong, and enough.",
+        "conceptTitle": "Relevant, strong, and enough.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Three tests",
+            "columns": [
+              "Test",
+              "Ask",
+              "Fails when"
+            ],
+            "rows": [
+              [
+                "Relevant",
+                "Does it prove this claim?",
+                "It is true but about something else"
+              ],
+              [
+                "Credible",
+                "Would this audience trust it?",
+                "The source has something to sell"
+              ],
+              [
+                "Sufficient",
+                "Is there enough?",
+                "One case has to stand for thousands"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Good evidence does three things at once. It makes the reasoning stronger, it connects with what the audience feels and values, and it makes the writer seem fair and well informed."
+          },
+          {
+            "type": "callout",
+            "title": "Sufficient does not mean a lot",
+            "text": "Three strong pieces that you explain are better than eight that you only list. Quality counts as well as quantity."
+          }
+        ],
+        "takeaway": "True is not enough. It has to be relevant, credible, and sufficient."
+      },
+      {
+        "id": "see-it",
+        "title": "A writer who chooses with care.",
+        "conceptTitle": "A writer who chooses with care.",
+        "blocks": [
+          {
+            "id": "james-talks-art",
+            "type": "source",
+            "sourceType": "primary",
+            "kind": "Lecture",
+            "source": "CED Unit 2, skill 3.B: identify and describe an overarching thesis",
+            "ced_review": "pending",
+            "attribution": "William James, a psychologist and Harvard professor, speaking to schoolteachers, published in 1899",
+            "citation": "William James, Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals (New York, 1899), chap. 1. Project Gutenberg eBook #16287.",
+            "text": "I say moreover that you make a great, a very great mistake, if you think that psychology, being the science of the mind's laws, is something from which you can deduce definite programmes and schemes and methods of instruction for immediate schoolroom use. Psychology is a science, and teaching is an art; and sciences never generate arts directly out of themselves. An intermediary inventive mind must make the application, by using its originality. The science of logic never made a man reason rightly, and the science of ethics (if there be such a thing) never made a man behave rightly. The most such sciences can do is to help us to catch ourselves up and check ourselves, if we start to reason or to behave wrongly . . . .",
+            "note": "“Deduce” means work out. “Ethics” is the study of right and wrong."
+          },
+          {
+            "type": "paragraph",
+            "text": "James could have quoted a study. Instead he uses two short examples: logic never made anyone reason rightly, and ethics never made anyone behave rightly. His listeners do not need to look these up. They can test them against people they know."
+          },
+          {
+            "type": "paragraph",
+            "text": "The examples also do a second job. Nobody laughs at logic for this, so the teachers can accept that psychology has limits without thinking less of it, or of him."
+          },
+          {
+            "type": "callout",
+            "title": "Ask why this and not that",
+            "text": "When you analyze evidence, imagine what else the writer could have used. The difference between the two shows you the choice."
+          }
+        ],
+        "takeaway": "Say what the evidence does for this audience."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Try it",
+        "title": "Three readers, three pieces of evidence",
+        "body": "Claim: our town should plant more trees. You have a study of summer temperatures, a photograph of the main street in 1920, and the price that the town paid last year for heat-related ambulance calls.",
+        "transferQuestion": "Which would you use first for the mayor, for older residents, and for a science teacher?",
+        "feedback": "One good answer: the ambulance costs for the mayor, who thinks about the budget; the photograph for older residents, who may remember the trees; and the study for the science teacher, who will ask how you know. You could defend another match if you explained it."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Evidence is not a pile. Each piece has a job, and you should know what it is.",
+    "minutes": 7,
+    "learningGoals": [
+      "3.A (CLE-1) Identify and explain claims and evidence within an argument.",
+      "4.A (CLE-1) Develop a paragraph that includes a claim and evidence supporting the claim."
+    ],
+    "bigIdea": "Do not ask only if the evidence is true. Ask what it does for this reader at this point.",
+    "context": "Topic 1.2 named kinds of evidence. This topic asks how to choose among them."
+  },
+  "bankPath": "lang/banks/lang-2-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP English Language and Composition Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-english-language-and-composition-course-and-exam-description.pdf",
+      "note": "Units, skills, and essential knowledge."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP English Language Unit 2 review",
+      "url": "https://fiveable.me/ap-lang/unit-2",
+      "note": "Checked for coverage of audience, strategic evidence, and thesis statements."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP English Language claims and evidence cheat sheet",
+      "url": "https://www.albert.io/blog/?p=132117",
+      "note": "Checked for what makes a thesis defensible and for exam tips."
+    }
+  ],
+  "assets": {}
+}

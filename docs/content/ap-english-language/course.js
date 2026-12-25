@@ -8,7 +8,7 @@ export const course = {
   title: "AP English Language and Composition",
   shortTitle: "AP English Language",
   description:
-    "Read real arguments, see how they work on an audience, and write your own. Unit 1 is ready, and eight more units are on the way.",
+    "Read real arguments, see how they work on an audience, and write your own. Units 1 and 2 are ready, and seven more units are on the way.",
   status: "ready",
   period: "Reading and writing arguments",
   subject: "English",

@@ -1,0 +1,574 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-2",
+    "courseId": "lang",
+    "number": 2,
+    "title": "Knowing Your Audience and Writing a Thesis",
+    "period": "Skills 1.B, 2.B, 3.A, 3.B, 4.A, and 4.B",
+    "status": "ready",
+    "description": "Learn how writers use what an audience believes, how they choose evidence for it, and how a thesis holds everything together.",
+    "quizzes": [
+      {
+        "id": "lang-2-practice",
+        "courseId": "lang",
+        "unitId": "lang-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q09"
+            ]
+          },
+          {
+            "topicId": "lang-2-2",
+            "questionIds": [
+              "lang-2-2-q09"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q08"
+            ]
+          },
+          {
+            "topicId": "lang-2-1",
+            "questionIds": [
+              "lang-2-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-2-3",
+            "questionIds": [
+              "lang-2-3-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-2-1-quiz",
+        "title": "Writing for What an Audience Believes topic quiz"
+      },
+      {
+        "id": "lang-2-2-quiz",
+        "title": "Choosing Evidence with a Purpose topic quiz"
+      },
+      {
+        "id": "lang-2-3-quiz",
+        "title": "The Thesis topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-2-1",
+      "courseId": "lang",
+      "unitId": "lang-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Writing for What an Audience Believes",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Find out what your readers already care about, and begin there."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-2-frq-1",
+        "title": "Washington reads the room",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-2-frq-2",
+        "title": "Should we ever be told what not to do?",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-2-3",
+    "courseId": "lang",
+    "unitId": "lang-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "The Thesis",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "One claim that all the others work for. Find it in what you read, and state it in what you write."
+  },
+  "framework": null,
+  "contentRevision": "cd3affd7e75dc109",
+  "questions": [
+    {
+      "id": "lang-2-3-q01",
+      "topicId": "lang-2-3",
+      "concept": "find-it",
+      "difficulty": "easy",
+      "skill": "claims-reading",
+      "prompt": "What is the thesis of an argument?",
+      "choices": [
+        "The first sentence of the text",
+        "The most surprising piece of evidence",
+        "The main claim that the rest supports",
+        "The question that the writer asks"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Every other claim and piece of evidence is there to defend it.",
+      "choiceExplanations": [
+        "It may come first, but it does not have to.",
+        "Evidence supports a thesis.",
+        "Every other claim and piece of evidence is there to defend it.",
+        "A question may lead to a thesis, but it is not one."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for its job, and not its place.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-2-3-q02",
+      "topicId": "lang-2-3",
+      "concept": "write-it",
+      "difficulty": "easy",
+      "skill": "claims-writing",
+      "prompt": "Which would earn the thesis point on an essay about whether zoos should exist?",
+      "choices": [
+        "Zoos should exist only if they protect species that are in danger.",
+        "Zoos can be found in nearly every large city.",
+        "In this essay, I will write about zoos, animals, and the people who visit them.",
+        "People have strong feelings about zoos."
+      ],
+      "correctAnswer": 0,
+      "explanation": "It takes a clear position with a condition, and someone could argue against it.",
+      "choiceExplanations": [
+        "It takes a clear position with a condition, and someone could argue against it.",
+        "This is a fact.",
+        "This announces a topic.",
+        "This takes no position."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask if a sensible person could say no.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-2-3-q03",
+      "topicId": "lang-2-3",
+      "concept": "find-it",
+      "difficulty": "easy",
+      "skill": "claims-reading",
+      "prompt": "What is an implied thesis?",
+      "choices": [
+        "A thesis that comes at the end of a text",
+        "A thesis that the writer does not state directly",
+        "A thesis that is supported by no evidence",
+        "A thesis that has been copied from the essay prompt"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The reader has to put the main claim into words.",
+      "choiceExplanations": [
+        "It is still stated, only later.",
+        "The reader has to put the main claim into words.",
+        "This would be a weak argument.",
+        "This is a mistake in an essay."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Imply” means to suggest without saying.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-2-3-q04",
+      "topicId": "lang-2-3",
+      "concept": "find-it",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "Which sentence best states James’s thesis in the passage?",
+      "choices": [
+        "Logic and ethics are less useful to a working teacher than psychology is.",
+        "Teachers do not need to know anything about the mind.",
+        "Good teachers are born with a talent that cannot be learned.",
+        "Psychology cannot give teachers ready-made methods for the classroom."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The first sentence calls it a “very great mistake” to expect this, and the rest explains why.",
+      "choiceExplanations": [
+        "He uses them as examples of the same limit.",
+        "He does not go this far.",
+        "He speaks of an “inventive mind” but does not say this.",
+        "The first sentence calls it a “very great mistake” to expect this, and the rest explains why."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Test each choice: do all of the other sentences support it?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "james-talks-art",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Lecture",
+          "source": "CED Unit 2, skill 3.B: identify and describe an overarching thesis",
+          "ced_review": "pending",
+          "attribution": "William James, a psychologist and Harvard professor, speaking to schoolteachers, published in 1899",
+          "citation": "William James, Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals (New York, 1899), chap. 1. Project Gutenberg eBook #16287.",
+          "text": "I say moreover that you make a great, a very great mistake, if you think that psychology, being the science of the mind's laws, is something from which you can deduce definite programmes and schemes and methods of instruction for immediate schoolroom use. Psychology is a science, and teaching is an art; and sciences never generate arts directly out of themselves. An intermediary inventive mind must make the application, by using its originality. The science of logic never made a man reason rightly, and the science of ethics (if there be such a thing) never made a man behave rightly. The most such sciences can do is to help us to catch ourselves up and check ourselves, if we start to reason or to behave wrongly . . . .",
+          "note": "“Deduce” means work out. “Ethics” is the study of right and wrong."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-2-3-q05",
+      "topicId": "lang-2-3",
+      "concept": "find-it",
+      "difficulty": "medium",
+      "skill": "reasoning-reading",
+      "prompt": "How is the passage organized?",
+      "choices": [
+        "It tells a story and then draws a lesson from it.",
+        "It states a claim, gives a reason, and adds examples.",
+        "It presents two opposite views and then refuses to choose.",
+        "It asks a question and then answers it."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The claim comes first, then “psychology is a science, and teaching is an art,” and then logic and ethics.",
+      "choiceExplanations": [
+        "There is no story.",
+        "The claim comes first, then “psychology is a science, and teaching is an art,” and then logic and ethics.",
+        "He takes a firm position.",
+        "No question is asked."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Label each sentence with its job.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "james-talks-art",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Lecture",
+          "source": "CED Unit 2, skill 3.B: identify and describe an overarching thesis",
+          "ced_review": "pending",
+          "attribution": "William James, a psychologist and Harvard professor, speaking to schoolteachers, published in 1899",
+          "citation": "William James, Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals (New York, 1899), chap. 1. Project Gutenberg eBook #16287.",
+          "text": "I say moreover that you make a great, a very great mistake, if you think that psychology, being the science of the mind's laws, is something from which you can deduce definite programmes and schemes and methods of instruction for immediate schoolroom use. Psychology is a science, and teaching is an art; and sciences never generate arts directly out of themselves. An intermediary inventive mind must make the application, by using its originality. The science of logic never made a man reason rightly, and the science of ethics (if there be such a thing) never made a man behave rightly. The most such sciences can do is to help us to catch ourselves up and check ourselves, if we start to reason or to behave wrongly . . . .",
+          "note": "“Deduce” means work out. “Ethics” is the study of right and wrong."
+        }
+      ],
+      "skillLabel": "Reasoning and organization (reading)",
+      "skillCode": "5"
+    },
+    {
+      "id": "lang-2-3-q06",
+      "topicId": "lang-2-3",
+      "concept": "find-it",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "Which is the main claim of the passage?",
+      "choices": [
+        "Running after a hat is good exercise.",
+        "People should take better care of their hats.",
+        "Eating is one of the most comic things that people do each day.",
+        "Whether something annoys us depends on how we look at it."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The hat is a test of the idea that “everything depends upon the emotional point of view.”",
+      "choiceExplanations": [
+        "He mentions running only to answer an objection.",
+        "He gives no such advice.",
+        "This is a passing example.",
+        "The hat is a test of the idea that “everything depends upon the emotional point of view.”"
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Separate the example from the point that it proves.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "chesterton-hat",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Essay",
+          "source": "CED Unit 2, skill 3.B: identify and describe an overarching thesis",
+          "ced_review": "pending",
+          "attribution": "G. K. Chesterton, an English journalist, in an essay for newspaper readers, collected in a book in 1908",
+          "citation": "G. K. Chesterton, “On Running After One’s Hat,” in All Things Considered (London, 1908). Project Gutenberg eBook #11505.",
+          "text": "But in the case of all such annoyances, as I have said, everything depends upon the emotional point of view. You can safely apply the test to almost every one of the things that are currently talked of as the typical nuisance of daily life.\n\nFor instance, there is a current impression that it is unpleasant to have to run after one's hat. Why should it be unpleasant to the well-ordered and pious mind? Not merely because it is running, and running exhausts one. The same people run much faster in games and sports. . . . There is an idea that it is humiliating to run after one's hat; and when people say it is humiliating they mean that it is comic. It certainly is comic; but man is a very comic creature, and most of the things he does are comic--eating, for instance.",
+          "note": "“A current impression” is a common belief."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-2-3-q07",
+      "topicId": "lang-2-3",
+      "concept": "preview",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "“Though it is costly, a night school would help the town, since it would train workers and bring empty buildings back to life.” What structure does this thesis preview?",
+      "choices": [
+        "A concession about cost, and then two benefits",
+        "Two costs, and then one benefit",
+        "The history of night schools, and then their future",
+        "A comparison of day schools with night schools"
+      ],
+      "correctAnswer": 0,
+      "explanation": "“Though it is costly” admits a point, and the two reasons follow “since.”",
+      "choiceExplanations": [
+        "“Though it is costly” admits a point, and the two reasons follow “since.”",
+        "There is one cost and there are two benefits.",
+        "No history is mentioned.",
+        "Day schools are not mentioned."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count the parts in the order in which they appear.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-2-3-q08",
+      "topicId": "lang-2-3",
+      "concept": "write-it",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "A student’s thesis is “Social media has both advantages and disadvantages.” Which revision improves it the most?",
+      "choices": [
+        "Social media has many advantages and also a great many disadvantages.",
+        "Social media, such as sites and apps, has advantages and disadvantages.",
+        "Social media connects us to people far away at the cost of those nearby.",
+        "Social media is something that has been used by billions of people."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It says what the advantage and the disadvantage are, and how one leads to the other.",
+      "choiceExplanations": [
+        "This is longer and still takes no position.",
+        "This adds a definition and no position.",
+        "It says what the advantage and the disadvantage are, and how one leads to the other.",
+        "This is a fact."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a claim that someone could dispute.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-2-3-q09",
+      "topicId": "lang-2-3",
+      "concept": "preview",
+      "difficulty": "hard",
+      "skill": "reasoning-writing",
+      "prompt": "A thesis says that school gardens improve diets and teach patience. The essay’s paragraphs are about diets, patience, and the price of seeds. What is the best advice?",
+      "choices": [
+        "Remove the thesis, since the paragraphs can stand alone.",
+        "Fit the price of seeds into the argument, or cut that paragraph.",
+        "Move the paragraph about seeds to the beginning.",
+        "Add several more paragraphs about water, tools, and other costs."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The thesis is a promise about what is to come. The paragraph has to serve it, or the thesis has to change.",
+      "choiceExplanations": [
+        "The exam requires a clear thesis.",
+        "The thesis is a promise about what is to come. The paragraph has to serve it, or the thesis has to change.",
+        "It would still be off the map.",
+        "This would take the essay farther from the thesis."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare the parts of the thesis with the parts of the essay.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Reasoning and organization (writing)",
+      "skillCode": "6"
+    },
+    {
+      "id": "lang-2-3-q10",
+      "topicId": "lang-2-3",
+      "concept": "write-it",
+      "difficulty": "hard",
+      "skill": "claims-writing",
+      "prompt": "Prompt: “Analyze the rhetorical choices James makes to convince teachers that psychology has limits.” Which thesis is best?",
+      "choices": [
+        "James uses examples, contrast, and diction to convince his audience.",
+        "James makes rhetorical choices to convince teachers that psychology has limits.",
+        "James is right that psychology cannot tell a teacher what to do in class.",
+        "By comparing psychology to logic, James lowers teachers’ hopes without insulting them."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It names a choice and says what the choice does for this audience.",
+      "choiceExplanations": [
+        "This lists tools and says nothing about how they work.",
+        "This repeats the prompt.",
+        "This agrees with him and does not analyze his choices.",
+        "It names a choice and says what the choice does for this audience."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a choice, an audience, and an effect.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "james-talks-art",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Lecture",
+          "source": "CED Unit 2, skill 3.B: identify and describe an overarching thesis",
+          "ced_review": "pending",
+          "attribution": "William James, a psychologist and Harvard professor, speaking to schoolteachers, published in 1899",
+          "citation": "William James, Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals (New York, 1899), chap. 1. Project Gutenberg eBook #16287.",
+          "text": "I say moreover that you make a great, a very great mistake, if you think that psychology, being the science of the mind's laws, is something from which you can deduce definite programmes and schemes and methods of instruction for immediate schoolroom use. Psychology is a science, and teaching is an art; and sciences never generate arts directly out of themselves. An intermediary inventive mind must make the application, by using its originality. The science of logic never made a man reason rightly, and the science of ethics (if there be such a thing) never made a man behave rightly. The most such sciences can do is to help us to catch ourselves up and check ourselves, if we start to reason or to behave wrongly . . . .",
+          "note": "“Deduce” means work out. “Ethics” is the study of right and wrong."
+        }
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-2-3-quick",
+      "courseId": "lang",
+      "unitId": "lang-2",
+      "topicId": "lang-2-3",
+      "title": "Topic 2.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-2-3-q01",
+        "lang-2-3-q02",
+        "lang-2-3-q03"
+      ]
+    },
+    {
+      "id": "lang-2-3-quiz",
+      "courseId": "lang",
+      "unitId": "lang-2",
+      "topicId": "lang-2-3",
+      "title": "The Thesis topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-2-3-q04",
+        "lang-2-3-q05",
+        "lang-2-3-q06",
+        "lang-2-3-q07",
+        "lang-2-3-q08",
+        "lang-2-3-q09",
+        "lang-2-3-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "find-it": {
+      "id": "find-it",
+      "title": "Find the thesis.",
+      "section": "find-it",
+      "topicId": "lang-2-3"
+    },
+    "write-it": {
+      "id": "write-it",
+      "title": "Write one that needs a defense.",
+      "section": "write-it",
+      "topicId": "lang-2-3"
+    },
+    "preview": {
+      "id": "preview",
+      "title": "A thesis can be a map.",
+      "section": "preview",
+      "topicId": "lang-2-3"
+    }
+  },
+  "assets": {}
+}

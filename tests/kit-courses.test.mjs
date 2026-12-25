@@ -13,7 +13,7 @@ const UNITS = {
   gov: { folder: "ap-us-government", topics: { 1: 9 } },
   stats: { folder: "ap-statistics", topics: { 1: 13 } },
   hug: { folder: "ap-human-geography", topics: { 1: 7, 2: 12 } },
-  lang: { folder: "ap-english-language", topics: { 1: 3 } },
+  lang: { folder: "ap-english-language", topics: { 1: 3, 2: 3 } },
   lit: { folder: "ap-english-literature", topics: { 1: 5 } },
 };
 

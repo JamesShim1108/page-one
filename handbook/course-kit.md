@@ -14,7 +14,7 @@ AP Psychology, Calculus AB, Calculus BC, Chemistry, Biology, Environmental Scien
 | U.S. Government       | `gov`    | `ap-us-government`         | 1           | `quote(text, attribution)` in `kit.js` shows a source above a question. Keep both sides of a debate fair.                                        |
 | Statistics            | `stats`  | `ap-statistics`            | 1           | `kit.js` adds `histogram`, `dotplot`, and `boxplots`. Follows the revised course for the May 2027 exam.                                          |
 | Human Geography       | `hug`    | `ap-human-geography`       | 1, 2        | Each FRQ is worth 7 points.                                                                                                                      |
-| English Language      | `lang`   | `ap-english-language`      | 1           | Passages are in `excerpts.js`. Essays use the 6-point rubric rows in `kit.js`. Unit and topic titles are Page One's, because the CED gives none. |
+| English Language      | `lang`   | `ap-english-language`      | 1, 2        | Passages are in `excerpts.js`. Essays use the 6-point rubric rows in `kit.js`. Unit and topic titles are Page One's, because the CED gives none. |
 | English Literature    | `lit`    | `ap-english-literature`    | 1           | Passages are in `excerpts.js`. Topic titles are Page One's.                                                                                      |
 | Environmental Science | `apes`   | `ap-environmental-science` | 1 to 4      | Data in graphs is checked against the agency that cites it.                                                                                      |
 

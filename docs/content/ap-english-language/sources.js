@@ -28,4 +28,16 @@ export const sources = [
     url: "https://www.albert.io/blog/?p=130800",
     note: "Checked for coverage of the rhetorical situation and for exam tips.",
   },
+  {
+    id: "fiveable-2",
+    label: "Fiveable: AP English Language Unit 2 review",
+    url: "https://fiveable.me/ap-lang/unit-2",
+    note: "Checked for coverage of audience, strategic evidence, and thesis statements.",
+  },
+  {
+    id: "albert-2",
+    label: "Albert: AP English Language claims and evidence cheat sheet",
+    url: "https://www.albert.io/blog/?p=132117",
+    note: "Checked for what makes a thesis defensible and for exam tips.",
+  },
 ];
