@@ -1,0 +1,536 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-4",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "The Brain",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "What the major parts of the brain do, how the two hemispheres divide work, and how scientists find out."
+  },
+  "framework": null,
+  "contentRevision": "3b49001ebf683f6b",
+  "questions": [
+    {
+      "id": "psych-1-4-q01",
+      "topicId": "psych-1-4",
+      "concept": "limbic-system",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "After brain surgery, a patient remembers his wedding but cannot remember meeting his nurse an hour ago. Which structure was most likely damaged?",
+      "choices": [
+        "The amygdala",
+        "The hippocampus",
+        "The medulla",
+        "The cerebellum"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The hippocampus helps form new memories of facts and events. Older memories can remain.",
+      "choiceExplanations": [
+        "Damage here mostly affects emotion, especially fear.",
+        "The hippocampus helps form new memories of facts and events. Older memories can remain.",
+        "Damage here would threaten breathing and heartbeat.",
+        "Damage here would affect balance and coordination."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Both are limbic structures. New memories point to the hippocampus, and fear points to the amygdala.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-4-q02",
+      "topicId": "psych-1-4",
+      "concept": "cortex",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A person hits the back of her head and temporarily cannot see, although her eyes are unharmed. Which lobe was most likely affected?",
+      "choices": [
+        "Frontal",
+        "Temporal",
+        "Parietal",
+        "Occipital"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The occipital lobe, at the back of the head, processes vision.",
+      "choiceExplanations": [
+        "This lobe handles planning and movement.",
+        "This lobe handles hearing and much of language.",
+        "This lobe handles touch.",
+        "The occipital lobe, at the back of the head, processes vision."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Seeing requires working eyes and a working occipital lobe.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-4-q03",
+      "topicId": "psych-1-4",
+      "concept": "hemispheres",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "After a stroke, Mr. Ito understands everything he hears but speaks in short, effortful phrases. Damage to which area best explains this?",
+      "choices": [
+        "Broca's area",
+        "Wernicke's area",
+        "The auditory area of the temporal lobe",
+        "The corpus callosum"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Broca's area helps produce speech. Damage makes speaking difficult but leaves understanding mostly intact.",
+      "choiceExplanations": [
+        "Broca's area helps produce speech. Damage makes speaking difficult but leaves understanding mostly intact.",
+        "Damage here affects understanding, while speech stays smooth.",
+        "His hearing and understanding are intact.",
+        "This connects the hemispheres and is not the main area for producing speech."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Trouble speaking suggests Broca. Trouble understanding suggests Wernicke.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-4-q04",
+      "topicId": "psych-1-4",
+      "concept": "hemispheres",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A stroke damages the motor cortex in the right hemisphere. What is the most likely result?",
+      "choices": [
+        "Weakness on the right side of the body",
+        "Loss of touch on both sides of the body",
+        "Weakness on the left side of the body",
+        "Loss of the ability to understand speech"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Control is contralateral, so the right motor cortex moves the left side of the body.",
+      "choiceExplanations": [
+        "Each hemisphere controls the opposite side of the body.",
+        "Touch is processed in the somatosensory cortex.",
+        "Control is contralateral, so the right motor cortex moves the left side of the body.",
+        "Understanding speech usually depends on the left temporal lobe."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Remember to cross over: right brain, left body.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-4-q05",
+      "topicId": "psych-1-4",
+      "concept": "lower-brain",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A dancer who once performed smoothly now sways when she stands and misjudges her steps. Her strength is normal. Which structure is most likely involved?",
+      "choices": [
+        "The motor cortex",
+        "The hypothalamus",
+        "The reticular activating system",
+        "The cerebellum"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The cerebellum coordinates movement and balance.",
+      "choiceExplanations": [
+        "Damage here usually causes weakness, and her strength is normal.",
+        "This regulates drives such as hunger and thirst.",
+        "This controls alertness.",
+        "The cerebellum coordinates movement and balance."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The motor cortex starts movement. The cerebellum makes it smooth and balanced.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-4-q06",
+      "topicId": "psych-1-4",
+      "concept": "hemispheres",
+      "difficulty": "hard",
+      "skill": "data-interpretation",
+      "prompt": "Which statement best explains the pattern in the table?",
+      "choices": [
+        "The right hemisphere usually controls speech",
+        "Each hemisphere saw a word but could not share it with the other",
+        "The patient could not see words in the left visual field",
+        "The left hand is controlled by the left hemisphere"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Words on the right reached the speaking left hemisphere. Words on the left reached the right hemisphere, which controls the left hand but usually cannot speak.",
+      "choiceExplanations": [
+        "If so, words in the left visual field would have been said aloud.",
+        "Words on the right reached the speaking left hemisphere. Words on the left reached the right hemisphere, which controls the left hand but usually cannot speak.",
+        "The left hand picked the right object 18 times, so the words were seen.",
+        "The left hand is controlled by the right hemisphere."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Failing to say a word is not the same as failing to see it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Invented data for practice: correct responses out of 20 by a split-brain patient",
+          "columns": [
+            "Word shown in",
+            "Said the word aloud",
+            "Picked up the object with the left hand"
+          ],
+          "rows": [
+            [
+              "Right visual field",
+              "19",
+              "3"
+            ],
+            [
+              "Left visual field",
+              "1",
+              "18"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-1-4-q07",
+      "topicId": "psych-1-4",
+      "concept": "research-tools",
+      "difficulty": "medium",
+      "skill": "research-methods",
+      "prompt": "A researcher wants to know which brain areas are most active while people solve puzzles. Which method fits best?",
+      "choices": [
+        "fMRI",
+        "EEG",
+        "A lesion in each participant",
+        "A case study of one injured person"
+      ],
+      "correctAnswer": 0,
+      "explanation": "fMRI tracks oxygen use, so it can show which areas work harder during a task.",
+      "choiceExplanations": [
+        "fMRI tracks oxygen use, so it can show which areas work harder during a task.",
+        "EEG shows when activity happens but is poor at locating it.",
+        "Destroying healthy tissue in volunteers would be unethical.",
+        "This would not show activity during the task in a group."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Use EEG for timing and fMRI for location.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-1-4-q08",
+      "topicId": "psych-1-4",
+      "concept": "research-tools",
+      "difficulty": "hard",
+      "skill": "research-methods",
+      "prompt": "A student uses the case of Phineas Gage to argue that all frontal lobe injuries change personality. What is the main weakness of the argument?",
+      "choices": [
+        "Gage's injury was in a different lobe",
+        "Case studies cannot describe behavior",
+        "One person's case may not apply to others",
+        "Personality has nothing to do with how the brain works"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A case study gives rich detail about one person, but it cannot support a claim about every injury.",
+      "choiceExplanations": [
+        "The rod passed through the front of his brain.",
+        "Case studies often describe behavior in detail.",
+        "A case study gives rich detail about one person, but it cannot support a claim about every injury.",
+        "Personality does depend on the brain."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The weakness is generalizing from one case, not a lack of detail.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-1-4-q09",
+      "topicId": "psych-1-4",
+      "concept": "hemispheres",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A six-year-old has part of one hemisphere removed. Over the next few years, she regains many of the skills she lost. Which concept best explains her recovery?",
+      "choices": [
+        "Contralateral organization",
+        "The all-or-none principle",
+        "Split-brain organization",
+        "Plasticity"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Plasticity is the brain's ability to reorganize, and it is especially strong in children.",
+      "choiceExplanations": [
+        "This explains which side controls which half of the body.",
+        "This describes how a single neuron fires.",
+        "This follows cutting the corpus callosum and does not explain regained skills.",
+        "Plasticity is the brain's ability to reorganize, and it is especially strong in children."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Recovery after damage is a clue for plasticity.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-4-q10",
+      "topicId": "psych-1-4",
+      "concept": "limbic-system",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A researcher claims that the amygdala is important for fear. Which finding would best support this claim?",
+      "choices": [
+        "People with larger brains report more fears",
+        "Monkeys with damage to the amygdala approach objects that they once avoided",
+        "People with a damaged hippocampus forget frightening movies",
+        "The amygdala is located near the hippocampus in most mammals"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When damage to one structure is followed by a loss of fear, that supports a link between the structure and fear.",
+      "choiceExplanations": [
+        "Overall brain size does not single out the amygdala.",
+        "When damage to one structure is followed by a loss of fear, that supports a link between the structure and fear.",
+        "This concerns memory and a different structure.",
+        "Location alone says nothing about function."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Evidence must connect this structure to this function.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-1-4-quick",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-4",
+      "title": "Topic 1.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-1-4-q01",
+        "psych-1-4-q02",
+        "psych-1-4-q03"
+      ]
+    },
+    {
+      "id": "psych-1-4-quiz",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-4",
+      "title": "The Brain topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-1-4-q04",
+        "psych-1-4-q05",
+        "psych-1-4-q06",
+        "psych-1-4-q07",
+        "psych-1-4-q08",
+        "psych-1-4-q09",
+        "psych-1-4-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "lower-brain": {
+      "id": "lower-brain",
+      "title": "The lower brain keeps you alive and moving.",
+      "section": "lower-brain",
+      "topicId": "psych-1-4"
+    },
+    "limbic-system": {
+      "id": "limbic-system",
+      "title": "The limbic system handles emotion, drives, and memory.",
+      "section": "limbic-system",
+      "topicId": "psych-1-4"
+    },
+    "cortex": {
+      "id": "cortex",
+      "title": "The cortex has four lobes with different work.",
+      "section": "cortex",
+      "topicId": "psych-1-4"
+    },
+    "hemispheres": {
+      "id": "hemispheres",
+      "title": "Two hemispheres, connected by the corpus callosum.",
+      "section": "hemispheres",
+      "topicId": "psych-1-4"
+    },
+    "research-tools": {
+      "id": "research-tools",
+      "title": "Scientists use different tools for different questions.",
+      "section": "research-tools",
+      "topicId": "psych-1-4"
+    }
+  },
+  "assets": {}
+}

@@ -571,3 +571,69 @@
     r: 11;
   }
 }
+
+/* Sort and order activities */
+.activity {
+  margin: 1.75rem 0;
+  padding: 1.25rem 1.3rem;
+  border: 1.5px solid var(--green);
+  border-radius: 12px;
+  background: var(--white);
+}
+.activity h4 {
+  margin: 0.15rem 0 0.4rem;
+  font: 600 1.2rem/1.35 var(--serif);
+}
+.activity p {
+  margin: 0 0 0.8rem;
+}
+.activity .activity-kind {
+  margin: 0;
+  color: var(--amber);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.activity .activity-count {
+  margin: 0.6rem 0 0.3rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.activity .activity-item {
+  padding: 1rem 1.1rem;
+  border-radius: 10px;
+  background: var(--soft);
+  font-weight: 600;
+}
+.activity-item:focus {
+  outline: none;
+}
+.activity-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.activity-choices--wide {
+  display: grid;
+}
+.activity-choices--wide .tp-chip {
+  border-radius: 10px;
+  text-align: left;
+}
+.activity .activity-note {
+  padding-left: 0.9rem;
+  border-left: 3px solid var(--green);
+}
+.activity .activity-note.is-wrong {
+  border-color: var(--red);
+}
+.activity .is-wrong.tp-chip {
+  border-color: var(--red);
+  color: var(--red);
+}
+.activity-steps {
+  margin: 0 0 0.6rem;
+  padding-left: 1.4rem;
+}
+.activity-steps li {
+  padding: 0.3rem 0;
+}

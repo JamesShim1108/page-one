@@ -1,0 +1,544 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-6",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Sensation",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How the senses turn light, sound, chemicals, pressure, and movement into signals the brain can use, and where their limits lie."
+  },
+  "framework": null,
+  "contentRevision": "789654a3c1fb675e",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-1-6",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Sensation",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-1-6-transduction",
+        "topicId": "psych-1-6",
+        "term": "Transduction",
+        "definition": "The change of outside energy or chemicals into neural messages."
+      },
+      {
+        "id": "psych-1-6-absolute-threshold",
+        "topicId": "psych-1-6",
+        "term": "Absolute threshold",
+        "definition": "The weakest stimulus a person can detect half the time."
+      },
+      {
+        "id": "psych-1-6-just-noticeable-difference",
+        "topicId": "psych-1-6",
+        "term": "Just-noticeable difference",
+        "definition": "The smallest change in a stimulus that a person can detect."
+      },
+      {
+        "id": "psych-1-6-weber-s-law",
+        "topicId": "psych-1-6",
+        "term": "Weber's law",
+        "definition": "To be noticed, a change must be a constant proportion of the original stimulus."
+      },
+      {
+        "id": "psych-1-6-sensory-adaptation",
+        "topicId": "psych-1-6",
+        "term": "Sensory adaptation",
+        "definition": "A drop in sensitivity to a stimulus that does not change."
+      },
+      {
+        "id": "psych-1-6-synesthesia",
+        "topicId": "psych-1-6",
+        "term": "Synesthesia",
+        "definition": "An experience in which one sense triggers another, such as seeing colors when hearing music."
+      },
+      {
+        "id": "psych-1-6-opponent-process-theory",
+        "topicId": "psych-1-6",
+        "term": "Opponent-process theory",
+        "definition": "The idea that color is processed in opposing pairs, which explains afterimages."
+      },
+      {
+        "id": "psych-1-6-conduction-deafness",
+        "topicId": "psych-1-6",
+        "term": "Conduction deafness",
+        "definition": "Hearing loss from a problem in the outer or middle ear."
+      },
+      {
+        "id": "psych-1-6-sensorineural-deafness",
+        "topicId": "psych-1-6",
+        "term": "Sensorineural deafness",
+        "definition": "Hearing loss from damage to the hair cells or the auditory nerve."
+      },
+      {
+        "id": "psych-1-6-gate-control-theory",
+        "topicId": "psych-1-6",
+        "term": "Gate-control theory",
+        "definition": "The idea that the spinal cord can block or let through pain signals."
+      },
+      {
+        "id": "psych-1-6-vestibular-sense",
+        "topicId": "psych-1-6",
+        "term": "Vestibular sense",
+        "definition": "The sense of balance and head position."
+      },
+      {
+        "id": "psych-1-6-kinesthetic-sense",
+        "topicId": "psych-1-6",
+        "term": "Kinesthetic sense",
+        "definition": "The sense of the position and movement of body parts."
+      }
+    ],
+    "sections": [
+      {
+        "id": "thresholds",
+        "title": "Senses have limits.",
+        "conceptTitle": "Senses have limits.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The absolute threshold is the weakest stimulus a person can detect at least half the time. The just-noticeable difference is the smallest change a person can detect."
+          },
+          {
+            "type": "paragraph",
+            "text": "Weber's law says that a change must be a constant proportion of the original, not a constant amount. Adding one candle to a room with two is obvious. Adding one to a room with two hundred is not."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sensory adaptation is a drop in sensitivity to something that does not change. You stop noticing the smell of your own house and the feel of your socks."
+          },
+          {
+            "type": "sort",
+            "title": "Which idea explains it?",
+            "prompt": "Match each everyday moment to one idea about thresholds.",
+            "bins": [
+              "Absolute threshold",
+              "Just-noticeable difference",
+              "Sensory adaptation"
+            ],
+            "items": [
+              {
+                "text": "A cook can just detect one drop of vanilla in a gallon of water half the time.",
+                "bin": 0,
+                "why": "This is the weakest amount that can be detected at all."
+              },
+              {
+                "text": "You turn the volume from 10 to 11 and hear no change, but from 10 to 13 you do.",
+                "bin": 1,
+                "why": "This is about the smallest change you can notice."
+              },
+              {
+                "text": "A pool feels freezing at first and fine ten minutes later.",
+                "bin": 2,
+                "why": "The water did not change, but your sensitivity did."
+              },
+              {
+                "text": "A jogger does not notice one more ounce in a ten-pound pack.",
+                "bin": 1,
+                "why": "The change is too small a proportion of the original weight."
+              },
+              {
+                "text": "You forget that you are wearing a watch.",
+                "bin": 2,
+                "why": "The steady touch stops drawing a response."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Absolute threshold: can I detect it at all? Just-noticeable difference: can I detect the change? Adaptation: it stopped changing, so I stopped noticing."
+      },
+      {
+        "id": "vision",
+        "title": "Vision turns light into neural signals.",
+        "conceptTitle": "Vision turns light into neural signals.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Light enters the eye, and the lens changes shape to focus it on the retina at the back. This focusing is called accommodation. If the image focuses in front of the retina, the person is nearsighted. If it would focus behind the retina, the person is farsighted."
+          },
+          {
+            "type": "table",
+            "caption": "Two kinds of receptors in the retina",
+            "columns": [
+              "Feature",
+              "Rods",
+              "Cones"
+            ],
+            "rows": [
+              [
+                "Work best in",
+                "Dim light",
+                "Bright light"
+              ],
+              [
+                "Detect",
+                "Shades of gray and movement",
+                "Color and fine detail"
+              ],
+              [
+                "Location",
+                "Mostly away from the center",
+                "Mostly at the center, in the fovea"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Where the optic nerve leaves the eye there are no receptors, so each eye has a blind spot. You rarely notice, because the brain fills in the gap."
+          },
+          {
+            "type": "image",
+            "assetId": "psych-blind-spot",
+            "alt": "A wide white strip with a plus sign on the left and a solid dot on the right.",
+            "caption": "A blind spot test, drawn by Page One. It works best with the screen about four times as far away as the space between the two marks.",
+            "look": {
+              "ask": "Cover your left eye. Look at the plus sign with your right eye, and slowly move closer or farther away. What happens to the dot?",
+              "answer": "At one distance the dot disappears. Its image has landed on the spot where the optic nerve leaves the eye. Your brain fills the gap with white."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "Two theories explain color, and both are right at different stages. The trichromatic theory says that three types of cones, for blue, green, and red light, work together. The opponent-process theory says that later cells work in pairs: red and green, blue and yellow, black and white. That explains afterimages. Stare at red and then look at white, and you see green."
+          },
+          {
+            "type": "paragraph",
+            "text": "People with dichromatism are missing one type of cone, so they confuse certain colors. People with monochromatism see little or no color. Damage to the brain can also affect vision. In prosopagnosia, a person cannot recognize faces. In blindsight, a person responds to things they say they cannot see."
+          }
+        ],
+        "takeaway": "Cones handle color and detail, and rods handle dim light. Trichromatic theory explains the cones, and opponent-process theory explains afterimages."
+      },
+      {
+        "id": "hearing",
+        "title": "Hearing turns vibrations into neural signals.",
+        "conceptTitle": "Hearing turns vibrations into neural signals.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sound is a wave. Its wavelength gives pitch, and its amplitude gives loudness. A shorter wave has a higher frequency, so it sounds higher."
+          },
+          {
+            "type": "table",
+            "caption": "Three theories of pitch",
+            "columns": [
+              "Theory",
+              "How we hear pitch"
+            ],
+            "rows": [
+              [
+                "Place",
+                "Different pitches activate different spots in the cochlea. Best for high pitches."
+              ],
+              [
+                "Frequency",
+                "Neurons fire at the same rate as the sound wave. Works for low pitches."
+              ],
+              [
+                "Volley",
+                "Groups of neurons take turns firing, so together they keep up with faster waves."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "You locate a sound by comparing your ears. A sound from the right reaches the right ear slightly sooner and is slightly louder there."
+          },
+          {
+            "type": "paragraph",
+            "text": "Conduction deafness happens when sound cannot travel well through the outer or middle ear, for example because of a damaged eardrum. Sensorineural deafness happens when the hair cells in the inner ear or the auditory nerve are damaged, often by age or loud noise."
+          }
+        ],
+        "takeaway": "Wavelength gives pitch, and amplitude gives loudness. A blocked path causes conduction loss, and damaged hair cells or nerves cause sensorineural loss."
+      },
+      {
+        "id": "chemical-senses",
+        "title": "Smell and taste detect chemicals.",
+        "conceptTitle": "Smell and taste detect chemicals.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Smell, or olfaction, is the only sense that does not pass through the thalamus first. Its signals go quickly to areas linked with emotion and memory, which may help explain why a scent can bring back a vivid moment."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pheromones are chemical signals between members of the same species. They shape mating and other behavior in many animals."
+          },
+          {
+            "type": "paragraph",
+            "text": "Taste, or gustation, has six basic qualities: sweet, sour, salty, bitter, umami, and oleogustus, the taste of fats. People with many taste receptors, called supertasters, find flavors stronger than most people do."
+          },
+          {
+            "type": "paragraph",
+            "text": "Smell and taste work together, an example of sensory interaction. In a rarer case, synesthesia, one sense sets off another, so a person may see colors when hearing music. Food seems bland during a cold because your nose, not your tongue, is blocked."
+          }
+        ],
+        "takeaway": "Smell skips the thalamus at first. Taste has six qualities, and flavor depends on smell too."
+      },
+      {
+        "id": "body-senses",
+        "title": "Touch, pain, balance, and movement keep you aware of your body.",
+        "conceptTitle": "Touch, pain, balance, and movement keep you aware of your body.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The skin senses pressure, warmth, cold, and pain. When warm and cold receptors are active together, you feel hot."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pain is not simply the amount of damage. The gate-control theory says that the spinal cord has a kind of gate that can let pain signals through or hold them back. Rubbing a bumped elbow sends touch signals that help close the gate. Phantom limb sensation, a feeling that seems to come from a missing limb, shows that the brain takes part too."
+          },
+          {
+            "type": "table",
+            "caption": "Two senses that are easy to mix up",
+            "columns": [
+              "Sense",
+              "What it tells you",
+              "Where it begins"
+            ],
+            "rows": [
+              [
+                "Vestibular",
+                "Balance and the position of your head",
+                "Semicircular canals in the inner ear"
+              ],
+              [
+                "Kinesthetic",
+                "Position and movement of body parts",
+                "Receptors in muscles and joints"
+              ]
+            ]
+          },
+          {
+            "type": "order",
+            "title": "From a sound to a signal",
+            "prompt": "One last process. Put the path of a sound in order.",
+            "steps": [
+              "Sound waves enter the outer ear",
+              "The eardrum vibrates",
+              "Tiny bones in the middle ear pass the vibration on",
+              "Hair cells in the cochlea bend",
+              "The auditory nerve carries a signal to the brain"
+            ],
+            "why": "The bending of the hair cells is transduction, the step where vibration becomes a neural message."
+          }
+        ],
+        "takeaway": "The vestibular sense is about balance. The kinesthetic sense is about where your body parts are. Pain can be turned up or down."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "From sensing to perceiving",
+        "body": "Unit 2 begins with perception. The same signals can be read in more than one way, and expectations and context decide which reading wins.",
+        "transferQuestion": "Your eyes send the same signals each time you look at an optical illusion. Why might you see it differently the second time?",
+        "feedback": "Sensation stays the same, but perception depends on how the brain organizes and interprets the signals."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-unit-1",
+      "albert-topics"
+    ],
+    "summary": "How the senses turn light, sound, chemicals, pressure, and movement into signals the brain can use, and where their limits lie.",
+    "minutes": 18,
+    "learningGoals": [
+      "1.6.A Describe the process of sensation and its relation to detecting stimuli in the environment.",
+      "1.6.B Explain how the structures and functions of the visual, auditory, chemical, touch, pain, balance, and movement systems relate to behavior and mental processes."
+    ],
+    "bigIdea": "Every sense does the same basic job. It detects energy or chemicals and turns them into neural messages. This change is called transduction.",
+    "context": "Sensation is detecting. Perception, in Unit 2, is interpreting. Keep them apart: the eye senses light, and the brain perceives a face."
+  },
+  "bankPath": "psych/banks/psych-1-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-unit-1",
+      "label": "Fiveable: AP Psych Unit 1 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-1",
+      "note": "Checked for common mistakes, such as placing sleepwalking in REM sleep."
+    },
+    {
+      "id": "albert-topics",
+      "label": "Albert: AP Psychology study guide, every unit and topic",
+      "url": "https://www.albert.io/blog/category/test-prep/advanced-placement/ap-psychology.md",
+      "note": "Checked for topic order and coverage."
+    }
+  ],
+  "assets": {
+    "psych-blind-spot": {
+      "id": "psych-blind-spot",
+      "title": "A blind spot test",
+      "file": "content/ap-psychology/assets/blind-spot-1000.webp",
+      "width": 1000,
+      "height": 260,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-psychology/assets/blind-spot-640.webp",
+          "width": 640,
+          "height": 166
+        }
+      ]
+    }
+  }
+}

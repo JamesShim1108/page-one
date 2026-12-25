@@ -1,0 +1,541 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-4",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "The Brain",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "What the major parts of the brain do, how the two hemispheres divide work, and how scientists find out."
+  },
+  "framework": null,
+  "contentRevision": "3b49001ebf683f6b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-1-4",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "The Brain",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-1-4-medulla",
+        "topicId": "psych-1-4",
+        "term": "Medulla",
+        "definition": "The part of the brain stem that controls heartbeat and breathing."
+      },
+      {
+        "id": "psych-1-4-reticular-activating-system",
+        "topicId": "psych-1-4",
+        "term": "Reticular activating system",
+        "definition": "A network in the brain stem that controls alertness."
+      },
+      {
+        "id": "psych-1-4-cerebellum",
+        "topicId": "psych-1-4",
+        "term": "Cerebellum",
+        "definition": "The structure that coordinates movement and balance."
+      },
+      {
+        "id": "psych-1-4-thalamus",
+        "topicId": "psych-1-4",
+        "term": "Thalamus",
+        "definition": "The relay station for every sense except smell."
+      },
+      {
+        "id": "psych-1-4-hypothalamus",
+        "topicId": "psych-1-4",
+        "term": "Hypothalamus",
+        "definition": "The structure that regulates hunger, thirst, and body temperature."
+      },
+      {
+        "id": "psych-1-4-hippocampus",
+        "topicId": "psych-1-4",
+        "term": "Hippocampus",
+        "definition": "The structure that helps form new memories of facts and events."
+      },
+      {
+        "id": "psych-1-4-amygdala",
+        "topicId": "psych-1-4",
+        "term": "Amygdala",
+        "definition": "The structure that processes emotions such as fear."
+      },
+      {
+        "id": "psych-1-4-corpus-callosum",
+        "topicId": "psych-1-4",
+        "term": "Corpus callosum",
+        "definition": "The band of fibers that connects the two hemispheres."
+      },
+      {
+        "id": "psych-1-4-broca-s-area",
+        "topicId": "psych-1-4",
+        "term": "Broca's area",
+        "definition": "A left frontal area that helps produce speech."
+      },
+      {
+        "id": "psych-1-4-wernicke-s-area",
+        "topicId": "psych-1-4",
+        "term": "Wernicke's area",
+        "definition": "A left temporal area that helps understand speech."
+      },
+      {
+        "id": "psych-1-4-plasticity",
+        "topicId": "psych-1-4",
+        "term": "Plasticity",
+        "definition": "The brain's ability to reorganize after damage or experience."
+      }
+    ],
+    "sections": [
+      {
+        "id": "lower-brain",
+        "title": "The lower brain keeps you alive and moving.",
+        "conceptTitle": "The lower brain keeps you alive and moving.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The brain stem sits at the base of the brain and controls basic functions. Its lowest part, the medulla, handles heartbeat and breathing. Damage there can be fatal."
+          },
+          {
+            "type": "paragraph",
+            "text": "The reticular activating system runs through the brain stem and controls alertness. The brain's reward center responds to pleasurable experiences and pushes you to repeat them."
+          },
+          {
+            "type": "paragraph",
+            "text": "The cerebellum, at the back, coordinates movement, balance, and some kinds of learning that do not need conscious thought, such as riding a bike."
+          }
+        ],
+        "takeaway": "Medulla for breathing and heartbeat, reticular activating system for alertness, cerebellum for coordination."
+      },
+      {
+        "id": "limbic-system",
+        "title": "The limbic system handles emotion, drives, and memory.",
+        "conceptTitle": "The limbic system handles emotion, drives, and memory.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Structures in and around the limbic system",
+            "columns": [
+              "Structure",
+              "Main job"
+            ],
+            "rows": [
+              [
+                "Thalamus",
+                "Relays information from every sense except smell to the cortex"
+              ],
+              [
+                "Hypothalamus",
+                "Regulates hunger, thirst, body temperature, and sexual behavior"
+              ],
+              [
+                "Pituitary gland",
+                "Releases hormones that direct other glands; guided by the hypothalamus"
+              ],
+              [
+                "Hippocampus",
+                "Forms new memories of facts and events"
+              ],
+              [
+                "Amygdala",
+                "Processes emotion, especially fear and aggression"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Memory hook",
+            "text": "If you saw a hippo on campus, you would remember it. That is the hippocampus."
+          },
+          {
+            "type": "sort",
+            "title": "Which structure is it?",
+            "prompt": "Read each case and work back to the structure.",
+            "bins": [
+              "Hippocampus",
+              "Amygdala",
+              "Hypothalamus",
+              "Cerebellum"
+            ],
+            "items": [
+              {
+                "text": "After an injury, a man can recall his childhood but cannot form new memories.",
+                "bin": 0,
+                "why": "Forming new memories depends on the hippocampus. Older ones are stored elsewhere."
+              },
+              {
+                "text": "A patient shows no fear of a snake crawling toward her.",
+                "bin": 1,
+                "why": "The amygdala processes fear."
+              },
+              {
+                "text": "A rat with damage to one area keeps eating even when it is full.",
+                "bin": 2,
+                "why": "The hypothalamus regulates hunger."
+              },
+              {
+                "text": "A gymnast suddenly cannot keep her balance on the beam.",
+                "bin": 3,
+                "why": "The cerebellum coordinates movement and balance."
+              },
+              {
+                "text": "You feel your heart race at the sight of an angry face.",
+                "bin": 1,
+                "why": "The amygdala helps detect emotional threats."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Hippocampus forms memories, amygdala handles fear, hypothalamus regulates drives, and thalamus relays the senses."
+      },
+      {
+        "id": "cortex",
+        "title": "The cortex has four lobes with different work.",
+        "conceptTitle": "The cortex has four lobes with different work.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The cerebral cortex is the wrinkled outer layer of the brain. Each hemisphere has four lobes."
+          },
+          {
+            "type": "image",
+            "assetId": "psych-brain-lobes",
+            "alt": "A side view of the brain with the front of the head on the left. The frontal lobe is blue, the parietal lobe yellow, the temporal lobe green, and the occipital lobe pink.",
+            "caption": "The four lobes of the cortex, from an illustration in Gray's Anatomy. The front of the head is on the left. The striped area below is the cerebellum.",
+            "look": {
+              "ask": "Without reading ahead, which lobe is farthest from the eyes? What do you think it does?",
+              "answer": "The occipital lobe, at the very back. It processes vision, even though it is the farthest lobe from the eyes."
+            }
+          },
+          {
+            "type": "table",
+            "caption": "The lobes and their jobs",
+            "columns": [
+              "Lobe",
+              "Main jobs",
+              "Area to know"
+            ],
+            "rows": [
+              [
+                "Frontal",
+                "Planning, judgment, and movement",
+                "Prefrontal cortex for decisions; motor cortex for movement"
+              ],
+              [
+                "Parietal",
+                "Touch and combining information",
+                "Somatosensory cortex for touch"
+              ],
+              [
+                "Temporal",
+                "Hearing and language",
+                "Auditory areas; Wernicke's area, usually on the left"
+              ],
+              [
+                "Occipital",
+                "Vision",
+                "Visual areas"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The motor cortex, at the back of the frontal lobe, sits next to the somatosensory cortex, at the front of the parietal lobe. One sends movement out, and the other takes touch in."
+          }
+        ],
+        "takeaway": "Frontal plans and moves, parietal feels, temporal hears, and occipital sees."
+      },
+      {
+        "id": "hemispheres",
+        "title": "Two hemispheres, connected by the corpus callosum.",
+        "conceptTitle": "Two hemispheres, connected by the corpus callosum.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Each hemisphere controls the opposite side of the body. This is called contralateral organization. Moving your right hand uses the left motor cortex."
+          },
+          {
+            "type": "paragraph",
+            "text": "In most people, the left hemisphere leads in language. Broca's area, in the left frontal lobe, helps produce speech. Wernicke's area, in the left temporal lobe, helps understand it. Damage to either can cause aphasia, a loss of language ability."
+          },
+          {
+            "type": "callout",
+            "title": "Broca or Wernicke?",
+            "text": "Halting, effortful speech with good understanding suggests Broca's area. Smooth speech that makes little sense suggests Wernicke's area."
+          },
+          {
+            "type": "paragraph",
+            "text": "The corpus callosum is the bundle of fibers that lets the hemispheres share information. In split-brain patients, surgeons cut it to control severe epilepsy. In lab tests, a word shown only in the left visual field goes to the right hemisphere. The patient often cannot say the word, because speech is usually on the left, but the left hand can pick out the matching object."
+          },
+          {
+            "type": "paragraph",
+            "text": "The brain can also change. Plasticity is its ability to reorganize after damage or experience by building new connections. It is strongest in children but continues through life."
+          }
+        ],
+        "takeaway": "The left hemisphere usually leads in language and controls the right side of the body. The corpus callosum lets the two sides talk."
+      },
+      {
+        "id": "research-tools",
+        "title": "Scientists use different tools for different questions.",
+        "conceptTitle": "Scientists use different tools for different questions.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Ways to study the brain",
+            "columns": [
+              "Method",
+              "What it shows",
+              "Main limit"
+            ],
+            "rows": [
+              [
+                "EEG",
+                "Electrical activity over time, such as sleep stages",
+                "Poor at showing exactly where activity happens"
+              ],
+              [
+                "fMRI",
+                "Which areas use more oxygen during a task",
+                "Slower than the brain's actual activity"
+              ],
+              [
+                "Case study",
+                "Detailed effects of a rare injury",
+                "May not apply to other people"
+              ],
+              [
+                "Lesion",
+                "What changes when tissue is destroyed",
+                "Ethical limits; used mostly with animals or as treatment"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In 1848 a blast drove an iron rod through the skull of a railroad foreman named Phineas Gage. He survived, but people who knew him reported changes in his personality. His case is an early example of what an injury can suggest about the frontal lobes, and of how little a single case can prove."
+          }
+        ],
+        "takeaway": "EEG is best for when. fMRI is best for where. Case studies are rich in detail but hard to generalize."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Brain areas return in every unit",
+        "body": "Unit 2 connects the hippocampus to memory. Unit 3 connects the frontal lobes to teenage decisions. Unit 5 connects brain activity to disorders.",
+        "transferQuestion": "The frontal lobes mature later than many other areas. What teenage behavior might this help explain?",
+        "feedback": "Impulsive choices. The prefrontal cortex supports planning and judgment, and it is still developing in the teen years."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-unit-1",
+      "albert-brain",
+      "albert-topics"
+    ],
+    "summary": "What the major parts of the brain do, how the two hemispheres divide work, and how scientists find out.",
+    "minutes": 16,
+    "learningGoals": [
+      "1.4.A Explain how the structures and functions of the brain apply to behavior and mental processes."
+    ],
+    "bigIdea": "Different parts of the brain specialize, but they work as a team. Exam questions usually describe a behavior or an injury and ask you to work back to the part.",
+    "context": "Topic 1.3 covered single neurons. Here, billions of them work together in regions with different jobs."
+  },
+  "bankPath": "psych/banks/psych-1-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-unit-1",
+      "label": "Fiveable: AP Psych Unit 1 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-1",
+      "note": "Checked for common mistakes, such as placing sleepwalking in REM sleep."
+    },
+    {
+      "id": "albert-brain",
+      "label": "Albert: Ultimate Brain Guide for AP Psychology",
+      "url": "https://www.albert.io/blog/ultimate-brain-guide-for-ap-psychology.md",
+      "note": "Checked for structures and commonly confused pairs."
+    },
+    {
+      "id": "albert-topics",
+      "label": "Albert: AP Psychology study guide, every unit and topic",
+      "url": "https://www.albert.io/blog/category/test-prep/advanced-placement/ap-psychology.md",
+      "note": "Checked for topic order and coverage."
+    }
+  ],
+  "assets": {
+    "psych-brain-lobes": {
+      "id": "psych-brain-lobes",
+      "title": "The lobes of the cerebral cortex",
+      "file": "content/ap-psychology/assets/brain-lobes-900.webp",
+      "width": 900,
+      "height": 642,
+      "creator": "After Henry Gray, Anatomy of the Human Body, 1918",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray728.svg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "file": "content/ap-psychology/assets/brain-lobes-640.webp",
+          "width": 640,
+          "height": 457
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-1",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Interaction of Heredity and Environment",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+  },
+  "framework": null,
+  "contentRevision": "ab804f560ef11b8a",
+  "questions": [
+    {
+      "id": "psych-1-1-q01",
+      "topicId": "psych-1-1",
+      "concept": "nature-and-nurture",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Mina has a family history of anxiety. She grows up in a calm, supportive home and never develops an anxiety disorder. Which idea does Mina's case best show?",
+      "choices": [
+        "Genes decide which disorders a person will develop in life",
+        "A genetic predisposition interacts with the environment",
+        "Environment has no effect once a trait is inherited",
+        "Natural selection removed the trait from her family"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Mina may have inherited a higher risk, but her surroundings influenced whether the disorder appeared.",
+      "choiceExplanations": [
+        "Mina had the family history but not the disorder, so genes did not decide it.",
+        "Mina may have inherited a higher risk, but her surroundings influenced whether the disorder appeared.",
+        "Her supportive home is the most likely reason the tendency never became a disorder.",
+        "Natural selection works across many generations, not within one childhood."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A predisposition changes the odds of a trait. It does not settle the outcome.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-1-q02",
+      "topicId": "psych-1-1",
+      "concept": "twin-family-adoption",
+      "difficulty": "easy",
+      "skill": "research-methods",
+      "prompt": "A researcher compares adopted children with both their biological parents and their adoptive parents. Which result would most strongly suggest an environmental influence?",
+      "choices": [
+        "The children resemble their biological parents",
+        "The children resemble neither set of parents",
+        "The two sets of parents resemble each other",
+        "The children resemble their adoptive parents"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Adoptive parents and adopted children share a home but not genes, so similarity between them points to environment.",
+      "choiceExplanations": [
+        "Biological parents gave genes, not a home, so this points to heredity.",
+        "This gives no clear support for the influence of the adoptive home.",
+        "That compares the adults and says nothing about what shaped the children.",
+        "Adoptive parents and adopted children share a home but not genes, so similarity between them points to environment."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what each pair shares: genes with biological parents, surroundings with adoptive parents.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-1-1-q03",
+      "topicId": "psych-1-1",
+      "concept": "evolutionary-perspective",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Which explanation of why many people dislike bitter tastes best fits the evolutionary perspective?",
+      "choices": [
+        "Avoiding bitter foods, which are often poisonous, helped ancestors survive",
+        "Parents teach children to dislike bitter foods by making faces when they eat them",
+        "People who try bitter foods many times slowly learn to enjoy the taste",
+        "Cultures differ in how often they serve bitter foods at family meals"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The evolutionary perspective links a common tendency to survival or reproduction among ancestors.",
+      "choiceExplanations": [
+        "The evolutionary perspective links a common tendency to survival or reproduction among ancestors.",
+        "This explains the dislike through learning rather than natural selection.",
+        "This describes change with experience in one lifetime.",
+        "This is a cultural explanation, not an evolutionary one."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "An evolutionary answer needs an advantage passed on through generations, not a lesson from parents.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-1-q04",
+      "topicId": "psych-1-1",
+      "concept": "twin-family-adoption",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "Which conclusion do the data in the table best support?",
+      "choices": [
+        "Trait B is caused entirely by the environment",
+        "Both traits are equally influenced by heredity",
+        "Heredity seems to influence Trait A more than Trait B",
+        "Heredity fully determines whether a person has Trait A"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For Trait A, identical twins match far more often than fraternal twins. For Trait B, the two rates are almost the same.",
+      "choiceExplanations": [
+        "Similar rates suggest little genetic influence, but “entirely” and “caused” go beyond the data.",
+        "The gap between twin types is large for Trait A and tiny for Trait B.",
+        "For Trait A, identical twins match far more often than fraternal twins. For Trait B, the two rates are almost the same.",
+        "Identical twins matched 78 percent of the time, not 100 percent."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at the gap between twin types, and avoid absolute words such as “entirely.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Invented data for practice: how often both twins have the trait",
+          "columns": [
+            "Trait",
+            "Identical twins",
+            "Fraternal twins"
+          ],
+          "rows": [
+            [
+              "Trait A",
+              "78%",
+              "40%"
+            ],
+            [
+              "Trait B",
+              "31%",
+              "30%"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-1-1-q05",
+      "topicId": "psych-1-1",
+      "concept": "twin-family-adoption",
+      "difficulty": "medium",
+      "skill": "research-methods",
+      "prompt": "Why can a twin study NOT show that genes cause a trait in the way that an experiment could?",
+      "choices": [
+        "Researchers did not randomly assign people to different sets of genes",
+        "Twins are too rare for researchers to find enough people to study",
+        "Fraternal twins do not share any of their genes with each other",
+        "Twin studies rely on case studies of a single pair of twins"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Cause-and-effect claims need random assignment. Nature did the assigning here, so other differences may explain the result.",
+      "choiceExplanations": [
+        "Cause-and-effect claims need random assignment. Nature did the assigning here, so other differences may explain the result.",
+        "Large twin registries exist, and sample size is not what limits causal claims here.",
+        "Fraternal twins share about half their genes, like other siblings.",
+        "Twin studies usually compare many pairs."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The problem is the lack of random assignment, not the number of twins.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-1-1-q06",
+      "topicId": "psych-1-1",
+      "concept": "nature-and-nurture",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Two identical twins are separated at birth. One is raised by musicians and becomes a skilled pianist. The other never sees a piano and plays no instrument. The difference in their piano skill is best explained by",
+      "choices": [
+        "heredity, because musical talent runs in families",
+        "natural selection, because music helped their ancestors",
+        "a predisposition that only one twin inherited",
+        "environment, because their genes are nearly the same"
+      ],
+      "correctAnswer": 3,
+      "explanation": "When two people have nearly the same genes, a difference between them points to experience.",
+      "choiceExplanations": [
+        "The twins share nearly the same genes, so heredity cannot explain a difference between them.",
+        "Natural selection explains tendencies in populations, not a difference between two siblings.",
+        "Identical twins inherit nearly the same genes, so they share the same predispositions.",
+        "When two people have nearly the same genes, a difference between them points to experience."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Similarities between identical twins raised apart point to genes. Differences point to environment.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-1-q07",
+      "topicId": "psych-1-1",
+      "concept": "evolutionary-perspective",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which statement is the strongest criticism of the eugenics movement?",
+      "choices": [
+        "It studied too many families to reach clear conclusions",
+        "It ignored environment and was used to deny people their rights",
+        "It claimed that environment matters more than heredity",
+        "It relied on experiments that used random assignment"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Eugenics misread complex traits as simply inherited and was used to justify forced sterilization and discrimination.",
+      "choiceExplanations": [
+        "The size of the sample was not the main problem.",
+        "Eugenics misread complex traits as simply inherited and was used to justify forced sterilization and discrimination.",
+        "Eugenics claimed the opposite: that heredity explained nearly everything.",
+        "Eugenicists did not run controlled experiments of this kind."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Eugenics overstated heredity. It did not overstate environment.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    },
+    {
+      "id": "psych-1-1-q08",
+      "topicId": "psych-1-1",
+      "concept": "twin-family-adoption",
+      "difficulty": "hard",
+      "skill": "research-methods",
+      "prompt": "A family study finds that siblings are more alike in reading habits than cousins are. A student concludes that reading habits are inherited. What is the best objection?",
+      "choices": [
+        "Cousins share more genes with each other than siblings do",
+        "Reading habits cannot be measured well in a scientific study",
+        "Siblings usually share a home as well as more of their genes",
+        "Family studies can include only parents and their children"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Siblings share genes and surroundings, so this design alone cannot tell which one explains the similarity.",
+      "choiceExplanations": [
+        "Siblings share more genes than cousins do.",
+        "Researchers could count books, minutes, or library visits.",
+        "Siblings share genes and surroundings, so this design alone cannot tell which one explains the similarity.",
+        "Family studies compare relatives of many kinds."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The two influences are mixed together, or confounded, in a family study.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-1-1-q09",
+      "topicId": "psych-1-1",
+      "concept": "twin-family-adoption",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A researcher claims that sociability is influenced by heredity. Which finding would best support the claim?",
+      "choices": [
+        "Identical twins raised together are both sociable",
+        "Children in large families are more sociable than only children",
+        "Sociable parents tend to have sociable children at home",
+        "Identical twins raised apart are more alike than fraternal twins raised apart"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Raising both kinds of twins apart reduces the effect of a shared home, and the pairs that share more genes are still more alike.",
+      "choiceExplanations": [
+        "They share a home and genes, so either could explain the match.",
+        "This points to an environmental factor, family size.",
+        "These parents give their children both genes and a home.",
+        "Raising both kinds of twins apart reduces the effect of a shared home, and the pairs that share more genes are still more alike."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Strong evidence for heredity has to hold the shared home out of the comparison.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    },
+    {
+      "id": "psych-1-1-q10",
+      "topicId": "psych-1-1",
+      "concept": "nature-and-nurture",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Identical twins match on a certain disorder about half the time. Which claim about the disorder is best supported?",
+      "choices": [
+        "Genes play no part in it, because the match is not perfect",
+        "Something besides genes helps determine who develops it",
+        "The environment is exactly as important as heredity",
+        "The twins who matched must have been raised together"
+      ],
+      "correctAnswer": 1,
+      "explanation": "If genes were the full cause, nearly every identical pair would match, so other factors must contribute.",
+      "choiceExplanations": [
+        "An imperfect match rules out genes as the only cause, not as one influence.",
+        "If genes were the full cause, nearly every identical pair would match, so other factors must contribute.",
+        "A 50 percent match rate does not mean that each influence is worth half.",
+        "Nothing in the finding says where the twins grew up."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A match rate is not a measure of how much each influence is worth.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-1-1-quick",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-1",
+      "title": "Topic 1.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-1-1-q01",
+        "psych-1-1-q02",
+        "psych-1-1-q03"
+      ]
+    },
+    {
+      "id": "psych-1-1-quiz",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-1",
+      "title": "Interaction of Heredity and Environment topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-1-1-q04",
+        "psych-1-1-q05",
+        "psych-1-1-q06",
+        "psych-1-1-q07",
+        "psych-1-1-q08",
+        "psych-1-1-q09",
+        "psych-1-1-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "nature-and-nurture": {
+      "id": "nature-and-nurture",
+      "title": "Nature and nurture work together.",
+      "section": "nature-and-nurture",
+      "topicId": "psych-1-1"
+    },
+    "evolutionary-perspective": {
+      "id": "evolutionary-perspective",
+      "title": "The evolutionary perspective looks at survival and reproduction.",
+      "section": "evolutionary-perspective",
+      "topicId": "psych-1-1"
+    },
+    "twin-family-adoption": {
+      "id": "twin-family-adoption",
+      "title": "Twin, family, and adoption studies separate the influences.",
+      "section": "twin-family-adoption",
+      "topicId": "psych-1-1"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,527 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-5",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 5,
+    "code": "1.5",
+    "title": "Sleep",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How the body clock and the stages of sleep work, why we sleep and dream, and what happens when sleep goes wrong."
+  },
+  "framework": null,
+  "contentRevision": "da29a5dbd5e9ab25",
+  "questions": [
+    {
+      "id": "psych-1-5-q01",
+      "topicId": "psych-1-5",
+      "concept": "stages",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "During which stage of sleep do most vivid dreams occur?",
+      "choices": [
+        "NREM stage 1",
+        "NREM stage 2",
+        "NREM stage 3",
+        "REM"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Vivid dreams happen mostly in REM, when brain activity looks much like it does when awake.",
+      "choiceExplanations": [
+        "Brief sensations such as falling can occur here, but not most vivid dreams.",
+        "This stage takes up the most time but is not known for vivid dreams.",
+        "This is the deepest sleep, linked to sleepwalking.",
+        "Vivid dreams happen mostly in REM, when brain activity looks much like it does when awake."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A falling feeling at sleep onset is a hypnagogic sensation, not a full dream.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-5-q02",
+      "topicId": "psych-1-5",
+      "concept": "consciousness-and-rhythm",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Priya flies from Chicago to Tokyo and lies awake at midnight for several days. Which idea best explains her trouble?",
+      "choices": [
+        "Her circadian rhythm is still set to Chicago time",
+        "She is having REM rebound from the flight",
+        "She has developed narcolepsy",
+        "Her brain has stopped making melatonin"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Jet lag occurs when the body clock has not adjusted to a new time zone.",
+      "choiceExplanations": [
+        "Jet lag occurs when the body clock has not adjusted to a new time zone.",
+        "REM rebound is extra REM sleep after loss, not lying awake at night.",
+        "Narcolepsy involves sudden attacks of sleep.",
+        "Her body still makes melatonin, but on its old schedule."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The clock is mistimed, not broken.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-5-q03",
+      "topicId": "psych-1-5",
+      "concept": "why-sleep-and-dream",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Which statement best describes the activation-synthesis theory of dreaming?",
+      "choices": [
+        "Dreams help the brain store what was learned that day",
+        "Dreams replace energy that was used during the day",
+        "Dreams are the cortex's attempt to make sense of random brain activity",
+        "Dreams prepare the body to respond to real threats"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Activation is the random signals from the brain stem. Synthesis is the cortex building a story from them.",
+      "choiceExplanations": [
+        "This describes the consolidation theory.",
+        "This is closer to the restoration view of sleep.",
+        "Activation is the random signals from the brain stem. Synthesis is the cortex building a story from them.",
+        "This is a different idea and not the activation-synthesis theory."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for random signals turned into a story, not for memory storage.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-5-q04",
+      "topicId": "psych-1-5",
+      "concept": "stages",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Marcus sleeps only three hours for several nights. When he finally sleeps a full night, a larger share than usual is spent in REM. This is an example of",
+      "choices": [
+        "REM sleep behavior disorder",
+        "REM rebound",
+        "hypnagogic sensation",
+        "a shift in circadian rhythm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "After losing REM sleep, the brain spends extra time in REM at the next chance.",
+      "choiceExplanations": [
+        "That disorder involves acting out dreams.",
+        "After losing REM sleep, the brain spends extra time in REM at the next chance.",
+        "These are brief sensations as sleep begins.",
+        "A shifted clock changes when he sleeps, not the share of REM after loss."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“REM” appears in both terms. Rebound is a normal response to lost sleep, and the disorder is not.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-5-q05",
+      "topicId": "psych-1-5",
+      "concept": "disorders",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Coach Lee feels exhausted although he sleeps nine hours. His wife says that he stops breathing and gasps many times each night. Which disorder fits best?",
+      "choices": [
+        "Insomnia",
+        "Narcolepsy",
+        "Sleep apnea",
+        "Somnambulism"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Repeated pauses in breathing cause brief awakenings, so sleep is broken even when it lasts many hours.",
+      "choiceExplanations": [
+        "He falls asleep and stays in bed for nine hours; the problem is broken breathing.",
+        "There is no sign of sudden sleep attacks during the day.",
+        "Repeated pauses in breathing cause brief awakenings, so sleep is broken even when it lasts many hours.",
+        "He does not walk in his sleep."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Both can cause daytime tiredness. Pauses in breathing point to sleep apnea.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-5-q06",
+      "topicId": "psych-1-5",
+      "concept": "why-sleep-and-dream",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "Which claim do the data in the table best support?",
+      "choices": [
+        "Sleep after learning improved recall in this study",
+        "Every student who napped recalled more than every student who did not",
+        "Staying awake erases memories for good",
+        "Dreams about the words caused the higher recall"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Students were randomly assigned, and the nap group recalled more on average, which fits memory consolidation.",
+      "choiceExplanations": [
+        "Students were randomly assigned, and the nap group recalled more on average, which fits memory consolidation.",
+        "Group averages do not describe every student.",
+        "The awake group still recalled 21 words on average.",
+        "The study did not measure dreams."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Stay with what was measured: average recall in two groups.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Invented data for practice: 80 students randomly assigned to nap or stay awake after learning 40 words",
+          "columns": [
+            "Group",
+            "Average words recalled later"
+          ],
+          "rows": [
+            [
+              "Nap for 90 minutes",
+              "27"
+            ],
+            [
+              "Stay awake and rest",
+              "21"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-1-5-q07",
+      "topicId": "psych-1-5",
+      "concept": "disorders",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "Nora sleepwalks, usually within the first two hours of falling asleep. Which explanation fits best?",
+      "choices": [
+        "Her muscles are not paralyzed during REM sleep",
+        "Sleepwalking happens in stage 3, which is most common early in the night",
+        "Her stage 1 sleep lasts much longer than it does for most other people",
+        "She is acting out the vivid dreams that begin as soon as she falls asleep"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Deep NREM sleep is concentrated early in the night, and that is when sleepwalking usually occurs.",
+      "choiceExplanations": [
+        "This describes REM sleep behavior disorder, and long REM periods come near morning.",
+        "Deep NREM sleep is concentrated early in the night, and that is when sleepwalking usually occurs.",
+        "Sleepwalking is not linked to light stage 1 sleep.",
+        "Vivid dreams come mostly in REM, and sleepwalking is usually not dream acting."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Moving during REM and walking during stage 3 are two different disorders.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-5-q08",
+      "topicId": "psych-1-5",
+      "concept": "stages",
+      "difficulty": "hard",
+      "skill": "data-interpretation",
+      "prompt": "An EEG record shows brain waves that look nearly awake, while other sensors show darting eyes and very little muscle activity. What stage is this, and why is it called paradoxical?",
+      "choices": [
+        "Stage 3, because the brain is quiet while the body moves",
+        "Stage 1, because the sleeper feels both awake and asleep",
+        "REM, because the body moves while the brain rests",
+        "REM, because the brain is active while the body is still"
+      ],
+      "correctAnswer": 3,
+      "explanation": "REM pairs an active brain with a nearly paralyzed body, which seems contradictory.",
+      "choiceExplanations": [
+        "Stage 3 shows slow waves, and the muscles are not nearly paralyzed.",
+        "Stage 1 is light sleep and does not have this set of signs.",
+        "This reverses the pattern: the brain is active, and the body is still.",
+        "REM pairs an active brain with a nearly paralyzed body, which seems contradictory."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check which part is active and which part is still.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-1-5-q09",
+      "topicId": "psych-1-5",
+      "concept": "consciousness-and-rhythm",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A hospital wants evidence that changing shifts every few days harms nurses' attention. Which finding would best support the claim?",
+      "choices": [
+        "Nurses say that they prefer working during the day",
+        "Nurses on all schedules make some mistakes",
+        "Nurses randomly assigned to changing shifts score lower on attention tests than nurses on steady shifts",
+        "Nurses who work changing shifts tend to be younger than those who work steady shifts"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Random assignment and a direct measure of attention allow a cause-and-effect conclusion.",
+      "choiceExplanations": [
+        "A preference does not show an effect on attention.",
+        "Without a comparison, this says nothing about changing shifts.",
+        "Random assignment and a direct measure of attention allow a cause-and-effect conclusion.",
+        "This suggests a possible confounding variable, not an effect."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The evidence must compare schedules and measure attention itself.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    },
+    {
+      "id": "psych-1-5-q10",
+      "topicId": "psych-1-5",
+      "concept": "why-sleep-and-dream",
+      "difficulty": "hard",
+      "skill": "research-methods",
+      "prompt": "A psychologist wants to test whether REM sleep in particular helps memory. Which design is best?",
+      "choices": [
+        "Wake one group during REM and another group equally often during NREM, then test memory",
+        "Compare the grades of students who say they dream often and those who say they do not",
+        "Keep one group awake all night and let the other group sleep normally",
+        "Ask one person to keep a detailed diary of dreams for a year"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Both groups are awakened equally often, so a difference in memory can be linked to losing REM.",
+      "choiceExplanations": [
+        "Both groups are awakened equally often, so a difference in memory can be linked to losing REM.",
+        "Self-reports about dreams are weak measures, and groups may differ in other ways.",
+        "This tests the loss of all sleep, not REM in particular.",
+        "A single case cannot isolate the effect of REM."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "To isolate REM, both groups must lose the same amount of sleep in different stages.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-1-5-quick",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-5",
+      "title": "Topic 1.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-1-5-q01",
+        "psych-1-5-q02",
+        "psych-1-5-q03"
+      ]
+    },
+    {
+      "id": "psych-1-5-quiz",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-5",
+      "title": "Sleep topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-1-5-q04",
+        "psych-1-5-q05",
+        "psych-1-5-q06",
+        "psych-1-5-q07",
+        "psych-1-5-q08",
+        "psych-1-5-q09",
+        "psych-1-5-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "consciousness-and-rhythm": {
+      "id": "consciousness-and-rhythm",
+      "title": "Your body keeps a daily clock.",
+      "section": "consciousness-and-rhythm",
+      "topicId": "psych-1-5"
+    },
+    "stages": {
+      "id": "stages",
+      "title": "A night of sleep repeats in cycles.",
+      "section": "stages",
+      "topicId": "psych-1-5"
+    },
+    "why-sleep-and-dream": {
+      "id": "why-sleep-and-dream",
+      "title": "Theories explain why we sleep and dream.",
+      "section": "why-sleep-and-dream",
+      "topicId": "psych-1-5"
+    },
+    "disorders": {
+      "id": "disorders",
+      "title": "Sleep disorders have distinct signs.",
+      "section": "disorders",
+      "topicId": "psych-1-5"
+    }
+  },
+  "assets": {}
+}

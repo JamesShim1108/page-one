@@ -1,0 +1,391 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-1",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Interaction of Heredity and Environment",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+  },
+  "framework": null,
+  "contentRevision": "ab804f560ef11b8a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-1-1",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Interaction of Heredity and Environment",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-1-1-heredity",
+        "topicId": "psych-1-1",
+        "term": "Heredity",
+        "definition": "Traits and tendencies passed from parents to children through genes."
+      },
+      {
+        "id": "psych-1-1-environment",
+        "topicId": "psych-1-1",
+        "term": "Environment",
+        "definition": "Everything outside the genes that influences a person, such as family, culture, and illness."
+      },
+      {
+        "id": "psych-1-1-genetic-predisposition",
+        "topicId": "psych-1-1",
+        "term": "Genetic predisposition",
+        "definition": "An inherited tendency that raises the chance of a trait without guaranteeing it."
+      },
+      {
+        "id": "psych-1-1-natural-selection",
+        "topicId": "psych-1-1",
+        "term": "Natural selection",
+        "definition": "The process by which inherited traits that help survival and reproduction become more common over generations."
+      },
+      {
+        "id": "psych-1-1-eugenics",
+        "topicId": "psych-1-1",
+        "term": "Eugenics",
+        "definition": "A discredited movement that tried to control who had children, in the false belief that this would improve society."
+      },
+      {
+        "id": "psych-1-1-twin-study",
+        "topicId": "psych-1-1",
+        "term": "Twin study",
+        "definition": "Research that compares identical and fraternal twins to estimate the influence of heredity."
+      },
+      {
+        "id": "psych-1-1-adoption-study",
+        "topicId": "psych-1-1",
+        "term": "Adoption study",
+        "definition": "Research that compares adopted children with their biological and adoptive families."
+      }
+    ],
+    "sections": [
+      {
+        "id": "nature-and-nurture",
+        "title": "Nature and nurture work together.",
+        "conceptTitle": "Nature and nurture work together.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Heredity, or nature, is the set of traits and tendencies passed from parents to children through genes. Environment, or nurture, is everything outside the genes: family, school, culture, food, illness, friends, and even conditions before birth."
+          },
+          {
+            "type": "paragraph",
+            "text": "The useful question is not which one wins. Think of height. Genes set a range, and childhood nutrition affects where in that range a person ends up. A child with genes for great height who is badly undernourished may still be short. Behavior and mental processes usually work the same way."
+          },
+          {
+            "type": "callout",
+            "title": "Watch the wording",
+            "text": "A genetic predisposition raises the chance of a trait. It does not guarantee it. On the exam, be suspicious of any choice that says genes “determine” a behavior."
+          },
+          {
+            "type": "sort",
+            "title": "Nature or nurture?",
+            "prompt": "Each case points mainly to one influence. Decide which one the evidence in the sentence supports.",
+            "bins": [
+              "Heredity",
+              "Environment"
+            ],
+            "items": [
+              {
+                "text": "Identical twins raised in different homes have similar levels of shyness.",
+                "bin": 0,
+                "why": "They share genes but not a home, so the similarity points to heredity."
+              },
+              {
+                "text": "Unrelated children adopted into one home develop similar table manners.",
+                "bin": 1,
+                "why": "They share a home but not genes, so the similarity points to environment."
+              },
+              {
+                "text": "Reading scores rise in a town after the library doubles its hours.",
+                "bin": 1,
+                "why": "The town's genes did not change. Its surroundings did."
+              },
+              {
+                "text": "Adopted children resemble their biological parents in activity level.",
+                "bin": 0,
+                "why": "They did not grow up with those parents, so shared genes are the likely link."
+              },
+              {
+                "text": "Two identical twins speak different languages.",
+                "bin": 1,
+                "why": "Their genes match, so a difference between them must come from experience."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Heredity gives tendencies, environment shapes how they develop, and most behavior reflects both."
+      },
+      {
+        "id": "evolutionary-perspective",
+        "title": "The evolutionary perspective looks at survival and reproduction.",
+        "conceptTitle": "The evolutionary perspective looks at survival and reproduction.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The evolutionary perspective explains behavior and mental processes through natural selection. Inherited tendencies that helped ancestors survive and reproduce were more likely to be passed on, so they became more common over many generations."
+          },
+          {
+            "type": "paragraph",
+            "text": "For example, people learn to fear snakes and heights more easily than they learn to fear electrical outlets. Outlets may be the greater danger in a modern home, but snakes and heights threatened human ancestors for far longer."
+          },
+          {
+            "type": "paragraph",
+            "text": "This perspective has also been misused. Eugenics was a movement that claimed society could be improved by controlling who had children. It treated complex traits as if they were simple and inherited, ignored environment, and was used to justify discrimination and forced sterilization. Psychologists reject it as bad science and as a serious ethical violation."
+          },
+          {
+            "type": "callout",
+            "title": "Common mistake",
+            "text": "Natural selection acts across generations. One person getting used to the cold is adjusting, not evolving."
+          }
+        ],
+        "takeaway": "Evolutionary psychologists ask how an inherited tendency may have helped ancestors survive and reproduce. Eugenics is a discredited misuse of that idea."
+      },
+      {
+        "id": "twin-family-adoption",
+        "title": "Twin, family, and adoption studies separate the influences.",
+        "conceptTitle": "Twin, family, and adoption studies separate the influences.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Researchers cannot assign children to parents or genes, so they study families in which shared genes and shared surroundings come in different amounts."
+          },
+          {
+            "type": "table",
+            "caption": "Three designs and the logic behind them",
+            "columns": [
+              "Design",
+              "Who is compared",
+              "What a pattern suggests"
+            ],
+            "rows": [
+              [
+                "Twin study",
+                "Identical twins (nearly the same genes) and fraternal twins (about half, like any siblings)",
+                "If identical twins are more alike on a trait, heredity plays a role."
+              ],
+              [
+                "Family study",
+                "Relatives at different distances, such as siblings and cousins",
+                "If closer relatives are more alike, genes may matter, but closer relatives also share more surroundings."
+              ],
+              [
+                "Adoption study",
+                "Adopted children with their biological and adoptive parents",
+                "Similarity to biological parents points to heredity. Similarity to adoptive parents points to environment."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Suppose identical twins match on a disorder 50 percent of the time and fraternal twins match 15 percent of the time. The gap suggests a genetic influence. The other lesson is just as important: identical twins do not match 100 percent of the time, so genes cannot be the whole story."
+          },
+          {
+            "type": "callout",
+            "title": "Limits to name",
+            "text": "These studies are not experiments, because nobody is randomly assigned to genes or homes. Identical twins may also be treated more alike than fraternal twins, which can make heredity look stronger than it is."
+          }
+        ],
+        "takeaway": "Compare who shares genes with who shares a home. Any difference between identical twins must come from something other than their genes."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "The same logic explains disorders",
+        "body": "Unit 5 uses the idea that a person can inherit a vulnerability that becomes a disorder only when stress is added. That is nature and nurture working together.",
+        "transferQuestion": "One identical twin develops a disorder and the other does not. What does this show?",
+        "feedback": "Genes alone did not cause it. The twins share nearly all their genes, so some difference in experience must have mattered."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-unit-1",
+      "albert-topics"
+    ],
+    "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them.",
+    "minutes": 12,
+    "learningGoals": [
+      "1.1.A Explain the relationship between heredity and environment in shaping behavior and mental processes."
+    ],
+    "bigIdea": "Almost no trait comes from genes alone or experience alone. Psychologists ask how much differences between people relate to each one, and how the two work together.",
+    "context": "Every unit of this course returns to this question. Intelligence, personality, attachment, and disorders are all shaped by both biology and experience."
+  },
+  "bankPath": "psych/banks/psych-1-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-unit-1",
+      "label": "Fiveable: AP Psych Unit 1 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-1",
+      "note": "Checked for common mistakes, such as placing sleepwalking in REM sleep."
+    },
+    {
+      "id": "albert-topics",
+      "label": "Albert: AP Psychology study guide, every unit and topic",
+      "url": "https://www.albert.io/blog/category/test-prep/advanced-placement/ap-psychology.md",
+      "note": "Checked for topic order and coverage."
+    }
+  ],
+  "assets": {}
+}

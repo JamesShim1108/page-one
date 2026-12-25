@@ -1,0 +1,537 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-6",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Sensation",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How the senses turn light, sound, chemicals, pressure, and movement into signals the brain can use, and where their limits lie."
+  },
+  "framework": null,
+  "contentRevision": "789654a3c1fb675e",
+  "questions": [
+    {
+      "id": "psych-1-6-q01",
+      "topicId": "psych-1-6",
+      "concept": "thresholds",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "When Tori enters a bakery, the smell of bread is strong. After twenty minutes, she hardly notices it. Which concept explains this?",
+      "choices": [
+        "Absolute threshold",
+        "Sensory adaptation",
+        "Accommodation",
+        "Synesthesia"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sensitivity falls when a stimulus stays the same.",
+      "choiceExplanations": [
+        "This is the weakest smell that she could detect at all.",
+        "Sensitivity falls when a stimulus stays the same.",
+        "This is the change in the shape of the lens in the eye.",
+        "This is when one sense triggers an experience in another."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The smell is still detectable. Her response to it faded because it did not change.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-6-q02",
+      "topicId": "psych-1-6",
+      "concept": "vision",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "At a campsite after dark, Ben can see the shapes of trees but not their colors. Which receptors are doing most of the work?",
+      "choices": [
+        "Rods",
+        "Cones",
+        "Hair cells",
+        "Cells in the optic nerve"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Rods work in dim light and detect shades of gray.",
+      "choiceExplanations": [
+        "Rods work in dim light and detect shades of gray.",
+        "Cones detect color but need bright light.",
+        "These are receptors for hearing, in the cochlea.",
+        "The optic nerve carries signals but does not detect light."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Dim light and no color point to rods.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-6-q03",
+      "topicId": "psych-1-6",
+      "concept": "body-senses",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "With his eyes closed, a student can touch his finger to his nose. Which sense tells him where his arm is?",
+      "choices": [
+        "The vestibular sense",
+        "Olfaction",
+        "Gate control",
+        "The kinesthetic sense"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The kinesthetic sense reports the position and movement of body parts.",
+      "choiceExplanations": [
+        "This reports balance and the position of the head.",
+        "This is the sense of smell.",
+        "This is a theory about pain.",
+        "The kinesthetic sense reports the position and movement of body parts."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Balance is vestibular. The location of a limb is kinesthetic.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-6-q04",
+      "topicId": "psych-1-6",
+      "concept": "thresholds",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "Based on the pattern in the table, how much weight would have to be added to 600 grams for this participant to notice?",
+      "choices": [
+        "2 grams",
+        "8 grams",
+        "12 grams",
+        "16 grams"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Each addition is 2 percent of the starting weight, and 2 percent of 600 is 12. This fits Weber's law.",
+      "choiceExplanations": [
+        "The amount needed grows with the starting weight.",
+        "This was enough for 400 grams, but 600 grams is heavier.",
+        "Each addition is 2 percent of the starting weight, and 2 percent of 600 is 12. This fits Weber's law.",
+        "This would be 2 percent of 800 grams."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for a constant proportion, not a constant amount.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Invented data for practice: smallest added weight that one participant noticed half the time",
+          "columns": [
+            "Starting weight",
+            "Smallest noticeable addition"
+          ],
+          "rows": [
+            [
+              "100 grams",
+              "2 grams"
+            ],
+            [
+              "200 grams",
+              "4 grams"
+            ],
+            [
+              "400 grams",
+              "8 grams"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-1-6-q05",
+      "topicId": "psych-1-6",
+      "concept": "vision",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "After staring at a red square for a minute, Ivy looks at a white wall and sees a green square. Which theory best explains this?",
+      "choices": [
+        "Opponent-process theory",
+        "Trichromatic theory",
+        "Place theory",
+        "Gate-control theory of pain"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Red and green work as a pair. When the red response tires, the green response shows through.",
+      "choiceExplanations": [
+        "Red and green work as a pair. When the red response tires, the green response shows through.",
+        "This explains how three types of cones detect color but not why the opposite color appears.",
+        "This is a theory about hearing pitch.",
+        "This is a theory about pain."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Afterimages are the main clue for the opponent-process theory.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-6-q06",
+      "topicId": "psych-1-6",
+      "concept": "hearing",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "After years of work beside loud engines, a mechanic has damaged hair cells in his inner ear. What kind of hearing loss does he have?",
+      "choices": [
+        "Conduction deafness",
+        "Sensorineural deafness",
+        "Prosopagnosia",
+        "Vestibular loss"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sensorineural deafness follows damage to the hair cells or the auditory nerve.",
+      "choiceExplanations": [
+        "This comes from a problem in the outer or middle ear.",
+        "Sensorineural deafness follows damage to the hair cells or the auditory nerve.",
+        "This is trouble recognizing faces.",
+        "This affects balance, although it also involves the inner ear."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask where the problem is: a blocked path is conduction, and damaged cells or nerves are sensorineural.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-6-q07",
+      "topicId": "psych-1-6",
+      "concept": "chemical-senses",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Which statement about smell is correct?",
+      "choices": [
+        "Its signals pass through the thalamus before any other area",
+        "It depends on hair cells inside the cochlea",
+        "Its six basic qualities include umami and sour",
+        "Its signals reach the brain without going to the thalamus first"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Smell is the one sense whose signals do not go to the thalamus first.",
+      "choiceExplanations": [
+        "The other senses go through the thalamus first. Smell is the exception.",
+        "These are receptors for hearing.",
+        "These are basic tastes, not smells.",
+        "Smell is the one sense whose signals do not go to the thalamus first."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "This exception is often tested. Every other sense goes through the thalamus first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-6-q08",
+      "topicId": "psych-1-6",
+      "concept": "body-senses",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "A child bumps her knee, and her father rubs it. She says it hurts less. How does gate-control theory explain this?",
+      "choices": [
+        "Rubbing repairs the damaged tissue quickly",
+        "Rubbing makes warm and cold receptors work together",
+        "Touch signals help block pain signals in the spinal cord",
+        "The child's sense of balance distracts her from the pain"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Touch signals from rubbing help close a gate in the spinal cord, so fewer pain signals reach the brain.",
+      "choiceExplanations": [
+        "The theory is about signals and not about healing.",
+        "That combination produces a feeling of heat.",
+        "Touch signals from rubbing help close a gate in the spinal cord, so fewer pain signals reach the brain.",
+        "Balance is not part of this theory."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The injury is the same. What changed is how much of the signal gets through.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-6-q09",
+      "topicId": "psych-1-6",
+      "concept": "thresholds",
+      "difficulty": "hard",
+      "skill": "research-methods",
+      "prompt": "A company tests how weak a tone people can hear. Each tone is played many times, and people say whether they heard it. Which result defines the absolute threshold?",
+      "choices": [
+        "The weakest tone that people hear every time",
+        "The weakest tone that people hear half the time",
+        "The smallest change in loudness that people notice",
+        "The tone that people stop noticing after a while"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The absolute threshold is the level detected 50 percent of the time.",
+      "choiceExplanations": [
+        "The definition uses half the time, not every time.",
+        "The absolute threshold is the level detected 50 percent of the time.",
+        "This is the just-noticeable difference.",
+        "This describes sensory adaptation."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Remember the 50 percent rule.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-1-6-q10",
+      "topicId": "psych-1-6",
+      "concept": "hearing",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Some neurons cannot fire faster than about 1,000 times a second, yet people hear tones with much higher frequencies. Which claim do these facts best support?",
+      "choices": [
+        "Frequency theory alone explains all of human hearing",
+        "High tones must be louder than low tones to be heard",
+        "Hearing does not depend on neurons for high tones",
+        "Another process, such as place or volley coding, is needed for high tones"
+      ],
+      "correctAnswer": 3,
+      "explanation": "If a single neuron cannot keep up, pitch must be coded in another way: by location in the cochlea, or by groups taking turns.",
+      "choiceExplanations": [
+        "One neuron cannot match the rate of a very high tone, so frequency theory is not enough.",
+        "The facts are about pitch and firing rate, not about loudness.",
+        "All hearing depends on neurons.",
+        "If a single neuron cannot keep up, pitch must be coded in another way: by location in the cochlea, or by groups taking turns."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Frequency theory works for low pitches. The limit on firing is what makes other theories necessary.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-1-6-quick",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-6",
+      "title": "Topic 1.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-1-6-q01",
+        "psych-1-6-q02",
+        "psych-1-6-q03"
+      ]
+    },
+    {
+      "id": "psych-1-6-quiz",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-6",
+      "title": "Sensation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-1-6-q04",
+        "psych-1-6-q05",
+        "psych-1-6-q06",
+        "psych-1-6-q07",
+        "psych-1-6-q08",
+        "psych-1-6-q09",
+        "psych-1-6-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "thresholds": {
+      "id": "thresholds",
+      "title": "Senses have limits.",
+      "section": "thresholds",
+      "topicId": "psych-1-6"
+    },
+    "vision": {
+      "id": "vision",
+      "title": "Vision turns light into neural signals.",
+      "section": "vision",
+      "topicId": "psych-1-6"
+    },
+    "hearing": {
+      "id": "hearing",
+      "title": "Hearing turns vibrations into neural signals.",
+      "section": "hearing",
+      "topicId": "psych-1-6"
+    },
+    "chemical-senses": {
+      "id": "chemical-senses",
+      "title": "Smell and taste detect chemicals.",
+      "section": "chemical-senses",
+      "topicId": "psych-1-6"
+    },
+    "body-senses": {
+      "id": "body-senses",
+      "title": "Touch, pain, balance, and movement keep you aware of your body.",
+      "section": "body-senses",
+      "topicId": "psych-1-6"
+    }
+  },
+  "assets": {}
+}

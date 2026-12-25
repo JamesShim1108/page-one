@@ -1,0 +1,525 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-2",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Overview of the Nervous System",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How the nervous system is organized, and which branch is at work when you jump at a noise, digest lunch, or raise your hand."
+  },
+  "framework": null,
+  "contentRevision": "7ac80fb5f50d0c14",
+  "questions": [
+    {
+      "id": "psych-1-2-q01",
+      "topicId": "psych-1-2",
+      "concept": "central-and-peripheral",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Which of the following is part of the central nervous system?",
+      "choices": [
+        "A nerve that carries signals to the hand",
+        "The sensory nerves in the skin",
+        "The spinal cord",
+        "The nerves that control the stomach"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The central nervous system has two parts: the brain and the spinal cord.",
+      "choiceExplanations": [
+        "Nerves outside the brain and spinal cord are peripheral.",
+        "These carry information toward the center, but they are peripheral.",
+        "The central nervous system has two parts: the brain and the spinal cord.",
+        "These belong to the autonomic branch of the peripheral system."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Sending signals to the center does not make a nerve part of the center.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-2-q02",
+      "topicId": "psych-1-2",
+      "concept": "somatic-and-autonomic",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Dev picks up a pencil and writes his name. Which system directly controls these hand movements?",
+      "choices": [
+        "The somatic nervous system",
+        "The autonomic nervous system",
+        "The sympathetic nervous system",
+        "The parasympathetic nervous system"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Voluntary movement of skeletal muscles is the job of the somatic nervous system.",
+      "choiceExplanations": [
+        "Voluntary movement of skeletal muscles is the job of the somatic nervous system.",
+        "It controls involuntary processes such as heartbeat.",
+        "It prepares the body for a challenge; writing a name is voluntary.",
+        "It calms the body and does not direct skeletal muscles."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask whether the person chose the action. Chosen movements are somatic.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-2-q03",
+      "topicId": "psych-1-2",
+      "concept": "sympathetic-and-parasympathetic",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Lena hears a loud crash at night. Her heart pounds and her pupils widen. Minutes later she learns a shelf fell, and her heart rate returns to normal. Which sequence describes her nervous system?",
+      "choices": [
+        "Parasympathetic activity, then sympathetic activity",
+        "Somatic activity, then parasympathetic activity",
+        "Sympathetic activity, then somatic activity",
+        "Sympathetic activity, then parasympathetic activity"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The sympathetic branch arouses the body for a threat, and the parasympathetic branch brings it back to calm.",
+      "choiceExplanations": [
+        "This reverses the order: arousal came first and calm came second.",
+        "A pounding heart is not a voluntary movement.",
+        "Slowing the heart is not a voluntary movement of skeletal muscle.",
+        "The sympathetic branch arouses the body for a threat, and the parasympathetic branch brings it back to calm."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Sympathetic speeds the body up, and parasympathetic slows it down.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-2-q04",
+      "topicId": "psych-1-2",
+      "concept": "sympathetic-and-parasympathetic",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "Which change in the table most likely reflects activity in the parasympathetic nervous system?",
+      "choices": [
+        "The rise from 72 to 104",
+        "The fall from 104 to 75",
+        "The value of 104 itself",
+        "The small difference between 72 and 75"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The parasympathetic branch slows the heart as the body recovers from arousal.",
+      "choiceExplanations": [
+        "A faster heartbeat before a challenge reflects the sympathetic branch.",
+        "The parasympathetic branch slows the heart as the body recovers from arousal.",
+        "This peak reflects arousal, not recovery.",
+        "Both are resting values, so this difference is not a clear change in arousal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the drop back toward resting level, not the climb.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Invented data for practice: average heart rate of 40 students, in beats per minute",
+          "columns": [
+            "Moment",
+            "Heart rate"
+          ],
+          "rows": [
+            [
+              "Sitting quietly",
+              "72"
+            ],
+            [
+              "Just before a surprise speech",
+              "104"
+            ],
+            [
+              "Ten minutes after the speech",
+              "75"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-1-2-q05",
+      "topicId": "psych-1-2",
+      "concept": "central-and-peripheral",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "An injury damages nerves in a person's arm but leaves the brain and spinal cord unharmed. Which system was directly injured?",
+      "choices": [
+        "The peripheral nervous system",
+        "The central nervous system",
+        "The parasympathetic nervous system",
+        "Both the central and peripheral systems"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Nerves in the limbs lie outside the brain and spinal cord, so they are peripheral.",
+      "choiceExplanations": [
+        "Nerves in the limbs lie outside the brain and spinal cord, so they are peripheral.",
+        "The brain and spinal cord were not harmed.",
+        "This branch serves organs and glands; the question describes nerves of the arm in general.",
+        "Only nerves outside the brain and spinal cord were damaged."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Losing feeling can seem like a brain problem, but the damage here is outside the center.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-2-q06",
+      "topicId": "psych-1-2",
+      "concept": "sympathetic-and-parasympathetic",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Coach Ruiz tells players not to eat a large meal right before a championship game. Which fact best supports this advice?",
+      "choices": [
+        "Parasympathetic activity widens the pupils",
+        "Somatic activity controls how food is digested",
+        "Sympathetic activity slows digestion",
+        "Central nervous system activity stops during exercise"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Excitement and exercise activate the sympathetic branch, which slows digestion while the body prepares for action.",
+      "choiceExplanations": [
+        "Widening the pupils is a sympathetic effect.",
+        "Digestion is involuntary, so it is autonomic.",
+        "Excitement and exercise activate the sympathetic branch, which slows digestion while the body prepares for action.",
+        "The brain and spinal cord stay active during exercise."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Digestion belongs to the autonomic system and slows under sympathetic control.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-2-q07",
+      "topicId": "psych-1-2",
+      "concept": "somatic-and-autonomic",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Which pair correctly matches an action with the system that controls it?",
+      "choices": [
+        "Sweating before a test: somatic",
+        "Digesting breakfast: somatic",
+        "Waving to a friend: autonomic",
+        "Keeping a steady heartbeat: autonomic"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Heartbeat is regulated without conscious choice, which is the work of the autonomic system.",
+      "choiceExplanations": [
+        "Sweating is involuntary, so it is autonomic.",
+        "No one directs digestion on purpose.",
+        "Waving is a voluntary movement, so it is somatic.",
+        "Heartbeat is regulated without conscious choice, which is the work of the autonomic system."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Sweating before a test involves a real situation, but the sweating itself is not chosen.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-2-q08",
+      "topicId": "psych-1-2",
+      "concept": "sympathetic-and-parasympathetic",
+      "difficulty": "hard",
+      "skill": "research-methods",
+      "prompt": "A researcher wants to test whether slow breathing increases parasympathetic activity. Which is the best operational definition of parasympathetic activity?",
+      "choices": [
+        "How relaxed the researcher thinks each participant looks",
+        "The drop in heart rate, in beats per minute, after five minutes",
+        "The feeling of peace that follows a stressful experience",
+        "Whether each participant says that slow breathing is healthy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An operational definition states exactly how a variable is measured. Heart rate is a measurable sign of calming.",
+      "choiceExplanations": [
+        "This depends on the researcher's opinion and is open to bias.",
+        "An operational definition states exactly how a variable is measured. Heart rate is a measurable sign of calming.",
+        "This describes the idea but does not say how it will be measured.",
+        "This measures an opinion about breathing, not activity in the body."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A good operational definition gives a procedure and a unit, not an impression.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    },
+    {
+      "id": "psych-1-2-q09",
+      "topicId": "psych-1-2",
+      "concept": "somatic-and-autonomic",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Someone claims, “The autonomic nervous system works only during emergencies.” Which evidence best refutes the claim?",
+      "choices": [
+        "The heart beats faster when a person is threatened",
+        "A person can choose to hold a heavy box",
+        "Digestion continues while a person relaxes on a couch",
+        "The spinal cord carries messages to and from the brain"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Digestion at rest is autonomic, under the parasympathetic branch, and no emergency is involved.",
+      "choiceExplanations": [
+        "This is an emergency response, so it fits the claim instead of refuting it.",
+        "Lifting is somatic and does not test a claim about the autonomic system.",
+        "Digestion at rest is autonomic, under the parasympathetic branch, and no emergency is involved.",
+        "This describes the central nervous system."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "To refute “only during emergencies,” find autonomic activity in a calm moment.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "4"
+    },
+    {
+      "id": "psych-1-2-q10",
+      "topicId": "psych-1-2",
+      "concept": "sympathetic-and-parasympathetic",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "A medicine blocks the sympathetic nervous system. Which effect would a person most likely notice during a frightening movie?",
+      "choices": [
+        "A heart rate that rises less than usual",
+        "An inability to cover their eyes with their hands",
+        "A much drier mouth than usual",
+        "Pupils that open wider than they usually do"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Fear normally speeds the heart through the sympathetic branch. Blocking the branch weakens that response.",
+      "choiceExplanations": [
+        "Fear normally speeds the heart through the sympathetic branch. Blocking the branch weakens that response.",
+        "Covering the eyes is voluntary, so it relies on the somatic system.",
+        "Dry mouth is a sympathetic effect, so blocking that branch would reduce it.",
+        "Wider pupils are a sympathetic effect, so they would be reduced."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Blocking a system reduces its effects. Dry mouth is one of those effects.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-1-2-quick",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-2",
+      "title": "Topic 1.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-1-2-q01",
+        "psych-1-2-q02",
+        "psych-1-2-q03"
+      ]
+    },
+    {
+      "id": "psych-1-2-quiz",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-2",
+      "title": "Overview of the Nervous System topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-1-2-q04",
+        "psych-1-2-q05",
+        "psych-1-2-q06",
+        "psych-1-2-q07",
+        "psych-1-2-q08",
+        "psych-1-2-q09",
+        "psych-1-2-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "central-and-peripheral": {
+      "id": "central-and-peripheral",
+      "title": "Two main divisions: central and peripheral.",
+      "section": "central-and-peripheral",
+      "topicId": "psych-1-2"
+    },
+    "somatic-and-autonomic": {
+      "id": "somatic-and-autonomic",
+      "title": "Somatic is voluntary, and autonomic is automatic.",
+      "section": "somatic-and-autonomic",
+      "topicId": "psych-1-2"
+    },
+    "sympathetic-and-parasympathetic": {
+      "id": "sympathetic-and-parasympathetic",
+      "title": "Two autonomic branches: speed up and slow down.",
+      "section": "sympathetic-and-parasympathetic",
+      "topicId": "psych-1-2"
+    }
+  },
+  "assets": {}
+}

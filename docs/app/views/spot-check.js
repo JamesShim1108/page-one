@@ -54,7 +54,42 @@ export function recallView(takeaway) {
 }
 
 // One listener serves every lesson, because sections are redrawn with the page.
+function uncover(definition) {
+  definition.removeAttribute("role");
+  definition.removeAttribute("aria-label");
+  definition.tabIndex = -1;
+}
+
+// Key terms: cover every definition, then uncover them one at a time.
+export function installTermCover(root) {
+  root.addEventListener("change", (event) => {
+    if (!event.target.matches?.("[data-terms-cover]")) return;
+    const list = event.target.closest(".lesson-section").querySelector(".terms");
+    list.classList.toggle("is-covered", event.target.checked);
+    for (const definition of list.querySelectorAll("dd")) {
+      if (!event.target.checked) {
+        uncover(definition);
+        continue;
+      }
+      definition.tabIndex = 0;
+      definition.setAttribute("role", "button");
+      definition.setAttribute("aria-label", "Show definition");
+    }
+  });
+  root.addEventListener("click", (event) => {
+    const definition = event.target.closest?.(".terms.is-covered dd[role]");
+    if (definition) uncover(definition);
+  });
+  root.addEventListener("keydown", (event) => {
+    if (!["Enter", " "].includes(event.key)) return;
+    if (!event.target.matches?.(".terms.is-covered dd[role]")) return;
+    event.preventDefault();
+    uncover(event.target);
+  });
+}
+
 export function installSpotChecks(root) {
+  installTermCover(root);
   root.addEventListener("click", (event) => {
     // On touch screens a tap on a paragraph opens its small toolbar.
     const block = event.target.closest?.(".reading-block");

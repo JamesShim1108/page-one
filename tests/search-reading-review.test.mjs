@@ -120,6 +120,12 @@ test("search index loading is on demand and does not fetch question banks", asyn
       ),
     ],
     [
+      "psych/search.json",
+      JSON.parse(
+        await readFile(new URL("../docs/generated/psych/search.json", import.meta.url)),
+      ),
+    ],
+    [
       "algebra2/search.json",
       JSON.parse(
         await readFile(
@@ -142,12 +148,13 @@ test("search index loading is on demand and does not fetch question banks", asyn
     },
   });
   const loaded = await store.searchIndexes();
-  assert.equal(loaded.indexes.length, 3);
+  assert.equal(loaded.indexes.length, 4);
   assert.deepEqual(requested, [
     "catalog.json",
     "world/search.json",
     "precalculus/search.json",
     "apush/search.json",
+    "psych/search.json",
   ]);
 });
 

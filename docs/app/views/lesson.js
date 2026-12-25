@@ -147,8 +147,8 @@ export function lessonPage(data, quizController) {
       <h1>${esc(lesson.title)}</h1><p class="date-line">${esc(lesson.period)}</p><p class="lede">${esc(lesson.summary)}</p>
       <div class="lesson-meta"><span>About ${lesson.minutes} min to read</span>${hasTerms ? `<span>${lesson.vocabulary.length} key terms</span>` : ""}<span>Original lesson</span></div>
       ${conceptHelp(data.glossary, definitionTrigger)}${returnLink || reviewLink || searchLink ? `<div class="actions">${returnLink}${reviewLink}${searchLink}</div>` : ""}
-      <div class="actions">${link(`/print?course=${encodeURIComponent(lesson.courseId)}&kind=lesson&topic=${encodeURIComponent(lesson.id)}`, "Print lesson", "btn secondary")}</div>
-      ${sharePanel({ path: route, title: lesson.title, label: "Share this lesson. It opens the lesson without private work." })}
+      <details class="lesson-tools"><summary>Print or share</summary><div>${link(`/print?course=${encodeURIComponent(lesson.courseId)}&kind=lesson&topic=${encodeURIComponent(lesson.id)}`, "Print lesson", "btn secondary")}
+      ${sharePanel({ path: route, title: lesson.title, label: "Share this lesson. It opens the lesson without private work." })}</div></details>
     </header>
     <div class="lesson-goals"><p class="eyebrow">${esc(lesson.labels?.goals || "What you should be able to explain")}</p>
       <ul>${lesson.learningGoals.map((goal) => `<li>${esc(goal)}</li>`).join("")}</ul>
@@ -163,7 +163,8 @@ export function lessonPage(data, quizController) {
     ${
       hasTerms
         ? `<section class="lesson-section reading-copy" id="terms" data-reading-section="terms">${sectionHeading(route, "terms", '<span class="section-number">02 / KEY TERMS</span>Words worth knowing.', "section", lesson.vocabulary.map((term) => term.term).join(", "), reportContext)}
-      <dl class="terms">${lesson.vocabulary.map((term) => `<div class="term-row"><dt>${esc(term.term)}</dt><dd>${esc(term.definition)}${term.source ? ` <cite class="term-source">${esc(term.source)}</cite>` : ""}</dd></div>`).join("")}</dl>
+      <label class="terms-cover"><input type="checkbox" data-terms-cover> Quiz yourself: cover the definitions</label>
+      <dl class="terms">${lesson.vocabulary.map((term) => `<div class="term-row"><dt>${esc(term.term)}</dt><dd tabindex="-1">${esc(term.definition)}${term.source ? ` <cite class="term-source">${esc(term.source)}</cite>` : ""}</dd></div>`).join("")}</dl>
     </section>`
         : ""
     }

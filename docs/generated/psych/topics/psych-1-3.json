@@ -1,0 +1,520 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-3",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "The Neuron and Neural Firing",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How neurons fire, how they pass messages with neurotransmitters, and how drugs change those messages."
+  },
+  "framework": null,
+  "contentRevision": "8be97ad11be050ff",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-1-3",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "The Neuron and Neural Firing",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-1-3-glial-cells",
+        "topicId": "psych-1-3",
+        "term": "Glial cells",
+        "definition": "Cells that support, insulate, and clean up around neurons."
+      },
+      {
+        "id": "psych-1-3-reflex-arc",
+        "topicId": "psych-1-3",
+        "term": "Reflex arc",
+        "definition": "A quick circuit through the spinal cord: sensory neuron, interneuron, motor neuron."
+      },
+      {
+        "id": "psych-1-3-threshold",
+        "topicId": "psych-1-3",
+        "term": "Threshold",
+        "definition": "The level of charge a neuron must reach in order to fire."
+      },
+      {
+        "id": "psych-1-3-all-or-none-principle",
+        "topicId": "psych-1-3",
+        "term": "All-or-none principle",
+        "definition": "A neuron fires at full strength or does not fire at all."
+      },
+      {
+        "id": "psych-1-3-refractory-period",
+        "topicId": "psych-1-3",
+        "term": "Refractory period",
+        "definition": "The brief time after firing when a neuron cannot fire again."
+      },
+      {
+        "id": "psych-1-3-reuptake",
+        "topicId": "psych-1-3",
+        "term": "Reuptake",
+        "definition": "The return of leftover neurotransmitters to the neuron that released them."
+      },
+      {
+        "id": "psych-1-3-agonist",
+        "topicId": "psych-1-3",
+        "term": "Agonist",
+        "definition": "A substance that increases a neurotransmitter's effect."
+      },
+      {
+        "id": "psych-1-3-antagonist",
+        "topicId": "psych-1-3",
+        "term": "Antagonist",
+        "definition": "A substance that blocks a neurotransmitter's effect."
+      },
+      {
+        "id": "psych-1-3-tolerance",
+        "topicId": "psych-1-3",
+        "term": "Tolerance",
+        "definition": "Needing more of a drug to get the same effect."
+      },
+      {
+        "id": "psych-1-3-withdrawal",
+        "topicId": "psych-1-3",
+        "term": "Withdrawal",
+        "definition": "Unpleasant symptoms that follow when a dependent person stops using a drug."
+      }
+    ],
+    "sections": [
+      {
+        "id": "neurons-and-glia",
+        "title": "Neurons carry messages, and glia support them.",
+        "conceptTitle": "Neurons carry messages, and glia support them.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Neurons are cells that send and receive information. Glial cells, or glia, provide structure, insulation, and transport of wastes. They keep neurons working."
+          },
+          {
+            "type": "image",
+            "assetId": "psych-cajal-neurons",
+            "alt": "An ink drawing of two large nerve cells with dense, tree-like branches rising from round cell bodies and a single thin line running down from each.",
+            "caption": "Neurons from a pigeon's brain, drawn by Santiago Ramón y Cajal in 1899. His drawings helped show that the nervous system is made of separate cells.",
+            "look": {
+              "ask": "Each large cell has a thick tree of branches on one side and one thin line on the other. Which part receives messages, and which part sends them on?",
+              "answer": "The branching side, made of dendrites, receives messages. The thin line, the axon, carries the message away."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The simplest circuit is the reflex arc. When you touch a hot pan, sensory neurons carry the signal to the spinal cord. Interneurons there pass it to motor neurons, which pull your hand back. The spinal cord handles this by itself, so your hand moves before your brain registers the pain."
+          },
+          {
+            "type": "order",
+            "title": "The hot pan reflex",
+            "prompt": "Tap the steps in the order they happen.",
+            "steps": [
+              "Your skin touches the hot pan",
+              "Sensory neurons carry a signal to the spinal cord",
+              "Interneurons in the spinal cord pass the signal along",
+              "Motor neurons signal the arm muscles",
+              "Your hand pulls away"
+            ],
+            "why": "Sensory in, interneurons in the middle, motor out. The brain gets the news slightly later."
+          }
+        ],
+        "takeaway": "Sensory neurons bring information in, interneurons connect, and motor neurons send commands out."
+      },
+      {
+        "id": "firing",
+        "title": "A neuron fires fully or not at all.",
+        "conceptTitle": "A neuron fires fully or not at all.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A neuron at rest holds a small electrical charge called the resting potential. Incoming messages push that charge up or down. If the charge reaches a certain level, the threshold, the neuron fires."
+          },
+          {
+            "type": "paragraph",
+            "text": "Firing is an action potential, a brief electrical signal that travels down the axon. Depolarization is the rapid change in charge that starts it. Afterward comes a short refractory period, when the neuron cannot fire again until it resets."
+          },
+          {
+            "type": "callout",
+            "title": "All-or-none principle",
+            "text": "Once threshold is reached, the neuron fires at full strength. A stronger stimulus does not make a bigger signal. A louder sound makes neurons fire more often, and makes more of them fire."
+          },
+          {
+            "type": "order",
+            "title": "One message, start to finish",
+            "prompt": "Rebuild the path of a message from one neuron to the next.",
+            "steps": [
+              "The neuron rests at its resting potential",
+              "Incoming signals push the charge to threshold",
+              "An action potential travels down the axon",
+              "Neurotransmitters are released into the synapse",
+              "Neurotransmitters bind to receptors on the next neuron",
+              "Leftover neurotransmitters are taken back up"
+            ],
+            "why": "The last step is reuptake. Many medicines work by changing it."
+          },
+          {
+            "type": "paragraph",
+            "text": "Some diseases show what happens when this process breaks down. In multiple sclerosis, the myelin sheath that insulates axons is damaged, so messages slow or fail. In myasthenia gravis, acetylcholine cannot act normally at the muscles, so they become weak."
+          }
+        ],
+        "takeaway": "Reaching threshold triggers a full action potential. Intensity shows up as how often and how many neurons fire, not as bigger signals."
+      },
+      {
+        "id": "neurotransmitters",
+        "title": "Neurotransmitters carry the message across the gap.",
+        "conceptTitle": "Neurotransmitters carry the message across the gap.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Neurons do not quite touch. The gap between them is the synapse, and chemicals called neurotransmitters cross it. An excitatory message makes the next neuron more likely to fire. An inhibitory message makes it less likely."
+          },
+          {
+            "type": "table",
+            "caption": "Neurotransmitters to know",
+            "columns": [
+              "Neurotransmitter",
+              "Main links to behavior"
+            ],
+            "rows": [
+              [
+                "Dopamine",
+                "Movement, motivation, learning, and reward"
+              ],
+              [
+                "Serotonin",
+                "Mood, sleep, and appetite"
+              ],
+              [
+                "Norepinephrine",
+                "Alertness and arousal"
+              ],
+              [
+                "Glutamate",
+                "The main excitatory messenger; learning and memory"
+              ],
+              [
+                "GABA",
+                "The main inhibitory messenger; calms neural activity"
+              ],
+              [
+                "Endorphins",
+                "Pain relief and pleasure"
+              ],
+              [
+                "Substance P",
+                "Pain signals"
+              ],
+              [
+                "Acetylcholine",
+                "Muscle movement, learning, and memory"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Hormones are chemical messengers too, but they travel in the blood, so they act more slowly and last longer. Adrenaline readies the body for action. Ghrelin signals hunger, and leptin signals fullness. Melatonin helps bring on sleep. Oxytocin is linked to bonding."
+          },
+          {
+            "type": "callout",
+            "title": "Quick way to keep two straight",
+            "text": "Ghrelin makes your stomach growl. Leptin tells you to leave the table."
+          }
+        ],
+        "takeaway": "Excitatory messages raise the chance of firing, and inhibitory messages lower it. Hormones do similar work more slowly through the blood."
+      },
+      {
+        "id": "drugs",
+        "title": "Psychoactive drugs change the message.",
+        "conceptTitle": "Psychoactive drugs change the message.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Psychoactive drugs alter perception, mood, or behavior by changing how neurotransmitters work. An agonist increases a neurotransmitter's effect, often by imitating it. An antagonist blocks the effect. A reuptake inhibitor keeps the neurotransmitter from being taken back up, so more of it stays in the synapse."
+          },
+          {
+            "type": "table",
+            "caption": "Categories of psychoactive drugs",
+            "columns": [
+              "Category",
+              "General effect",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Stimulants",
+                "Increase neural activity",
+                "Caffeine, cocaine"
+              ],
+              [
+                "Depressants",
+                "Decrease neural activity",
+                "Alcohol"
+              ],
+              [
+                "Hallucinogens",
+                "Distort perception or thinking",
+                "Marijuana"
+              ],
+              [
+                "Opioids",
+                "Relieve pain",
+                "Heroin"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "With repeated use, the brain adapts. Tolerance means a person needs more of a drug for the same effect. Addiction means use continues despite harm. Withdrawal is the unpleasant set of symptoms that follows when a dependent person stops."
+          },
+          {
+            "type": "sort",
+            "title": "Raise the message or block it?",
+            "prompt": "Decide whether each drug raises or lowers the effect of the neurotransmitter it acts on. The drugs here are described by what they do, not by name.",
+            "bins": [
+              "Raises the effect",
+              "Lowers the effect"
+            ],
+            "items": [
+              {
+                "text": "A drug fits a dopamine receptor and turns it on.",
+                "bin": 0,
+                "why": "It imitates dopamine, so it is an agonist."
+              },
+              {
+                "text": "A drug sits in a receptor and keeps acetylcholine out.",
+                "bin": 1,
+                "why": "It blocks the message, so it is an antagonist."
+              },
+              {
+                "text": "A drug stops serotonin from being taken back up.",
+                "bin": 0,
+                "why": "More serotonin stays in the synapse. This is a reuptake inhibitor."
+              },
+              {
+                "text": "A drug prevents endorphins from binding.",
+                "bin": 1,
+                "why": "With binding blocked, endorphins cannot relieve pain. This is an antagonist."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Agonists and reuptake inhibitors raise a neurotransmitter's effect. Antagonists block it."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Treatments use the same ideas",
+        "body": "Unit 5 covers medicines for psychological disorders. Many of them are reuptake inhibitors or antagonists, so the logic of this topic explains how they work.",
+        "transferQuestion": "A medicine blocks the reuptake of serotonin. What happens in the synapse?",
+        "feedback": "Serotonin stays there longer, so it can keep acting on the next neuron."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-1-3",
+      "fiveable-unit-1",
+      "albert-topics"
+    ],
+    "summary": "How neurons fire, how they pass messages with neurotransmitters, and how drugs change those messages.",
+    "minutes": 16,
+    "learningGoals": [
+      "1.3.A Explain how the structures and functions of typical neurons in the central nervous system affect behavior and mental processes.",
+      "1.3.B Explain how the basic process of neural transmission is related to behavior and mental processes.",
+      "1.3.C Explain how psychoactive drugs affect behavior and mental processes."
+    ],
+    "bigIdea": "Everything you think, feel, and do depends on neurons passing messages. A message is electrical inside a neuron and chemical between neurons.",
+    "context": "This is one of the topics students miss most in Unit 1. Follow one message from start to finish, and the vocabulary falls into place."
+  },
+  "bankPath": "psych/banks/psych-1-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-1-3",
+      "label": "Fiveable: AP Psych 1.3, The Neuron and Neural Firing",
+      "url": "https://fiveable.me/ap-psych-revised/unit-1/3-the-neuron-and-neural-firing/study-guide/AVvPhAH234j4u83J",
+      "note": "Checked for emphasis: function over labeling parts."
+    },
+    {
+      "id": "fiveable-unit-1",
+      "label": "Fiveable: AP Psych Unit 1 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-1",
+      "note": "Checked for common mistakes, such as placing sleepwalking in REM sleep."
+    },
+    {
+      "id": "albert-topics",
+      "label": "Albert: AP Psychology study guide, every unit and topic",
+      "url": "https://www.albert.io/blog/category/test-prep/advanced-placement/ap-psychology.md",
+      "note": "Checked for topic order and coverage."
+    }
+  ],
+  "assets": {
+    "psych-cajal-neurons": {
+      "id": "psych-cajal-neurons",
+      "title": "Neurons in the cerebellum of a pigeon",
+      "file": "content/ap-psychology/assets/cajal-neurons-483.webp",
+      "width": 483,
+      "height": 566,
+      "creator": "Santiago Ramón y Cajal, 1899",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PurkinjeCell.jpg",
+      "license": "Public domain",
+      "variants": []
+    }
+  }
+}

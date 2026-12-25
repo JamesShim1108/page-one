@@ -5,6 +5,7 @@ import { reportButton } from "./share/views.js";
 import { icon } from "./icons.js";
 import { renderGraph } from "./graph/render.js";
 import { renderMap } from "./map.js";
+import { renderOrder, renderSort } from "./activities.js";
 
 export function stableBlockId(block, sectionId, index) {
   return block?.id || `${sectionId}-block-${index + 1}`;
@@ -128,6 +129,12 @@ export function renderBlocks(
         case "source":
           html = renderSource(block, renderText, assets);
           break;
+        case "sort":
+          html = renderSort(block);
+          break;
+        case "order":
+          html = renderOrder(block);
+          break;
         case "map":
           html = renderMap(block);
           break;
@@ -143,7 +150,7 @@ export function renderBlocks(
 }
 
 export function renderTable({ caption, columns, rows }, renderText = esc) {
-  return `<div class="table-wrap" role="region" tabindex="0" aria-label="${esc(caption)}">
+  return `<div class="table-wrap content-table${columns.length > 3 ? " is-wide" : ""}" role="region" tabindex="0" aria-label="${esc(caption)}">
     <table><caption>${esc(caption)}</caption>
       <thead><tr>${columns.map((column) => `<th scope="col">${esc(column)}</th>`).join("")}</tr></thead>
       <tbody>${rows

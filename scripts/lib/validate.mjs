@@ -282,6 +282,26 @@ export function validateBlocks(
           );
         }
         break;
+      case "sort":
+        [block.title, block.prompt].forEach((text) => requireText(text, at));
+        requireValue(block.bins?.length >= 2, at, "a sort needs two or more groups");
+        requireValue(block.items?.length >= 4, at, "a sort needs four or more examples");
+        for (const item of block.items) {
+          requireText(item.text, at);
+          requireText(item.why, at);
+          requireValue(Boolean(block.bins[item.bin]), at, `no group for "${item.text}"`);
+        }
+        requireValue(
+          block.bins.every((_, index) => block.items.some((item) => item.bin === index)),
+          at,
+          "every group needs an example",
+        );
+        break;
+      case "order":
+        [block.title, block.prompt, block.why].forEach((text) => requireText(text, at));
+        requireValue(block.steps?.length >= 3, at, "an order activity needs three steps");
+        block.steps.forEach((step) => requireText(step, at));
+        break;
       case "map":
         validateMap(block, at);
         break;

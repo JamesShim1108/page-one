@@ -194,3 +194,16 @@ All modes use the same cards. Shuffle and filters operate on copied ID lists.
 Filtered rounds snapshot their membership so auto-advance cannot skip a card.
 Restart retains classifications; Reset Progress clears this set only and starts
 all cards again. Changing a set's content invalidates its prior session revision.
+
+## Sort and order activities
+
+Any lesson can use two short activities as blocks. Nothing is stored, and the answers stay hidden until a student tries.
+
+```js
+{ type: "sort", title, prompt, bins: ["A", "B"], items: [{ text, bin: 0, why }] }
+{ type: "order", title, prompt, steps: ["First", "Second", "Third"], why }
+```
+
+A sort needs two or more groups, four or more examples, and a `why` for each example. An order needs three or more steps, written in the correct order. Use `order` only when the sequence is truly fixed.
+
+Key terms have a “cover the definitions” switch on every lesson that has a `vocabulary` list. No setup is needed.

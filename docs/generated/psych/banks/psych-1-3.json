@@ -1,0 +1,527 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-3",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "The Neuron and Neural Firing",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How neurons fire, how they pass messages with neurotransmitters, and how drugs change those messages."
+  },
+  "framework": null,
+  "contentRevision": "8be97ad11be050ff",
+  "questions": [
+    {
+      "id": "psych-1-3-q01",
+      "topicId": "psych-1-3",
+      "concept": "firing",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A dim light and a bright light both cause a neuron to fire. According to the all-or-none principle, how do the two action potentials compare in strength?",
+      "choices": [
+        "The bright light causes a stronger action potential",
+        "The dim light causes a stronger action potential",
+        "The two action potentials are equally strong",
+        "The dim light causes a signal that fades along the axon"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Once threshold is reached, a neuron fires at full strength no matter how strong the stimulus was.",
+      "choiceExplanations": [
+        "Brightness changes how often neurons fire, not the size of each signal.",
+        "The strength of an action potential does not depend on the stimulus.",
+        "Once threshold is reached, a neuron fires at full strength no matter how strong the stimulus was.",
+        "An action potential keeps its strength as it travels."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Intensity is coded by how many neurons fire and how often, not by bigger signals.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-3-q02",
+      "topicId": "psych-1-3",
+      "concept": "neurons-and-glia",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Ari steps on a tack, and his foot jerks up before he feels pain. Which neurons carried the command to the muscles in his leg?",
+      "choices": [
+        "Motor neurons",
+        "Sensory neurons",
+        "Interneurons",
+        "Glial cells"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Motor neurons carry messages from the central nervous system out to the muscles.",
+      "choiceExplanations": [
+        "Motor neurons carry messages from the central nervous system out to the muscles.",
+        "These carried the signal from the foot to the spinal cord.",
+        "These connected the incoming and outgoing signals inside the spinal cord.",
+        "Glia support neurons and do not carry the command."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Sensory neurons bring information in, and motor neurons send commands out.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-3-q03",
+      "topicId": "psych-1-3",
+      "concept": "drugs",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A drug blocks the receptors that a neurotransmitter would normally bind to, so the neurotransmitter has less effect. This drug is best described as",
+      "choices": [
+        "an agonist",
+        "a reuptake inhibitor",
+        "a hormone",
+        "an antagonist"
+      ],
+      "correctAnswer": 3,
+      "explanation": "An antagonist blocks a neurotransmitter's action.",
+      "choiceExplanations": [
+        "An agonist increases the neurotransmitter's effect.",
+        "This leaves more neurotransmitter in the synapse, which raises its effect.",
+        "A hormone is a natural messenger that travels in the blood.",
+        "An antagonist blocks a neurotransmitter's action."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Both can involve the word “block.” Blocking receptors lowers the effect, but blocking reuptake raises it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-3-q04",
+      "topicId": "psych-1-3",
+      "concept": "firing",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Right after a neuron fires, a new stimulus arrives, but the neuron does not fire again for a brief moment. Which idea explains the delay?",
+      "choices": [
+        "The resting potential",
+        "The refractory period",
+        "The all-or-none principle",
+        "Reuptake of neurotransmitters"
+      ],
+      "correctAnswer": 1,
+      "explanation": "During the refractory period, a neuron must reset before it can fire again.",
+      "choiceExplanations": [
+        "This is the charge of a neuron that is ready to fire.",
+        "During the refractory period, a neuron must reset before it can fire again.",
+        "This explains the strength of firing, not a pause after it.",
+        "Reuptake clears the synapse and does not reset the charge of the neuron that fired."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "All-or-none is about how strongly a neuron fires. Refractory is about when it can fire next.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-3-q05",
+      "topicId": "psych-1-3",
+      "concept": "neurotransmitters",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A runner twists an ankle late in a race but feels little pain until after the finish. Which chemical most likely reduced the pain?",
+      "choices": [
+        "Endorphins",
+        "Substance P",
+        "Acetylcholine",
+        "Ghrelin"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Endorphins are the body's own pain relievers and are released during hard exercise.",
+      "choiceExplanations": [
+        "Endorphins are the body's own pain relievers and are released during hard exercise.",
+        "Substance P carries pain signals, so it would add to the pain.",
+        "Acetylcholine is linked to muscle movement and memory.",
+        "Ghrelin is a hormone that signals hunger."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Both relate to pain, but substance P signals it and endorphins relieve it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-3-q06",
+      "topicId": "psych-1-3",
+      "concept": "drugs",
+      "difficulty": "medium",
+      "skill": "data-interpretation",
+      "prompt": "Which conclusion is best supported by the data in the table?",
+      "choices": [
+        "Caffeine raises reaction time because it is a depressant",
+        "Everyone who drank caffeine reacted faster than everyone who did not",
+        "Drinking any kind of coffee speeds up reactions",
+        "Caffeine led to faster reactions on average"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The caffeine group had a lower average time. Random assignment allows a cause-and-effect claim about caffeine.",
+      "choiceExplanations": [
+        "Lower times mean faster reactions, and caffeine is a stimulant.",
+        "Averages do not describe every person in each group.",
+        "Both groups drank coffee, and only one was faster.",
+        "The caffeine group had a lower average time. Random assignment allows a cause-and-effect claim about caffeine."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A difference between averages is a claim about groups, not about every person.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Invented data for practice: 60 adults randomly assigned to one drink, then tested on reaction time",
+          "columns": [
+            "Drink",
+            "Average reaction time (milliseconds)"
+          ],
+          "rows": [
+            [
+              "Coffee with caffeine",
+              "242"
+            ],
+            [
+              "Decaffeinated coffee",
+              "271"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data interpretation",
+      "skillCode": "3"
+    },
+    {
+      "id": "psych-1-3-q07",
+      "topicId": "psych-1-3",
+      "concept": "neurotransmitters",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A substance increases the activity of GABA in the brain. Which effect is most likely?",
+      "choices": [
+        "More neural firing and greater alertness",
+        "Stronger pain signals from the body",
+        "Less neural firing and a calmer state",
+        "Permanent damage to the myelin sheath"
+      ],
+      "correctAnswer": 2,
+      "explanation": "GABA is the main inhibitory neurotransmitter, so more GABA activity quiets neurons.",
+      "choiceExplanations": [
+        "This would fit an increase in an excitatory messenger.",
+        "Pain signals are linked to substance P.",
+        "GABA is the main inhibitory neurotransmitter, so more GABA activity quiets neurons.",
+        "Damage to myelin is linked to multiple sclerosis."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "More of an inhibitory messenger means less firing, not more.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-3-q08",
+      "topicId": "psych-1-3",
+      "concept": "firing",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "A patient's vision blurs and her muscles respond slowly. Tests show damage to the insulating layer around her axons. What is the most direct effect of this damage?",
+      "choices": [
+        "Neurotransmitters cannot bind to muscle receptors",
+        "Neural messages travel more slowly along axons",
+        "Neurons no longer have a resting potential",
+        "Reuptake of dopamine happens too quickly"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Myelin speeds messages along the axon. Damage to it, as in multiple sclerosis, slows or stops them.",
+      "choiceExplanations": [
+        "This better describes myasthenia gravis.",
+        "Myelin speeds messages along the axon. Damage to it, as in multiple sclerosis, slows or stops them.",
+        "Losing insulation does not remove the resting charge.",
+        "The damage is to the axon's covering, not to the synapse."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask where the damage is: along the axon (multiple sclerosis) or at the muscle (myasthenia gravis).",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-3-q09",
+      "topicId": "psych-1-3",
+      "concept": "drugs",
+      "difficulty": "hard",
+      "skill": "concept-application",
+      "prompt": "After months of daily use, Sam needs three cups of coffee to feel as alert as one cup used to make him. On a day without coffee, he gets a headache. Which two concepts are shown, in order?",
+      "choices": [
+        "Withdrawal, then tolerance",
+        "Addiction, then depolarization",
+        "Tolerance, then withdrawal",
+        "Tolerance, then reuptake"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Needing more for the same effect is tolerance. Unpleasant symptoms after stopping are withdrawal.",
+      "choiceExplanations": [
+        "The need for more coffee came first in the description, and that is tolerance.",
+        "Depolarization is a change in a neuron's charge, not a symptom of stopping a drug.",
+        "Needing more for the same effect is tolerance. Unpleasant symptoms after stopping are withdrawal.",
+        "Reuptake happens in every synapse. A headache after stopping is a withdrawal symptom."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Tolerance shows up while using a drug. Withdrawal shows up after stopping.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-3-q10",
+      "topicId": "psych-1-3",
+      "concept": "neurotransmitters",
+      "difficulty": "hard",
+      "skill": "research-methods",
+      "prompt": "A researcher finds that people with lower serotonin activity report lower moods. She concludes that low serotonin causes low mood. What is the best criticism?",
+      "choices": [
+        "Serotonin is a hormone and does not act in the brain",
+        "Mood has no biological basis, so it cannot be studied this way",
+        "The study should have measured only one person in depth",
+        "The study shows a relationship, but low mood might affect serotonin"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The finding is a correlation. Either variable could influence the other, or a third variable could affect both.",
+      "choiceExplanations": [
+        "Serotonin acts as a neurotransmitter in the brain.",
+        "Mood is linked to biological processes and can be measured.",
+        "A case study would be even weaker support for a causal claim.",
+        "The finding is a correlation. Either variable could influence the other, or a third variable could affect both."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Nothing was manipulated or randomly assigned, so the direction of cause is unknown.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "psych-1-3-quick",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-3",
+      "title": "Topic 1.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "psych-1-3-q01",
+        "psych-1-3-q02",
+        "psych-1-3-q03"
+      ]
+    },
+    {
+      "id": "psych-1-3-quiz",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "topicId": "psych-1-3",
+      "title": "The Neuron and Neural Firing topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "psych-1-3-q04",
+        "psych-1-3-q05",
+        "psych-1-3-q06",
+        "psych-1-3-q07",
+        "psych-1-3-q08",
+        "psych-1-3-q09",
+        "psych-1-3-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "neurons-and-glia": {
+      "id": "neurons-and-glia",
+      "title": "Neurons carry messages, and glia support them.",
+      "section": "neurons-and-glia",
+      "topicId": "psych-1-3"
+    },
+    "firing": {
+      "id": "firing",
+      "title": "A neuron fires fully or not at all.",
+      "section": "firing",
+      "topicId": "psych-1-3"
+    },
+    "neurotransmitters": {
+      "id": "neurotransmitters",
+      "title": "Neurotransmitters carry the message across the gap.",
+      "section": "neurotransmitters",
+      "topicId": "psych-1-3"
+    },
+    "drugs": {
+      "id": "drugs",
+      "title": "Psychoactive drugs change the message.",
+      "section": "drugs",
+      "topicId": "psych-1-3"
+    }
+  },
+  "assets": {}
+}

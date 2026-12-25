@@ -1,0 +1,396 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "psych-1-2",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Overview of the Nervous System",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How the nervous system is organized, and which branch is at work when you jump at a noise, digest lunch, or raise your hand."
+  },
+  "framework": null,
+  "contentRevision": "7ac80fb5f50d0c14",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "psych-1-2",
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Overview of the Nervous System",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "psych-1-2-central-nervous-system",
+        "topicId": "psych-1-2",
+        "term": "Central nervous system",
+        "definition": "The brain and spinal cord."
+      },
+      {
+        "id": "psych-1-2-peripheral-nervous-system",
+        "topicId": "psych-1-2",
+        "term": "Peripheral nervous system",
+        "definition": "All the nerves outside the brain and spinal cord."
+      },
+      {
+        "id": "psych-1-2-somatic-nervous-system",
+        "topicId": "psych-1-2",
+        "term": "Somatic nervous system",
+        "definition": "The part of the peripheral system that controls voluntary movement and carries sensory information."
+      },
+      {
+        "id": "psych-1-2-autonomic-nervous-system",
+        "topicId": "psych-1-2",
+        "term": "Autonomic nervous system",
+        "definition": "The part of the peripheral system that controls involuntary processes, such as heartbeat and digestion."
+      },
+      {
+        "id": "psych-1-2-sympathetic-nervous-system",
+        "topicId": "psych-1-2",
+        "term": "Sympathetic nervous system",
+        "definition": "The autonomic branch that prepares the body for action."
+      },
+      {
+        "id": "psych-1-2-parasympathetic-nervous-system",
+        "topicId": "psych-1-2",
+        "term": "Parasympathetic nervous system",
+        "definition": "The autonomic branch that calms the body and restores energy."
+      }
+    ],
+    "sections": [
+      {
+        "id": "central-and-peripheral",
+        "title": "Two main divisions: central and peripheral.",
+        "conceptTitle": "Two main divisions: central and peripheral.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The central nervous system is the brain and the spinal cord. It receives information, makes sense of it, and sends out instructions."
+          },
+          {
+            "type": "paragraph",
+            "text": "The peripheral nervous system is every nerve outside the brain and spinal cord. It carries messages between the central nervous system and the rest of the body: the senses, muscles, organs, and glands."
+          },
+          {
+            "type": "table",
+            "caption": "The nervous system, from largest division to smallest",
+            "columns": [
+              "Division",
+              "Part of",
+              "What it does"
+            ],
+            "rows": [
+              [
+                "Central",
+                "Nervous system",
+                "Brain and spinal cord; processes information"
+              ],
+              [
+                "Peripheral",
+                "Nervous system",
+                "Nerves that connect the center to the body"
+              ],
+              [
+                "Somatic",
+                "Peripheral",
+                "Voluntary movement of skeletal muscles; carries information from the senses"
+              ],
+              [
+                "Autonomic",
+                "Peripheral",
+                "Involuntary control of organs and glands"
+              ],
+              [
+                "Sympathetic",
+                "Autonomic",
+                "Prepares the body for action"
+              ],
+              [
+                "Parasympathetic",
+                "Autonomic",
+                "Calms the body and restores energy"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Brain and spinal cord are central. Every other nerve is peripheral."
+      },
+      {
+        "id": "somatic-and-autonomic",
+        "title": "Somatic is voluntary, and autonomic is automatic.",
+        "conceptTitle": "Somatic is voluntary, and autonomic is automatic.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The somatic nervous system controls the muscles you choose to move. Typing, waving, and kicking a ball all use it."
+          },
+          {
+            "type": "paragraph",
+            "text": "The autonomic nervous system runs what happens without your deciding: heartbeat, digestion, sweating, and pupil size. You cannot order your stomach to digest faster."
+          },
+          {
+            "type": "callout",
+            "title": "Memory hook",
+            "text": "Autonomic sounds like automatic. For any scenario, first ask: did the person choose to do this?"
+          }
+        ],
+        "takeaway": "If a person chose the movement, it is somatic. If the body did it by itself, it is autonomic."
+      },
+      {
+        "id": "sympathetic-and-parasympathetic",
+        "title": "Two autonomic branches: speed up and slow down.",
+        "conceptTitle": "Two autonomic branches: speed up and slow down.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The sympathetic branch prepares the body for a challenge, often called fight or flight. The heart speeds up, breathing quickens, pupils widen, palms sweat, and digestion slows so that energy can go to the muscles."
+          },
+          {
+            "type": "paragraph",
+            "text": "The parasympathetic branch returns the body to a calm state, sometimes called rest and digest. The heart slows, pupils narrow, and digestion picks up again."
+          },
+          {
+            "type": "paragraph",
+            "text": "The two usually balance each other. During a near miss in traffic, the sympathetic branch dominates. In the minutes after, the parasympathetic branch brings you back down."
+          },
+          {
+            "type": "sort",
+            "title": "Which branch is at work?",
+            "prompt": "Trace each moment to one part of the peripheral nervous system.",
+            "bins": [
+              "Somatic",
+              "Sympathetic",
+              "Parasympathetic"
+            ],
+            "items": [
+              {
+                "text": "Your pupils widen when a dog lunges at you.",
+                "bin": 1,
+                "why": "Wider pupils are part of an automatic response to threat."
+              },
+              {
+                "text": "You raise your hand to answer a question.",
+                "bin": 0,
+                "why": "You chose to move a skeletal muscle."
+              },
+              {
+                "text": "Your heartbeat slows as you settle in after a race.",
+                "bin": 2,
+                "why": "The body is returning to calm."
+              },
+              {
+                "text": "Your mouth goes dry just before a speech.",
+                "bin": 1,
+                "why": "Digestion, including saliva, slows when the body prepares for a challenge."
+              },
+              {
+                "text": "Your stomach gets to work after a big, quiet dinner.",
+                "bin": 2,
+                "why": "Digestion increases at rest."
+              },
+              {
+                "text": "You turn a page of this lesson.",
+                "bin": 0,
+                "why": "This is a voluntary movement."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Sympathetic arouses the body for action. Parasympathetic calms it afterward."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Stress begins with the sympathetic branch",
+        "body": "Unit 5 looks at what happens when the sympathetic response stays on too long. The same reaction that helps in an emergency can harm health when stress is constant.",
+        "transferQuestion": "Why might a student with constant deadlines have trouble digesting meals?",
+        "feedback": "Ongoing stress keeps the sympathetic branch active, and that branch slows digestion."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-unit-1",
+      "albert-topics"
+    ],
+    "summary": "How the nervous system is organized, and which branch is at work when you jump at a noise, digest lunch, or raise your hand.",
+    "minutes": 9,
+    "learningGoals": [
+      "1.2.A Differentiate among the subsystems of the human nervous system and their functions."
+    ],
+    "bigIdea": "The nervous system is one network with a control center and a set of branches. Learn what each branch does, and you can trace almost any scenario to the right one.",
+    "context": "Topic 1.1 asked where behavior comes from. This topic starts on the body's side of the answer, and Topic 1.3 zooms in to single cells."
+  },
+  "bankPath": "psych/banks/psych-1-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Psychology Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-psychology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is out of scope."
+    },
+    {
+      "id": "fiveable-unit-1",
+      "label": "Fiveable: AP Psych Unit 1 overview",
+      "url": "https://fiveable.me/ap-psych-revised/unit-1",
+      "note": "Checked for common mistakes, such as placing sleepwalking in REM sleep."
+    },
+    {
+      "id": "albert-topics",
+      "label": "Albert: AP Psychology study guide, every unit and topic",
+      "url": "https://www.albert.io/blog/category/test-prep/advanced-placement/ap-psychology.md",
+      "note": "Checked for topic order and coverage."
+    }
+  ],
+  "assets": {}
+}

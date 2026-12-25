@@ -1,0 +1,278 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Unit 1 is ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "order": 5,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea.",
+    "readyTopicCount": 6,
+    "previewTopics": [
+      {
+        "id": "psych-1-1",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Interaction of Heredity and Environment",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+      },
+      {
+        "id": "psych-1-2",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "order": 2,
+        "code": "1.2",
+        "title": "Overview of the Nervous System",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How the nervous system is organized, and which branch is at work when you jump at a noise, digest lunch, or raise your hand."
+      },
+      {
+        "id": "psych-1-3",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "order": 3,
+        "code": "1.3",
+        "title": "The Neuron and Neural Firing",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How neurons fire, how they pass messages with neurotransmitters, and how drugs change those messages."
+      }
+    ],
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "indexPath": "psych/index.json",
+    "routesPath": "psych/routes.json",
+    "customPracticePath": "psych/custom-practice.json"
+  },
+  "units": [
+    {
+      "schemaVersion": 1,
+      "id": "psych-1",
+      "courseId": "psych",
+      "number": 1,
+      "title": "Biological Bases of Behavior",
+      "period": "AP Exam weighting 15–25%",
+      "status": "ready",
+      "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+      "quizzes": [
+        {
+          "id": "psych-1-practice",
+          "courseId": "psych",
+          "unitId": "psych-1",
+          "title": "Unit 1 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "psych-1-3",
+              "questionIds": [
+                "psych-1-3-q06",
+                "psych-1-3-q09"
+              ]
+            },
+            {
+              "topicId": "psych-1-1",
+              "questionIds": [
+                "psych-1-1-q05",
+                "psych-1-1-q08"
+              ]
+            },
+            {
+              "topicId": "psych-1-6",
+              "questionIds": [
+                "psych-1-6-q05",
+                "psych-1-6-q09"
+              ]
+            },
+            {
+              "topicId": "psych-1-4",
+              "questionIds": [
+                "psych-1-4-q06",
+                "psych-1-4-q08",
+                "psych-1-4-q10"
+              ]
+            },
+            {
+              "topicId": "psych-1-2",
+              "questionIds": [
+                "psych-1-2-q06",
+                "psych-1-2-q09"
+              ]
+            },
+            {
+              "topicId": "psych-1-5",
+              "questionIds": [
+                "psych-1-5-q07",
+                "psych-1-5-q09"
+              ]
+            },
+            {
+              "topicId": "psych-1-3",
+              "questionIds": [
+                "psych-1-3-q10"
+              ]
+            },
+            {
+              "topicId": "psych-1-6",
+              "questionIds": [
+                "psych-1-6-q10",
+                "psych-1-6-q07"
+              ]
+            },
+            {
+              "topicId": "psych-1-1",
+              "questionIds": [
+                "psych-1-1-q09"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "psych-1-1-quiz",
+          "title": "Interaction of Heredity and Environment topic quiz"
+        },
+        {
+          "id": "psych-1-2-quiz",
+          "title": "Overview of the Nervous System topic quiz"
+        },
+        {
+          "id": "psych-1-3-quiz",
+          "title": "The Neuron and Neural Firing topic quiz"
+        },
+        {
+          "id": "psych-1-4-quiz",
+          "title": "The Brain topic quiz"
+        },
+        {
+          "id": "psych-1-5-quiz",
+          "title": "Sleep topic quiz"
+        },
+        {
+          "id": "psych-1-6-quiz",
+          "title": "Sensation topic quiz"
+        }
+      ],
+      "topicCount": 6,
+      "firstTopic": {
+        "id": "psych-1-1",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Interaction of Heredity and Environment",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+      },
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "psych-2",
+      "courseId": "psych",
+      "number": 2,
+      "title": "Cognition",
+      "period": "AP Exam weighting 15–25%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "psych-3",
+      "courseId": "psych",
+      "number": 3,
+      "title": "Development and Learning",
+      "period": "AP Exam weighting 15–25%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "psych-4",
+      "courseId": "psych",
+      "number": 4,
+      "title": "Social Psychology and Personality",
+      "period": "AP Exam weighting 15–25%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "psych-5",
+      "courseId": "psych",
+      "number": 5,
+      "title": "Mental and Physical Health",
+      "period": "AP Exam weighting 15–25%",
+      "status": "soon",
+      "quizzes": [],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [],
+      "topicCount": 0,
+      "firstTopic": null,
+      "hasGuide": false,
+      "writingQuizzes": []
+    }
+  ]
+}
