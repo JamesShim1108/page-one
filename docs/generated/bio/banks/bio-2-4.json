@@ -1,0 +1,587 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-4",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 4,
+    "code": "2.4",
+    "title": "Membrane Permeability",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Oxygen strolls through. Sodium cannot, though it is smaller than sugar. Here is why."
+  },
+  "framework": null,
+  "contentRevision": "14cf4077a8511e6e",
+  "questions": [
+    {
+      "id": "bio-2-4-q01",
+      "topicId": "bio-2-4",
+      "concept": "who-crosses",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which substance crosses a phospholipid bilayer the most easily?",
+      "choices": [
+        "Glucose",
+        "Sodium ions",
+        "Oxygen gas",
+        "Starch"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It is small and nonpolar, so it can pass between the tails.",
+      "choiceExplanations": [
+        "It is large and polar.",
+        "They are charged.",
+        "It is small and nonpolar, so it can pass between the tails.",
+        "It is very large and polar."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for small and nonpolar.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-4-q02",
+      "topicId": "bio-2-4",
+      "concept": "walls",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which is a job of the cell wall in plants?",
+      "choices": [
+        "Making ATP for the cell",
+        "Keeping the cell from bursting",
+        "Choosing which ions may enter",
+        "Storing the cell’s genetic information"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It pushes back when water enters.",
+      "choiceExplanations": [
+        "Mitochondria do this.",
+        "It pushes back when water enters.",
+        "The membrane does this.",
+        "The nucleus does this."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The wall is strong, but it is not picky.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-4-q03",
+      "topicId": "bio-2-4",
+      "concept": "why",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Why is it hard for ions to cross a membrane without help?",
+      "choices": [
+        "They are attracted to water and not to the hydrophobic tails.",
+        "They are too large to fit between the phospholipids.",
+        "They are destroyed by enzymes on the surface.",
+        "They are pushed out by the cell wall."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The middle of the membrane is oily, and a charge has nothing to interact with there.",
+      "choiceExplanations": [
+        "The middle of the membrane is oily, and a charge has nothing to interact with there.",
+        "Most ions are very small.",
+        "Enzymes do not destroy ions.",
+        "Many cells have no wall, and walls let ions pass."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think about charge first, and size second.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-4-q04",
+      "topicId": "bio-2-4",
+      "concept": "who-crosses",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which substance in the table could be carbon dioxide?",
+      "choices": [
+        "R",
+        "S",
+        "Q",
+        "P"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Carbon dioxide is small and nonpolar, and it crosses quickly.",
+      "choiceExplanations": [
+        "Carbon dioxide is small.",
+        "Carbon dioxide has no charge.",
+        "Carbon dioxide is nonpolar as a whole.",
+        "Carbon dioxide is small and nonpolar, and it crosses quickly."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Decide on its size and polarity, and then find the row.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "How fast four substances cross a pure phospholipid bilayer (relative rates, made up for practice)",
+          "columns": [
+            "Substance",
+            "Polar or charged?",
+            "Rate"
+          ],
+          "rows": [
+            [
+              "P",
+              "Nonpolar, small",
+              "10,000"
+            ],
+            [
+              "Q",
+              "Polar, small",
+              "50"
+            ],
+            [
+              "R",
+              "Polar, large",
+              "0.1"
+            ],
+            [
+              "S",
+              "Charged, small",
+              "0.000001"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-4-q05",
+      "topicId": "bio-2-4",
+      "concept": "who-crosses",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which claim do the data best support?",
+      "choices": [
+        "Size is the only thing that affects how fast a substance crosses.",
+        "Charge slows a substance more than large size does.",
+        "Large molecules cross faster than small ones.",
+        "No polar substance can cross a bilayer at all."
+      ],
+      "correctAnswer": 1,
+      "explanation": "S is small but charged, and it crosses far more slowly than R, which is large.",
+      "choiceExplanations": [
+        "Q and S are both small, and their rates are very different.",
+        "S is small but charged, and it crosses far more slowly than R, which is large.",
+        "R is slower than P and Q.",
+        "Q crosses at a low rate."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare R with S.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "How fast four substances cross a pure phospholipid bilayer (relative rates, made up for practice)",
+          "columns": [
+            "Substance",
+            "Polar or charged?",
+            "Rate"
+          ],
+          "rows": [
+            [
+              "P",
+              "Nonpolar, small",
+              "10,000"
+            ],
+            [
+              "Q",
+              "Polar, small",
+              "50"
+            ],
+            [
+              "R",
+              "Polar, large",
+              "0.1"
+            ],
+            [
+              "S",
+              "Charged, small",
+              "0.000001"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-4-q06",
+      "topicId": "bio-2-4",
+      "concept": "why",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A drug must enter cells without using any transport protein. Which kind of molecule should its designers aim for?",
+      "choices": [
+        "Small and nonpolar",
+        "Large and polar",
+        "Small and charged",
+        "Large and charged"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It can dissolve in the hydrophobic middle and pass through.",
+      "choiceExplanations": [
+        "It can dissolve in the hydrophobic middle and pass through.",
+        "These hardly cross.",
+        "Charge stops a molecule even if it is small.",
+        "This has two problems."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Match the drug to the middle of the membrane.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-4-q07",
+      "topicId": "bio-2-4",
+      "concept": "walls",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Plant cells and animal cells are placed in pure water. The animal cells burst, and the plant cells do not. Which explanation is best?",
+      "choices": [
+        "Water cannot pass through the wall of a plant cell.",
+        "Plant cells have no solutes, so no water enters.",
+        "The wall pushes back as the plant cell swells.",
+        "Plant membranes let water leave but not enter."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Pressure builds inside the wall until water stops entering.",
+      "choiceExplanations": [
+        "Water passes through it easily.",
+        "They have solutes, and water does enter.",
+        "Pressure builds inside the wall until water stops entering.",
+        "Water crosses in both directions."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Water enters both kinds of cells. What happens next?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-4-q08",
+      "topicId": "bio-2-4",
+      "concept": "why",
+      "difficulty": "hard",
+      "skill": "questions-and-methods",
+      "prompt": "A student wants to test whether a membrane protein is needed for glucose to enter cells. Which experiment is best?",
+      "choices": [
+        "Measure glucose uptake in cells at two temperatures",
+        "Compare glucose uptake in cells with and without the protein",
+        "Compare the size of glucose with that of the protein",
+        "Measure oxygen uptake in cells with the protein"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Only the protein differs, so a change in uptake can be linked to it.",
+      "choiceExplanations": [
+        "This tests temperature.",
+        "Only the protein differs, so a change in uptake can be linked to it.",
+        "Sizes do not show what is needed.",
+        "This measures another substance and has no comparison."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Change one thing: the thing that the question is about.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-2-4-quick",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-4",
+      "title": "Topic 2.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-2-4-q01",
+        "bio-2-4-q02",
+        "bio-2-4-q03"
+      ]
+    },
+    {
+      "id": "bio-2-4-quiz",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-4",
+      "title": "Membrane Permeability topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-2-4-q04",
+        "bio-2-4-q05",
+        "bio-2-4-q06",
+        "bio-2-4-q07",
+        "bio-2-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "who-crosses": {
+      "id": "who-crosses",
+      "title": "Who gets through?",
+      "section": "who-crosses",
+      "topicId": "bio-2-4"
+    },
+    "why": {
+      "id": "why",
+      "title": "Give the reason.",
+      "section": "why",
+      "topicId": "bio-2-4"
+    },
+    "walls": {
+      "id": "walls",
+      "title": "Walls are a different thing.",
+      "section": "walls",
+      "topicId": "bio-2-4"
+    }
+  },
+  "assets": {}
+}

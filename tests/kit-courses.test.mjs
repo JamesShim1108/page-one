@@ -9,7 +9,7 @@ const writing = async (folder, unit) =>
 
 // Units that are ready, with the number of topics that the CED gives each one.
 const UNITS = {
-  bio: { folder: "ap-biology", topics: { 1: 7 } },
+  bio: { folder: "ap-biology", topics: { 1: 7, 2: 10 } },
   gov: { folder: "ap-us-government", topics: { 1: 9, 2: 15 } },
   stats: { folder: "ap-statistics", topics: { 1: 13 } },
   hug: { folder: "ap-human-geography", topics: { 1: 7, 2: 12 } },
@@ -43,6 +43,9 @@ const KEYS = {
   "bio-1-3-q04": 120 - 1,
   "bio-1-3-q08": 6 + 9 - 1 - (6 - 1) - (9 - 1),
   "bio-1-6-q05": (100 - 2 * 18) / 2,
+  "bio-2-2-q02": (6 * 3 ** 2) / 3 ** 3,
+  "bio-2-7-q05": -Math.round(0.3 * 0.0831 * 300 * 10) / 10,
+  "bio-2-7-q06": 3 - 8,
   "hug-2-1-q04": 20e6 / 200e3,
   "hug-2-4-q04": (42 - 14) / 10,
   "hug-2-4-q06": 70 / ((17 - 7) / 10),

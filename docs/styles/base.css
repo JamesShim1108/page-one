@@ -401,6 +401,7 @@ textarea:focus-visible {
    wrap in a trial render. */
 h1,
 h2 {
+  overflow-wrap: break-word;
   text-wrap: balance;
 }
 ::selection {

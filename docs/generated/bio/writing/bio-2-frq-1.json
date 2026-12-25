@@ -1,0 +1,471 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "bio-2-frq-1",
+    "version": 1,
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Long question · 9 points",
+    "instructions": "A calculator is allowed. Allow about 25 minutes for a long question and 10 for a short one. Write in complete sentences.",
+    "note": "Original practice question in the AP Biology free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Change in mass of potato pieces",
+        "columns": [
+          "Sucrose (M)",
+          "Mean change in mass (%)",
+          "±2 SE"
+        ],
+        "rows": [
+          [
+            "0.0",
+            "+20",
+            "3"
+          ],
+          [
+            "0.2",
+            "+8",
+            "2"
+          ],
+          [
+            "0.4",
+            "0",
+            "2"
+          ],
+          [
+            "0.6",
+            "−9",
+            "3"
+          ],
+          [
+            "0.8",
+            "−16",
+            "2"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Read the verb",
+        "text": "Identify needs a short answer. Describe needs details. Explain needs a reason. Justify needs evidence and reasoning."
+      },
+      {
+        "label": "Name it",
+        "text": "Say which bond, part, or molecule you mean. “It breaks down” is too vague to score."
+      },
+      {
+        "label": "Go from structure to function",
+        "text": "Link each change in structure to what the molecule or cell can no longer do."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Describe how water moves by osmosis, in terms of water potential.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-2-7",
+            "sectionId": "water-potential",
+            "label": "Water potential"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Identify the independent variable and the dependent variable.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-2-7",
+            "sectionId": "solute-potential",
+            "label": "Find the solute potential"
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "label": "Part (b) (ii)",
+        "prompt": "(b) (ii) Explain why the students used the percent change in mass and not the change in grams.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-2-7",
+            "sectionId": "solute-potential",
+            "label": "Find the solute potential"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Identify the concentration of sucrose that is isotonic to the potato cells.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-2-7",
+            "sectionId": "solute-potential",
+            "label": "Find the solute potential"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Part (c) (ii)",
+        "prompt": "(c) (ii) Calculate the water potential of the potato cells. Use Ψs = −iCRT and R = 0.0831 L·bar/(mol·K). Show your work.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-2-7",
+            "sectionId": "solute-potential",
+            "label": "Find the solute potential"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) Predict the direction of net water movement for a potato piece in 0.5 M sucrose.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-2-7",
+            "sectionId": "tonicity",
+            "label": "Hyper, hypo, iso"
+          }
+        ]
+      },
+      {
+        "id": "d2",
+        "label": "Part (d) (ii)",
+        "prompt": "(d) (ii) Justify your prediction.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-2-7",
+            "sectionId": "water-potential",
+            "label": "Water potential"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Osmosis",
+        "points": 1,
+        "guidance": "Earn the point for saying that water moves across a selectively permeable membrane from higher to lower water potential."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Independent variable",
+        "points": 1,
+        "guidance": "Earn the point for the concentration of sucrose."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Dependent variable",
+        "points": 1,
+        "guidance": "Earn the point for the percent change in mass."
+      },
+      {
+        "id": "b2-p1",
+        "field": "b2",
+        "label": "(b) (ii) Percent change",
+        "points": 1,
+        "guidance": "Earn the point for saying that the pieces had different starting masses, so a percent allows a fair comparison."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Isotonic point",
+        "points": 1,
+        "guidance": "Earn the point for 0.4 M."
+      },
+      {
+        "id": "c2-p1",
+        "field": "c2",
+        "label": "(c) (ii) Calculation",
+        "points": 1,
+        "guidance": "Earn the point for −10.0 bars (−9.97), with work that uses i = 1, 0.4 M, and 300 K."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Prediction",
+        "points": 1,
+        "guidance": "Earn the point for saying that water will leave the potato cells."
+      },
+      {
+        "id": "d2-p1",
+        "field": "d2",
+        "label": "(d) (ii) Comparison",
+        "points": 1,
+        "guidance": "Earn the point for saying that a 0.5 M solution is hypertonic to the cells, or has a lower water potential than they do."
+      },
+      {
+        "id": "d2-p2",
+        "field": "d2",
+        "label": "(d) (ii) Reasoning",
+        "points": 1,
+        "guidance": "Earn the point for linking the comparison to the movement: water moves toward the lower water potential, so it leaves the cells."
+      }
+    ],
+    "modelResponse": "(a) Water moves across a selectively permeable membrane from an area of higher water potential to an area of lower water potential.\n\n(b) (i) The independent variable is the concentration of sucrose. The dependent variable is the percent change in the mass of the potato pieces.\n\n(b) (ii) The pieces did not all start with the same mass. A large piece could gain more grams than a small one only because it is large. A percent lets the students compare them fairly.\n\n(c) (i) 0.4 M, because the mean change in mass was 0.\n\n(c) (ii) In the isotonic solution, the potato and the solution have the same water potential. The beaker is open, so Ψp = 0. Ψ = Ψs = −(1)(0.4)(0.0831)(300) = −9.97, or about −10.0 bars.\n\n(d) (i) Water will move out of the potato cells and into the solution.\n\n(d) (ii) The cells are isotonic to 0.4 M sucrose. A 0.5 M solution has more solute, so its water potential is lower than that of the cells. Water moves from higher to lower water potential, so it leaves the cells. The data agree, because the pieces lost mass at 0.6 M.",
+    "alternateModel": "In (d2), you can use the numbers. The solute potential of 0.5 M sucrose at 300 K is about −12.5 bars, which is lower than the −10.0 bars of the cells.",
+    "commonErrors": [
+      "Saying that water moves “to where there is more water.” It moves toward the lower water potential.",
+      "Using 27 for the temperature. The equation needs kelvins.",
+      "Leaving out the negative sign, or using i = 2 for sucrose.",
+      "Writing “hypertonic” without saying what is compared with what."
+    ],
+    "title": "Potatoes in sugar water",
+    "headline": "Read an osmosis experiment, calculate a water potential, and justify a prediction.",
+    "prompt": "Students cut pieces of potato, weighed them, and placed groups of six in sucrose solutions in open beakers at 27 °C. After 24 hours, they weighed the pieces again. (The data are made up for practice.)"
+  }
+}

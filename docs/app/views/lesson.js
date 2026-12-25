@@ -144,7 +144,7 @@ export function lessonPage(data, quizController) {
       ${quiz ? `<p class="nav-note">${quiz.questionIds.length} questions · Explanations included<br>No timer. Take your time.</p>` : ""}
     </aside>
     <article><header class="lesson-head"><p class="eyebrow">Topic ${esc(lesson.code)} · ${esc(unit.title)}</p>
-      <h1>${esc(lesson.title)}</h1><p class="date-line">${esc(lesson.period)}</p><p class="lede">${esc(lesson.summary)}</p>
+      <h1${/\S{17}/.test(lesson.title) ? ' class="has-long-word"' : ""}>${esc(lesson.title)}</h1><p class="date-line">${esc(lesson.period)}</p><p class="lede">${esc(lesson.summary)}</p>
       <div class="lesson-meta"><span>About ${lesson.minutes} min to read</span>${hasTerms ? `<span>${lesson.vocabulary.length} key terms</span>` : ""}<span>Original lesson</span></div>
       ${conceptHelp(data.glossary, definitionTrigger)}${returnLink || reviewLink || searchLink ? `<div class="actions">${returnLink}${reviewLink}${searchLink}</div>` : ""}
       <details class="lesson-tools"><summary>Print or share</summary><div>${link(`/print?course=${encodeURIComponent(lesson.courseId)}&kind=lesson&topic=${encodeURIComponent(lesson.id)}`, "Print lesson", "btn secondary")}

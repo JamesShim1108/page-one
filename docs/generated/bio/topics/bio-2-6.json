@@ -1,0 +1,481 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-6",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Facilitated Diffusion",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "A protein opens the door, but nobody is pushed through it."
+  },
+  "framework": null,
+  "contentRevision": "097dc09e3e2fec78",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-2-6",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Facilitated Diffusion",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-2-6-facilitated-diffusion",
+        "topicId": "bio-2-6",
+        "term": "Facilitated diffusion",
+        "definition": "Passive transport through a membrane protein."
+      },
+      {
+        "id": "bio-2-6-channel-protein",
+        "topicId": "bio-2-6",
+        "term": "Channel protein",
+        "definition": "A protein that forms a tunnel through a membrane."
+      },
+      {
+        "id": "bio-2-6-carrier-protein",
+        "topicId": "bio-2-6",
+        "term": "Carrier protein",
+        "definition": "A protein that moves a substance across a membrane by changing shape."
+      },
+      {
+        "id": "bio-2-6-aquaporin",
+        "topicId": "bio-2-6",
+        "term": "Aquaporin",
+        "definition": "A channel protein that lets large amounts of water cross."
+      },
+      {
+        "id": "bio-2-6-membrane-potential",
+        "topicId": "bio-2-6",
+        "term": "Membrane potential",
+        "definition": "A difference in electric charge across a membrane."
+      },
+      {
+        "id": "bio-2-6-saturation",
+        "topicId": "bio-2-6",
+        "term": "Saturation",
+        "definition": "The state in which all of the transport proteins are in use."
+      }
+    ],
+    "sections": [
+      {
+        "id": "doors",
+        "title": "Doors in the wall.",
+        "conceptTitle": "Doors in the wall.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Facilitated diffusion is passive transport through a protein. The substance still moves from high to low. The protein only gives it a way through the oily middle."
+          },
+          {
+            "type": "table",
+            "caption": "Two kinds of helpers",
+            "columns": [
+              "Protein",
+              "How it works",
+              "Carries"
+            ],
+            "rows": [
+              [
+                "Channel",
+                "A tunnel, sometimes with a gate",
+                "Ions such as Na⁺ and K⁺. Aquaporins carry water"
+              ],
+              [
+                "Carrier",
+                "Holds a molecule and changes shape",
+                "Glucose and amino acids"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Simple, facilitated, or active?",
+            "prompt": "Ask two questions: does it use a protein, and is it going up or down its gradient?",
+            "bins": [
+              "Simple diffusion",
+              "Facilitated diffusion",
+              "Active transport"
+            ],
+            "items": [
+              {
+                "text": "Carbon dioxide leaves a cell through the bilayer.",
+                "bin": 0,
+                "why": "It uses no protein, and it goes down."
+              },
+              {
+                "text": "Potassium leaves through a channel to where there is less of it.",
+                "bin": 1,
+                "why": "It uses a protein, and it goes down."
+              },
+              {
+                "text": "Glucose enters through a carrier, from high to low.",
+                "bin": 1,
+                "why": "It uses a protein, and it goes down."
+              },
+              {
+                "text": "Protons are pushed to the side that already has more.",
+                "bin": 2,
+                "why": "They go up, so energy is needed."
+              },
+              {
+                "text": "Water rushes through an aquaporin.",
+                "bin": 1,
+                "why": "It uses a protein, and it goes down."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Protein, but no ATP. Down the gradient."
+      },
+      {
+        "id": "saturation",
+        "title": "When every door is busy.",
+        "conceptTitle": "When every door is busy.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In simple diffusion, twice the difference means twice the rate. In facilitated diffusion, there are only so many proteins. When all of them are in use, adding more of the substance does not help. The rate levels off."
+          },
+          {
+            "type": "graph",
+            "caption": "Change the number of carrier proteins",
+            "alt": "Rate of entry against the concentration outside. A straight dashed line, simple diffusion, rises steadily. A curve, facilitated diffusion, rises quickly and then levels off at a height that depends on the number of carriers. A slider changes that number.",
+            "window": {
+              "x": [
+                0,
+                10
+              ],
+              "y": [
+                0,
+                12
+              ]
+            },
+            "axisLabels": {
+              "x": "concentration outside",
+              "y": "rate"
+            },
+            "ticks": {
+              "x": 2,
+              "y": 2
+            },
+            "sliders": [
+              {
+                "name": "N",
+                "label": "Carrier proteins",
+                "min": 3,
+                "max": 12,
+                "step": 1,
+                "value": 8
+              }
+            ],
+            "functions": [
+              {
+                "expr": "N*x/(x+1)"
+              },
+              {
+                "expr": "0.5*x",
+                "dashed": true
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "What the flat part means",
+            "text": "It does not mean that transport has stopped. It means that it is going as fast as it can."
+          }
+        ],
+        "takeaway": "A plateau means that the proteins are full."
+      },
+      {
+        "id": "charge",
+        "title": "Ions carry charge.",
+        "conceptTitle": "Ions carry charge.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When ions cross, they move electric charge as well. If positive ions leave a cell, the inside becomes more negative. The membrane is then polarized, with a difference in charge from one side to the other."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nerve cells use this. They open channels for sodium and then for potassium, and the change in charge races down the cell as a signal."
+          }
+        ],
+        "takeaway": "Moving ions moves charge."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Evidence",
+        "title": "Frog eggs in fresh water",
+        "body": "Frog eggs sit in fresh water and hardly swell. In 1992, scientists put the instructions for making aquaporins into frog eggs. In fresh water, these eggs swelled and burst within minutes.",
+        "transferQuestion": "What does this show about how water crosses membranes?",
+        "feedback": "Water crosses a plain bilayer slowly. Aquaporins let it cross much faster. The eggs differed only in this protein, so the protein must have caused the change."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "A protein opens the door, but nobody is pushed through it.",
+    "minutes": 6,
+    "learningGoals": [
+      "2.6.A Explain how the structure of a molecule affects its ability to pass through the plasma membrane."
+    ],
+    "bigIdea": "Needing a protein is not the same as needing energy.",
+    "context": "Many students see a protein and write “active transport.” After this topic, you will not."
+  },
+  "bankPath": "bio/banks/bio-2-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Biology Unit 2 review",
+      "url": "https://fiveable.me/ap-bio/unit-2",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Biology Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s ten topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

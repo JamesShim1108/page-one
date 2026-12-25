@@ -1,0 +1,439 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-8",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 8,
+    "code": "2.8",
+    "title": "Mechanisms of Transport",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Three sodium out, two potassium in, one ATP gone. Repeat, all your life."
+  },
+  "framework": null,
+  "contentRevision": "4affd4e126d39ca6",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-2-8",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 8,
+    "code": "2.8",
+    "title": "Mechanisms of Transport",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-2-8-sodium-potassium-pump",
+        "topicId": "bio-2-8",
+        "term": "Sodium–potassium pump",
+        "definition": "A membrane protein that uses ATP to move three Na⁺ out of a cell and two K⁺ in."
+      },
+      {
+        "id": "bio-2-8-electrochemical-gradient",
+        "topicId": "bio-2-8",
+        "term": "Electrochemical gradient",
+        "definition": "A difference in both concentration and charge across a membrane."
+      },
+      {
+        "id": "bio-2-8-atpase",
+        "topicId": "bio-2-8",
+        "term": "ATPase",
+        "definition": "An enzyme that breaks down ATP and releases energy."
+      },
+      {
+        "id": "bio-2-8-transport-protein",
+        "topicId": "bio-2-8",
+        "term": "Transport protein",
+        "definition": "A protein that moves substances across a membrane."
+      }
+    ],
+    "sections": [
+      {
+        "id": "pump",
+        "title": "The sodium–potassium pump.",
+        "conceptTitle": "The sodium–potassium pump.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Na⁺/K⁺ pump is a protein in the membranes of animal cells. For each ATP, it moves three sodium ions out and two potassium ions in. Both go up their gradients."
+          },
+          {
+            "type": "order",
+            "title": "One turn of the pump",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Three Na⁺ from inside the cell attach to the pump",
+              "ATP gives the pump a phosphate, and the pump changes shape",
+              "The three Na⁺ are released outside",
+              "Two K⁺ from outside attach, and the phosphate leaves",
+              "The pump returns to its first shape and releases the K⁺ inside"
+            ],
+            "why": "The change in shape is what moves the ions. ATP pays for it."
+          },
+          {
+            "type": "paragraph",
+            "text": "Count the charges: three positives go out, and only two come in. So each turn makes the inside a little more negative. The pump helps to keep up the membrane potential."
+          }
+        ],
+        "takeaway": "3 Na⁺ out, 2 K⁺ in, 1 ATP."
+      },
+      {
+        "id": "gradient-power",
+        "title": "Spending the gradient.",
+        "conceptTitle": "Spending the gradient.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An electrochemical gradient has two parts: a difference in concentration and a difference in charge. Sodium wants to come back in for both reasons. There is less of it inside, and the inside is negative."
+          },
+          {
+            "type": "paragraph",
+            "text": "Some proteins use this. They let sodium flow in and use its energy to pull in glucose, even up the glucose gradient. No ATP is used at that step, but ATP built the gradient. If the pump stops, this stops soon after."
+          },
+          {
+            "type": "table",
+            "caption": "Compare",
+            "columns": [
+              "Process",
+              "Gradient",
+              "Direct source of energy"
+            ],
+            "rows": [
+              [
+                "Facilitated diffusion",
+                "Down",
+                "None from the cell"
+              ],
+              [
+                "Na⁺/K⁺ pump",
+                "Up",
+                "ATP"
+              ],
+              [
+                "Glucose pulled in with Na⁺",
+                "Glucose goes up, and Na⁺ goes down",
+                "The sodium gradient"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "ATP builds the gradient, and the gradient does the work."
+      },
+      {
+        "id": "spot-it",
+        "title": "How to spot it in data.",
+        "conceptTitle": "How to spot it in data.",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Does this show active transport?",
+            "prompt": "Decide if each result is evidence for it.",
+            "bins": [
+              "Evidence for",
+              "Not evidence"
+            ],
+            "items": [
+              {
+                "text": "The substance becomes 30 times more concentrated inside than outside.",
+                "bin": 0,
+                "why": "It moved up its gradient."
+              },
+              {
+                "text": "Uptake stops when a poison blocks the making of ATP.",
+                "bin": 0,
+                "why": "It depends on energy."
+              },
+              {
+                "text": "The substance crosses through a protein.",
+                "bin": 1,
+                "why": "Facilitated diffusion uses proteins too."
+              },
+              {
+                "text": "Uptake is faster when the outside concentration is higher.",
+                "bin": 1,
+                "why": "This is true of diffusion as well."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "The two signs",
+            "text": "Look for movement up a gradient, or for a need for energy. A protein by itself proves neither."
+          }
+        ],
+        "takeaway": "Up the gradient, or stopped by losing ATP."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Body",
+        "title": "The cost of being ready",
+        "body": "Your brain is about 2 percent of your weight and uses about 20 percent of your energy, even when you rest. A large part of that goes to running sodium–potassium pumps in nerve cells.",
+        "transferQuestion": "Why would a nerve cell need so many pumps?",
+        "feedback": "A nerve signal lets sodium rush in and potassium rush out. The pumps have to restore the gradients so that the next signal can be sent."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Three sodium out, two potassium in, one ATP gone. Repeat, all your life.",
+    "minutes": 6,
+    "learningGoals": [
+      "2.8.A Describe the processes that allow ions and other molecules to move across membranes."
+    ],
+    "bigIdea": "A cell spends ATP to build a gradient, and then it spends the gradient to do work.",
+    "context": "You know that active transport goes uphill. This topic shows the machine."
+  },
+  "bankPath": "bio/banks/bio-2-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Biology Unit 2 review",
+      "url": "https://fiveable.me/ap-bio/unit-2",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Biology Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s ten topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,490 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-2",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Cell Size",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Why are cells small? Because a big one could not feed its own middle."
+  },
+  "framework": null,
+  "contentRevision": "0431f3b14405b68d",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-2-2",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Cell Size",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-2-2-surface-area-to-volume-ratio",
+        "topicId": "bio-2-2",
+        "term": "Surface area-to-volume ratio",
+        "definition": "The amount of surface that an object has for each unit of its volume."
+      },
+      {
+        "id": "bio-2-2-microvilli",
+        "topicId": "bio-2-2",
+        "term": "Microvilli",
+        "definition": "Tiny folds of a cell’s membrane that add surface."
+      },
+      {
+        "id": "bio-2-2-metabolic-rate",
+        "topicId": "bio-2-2",
+        "term": "Metabolic rate",
+        "definition": "The speed at which an organism uses energy."
+      }
+    ],
+    "sections": [
+      {
+        "id": "ratio",
+        "title": "Do the arithmetic once.",
+        "conceptTitle": "Do the arithmetic once.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "bio-cubes",
+            "alt": "Three cubes with sides of 1, 2, and 3 units. Below each are its surface area, 6, 24, and 54, its volume, 1, 8, and 27, and the ratio, 6, 3, and 2.",
+            "caption": "As the side grows, the ratio shrinks.",
+            "look": {
+              "ask": "The large cube has nine times the surface of the small one. Why is it worse off?",
+              "answer": "It has 27 times the volume. Each unit of volume has less surface to feed it: 2 units and not 6."
+            }
+          },
+          {
+            "type": "table",
+            "caption": "Cubes",
+            "columns": [
+              "Side",
+              "Surface (6s²)",
+              "Volume (s³)",
+              "Ratio"
+            ],
+            "rows": [
+              [
+                "1",
+                "6",
+                "1",
+                "6"
+              ],
+              [
+                "2",
+                "24",
+                "8",
+                "3"
+              ],
+              [
+                "3",
+                "54",
+                "27",
+                "2"
+              ],
+              [
+                "4",
+                "96",
+                "64",
+                "1.5"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Use the ratio and not the surface",
+            "text": "A larger cell always has more surface. What matters is how much surface it has for each unit of volume. The exam gives you formulas for cubes and spheres."
+          }
+        ],
+        "takeaway": "Volume grows faster than surface, so the ratio falls."
+      },
+      {
+        "id": "shape",
+        "title": "Beat the limit with shape.",
+        "conceptTitle": "Beat the limit with shape.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Cells that must exchange a lot are seldom round. They are folded, flat, long, or covered with tiny fingers. Each shape adds surface without adding much volume."
+          },
+          {
+            "type": "table",
+            "caption": "Shapes that add surface",
+            "columns": [
+              "Structure",
+              "Where",
+              "What it helps to exchange"
+            ],
+            "rows": [
+              [
+                "Microvilli",
+                "Cells that line the small intestine",
+                "Food"
+              ],
+              [
+                "Root hairs",
+                "Cells of a root",
+                "Water and minerals"
+              ],
+              [
+                "Alveoli",
+                "Lungs",
+                "Oxygen and carbon dioxide"
+              ],
+              [
+                "Folds of the inner membrane",
+                "Mitochondria",
+                "Room for reactions that make ATP"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Higher or lower ratio?",
+            "prompt": "Compared with a round cell of the same volume or a smaller one of the same shape, is the ratio higher or lower?",
+            "bins": [
+              "Higher",
+              "Lower"
+            ],
+            "items": [
+              {
+                "text": "A cell is flat like a coin.",
+                "bin": 0,
+                "why": "Flat shapes have more surface for their volume."
+              },
+              {
+                "text": "A round cell doubles its width and keeps its shape.",
+                "bin": 1,
+                "why": "Volume grows faster than surface."
+              },
+              {
+                "text": "A cell’s membrane folds into many fingers.",
+                "bin": 0,
+                "why": "Folds add surface."
+              },
+              {
+                "text": "Two small cells join into one round cell.",
+                "bin": 1,
+                "why": "The new cell has the volume of both and less surface than both."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Fold it, flatten it, or stretch it."
+      },
+      {
+        "id": "whole-body",
+        "title": "Mice, elephants, and heat.",
+        "conceptTitle": "Mice, elephants, and heat.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The same rule applies to whole animals. A mouse has a high ratio, so it loses heat quickly. It must burn food fast to stay warm. An elephant has a low ratio and holds its heat. Its thin, wide ears help it to let some go."
+          },
+          {
+            "type": "paragraph",
+            "text": "As a rule, smaller animals have a higher metabolic rate for each gram of body mass."
+          },
+          {
+            "type": "callout",
+            "title": "Per gram",
+            "text": "An elephant uses far more energy in a day than a mouse does. But each gram of mouse uses more than each gram of elephant. Look for the words “per unit of mass.”"
+          }
+        ],
+        "takeaway": "Small bodies lose heat faster for their size."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "In the kitchen",
+        "title": "Why you cut potatoes into fries",
+        "body": "A whole potato takes an hour to bake. Cut into thin strips, it cooks in minutes. It is the same potato with the same volume.",
+        "transferQuestion": "Explain this with surface area and volume.",
+        "feedback": "Cutting adds new surface, but the total volume stays the same, so the ratio goes up. Heat enters through the surface, and now no part of the potato is far from it."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Why are cells small? Because a big one could not feed its own middle.",
+    "minutes": 7,
+    "learningGoals": [
+      "2.2.A Explain the effect of surface area-to-volume ratios on the exchange of materials between cells or organisms and the environment."
+    ],
+    "bigIdea": "Everything that a cell needs comes in through its surface. Everything that needs it is in the volume.",
+    "context": "Fiveable students miss about four in ten practice questions here. Most of the mistakes come from looking at surface area alone."
+  },
+  "bankPath": "bio/banks/bio-2-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Biology Unit 2 review",
+      "url": "https://fiveable.me/ap-bio/unit-2",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Biology Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s ten topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-cubes": {
+      "id": "bio-cubes",
+      "title": "Surface area and volume of three cubes",
+      "file": "content/ap-biology/assets/cubes-1100.webp",
+      "width": 1100,
+      "height": 560,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/cubes-640.webp",
+          "width": 640,
+          "height": 326
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-10",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 10,
+    "code": "2.10",
+    "title": "Origins of Cell Compartmentalization",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Your mitochondria have their own DNA. That is because they used to be somebody else."
+  },
+  "framework": null,
+  "contentRevision": "a4ba6c935da628d2",
+  "questions": [
+    {
+      "id": "bio-2-10-q01",
+      "topicId": "bio-2-10",
+      "concept": "endosymbiosis",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which two organelles does the theory of endosymbiosis explain?",
+      "choices": [
+        "The nucleus and the Golgi complex",
+        "Lysosomes and vacuoles",
+        "Mitochondria and chloroplasts",
+        "Ribosomes and vesicles"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Both were once free-living prokaryotes.",
+      "choiceExplanations": [
+        "These are not thought to have been swallowed bacteria.",
+        "These form from the cell’s own membranes.",
+        "Both were once free-living prokaryotes.",
+        "Ribosomes have no membrane, and vesicles form in the cell."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which two have their own DNA?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-10-q02",
+      "topicId": "bio-2-10",
+      "concept": "prokaryotes",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which is found in both prokaryotic and eukaryotic cells?",
+      "choices": [
+        "A nucleus",
+        "Mitochondria",
+        "Chloroplasts",
+        "Ribosomes"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Every cell must make proteins.",
+      "choiceExplanations": [
+        "Prokaryotes have none.",
+        "Prokaryotes have none.",
+        "Prokaryotes have none, even if they carry out photosynthesis.",
+        "Every cell must make proteins."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for the one with no membrane.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-10-q03",
+      "topicId": "bio-2-10",
+      "concept": "evidence",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which fact supports the idea that mitochondria were once bacteria?",
+      "choices": [
+        "They have their own circular DNA.",
+        "They are found in animal cells.",
+        "They make ATP for the cell.",
+        "They are surrounded by cytosol."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Bacteria also have circular DNA.",
+      "choiceExplanations": [
+        "Bacteria also have circular DNA.",
+        "This does not show where they came from.",
+        "This is what they do and not where they came from.",
+        "So is every organelle."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for a trait that bacteria share.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-10-q04",
+      "topicId": "bio-2-10",
+      "concept": "evidence",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What do the data suggest about the plant’s chloroplasts?",
+      "choices": [
+        "They came from the plant’s own nucleus.",
+        "They came from photosynthetic bacteria.",
+        "They came from the plant’s mitochondria.",
+        "They came from oxygen-using bacteria."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Their genes match those bacteria the most, at 74 percent.",
+      "choiceExplanations": [
+        "Their genes are the least like those of the nucleus.",
+        "Their genes match those bacteria the most, at 74 percent.",
+        "The table does not compare them with each other.",
+        "Only 30 percent matches."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the largest number in the column.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "How alike the genes of a plant’s organelles are to those of other cells (percent, made up for practice)",
+          "columns": [
+            "Compared with",
+            "Mitochondrial genes",
+            "Chloroplast genes"
+          ],
+          "rows": [
+            [
+              "The plant’s own nucleus",
+              "21",
+              "19"
+            ],
+            [
+              "Oxygen-using bacteria",
+              "68",
+              "30"
+            ],
+            [
+              "Photosynthetic bacteria",
+              "33",
+              "74"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-10-q05",
+      "topicId": "bio-2-10",
+      "concept": "evidence",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which claim about mitochondria and chloroplasts do the data support?",
+      "choices": [
+        "They came from the same bacterium at the same time.",
+        "They share no genes with any bacteria.",
+        "They came from two different kinds of bacteria.",
+        "They were made by the plant when it needed energy."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mitochondrial genes match oxygen-using bacteria, and chloroplast genes match photosynthetic ones.",
+      "choiceExplanations": [
+        "Their closest matches are different.",
+        "Each is a close match to one kind.",
+        "Mitochondrial genes match oxygen-using bacteria, and chloroplast genes match photosynthetic ones.",
+        "The genes point outside of the plant."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare the best match in each column.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "How alike the genes of a plant’s organelles are to those of other cells (percent, made up for practice)",
+          "columns": [
+            "Compared with",
+            "Mitochondrial genes",
+            "Chloroplast genes"
+          ],
+          "rows": [
+            [
+              "The plant’s own nucleus",
+              "21",
+              "19"
+            ],
+            [
+              "Oxygen-using bacteria",
+              "68",
+              "30"
+            ],
+            [
+              "Photosynthetic bacteria",
+              "33",
+              "74"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-10-q06",
+      "topicId": "bio-2-10",
+      "concept": "endosymbiosis",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "Why does a mitochondrion have two membranes, according to the theory?",
+      "choices": [
+        "It needs one to keep out light and one to keep out water.",
+        "It formed when two bacteria joined together side by side.",
+        "It was built from two layers of the cell’s nucleus.",
+        "It had its own membrane and gained one from the host."
+      ],
+      "correctAnswer": 3,
+      "explanation": "When a cell folds its membrane around something, that membrane becomes a second layer.",
+      "choiceExplanations": [
+        "Neither is the reason.",
+        "One cell was taken in by another.",
+        "It did not come from the nucleus.",
+        "When a cell folds its membrane around something, that membrane becomes a second layer."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Picture endocytosis.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-2-10-q07",
+      "topicId": "bio-2-10",
+      "concept": "endosymbiosis",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Nearly all eukaryotes have mitochondria, but only some have chloroplasts. What does this suggest?",
+      "choices": [
+        "Mitochondria were gained before chloroplasts.",
+        "Chloroplasts were gained before mitochondria.",
+        "Animals once had chloroplasts and turned them into mitochondria.",
+        "Plants do not need mitochondria."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A trait that is shared by a whole group was probably gained by its common ancestor. Chloroplasts came later, in one branch.",
+      "choiceExplanations": [
+        "A trait that is shared by a whole group was probably gained by its common ancestor. Chloroplasts came later, in one branch.",
+        "Then most eukaryotes would have had them at first.",
+        "Their genes show separate origins.",
+        "Plants have both."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which event has to come first so that both facts fit?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-10-q08",
+      "topicId": "bio-2-10",
+      "concept": "evidence",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Some antibiotics stop bacterial ribosomes and do not affect the ribosomes in human cytosol. In high doses, they can harm human mitochondria. Why does this support endosymbiosis?",
+      "choices": [
+        "Mitochondria have no ribosomes, as bacteria do not.",
+        "The ribosomes of mitochondria are like those of bacteria.",
+        "The antibiotics dissolve all membranes in the cell.",
+        "Human cytosol has the same ribosomes as bacteria."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The drug fits both, which suggests that they share an origin.",
+      "choiceExplanations": [
+        "Both have ribosomes.",
+        "The drug fits both, which suggests that they share an origin.",
+        "They act on ribosomes.",
+        "Then the drug would affect them."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What must be alike if the same drug acts on both?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-2-10-quick",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-10",
+      "title": "Topic 2.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-2-10-q01",
+        "bio-2-10-q02",
+        "bio-2-10-q03"
+      ]
+    },
+    {
+      "id": "bio-2-10-quiz",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-10",
+      "title": "Origins of Cell Compartmentalization topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-2-10-q04",
+        "bio-2-10-q05",
+        "bio-2-10-q06",
+        "bio-2-10-q07",
+        "bio-2-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "endosymbiosis": {
+      "id": "endosymbiosis",
+      "title": "Swallowed, and kept.",
+      "section": "endosymbiosis",
+      "topicId": "bio-2-10"
+    },
+    "evidence": {
+      "id": "evidence",
+      "title": "The evidence.",
+      "section": "evidence",
+      "topicId": "bio-2-10"
+    },
+    "prokaryotes": {
+      "id": "prokaryotes",
+      "title": "Prokaryotes are not empty bags.",
+      "section": "prokaryotes",
+      "topicId": "bio-2-10"
+    }
+  },
+  "assets": {}
+}

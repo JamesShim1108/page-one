@@ -4,13 +4,13 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do. Unit 1 is ready, and seven more units are on the way.",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
     "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for.",
-    "readyTopicCount": 7,
+    "readyTopicCount": 17,
     "previewTopics": [
       {
         "id": "bio-1-1",
@@ -253,19 +253,206 @@
       "number": 2,
       "title": "Cells",
       "period": "AP Exam weighting 10–13%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+      "quizzes": [
+        {
+          "id": "bio-2-practice",
+          "courseId": "bio",
+          "unitId": "bio-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "bio-2-7",
+              "questionIds": [
+                "bio-2-7-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-2",
+              "questionIds": [
+                "bio-2-2-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-5",
+              "questionIds": [
+                "bio-2-5-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-1",
+              "questionIds": [
+                "bio-2-1-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-3",
+              "questionIds": [
+                "bio-2-3-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-6",
+              "questionIds": [
+                "bio-2-6-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-4",
+              "questionIds": [
+                "bio-2-4-q05"
+              ]
+            },
+            {
+              "topicId": "bio-2-9",
+              "questionIds": [
+                "bio-2-9-q06"
+              ]
+            },
+            {
+              "topicId": "bio-2-8",
+              "questionIds": [
+                "bio-2-8-q06"
+              ]
+            },
+            {
+              "topicId": "bio-2-10",
+              "questionIds": [
+                "bio-2-10-q05"
+              ]
+            },
+            {
+              "topicId": "bio-2-2",
+              "questionIds": [
+                "bio-2-2-q06"
+              ]
+            },
+            {
+              "topicId": "bio-2-7",
+              "questionIds": [
+                "bio-2-7-q06"
+              ]
+            },
+            {
+              "topicId": "bio-2-3",
+              "questionIds": [
+                "bio-2-3-q07"
+              ]
+            },
+            {
+              "topicId": "bio-2-1",
+              "questionIds": [
+                "bio-2-1-q07"
+              ]
+            },
+            {
+              "topicId": "bio-2-6",
+              "questionIds": [
+                "bio-2-6-q07"
+              ]
+            },
+            {
+              "topicId": "bio-2-10",
+              "questionIds": [
+                "bio-2-10-q08"
+              ]
+            },
+            {
+              "topicId": "bio-2-7",
+              "questionIds": [
+                "bio-2-7-q08"
+              ]
+            },
+            {
+              "topicId": "bio-2-8",
+              "questionIds": [
+                "bio-2-8-q08"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "bio-2-1-quiz",
+          "title": "Cell Structure and Function topic quiz"
+        },
+        {
+          "id": "bio-2-2-quiz",
+          "title": "Cell Size topic quiz"
+        },
+        {
+          "id": "bio-2-3-quiz",
+          "title": "Plasma Membrane topic quiz"
+        },
+        {
+          "id": "bio-2-4-quiz",
+          "title": "Membrane Permeability topic quiz"
+        },
+        {
+          "id": "bio-2-5-quiz",
+          "title": "Membrane Transport topic quiz"
+        },
+        {
+          "id": "bio-2-6-quiz",
+          "title": "Facilitated Diffusion topic quiz"
+        },
+        {
+          "id": "bio-2-7-quiz",
+          "title": "Tonicity and Osmoregulation topic quiz"
+        },
+        {
+          "id": "bio-2-8-quiz",
+          "title": "Mechanisms of Transport topic quiz"
+        },
+        {
+          "id": "bio-2-9-quiz",
+          "title": "Cell Compartmentalization topic quiz"
+        },
+        {
+          "id": "bio-2-10-quiz",
+          "title": "Origins of Cell Compartmentalization topic quiz"
+        }
+      ],
+      "topicCount": 10,
+      "firstTopic": {
+        "id": "bio-2-1",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Cell Structure and Function",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "bio-2-frq-1",
+          "title": "Potatoes in sugar water",
+          "partCount": 7,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "bio-2-frq-2",
+          "title": "A cell that cannot ship",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

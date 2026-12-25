@@ -1,0 +1,573 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-8",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 8,
+    "code": "2.8",
+    "title": "Mechanisms of Transport",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Three sodium out, two potassium in, one ATP gone. Repeat, all your life."
+  },
+  "framework": null,
+  "contentRevision": "4affd4e126d39ca6",
+  "questions": [
+    {
+      "id": "bio-2-8-q01",
+      "topicId": "bio-2-8",
+      "concept": "pump",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "In one turn, what does the sodium–potassium pump move?",
+      "choices": [
+        "2 Na⁺ out and 3 K⁺ in",
+        "3 Na⁺ in and 2 K⁺ out",
+        "3 Na⁺ out and 2 K⁺ in",
+        "1 Na⁺ out and 1 K⁺ in"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It uses one ATP to do this.",
+      "choiceExplanations": [
+        "This swaps the numbers.",
+        "This reverses the directions.",
+        "It uses one ATP to do this.",
+        "The numbers are not equal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Remember that more positive charge leaves than enters.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-8-q02",
+      "topicId": "bio-2-8",
+      "concept": "pump",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What does the sodium–potassium pump need in order to work?",
+      "choices": [
+        "ATP",
+        "Light",
+        "A cell wall",
+        "A vesicle"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It moves ions up their gradients, which takes energy.",
+      "choiceExplanations": [
+        "It moves ions up their gradients, which takes energy.",
+        "Light powers photosynthesis.",
+        "Animal cells have none.",
+        "The pump is a protein in the membrane."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is the cell’s usual source of energy?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-8-q03",
+      "topicId": "bio-2-8",
+      "concept": "gradient-power",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What are the two parts of an electrochemical gradient?",
+      "choices": [
+        "Temperature and pressure",
+        "Size and shape",
+        "Light and water",
+        "Concentration and charge"
+      ],
+      "correctAnswer": 3,
+      "explanation": "“Electro” is about charge, and “chemical” is about concentration.",
+      "choiceExplanations": [
+        "Neither is part of it.",
+        "These describe molecules.",
+        "These matter in photosynthesis.",
+        "“Electro” is about charge, and “chemical” is about concentration."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Split the word in two.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-8-q04",
+      "topicId": "bio-2-8",
+      "concept": "spot-it",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What happened after the pump was blocked?",
+      "choices": [
+        "Na⁺ was pumped out faster.",
+        "Na⁺ leaked in, and K⁺ leaked out.",
+        "K⁺ became more concentrated inside.",
+        "Both ions stayed at the same levels."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each ion moved down its gradient, and nothing pushed it back.",
+      "choiceExplanations": [
+        "The pump had stopped.",
+        "Each ion moved down its gradient, and nothing pushed it back.",
+        "It fell from 140 to 61.",
+        "Both changed a great deal."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare the first and last columns.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Ion concentrations in a cell and its surroundings (mM, typical values)",
+          "columns": [
+            "Ion",
+            "Inside",
+            "Outside",
+            "Inside, 1 hour after a poison blocks the pump"
+          ],
+          "rows": [
+            [
+              "Na⁺",
+              "12",
+              "145",
+              "88"
+            ],
+            [
+              "K⁺",
+              "140",
+              "4",
+              "61"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-8-q05",
+      "topicId": "bio-2-8",
+      "concept": "spot-it",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which evidence in the table best shows that a healthy cell uses active transport?",
+      "choices": [
+        "Sodium and potassium are both positive ions.",
+        "The cell has more potassium than sodium inside.",
+        "Potassium stays far higher inside than outside.",
+        "The concentrations are measured in mM."
+      ],
+      "correctAnswer": 2,
+      "explanation": "By diffusion alone, the two sides would become equal. Something must be working against that.",
+      "choiceExplanations": [
+        "Charge alone does not show it.",
+        "This compares two ions and not the inside with the outside.",
+        "By diffusion alone, the two sides would become equal. Something must be working against that.",
+        "The unit is not evidence."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare one ion on the two sides of the membrane.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Ion concentrations in a cell and its surroundings (mM, typical values)",
+          "columns": [
+            "Ion",
+            "Inside",
+            "Outside",
+            "Inside, 1 hour after a poison blocks the pump"
+          ],
+          "rows": [
+            [
+              "Na⁺",
+              "12",
+              "145",
+              "88"
+            ],
+            [
+              "K⁺",
+              "140",
+              "4",
+              "61"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-8-q06",
+      "topicId": "bio-2-8",
+      "concept": "gradient-power",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A protein brings glucose into a cell, up its gradient, as sodium flows in. A poison stops the sodium–potassium pump. What will happen to the glucose uptake?",
+      "choices": [
+        "It will soon fall, because the sodium gradient disappears.",
+        "It will rise, because more sodium will be inside the cell.",
+        "It will not change, because this protein does not use ATP.",
+        "It will reverse direction at once and pump out all of the glucose."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The pump keeps sodium low inside. Without it, sodium has no reason to flow in and pull glucose along.",
+      "choiceExplanations": [
+        "The pump keeps sodium low inside. Without it, sodium has no reason to flow in and pull glucose along.",
+        "Sodium inside weakens the gradient.",
+        "It depends on ATP indirectly.",
+        "Nothing would pump the glucose out."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What powers the protein, and what keeps that power going?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-8-q07",
+      "topicId": "bio-2-8",
+      "concept": "pump",
+      "difficulty": "hard",
+      "skill": "visual-representations",
+      "prompt": "How does each turn of the pump affect the charge across the membrane?",
+      "choices": [
+        "It makes the inside more positive, because potassium enters.",
+        "It has no effect, because both ions are positive.",
+        "It makes the inside neutral, because ATP is used.",
+        "It makes the inside more negative, because more positives leave."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Three positive charges go out, and two come in, for a net loss of one.",
+      "choiceExplanations": [
+        "More positive charge leaves than enters.",
+        "The numbers of ions differ.",
+        "ATP does not cancel the charge.",
+        "Three positive charges go out, and two come in, for a net loss of one."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Add up the charges that cross in each direction.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-2-8-q08",
+      "topicId": "bio-2-8",
+      "concept": "spot-it",
+      "difficulty": "hard",
+      "skill": "questions-and-methods",
+      "prompt": "A scientist thinks that root cells take in a mineral by active transport. Which result would best support this?",
+      "choices": [
+        "Uptake is faster in warm soil than in cold soil.",
+        "Uptake continues until the inside is much more concentrated.",
+        "Uptake happens through a protein in the membrane.",
+        "Uptake is higher in soil with more of the mineral."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Diffusion would stop when the two sides were equal.",
+      "choiceExplanations": [
+        "Many processes speed up when it is warmer.",
+        "Diffusion would stop when the two sides were equal.",
+        "Facilitated diffusion uses proteins too.",
+        "This fits diffusion as well."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which result could passive transport not explain?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-2-8-quick",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-8",
+      "title": "Topic 2.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-2-8-q01",
+        "bio-2-8-q02",
+        "bio-2-8-q03"
+      ]
+    },
+    {
+      "id": "bio-2-8-quiz",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-8",
+      "title": "Mechanisms of Transport topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-2-8-q04",
+        "bio-2-8-q05",
+        "bio-2-8-q06",
+        "bio-2-8-q07",
+        "bio-2-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "pump": {
+      "id": "pump",
+      "title": "The sodium–potassium pump.",
+      "section": "pump",
+      "topicId": "bio-2-8"
+    },
+    "gradient-power": {
+      "id": "gradient-power",
+      "title": "Spending the gradient.",
+      "section": "gradient-power",
+      "topicId": "bio-2-8"
+    },
+    "spot-it": {
+      "id": "spot-it",
+      "title": "How to spot it in data.",
+      "section": "spot-it",
+      "topicId": "bio-2-8"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,579 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-5",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 5,
+    "code": "2.5",
+    "title": "Membrane Transport",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Downhill is free. Uphill costs energy. Very large cargo needs a bag."
+  },
+  "framework": null,
+  "contentRevision": "a7706ee7f16c3716",
+  "questions": [
+    {
+      "id": "bio-2-5-q01",
+      "topicId": "bio-2-5",
+      "concept": "gradients",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which describes passive transport?",
+      "choices": [
+        "Movement from low to high concentration, using ATP",
+        "Movement from high to low concentration, with no energy from the cell",
+        "Movement of large particles in vesicles",
+        "Movement that happens only in plant cells"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The gradient itself drives the movement.",
+      "choiceExplanations": [
+        "This is active transport.",
+        "The gradient itself drives the movement.",
+        "This needs energy.",
+        "All cells have passive transport."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Passive” means that the cell does no work.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-5-q02",
+      "topicId": "bio-2-5",
+      "concept": "bulk",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "A vesicle joins the plasma membrane and empties a hormone outside the cell. What is this called?",
+      "choices": [
+        "Endocytosis",
+        "Osmosis",
+        "Diffusion",
+        "Exocytosis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Material leaves the cell in a vesicle.",
+      "choiceExplanations": [
+        "This brings material in.",
+        "This is the movement of water.",
+        "Diffusion does not use vesicles.",
+        "Material leaves the cell in a vesicle."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Exo” as in “exit.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-2-5-q03",
+      "topicId": "bio-2-5",
+      "concept": "bulk",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Why do cells use endocytosis to take in a whole bacterium?",
+      "choices": [
+        "It is too large to pass through a membrane protein.",
+        "It is nonpolar, so it dissolves in the membrane.",
+        "It moves in by diffusion without any energy.",
+        "It has the same DNA as the cell that takes it in."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The membrane has to wrap around it.",
+      "choiceExplanations": [
+        "The membrane has to wrap around it.",
+        "A whole cell cannot dissolve in a membrane.",
+        "Endocytosis uses energy.",
+        "It does not."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think about the size of a channel.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-5-q04",
+      "topicId": "bio-2-5",
+      "concept": "gradients",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What do the data show about how substance K enters the cells?",
+      "choices": [
+        "It enters by passive transport, because it moves from high to low.",
+        "It does not enter the cells at any time.",
+        "It enters by active transport, because uptake falls without ATP.",
+        "It enters only after the poison is added."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It moves up its gradient, and it depends on ATP.",
+      "choiceExplanations": [
+        "It moves from low to high.",
+        "Its uptake before the poison was 60.",
+        "It moves up its gradient, and it depends on ATP.",
+        "Uptake nearly stops then."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use two clues: the direction, and what the poison does.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Uptake of two substances by cells, before and after a poison that stops the making of ATP (relative rates, made up for practice)",
+          "columns": [
+            "Substance",
+            "Concentration outside",
+            "Concentration inside",
+            "Uptake before",
+            "Uptake after"
+          ],
+          "rows": [
+            [
+              "J",
+              "High",
+              "Low",
+              "80",
+              "79"
+            ],
+            [
+              "K",
+              "Low",
+              "High",
+              "60",
+              "3"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-5-q05",
+      "topicId": "bio-2-5",
+      "concept": "gradients",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why did the poison have almost no effect on substance J?",
+      "choices": [
+        "J is moved by a pump that makes its own ATP.",
+        "J moves down its gradient and needs no ATP.",
+        "J is broken down by the poison before it enters.",
+        "J moves only from inside the cell to the outside."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Its concentration is higher outside, so it enters by passive transport.",
+      "choiceExplanations": [
+        "Pumps use ATP and do not make it.",
+        "Its concentration is higher outside, so it enters by passive transport.",
+        "Then its uptake would fall.",
+        "The table shows uptake into the cell."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look at the two concentrations.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Uptake of two substances by cells, before and after a poison that stops the making of ATP (relative rates, made up for practice)",
+          "columns": [
+            "Substance",
+            "Concentration outside",
+            "Concentration inside",
+            "Uptake before",
+            "Uptake after"
+          ],
+          "rows": [
+            [
+              "J",
+              "High",
+              "Low",
+              "80",
+              "79"
+            ],
+            [
+              "K",
+              "Low",
+              "High",
+              "60",
+              "3"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-5-q06",
+      "topicId": "bio-2-5",
+      "concept": "balance",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why is a concentration gradient useful to a cell?",
+      "choices": [
+        "It keeps all molecules from moving.",
+        "It makes the membrane thicker.",
+        "It turns the cell’s proteins into lipids.",
+        "It stores energy that can do work."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Substances that flow down a gradient can power other processes, as water behind a dam can.",
+      "choiceExplanations": [
+        "Molecules are always moving.",
+        "It does not change the membrane.",
+        "It does not.",
+        "Substances that flow down a gradient can power other processes, as water behind a dam can."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare it with a ball at the top of a hill.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-5-q07",
+      "topicId": "bio-2-5",
+      "concept": "gradients",
+      "difficulty": "hard",
+      "skill": "visual-representations",
+      "prompt": "A substance has the same concentration on both sides of a membrane that it can cross. Which statement is correct?",
+      "choices": [
+        "Molecules cross in both directions at equal rates.",
+        "Molecules have stopped crossing the membrane.",
+        "Molecules cross only from the inside to the outside.",
+        "Molecules can cross only if the cell uses ATP."
+      ],
+      "correctAnswer": 0,
+      "explanation": "There is movement but no net movement. This is equilibrium.",
+      "choiceExplanations": [
+        "There is movement but no net movement. This is equilibrium.",
+        "They keep moving at random.",
+        "Nothing favors one direction.",
+        "Passive movement goes on."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Net change and movement are two different things.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-2-5-q08",
+      "topicId": "bio-2-5",
+      "concept": "bulk",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A nerve cell releases signals by exocytosis thousands of times an hour, but its membrane does not keep getting larger. Which is the best explanation?",
+      "choices": [
+        "The vesicles have no membrane of their own.",
+        "The signals dissolve the extra membrane.",
+        "The cell takes membrane back in by endocytosis.",
+        "The membrane grows, but the cell divides each time."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Each vesicle adds membrane when it joins, and endocytosis removes about as much.",
+      "choiceExplanations": [
+        "Vesicles are made of membrane.",
+        "Signals do not do this.",
+        "Each vesicle adds membrane when it joins, and endocytosis removes about as much.",
+        "Most nerve cells do not divide."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What adds membrane to the surface, and what could take it away?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-2-5-quick",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-5",
+      "title": "Topic 2.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-2-5-q01",
+        "bio-2-5-q02",
+        "bio-2-5-q03"
+      ]
+    },
+    {
+      "id": "bio-2-5-quiz",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-5",
+      "title": "Membrane Transport topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-2-5-q04",
+        "bio-2-5-q05",
+        "bio-2-5-q06",
+        "bio-2-5-q07",
+        "bio-2-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "gradients": {
+      "id": "gradients",
+      "title": "Down or up?",
+      "section": "gradients",
+      "topicId": "bio-2-5"
+    },
+    "bulk": {
+      "id": "bulk",
+      "title": "Moving large cargo.",
+      "section": "bulk",
+      "topicId": "bio-2-5"
+    },
+    "balance": {
+      "id": "balance",
+      "title": "Why bother with gradients?",
+      "section": "balance",
+      "topicId": "bio-2-5"
+    }
+  },
+  "assets": {}
+}

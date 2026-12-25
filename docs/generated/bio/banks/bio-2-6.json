@@ -1,0 +1,593 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-6",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Facilitated Diffusion",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "A protein opens the door, but nobody is pushed through it."
+  },
+  "framework": null,
+  "contentRevision": "097dc09e3e2fec78",
+  "questions": [
+    {
+      "id": "bio-2-6-q01",
+      "topicId": "bio-2-6",
+      "concept": "doors",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "How is facilitated diffusion like simple diffusion?",
+      "choices": [
+        "Both need a membrane protein.",
+        "Both need ATP.",
+        "Both move substances down a gradient.",
+        "Both move only small nonpolar molecules."
+      ],
+      "correctAnswer": 2,
+      "explanation": "In both, the gradient does the work.",
+      "choiceExplanations": [
+        "Only facilitated diffusion does.",
+        "Neither does.",
+        "In both, the gradient does the work.",
+        "Facilitated diffusion moves polar molecules and ions."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is true of all passive transport?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-6-q02",
+      "topicId": "bio-2-6",
+      "concept": "doors",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What do aquaporins do?",
+      "choices": [
+        "They let water cross the membrane quickly.",
+        "They use ATP to pump water out of the cell.",
+        "They keep all water from entering.",
+        "They turn water into oxygen."
+      ],
+      "correctAnswer": 0,
+      "explanation": "They are channel proteins for water.",
+      "choiceExplanations": [
+        "They are channel proteins for water.",
+        "They are channels and not pumps.",
+        "They do the reverse.",
+        "This happens in photosynthesis."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Aqua” means water, and “pore” means a small hole.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-6-q03",
+      "topicId": "bio-2-6",
+      "concept": "charge",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Potassium ions (K⁺) flow out of a cell. What happens to the inside of the cell?",
+      "choices": [
+        "It becomes more positive.",
+        "It loses all of its water.",
+        "Its charge does not change.",
+        "It becomes more negative."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Losing positive charge leaves the inside more negative.",
+      "choiceExplanations": [
+        "Positive charge is leaving.",
+        "Water does not have to follow in this way.",
+        "Ions carry charge with them.",
+        "Losing positive charge leaves the inside more negative."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow the plus signs.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-6-q04",
+      "topicId": "bio-2-6",
+      "concept": "saturation",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Why does the rate stop rising above 10 to 20 mM?",
+      "choices": [
+        "The sugar has run out.",
+        "The transport proteins are all in use.",
+        "The cell has used up its ATP.",
+        "The sugar has begun to leave through the bilayer."
+      ],
+      "correctAnswer": 1,
+      "explanation": "With every carrier busy, more sugar outside cannot make it enter any faster.",
+      "choiceExplanations": [
+        "There is more sugar outside at each step.",
+        "With every carrier busy, more sugar outside cannot make it enter any faster.",
+        "Facilitated diffusion does not use ATP.",
+        "Sugar hardly crosses the bilayer."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think of a store with only so many doors.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Rate at which a sugar enters cells (data made up for practice)",
+          "columns": [
+            "Sugar outside (mM)",
+            "Rate"
+          ],
+          "rows": [
+            [
+              "1",
+              "20"
+            ],
+            [
+              "2",
+              "36"
+            ],
+            [
+              "5",
+              "62"
+            ],
+            [
+              "10",
+              "78"
+            ],
+            [
+              "20",
+              "80"
+            ],
+            [
+              "40",
+              "80"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-6-q05",
+      "topicId": "bio-2-6",
+      "concept": "saturation",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which change would most likely raise the highest rate in the table?",
+      "choices": [
+        "Raising the sugar outside to 80 mM",
+        "Adding a poison that stops the making of ATP",
+        "Adding more carrier proteins to the membrane",
+        "Removing the gradient across the membrane"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The number of proteins sets the limit.",
+      "choiceExplanations": [
+        "The rate has already leveled off.",
+        "This process does not need ATP.",
+        "The number of proteins sets the limit.",
+        "Without it, there would be no net movement."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is in short supply on the flat part of the curve?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Rate at which a sugar enters cells (data made up for practice)",
+          "columns": [
+            "Sugar outside (mM)",
+            "Rate"
+          ],
+          "rows": [
+            [
+              "1",
+              "20"
+            ],
+            [
+              "2",
+              "36"
+            ],
+            [
+              "5",
+              "62"
+            ],
+            [
+              "10",
+              "78"
+            ],
+            [
+              "20",
+              "80"
+            ],
+            [
+              "40",
+              "80"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-6-q06",
+      "topicId": "bio-2-6",
+      "concept": "doors",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A student writes, “Glucose uses a protein to enter the cell, so this must be active transport.” What is the best correction?",
+      "choices": [
+        "Glucose never uses a protein, because it is nonpolar.",
+        "All transport through a protein needs ATP, so the student is right.",
+        "Only ions can use proteins, so this must be simple diffusion.",
+        "If glucose moves from high to low, it needs a protein but no energy."
+      ],
+      "correctAnswer": 3,
+      "explanation": "What makes transport active is energy, which is needed to move up a gradient.",
+      "choiceExplanations": [
+        "Glucose is polar and needs a protein.",
+        "Facilitated diffusion does not.",
+        "Glucose uses carriers.",
+        "What makes transport active is energy, which is needed to move up a gradient."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check the direction before you name the process.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-6-q07",
+      "topicId": "bio-2-6",
+      "concept": "saturation",
+      "difficulty": "hard",
+      "skill": "visual-representations",
+      "prompt": "On a graph of rate against concentration, line A rises in a straight line, and line B rises and then levels off. Which statement is best?",
+      "choices": [
+        "A is simple diffusion, and B uses transport proteins.",
+        "A uses transport proteins, and B is simple diffusion.",
+        "Both are active transport, because the rate goes up.",
+        "B has stopped moving the substance after it levels off."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A limited number of proteins gives a highest rate. A bilayer has no such limit.",
+      "choiceExplanations": [
+        "A limited number of proteins gives a highest rate. A bilayer has no such limit.",
+        "Simple diffusion does not level off.",
+        "A rising rate does not show that energy is used.",
+        "It goes on at its highest rate."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which process can run out of helpers?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-2-6-q08",
+      "topicId": "bio-2-6",
+      "concept": "charge",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A mutation makes a cell’s sodium channels stay closed. The gradient for sodium is normal. What is the most direct effect?",
+      "choices": [
+        "Sodium will cross the bilayer directly.",
+        "Sodium will not be able to enter.",
+        "The channels will use ATP to open.",
+        "Sodium will change into potassium."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A gradient can push only if there is a way through.",
+      "choiceExplanations": [
+        "Ions cannot do this in useful amounts.",
+        "A gradient can push only if there is a way through.",
+        "Channels do not pump.",
+        "One element does not turn into another in a cell."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Two things are needed: a gradient and an open path.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-2-6-quick",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-6",
+      "title": "Topic 2.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-2-6-q01",
+        "bio-2-6-q02",
+        "bio-2-6-q03"
+      ]
+    },
+    {
+      "id": "bio-2-6-quiz",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-6",
+      "title": "Facilitated Diffusion topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-2-6-q04",
+        "bio-2-6-q05",
+        "bio-2-6-q06",
+        "bio-2-6-q07",
+        "bio-2-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "doors": {
+      "id": "doors",
+      "title": "Doors in the wall.",
+      "section": "doors",
+      "topicId": "bio-2-6"
+    },
+    "saturation": {
+      "id": "saturation",
+      "title": "When every door is busy.",
+      "section": "saturation",
+      "topicId": "bio-2-6"
+    },
+    "charge": {
+      "id": "charge",
+      "title": "Ions carry charge.",
+      "section": "charge",
+      "topicId": "bio-2-6"
+    }
+  },
+  "assets": {}
+}

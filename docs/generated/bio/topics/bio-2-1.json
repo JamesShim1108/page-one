@@ -1,0 +1,521 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-1",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Cell Structure and Function",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+  },
+  "framework": null,
+  "contentRevision": "e97f260346696235",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-2-1",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Cell Structure and Function",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-2-1-ribosome",
+        "topicId": "bio-2-1",
+        "term": "Ribosome",
+        "definition": "A structure of rRNA and protein that builds proteins. It has no membrane."
+      },
+      {
+        "id": "bio-2-1-endomembrane-system",
+        "topicId": "bio-2-1",
+        "term": "Endomembrane system",
+        "definition": "The connected membranes that make, change, and ship molecules, such as the ER, the Golgi complex, and vesicles."
+      },
+      {
+        "id": "bio-2-1-endoplasmic-reticulum-er",
+        "topicId": "bio-2-1",
+        "term": "Endoplasmic reticulum (ER)",
+        "definition": "A network of membranes. The rough ER has ribosomes, and the smooth ER makes lipids and breaks down poisons."
+      },
+      {
+        "id": "bio-2-1-golgi-complex",
+        "topicId": "bio-2-1",
+        "term": "Golgi complex",
+        "definition": "A stack of flat membrane sacs that modifies, sorts, and packs molecules."
+      },
+      {
+        "id": "bio-2-1-lysosome",
+        "topicId": "bio-2-1",
+        "term": "Lysosome",
+        "definition": "A sac of enzymes that break down molecules and worn-out parts."
+      },
+      {
+        "id": "bio-2-1-vacuole",
+        "topicId": "bio-2-1",
+        "term": "Vacuole",
+        "definition": "A sac for storage. A plant cell’s central vacuole helps to keep the cell firm."
+      },
+      {
+        "id": "bio-2-1-mitochondrion",
+        "topicId": "bio-2-1",
+        "term": "Mitochondrion",
+        "definition": "The organelle in which most ATP is made during aerobic respiration."
+      },
+      {
+        "id": "bio-2-1-chloroplast",
+        "topicId": "bio-2-1",
+        "term": "Chloroplast",
+        "definition": "The organelle in which photosynthesis takes place."
+      },
+      {
+        "id": "bio-2-1-vesicle",
+        "topicId": "bio-2-1",
+        "term": "Vesicle",
+        "definition": "A small sac that carries material inside a cell."
+      }
+    ],
+    "sections": [
+      {
+        "id": "shipping",
+        "title": "The shipping line.",
+        "conceptTitle": "The shipping line.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "bio-secretory-path",
+            "alt": "A cell with the path of a protein marked from 1 to 5: made by a ribosome on the rough ER, carried in a vesicle, changed and packed in the Golgi complex, carried in a second vesicle, and released at the plasma membrane.",
+            "caption": "The path of a protein that will leave the cell.",
+            "look": {
+              "ask": "What would happen to a protein like this if the Golgi complex stopped working?",
+              "answer": "It would be made and carried away from the ER, but it would not be modified, packed, and sent out. It would build up inside the cell."
+            }
+          },
+          {
+            "type": "order",
+            "title": "Send it out",
+            "prompt": "Put the steps in order for a protein that a cell releases.",
+            "steps": [
+              "A ribosome on the rough ER builds the protein",
+              "A vesicle carries it away from the ER",
+              "The Golgi complex folds, modifies, and packs it",
+              "A second vesicle carries it to the plasma membrane",
+              "The vesicle joins the membrane, and the protein is released"
+            ],
+            "why": "The ER, the Golgi, vesicles, lysosomes, and the plasma membrane work together. They are called the endomembrane system."
+          },
+          {
+            "type": "callout",
+            "title": "Who is not in the system",
+            "text": "Mitochondria and chloroplasts are not part of the endomembrane system. They do not trade vesicles with it."
+          }
+        ],
+        "takeaway": "Ribosome, rough ER, vesicle, Golgi, vesicle, membrane."
+      },
+      {
+        "id": "parts",
+        "title": "Each part and its job.",
+        "conceptTitle": "Each part and its job.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Structure and function",
+            "columns": [
+              "Part",
+              "Structure",
+              "Job"
+            ],
+            "rows": [
+              [
+                "Ribosome",
+                "rRNA and protein, no membrane",
+                "Builds proteins from mRNA"
+              ],
+              [
+                "Rough ER",
+                "Membrane with ribosomes",
+                "Makes and folds proteins to be shipped"
+              ],
+              [
+                "Smooth ER",
+                "Membrane with no ribosomes",
+                "Makes lipids and breaks down poisons"
+              ],
+              [
+                "Golgi complex",
+                "Stack of flat sacs",
+                "Modifies, sorts, and packs"
+              ],
+              [
+                "Lysosome",
+                "Sac of digestive enzymes",
+                "Breaks down worn-out parts, and helps in cell death"
+              ],
+              [
+                "Vacuole",
+                "Sac",
+                "Stores. In plants, one large vacuole keeps the cell firm"
+              ],
+              [
+                "Mitochondrion",
+                "Two membranes, the inner one folded",
+                "Makes ATP in aerobic respiration"
+              ],
+              [
+                "Chloroplast",
+                "Two membranes, in plants and algae",
+                "Makes sugar with energy from light"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Which organelle?",
+            "prompt": "Match each clue to a part.",
+            "bins": [
+              "Ribosome",
+              "Lysosome",
+              "Mitochondrion",
+              "Smooth ER"
+            ],
+            "items": [
+              {
+                "text": "It is found in bacteria as well as in your cells.",
+                "bin": 0,
+                "why": "Every living cell has ribosomes."
+              },
+              {
+                "text": "Liver cells that break down alcohol have a great deal of it.",
+                "bin": 3,
+                "why": "It breaks down poisons."
+              },
+              {
+                "text": "Muscle cells that work all day have thousands of these.",
+                "bin": 2,
+                "why": "They need a lot of ATP."
+              },
+              {
+                "text": "If its membrane broke, its enzymes would digest the cell.",
+                "bin": 1,
+                "why": "It holds digestive enzymes."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Name the part, its structure, and its job."
+      },
+      {
+        "id": "predict",
+        "title": "If it broke, what would happen?",
+        "conceptTitle": "If it broke, what would happen?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Exam questions often take away one part and ask for the result. Use three steps: name the job, say what no longer happens, and say what that does to the whole cell."
+          },
+          {
+            "type": "paragraph",
+            "text": "“If lysosome enzymes do not work, large molecules are not broken down. They pile up in the cell, and in time the cell cannot function.” This is what happens in Tay–Sachs disease, which harms nerve cells."
+          },
+          {
+            "type": "callout",
+            "title": "Plants have mitochondria",
+            "text": "Plant cells have both chloroplasts and mitochondria. Chloroplasts make sugar. Mitochondria use it to make ATP, in the light and in the dark."
+          }
+        ],
+        "takeaway": "Job, what stops, and what it does to the cell."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Evidence",
+        "title": "A clue in every cell",
+        "body": "A bacterium, a mushroom, an oak, and you all use ribosomes to build proteins, and the ribosomes are much alike. Few other structures are shared by every form of life.",
+        "transferQuestion": "What does this suggest about the history of life?",
+        "feedback": "It suggests that all living things share a common ancestor that already had ribosomes. It would be very unlikely for such similar machines to have arisen separately many times."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles.",
+    "minutes": 8,
+    "learningGoals": [
+      "2.1.A Explain how the structure and function of subcellular components and organelles contribute to the function of cells."
+    ],
+    "bigIdea": "An organelle’s shape is a clue to its job. Folds mean work on a surface. Sacs mean storage or shipping.",
+    "context": "Unit 1 gave you the molecules. This unit puts them to work in a cell."
+  },
+  "bankPath": "bio/banks/bio-2-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Biology Unit 2 review",
+      "url": "https://fiveable.me/ap-bio/unit-2",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Biology Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s ten topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-secretory-path": {
+      "id": "bio-secretory-path",
+      "title": "The path of a protein out of a cell",
+      "file": "content/ap-biology/assets/secretory-path-1100.webp",
+      "width": 1100,
+      "height": 700,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/secretory-path-640.webp",
+          "width": 640,
+          "height": 407
+        }
+      ]
+    }
+  }
+}

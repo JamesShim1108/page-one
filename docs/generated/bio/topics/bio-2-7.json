@@ -1,0 +1,533 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-7",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 7,
+    "code": "2.7",
+    "title": "Tonicity and Osmoregulation",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Water goes where the solutes are. The rest is vocabulary and one equation."
+  },
+  "framework": null,
+  "contentRevision": "e72e876922100809",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-2-7",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 7,
+    "code": "2.7",
+    "title": "Tonicity and Osmoregulation",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-2-7-osmosis",
+        "topicId": "bio-2-7",
+        "term": "Osmosis",
+        "definition": "The movement of water across a selectively permeable membrane."
+      },
+      {
+        "id": "bio-2-7-hypertonic",
+        "topicId": "bio-2-7",
+        "term": "Hypertonic",
+        "definition": "Having more solute than the solution or cell that it is compared with."
+      },
+      {
+        "id": "bio-2-7-hypotonic",
+        "topicId": "bio-2-7",
+        "term": "Hypotonic",
+        "definition": "Having less solute than the solution or cell that it is compared with."
+      },
+      {
+        "id": "bio-2-7-isotonic",
+        "topicId": "bio-2-7",
+        "term": "Isotonic",
+        "definition": "Having the same amount of solute as the solution or cell that it is compared with."
+      },
+      {
+        "id": "bio-2-7-water-potential",
+        "topicId": "bio-2-7",
+        "term": "Water potential",
+        "definition": "A measure of the tendency of water to move. Water moves from higher to lower."
+      },
+      {
+        "id": "bio-2-7-solute-potential",
+        "topicId": "bio-2-7",
+        "term": "Solute potential",
+        "definition": "The part of water potential that comes from solutes. It is zero or negative."
+      },
+      {
+        "id": "bio-2-7-pressure-potential",
+        "topicId": "bio-2-7",
+        "term": "Pressure potential",
+        "definition": "The part of water potential that comes from pressure."
+      },
+      {
+        "id": "bio-2-7-osmoregulation",
+        "topicId": "bio-2-7",
+        "term": "Osmoregulation",
+        "definition": "The control of water and solute balance by an organism."
+      },
+      {
+        "id": "bio-2-7-turgor-pressure",
+        "topicId": "bio-2-7",
+        "term": "Turgor pressure",
+        "definition": "The push of water inside a plant cell against its wall."
+      }
+    ],
+    "sections": [
+      {
+        "id": "tonicity",
+        "title": "Hyper, hypo, iso.",
+        "conceptTitle": "Hyper, hypo, iso.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "These words compare the solutes in two places. A hypertonic solution has more solute than the cell. A hypotonic one has less. An isotonic one has the same."
+          },
+          {
+            "type": "image",
+            "assetId": "bio-tonicity",
+            "alt": "Three beakers, each with an animal cell and a plant cell. Hypotonic: arrows show water entering. The animal cell is swollen and bursting, and the plant cell is firm. Isotonic: water moves both ways equally. The animal cell is normal, and the plant cell is limp. Hypertonic: water leaves. The animal cell is shriveled, and the plant cell’s membrane has pulled away from its wall.",
+            "caption": "Follow the arrows. They show the net movement of water.",
+            "look": {
+              "ask": "In which solution is a plant cell the healthiest? Is it the same one for an animal cell?",
+              "answer": "A plant cell does best in a hypotonic solution, which keeps it firm. An animal cell does best in an isotonic one, because it has no wall to keep it from bursting."
+            }
+          },
+          {
+            "type": "sort",
+            "title": "What will the cell do?",
+            "prompt": "A cell is placed in each solution. Choose the net movement of water.",
+            "bins": [
+              "Water enters",
+              "Water leaves",
+              "No net movement"
+            ],
+            "items": [
+              {
+                "text": "The solution is hypotonic to the cell.",
+                "bin": 0,
+                "why": "The cell has more solute, so water goes in."
+              },
+              {
+                "text": "The solution has more salt than the cell.",
+                "bin": 1,
+                "why": "Water goes toward the salt."
+              },
+              {
+                "text": "The solution and the cell have equal solutes.",
+                "bin": 2,
+                "why": "Water moves both ways at the same rate."
+              },
+              {
+                "text": "A red blood cell is put in pure water.",
+                "bin": 0,
+                "why": "Pure water has no solute."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Water moves toward the hypertonic side."
+      },
+      {
+        "id": "water-potential",
+        "title": "Water potential.",
+        "conceptTitle": "Water potential.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Water potential, written Ψ, tells you which way water will go. It moves from higher Ψ to lower Ψ. Pure water in an open container has Ψ = 0. Solutes make it negative."
+          },
+          {
+            "type": "table",
+            "caption": "Two parts",
+            "columns": [
+              "Symbol",
+              "Name",
+              "What it does"
+            ],
+            "rows": [
+              [
+                "Ψs",
+                "Solute potential",
+                "Zero or negative. More solute, lower"
+              ],
+              [
+                "Ψp",
+                "Pressure potential",
+                "Zero in an open container. Positive when a wall pushes back"
+              ],
+              [
+                "Ψ",
+                "Water potential",
+                "Ψ = Ψp + Ψs"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Be careful with negatives",
+            "text": "−8 is lower than −3. So water moves from −3 bars to −8 bars."
+          }
+        ],
+        "takeaway": "Higher to lower: from −3 toward −8."
+      },
+      {
+        "id": "solute-potential",
+        "title": "Find the solute potential.",
+        "conceptTitle": "Find the solute potential.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Ψs = −iCRT. Here i is the number of particles that each unit of solute makes in water, C is the concentration in moles per liter, R is 0.0831 L·bar/(mol·K), and T is the temperature in kelvins."
+          },
+          {
+            "type": "table",
+            "caption": "0.20 M sucrose at 27 °C in an open beaker",
+            "columns": [
+              "Step",
+              "Work"
+            ],
+            "rows": [
+              [
+                "i",
+                "1, because sucrose does not break apart. For NaCl, it is 2"
+              ],
+              [
+                "T",
+                "27 + 273 = 300 K"
+              ],
+              [
+                "Ψs",
+                "−(1)(0.20)(0.0831)(300) = −5.0 bars"
+              ],
+              [
+                "Ψp",
+                "0, because the beaker is open"
+              ],
+              [
+                "Ψ",
+                "0 + (−5.0) = −5.0 bars"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In the lab, you may weigh pieces of potato before and after they sit in different sugar solutions. The solution in which the mass does not change is isotonic to the potato. Its Ψ is the potato’s Ψ."
+          }
+        ],
+        "takeaway": "Kelvins, the right i, and a minus sign."
+      },
+      {
+        "id": "regulation",
+        "title": "How organisms keep their balance.",
+        "conceptTitle": "How organisms keep their balance.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Osmoregulation is the control of water and solutes. A Paramecium lives in fresh water, so water is always coming in. It collects the extra in a contractile vacuole and squeezes it out. A plant stores water in its central vacuole and stays firm."
+          },
+          {
+            "type": "callout",
+            "title": "Turgor",
+            "text": "The push of water against a plant’s cell wall is turgor pressure. When it is lost, the plant wilts."
+          }
+        ],
+        "takeaway": "Pump it out, wall it in, or match the surroundings."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "Do not drink seawater",
+        "body": "Seawater is hypertonic to your cells. If you drink it, water leaves your cells to dilute the salt, and your kidneys need even more water to get rid of the salt than you drank.",
+        "transferQuestion": "Why does a person who drinks seawater become more thirsty?",
+        "feedback": "The salt lowers the water potential of the fluid around the cells. Water moves out of the cells toward it, so the cells lose water, and the body signals thirst."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Water goes where the solutes are. The rest is vocabulary and one equation.",
+    "minutes": 9,
+    "learningGoals": [
+      "2.7.A Explain how concentration gradients affect the movement of molecules across membranes.",
+      "2.7.B Explain how osmoregulatory mechanisms contribute to the health and survival of organisms."
+    ],
+    "bigIdea": "Water moves toward lower water potential. More solute means lower potential, and more pressure means higher.",
+    "context": "The equations here are on the exam’s formula sheet. You will use them in the osmosis lab."
+  },
+  "bankPath": "bio/banks/bio-2-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Biology Unit 2 review",
+      "url": "https://fiveable.me/ap-bio/unit-2",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Biology Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s ten topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-tonicity": {
+      "id": "bio-tonicity",
+      "title": "Cells in three solutions",
+      "file": "content/ap-biology/assets/tonicity-1100.webp",
+      "width": 1100,
+      "height": 640,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/tonicity-640.webp",
+          "width": 640,
+          "height": 372
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-10",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 10,
+    "code": "2.10",
+    "title": "Origins of Cell Compartmentalization",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Your mitochondria have their own DNA. That is because they used to be somebody else."
+  },
+  "framework": null,
+  "contentRevision": "a4ba6c935da628d2",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-2-10",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 10,
+    "code": "2.10",
+    "title": "Origins of Cell Compartmentalization",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-2-10-endosymbiosis",
+        "topicId": "bio-2-10",
+        "term": "Endosymbiosis",
+        "definition": "A relationship in which one organism lives inside another, and the theory that some organelles began this way."
+      },
+      {
+        "id": "bio-2-10-prokaryote",
+        "topicId": "bio-2-10",
+        "term": "Prokaryote",
+        "definition": "An organism whose cells have no nucleus, such as a bacterium."
+      },
+      {
+        "id": "bio-2-10-nucleoid",
+        "topicId": "bio-2-10",
+        "term": "Nucleoid",
+        "definition": "The region of a prokaryotic cell where its DNA is found."
+      },
+      {
+        "id": "bio-2-10-binary-fission",
+        "topicId": "bio-2-10",
+        "term": "Binary fission",
+        "definition": "The splitting of a cell in two, as bacteria do."
+      }
+    ],
+    "sections": [
+      {
+        "id": "endosymbiosis",
+        "title": "Swallowed, and kept.",
+        "conceptTitle": "Swallowed, and kept.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "According to the theory of endosymbiosis, mitochondria came from free-living bacteria that could use oxygen. A larger cell took one in and did not digest it. The guest had shelter and food. The host had a source of ATP. Over a very long time, neither could live alone."
+          },
+          {
+            "type": "image",
+            "assetId": "bio-endosymbiosis",
+            "alt": "Three steps. First, a large cell folds its membrane around a small bacterium. Second, the bacterium is inside, with two membranes around it: its own and one from the host. Third, the cell has many of them, now called mitochondria.",
+            "caption": "Count the membranes in the middle picture.",
+            "look": {
+              "ask": "Why does this explain why a mitochondrion has two membranes?",
+              "answer": "The inner membrane was the bacterium’s own. The outer one came from the host’s membrane when it folded around the bacterium."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "Chloroplasts came later, from bacteria that could carry out photosynthesis. That is why plants have both, and animals have only mitochondria."
+          }
+        ],
+        "takeaway": "Mitochondria first, and then chloroplasts."
+      },
+      {
+        "id": "evidence",
+        "title": "The evidence.",
+        "conceptTitle": "The evidence.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Match each fact to a bacterial trait",
+            "columns": [
+              "In mitochondria and chloroplasts",
+              "In bacteria"
+            ],
+            "rows": [
+              [
+                "Their own DNA, in a circle",
+                "DNA in a circle"
+              ],
+              [
+                "Ribosomes of the small kind",
+                "Ribosomes of the small kind"
+              ],
+              [
+                "Divide by splitting in two",
+                "Divide by splitting in two"
+              ],
+              [
+                "About the size of a bacterium",
+                "The same"
+              ],
+              [
+                "Two membranes",
+                "Fits a cell that was swallowed"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Does it support the theory?",
+            "prompt": "Choose for each fact.",
+            "bins": [
+              "Supports it",
+              "Does not"
+            ],
+            "items": [
+              {
+                "text": "Mitochondria have DNA that is much like that of certain bacteria.",
+                "bin": 0,
+                "why": "It points to a shared ancestor."
+              },
+              {
+                "text": "Mitochondria are found in most eukaryotic cells.",
+                "bin": 1,
+                "why": "This is true but does not show where they came from."
+              },
+              {
+                "text": "Chloroplasts divide on their own schedule.",
+                "bin": 0,
+                "why": "Bacteria do too."
+              },
+              {
+                "text": "Mitochondria make ATP.",
+                "bin": 1,
+                "why": "Many things make ATP. By itself, this shows nothing about origin."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Finish the argument",
+            "text": "“They have their own DNA” is half of the evidence. Add “as bacteria do, and the DNA is circular like theirs.” The link is what earns the point."
+          }
+        ],
+        "takeaway": "State the fact, and then the trait of bacteria that it matches."
+      },
+      {
+        "id": "prokaryotes",
+        "title": "Prokaryotes are not empty bags.",
+        "conceptTitle": "Prokaryotes are not empty bags.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Bacteria and archaea have no nucleus and usually no organelles with membranes. They still have special regions. Their DNA is gathered in an area called the nucleoid. Some fold their plasma membrane inward to make room for reactions."
+          },
+          {
+            "type": "table",
+            "caption": "Compare",
+            "columns": [
+              "Feature",
+              "Prokaryote",
+              "Eukaryote"
+            ],
+            "rows": [
+              [
+                "Nucleus",
+                "No",
+                "Yes"
+              ],
+              [
+                "Organelles with membranes",
+                "Usually none",
+                "Many"
+              ],
+              [
+                "Ribosomes",
+                "Yes",
+                "Yes"
+              ],
+              [
+                "Usual size",
+                "1–5 μm",
+                "10–100 μm"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "No membrane around the DNA does not mean no order."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Today",
+        "title": "It is still going on",
+        "body": "Some sea slugs eat algae and keep the chloroplasts working in their own cells for weeks or months. Corals depend on algae that live inside their cells.",
+        "transferQuestion": "How are these cases like the origin of chloroplasts, and how are they different?",
+        "feedback": "They are alike because one organism takes in another’s ability to carry out photosynthesis. They differ because the slug does not pass working chloroplasts to its young, and coral algae can live alone. In plants, the chloroplast is a permanent part of the cell that is passed on."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Your mitochondria have their own DNA. That is because they used to be somebody else.",
+    "minutes": 6,
+    "learningGoals": [
+      "2.10.A Describe similarities and/or differences in compartmentalization between prokaryotic and eukaryotic cells."
+    ],
+    "bigIdea": "Two of your most important organelles began as bacteria that were swallowed and not digested.",
+    "context": "This is the last topic of the unit, and it leads to evolution. The evidence matters more than the story."
+  },
+  "bankPath": "bio/banks/bio-2-10.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Biology Unit 2 review",
+      "url": "https://fiveable.me/ap-bio/unit-2",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Biology Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s ten topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-endosymbiosis": {
+      "id": "bio-endosymbiosis",
+      "title": "How a bacterium became an organelle",
+      "file": "content/ap-biology/assets/endosymbiosis-1100.webp",
+      "width": 1100,
+      "height": 430,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/endosymbiosis-640.webp",
+          "width": 640,
+          "height": 250
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-3",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Plasma Membrane",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "A wall two molecules thick that flows like oil and is studded with proteins."
+  },
+  "framework": null,
+  "contentRevision": "b27499ff0760dfd4",
+  "questions": [
+    {
+      "id": "bio-2-3-q01",
+      "topicId": "bio-2-3",
+      "concept": "bilayer",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "In a cell membrane, where are the hydrophobic tails of the phospholipids?",
+      "choices": [
+        "On the outside surface, facing water",
+        "In the middle, facing each other",
+        "On the inside surface, facing the cytosol",
+        "Spread evenly through both surfaces"
+      ],
+      "correctAnswer": 1,
+      "explanation": "There is water on both sides, so the tails turn inward.",
+      "choiceExplanations": [
+        "Hydrophobic parts avoid water.",
+        "There is water on both sides, so the tails turn inward.",
+        "The cytosol is mostly water.",
+        "They stay in the middle."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The cytosol is watery too.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-2-3-q02",
+      "topicId": "bio-2-3",
+      "concept": "mosaic",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What does “fluid” mean in the fluid mosaic model?",
+      "choices": [
+        "The membrane is a layer made mostly of water.",
+        "The membrane is filled with cytosol.",
+        "The membrane dissolves in water.",
+        "The membrane’s parts can drift sideways."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Phospholipids and many proteins move within the layer.",
+      "choiceExplanations": [
+        "It is made mostly of lipids and proteins.",
+        "The cytosol is inside the cell.",
+        "It holds together in water.",
+        "Phospholipids and many proteins move within the layer."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "It is about movement and not about water.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-3-q03",
+      "topicId": "bio-2-3",
+      "concept": "mosaic",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which molecules in the membrane help cells to recognize one another?",
+      "choices": [
+        "Glycoproteins",
+        "Cholesterol molecules",
+        "Saturated tails",
+        "Water molecules"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Their sugar chains act like name tags on the outside of the cell.",
+      "choiceExplanations": [
+        "Their sugar chains act like name tags on the outside of the cell.",
+        "These steady the membrane.",
+        "These affect fluidity.",
+        "These are outside of the bilayer."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Glyco” means sugar.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-3-q04",
+      "topicId": "bio-2-3",
+      "concept": "fluidity",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which conclusion do the data best support?",
+      "choices": [
+        "Fish in cold water have membranes with no cholesterol.",
+        "Fish in warm water have more fluid membranes at 10 °C.",
+        "Fish in colder water have more unsaturated tails, which keep membranes fluid.",
+        "Fish cannot change what their membranes are made of."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The first and second columns move in opposite directions, and fluidity rises with unsaturated tails.",
+      "choiceExplanations": [
+        "The table does not measure cholesterol.",
+        "Theirs are the least fluid at 10 °C.",
+        "The first and second columns move in opposite directions, and fluidity rises with unsaturated tails.",
+        "The percents differ after a month."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Read across a row, and then compare the rows.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Membranes of one kind of fish after a month at each temperature (data made up for practice)",
+          "columns": [
+            "Water (°C)",
+            "Unsaturated tails (%)",
+            "Fluidity at 10 °C (relative)"
+          ],
+          "rows": [
+            [
+              "5",
+              "71",
+              "9"
+            ],
+            [
+              "15",
+              "56",
+              "6"
+            ],
+            [
+              "25",
+              "43",
+              "3"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-3-q05",
+      "topicId": "bio-2-3",
+      "concept": "bilayer",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A protein passes all the way through the membrane. Which amino acids would you expect in the part that touches the tails?",
+      "choices": [
+        "Ones with charged R groups",
+        "Ones with nonpolar R groups",
+        "Ones with polar R groups",
+        "Ones with no R groups at all"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nonpolar R groups fit with the hydrophobic middle.",
+      "choiceExplanations": [
+        "These are drawn to water.",
+        "Nonpolar R groups fit with the hydrophobic middle.",
+        "These are drawn to water.",
+        "Every amino acid has an R group."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Like goes with like.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-3-q06",
+      "topicId": "bio-2-3",
+      "concept": "fluidity",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A cell is moved from 37 °C to 15 °C. Which change would best help its membrane to work normally?",
+      "choices": [
+        "Making more of the phospholipids with saturated tails",
+        "Removing all of the proteins from the membrane",
+        "Adding a cell wall outside of the membrane",
+        "Making more phospholipids with unsaturated tails"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Bent tails keep the molecules from packing tightly in the cold.",
+      "choiceExplanations": [
+        "Straight tails pack together and make the membrane stiffer.",
+        "The cell needs its proteins.",
+        "A wall does not change fluidity.",
+        "Bent tails keep the molecules from packing tightly in the cold."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Will the cold make the membrane stiffer or looser? What works against that?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-3-q07",
+      "topicId": "bio-2-3",
+      "concept": "mosaic",
+      "difficulty": "hard",
+      "skill": "questions-and-methods",
+      "prompt": "Scientists label the proteins in one spot of a membrane with a dye that glows and then bleach the dye there with a laser. After a few minutes, the spot glows again. What is the best explanation?",
+      "choices": [
+        "Labeled proteins from nearby drifted into the spot.",
+        "The bleached dye repaired itself and began to glow.",
+        "The cell made a new membrane in the spot.",
+        "The laser made the proteins in the spot divide."
+      ],
+      "correctAnswer": 0,
+      "explanation": "It shows that the membrane is fluid.",
+      "choiceExplanations": [
+        "It shows that the membrane is fluid.",
+        "Bleaching is permanent. The new glow comes from other molecules.",
+        "This would take longer, and new proteins would have no dye.",
+        "Proteins do not divide."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Where could working dye have come from?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    },
+    {
+      "id": "bio-2-3-q08",
+      "topicId": "bio-2-3",
+      "concept": "bilayer",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "Why do phospholipids form a bilayer in water without any help from enzymes?",
+      "choices": [
+        "Covalent bonds form between the heads and the water molecules.",
+        "The tails are attracted to water more strongly than the heads are.",
+        "The heads are attracted to water, and the tails are pushed together away from it.",
+        "The water breaks the phospholipids into separate heads and tails."
+      ],
+      "correctAnswer": 2,
+      "explanation": "This is the arrangement in which each part is where it is most stable.",
+      "choiceExplanations": [
+        "The attractions are much weaker than covalent bonds.",
+        "This is backward.",
+        "This is the arrangement in which each part is where it is most stable.",
+        "The molecules stay whole."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think of what each end does near water.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-2-3-quick",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-3",
+      "title": "Topic 2.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-2-3-q01",
+        "bio-2-3-q02",
+        "bio-2-3-q03"
+      ]
+    },
+    {
+      "id": "bio-2-3-quiz",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-3",
+      "title": "Plasma Membrane topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-2-3-q04",
+        "bio-2-3-q05",
+        "bio-2-3-q06",
+        "bio-2-3-q07",
+        "bio-2-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "bilayer": {
+      "id": "bilayer",
+      "title": "Heads out, tails in.",
+      "section": "bilayer",
+      "topicId": "bio-2-3"
+    },
+    "mosaic": {
+      "id": "mosaic",
+      "title": "Fluid, and a mosaic.",
+      "section": "mosaic",
+      "topicId": "bio-2-3"
+    },
+    "fluidity": {
+      "id": "fluidity",
+      "title": "Keeping it fluid.",
+      "section": "fluidity",
+      "topicId": "bio-2-3"
+    }
+  },
+  "assets": {}
+}

@@ -316,6 +316,11 @@
   .lesson-head h1 {
     font-size: 2.5rem;
   }
+  /* A title with one very long word, such as "Compartmentalization", has to shrink
+     to fit a phone because the word cannot wrap. */
+  .lesson-head h1.has-long-word {
+    font-size: clamp(1.4rem, 8vw, 2.5rem);
+  }
   .lesson-section h2 {
     font-size: 1.75rem;
   }

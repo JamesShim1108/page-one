@@ -1,0 +1,585 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-1",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Cell Structure and Function",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+  },
+  "framework": null,
+  "contentRevision": "e97f260346696235",
+  "questions": [
+    {
+      "id": "bio-2-1-q01",
+      "topicId": "bio-2-1",
+      "concept": "parts",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which structure is found in all living cells?",
+      "choices": [
+        "Mitochondrion",
+        "Golgi complex",
+        "Ribosome",
+        "Nucleus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Every cell has to build proteins.",
+      "choiceExplanations": [
+        "Bacteria and archaea do not have mitochondria.",
+        "Prokaryotes do not have one.",
+        "Every cell has to build proteins.",
+        "Prokaryotes have no nucleus."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which job must every cell do, even the simplest?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-1-q02",
+      "topicId": "bio-2-1",
+      "concept": "shipping",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What does the Golgi complex do?",
+      "choices": [
+        "It modifies and packs proteins.",
+        "It makes ATP from sugar.",
+        "It stores the cell’s DNA.",
+        "It builds proteins from mRNA."
+      ],
+      "correctAnswer": 0,
+      "explanation": "It is like a mail room between the ER and the membrane.",
+      "choiceExplanations": [
+        "It is like a mail room between the ER and the membrane.",
+        "Mitochondria do this.",
+        "Most DNA is in the nucleus.",
+        "Ribosomes do this."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "It works on proteins after they have been made.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-1-q03",
+      "topicId": "bio-2-1",
+      "concept": "parts",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which organelle would you expect to find in large numbers in a cell that uses a great deal of energy?",
+      "choices": [
+        "Lysosome",
+        "Mitochondrion",
+        "Smooth ER",
+        "Central vacuole"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Mitochondria make most of the cell’s ATP.",
+      "choiceExplanations": [
+        "These break down molecules.",
+        "Mitochondria make most of the cell’s ATP.",
+        "This makes lipids.",
+        "This is for storage in plant cells."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Energy for cells means ATP.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-1-q04",
+      "topicId": "bio-2-1",
+      "concept": "parts",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which cell most likely releases large amounts of a protein such as insulin?",
+      "choices": [
+        "Cell Y, because it has the most smooth ER",
+        "Cell Z, because it has the most mitochondria",
+        "Cells Y and Z, because both have little rough ER",
+        "Cell X, because it has the most rough ER"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Proteins that leave a cell are made on the rough ER.",
+      "choiceExplanations": [
+        "Smooth ER makes lipids and not proteins to be shipped.",
+        "This suggests a need for energy, as in a muscle cell.",
+        "Rough ER is what a cell needs to ship proteins.",
+        "Proteins that leave a cell are made on the rough ER."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Start with the job, and find the organelle that does it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Organelles in three kinds of human cells (relative amounts, made up for practice)",
+          "columns": [
+            "Cell",
+            "Rough ER",
+            "Smooth ER",
+            "Mitochondria"
+          ],
+          "rows": [
+            [
+              "X",
+              "95",
+              "10",
+              "40"
+            ],
+            [
+              "Y",
+              "15",
+              "90",
+              "35"
+            ],
+            [
+              "Z",
+              "12",
+              "14",
+              "98"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-1-q05",
+      "topicId": "bio-2-1",
+      "concept": "parts",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Cell Y makes hormones that are steroids. Which column supports this?",
+      "choices": [
+        "Rough ER, because steroids are proteins",
+        "Mitochondria, because hormones carry energy",
+        "Smooth ER, because steroids are lipids",
+        "None, because hormones are made only in the blood"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The smooth ER is where a cell makes lipids, and cell Y has a large amount of it.",
+      "choiceExplanations": [
+        "Steroids are lipids.",
+        "Hormones carry signals.",
+        "The smooth ER is where a cell makes lipids, and cell Y has a large amount of it.",
+        "Cells make them."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What kind of molecule is a steroid?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Organelles in three kinds of human cells (relative amounts, made up for practice)",
+          "columns": [
+            "Cell",
+            "Rough ER",
+            "Smooth ER",
+            "Mitochondria"
+          ],
+          "rows": [
+            [
+              "X",
+              "95",
+              "10",
+              "40"
+            ],
+            [
+              "Y",
+              "15",
+              "90",
+              "35"
+            ],
+            [
+              "Z",
+              "12",
+              "14",
+              "98"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-1-q06",
+      "topicId": "bio-2-1",
+      "concept": "predict",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A poison stops vesicles from forming at the Golgi complex. What will most likely happen in a cell that releases enzymes?",
+      "choices": [
+        "The enzymes will build up in the Golgi complex.",
+        "The enzymes will be released faster than before.",
+        "The ribosomes will be unable to make any enzymes.",
+        "The enzymes will pass out through the nucleus."
+      ],
+      "correctAnswer": 0,
+      "explanation": "They can arrive but cannot leave, so the line backs up.",
+      "choiceExplanations": [
+        "They can arrive but cannot leave, so the line backs up.",
+        "Vesicles are what carry them out.",
+        "The poison acts after they are made.",
+        "The nucleus is not on the way out."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the step that is blocked, and then look just before it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-1-q07",
+      "topicId": "bio-2-1",
+      "concept": "shipping",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "Which list contains only parts of the endomembrane system?",
+      "choices": [
+        "Golgi complex, mitochondrion, and vesicle",
+        "Rough ER, Golgi complex, and lysosome",
+        "Chloroplast, rough ER, and nuclear envelope",
+        "Ribosome, cytoskeleton, and plasma membrane"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each of these is made of membrane, and they trade material by vesicles.",
+      "choiceExplanations": [
+        "Mitochondria are not part of it.",
+        "Each of these is made of membrane, and they trade material by vesicles.",
+        "Chloroplasts are not part of it.",
+        "Ribosomes and the cytoskeleton are not made of membrane."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the odd one out: a part with its own separate origin or with no membrane.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-1-q08",
+      "topicId": "bio-2-1",
+      "concept": "predict",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "In a plant cell, the central vacuole loses most of its water. Which prediction and reason fit best?",
+      "choices": [
+        "The leaf will turn green, because the vacuole makes chlorophyll.",
+        "The cell will burst, because the vacuole pushes on the wall.",
+        "The cell will make more protein, because the vacuole holds ribosomes.",
+        "The plant will wilt, because the vacuole no longer presses on the wall."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The full vacuole creates turgor pressure, which holds up soft stems and leaves.",
+      "choiceExplanations": [
+        "Chlorophyll is in the chloroplasts.",
+        "It pushes less with less water, and the wall protects the cell.",
+        "Ribosomes are in the cytosol and on the ER.",
+        "The full vacuole creates turgor pressure, which holds up soft stems and leaves."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does a full vacuole do besides storing?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-2-1-quick",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-1",
+      "title": "Topic 2.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-2-1-q01",
+        "bio-2-1-q02",
+        "bio-2-1-q03"
+      ]
+    },
+    {
+      "id": "bio-2-1-quiz",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-1",
+      "title": "Cell Structure and Function topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-2-1-q04",
+        "bio-2-1-q05",
+        "bio-2-1-q06",
+        "bio-2-1-q07",
+        "bio-2-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "shipping": {
+      "id": "shipping",
+      "title": "The shipping line.",
+      "section": "shipping",
+      "topicId": "bio-2-1"
+    },
+    "parts": {
+      "id": "parts",
+      "title": "Each part and its job.",
+      "section": "parts",
+      "topicId": "bio-2-1"
+    },
+    "predict": {
+      "id": "predict",
+      "title": "If it broke, what would happen?",
+      "section": "predict",
+      "topicId": "bio-2-1"
+    }
+  },
+  "assets": {}
+}

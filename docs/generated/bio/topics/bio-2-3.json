@@ -1,0 +1,494 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-3",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Plasma Membrane",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "A wall two molecules thick that flows like oil and is studded with proteins."
+  },
+  "framework": null,
+  "contentRevision": "b27499ff0760dfd4",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-2-3",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Plasma Membrane",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-2-3-phospholipid-bilayer",
+        "topicId": "bio-2-3",
+        "term": "Phospholipid bilayer",
+        "definition": "Two layers of phospholipids with the tails in the middle."
+      },
+      {
+        "id": "bio-2-3-fluid-mosaic-model",
+        "topicId": "bio-2-3",
+        "term": "Fluid mosaic model",
+        "definition": "The model of a membrane as a moving sheet of phospholipids with many other molecules set into it."
+      },
+      {
+        "id": "bio-2-3-membrane-protein",
+        "topicId": "bio-2-3",
+        "term": "Membrane protein",
+        "definition": "A protein that is set into a membrane or attached to it."
+      },
+      {
+        "id": "bio-2-3-glycoprotein",
+        "topicId": "bio-2-3",
+        "term": "Glycoprotein",
+        "definition": "A protein with a chain of sugars attached, which can help cells recognize each other."
+      },
+      {
+        "id": "bio-2-3-cholesterol",
+        "topicId": "bio-2-3",
+        "term": "Cholesterol",
+        "definition": "A steroid that steadies the fluidity of animal cell membranes."
+      },
+      {
+        "id": "bio-2-3-hydrophilic",
+        "topicId": "bio-2-3",
+        "term": "Hydrophilic",
+        "definition": "Attracted to water."
+      },
+      {
+        "id": "bio-2-3-hydrophobic",
+        "topicId": "bio-2-3",
+        "term": "Hydrophobic",
+        "definition": "Not attracted to water."
+      }
+    ],
+    "sections": [
+      {
+        "id": "bilayer",
+        "title": "Heads out, tails in.",
+        "conceptTitle": "Heads out, tails in.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A phospholipid has a hydrophilic head and two hydrophobic tails. There is water on both sides of a membrane, so the molecules form two layers. The heads face the water on each side, and the tails face each other in the middle."
+          },
+          {
+            "type": "image",
+            "assetId": "bio-membrane",
+            "alt": "A cross-section of a membrane. Two rows of phospholipids have round heads facing outward, to the water, and tails in the middle. A large protein passes through both layers. Cholesterol sits among the tails. A chain of sugars is attached to a protein on the outside of the cell.",
+            "caption": "The middle of the membrane is oily. Both surfaces are watery.",
+            "look": {
+              "ask": "Which part of the large protein would you expect to be hydrophobic?",
+              "answer": "The part that passes through the middle, next to the tails. The parts that touch water on either side are hydrophilic."
+            }
+          },
+          {
+            "type": "sort",
+            "title": "Which region?",
+            "prompt": "Would you find it near the heads or among the tails?",
+            "bins": [
+              "Near the heads",
+              "Among the tails"
+            ],
+            "items": [
+              {
+                "text": "Water molecules",
+                "bin": 0,
+                "why": "Water is polar."
+              },
+              {
+                "text": "The nonpolar R groups of a membrane protein",
+                "bin": 1,
+                "why": "They fit with the oily middle."
+              },
+              {
+                "text": "Most of a cholesterol molecule",
+                "bin": 1,
+                "why": "Its rings and tail are nonpolar."
+              },
+              {
+                "text": "Charged R groups of a membrane protein",
+                "bin": 0,
+                "why": "They are drawn to water."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Hydrophilic heads face water. Hydrophobic tails hide from it."
+      },
+      {
+        "id": "mosaic",
+        "title": "Fluid, and a mosaic.",
+        "conceptTitle": "Fluid, and a mosaic.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The fluid mosaic model says two things. The membrane is fluid, because its molecules drift sideways. It is a mosaic, because many kinds of pieces are set into it."
+          },
+          {
+            "type": "table",
+            "caption": "The pieces",
+            "columns": [
+              "Piece",
+              "What it does"
+            ],
+            "rows": [
+              [
+                "Phospholipids",
+                "Make the barrier"
+              ],
+              [
+                "Proteins",
+                "Move things across, receive signals, and speed up reactions"
+              ],
+              [
+                "Cholesterol (in animals)",
+                "Keeps the membrane from getting too stiff or too loose"
+              ],
+              [
+                "Glycoproteins and glycolipids",
+                "Carry sugar chains that let cells recognize each other"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Fluid: it moves. Mosaic: it has many parts."
+      },
+      {
+        "id": "fluidity",
+        "title": "Keeping it fluid.",
+        "conceptTitle": "Keeping it fluid.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Cold makes a membrane stiff, as it does butter. Unsaturated tails are bent, so they cannot pack tightly, and the membrane stays loose. Fish in icy water have more unsaturated tails than fish in warm water."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cholesterol works both ways. When it is warm, it holds the phospholipids still. When it is cold, it keeps them from packing."
+          },
+          {
+            "type": "table",
+            "caption": "What makes a membrane more fluid?",
+            "columns": [
+              "Change",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "Higher temperature",
+                "More fluid"
+              ],
+              [
+                "More unsaturated tails",
+                "More fluid"
+              ],
+              [
+                "More saturated tails",
+                "Less fluid"
+              ],
+              [
+                "Cholesterol",
+                "Steadies it against changes in temperature"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Bent tails keep a cold membrane loose."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Data",
+        "title": "The mouse and the human",
+        "body": "In 1970, two scientists joined a mouse cell to a human cell. Glowing labels, green for mouse proteins and red for human ones, began on separate halves. After 40 minutes at body temperature, the colors were mixed. At low temperature, they stayed apart.",
+        "transferQuestion": "Which part of the fluid mosaic model does this support, and what does the cold tell you?",
+        "feedback": "It supports “fluid,” because proteins drifted from one half to the other. The cold experiment shows that the movement depends on the membrane being loose, since stiff membranes kept the colors apart."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "A wall two molecules thick that flows like oil and is studded with proteins.",
+    "minutes": 7,
+    "learningGoals": [
+      "2.3.A Describe the roles of each of the components of the cell membrane in maintaining the internal environment of the cell.",
+      "2.3.B Describe the fluid mosaic model of cell membranes."
+    ],
+    "bigIdea": "A membrane builds itself. Drop phospholipids in water, and their tails hide while their heads face out.",
+    "context": "This is the topic that Fiveable students miss most in Unit 2, at about 40 percent. The key is to track what is polar and what is not."
+  },
+  "bankPath": "bio/banks/bio-2-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Biology Unit 2 review",
+      "url": "https://fiveable.me/ap-bio/unit-2",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Biology Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s ten topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-membrane": {
+      "id": "bio-membrane",
+      "title": "The fluid mosaic model",
+      "file": "content/ap-biology/assets/membrane-1100.webp",
+      "width": 1100,
+      "height": 560,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/membrane-640.webp",
+          "width": 640,
+          "height": 326
+        }
+      ]
+    }
+  }
+}

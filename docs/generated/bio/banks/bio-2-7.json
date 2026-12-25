@@ -1,0 +1,591 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-7",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 7,
+    "code": "2.7",
+    "title": "Tonicity and Osmoregulation",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Water goes where the solutes are. The rest is vocabulary and one equation."
+  },
+  "framework": null,
+  "contentRevision": "e72e876922100809",
+  "questions": [
+    {
+      "id": "bio-2-7-q01",
+      "topicId": "bio-2-7",
+      "concept": "tonicity",
+      "difficulty": "easy",
+      "skill": "visual-representations",
+      "prompt": "A red blood cell is placed in a hypertonic solution. What happens?",
+      "choices": [
+        "Water enters, and the cell bursts.",
+        "Water leaves, and the cell shrinks.",
+        "Nothing happens to the cell.",
+        "Salt leaves, and the cell swells."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The solution has more solute, so water moves out toward it.",
+      "choiceExplanations": [
+        "This happens in a hypotonic solution.",
+        "The solution has more solute, so water moves out toward it.",
+        "This is what an isotonic solution does.",
+        "Water moves, and the cell shrinks."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Hyper” means more. More of what?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-2-7-q02",
+      "topicId": "bio-2-7",
+      "concept": "water-potential",
+      "difficulty": "easy",
+      "skill": "data-analysis",
+      "prompt": "Cell A has a water potential of −4 bars, and cell B, beside it, has −9 bars. Which way does water move?",
+      "choices": [
+        "From B to A",
+        "It does not move.",
+        "Equally in both directions",
+        "From A to B"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Water moves from higher to lower water potential.",
+      "choiceExplanations": [
+        "−9 is lower than −4, and water moves to the lower one.",
+        "There is a difference, so there is net movement.",
+        "This needs equal water potentials.",
+        "Water moves from higher to lower water potential."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Put −4 and −9 on a number line.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-7-q03",
+      "topicId": "bio-2-7",
+      "concept": "regulation",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What does the contractile vacuole of a freshwater Paramecium do?",
+      "choices": [
+        "It pumps out extra water.",
+        "It stores sugar for later use.",
+        "It makes the cell wall stronger.",
+        "It takes in water from the pond."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Fresh water is hypotonic to the cell, so water is always entering.",
+      "choiceExplanations": [
+        "Fresh water is hypotonic to the cell, so water is always entering.",
+        "It handles water.",
+        "A Paramecium has no cell wall.",
+        "Water comes in by itself, by osmosis."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which way does water move by itself in this case?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-7-q04",
+      "topicId": "bio-2-7",
+      "concept": "solute-potential",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which sucrose solution is isotonic to the potato cells?",
+      "choices": [
+        "0.0 M",
+        "0.2 M",
+        "0.3 M",
+        "0.6 M"
+      ],
+      "correctAnswer": 2,
+      "explanation": "There was no change in mass, so there was no net movement of water.",
+      "choiceExplanations": [
+        "The potato gained the most water here.",
+        "The potato gained mass, so water entered.",
+        "There was no change in mass, so there was no net movement of water.",
+        "The potato lost the most water here."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for zero.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Change in mass of potato pieces after a day in sucrose (data made up for practice)",
+          "columns": [
+            "Sucrose (M)",
+            "Change in mass (%)"
+          ],
+          "rows": [
+            [
+              "0.0",
+              "+18"
+            ],
+            [
+              "0.2",
+              "+7"
+            ],
+            [
+              "0.3",
+              "0"
+            ],
+            [
+              "0.4",
+              "−6"
+            ],
+            [
+              "0.6",
+              "−15"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-7-q05",
+      "topicId": "bio-2-7",
+      "concept": "solute-potential",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "The solutions were at 27 °C in open beakers. What is the water potential of the potato cells? (Ψs = −iCRT, R = 0.0831 L·bar/(mol·K))",
+      "choices": [
+        "−0.67 bars",
+        "−7.5 bars",
+        "+7.5 bars",
+        "−15 bars"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The isotonic solution is 0.3 M: −(1)(0.3)(0.0831)(300) = −7.5 bars, and its pressure potential is 0.",
+      "choiceExplanations": [
+        "This uses 27 for the temperature. Change it to kelvins.",
+        "The isotonic solution is 0.3 M: −(1)(0.3)(0.0831)(300) = −7.5 bars, and its pressure potential is 0.",
+        "Solutes make water potential negative.",
+        "This uses i = 2. Sucrose does not break apart."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Use the isotonic solution, kelvins, and i = 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Change in mass of potato pieces after a day in sucrose (data made up for practice)",
+          "columns": [
+            "Sucrose (M)",
+            "Change in mass (%)"
+          ],
+          "rows": [
+            [
+              "0.0",
+              "+18"
+            ],
+            [
+              "0.2",
+              "+7"
+            ],
+            [
+              "0.3",
+              "0"
+            ],
+            [
+              "0.4",
+              "−6"
+            ],
+            [
+              "0.6",
+              "−15"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-7-q06",
+      "topicId": "bio-2-7",
+      "concept": "water-potential",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "A plant cell has a solute potential of −8 bars and a pressure potential of +3 bars. What is its water potential?",
+      "choices": [
+        "−11 bars",
+        "+5 bars",
+        "−24 bars",
+        "−5 bars"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Ψ = Ψp + Ψs = 3 + (−8) = −5.",
+      "choiceExplanations": [
+        "This subtracts the pressure. It should be added.",
+        "The sum of −8 and +3 is negative.",
+        "The two are added and not multiplied.",
+        "Ψ = Ψp + Ψs = 3 + (−8) = −5."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Add, and keep track of the signs.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-7-q07",
+      "topicId": "bio-2-7",
+      "concept": "solute-potential",
+      "difficulty": "hard",
+      "skill": "data-analysis",
+      "prompt": "Which solution has the lowest solute potential at the same temperature?",
+      "choices": [
+        "0.2 M NaCl",
+        "0.3 M glucose",
+        "0.1 M NaCl",
+        "0.2 M sucrose"
+      ],
+      "correctAnswer": 0,
+      "explanation": "NaCl breaks into two ions, so iC = 2 × 0.2 = 0.4, which is the largest. The potential is −iCRT, so it is the most negative.",
+      "choiceExplanations": [
+        "NaCl breaks into two ions, so iC = 2 × 0.2 = 0.4, which is the largest. The potential is −iCRT, so it is the most negative.",
+        "With i = 1, iC = 0.3.",
+        "With i = 2, iC = 0.2.",
+        "With i = 1, iC = 0.2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Multiply i by C for each one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-7-q08",
+      "topicId": "bio-2-7",
+      "concept": "tonicity",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A wilted plant is watered, and an hour later it stands up. Which explanation is best?",
+      "choices": [
+        "Water dissolved the cell walls, so the stems became softer and could bend up.",
+        "Water left the cells by osmosis, so the cells became smaller and stronger.",
+        "Water entered the cells and raised the pressure on their walls.",
+        "Water gave the cells energy, so that they could make ATP and push the stem up."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Turgor pressure makes each cell firm, and many firm cells hold up the stem.",
+      "choiceExplanations": [
+        "Walls do not dissolve in water, and softer stems would droop.",
+        "Water entered the cells.",
+        "Turgor pressure makes each cell firm, and many firm cells hold up the stem.",
+        "Water is not a source of energy for cells."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Follow the water, and then ask what it pushes against.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-2-7-quick",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-7",
+      "title": "Topic 2.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-2-7-q01",
+        "bio-2-7-q02",
+        "bio-2-7-q03"
+      ]
+    },
+    {
+      "id": "bio-2-7-quiz",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-7",
+      "title": "Tonicity and Osmoregulation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-2-7-q04",
+        "bio-2-7-q05",
+        "bio-2-7-q06",
+        "bio-2-7-q07",
+        "bio-2-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "tonicity": {
+      "id": "tonicity",
+      "title": "Hyper, hypo, iso.",
+      "section": "tonicity",
+      "topicId": "bio-2-7"
+    },
+    "water-potential": {
+      "id": "water-potential",
+      "title": "Water potential.",
+      "section": "water-potential",
+      "topicId": "bio-2-7"
+    },
+    "solute-potential": {
+      "id": "solute-potential",
+      "title": "Find the solute potential.",
+      "section": "solute-potential",
+      "topicId": "bio-2-7"
+    },
+    "regulation": {
+      "id": "regulation",
+      "title": "How organisms keep their balance.",
+      "section": "regulation",
+      "topicId": "bio-2-7"
+    }
+  },
+  "assets": {}
+}

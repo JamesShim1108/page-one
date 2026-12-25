@@ -1,0 +1,571 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-2",
+    "courseId": "bio",
+    "number": 2,
+    "title": "Cells",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "quizzes": [
+      {
+        "id": "bio-2-practice",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-5",
+            "questionIds": [
+              "bio-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "bio-2-4",
+            "questionIds": [
+              "bio-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-9",
+            "questionIds": [
+              "bio-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q05"
+            ]
+          },
+          {
+            "topicId": "bio-2-2",
+            "questionIds": [
+              "bio-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "bio-2-3",
+            "questionIds": [
+              "bio-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-1",
+            "questionIds": [
+              "bio-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-6",
+            "questionIds": [
+              "bio-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "bio-2-10",
+            "questionIds": [
+              "bio-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-7",
+            "questionIds": [
+              "bio-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "bio-2-8",
+            "questionIds": [
+              "bio-2-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-2-1-quiz",
+        "title": "Cell Structure and Function topic quiz"
+      },
+      {
+        "id": "bio-2-2-quiz",
+        "title": "Cell Size topic quiz"
+      },
+      {
+        "id": "bio-2-3-quiz",
+        "title": "Plasma Membrane topic quiz"
+      },
+      {
+        "id": "bio-2-4-quiz",
+        "title": "Membrane Permeability topic quiz"
+      },
+      {
+        "id": "bio-2-5-quiz",
+        "title": "Membrane Transport topic quiz"
+      },
+      {
+        "id": "bio-2-6-quiz",
+        "title": "Facilitated Diffusion topic quiz"
+      },
+      {
+        "id": "bio-2-7-quiz",
+        "title": "Tonicity and Osmoregulation topic quiz"
+      },
+      {
+        "id": "bio-2-8-quiz",
+        "title": "Mechanisms of Transport topic quiz"
+      },
+      {
+        "id": "bio-2-9-quiz",
+        "title": "Cell Compartmentalization topic quiz"
+      },
+      {
+        "id": "bio-2-10-quiz",
+        "title": "Origins of Cell Compartmentalization topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "bio-2-1",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Cell Structure and Function",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-2-frq-1",
+        "title": "Potatoes in sugar water",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-2-frq-2",
+        "title": "A cell that cannot ship",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-2-9",
+    "courseId": "bio",
+    "unitId": "bio-2",
+    "order": 9,
+    "code": "2.9",
+    "title": "Cell Compartmentalization",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Why build walls inside a cell? So that you can cook and clean at the same time."
+  },
+  "framework": null,
+  "contentRevision": "159b764feb61dc35",
+  "questions": [
+    {
+      "id": "bio-2-9-q01",
+      "topicId": "bio-2-9",
+      "concept": "two-reasons",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is an advantage of having organelles with membranes?",
+      "choices": [
+        "The cell no longer needs any energy.",
+        "Reactions that conflict can be kept apart.",
+        "The cell can live without a plasma membrane.",
+        "The cell does not need DNA."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each compartment can have its own enzymes and conditions.",
+      "choiceExplanations": [
+        "All cells need energy.",
+        "Each compartment can have its own enzymes and conditions.",
+        "Every cell needs one.",
+        "Every cell needs genetic information."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What does a wall let you do?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-9-q02",
+      "topicId": "bio-2-9",
+      "concept": "two-reasons",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "How do the folds of a mitochondrion’s inner membrane help the cell?",
+      "choices": [
+        "They give more surface for making ATP.",
+        "They store extra DNA for the nucleus.",
+        "They keep sunlight out of the cell.",
+        "They help the mitochondrion to float."
+      ],
+      "correctAnswer": 0,
+      "explanation": "More membrane holds more of the proteins that make ATP.",
+      "choiceExplanations": [
+        "More membrane holds more of the proteins that make ATP.",
+        "They do not store DNA for the nucleus.",
+        "Light does not matter to a mitochondrion.",
+        "They do not."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Folds almost always mean the same thing.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-9-q03",
+      "topicId": "bio-2-9",
+      "concept": "two-reasons",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Where is most of the DNA in a eukaryotic cell?",
+      "choices": [
+        "In the lysosomes",
+        "In the cytosol",
+        "In the Golgi complex",
+        "In the nucleus"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The nuclear envelope keeps it apart from the rest of the cell.",
+      "choiceExplanations": [
+        "These hold enzymes.",
+        "Prokaryotes keep DNA in the cytosol.",
+        "This packs proteins.",
+        "The nuclear envelope keeps it apart from the rest of the cell."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "It is the compartment that gives eukaryotes their name.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-2-9-q04",
+      "topicId": "bio-2-9",
+      "concept": "conditions",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which conclusion do the data best support?",
+      "choices": [
+        "The enzyme works only at a pH of exactly 5.",
+        "The enzyme works better as the pH rises.",
+        "The enzyme works poorly at the pH of the cytosol.",
+        "The enzyme is destroyed at a pH of 4."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The cytosol is close to pH 7, where the activity is only 6.",
+      "choiceExplanations": [
+        "It has some activity at each pH.",
+        "Its activity falls above pH 5.",
+        "The cytosol is close to pH 7, where the activity is only 6.",
+        "Its activity there is 72."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Match the cytosol’s pH to a row.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Activity of an enzyme from lysosomes (relative, data made up for practice)",
+          "columns": [
+            "pH",
+            "Activity"
+          ],
+          "rows": [
+            [
+              "4",
+              "72"
+            ],
+            [
+              "5",
+              "100"
+            ],
+            [
+              "6",
+              "41"
+            ],
+            [
+              "7",
+              "6"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-2-9-q05",
+      "topicId": "bio-2-9",
+      "concept": "conditions",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "How does the enzyme’s response to pH protect the cell if a lysosome leaks?",
+      "choices": [
+        "The enzyme would leave the cell through its membrane.",
+        "The enzyme would work slowly in the cytosol.",
+        "The enzyme would turn into a harmless lipid.",
+        "The enzyme would make the cytosol more acidic."
+      ],
+      "correctAnswer": 1,
+      "explanation": "At about pH 7, it has little activity, so it does little damage.",
+      "choiceExplanations": [
+        "It is too large to cross.",
+        "At about pH 7, it has little activity, so it does little damage.",
+        "Proteins do not turn into lipids.",
+        "The enzyme does not set the pH."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Use the last row of the table.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Activity of an enzyme from lysosomes (relative, data made up for practice)",
+          "columns": [
+            "pH",
+            "Activity"
+          ],
+          "rows": [
+            [
+              "4",
+              "72"
+            ],
+            [
+              "5",
+              "100"
+            ],
+            [
+              "6",
+              "41"
+            ],
+            [
+              "7",
+              "6"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-9-q06",
+      "topicId": "bio-2-9",
+      "concept": "two-reasons",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A cell builds fatty acids in the cytosol and breaks them down in mitochondria. What would most likely happen if both took place in the same space?",
+      "choices": [
+        "The cell would store far more energy than before.",
+        "The fatty acids would become proteins.",
+        "The cell would no longer need any enzymes.",
+        "New fatty acids would be broken down as soon as they were made."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The two processes would undo each other, and the cell would lose energy in the cycle.",
+      "choiceExplanations": [
+        "It would waste energy.",
+        "Neither reaction makes proteins.",
+        "Both processes need enzymes.",
+        "The two processes would undo each other, and the cell would lose energy in the cycle."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of filling a bathtub with the drain open.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-9-q07",
+      "topicId": "bio-2-9",
+      "concept": "conditions",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A drug stops the pumps that move protons into lysosomes. Which chain of effects is the most likely?",
+      "choices": [
+        "The pH inside rises, the enzymes slow down, and waste builds up.",
+        "The pH inside falls, the enzymes speed up, and the cell divides.",
+        "The pH inside rises, the enzymes speed up, and waste disappears.",
+        "The pH inside stays at 5, and nothing else changes in the cell."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Fewer protons means a higher pH, and these enzymes need an acidic space.",
+      "choiceExplanations": [
+        "Fewer protons means a higher pH, and these enzymes need an acidic space.",
+        "Without protons coming in, the pH rises.",
+        "Their activity falls above pH 5.",
+        "The pumps are what keep it at 5."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Protons make a solution acidic. What happens without them?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-2-9-q08",
+      "topicId": "bio-2-9",
+      "concept": "two-reasons",
+      "difficulty": "hard",
+      "skill": "concept-explanation",
+      "prompt": "Which statement best explains why large, complex cells are nearly always eukaryotic?",
+      "choices": [
+        "Only eukaryotic cells contain ribosomes.",
+        "Only eukaryotic cells have a plasma membrane.",
+        "Inner membranes add surface and separate the work.",
+        "Eukaryotic cells do not need to exchange materials."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A large cell has a low surface area-to-volume ratio. Inner membranes help to make up for it.",
+      "choiceExplanations": [
+        "Bacteria have ribosomes too.",
+        "Prokaryotes have one as well.",
+        "A large cell has a low surface area-to-volume ratio. Inner membranes help to make up for it.",
+        "All cells do."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Connect this to cell size.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-2-9-quick",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-9",
+      "title": "Topic 2.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-2-9-q01",
+        "bio-2-9-q02",
+        "bio-2-9-q03"
+      ]
+    },
+    {
+      "id": "bio-2-9-quiz",
+      "courseId": "bio",
+      "unitId": "bio-2",
+      "topicId": "bio-2-9",
+      "title": "Cell Compartmentalization topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-2-9-q04",
+        "bio-2-9-q05",
+        "bio-2-9-q06",
+        "bio-2-9-q07",
+        "bio-2-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-reasons": {
+      "id": "two-reasons",
+      "title": "Two good reasons for inner membranes.",
+      "section": "two-reasons",
+      "topicId": "bio-2-9"
+    },
+    "conditions": {
+      "id": "conditions",
+      "title": "Each room has its own weather.",
+      "section": "conditions",
+      "topicId": "bio-2-9"
+    }
+  },
+  "assets": {}
+}
