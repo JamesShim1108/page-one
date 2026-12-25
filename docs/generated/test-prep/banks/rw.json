@@ -1641,6 +1641,770 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s7-001",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-emma-marry",
+        "tp-p-cather-lena"
+      ],
+      "stem": "Based on the texts, on which point would Emma (Text 1) and Lena (Text 2) most likely agree?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Friendship with men is harder to keep than marriage."
+        },
+        {
+          "id": "B",
+          "text": "Marriage can cost a woman control that she already has."
+        },
+        {
+          "id": "C",
+          "text": "A woman should marry only if she needs money."
+        },
+        {
+          "id": "D",
+          "text": "Falling in love would not change a sensible woman’s mind."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "Emma believes that few wives are “half as much mistress” of their homes as she is of Hartfield. Lena says that husbands tell women what to do, and she prefers to be “accountable to nobody.”",
+      "rationales": {
+        "A": "Lena says that men are “all right for friends,” and Emma does not mention friendship.",
+        "C": "Emma says that she does not need a fortune, but neither woman gives this as a rule.",
+        "D": "Emma says that if she fell in love, “it would be a different thing.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-emma-marry",
+          "intro": "Text 1 is from Jane Austen's 1815 novel Emma. Emma lives at Hartfield with her father, and she is speaking to a friend.",
+          "text": "I have none of the usual inducements of women to marry. Were I to fall in love, indeed, it would be a different thing! but I never have been in love; it is not my way, or my nature; and I do not think I ever shall. And, without love, I am sure I should be a fool to change such a situation as mine. Fortune I do not want; employment I do not want; consequence I do not want: I believe few married women are half as much mistress of their husband's house as I am of Hartfield; and never, never could I expect to be so truly beloved and important; so always first and always right in any man's eyes as I am in my father's.",
+          "source": {
+            "author": "Jane Austen",
+            "title": "Emma",
+            "year": 1815,
+            "publication": "John Murray",
+            "url": "https://www.gutenberg.org/ebooks/158",
+            "basis": "us-pre-1931",
+            "gutenberg": 158
+          }
+        },
+        {
+          "id": "tp-p-cather-lena",
+          "intro": "Text 2 is from Willa Cather's 1918 novel My Ántonia. Lena, who runs a dressmaking shop, is speaking to the narrator.",
+          "text": "Men are all right for friends, but as soon as you marry them they turn into cranky old fathers, even the wild ones. They begin to tell you what's sensible and what's foolish, and want you to stick at home all the time. I prefer to be foolish when I feel like it, and be accountable to nobody.",
+          "source": {
+            "author": "Willa Cather",
+            "title": "My Ántonia",
+            "year": 1918,
+            "publication": "Houghton Mifflin",
+            "url": "https://www.gutenberg.org/ebooks/242",
+            "basis": "us-pre-1931",
+            "gutenberg": 242
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-002",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-melville-water",
+        "tp-p-chopin-sea"
+      ],
+      "stem": "Based on the texts, which idea about water do both authors express?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It draws people toward deep thought."
+        },
+        {
+          "id": "B",
+          "text": "It is most powerful when it is hard to find."
+        },
+        {
+          "id": "C",
+          "text": "It speaks to those who are alone and frightens them."
+        },
+        {
+          "id": "D",
+          "text": "It is best enjoyed far from cities and towns."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "Text 1 says that “meditation and water are wedded for ever.” Text 2 says that the sea invites the soul to lose itself in “inward contemplation.”",
+      "rationales": {
+        "B": "Text 1 mentions a desert, but Text 2 describes a sea that is always present.",
+        "C": "Text 2 mentions solitude, but it calls the sea’s voice “seductive” and its embrace “soft.”",
+        "D": "Text 1 uses the country as an example, and neither text compares places to enjoy water."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-melville-water",
+          "intro": "Text 1 is from Herman Melville's 1851 novel Moby-Dick.",
+          "text": "Say you are in the country; in some high land of lakes. Take almost any path you please, and ten to one it carries you down in a dale, and leaves you there by a pool in the stream. There is magic in it. Let the most absent-minded of men be plunged in his deepest reveries--stand that man on his legs, set his feet a-going, and he will infallibly lead you to water, if water there be in all that region. Should you ever be athirst in the great American desert, try this experiment, if your caravan happen to be supplied with a metaphysical professor. Yes, as every one knows, meditation and water are wedded for ever.",
+          "source": {
+            "author": "Herman Melville",
+            "title": "Moby-Dick",
+            "year": 1851,
+            "publication": "Harper and Brothers",
+            "url": "https://www.gutenberg.org/ebooks/2701",
+            "basis": "us-pre-1931",
+            "gutenberg": 2701
+          }
+        },
+        {
+          "id": "tp-p-chopin-sea",
+          "intro": "Text 2 is from Kate Chopin's 1899 novel The Awakening.",
+          "text": "The voice of the sea is seductive; never ceasing, whispering, clamoring, murmuring, inviting the soul to wander for a spell in abysses of solitude; to lose itself in mazes of inward contemplation. The voice of the sea speaks to the soul. The touch of the sea is sensuous, enfolding the body in its soft, close embrace.",
+          "source": {
+            "author": "Kate Chopin",
+            "title": "The Awakening",
+            "year": 1899,
+            "publication": "Herbert S. Stone",
+            "url": "https://www.gutenberg.org/ebooks/160",
+            "basis": "us-pre-1931",
+            "gutenberg": 160
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-003",
+      "skillId": "rw-cross-text",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-maeterlinck-spirit",
+        "tp-p-fabre-paper"
+      ],
+      "stem": "Based on the texts, how would Fabre (Text 2) most likely respond to Maeterlinck’s (Text 1) description of how bees meet unforeseen events?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "He would agree and add that bees have the tools to escape from any trap."
+        },
+        {
+          "id": "B",
+          "text": "He would object that honeybees rarely face events that they have not met before."
+        },
+        {
+          "id": "C",
+          "text": "He would argue that birds adapt to new events better than bees do."
+        },
+        {
+          "id": "D",
+          "text": "He would answer that some bees fail at a small change that they could easily overcome."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "Text 1 says that the spirit of the hive follows any event “step by step” and turns it to advantage. In Text 2, a paper cone is an unforeseen event, and strong bees die behind it without trying to get out.",
+      "rationales": {
+        "A": "The bees in Text 2 have the tools, but they die because they do not use them.",
+        "B": "Text 2 does not discuss how often bees face new events.",
+        "C": "Birds appear only in Text 1, and Fabre does not mention them."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-maeterlinck-spirit",
+          "intro": "Text 1 is from Maurice Maeterlinck's The Life of the Bee, translated by Alfred Sutro in 1901. Maeterlinck uses the phrase \"spirit of the hive\" for whatever guides honeybees.",
+          "text": "It is not like the special instinct that teaches the bird to construct its well planned nest, and then seek other skies when the day for migration returns. Nor is it a kind of mechanical habit of the race, or blind craving for life, that will fling the bees upon any wild hazard the moment an unforeseen event shall derange the accustomed order of phenomena. On the contrary, be the event never so masterful, the \"spirit of the hive\" still will follow it, step by step, like an alert and quickwitted slave, who is able to derive advantage even from his master's most dangerous orders.",
+          "source": {
+            "author": "Maurice Maeterlinck, translated by Alfred Sutro",
+            "title": "The Life of the Bee",
+            "year": 1901,
+            "publication": "Dodd, Mead",
+            "url": "https://www.gutenberg.org/ebooks/4511",
+            "basis": "us-pre-1931",
+            "gutenberg": 4511
+          }
+        },
+        {
+          "id": "tp-p-fabre-paper",
+          "intro": "Text 2 is from J. Henri Fabre's The Mason-Bees, translated by Alexander Teixeira de Mattos in 1914. Fabre covered a nest with a paper cone. The bees broke out of the nest but did not try to cut through the cone.",
+          "text": "Here are sturdy insects, to whom boring through granite is mere play, to whom a stopper of soft wood and a paper partition are walls quite easy to perforate despite the novelty of the material; and yet these vigorous housebreakers allow themselves to perish stupidly in the prison of a paper bag, which they could have torn open with one stroke of their mandibles! They are capable of tearing it, but they do not dream of doing so! . . . The Mason-bee perishes for lack of the smallest gleam of intelligence.",
+          "source": {
+            "author": "J. Henri Fabre, translated by Alexander Teixeira de Mattos",
+            "title": "The Mason-Bees",
+            "year": 1914,
+            "publication": "Dodd, Mead",
+            "url": "https://www.gutenberg.org/ebooks/2884",
+            "basis": "us-pre-1931",
+            "gutenberg": 2884
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-004",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "hard",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-maeterlinck-kirby",
+      "stem": "Which finding, if true, would most directly weaken the position of Kirby and Spence?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Bees in cold regions store more honey than bees in warm regions do."
+        },
+        {
+          "id": "B",
+          "text": "Bees gather propolis from whichever kinds of trees grow near the hive."
+        },
+        {
+          "id": "C",
+          "text": "Bees offered a man-made cement used it to seal cracks and stopped collecting propolis."
+        },
+        {
+          "id": "D",
+          "text": "Bees whose combs were damaged repaired them with new wax within a few days."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "Kirby and Spence ask for one case in which bees replace their usual material with something else because of events. Bees that use a man-made cement in place of propolis are such a case.",
+      "rationales": {
+        "A": "This is a difference in amount and does not show a new material in use.",
+        "B": "The source changes, but the bees still use propolis and not a substitute.",
+        "D": "Wax is the bees’ usual material, so nothing has been substituted."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-maeterlinck-kirby",
+        "intro": "The following text is from Maurice Maeterlinck's The Life of the Bee, translated by Alfred Sutro in 1901. Maeterlinck is quoting Kirby and Spence, two experts on insects who believed that bees act only by instinct. Propolis is a sticky material that bees gather from plants.",
+        "text": "\"Show us,\" they say, \"a single case where the pressure of events has inspired them with the idea, for instance, of substituting clay or mortar for wax or propolis; show us this, and we will admit their capacity for reasoning.\"",
+        "source": {
+          "author": "Maurice Maeterlinck, translated by Alfred Sutro",
+          "title": "The Life of the Bee",
+          "year": 1901,
+          "publication": "Dodd, Mead",
+          "url": "https://www.gutenberg.org/ebooks/4511",
+          "basis": "us-pre-1931",
+          "gutenberg": 4511
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-005",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-ball-halley",
+      "stem": "Which finding, if true, would most directly weaken the author’s claim about the friendship?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A 1726 letter in which Halley says that he has ended all contact with Newton"
+        },
+        {
+          "id": "B",
+          "text": "A 1727 paper in which another astronomer also defends Newton’s work"
+        },
+        {
+          "id": "C",
+          "text": "A record showing that Newton and Halley first met in the 1680s"
+        },
+        {
+          "id": "D",
+          "text": "A 1725 letter in which Halley questions one of Newton’s calculations"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "The author claims that the friendship continued “without interruption” until Newton died, and the text gives 1727 as the year of Halley’s defense. A letter showing a break shortly before then would count directly against the claim.",
+      "rationales": {
+        "B": "Support from someone else says nothing about Halley’s friendship.",
+        "C": "The claim is about how the friendship ended and not about when it began.",
+        "D": "Friends can disagree about a calculation, so this does not show a break."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-ball-halley",
+        "intro": "The following text is from Robert S. Ball's 1895 book Great Astronomers. Ball is discussing Isaac Newton and Edmund Halley.",
+        "text": "The intimate friendship between the two greatest astronomers of the time continued without interruption till the death of Newton. It has, indeed, been alleged that some serious cause of estrangement arose between them. There is, however, no satisfactory ground for this statement; indeed, it may be regarded as effectually disposed of by the fact that, in the year 1727, Halley took up the defence of his friend, and wrote two learned papers in support of Newton's \"System of Chronology,\" which had been seriously attacked by a certain ecclesiastic.",
+        "source": {
+          "author": "Robert S. Ball",
+          "title": "Great Astronomers",
+          "year": 1895,
+          "publication": "Isbister",
+          "url": "https://www.gutenberg.org/ebooks/2298",
+          "basis": "us-pre-1931",
+          "gutenberg": 2298
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-006",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-fabre-mason-stone",
+      "stem": "Which finding, if true, would most directly support the author’s claim about new nests?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mason-bees choose large stones more often than they choose small ones."
+        },
+        {
+          "id": "B",
+          "text": "Bees marked with paint built on one stone and laid every egg there."
+        },
+        {
+          "id": "C",
+          "text": "Old nests often contain eggs that were laid by more than one bee."
+        },
+        {
+          "id": "D",
+          "text": "A mason-bee needs several trips to gather the mortar for one nest."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "The author claims that a new nest “contains the entire laying.” Marked bees can be told apart, so finding that each one laid every egg on a single stone would support this directly.",
+      "rationales": {
+        "A": "This concerns the choice of a stone and not where a bee lays all her eggs.",
+        "C": "The claim is about new nests, and the author treats old nests as a different case.",
+        "D": "This shows that mortar is costly, but it does not show where the eggs are laid."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-fabre-mason-stone",
+        "intro": "The following text is from J. Henri Fabre's Bramble-Bees and Others, translated by Alexander Teixeira de Mattos in 1915. A bee's laying is the full set of eggs that she produces.",
+        "text": "[If] the stone presents a large enough surface--a condition easily fulfilled--the Mason-bee has no reason to leave the support on which she began her laying and go in search of another whereon to deposit the rest of her eggs. She is too thrifty of her time and of her mortar to involve herself in such expenditure except for grave reasons. Consequently, each nest, at least when it is new, when the Bee herself has laid the first foundations, contains the entire laying.",
+        "source": {
+          "author": "J. Henri Fabre, translated by Alexander Teixeira de Mattos",
+          "title": "Bramble-Bees and Others",
+          "year": 1915,
+          "publication": "Dodd, Mead",
+          "url": "https://www.gutenberg.org/ebooks/3421",
+          "basis": "us-pre-1931",
+          "gutenberg": 3421
+        },
+        "edits": [
+          {
+            "original": "if",
+            "replacement": "If"
+          }
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-007",
+      "skillId": "rw-inferences",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-ball-petavius",
+      "blank": "the force of gravitation is much less on the moon than on the earth.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the volcanoes of the moon are no longer active."
+        },
+        {
+          "id": "B",
+          "text": "the largest craters on the earth are also surrounded by very high walls."
+        },
+        {
+          "id": "C",
+          "text": "the mountain at the center of Petavius is unusually small."
+        },
+        {
+          "id": "D",
+          "text": "the force of gravitation is much less on the moon than on the earth."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "The difficulty is that material had to travel thirty-nine miles from the center. Weaker gravity makes this easier to accept, because material thrown upward would travel much farther.",
+      "rationales": {
+        "A": "Whether they are active now does not explain how material once traveled so far.",
+        "B": "This would not explain how material could travel thirty-nine miles on the moon.",
+        "C": "A small mountain would make the long distance harder to explain, not easier."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-ball-petavius",
+        "intro": "The following text is from Robert S. Ball's 1885 book The Story of the Heavens. Ball is discussing the idea that a central volcano threw out the material that forms a crater's outer wall, or rampart.",
+        "text": "There are ancient volcanoes on the moon forty or fifty miles in diameter; indeed, there is one well-formed ring, with a mountain rising in the centre, the diameter of which is no less than seventy-eight miles (Petavius). It seems difficult to conceive how a blowing cone at the centre could convey the materials to such a distance as the thirty-nine miles between the centre of Petavius and the rampart. The explanation is, however, facilitated when it is borne in mind that the force of gravitation is much less on the moon than on the earth.",
+        "source": {
+          "author": "Robert S. Ball",
+          "title": "The Story of the Heavens",
+          "year": 1885,
+          "publication": "Cassell",
+          "url": "https://www.gutenberg.org/ebooks/27378",
+          "basis": "us-pre-1931",
+          "gutenberg": 27378
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-008",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-fabre-cement",
+      "blank": "capable of remaining in excellent condition for years.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "capable of remaining in excellent condition for years."
+        },
+        {
+          "id": "B",
+          "text": "too hard for the young bees to leave when they are grown."
+        },
+        {
+          "id": "C",
+          "text": "likely to fall apart when the liquid dries."
+        },
+        {
+          "id": "D",
+          "text": "larger than the nests that other bees build."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The bee hardens both the chamber and the passage with a liquid that acts like cement. A solid structure of this kind should last a long time.",
+      "rationales": {
+        "B": "The text describes how strong the nest is and says nothing about how the young bees leave.",
+        "C": "The liquid turns the earth into “a hard cement,” so it makes the nest stronger.",
+        "D": "The text does not compare the size of this nest with that of others."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-fabre-cement",
+        "intro": "The following text is from J. Henri Fabre's Bramble-Bees and Others, translated by Alexander Teixeira de Mattos in 1915. The Anthophora is a bee that nests in the ground.",
+        "text": "The cell is an oval cavity dug in the earthy mass. The wall has the same polish, the same chalky whiteness as the general passage. But the Anthophora does not limit herself to digging oval niches: to make her work more solid, she pours over the walls of the chamber a salivary liquid which not only whitens and varnishes but also penetrates to a depth of some millimetres into the sandy earth, which it turns into a hard cement. A similar precaution is taken with the passage; and therefore the whole is a solid piece of work capable of remaining in excellent condition for years.",
+        "source": {
+          "author": "J. Henri Fabre, translated by Alexander Teixeira de Mattos",
+          "title": "Bramble-Bees and Others",
+          "year": 1915,
+          "publication": "Dodd, Mead",
+          "url": "https://www.gutenberg.org/ebooks/3421",
+          "basis": "us-pre-1931",
+          "gutenberg": 3421
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-009",
+      "skillId": "rw-central-ideas",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-chopin-highcamp",
+      "stem": "Based on the text, how does Mrs. Highcamp act when Victor speaks with Mrs. Merriman?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "She hides her jealousy by listening to the music."
+        },
+        {
+          "id": "B",
+          "text": "She joins the conversation to win back his attention."
+        },
+        {
+          "id": "C",
+          "text": "She stays calm but continues to be interested in him."
+        },
+        {
+          "id": "D",
+          "text": "She turns to other guests, since she has grown bored with him."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "She waits “with easy indifference,” so she seems untroubled. But what she waits for is “an opportunity to reclaim his attention,” so her interest has not ended.",
+      "rationales": {
+        "A": "The text says that she waits with “easy indifference” and does not say that she is jealous.",
+        "B": "She waits for an opportunity and does not interrupt.",
+        "D": "Her attention was “never for a moment withdrawn from him.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-chopin-highcamp",
+        "intro": "The following text is from Kate Chopin's 1899 novel The Awakening. The characters are at a dinner party.",
+        "text": "Mrs. Highcamp hung with languid but unaffected interest upon the warm and impetuous volubility of her left-hand neighbor, Victor Lebrun. Her attention was never for a moment withdrawn from him after seating herself at table; and when he turned to Mrs. Merriman, who was prettier and more vivacious than Mrs. Highcamp, she waited with easy indifference for an opportunity to reclaim his attention.",
+        "source": {
+          "author": "Kate Chopin",
+          "title": "The Awakening",
+          "year": 1899,
+          "publication": "Herbert S. Stone",
+          "url": "https://www.gutenberg.org/ebooks/160",
+          "basis": "us-pre-1931",
+          "gutenberg": 160
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-010",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-chopin-bathhouse",
+      "stem": "As used in the text, what does the word “dissenting” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "trembling"
+        },
+        {
+          "id": "B",
+          "text": "refusing"
+        },
+        {
+          "id": "C",
+          "text": "welcoming"
+        },
+        {
+          "id": "D",
+          "text": "graceful"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "Her friends call to her, and she waves, goes on, and pays “no further heed.” The wave therefore says no.",
+      "rationales": {
+        "A": "The text does not describe her hand as shaking.",
+        "C": "Her friends call her back, but she walks on and does not invite them to join her.",
+        "D": "The word tells what the wave means and not how it looks."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-chopin-bathhouse",
+        "intro": "The following text is from Kate Chopin's 1899 novel The Awakening. Edna has been swimming with a group of friends.",
+        "text": "Edna went at once to the bath-house, and she had put on her dry clothes and was ready to return home before the others had left the water. She started to walk away alone. They all called to her and shouted to her. She waved a dissenting hand, and went on, paying no further heed to their renewed cries which sought to detain her.",
+        "source": {
+          "author": "Kate Chopin",
+          "title": "The Awakening",
+          "year": 1899,
+          "publication": "Herbert S. Stone",
+          "url": "https://www.gutenberg.org/ebooks/160",
+          "basis": "us-pre-1931",
+          "gutenberg": 160
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-011",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-darwin-steamer",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It gives a bird’s old and new names and then describes how it moves."
+        },
+        {
+          "id": "B",
+          "text": "It describes two kinds of birds and then explains which one is faster."
+        },
+        {
+          "id": "C",
+          "text": "It states a popular belief about a bird and then proves that it is false."
+        },
+        {
+          "id": "D",
+          "text": "It explains why a bird cannot fly and then predicts how it will change."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "The text begins with the names “race-horses” and “steamers.” It then explains the motion behind the names, in which the bird swims and flaps its small wings.",
+      "rationales": {
+        "B": "The text describes one bird, and the duck is mentioned only for comparison.",
+        "C": "The earlier name is less fitting, but no belief is shown to be false.",
+        "D": "The text says that the wings are too small, but it makes no prediction."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-darwin-steamer",
+        "intro": "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is describing a bird of the Falkland Islands.",
+        "text": "These birds were in former days called, from their extraordinary manner of paddling and splashing upon the water, race-horses; but now they are named, much more appropriately, steamers. Their wings are too small and weak to allow of flight, but by their aid, partly swimming and partly flapping the surface of the water, they move very quickly. The manner is something like that by which the common house-duck escapes when pursued by a dog; but I am nearly sure that the steamer moves its wings alternately, instead of both together, as in other birds.",
+        "source": {
+          "author": "Charles Darwin",
+          "title": "The Voyage of the Beagle",
+          "year": 1845,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/944",
+          "basis": "us-pre-1931",
+          "gutenberg": 944
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s7-012",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-ball-newton-birth",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Newton’s mother raised him alone, because his father died early."
+        },
+        {
+          "id": "B",
+          "text": "Newton was a weak infant, but with good care he became strong."
+        },
+        {
+          "id": "C",
+          "text": "Newton’s poor health as a child led him to study science."
+        },
+        {
+          "id": "D",
+          "text": "Newton lived longer than anyone else in his family."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The infant Newton was so weak that “his life was despaired of.” His mother cared for him successfully, and he grew strong enough to live longer than most people.",
+      "rationales": {
+        "A": "The text says this, but only as background to the account of Newton’s health.",
+        "C": "The text does not mention his studies.",
+        "D": "He outlived the “ordinary span,” but the text does not compare him with his family."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-ball-newton-birth",
+        "intro": "The following text is from Robert S. Ball's 1895 book Great Astronomers.",
+        "text": "His father, Mr. Isaac Newton, had died a few months after his marriage to Harriet Ayscough, the daughter of Mr. James Ayscough, of Market Overton, in Rutlandshire. The little Isaac was at first so excessively frail and weakly that his life was despaired of. The watchful mother, however, tended her delicate child with such success that he seems to have thriven better than might have been expected from the circumstances of his infancy, and he ultimately acquired a frame strong enough to outlast the ordinary span of human life.",
+        "source": {
+          "author": "Robert S. Ball",
+          "title": "Great Astronomers",
+          "year": 1895,
+          "publication": "Isbister",
+          "url": "https://www.gutenberg.org/ebooks/2298",
+          "basis": "us-pre-1931",
+          "gutenberg": 2298
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-wic-001",
       "skillId": "rw-words-in-context",
       "difficulty": "medium",

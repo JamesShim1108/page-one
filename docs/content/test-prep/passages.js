@@ -204,6 +204,13 @@ const fabreSpider = source(
   "Dodd, Mead",
   1887,
 );
+const fabreMason = source(
+  "J. Henri Fabre, translated by Alexander Teixeira de Mattos",
+  "The Mason-Bees",
+  1914,
+  "Dodd, Mead",
+  2884,
+);
 const fabreBees = source(
   "J. Henri Fabre, translated by Alexander Teixeira de Mattos",
   "Bramble-Bees and Others",
@@ -1165,5 +1172,108 @@ export const passages = [
       "Text 2 is from J. Henri Fabre's The Life of the Spider, translated by Alexander Teixeira de Mattos in 1912. Fabre is discussing a spider and a wasp that each paralyze or kill their prey with one exact strike.",
     text: "If the instinct of these scientific murderers is not, in both cases, an inborn predisposition, inseparable from the animal, but an acquired habit, then I rack my brain in vain to understand how that habit can have been acquired.",
     source: fabreSpider,
+  },
+  {
+    id: "tp-p-emma-marry",
+    intro:
+      "Text 1 is from Jane Austen's 1815 novel Emma. Emma lives at Hartfield with her father, and she is speaking to a friend.",
+    text: "I have none of the usual inducements of women to marry. Were I to fall in love, indeed, it would be a different thing! but I never have been in love; it is not my way, or my nature; and I do not think I ever shall. And, without love, I am sure I should be a fool to change such a situation as mine. Fortune I do not want; employment I do not want; consequence I do not want: I believe few married women are half as much mistress of their husband's house as I am of Hartfield; and never, never could I expect to be so truly beloved and important; so always first and always right in any man's eyes as I am in my father's.",
+    source: austenEmma,
+  },
+  {
+    id: "tp-p-cather-lena",
+    intro:
+      "Text 2 is from Willa Cather's 1918 novel My Ántonia. Lena, who runs a dressmaking shop, is speaking to the narrator.",
+    text: "Men are all right for friends, but as soon as you marry them they turn into cranky old fathers, even the wild ones. They begin to tell you what's sensible and what's foolish, and want you to stick at home all the time. I prefer to be foolish when I feel like it, and be accountable to nobody.",
+    source: cather,
+  },
+  {
+    id: "tp-p-melville-water",
+    intro: "Text 1 is from Herman Melville's 1851 novel Moby-Dick.",
+    text: "Say you are in the country; in some high land of lakes. Take almost any path you please, and ten to one it carries you down in a dale, and leaves you there by a pool in the stream. There is magic in it. Let the most absent-minded of men be plunged in his deepest reveries--stand that man on his legs, set his feet a-going, and he will infallibly lead you to water, if water there be in all that region. Should you ever be athirst in the great American desert, try this experiment, if your caravan happen to be supplied with a metaphysical professor. Yes, as every one knows, meditation and water are wedded for ever.",
+    source: melville,
+  },
+  {
+    id: "tp-p-chopin-sea",
+    intro: "Text 2 is from Kate Chopin's 1899 novel The Awakening.",
+    text: "The voice of the sea is seductive; never ceasing, whispering, clamoring, murmuring, inviting the soul to wander for a spell in abysses of solitude; to lose itself in mazes of inward contemplation. The voice of the sea speaks to the soul. The touch of the sea is sensuous, enfolding the body in its soft, close embrace.",
+    source: chopin,
+  },
+  {
+    id: "tp-p-maeterlinck-spirit",
+    intro:
+      'Text 1 is from Maurice Maeterlinck\'s The Life of the Bee, translated by Alfred Sutro in 1901. Maeterlinck uses the phrase "spirit of the hive" for whatever guides honeybees.',
+    text: 'It is not like the special instinct that teaches the bird to construct its well planned nest, and then seek other skies when the day for migration returns. Nor is it a kind of mechanical habit of the race, or blind craving for life, that will fling the bees upon any wild hazard the moment an unforeseen event shall derange the accustomed order of phenomena. On the contrary, be the event never so masterful, the "spirit of the hive" still will follow it, step by step, like an alert and quickwitted slave, who is able to derive advantage even from his master\'s most dangerous orders.',
+    source: maeterlinck,
+  },
+  {
+    id: "tp-p-fabre-paper",
+    intro:
+      "Text 2 is from J. Henri Fabre's The Mason-Bees, translated by Alexander Teixeira de Mattos in 1914. Fabre covered a nest with a paper cone. The bees broke out of the nest but did not try to cut through the cone.",
+    text: "Here are sturdy insects, to whom boring through granite is mere play, to whom a stopper of soft wood and a paper partition are walls quite easy to perforate despite the novelty of the material; and yet these vigorous housebreakers allow themselves to perish stupidly in the prison of a paper bag, which they could have torn open with one stroke of their mandibles! They are capable of tearing it, but they do not dream of doing so! . . . The Mason-bee perishes for lack of the smallest gleam of intelligence.",
+    source: fabreMason,
+  },
+  {
+    id: "tp-p-maeterlinck-kirby",
+    intro:
+      "The following text is from Maurice Maeterlinck's The Life of the Bee, translated by Alfred Sutro in 1901. Maeterlinck is quoting Kirby and Spence, two experts on insects who believed that bees act only by instinct. Propolis is a sticky material that bees gather from plants.",
+    text: '"Show us," they say, "a single case where the pressure of events has inspired them with the idea, for instance, of substituting clay or mortar for wax or propolis; show us this, and we will admit their capacity for reasoning."',
+    source: maeterlinck,
+  },
+  {
+    id: "tp-p-ball-halley",
+    intro:
+      "The following text is from Robert S. Ball's 1895 book Great Astronomers. Ball is discussing Isaac Newton and Edmund Halley.",
+    text: 'The intimate friendship between the two greatest astronomers of the time continued without interruption till the death of Newton. It has, indeed, been alleged that some serious cause of estrangement arose between them. There is, however, no satisfactory ground for this statement; indeed, it may be regarded as effectually disposed of by the fact that, in the year 1727, Halley took up the defence of his friend, and wrote two learned papers in support of Newton\'s "System of Chronology," which had been seriously attacked by a certain ecclesiastic.',
+    source: ballAstronomers,
+  },
+  {
+    id: "tp-p-ball-petavius",
+    intro:
+      "The following text is from Robert S. Ball's 1885 book The Story of the Heavens. Ball is discussing the idea that a central volcano threw out the material that forms a crater's outer wall, or rampart.",
+    text: "There are ancient volcanoes on the moon forty or fifty miles in diameter; indeed, there is one well-formed ring, with a mountain rising in the centre, the diameter of which is no less than seventy-eight miles (Petavius). It seems difficult to conceive how a blowing cone at the centre could convey the materials to such a distance as the thirty-nine miles between the centre of Petavius and the rampart. The explanation is, however, facilitated when it is borne in mind that the force of gravitation is much less on the moon than on the earth.",
+    source: ballHeavens,
+  },
+  {
+    id: "tp-p-fabre-cement",
+    intro:
+      "The following text is from J. Henri Fabre's Bramble-Bees and Others, translated by Alexander Teixeira de Mattos in 1915. The Anthophora is a bee that nests in the ground.",
+    text: "The cell is an oval cavity dug in the earthy mass. The wall has the same polish, the same chalky whiteness as the general passage. But the Anthophora does not limit herself to digging oval niches: to make her work more solid, she pours over the walls of the chamber a salivary liquid which not only whitens and varnishes but also penetrates to a depth of some millimetres into the sandy earth, which it turns into a hard cement. A similar precaution is taken with the passage; and therefore the whole is a solid piece of work capable of remaining in excellent condition for years.",
+    source: fabreBees,
+  },
+  {
+    id: "tp-p-chopin-highcamp",
+    intro:
+      "The following text is from Kate Chopin's 1899 novel The Awakening. The characters are at a dinner party.",
+    text: "Mrs. Highcamp hung with languid but unaffected interest upon the warm and impetuous volubility of her left-hand neighbor, Victor Lebrun. Her attention was never for a moment withdrawn from him after seating herself at table; and when he turned to Mrs. Merriman, who was prettier and more vivacious than Mrs. Highcamp, she waited with easy indifference for an opportunity to reclaim his attention.",
+    source: chopin,
+  },
+  {
+    id: "tp-p-chopin-bathhouse",
+    intro:
+      "The following text is from Kate Chopin's 1899 novel The Awakening. Edna has been swimming with a group of friends.",
+    text: "Edna went at once to the bath-house, and she had put on her dry clothes and was ready to return home before the others had left the water. She started to walk away alone. They all called to her and shouted to her. She waved a dissenting hand, and went on, paying no further heed to their renewed cries which sought to detain her.",
+    source: chopin,
+  },
+  {
+    id: "tp-p-darwin-steamer",
+    intro:
+      "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is describing a bird of the Falkland Islands.",
+    text: "These birds were in former days called, from their extraordinary manner of paddling and splashing upon the water, race-horses; but now they are named, much more appropriately, steamers. Their wings are too small and weak to allow of flight, but by their aid, partly swimming and partly flapping the surface of the water, they move very quickly. The manner is something like that by which the common house-duck escapes when pursued by a dog; but I am nearly sure that the steamer moves its wings alternately, instead of both together, as in other birds.",
+    source: darwinBeagle,
+  },
+  {
+    id: "tp-p-ball-newton-birth",
+    intro: "The following text is from Robert S. Ball's 1895 book Great Astronomers.",
+    text: "His father, Mr. Isaac Newton, had died a few months after his marriage to Harriet Ayscough, the daughter of Mr. James Ayscough, of Market Overton, in Rutlandshire. The little Isaac was at first so excessively frail and weakly that his life was despaired of. The watchful mother, however, tended her delicate child with such success that he seems to have thriven better than might have been expected from the circumstances of his infancy, and he ultimately acquired a frame strong enough to outlast the ordinary span of human life.",
+    source: ballAstronomers,
+  },
+  {
+    id: "tp-p-fabre-mason-stone",
+    intro:
+      "The following text is from J. Henri Fabre's Bramble-Bees and Others, translated by Alexander Teixeira de Mattos in 1915. A bee's laying is the full set of eggs that she produces.",
+    text: "[If] the stone presents a large enough surface--a condition easily fulfilled--the Mason-bee has no reason to leave the support on which she began her laying and go in search of another whereon to deposit the rest of her eggs. She is too thrifty of her time and of her mortar to involve herself in such expenditure except for grave reasons. Consequently, each nest, at least when it is new, when the Bee herself has laid the first foundations, contains the entire laying.",
+    source: fabreBees,
+    edits: [{ original: "if", replacement: "If" }],
   },
 ];
