@@ -7,7 +7,7 @@ export const course = {
   title: "AP Human Geography",
   shortTitle: "AP Human Geography",
   description:
-    "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 and 2 are ready, and five more units are on the way.",
+    "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 to 3 are ready, and four more units are on the way.",
   status: "ready",
   period: "People, places, and patterns",
   subject: "Social sciences",

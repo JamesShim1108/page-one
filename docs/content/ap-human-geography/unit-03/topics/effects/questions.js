@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("3.8", [
+  question(
+    "four-outcomes",
+    1,
+    "easy",
+    "Immigrants learn a new language at work but keep their own at home, along with their religion and food. What is this?",
+    [
+      ["Assimilation", "They have kept most of their culture."],
+      ["Acculturation", null],
+      ["Syncretism", "Nothing new has been made by blending."],
+      ["Colonialism", "No country has taken control of another."],
+    ],
+    "A",
+    "They have added some traits and kept their own.",
+    "How much of the first culture is left?",
+  ),
+  question(
+    "blends",
+    1,
+    "easy",
+    "What is syncretism?",
+    [
+      ["The loss of a culture over time", "This is closer to assimilation."],
+      ["The spread of a trait by migrants", "This is relocation diffusion."],
+      ["The separation of two groups from each other", "This is segregation."],
+      ["A blend of cultures that is new", null],
+    ],
+    "A",
+    "Day of the Dead and Haitian Vodou are examples.",
+    "“Syn-” means together.",
+  ),
+  question(
+    "four-outcomes",
+    1,
+    "easy",
+    "Which describes multiculturalism?",
+    [
+      ["Several cultures live side by side in one country.", null],
+      ["One culture replaces all of the others.", "This is assimilation."],
+      [
+        "Two religions join and form a third.",
+        "The first two would no longer be separate.",
+      ],
+      ["A culture refuses all contact with outsiders.", "This is isolation."],
+    ],
+    "B",
+    "Each group keeps its identity. Canada has made this an official policy.",
+    "“Multi-” means many.",
+  ),
+  question(
+    "blends",
+    4,
+    "medium",
+    "In a photograph of a church in the Andes, a painting of the Last Supper shows a roasted guinea pig, a local dish, on the table. What does it illustrate?",
+    [
+      ["Cultural divergence", "The painting joins two cultures."],
+      ["Time-space compression", "It is not about speed or distance."],
+      ["Syncretism", null],
+      ["Ethnocentrism", "It does not judge a culture."],
+    ],
+    "B",
+    "A Christian scene has been joined with an Andean food.",
+    "Which parts come from which culture?",
+  ),
+  question(
+    "chosen-or-forced",
+    1,
+    "medium",
+    "A government takes children from an Indigenous group, changes their names, and bans their language. What is this?",
+    [
+      ["Voluntary acculturation", "The children had no choice."],
+      ["Forced assimilation", null],
+      ["Multiculturalism", "The policy tries to end a culture."],
+      ["Stimulus diffusion", "This is about an idea that changes form."],
+    ],
+    "D",
+    "The aim is to replace the group’s culture, and it is done by force.",
+    "Who made the decision?",
+  ),
+  question(
+    "four-outcomes",
+    1,
+    "medium",
+    "How does assimilation differ from acculturation?",
+    [
+      [
+        "Assimilation happens only to large groups.",
+        "The size of the group does not decide it.",
+      ],
+      [
+        "Assimilation takes less time.",
+        "It usually takes longer, often several generations.",
+      ],
+      ["Assimilation creates a new, blended culture.", "This is syncretism."],
+      ["Assimilation leaves little of the first culture.", null],
+    ],
+    "C",
+    "In acculturation, people keep much of their own culture.",
+    "Compare what is left at the end.",
+  ),
+  question(
+    "chosen-or-forced",
+    1,
+    "hard",
+    "Which argument would a critic of official multiculturalism most likely make?",
+    [
+      ["Groups may live separate lives and share too little with one another.", null],
+      [
+        "Groups will be forced to give up their languages.",
+        "This is a criticism of assimilation.",
+      ],
+      [
+        "Groups will blend so fully that no one can tell them apart.",
+        "This is not what the policy aims at.",
+      ],
+      [
+        "Groups should be allowed to have their own schools, holidays, and newspapers.",
+        "This would support the policy.",
+      ],
+    ],
+    "C",
+    "Critics fear that it weakens the ties that hold a country together, which is a centrifugal effect.",
+    "What might a country lose if groups never mix?",
+  ),
+  question(
+    "blends",
+    1,
+    "hard",
+    "A global coffee chain in Saudi Arabia sells date cakes, closes for prayer, and once had separate seating for families. Which pair of concepts best explains this?",
+    [
+      ["Assimilation and placelessness", "The shop has changed to fit the place."],
+      [
+        "Relocation diffusion and ethnocentrism",
+        "Neither fits: no people moved, and nobody is judging.",
+      ],
+      ["Stimulus diffusion and local custom", null],
+      [
+        "Colonialism and the loss of a language",
+        "The shop does not rule the country, and Arabic is not at risk.",
+      ],
+    ],
+    "B",
+    "The idea of the shop spread, but its form changed to suit the religion and customs of the place.",
+    "What came from outside, and what came from the place?",
+  ),
+]);
