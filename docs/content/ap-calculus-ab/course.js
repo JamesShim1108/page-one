@@ -7,7 +7,7 @@ export const course = {
   title: "AP Calculus AB",
   shortTitle: "AP Calculus AB",
   description:
-    "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 and 2 are ready, and six more units are on the way.",
   status: "ready",
   period: "Limits, derivatives, and integrals",
   subject: "Math",

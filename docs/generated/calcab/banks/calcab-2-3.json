@@ -1,0 +1,618 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-2",
+    "courseId": "calcab",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcab-2-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-2-1",
+            "questionIds": [
+              "calcab-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-10",
+            "questionIds": [
+              "calcab-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcab-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcab-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcab-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcab-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcab-2-1",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-2-3",
+    "courseId": "calcab",
+    "unitId": "calcab-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Estimating Derivatives of a Function at a Point",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How to estimate a derivative when you have a table, a graph, or a calculator instead of a formula."
+  },
+  "framework": null,
+  "contentRevision": "1279f8096a442518",
+  "questions": [
+    {
+      "id": "calcab-2-3-q01",
+      "topicId": "calcab-2-3",
+      "concept": "from-a-table",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "The table gives selected values of a differentiable function f. Which is the best estimate of f′(2.5) from the table?",
+      "choices": [
+        "5",
+        "11/3",
+        "14/5",
+        "13/2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The closest inputs around 2.5 are 2 and 3: (9 − 4)/(3 − 2) = 5.",
+      "choiceExplanations": [
+        "The closest inputs around 2.5 are 2 and 3: (9 − 4)/(3 − 2) = 5.",
+        "This uses x = 2 and x = 5. A closer input on the right is x = 3.",
+        "This averages over the whole table.",
+        "This averages the two outputs f(2) and f(3)."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Pick the nearest input on each side. A wider interval says less about x = 2.5.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Selected values of f (practice data)",
+          "columns": [
+            "x",
+            "0",
+            "2",
+            "3",
+            "5"
+          ],
+          "rows": [
+            [
+              "f(x)",
+              "1",
+              "4",
+              "9",
+              "15"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-3-q02",
+      "topicId": "calcab-2-3",
+      "concept": "from-a-table",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "W(t) is the amount of water in a tank, in liters, after t minutes. Which is the best interpretation of W′(5) = 3?",
+      "choices": [
+        "After 5 minutes, the tank contains 3 liters of water.",
+        "During the first 5 minutes, 3 liters are added in all.",
+        "Every 5 minutes, the amount of water increases by 3 liters.",
+        "At t = 5 minutes, the amount of water is increasing at 3 liters per minute."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A derivative is a rate at one time, with output units per input unit.",
+      "choiceExplanations": [
+        "This describes W(5) = 3, an amount.",
+        "This describes W(5) − W(0) = 3, a change over an interval.",
+        "The 5 is a time and not a length of time.",
+        "A derivative is a rate at one time, with output units per input unit."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The number inside W′( ) is when, and the number after the equals sign is how fast.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-2-3-q03",
+      "topicId": "calcab-2-3",
+      "concept": "from-a-graph",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The graph of f is shown. Which is the best estimate of f′(4)?",
+      "choices": [
+        "4",
+        "2",
+        "1",
+        "1/2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A tangent line sketched at (4, 4) rises about 2 units for each unit to the right. It passes near (3, 2) and (5, 6).",
+      "choiceExplanations": [
+        "This is f(4), the height of the graph.",
+        "A tangent line sketched at (4, 4) rises about 2 units for each unit to the right. It passes near (3, 2) and (5, 6).",
+        "This is the slope of the line from the origin to (4, 4), a secant line.",
+        "This reverses rise and run."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Use a line that touches the graph at (4, 4) and matches its direction there.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of f",
+          "alt": "A curve that starts at (0, 0), passes through (2, 1) and (4, 4), and rises more steeply to the right.",
+          "window": {
+            "x": [
+              -1,
+              6
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x^2/4",
+              "domain": [
+                0,
+                5.6
+              ],
+              "label": "f",
+              "labelAt": 5.2,
+              "labelPosition": "nw"
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                4,
+                4
+              ],
+              "label": "(4, 4)",
+              "position": "se"
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-2-3-q04",
+      "topicId": "calcab-2-3",
+      "concept": "from-a-table",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Values of f are f(1.9) = 3.7, f(2) = 4.0, and f(2.1) = 4.5. Using f(1.9) and f(2.1), which is the estimate of f′(2)?",
+      "choices": [
+        "0.8",
+        "8",
+        "4",
+        "0.25"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(4.5 − 3.7)/(2.1 − 1.9) = 0.8/0.2 = 4.",
+      "choiceExplanations": [
+        "This is the change in output. Divide it by the change in input, 0.2.",
+        "The distance from 1.9 to 2.1 is 0.2 and not 0.1.",
+        "(4.5 − 3.7)/(2.1 − 1.9) = 0.8/0.2 = 4.",
+        "This divides the change in x by the change in f."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The interval reaches 0.1 on each side, so its full width is 0.2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-3-q05",
+      "topicId": "calcab-2-3",
+      "concept": "from-a-graph",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The graph of f is shown. Which lists f′(1), f′(3), and f′(4.5) from least to greatest?",
+      "choices": [
+        "f′(4.5), f′(3), f′(1)",
+        "f′(1), f′(4.5), f′(3)",
+        "f′(3), f′(4.5), f′(1)",
+        "f′(1), f′(3), f′(4.5)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The graph falls at 4.5 (negative), is level at 3 (zero), and rises at 1 (positive).",
+      "choiceExplanations": [
+        "The graph falls at 4.5 (negative), is level at 3 (zero), and rises at 1 (positive).",
+        "This orders the heights of the graph and not its slopes.",
+        "This orders by steepness and ignores the sign. A falling graph has a negative slope.",
+        "The graph rises at x = 1, so f′(1) is positive and is the greatest."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Steep and falling means very negative, which is less than 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of f",
+          "alt": "An arch that rises from (0, 0) to a peak at (3, 3) and falls to (6, 0), with points marked at x = 1, x = 3, and x = 4.5.",
+          "window": {
+            "x": [
+              -1,
+              7
+            ],
+            "y": [
+              -1,
+              4
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x*(6 - x)/3",
+              "domain": [
+                0,
+                6
+              ],
+              "label": "f",
+              "labelAt": 5.4,
+              "labelPosition": "ne"
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                1,
+                1.66667
+              ]
+            },
+            {
+              "at": [
+                3,
+                3
+              ]
+            },
+            {
+              "at": [
+                4.5,
+                2.25
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-2-3-q06",
+      "topicId": "calcab-2-3",
+      "concept": "from-a-graph",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A calculator gives f(3) = 8 and f(3.001) ≈ 8.005547. Which is the best estimate of f′(3)?",
+      "choices": [
+        "8.006",
+        "0.0055",
+        "2.668",
+        "5.547"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(8.005547 − 8)/0.001 ≈ 5.547.",
+      "choiceExplanations": [
+        "This is the output at 3.001, rounded.",
+        "This is the change in output. It still has to be divided by 0.001.",
+        "This is f(3)/3, the slope from the origin to the point.",
+        "(8.005547 − 8)/0.001 ≈ 5.547."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A tiny change in output over a tiny change in input can be a large rate.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-3-q07",
+      "topicId": "calcab-2-3",
+      "concept": "from-a-table",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "f′ is increasing for all x, and f(2) = 3, f(4) = 7, and f(6) = 15. Which could be the value of f′(4)?",
+      "choices": [
+        "1.5",
+        "3",
+        "2",
+        "4.5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The average rate is (7 − 3)/2 = 2 before x = 4 and (15 − 7)/2 = 4 after it. Because f′ is increasing, f′(4) is between 2 and 4.",
+      "choiceExplanations": [
+        "The average rate from 2 to 4 is 2, and f′(4) must be greater than that.",
+        "The average rate is (7 − 3)/2 = 2 before x = 4 and (15 − 7)/2 = 4 after it. Because f′ is increasing, f′(4) is between 2 and 4.",
+        "The rates from 2 to 4 average 2 while increasing, so the rate at the end is greater than 2.",
+        "The average rate from 4 to 6 is 4, and the rate at the start must be less than that."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "2 is the average before x = 4. An increasing rate ends above its average.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-2-3-q08",
+      "topicId": "calcab-2-3",
+      "concept": "from-a-table",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "C(x) is the cost, in dollars, of producing x kilograms of a chemical. What are the units of C′(x)?",
+      "choices": [
+        "Dollars",
+        "Kilograms per dollar",
+        "Dollars per kilogram",
+        "Dollars per day"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The units of a derivative are the output units per input unit.",
+      "choiceExplanations": [
+        "These are the units of C(x).",
+        "Output units go on top. The output is the cost.",
+        "The units of a derivative are the output units per input unit.",
+        "The input is a mass and not a time."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Read dC/dx as dollars over kilograms.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-2-3-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "topicId": "calcab-2-3",
+      "title": "Topic 2.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-2-3-q01",
+        "calcab-2-3-q02",
+        "calcab-2-3-q03"
+      ]
+    },
+    {
+      "id": "calcab-2-3-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "topicId": "calcab-2-3",
+      "title": "Estimating Derivatives of a Function at a Point topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-2-3-q04",
+        "calcab-2-3-q05",
+        "calcab-2-3-q06",
+        "calcab-2-3-q07",
+        "calcab-2-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "from-a-table": {
+      "id": "from-a-table",
+      "title": "Use the closest values on both sides.",
+      "section": "from-a-table",
+      "topicId": "calcab-2-3"
+    },
+    "from-a-graph": {
+      "id": "from-a-graph",
+      "title": "Draw the tangent line and count.",
+      "section": "from-a-graph",
+      "topicId": "calcab-2-3"
+    }
+  },
+  "assets": {}
+}

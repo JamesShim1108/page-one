@@ -1,0 +1,605 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-2",
+    "courseId": "calcab",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcab-2-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-2-1",
+            "questionIds": [
+              "calcab-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-10",
+            "questionIds": [
+              "calcab-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcab-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcab-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcab-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcab-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcab-2-1",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-2-4",
+    "courseId": "calcab",
+    "unitId": "calcab-2",
+    "order": 4,
+    "code": "2.4",
+    "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Why a differentiable function must be continuous, and the ways a continuous function can fail to be differentiable."
+  },
+  "framework": null,
+  "contentRevision": "91c6e19e1089e825",
+  "questions": [
+    {
+      "id": "calcab-2-4-q01",
+      "topicId": "calcab-2-4",
+      "concept": "differentiable-implies-continuous",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "f is differentiable at x = 3. Which statement must be true?",
+      "choices": [
+        "f′(3) = 0, so the graph is level at x = 3",
+        "f is continuous at x = 3",
+        "f(3) = f′(3), so the height equals the slope",
+        "f is differentiable at every real number x"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Differentiability at a point implies continuity at that point.",
+      "choiceExplanations": [
+        "A derivative can be any real number.",
+        "Differentiability at a point implies continuity at that point.",
+        "The height and the slope are separate numbers.",
+        "The statement is about one input only."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Knowing about x = 3 tells you nothing about other inputs.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-2-4-q02",
+      "topicId": "calcab-2-4",
+      "concept": "where-derivatives-fail",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "The graph of f is shown. Why is f not differentiable at x = 2?",
+      "choices": [
+        "f(2) is not defined, so there is no point there",
+        "f is not continuous at x = 2",
+        "The slopes from the left and the right are different",
+        "The tangent line at x = 2 is vertical, with no slope"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The slope is −1 on the left and 1 on the right, so the limit of the difference quotient does not exist.",
+      "choiceExplanations": [
+        "The graph has a point at (2, 1).",
+        "The two sides meet at (2, 1), so f is continuous there.",
+        "The slope is −1 on the left and 1 on the right, so the limit of the difference quotient does not exist.",
+        "Both sides have finite slopes, −1 and 1."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The graph is connected at x = 2. The slope is what breaks.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of f",
+          "alt": "A V-shaped graph with its lowest point at (2, 1).",
+          "window": {
+            "x": [
+              -2,
+              6
+            ],
+            "y": [
+              -1,
+              5
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "2 - x + 1",
+              "domain": [
+                -2,
+                2
+              ]
+            },
+            {
+              "expr": "x - 1",
+              "domain": [
+                2,
+                6
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                2,
+                1
+              ],
+              "label": "(2, 1)",
+              "position": "s"
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-2-4-q03",
+      "topicId": "calcab-2-4",
+      "concept": "where-derivatives-fail",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Which describes f(x) = ∛x (the cube root of x) at x = 0?",
+      "choices": [
+        "Differentiable, with f′(0) = 0 and a horizontal tangent line there",
+        "Not continuous, so not differentiable, because of a break at x = 0",
+        "Continuous, but not differentiable because of a corner",
+        "Continuous, but not differentiable because the tangent line is vertical"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The difference quotient is ∛h/h = 1/h^(2/3), which grows without bound from both sides as h → 0.",
+      "choiceExplanations": [
+        "The graph is steep at 0 and not level.",
+        "The cube root of 0 is 0, and the graph passes through (0, 0) with no break.",
+        "A corner has two different finite slopes. These slopes grow without bound.",
+        "The difference quotient is ∛h/h = 1/h^(2/3), which grows without bound from both sides as h → 0."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check whether the one-sided slopes are finite and different, or unbounded.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-2-4-q04",
+      "topicId": "calcab-2-4",
+      "concept": "differentiable-implies-continuous",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Let f(x) = x² for x ≤ 1 and f(x) = 2x for x > 1. Which statement is true at x = 1?",
+      "choices": [
+        "f is neither continuous nor differentiable",
+        "f is differentiable, because both pieces have slope 2",
+        "f is continuous but not differentiable",
+        "f is differentiable but not continuous"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The left-hand limit is 1 and the right-hand limit is 2, so f is not continuous at 1, and it cannot be differentiable there.",
+      "choiceExplanations": [
+        "The left-hand limit is 1 and the right-hand limit is 2, so f is not continuous at 1, and it cannot be differentiable there.",
+        "The slopes match, but the heights are 1 and 2. There is a jump.",
+        "The left-hand limit is 1 and the right-hand limit is 2.",
+        "This never happens, because differentiability requires continuity."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check the heights first. Matching slopes cannot repair a jump.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-2-4-q05",
+      "topicId": "calcab-2-4",
+      "concept": "smooth-pieces",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Let f(x) = x² + 1 for x ≤ 3 and f(x) = ax + b for x > 3. For which a and b is f differentiable at x = 3?",
+      "choices": [
+        "a = 3 and b = 1",
+        "a = 6 and b = −8",
+        "a = 6 and b = 10",
+        "a = 10 and b = −20"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Match the slopes: a = 2(3) = 6. Match the heights: 10 = 6(3) + b, so b = −8.",
+      "choiceExplanations": [
+        "The heights match at 10, but the slope of the parabola at 3 is 6.",
+        "Match the slopes: a = 2(3) = 6. Match the heights: 10 = 6(3) + b, so b = −8.",
+        "The slopes match, but the line has height 28 at x = 3.",
+        "This uses the height, 10, as the slope."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Meeting at the same height makes f continuous. The slopes must match too.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-4-q06",
+      "topicId": "calcab-2-4",
+      "concept": "where-derivatives-fail",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The graph of f is shown. At which x-values between −4 and 6 is f continuous but not differentiable?",
+      "choices": [
+        "x = −2 only",
+        "x = 1 only",
+        "x = 4 only",
+        "x = −2 and x = 1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "There is a corner at x = −2, a jump at x = 1, and a smooth peak at x = 4.",
+      "choiceExplanations": [
+        "There is a corner at x = −2, a jump at x = 1, and a smooth peak at x = 4.",
+        "The graph jumps at x = 1, so f is not continuous there.",
+        "The graph is smooth at its peak, where the derivative is 0.",
+        "f is not differentiable at either one, but it is continuous only at x = −2."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The question sets two conditions. The jump fails the first one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Graph of f",
+          "alt": "A line falls to a corner at (−2, 0), then a line rises to an open circle at (1, 3). A new curve starts at a filled circle at (1, −1.25), rises to a smooth peak at (4, 1), and falls.",
+          "window": {
+            "x": [
+              -4,
+              6
+            ],
+            "y": [
+              -3,
+              5
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "-x - 2",
+              "domain": [
+                -4,
+                -2
+              ]
+            },
+            {
+              "expr": "x + 2",
+              "domain": [
+                -2,
+                1
+              ],
+              "endpoints": [
+                null,
+                "open"
+              ]
+            },
+            {
+              "expr": "1 - (x - 4)^2/4",
+              "domain": [
+                1,
+                6
+              ],
+              "endpoints": [
+                "closed",
+                null
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-2-4-q07",
+      "topicId": "calcab-2-4",
+      "concept": "where-derivatives-fail",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "For which function does lim h→0 (f(4 + h) − f(4))/h fail to exist?",
+      "choices": [
+        "f(x) = |x + 4|",
+        "f(x) = |x|",
+        "f(x) = (x − 4)²",
+        "f(x) = |x − 4|"
+      ],
+      "correctAnswer": 3,
+      "explanation": "|x − 4| has a corner at x = 4: the quotient is |h|/h, which is −1 on the left and 1 on the right.",
+      "choiceExplanations": [
+        "The corner of this graph is at x = −4. At x = 4 it is a line with slope 1.",
+        "The corner is at x = 0.",
+        "This parabola has a horizontal tangent at x = 4, so the limit is 0.",
+        "|x − 4| has a corner at x = 4: the quotient is |h|/h, which is −1 on the left and 1 on the right."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find where the expression inside the bars is 0. That is where the corner is.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-4-q08",
+      "topicId": "calcab-2-4",
+      "concept": "differentiable-implies-continuous",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "If f′(5) = 2, which equation must be true?",
+      "choices": [
+        "lim x→5 f(x) = f′(5) = 2",
+        "f(5) = 2",
+        "lim x→5 f(x) = f(5)",
+        "lim x→5 f′(x) = 0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f′(5) exists, so f is continuous at 5. That is exactly what lim x→5 f(x) = f(5) says.",
+      "choiceExplanations": [
+        "2 is the slope at x = 5. The limit of f(x) is a height.",
+        "The derivative does not give the function’s value.",
+        "f′(5) exists, so f is continuous at 5. That is exactly what lim x→5 f(x) = f(5) says.",
+        "Nothing here says that the derivative approaches 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The number 2 belongs to the difference quotient and not to f(x).",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-2-4-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "topicId": "calcab-2-4",
+      "title": "Topic 2.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-2-4-q01",
+        "calcab-2-4-q02",
+        "calcab-2-4-q03"
+      ]
+    },
+    {
+      "id": "calcab-2-4-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "topicId": "calcab-2-4",
+      "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-2-4-q04",
+        "calcab-2-4-q05",
+        "calcab-2-4-q06",
+        "calcab-2-4-q07",
+        "calcab-2-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "differentiable-implies-continuous": {
+      "id": "differentiable-implies-continuous",
+      "title": "Differentiable means continuous, but not the reverse.",
+      "section": "differentiable-implies-continuous",
+      "topicId": "calcab-2-4"
+    },
+    "where-derivatives-fail": {
+      "id": "where-derivatives-fail",
+      "title": "Four things to look for.",
+      "section": "where-derivatives-fail",
+      "topicId": "calcab-2-4"
+    },
+    "smooth-pieces": {
+      "id": "smooth-pieces",
+      "title": "Make two pieces join smoothly.",
+      "section": "smooth-pieces",
+      "topicId": "calcab-2-4"
+    }
+  },
+  "assets": {}
+}

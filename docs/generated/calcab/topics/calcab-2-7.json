@@ -1,0 +1,494 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-2",
+    "courseId": "calcab",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcab-2-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-2-1",
+            "questionIds": [
+              "calcab-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-10",
+            "questionIds": [
+              "calcab-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcab-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcab-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcab-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcab-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcab-2-1",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-2-7",
+    "courseId": "calcab",
+    "unitId": "calcab-2",
+    "order": 7,
+    "code": "2.7",
+    "title": "Derivatives of cos x, sin x, eˣ, and ln x",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Four derivatives to know by heart, and how to spot a derivative hiding inside a limit."
+  },
+  "framework": null,
+  "contentRevision": "31a359a9f1092778",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-2-7",
+    "courseId": "calcab",
+    "unitId": "calcab-2",
+    "order": 7,
+    "code": "2.7",
+    "title": "Derivatives of cos x, sin x, eˣ, and ln x",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-2-7-natural-exponential-function",
+        "topicId": "calcab-2-7",
+        "term": "Natural exponential function",
+        "definition": "f(x) = eˣ, the function whose derivative is itself."
+      },
+      {
+        "id": "calcab-2-7-natural-logarithm",
+        "topicId": "calcab-2-7",
+        "term": "Natural logarithm",
+        "definition": "f(x) = ln x, the inverse of eˣ, with derivative 1/x for x > 0."
+      }
+    ],
+    "sections": [
+      {
+        "id": "four-derivatives",
+        "title": "Four rules to know by heart.",
+        "conceptTitle": "Four rules to know by heart.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "x is in radians for the trigonometric functions",
+            "columns": [
+              "f(x)",
+              "f′(x)"
+            ],
+            "rows": [
+              [
+                "sin x",
+                "cos x"
+              ],
+              [
+                "cos x",
+                "−sin x"
+              ],
+              [
+                "eˣ",
+                "eˣ"
+              ],
+              [
+                "ln x, for x > 0",
+                "1/x"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "You can see the first rule on a graph. Where sine rises fastest, at 0, cosine is 1. Where sine levels off, at π/2, cosine is 0."
+          },
+          {
+            "type": "graph",
+            "caption": "The slope of sin x is the height of cos x",
+            "alt": "The curve y = sin x with a tangent line at x = a, and the dashed curve y = cos x. A slider moves a. The height of the dashed curve at a equals the slope of the tangent line.",
+            "window": {
+              "x": [
+                -0.5,
+                6.8
+              ],
+              "y": [
+                -2,
+                2
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 1.5708,
+                  "label": "π/2"
+                },
+                {
+                  "at": 3.14159,
+                  "label": "π"
+                },
+                {
+                  "at": 4.71239,
+                  "label": "3π/2"
+                },
+                {
+                  "at": 6.28319,
+                  "label": "2π"
+                }
+              ],
+              "y": 1
+            },
+            "sliders": [
+              {
+                "name": "a",
+                "label": "a",
+                "min": 0,
+                "max": 6.2,
+                "step": 0.1,
+                "value": 2.5
+              }
+            ],
+            "functions": [
+              {
+                "expr": "sin(x)",
+                "label": "sin x",
+                "labelAt": 2.4,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "cos(x)",
+                "color": 4,
+                "dashed": true,
+                "label": "cos x",
+                "labelAt": 5.6,
+                "labelPosition": "nw"
+              },
+              {
+                "expr": "cos(a)*(x - a) + sin(a)",
+                "color": 2
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "a",
+                  "sin(a)"
+                ]
+              },
+              {
+                "at": [
+                  "a",
+                  "cos(a)"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The minus sign belongs to cosine. Just after 0, cosine falls, so its slope is negative there, and −sin x is negative for 0 < x < π."
+          },
+          {
+            "type": "callout",
+            "title": "The power rule does not apply to eˣ",
+            "text": "In x³ the variable is the base. In eˣ the variable is the exponent. The derivative of eˣ is eˣ, not x·eˣ⁻¹."
+          },
+          {
+            "type": "paragraph",
+            "text": "Combine these with the rules of Topic 2.6. If f(x) = 3eˣ − 2 cos x + 7, then f′(x) = 3eˣ + 2 sin x."
+          },
+          {
+            "type": "paragraph",
+            "text": "Log properties can help. Since ln(5x) = ln 5 + ln x and ln 5 is a constant, the derivative of ln(5x) is 1/x."
+          },
+          {
+            "type": "sort",
+            "title": "Which rule?",
+            "prompt": "Decide what each function needs.",
+            "bins": [
+              "Power rule",
+              "Its own rule",
+              "Constant, so the derivative is 0"
+            ],
+            "items": [
+              {
+                "text": "x⁵",
+                "bin": 0,
+                "why": "The base is the variable, and the exponent is constant."
+              },
+              {
+                "text": "eˣ",
+                "bin": 1,
+                "why": "The exponent is the variable."
+              },
+              {
+                "text": "e⁵",
+                "bin": 2,
+                "why": "There is no variable. It is a number near 148."
+              },
+              {
+                "text": "1/x",
+                "bin": 0,
+                "why": "This is x⁻¹, with derivative −1/x²."
+              },
+              {
+                "text": "ln x",
+                "bin": 1,
+                "why": "Its derivative is 1/x."
+              },
+              {
+                "text": "ln 5",
+                "bin": 2,
+                "why": "This is a number near 1.6."
+              }
+            ]
+          }
+        ],
+        "takeaway": "(sin x)′ = cos x, (cos x)′ = −sin x, (eˣ)′ = eˣ, and (ln x)′ = 1/x."
+      },
+      {
+        "id": "limits-in-disguise",
+        "title": "Recognize a derivative inside a limit.",
+        "conceptTitle": "Recognize a derivative inside a limit.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Consider lim h→0 (sin(π + h) − sin π)/h. You could expand it with an identity, but it already has the form (f(a + h) − f(a))/h, with f(x) = sin x and a = π. Its value is f′(π) = cos π = −1."
+          },
+          {
+            "type": "paragraph",
+            "text": "The other form of the definition can hide too. lim x→e (ln x − 1)/(x − e) is f′(e) for f(x) = ln x, because ln e = 1. Its value is 1/e."
+          },
+          {
+            "type": "callout",
+            "title": "Three questions to ask",
+            "text": "What is f? What is a? Is the number being subtracted really f(a)? If so, the limit is f′(a)."
+          }
+        ],
+        "takeaway": "If a limit matches the definition, evaluate it with a derivative rule."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Common mistake",
+        "title": "Check that the mode is radians",
+        "body": "The rule (sin x)′ = cos x is true only when x is in radians. On the calculator sections, set radian mode before you begin.",
+        "transferQuestion": "Evaluate lim h→0 (e^(2 + h) − e²)/h.",
+        "feedback": "It is f′(2) for f(x) = eˣ, so its value is e²."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "Four derivatives to know by heart, and how to spot a derivative hiding inside a limit.",
+    "minutes": 9,
+    "learningGoals": [
+      "FUN-3.A Calculate derivatives of familiar functions.",
+      "LIM-3.A Interpret a limit as a definition of a derivative."
+    ],
+    "bigIdea": "Sine and cosine are each other’s derivatives up to a sign, eˣ is its own derivative, and the derivative of ln x is 1/x.",
+    "context": "The power rule covers a variable raised to a constant. These functions need rules of their own."
+  },
+  "bankPath": "calcab/banks/calcab-2-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Calculus Unit 2 overview",
+      "url": "https://fiveable.me/ap-calc/unit-2",
+      "note": "Checked for common mistakes, such as multiplying the derivatives of a product."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Calculus AB Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of all 10 topics."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,441 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 and 2 are ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-2",
+    "courseId": "calcbc",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcbc-2-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-1",
+            "questionIds": [
+              "calcbc-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-10",
+            "questionIds": [
+              "calcbc-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcbc-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcbc-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcbc-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcbc-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcbc-2-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-2-1",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Defining Average and Instantaneous Rates of Change at a Point",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+  },
+  "framework": null,
+  "contentRevision": "82042322856690ff",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-2-1",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Defining Average and Instantaneous Rates of Change at a Point",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-2-1-difference-quotient",
+        "topicId": "calcbc-2-1",
+        "term": "Difference quotient",
+        "definition": "The change in a function’s output divided by the change in its input."
+      },
+      {
+        "id": "calcbc-2-1-average-rate-of-change",
+        "topicId": "calcbc-2-1",
+        "term": "Average rate of change",
+        "definition": "The difference quotient over an interval, equal to the slope of a secant line."
+      },
+      {
+        "id": "calcbc-2-1-instantaneous-rate-of-change",
+        "topicId": "calcbc-2-1",
+        "term": "Instantaneous rate of change",
+        "definition": "The limit of average rates of change as the interval shrinks to a single point."
+      },
+      {
+        "id": "calcbc-2-1-secant-line",
+        "topicId": "calcbc-2-1",
+        "term": "Secant line",
+        "definition": "A line through two points on a graph."
+      }
+    ],
+    "sections": [
+      {
+        "id": "average-rate",
+        "title": "A difference quotient gives an average rate.",
+        "conceptTitle": "A difference quotient gives an average rate.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The average rate of change of f over an interval is the change in output divided by the change in input. That fraction is called a difference quotient."
+          },
+          {
+            "type": "table",
+            "caption": "Two ways to write the same idea",
+            "columns": [
+              "Interval",
+              "Difference quotient"
+            ],
+            "rows": [
+              [
+                "From a to a + h",
+                "(f(a + h) − f(a))/h"
+              ],
+              [
+                "From a to x",
+                "(f(x) − f(a))/(x − a)"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In the first form, h is the width of the interval. In the second, the width is x − a. Setting x = a + h changes one into the other."
+          },
+          {
+            "type": "paragraph",
+            "text": "Let f(x) = x² + 1. From x = 1 to x = 4, the outputs go from 2 to 17, so the average rate is (17 − 2)/(4 − 1) = 5. On a graph, 5 is the slope of the secant line through (1, 2) and (4, 17)."
+          },
+          {
+            "type": "callout",
+            "title": "Units come along",
+            "text": "A rate has output units per input unit. If f is in meters and x is in seconds, the average rate is in meters per second."
+          }
+        ],
+        "takeaway": "Average rate of change = change in output ÷ change in input = slope of the secant line."
+      },
+      {
+        "id": "instantaneous-rate",
+        "title": "Let the interval shrink.",
+        "conceptTitle": "Let the interval shrink.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The instantaneous rate of change of f at x = a is the limit of those difference quotients, if the limit exists. It is written f′(a), read “f prime of a.”"
+          },
+          {
+            "type": "graph",
+            "caption": "Shrink h and watch the secant line settle",
+            "alt": "The parabola y = x² with a line through the fixed point (1, 1) and a second point at x = 1 + h. As h shrinks to 0, the slope of the line approaches 2.",
+            "window": {
+              "x": [
+                -2,
+                4
+              ],
+              "y": [
+                -3,
+                10
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "sliders": [
+              {
+                "name": "h",
+                "label": "h, the width",
+                "min": 0,
+                "max": 2,
+                "step": 0.1,
+                "value": 2
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x^2",
+                "label": "f(x) = x²",
+                "labelAt": -1.7,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "(2 + h)*(x - 1) + 1",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "label": "(1, 1)",
+                "position": "se"
+              },
+              {
+                "at": [
+                  "1 + h",
+                  "(1 + h)^2"
+                ],
+                "label": "slope {2 + h}",
+                "position": "w"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "You cannot set h = 0 in the difference quotient itself, because it becomes 0/0. Simplify first and then take the limit, as in Topic 1.6."
+          },
+          {
+            "type": "order",
+            "title": "Find f′(2) for f(x) = x² − 3x",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Write the limit: lim h→0 (f(2 + h) − f(2))/h",
+              "Substitute: ((2 + h)² − 3(2 + h) − (−2))/h",
+              "Expand: (4 + 4h + h² − 6 − 3h + 2)/h",
+              "Combine: (h + h²)/h",
+              "Cancel h: 1 + h",
+              "Take the limit: f′(2) = 1"
+            ],
+            "why": "Every term without an h cancels in the numerator. If yours do not, check f(2 + h) and f(2)."
+          }
+        ],
+        "takeaway": "f′(a) = lim h→0 (f(a + h) − f(a))/h = lim x→a (f(x) − f(a))/(x − a)."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Common mistake",
+        "title": "Substitute for every x",
+        "body": "f(2 + h) means that 2 + h replaces each x in the formula. It does not mean f(2) + h. For f(x) = x², f(2 + h) = (2 + h)² = 4 + 4h + h².",
+        "transferQuestion": "The temperature of a cup of tea falls from 90°C to 66°C in 8 minutes. What is the average rate of change, with units?",
+        "feedback": "(66 − 90)/8 = −3 degrees Celsius per minute."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "How to measure change over an interval, and how a limit turns that into change at one instant.",
+    "minutes": 10,
+    "learningGoals": [
+      "CHA-2.A Determine average rates of change using difference quotients.",
+      "CHA-2.B Represent the derivative of a function as the limit of a difference quotient."
+    ],
+    "bigIdea": "An average rate of change is the slope of a secant line. Its limit, as the interval shrinks to a point, is the instantaneous rate of change.",
+    "context": "Unit 1 opened by asking whether change can happen at an instant. You now have limits, so you can answer with a definition."
+  },
+  "bankPath": "calcbc/banks/calcbc-2-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Calculus Unit 2 overview",
+      "url": "https://fiveable.me/ap-calc/unit-2",
+      "note": "Checked for common mistakes, such as multiplying the derivatives of a product."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Calculus AB Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of all 10 topics."
+    }
+  ],
+  "assets": {}
+}

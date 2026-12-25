@@ -4,13 +4,13 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 and 2 are ready, and six more units are on the way.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
     "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks.",
-    "readyTopicCount": 16,
+    "readyTopicCount": 26,
     "previewTopics": [
       {
         "id": "calcab-1-1",
@@ -284,17 +284,187 @@
       "number": 2,
       "title": "Differentiation: Definition and Fundamental Properties",
       "period": "AP Exam weighting 10–15%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+      "quizzes": [
+        {
+          "id": "calcab-2-practice",
+          "courseId": "calcab",
+          "unitId": "calcab-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "calcab-2-6",
+              "questionIds": [
+                "calcab-2-6-q04"
+              ]
+            },
+            {
+              "topicId": "calcab-2-1",
+              "questionIds": [
+                "calcab-2-1-q06"
+              ]
+            },
+            {
+              "topicId": "calcab-2-8",
+              "questionIds": [
+                "calcab-2-8-q06"
+              ]
+            },
+            {
+              "topicId": "calcab-2-4",
+              "questionIds": [
+                "calcab-2-4-q05"
+              ]
+            },
+            {
+              "topicId": "calcab-2-7",
+              "questionIds": [
+                "calcab-2-7-q06"
+              ]
+            },
+            {
+              "topicId": "calcab-2-3",
+              "questionIds": [
+                "calcab-2-3-q07"
+              ]
+            },
+            {
+              "topicId": "calcab-2-9",
+              "questionIds": [
+                "calcab-2-9-q07"
+              ]
+            },
+            {
+              "topicId": "calcab-2-2",
+              "questionIds": [
+                "calcab-2-2-q08"
+              ]
+            },
+            {
+              "topicId": "calcab-2-5",
+              "questionIds": [
+                "calcab-2-5-q06"
+              ]
+            },
+            {
+              "topicId": "calcab-2-10",
+              "questionIds": [
+                "calcab-2-10-q08"
+              ]
+            },
+            {
+              "topicId": "calcab-2-4",
+              "questionIds": [
+                "calcab-2-4-q08"
+              ]
+            },
+            {
+              "topicId": "calcab-2-8",
+              "questionIds": [
+                "calcab-2-8-q07"
+              ]
+            },
+            {
+              "topicId": "calcab-2-3",
+              "questionIds": [
+                "calcab-2-3-q05"
+              ]
+            },
+            {
+              "topicId": "calcab-2-7",
+              "questionIds": [
+                "calcab-2-7-q08"
+              ]
+            },
+            {
+              "topicId": "calcab-2-9",
+              "questionIds": [
+                "calcab-2-9-q06"
+              ]
+            },
+            {
+              "topicId": "calcab-2-6",
+              "questionIds": [
+                "calcab-2-6-q06"
+              ]
+            },
+            {
+              "topicId": "calcab-2-5",
+              "questionIds": [
+                "calcab-2-5-q08"
+              ]
+            },
+            {
+              "topicId": "calcab-2-2",
+              "questionIds": [
+                "calcab-2-2-q04"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "calcab-2-1-quiz",
+          "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+        },
+        {
+          "id": "calcab-2-2-quiz",
+          "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+        },
+        {
+          "id": "calcab-2-3-quiz",
+          "title": "Estimating Derivatives of a Function at a Point topic quiz"
+        },
+        {
+          "id": "calcab-2-4-quiz",
+          "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+        },
+        {
+          "id": "calcab-2-5-quiz",
+          "title": "Applying the Power Rule topic quiz"
+        },
+        {
+          "id": "calcab-2-6-quiz",
+          "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+        },
+        {
+          "id": "calcab-2-7-quiz",
+          "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+        },
+        {
+          "id": "calcab-2-8-quiz",
+          "title": "The Product Rule topic quiz"
+        },
+        {
+          "id": "calcab-2-9-quiz",
+          "title": "The Quotient Rule topic quiz"
+        },
+        {
+          "id": "calcab-2-10-quiz",
+          "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+        }
+      ],
+      "topicCount": 10,
+      "firstTopic": {
+        "id": "calcab-2-1",
+        "courseId": "calcab",
+        "unitId": "calcab-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+      },
       "hasGuide": false,
       "writingQuizzes": []
     },

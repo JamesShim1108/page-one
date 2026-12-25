@@ -1,0 +1,482 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-2",
+    "courseId": "calcab",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcab-2-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-2-1",
+            "questionIds": [
+              "calcab-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-10",
+            "questionIds": [
+              "calcab-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcab-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcab-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcab-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcab-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcab-2-1",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-2-5",
+    "courseId": "calcab",
+    "unitId": "calcab-2",
+    "order": 5,
+    "code": "2.5",
+    "title": "Applying the Power Rule",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "One rule that differentiates every power of x, once it is written as a power."
+  },
+  "framework": null,
+  "contentRevision": "12c7144e230e348c",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-2-5",
+    "courseId": "calcab",
+    "unitId": "calcab-2",
+    "order": 5,
+    "code": "2.5",
+    "title": "Applying the Power Rule",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-2-5-power-rule",
+        "topicId": "calcab-2-5",
+        "term": "Power rule",
+        "definition": "d/dx [xʳ] = r·xʳ⁻¹ for any real number r."
+      },
+      {
+        "id": "calcab-2-5-power-function",
+        "topicId": "calcab-2-5",
+        "term": "Power function",
+        "definition": "A function of the form f(x) = xʳ, with a constant exponent."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-pattern",
+        "title": "Bring down the exponent, then subtract 1.",
+        "conceptTitle": "Bring down the exponent, then subtract 1.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Derivatives found from the definition",
+            "columns": [
+              "f(x)",
+              "f′(x)"
+            ],
+            "rows": [
+              [
+                "x",
+                "1"
+              ],
+              [
+                "x²",
+                "2x"
+              ],
+              [
+                "x³",
+                "3x²"
+              ],
+              [
+                "x⁴",
+                "4x³"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The power rule says d/dx [xʳ] = r·xʳ⁻¹. It works for any real number r, including negatives and fractions."
+          },
+          {
+            "type": "paragraph",
+            "text": "Why does it work for a whole number n? Expand (x + h)ⁿ = xⁿ + n·xⁿ⁻¹h + (terms with h² or more). Subtract xⁿ and divide by h. As h → 0, only n·xⁿ⁻¹ is left."
+          },
+          {
+            "type": "graph",
+            "caption": "The slope of x³ is the height of 3x²",
+            "alt": "The curve y = x³ with a tangent line at x = a, and the dashed curve y = 3x². A slider moves a. The height of the dashed curve at a equals the slope of the tangent line.",
+            "window": {
+              "x": [
+                -2.5,
+                2.5
+              ],
+              "y": [
+                -6,
+                9
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "sliders": [
+              {
+                "name": "a",
+                "label": "a",
+                "min": -1.5,
+                "max": 1.5,
+                "step": 0.5,
+                "value": 1
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x^3",
+                "label": "x³",
+                "labelAt": 1.8,
+                "labelPosition": "se"
+              },
+              {
+                "expr": "3x^2",
+                "color": 4,
+                "dashed": true,
+                "label": "3x²",
+                "labelAt": -1.5,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "3*a^2*(x - a) + a^3",
+                "color": 2
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "a",
+                  "a^3"
+                ],
+                "label": "slope {3*a^2}",
+                "position": "se"
+              },
+              {
+                "at": [
+                  "a",
+                  "3*a^2"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "A number is not a power of x",
+            "text": "π³ is a constant. Its graph is a horizontal line, so its derivative is 0, not 3π²."
+          }
+        ],
+        "takeaway": "d/dx [xʳ] = r·xʳ⁻¹ for any real number r."
+      },
+      {
+        "id": "rewrite-first",
+        "title": "Rewrite roots and fractions as powers.",
+        "conceptTitle": "Rewrite roots and fractions as powers.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Rewrite, differentiate, rewrite back",
+            "columns": [
+              "f(x)",
+              "As a power",
+              "f′(x) by the rule",
+              "Without negative exponents"
+            ],
+            "rows": [
+              [
+                "1/x³",
+                "x⁻³",
+                "−3x⁻⁴",
+                "−3/x⁴"
+              ],
+              [
+                "√x",
+                "x^(1/2)",
+                "(1/2)x^(−1/2)",
+                "1/(2√x)"
+              ],
+              [
+                "1/√x",
+                "x^(−1/2)",
+                "(−1/2)x^(−3/2)",
+                "−1/(2x√x)"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Subtracting 1 from a negative exponent makes it more negative: −3 − 1 = −4. For a fraction, 1/2 − 1 = −1/2."
+          },
+          {
+            "type": "sort",
+            "title": "Which power?",
+            "prompt": "Match each expression to its exponent when written as xʳ.",
+            "bins": [
+              "r = −2",
+              "r = 2/3",
+              "r = 3/2",
+              "r = −1/2"
+            ],
+            "items": [
+              {
+                "text": "1/x²",
+                "bin": 0,
+                "why": "A power in the denominator has a negative exponent."
+              },
+              {
+                "text": "The cube root of x²",
+                "bin": 1,
+                "why": "The root is the denominator of the exponent."
+              },
+              {
+                "text": "x√x",
+                "bin": 2,
+                "why": "x¹ · x^(1/2) = x^(3/2)."
+              },
+              {
+                "text": "1/√x",
+                "bin": 3,
+                "why": "√x is x^(1/2), and it is in the denominator."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Write it as xʳ before you use the rule."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Use the rule to finish a limit",
+        "body": "lim h→0 ((2 + h)⁵ − 32)/h looks like a long expansion. It is the definition of f′(2) for f(x) = x⁵, so its value is 5(2)⁴ = 80.",
+        "transferQuestion": "Differentiate f(x) = 1/x⁵.",
+        "feedback": "f(x) = x⁻⁵, so f′(x) = −5x⁻⁶ = −5/x⁶."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "One rule that differentiates every power of x, once it is written as a power.",
+    "minutes": 8,
+    "learningGoals": [
+      "FUN-3.A Calculate derivatives of familiar functions."
+    ],
+    "bigIdea": "To differentiate xʳ, bring the exponent down as a factor and subtract 1 from the exponent.",
+    "context": "You have used the definition to find derivatives such as 2x for x². The results follow a pattern, and the pattern saves you the limit."
+  },
+  "bankPath": "calcab/banks/calcab-2-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Calculus Unit 2 overview",
+      "url": "https://fiveable.me/ap-calc/unit-2",
+      "note": "Checked for common mistakes, such as multiplying the derivatives of a product."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Calculus AB Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of all 10 topics."
+    }
+  ],
+  "assets": {}
+}

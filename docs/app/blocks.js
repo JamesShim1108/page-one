@@ -149,8 +149,21 @@ export function renderBlocks(
     .join("\n");
 }
 
+// A phone fits about 42 characters across, counting the padding of each column as two.
+// Number tables usually fit. Tables with more columns of words scroll sideways.
+function tableScrolls(columns, rows) {
+  const longest = columns.map((column, index) =>
+    Math.max(
+      ...[column, ...rows.map((row) => row[index])].map(
+        (cell) => String(cell ?? "").length,
+      ),
+    ),
+  );
+  return columns.length > 3 && longest.reduce((sum, length) => sum + length + 2, 0) > 42;
+}
+
 export function renderTable({ caption, columns, rows }, renderText = esc) {
-  return `<div class="table-wrap content-table${columns.length > 3 ? " is-wide" : ""}" role="region" tabindex="0" aria-label="${esc(caption)}">
+  return `<div class="table-wrap content-table${tableScrolls(columns, rows) ? " is-wide" : ""}" role="region" tabindex="0" aria-label="${esc(caption)}">
     <table><caption>${esc(caption)}</caption>
       <thead><tr>${columns.map((column) => `<th scope="col">${esc(column)}</th>`).join("")}</tr></thead>
       <tbody>${rows

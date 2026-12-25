@@ -4,7 +4,7 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 and 2 are ready, and six more units are on the way.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
@@ -18,19 +18,300 @@
     "number": 2,
     "title": "Differentiation: Definition and Fundamental Properties",
     "period": "AP Exam weighting 10–15%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcab-2-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-2-1",
+            "questionIds": [
+              "calcab-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-10",
+            "questionIds": [
+              "calcab-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "calcab-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcab-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcab-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcab-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcab-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcab-2-1",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
     "hasGuide": false,
     "writingQuizzes": []
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "calcab-2-1",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    {
+      "id": "calcab-2-2",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 2,
+      "code": "2.2",
+      "title": "Defining the Derivative of a Function and Using Derivative Notation",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The derivative as a new function, the notations for it, and the tangent line that it describes."
+    },
+    {
+      "id": "calcab-2-3",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 3,
+      "code": "2.3",
+      "title": "Estimating Derivatives of a Function at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to estimate a derivative when you have a table, a graph, or a calculator instead of a formula."
+    },
+    {
+      "id": "calcab-2-4",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 4,
+      "code": "2.4",
+      "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Why a differentiable function must be continuous, and the ways a continuous function can fail to be differentiable."
+    },
+    {
+      "id": "calcab-2-5",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 5,
+      "code": "2.5",
+      "title": "Applying the Power Rule",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "One rule that differentiates every power of x, once it is written as a power."
+    },
+    {
+      "id": "calcab-2-6",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 6,
+      "code": "2.6",
+      "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to differentiate a polynomial term by term, and how to find lines and horizontal tangents from it."
+    },
+    {
+      "id": "calcab-2-7",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 7,
+      "code": "2.7",
+      "title": "Derivatives of cos x, sin x, eˣ, and ln x",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "Four derivatives to know by heart, and how to spot a derivative hiding inside a limit."
+    },
+    {
+      "id": "calcab-2-8",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 8,
+      "code": "2.8",
+      "title": "The Product Rule",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to differentiate two functions multiplied together, from formulas, tables, and graphs."
+    },
+    {
+      "id": "calcab-2-9",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 9,
+      "code": "2.9",
+      "title": "The Quotient Rule",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to differentiate one function divided by another, and when to rewrite instead."
+    },
+    {
+      "id": "calcab-2-10",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 10,
+      "code": "2.10",
+      "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The derivatives of tangent, cotangent, secant, and cosecant, and where they come from."
+    }
+  ]
 }

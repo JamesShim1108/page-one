@@ -1,0 +1,498 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-2",
+    "courseId": "calcab",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcab-2-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-2-1",
+            "questionIds": [
+              "calcab-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-10",
+            "questionIds": [
+              "calcab-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcab-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcab-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcab-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcab-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcab-2-1",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-2-10",
+    "courseId": "calcab",
+    "unitId": "calcab-2",
+    "order": 10,
+    "code": "2.10",
+    "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The derivatives of tangent, cotangent, secant, and cosecant, and where they come from."
+  },
+  "framework": null,
+  "contentRevision": "07bf6c81bac77abd",
+  "questions": [
+    {
+      "id": "calcab-2-10-q01",
+      "topicId": "calcab-2-10",
+      "concept": "derive-them",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If f(x) = tan x, what is f′(x)?",
+      "choices": [
+        "sec x tan x",
+        "−csc² x",
+        "sec² x",
+        "cot x"
+      ],
+      "correctAnswer": 2,
+      "explanation": "By the quotient rule on sin x/cos x, the derivative is 1/cos² x = sec² x.",
+      "choiceExplanations": [
+        "This is the derivative of sec x.",
+        "This is the derivative of cot x.",
+        "By the quotient rule on sin x/cos x, the derivative is 1/cos² x = sec² x.",
+        "Cotangent is the reciprocal of tangent and not its derivative."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Tangent goes to a square. Secant goes to a product with tangent.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-10-q02",
+      "topicId": "calcab-2-10",
+      "concept": "derive-them",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If f(x) = csc x, what is f′(x)?",
+      "choices": [
+        "−csc x cot x",
+        "csc x cot x",
+        "−csc² x",
+        "sec x tan x"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The derivative of 1/sin x is −cos x/sin² x = −csc x cot x.",
+      "choiceExplanations": [
+        "The derivative of 1/sin x is −cos x/sin² x = −csc x cot x.",
+        "Functions that begin with co- have a minus sign in their derivatives.",
+        "This belongs to cot x.",
+        "This belongs to sec x."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Cosine, cotangent, and cosecant all bring a minus sign.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-10-q03",
+      "topicId": "calcab-2-10",
+      "concept": "use-them",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If f(x) = sec x, what is f′(π/3)?",
+      "choices": [
+        "4",
+        "2√3",
+        "2",
+        "√3/2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f′(x) = sec x tan x. sec(π/3) = 2 and tan(π/3) = √3, so f′(π/3) = 2√3.",
+      "choiceExplanations": [
+        "This is sec²(π/3), which belongs to tan x.",
+        "f′(x) = sec x tan x. sec(π/3) = 2 and tan(π/3) = √3, so f′(π/3) = 2√3.",
+        "This is f(π/3).",
+        "sec(π/3) is 1/cos(π/3) = 2, not 1/2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check which formula you recalled. sec² x is the derivative of tangent.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-10-q04",
+      "topicId": "calcab-2-10",
+      "concept": "use-them",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If f(x) = cot x, what is f′(π/4)?",
+      "choices": [
+        "1",
+        "2",
+        "−1/2",
+        "−2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "f′(x) = −csc² x. Since sin(π/4) = √2/2, csc²(π/4) = 2, and f′(π/4) = −2.",
+      "choiceExplanations": [
+        "This is f(π/4).",
+        "cot x falls between 0 and π, so its derivative is negative.",
+        "csc² x = 1/sin² x. Here sin²(π/4) = 1/2, so csc² is 2.",
+        "f′(x) = −csc² x. Since sin(π/4) = √2/2, csc²(π/4) = 2, and f′(π/4) = −2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The size is 2, and the minus sign comes from the co- in cotangent.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-10-q05",
+      "topicId": "calcab-2-10",
+      "concept": "derive-them",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A student applies the quotient rule to cot x = cos x/sin x. Which expression is the correct first line?",
+      "choices": [
+        "(−sin x · sin x − cos x · cos x)/sin² x",
+        "(−sin x · sin x + cos x · cos x)/sin² x",
+        "(cos x · cos x + sin x · sin x)/sin² x",
+        "−sin x/cos x"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f′g − fg′ = (−sin x)(sin x) − (cos x)(cos x). The numerator is −1, which gives −csc² x.",
+      "choiceExplanations": [
+        "f′g − fg′ = (−sin x)(sin x) − (cos x)(cos x). The numerator is −1, which gives −csc² x.",
+        "The second product must be subtracted, and the derivative of sin x is cos x.",
+        "The signs are reversed. The first product is (−sin x)(sin x).",
+        "This divides the derivatives of the two parts."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Only the first product contains a new minus sign. The subtraction supplies the second.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-10-q06",
+      "topicId": "calcab-2-10",
+      "concept": "use-them",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If y = x tan x, what is y′?",
+      "choices": [
+        "sec² x",
+        "tan x + sec² x",
+        "tan x + x sec² x",
+        "tan x − x sec² x"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f′g + fg′ = 1 · tan x + x · sec² x.",
+      "choiceExplanations": [
+        "This multiplies the derivatives, 1 and sec² x.",
+        "The second term keeps the factor x.",
+        "f′g + fg′ = 1 · tan x + x · sec² x.",
+        "The product rule adds its two terms."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "In the second term, x is the factor left alone, so it has to appear.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-10-q07",
+      "topicId": "calcab-2-10",
+      "concept": "use-them",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "What is lim h→0 (tan(π/4 + h) − 1)/h?",
+      "choices": [
+        "1",
+        "2",
+        "1/2",
+        "0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Since tan(π/4) = 1, this is f′(π/4) for f(x) = tan x. sec²(π/4) = 1/cos²(π/4) = 2.",
+      "choiceExplanations": [
+        "This is tan(π/4), the value being subtracted.",
+        "Since tan(π/4) = 1, this is f′(π/4) for f(x) = tan x. sec²(π/4) = 1/cos²(π/4) = 2.",
+        "This is cos²(π/4). The derivative is its reciprocal.",
+        "The numerator approaches 0, but so does h."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "sec² means divide by cos². It does not mean multiply.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-2-10-q08",
+      "topicId": "calcab-2-10",
+      "concept": "use-them",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "On the interval 0 < x < π/2, where does the tangent line to y = tan x have slope 4?",
+      "choices": [
+        "x = π/6",
+        "x = π/4",
+        "Nowhere on the interval",
+        "x = π/3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "sec² x = 4 means cos² x = 1/4, so cos x = 1/2 and x = π/3.",
+      "choiceExplanations": [
+        "sec²(π/6) = 4/3. The cosine must be 1/2 and not √3/2.",
+        "sec²(π/4) = 2.",
+        "sec² x takes every value greater than 1 on this interval.",
+        "sec² x = 4 means cos² x = 1/4, so cos x = 1/2 and x = π/3."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "sin(π/6) is 1/2, but this equation is about cosine.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-2-10-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "topicId": "calcab-2-10",
+      "title": "Topic 2.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-2-10-q01",
+        "calcab-2-10-q02",
+        "calcab-2-10-q03"
+      ]
+    },
+    {
+      "id": "calcab-2-10-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "topicId": "calcab-2-10",
+      "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-2-10-q04",
+        "calcab-2-10-q05",
+        "calcab-2-10-q06",
+        "calcab-2-10-q07",
+        "calcab-2-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "derive-them": {
+      "id": "derive-them",
+      "title": "Rewrite, then use the quotient rule.",
+      "section": "derive-them",
+      "topicId": "calcab-2-10"
+    },
+    "use-them": {
+      "id": "use-them",
+      "title": "Evaluate and combine.",
+      "section": "use-them",
+      "topicId": "calcab-2-10"
+    }
+  },
+  "assets": {}
+}

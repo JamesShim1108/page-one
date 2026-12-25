@@ -646,3 +646,9 @@
     display: none;
   }
 }
+
+.graph-figure figcaption,
+.lesson-figure figcaption,
+.content-table caption {
+  text-wrap: balance;
+}

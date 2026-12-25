@@ -1,0 +1,498 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 and 2 are ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-2",
+    "courseId": "calcbc",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcbc-2-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-1",
+            "questionIds": [
+              "calcbc-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-10",
+            "questionIds": [
+              "calcbc-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcbc-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcbc-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcbc-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcbc-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcbc-2-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-2-5",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 5,
+    "code": "2.5",
+    "title": "Applying the Power Rule",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "One rule that differentiates every power of x, once it is written as a power."
+  },
+  "framework": null,
+  "contentRevision": "6ac3227f7fdb71d7",
+  "questions": [
+    {
+      "id": "calcbc-2-5-q01",
+      "topicId": "calcbc-2-5",
+      "concept": "the-pattern",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If f(x) = x⁷, what is f′(x)?",
+      "choices": [
+        "6x⁷",
+        "7x⁷",
+        "7x⁶",
+        "x⁶"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Bring down 7 and subtract 1 from the exponent: 7x⁶.",
+      "choiceExplanations": [
+        "The new coefficient is the old exponent, 7, and the exponent drops to 6.",
+        "The exponent must also decrease by 1.",
+        "Bring down 7 and subtract 1 from the exponent: 7x⁶.",
+        "The exponent 7 must come down as a factor."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The rule has two parts: multiply by the exponent, and then lower it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-2-5-q02",
+      "topicId": "calcbc-2-5",
+      "concept": "rewrite-first",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If f(x) = 1/x³, what is f′(x)?",
+      "choices": [
+        "−3/x⁴",
+        "−3/x²",
+        "1/(3x²)",
+        "3/x⁴"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f(x) = x⁻³, so f′(x) = −3x⁻⁴ = −3/x⁴.",
+      "choiceExplanations": [
+        "f(x) = x⁻³, so f′(x) = −3x⁻⁴ = −3/x⁴.",
+        "−3 − 1 = −4. Subtracting 1 makes the exponent more negative.",
+        "The rule applies to x⁻³, not to the denominator alone.",
+        "The exponent that comes down is −3, so the sign is negative."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Going down 1 from −3 gives −4, not −2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-2-5-q03",
+      "topicId": "calcbc-2-5",
+      "concept": "rewrite-first",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If f(x) = √x, what is f′(16)?",
+      "choices": [
+        "1/4",
+        "4",
+        "8",
+        "1/8"
+      ],
+      "correctAnswer": 3,
+      "explanation": "f′(x) = (1/2)x^(−1/2) = 1/(2√x), so f′(16) = 1/(2 · 4) = 1/8.",
+      "choiceExplanations": [
+        "f′(x) = 1/(2√x). The factor 1/2 is missing.",
+        "This is f(16).",
+        "This is 2√16, the reciprocal of the answer.",
+        "f′(x) = (1/2)x^(−1/2) = 1/(2√x), so f′(16) = 1/(2 · 4) = 1/8."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The exponent 1/2 comes down as a factor and stays in the answer.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-2-5-q04",
+      "topicId": "calcbc-2-5",
+      "concept": "the-pattern",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If f(x) = x^(5/3), what is f′(8)?",
+      "choices": [
+        "5/3",
+        "20/3",
+        "32/3",
+        "160/3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f′(x) = (5/3)x^(2/3). Since 8^(2/3) = 4, f′(8) = 20/3.",
+      "choiceExplanations": [
+        "This leaves out the factor 8^(2/3) = 4.",
+        "f′(x) = (5/3)x^(2/3). Since 8^(2/3) = 4, f′(8) = 20/3.",
+        "This is f(8)/3. The derivative needs both a new factor and a new exponent.",
+        "This multiplies by 5/3 but does not lower the exponent."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "After bringing 5/3 down, the exponent becomes 5/3 − 1 = 2/3.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-2-5-q05",
+      "topicId": "calcbc-2-5",
+      "concept": "rewrite-first",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If f(x) = 1/√x, what is f′(x)?",
+      "choices": [
+        "−1/(2x√x)",
+        "1/(2√x)",
+        "−1/(2√x)",
+        "−√x/2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f(x) = x^(−1/2), so f′(x) = −(1/2)x^(−3/2) = −1/(2x√x).",
+      "choiceExplanations": [
+        "f(x) = x^(−1/2), so f′(x) = −(1/2)x^(−3/2) = −1/(2x√x).",
+        "This is the derivative of √x and not of 1/√x.",
+        "The exponent −1/2 − 1 is −3/2, so the power of x is lower than this.",
+        "Subtracting 1 from −1/2 gives −3/2 and not 1/2."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The exponent has to move from −1/2 to −3/2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-2-5-q06",
+      "topicId": "calcbc-2-5",
+      "concept": "the-pattern",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "At which x-values does the graph of y = x³ have a tangent line with slope 12?",
+      "choices": [
+        "x = 4 only",
+        "x = 2 only",
+        "x = −2 and x = 2",
+        "x = −4 and x = 4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "y′ = 3x² = 12 gives x² = 4, so x = −2 or x = 2.",
+      "choiceExplanations": [
+        "This solves 3x = 12. The derivative is 3x².",
+        "x² = 4 has two solutions, and both have slope 12.",
+        "y′ = 3x² = 12 gives x² = 4, so x = −2 or x = 2.",
+        "3(4)² = 48. Divide by 3 and then take square roots."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "x³ rises on both sides of 0, so the same positive slope appears twice.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-2-5-q07",
+      "topicId": "calcbc-2-5",
+      "concept": "the-pattern",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If f(x) = π⁴, what is f′(x)?",
+      "choices": [
+        "4π³",
+        "π⁴",
+        "4π³ · x",
+        "0"
+      ],
+      "correctAnswer": 3,
+      "explanation": "π⁴ is a constant, about 97.4. A constant function has slope 0.",
+      "choiceExplanations": [
+        "The power rule needs a variable in the base. π is a number.",
+        "This would be true only if the function were its own derivative.",
+        "There is no x in the function to begin with.",
+        "π⁴ is a constant, about 97.4. A constant function has slope 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the variable. If there is none, the derivative is 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-2-5-q08",
+      "topicId": "calcbc-2-5",
+      "concept": "the-pattern",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "What is lim h→0 ((1 + h)¹⁰ − 1)/h?",
+      "choices": [
+        "0/0",
+        "10",
+        "1",
+        "9"
+      ],
+      "correctAnswer": 1,
+      "explanation": "This is f′(1) for f(x) = x¹⁰. Since f′(x) = 10x⁹, the value is 10.",
+      "choiceExplanations": [
+        "This is what substitution gives. It means that there is more work to do.",
+        "This is f′(1) for f(x) = x¹⁰. Since f′(x) = 10x⁹, the value is 10.",
+        "This is f(1) for f(x) = x¹⁰.",
+        "The exponent drops to 9, but the factor that comes down is 10."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The exponent comes down as a factor, so the 10 survives when 1 is substituted.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-2-5-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-2",
+      "topicId": "calcbc-2-5",
+      "title": "Topic 2.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-2-5-q01",
+        "calcbc-2-5-q02",
+        "calcbc-2-5-q03"
+      ]
+    },
+    {
+      "id": "calcbc-2-5-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-2",
+      "topicId": "calcbc-2-5",
+      "title": "Applying the Power Rule topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-2-5-q04",
+        "calcbc-2-5-q05",
+        "calcbc-2-5-q06",
+        "calcbc-2-5-q07",
+        "calcbc-2-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-pattern": {
+      "id": "the-pattern",
+      "title": "Bring down the exponent, then subtract 1.",
+      "section": "the-pattern",
+      "topicId": "calcbc-2-5"
+    },
+    "rewrite-first": {
+      "id": "rewrite-first",
+      "title": "Rewrite roots and fractions as powers.",
+      "section": "rewrite-first",
+      "topicId": "calcbc-2-5"
+    }
+  },
+  "assets": {}
+}

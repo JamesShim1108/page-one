@@ -1,0 +1,466 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 and 2 are ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-2",
+    "courseId": "calcbc",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcbc-2-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-1",
+            "questionIds": [
+              "calcbc-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-10",
+            "questionIds": [
+              "calcbc-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcbc-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcbc-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcbc-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcbc-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcbc-2-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-2-10",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 10,
+    "code": "2.10",
+    "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The derivatives of tangent, cotangent, secant, and cosecant, and where they come from."
+  },
+  "framework": null,
+  "contentRevision": "bed08980c8e44572",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-2-10",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 10,
+    "code": "2.10",
+    "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-2-10-secant",
+        "topicId": "calcbc-2-10",
+        "term": "Secant",
+        "definition": "sec x = 1/cos x."
+      },
+      {
+        "id": "calcbc-2-10-cosecant",
+        "topicId": "calcbc-2-10",
+        "term": "Cosecant",
+        "definition": "csc x = 1/sin x."
+      },
+      {
+        "id": "calcbc-2-10-cotangent",
+        "topicId": "calcbc-2-10",
+        "term": "Cotangent",
+        "definition": "cot x = cos x/sin x."
+      }
+    ],
+    "sections": [
+      {
+        "id": "derive-them",
+        "title": "Rewrite, then use the quotient rule.",
+        "conceptTitle": "Rewrite, then use the quotient rule.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Tangent is sin x/cos x, cotangent is cos x/sin x, secant is 1/cos x, and cosecant is 1/sin x."
+          },
+          {
+            "type": "order",
+            "title": "Find the derivative of tan x",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Rewrite: tan x = sin x/cos x",
+              "Quotient rule: (cos x · cos x − sin x · (−sin x))/cos² x",
+              "Simplify: (cos² x + sin² x)/cos² x",
+              "Use cos² x + sin² x = 1: 1/cos² x",
+              "Rewrite: sec² x"
+            ],
+            "why": "The derivative of cosine brings a minus sign, which turns the subtraction into addition."
+          },
+          {
+            "type": "table",
+            "caption": "The other four derivatives",
+            "columns": [
+              "f(x)",
+              "f′(x)"
+            ],
+            "rows": [
+              [
+                "tan x",
+                "sec² x"
+              ],
+              [
+                "cot x",
+                "−csc² x"
+              ],
+              [
+                "sec x",
+                "sec x tan x"
+              ],
+              [
+                "csc x",
+                "−csc x cot x"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "The co- functions are negative",
+            "text": "Cosine, cotangent, and cosecant all have a minus sign in their derivatives. The pairs also match: change tan to cot and sec to csc, and add the minus sign."
+          },
+          {
+            "type": "sort",
+            "title": "Positive or negative form?",
+            "prompt": "Does the derivative formula begin with a minus sign?",
+            "bins": [
+              "No minus sign",
+              "Minus sign"
+            ],
+            "items": [
+              {
+                "text": "sec x",
+                "bin": 0,
+                "why": "(sec x)′ = sec x tan x."
+              },
+              {
+                "text": "cot x",
+                "bin": 1,
+                "why": "(cot x)′ = −csc² x."
+              },
+              {
+                "text": "tan x",
+                "bin": 0,
+                "why": "(tan x)′ = sec² x."
+              },
+              {
+                "text": "csc x",
+                "bin": 1,
+                "why": "(csc x)′ = −csc x cot x."
+              },
+              {
+                "text": "cos x",
+                "bin": 1,
+                "why": "(cos x)′ = −sin x."
+              }
+            ]
+          }
+        ],
+        "takeaway": "tan → sec², cot → −csc², sec → sec tan, csc → −csc cot."
+      },
+      {
+        "id": "use-them",
+        "title": "Evaluate and combine.",
+        "conceptTitle": "Evaluate and combine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To evaluate, return to sine and cosine if you need to. For f(x) = sec x, f′(π/3) = sec(π/3) tan(π/3) = 2√3, because cos(π/3) = 1/2 and tan(π/3) = √3."
+          },
+          {
+            "type": "graph",
+            "caption": "The slope of tan x is never less than 1",
+            "alt": "One branch of y = tan x between vertical asymptotes at −π/2 and π/2, with its tangent line at x = 0, which has slope 1.",
+            "window": {
+              "x": [
+                -1.8,
+                1.8
+              ],
+              "y": [
+                -5,
+                5
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": -1.5708,
+                  "label": "−π/2"
+                },
+                {
+                  "at": 1.5708,
+                  "label": "π/2"
+                }
+              ],
+              "y": 1
+            },
+            "functions": [
+              {
+                "expr": "tan(x)",
+                "domain": [
+                  -1.5,
+                  1.5
+                ],
+                "label": "tan x",
+                "labelAt": 1.15,
+                "labelPosition": "nw"
+              },
+              {
+                "expr": "x",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "asymptotes": [
+              {
+                "x": -1.5708
+              },
+              {
+                "x": 1.5708
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Since cos² x is at most 1, sec² x = 1/cos² x is at least 1. So tangent rises everywhere it is defined."
+          },
+          {
+            "type": "paragraph",
+            "text": "These rules combine with the others. By the product rule, the derivative of x tan x is tan x + x sec² x."
+          }
+        ],
+        "takeaway": "Convert to sine and cosine when a value is unfamiliar."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Study tip",
+        "title": "Know them, and know how to rebuild them",
+        "body": "The AP Exam gives no formula sheet. Practice recalling the table, and practice deriving one line of it, so that a gap in memory costs you thirty seconds and not the question.",
+        "transferQuestion": "Derive the derivative of sec x from 1/cos x.",
+        "feedback": "(0 · cos x − 1 · (−sin x))/cos² x = sin x/cos² x = (1/cos x)(sin x/cos x) = sec x tan x."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "The derivatives of tangent, cotangent, secant, and cosecant, and where they come from.",
+    "minutes": 8,
+    "learningGoals": [
+      "FUN-3.B Calculate derivatives of products and quotients of differentiable functions."
+    ],
+    "bigIdea": "Rewrite the other four trigonometric functions with sine and cosine, and the quotient rule does the rest.",
+    "context": "You know the derivatives of sine and cosine, and you know the quotient rule. This topic puts them together."
+  },
+  "bankPath": "calcbc/banks/calcbc-2-10.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Calculus Unit 2 overview",
+      "url": "https://fiveable.me/ap-calc/unit-2",
+      "note": "Checked for common mistakes, such as multiplying the derivatives of a product."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Calculus AB Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of all 10 topics."
+    }
+  ],
+  "assets": {}
+}

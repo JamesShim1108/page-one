@@ -1,0 +1,429 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-2",
+    "courseId": "calcab",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcab-2-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-2-1",
+            "questionIds": [
+              "calcab-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-10",
+            "questionIds": [
+              "calcab-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcab-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcab-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcab-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcab-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcab-2-1",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-2-9",
+    "courseId": "calcab",
+    "unitId": "calcab-2",
+    "order": 9,
+    "code": "2.9",
+    "title": "The Quotient Rule",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How to differentiate one function divided by another, and when to rewrite instead."
+  },
+  "framework": null,
+  "contentRevision": "d988de12d14ec32b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-2-9",
+    "courseId": "calcab",
+    "unitId": "calcab-2",
+    "order": 9,
+    "code": "2.9",
+    "title": "The Quotient Rule",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-2-9-quotient-rule",
+        "topicId": "calcab-2-9",
+        "term": "Quotient rule",
+        "definition": "(f/g)′ = (f′g − fg′)/g², where g is not 0."
+      },
+      {
+        "id": "calcab-2-9-rational-function",
+        "topicId": "calcab-2-9",
+        "term": "Rational function",
+        "definition": "A quotient of two polynomials."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-rule",
+        "title": "Top derivative first, then subtract.",
+        "conceptTitle": "Top derivative first, then subtract.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If f and g are differentiable and g(x) ≠ 0, then d/dx [f(x)/g(x)] = (f′(x)g(x) − f(x)g′(x))/(g(x))²."
+          },
+          {
+            "type": "paragraph",
+            "text": "One way to remember it starts with the bottom: low times the derivative of high, minus high times the derivative of low, over low squared."
+          },
+          {
+            "type": "order",
+            "title": "Differentiate y = x/(x² + 4)",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Name the parts: f = x and g = x² + 4",
+              "Find both derivatives: f′ = 1 and g′ = 2x",
+              "Substitute: y′ = (1 · (x² + 4) − x · 2x)/(x² + 4)²",
+              "Simplify the numerator: y′ = (4 − x²)/(x² + 4)²"
+            ],
+            "why": "Put parentheses around g in the first product. The subtraction applies to the whole second product."
+          },
+          {
+            "type": "graph",
+            "caption": "y = x/(x² + 4) has horizontal tangents at x = −2 and x = 2",
+            "alt": "A curve that falls to a low point at (−2, −1/4), rises through the origin to a high point at (2, 1/4), and then falls toward the x-axis.",
+            "window": {
+              "x": [
+                -8,
+                8
+              ],
+              "y": [
+                -0.5,
+                0.5
+              ]
+            },
+            "ticks": {
+              "x": 2,
+              "y": 0.25
+            },
+            "functions": [
+              {
+                "expr": "x/(x^2 + 4)"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  2,
+                  0.25
+                ],
+                "label": "(2, 1/4)",
+                "position": "n"
+              },
+              {
+                "at": [
+                  -2,
+                  -0.25
+                ],
+                "label": "(−2, −1/4)",
+                "position": "s"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A fraction is 0 when its numerator is 0 and its denominator is not. So y′ = 0 when 4 − x² = 0, at x = −2 and x = 2."
+          },
+          {
+            "type": "callout",
+            "title": "Two common errors",
+            "text": "Reversing the subtraction changes the sign of the answer. Forgetting to square the denominator changes its size. The square stays; you do not need to expand it."
+          }
+        ],
+        "takeaway": "(f/g)′ = (f′g − fg′)/g²."
+      },
+      {
+        "id": "rewrite-or-not",
+        "title": "Check whether you need it.",
+        "conceptTitle": "Check whether you need it.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The rule always works, but it is not always the shortest path. If the denominator is a constant, factor it out: (x² + 1)/5 has derivative 2x/5. If the denominator is a power of x, rewrite: 5/x⁴ = 5x⁻⁴ has derivative −20x⁻⁵."
+          },
+          {
+            "type": "sort",
+            "title": "Quotient rule or rewrite?",
+            "prompt": "Choose the shorter path for each function.",
+            "bins": [
+              "Rewrite first",
+              "Use the quotient rule"
+            ],
+            "items": [
+              {
+                "text": "(x³ − 2x)/7",
+                "bin": 0,
+                "why": "The denominator is a constant: multiply by 1/7."
+              },
+              {
+                "text": "9/x²",
+                "bin": 0,
+                "why": "This is 9x⁻²."
+              },
+              {
+                "text": "x²/(x + 1)",
+                "bin": 1,
+                "why": "The denominator has two terms, so it does not split."
+              },
+              {
+                "text": "(x⁴ + 3x)/x",
+                "bin": 0,
+                "why": "Divide each term by x."
+              },
+              {
+                "text": "(sin x)/x",
+                "bin": 1,
+                "why": "No algebra removes this quotient."
+              }
+            ]
+          }
+        ],
+        "takeaway": "One term or a constant on the bottom: rewrite. Otherwise, use the rule."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Common mistake",
+        "title": "Do not divide the derivatives",
+        "body": "(f/g)′ is not f′/g′. For x³/x = x², the derivative is 2x, but f′/g′ would give 3x². (Topic 4.7 divides derivatives for a different purpose: evaluating certain limits.)",
+        "transferQuestion": "Differentiate y = eˣ/x.",
+        "feedback": "y′ = (eˣ · x − eˣ · 1)/x² = eˣ(x − 1)/x²."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan-2",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "How to differentiate one function divided by another, and when to rewrite instead.",
+    "minutes": 9,
+    "learningGoals": [
+      "FUN-3.B Calculate derivatives of products and quotients of differentiable functions."
+    ],
+    "bigIdea": "The quotient rule has a subtraction, so order matters, and it always divides by the square of the denominator.",
+    "context": "Rational functions and trigonometric ratios are quotients. This rule completes the basic toolkit."
+  },
+  "bankPath": "calcab/banks/calcab-2-9.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "khan-2",
+      "label": "Khan Academy: Quotient rule review",
+      "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-differentiation-1-new/ab-2-9/a/quotient-rule-review",
+      "note": "Checked for how the rule is stated and when to rewrite a quotient as a product."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Calculus Unit 2 overview",
+      "url": "https://fiveable.me/ap-calc/unit-2",
+      "note": "Checked for common mistakes, such as multiplying the derivatives of a product."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Calculus AB Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of all 10 topics."
+    }
+  ],
+  "assets": {}
+}

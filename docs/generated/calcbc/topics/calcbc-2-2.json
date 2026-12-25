@@ -1,0 +1,442 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 and 2 are ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-2",
+    "courseId": "calcbc",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcbc-2-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-1",
+            "questionIds": [
+              "calcbc-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-10",
+            "questionIds": [
+              "calcbc-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcbc-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcbc-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcbc-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcbc-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcbc-2-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-2-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Defining the Derivative of a Function and Using Derivative Notation",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "The derivative as a new function, the notations for it, and the tangent line that it describes."
+  },
+  "framework": null,
+  "contentRevision": "14ad8bf8f1dd63f7",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-2-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Defining the Derivative of a Function and Using Derivative Notation",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-2-2-derivative",
+        "topicId": "calcbc-2-2",
+        "term": "Derivative",
+        "definition": "The function f′ whose value at each input is the instantaneous rate of change of f there."
+      },
+      {
+        "id": "calcbc-2-2-tangent-line",
+        "topicId": "calcbc-2-2",
+        "term": "Tangent line",
+        "definition": "The line through (a, f(a)) with slope f′(a)."
+      },
+      {
+        "id": "calcbc-2-2-point-slope-form",
+        "topicId": "calcbc-2-2",
+        "term": "Point-slope form",
+        "definition": "The equation y − y₁ = m(x − x₁) of the line with slope m through (x₁, y₁)."
+      },
+      {
+        "id": "calcbc-2-2-leibniz-notation",
+        "topicId": "calcbc-2-2",
+        "term": "Leibniz notation",
+        "definition": "The notation dy/dx for the derivative of y with respect to x."
+      }
+    ],
+    "sections": [
+      {
+        "id": "derivative-function",
+        "title": "Leave x in, and get a function.",
+        "conceptTitle": "Leave x in, and get a function.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The derivative of f is the function f′(x) = lim h→0 (f(x + h) − f(x))/h, defined wherever the limit exists."
+          },
+          {
+            "type": "order",
+            "title": "Differentiate f(x) = x² + 5x from the definition",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "lim h→0 ((x + h)² + 5(x + h) − (x² + 5x))/h",
+              "lim h→0 (x² + 2xh + h² + 5x + 5h − x² − 5x)/h",
+              "lim h→0 (2xh + h² + 5h)/h",
+              "lim h→0 (2x + h + 5)",
+              "f′(x) = 2x + 5"
+            ],
+            "why": "h goes to 0, but x stays. The answer is a formula in x."
+          },
+          {
+            "type": "paragraph",
+            "text": "Now f′(1) = 7 and f′(−3) = −1 take one substitution each, with no new limit."
+          },
+          {
+            "type": "table",
+            "caption": "Notation for the derivative of y = f(x)",
+            "columns": [
+              "Notation",
+              "Where it helps"
+            ],
+            "rows": [
+              [
+                "f′(x)",
+                "The function has a name. f′(3) is its value at 3."
+              ],
+              [
+                "y′",
+                "A short form when y is the output."
+              ],
+              [
+                "dy/dx",
+                "Shows both variables, so the units are easy to read."
+              ],
+              [
+                "d/dx [ ]",
+                "An instruction: differentiate what follows."
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "f(3) and f′(3) answer different questions",
+            "text": "f(3) is the height of the graph at x = 3. f′(3) is its slope there."
+          }
+        ],
+        "takeaway": "f′(x) = lim h→0 (f(x + h) − f(x))/h. Let h go to 0 and keep x."
+      },
+      {
+        "id": "tangent-line",
+        "title": "The derivative is the slope of the tangent line.",
+        "conceptTitle": "The derivative is the slope of the tangent line.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The line tangent to the graph of f at x = a passes through (a, f(a)) with slope f′(a). In point-slope form it is y − f(a) = f′(a)(x − a)."
+          },
+          {
+            "type": "graph",
+            "caption": "Slide the point of tangency along y = x²",
+            "alt": "The parabola y = x² with its tangent line at x = a. A slider moves a from −2 to 2. The slope of the line is 2a.",
+            "window": {
+              "x": [
+                -4,
+                4
+              ],
+              "y": [
+                -4,
+                7
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "sliders": [
+              {
+                "name": "a",
+                "label": "a",
+                "min": -2,
+                "max": 2,
+                "step": 0.5,
+                "value": 1
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x^2"
+              },
+              {
+                "expr": "2*a*(x - a) + a^2",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "a",
+                  "a^2"
+                ],
+                "label": "slope {2*a}",
+                "position": "se"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Find the tangent line to f(x) = x² + 5x at x = 1. The point is (1, 6), and the slope is f′(1) = 7. The line is y − 6 = 7(x − 1)."
+          },
+          {
+            "type": "callout",
+            "title": "The slope must be a number",
+            "text": "Evaluate f′ at a before you write the line. “y − 6 = (2x + 5)(x − 1)” is a parabola, not a tangent line."
+          },
+          {
+            "type": "paragraph",
+            "text": "You can stop at point-slope form. On the free-response section, answers do not need to be simplified unless the question says so, and each extra step is a chance for an error."
+          }
+        ],
+        "takeaway": "A tangent line needs two facts: the point (a, f(a)) and the slope f′(a)."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Read a tangent line backward",
+        "body": "If the tangent line at x = 2 is y = 3x − 1, then f′(2) is its slope, 3. The line and the curve also share the point at x = 2, so f(2) = 3(2) − 1 = 5.",
+        "transferQuestion": "lim h→0 ((5 + h)² − 25)/h is a derivative in disguise. Of which function, and where?",
+        "feedback": "It is f′(5) for f(x) = x². From f′(x) = 2x, its value is 10."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "The derivative as a new function, the notations for it, and the tangent line that it describes.",
+    "minutes": 11,
+    "learningGoals": [
+      "CHA-2.B Represent the derivative of a function as the limit of a difference quotient.",
+      "CHA-2.C Determine the equation of a line tangent to a curve at a given point."
+    ],
+    "bigIdea": "The derivative of f is a function that gives the slope of the graph of f at each input.",
+    "context": "In Topic 2.1 you found a rate at one input. Leaving the input as x gives the rate at every input in one calculation."
+  },
+  "bankPath": "calcbc/banks/calcbc-2-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Calculus Unit 2 overview",
+      "url": "https://fiveable.me/ap-calc/unit-2",
+      "note": "Checked for common mistakes, such as multiplying the derivatives of a product."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Calculus AB Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of all 10 topics."
+    }
+  ],
+  "assets": {}
+}

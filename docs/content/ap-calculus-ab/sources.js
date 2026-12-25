@@ -26,4 +26,22 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-calculus-ab-unit-1-cheat-sheet/",
     note: "Checked for coverage of all 16 topics.",
   },
+  {
+    id: "khan-2",
+    label: "Khan Academy: Quotient rule review",
+    url: "https://www.khanacademy.org/math/ap-calculus-ab/ab-differentiation-1-new/ab-2-9/a/quotient-rule-review",
+    note: "Checked for how the rule is stated and when to rewrite a quotient as a product.",
+  },
+  {
+    id: "fiveable-2",
+    label: "Fiveable: AP Calculus Unit 2 overview",
+    url: "https://fiveable.me/ap-calc/unit-2",
+    note: "Checked for common mistakes, such as multiplying the derivatives of a product.",
+  },
+  {
+    id: "albert-2",
+    label: "Albert: AP Calculus AB Unit 2 cheat sheet",
+    url: "https://www.albert.io/blog/ap-calculus-ab-unit-2-cheat-sheet/",
+    note: "Checked for coverage of all 10 topics.",
+  },
 ];

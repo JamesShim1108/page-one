@@ -1,0 +1,498 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 and 2 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-2",
+    "courseId": "calcab",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcab-2-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-2-1",
+            "questionIds": [
+              "calcab-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-10",
+            "questionIds": [
+              "calcab-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-4",
+            "questionIds": [
+              "calcab-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-8",
+            "questionIds": [
+              "calcab-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-2-3",
+            "questionIds": [
+              "calcab-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-2-7",
+            "questionIds": [
+              "calcab-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-9",
+            "questionIds": [
+              "calcab-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-6",
+            "questionIds": [
+              "calcab-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-2-5",
+            "questionIds": [
+              "calcab-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-2-2",
+            "questionIds": [
+              "calcab-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcab-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcab-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcab-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcab-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcab-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcab-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcab-2-1",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcab-2-6",
+    "courseId": "calcab",
+    "unitId": "calcab-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How to differentiate a polynomial term by term, and how to find lines and horizontal tangents from it."
+  },
+  "framework": null,
+  "contentRevision": "b518fed070586ea6",
+  "questions": [
+    {
+      "id": "calcab-2-6-q01",
+      "topicId": "calcab-2-6",
+      "concept": "term-by-term",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If f(x) = 4x³ − 5x + 9, what is f′(x)?",
+      "choices": [
+        "12x² − 5x",
+        "12x² − 5",
+        "12x² + 4",
+        "4x² − 5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Term by term: 4 · 3x² − 5 + 0 = 12x² − 5.",
+      "choiceExplanations": [
+        "The derivative of 5x is 5, with no x.",
+        "Term by term: 4 · 3x² − 5 + 0 = 12x² − 5.",
+        "The constant 9 has derivative 0, so it cannot combine with −5.",
+        "The exponent 3 must multiply the coefficient 4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "x is x¹, and lowering the exponent leaves x⁰ = 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-6-q02",
+      "topicId": "calcab-2-6",
+      "concept": "term-by-term",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If f(x) = 6√x, what is f′(x)?",
+      "choices": [
+        "3√x",
+        "6/√x",
+        "1/(2√x)",
+        "3/√x"
+      ],
+      "correctAnswer": 3,
+      "explanation": "f(x) = 6x^(1/2), so f′(x) = 6 · (1/2)x^(−1/2) = 3/√x.",
+      "choiceExplanations": [
+        "The exponent 1/2 must also decrease to −1/2.",
+        "The factor 1/2 is missing.",
+        "The coefficient 6 stays in the product.",
+        "f(x) = 6x^(1/2), so f′(x) = 6 · (1/2)x^(−1/2) = 3/√x."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "6 multiplies the derivative of √x, which is 1/(2√x).",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-6-q03",
+      "topicId": "calcab-2-6",
+      "concept": "term-by-term",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Let f(x) = (x³ + 2x)/x for x ≠ 0. What is f′(x)?",
+      "choices": [
+        "2x",
+        "3x² + 2",
+        "2x + 2",
+        "(3x² + 2)/x"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For x ≠ 0, f(x) = x² + 2, so f′(x) = 2x.",
+      "choiceExplanations": [
+        "For x ≠ 0, f(x) = x² + 2, so f′(x) = 2x.",
+        "This differentiates the numerator and ignores the denominator.",
+        "f(x) = x² + 2, and the derivative of 2 is 0.",
+        "This differentiates the numerator and leaves the denominator as it was."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Divide each term by x first. Then no quotient is left.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-6-q04",
+      "topicId": "calcab-2-6",
+      "concept": "term-by-term",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "f′(2) = 3 and g′(2) = −4. If h(x) = 2f(x) − 5g(x), what is h′(2)?",
+      "choices": [
+        "−14",
+        "−1",
+        "26",
+        "10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "h′(2) = 2f′(2) − 5g′(2) = 6 + 20 = 26.",
+      "choiceExplanations": [
+        "−5 times −4 is +20, not −20.",
+        "This adds 3 and −4 without the coefficients.",
+        "h′(2) = 2f′(2) − 5g′(2) = 6 + 20 = 26.",
+        "The first term is 2 · 3 = 6, and the second is 20."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Subtracting a negative adds.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-2-6-q05",
+      "topicId": "calcab-2-6",
+      "concept": "lines-and-horizontal-tangents",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "At which point does the graph of y = x² − 4x + 1 have a horizontal tangent line?",
+      "choices": [
+        "(2, −3)",
+        "(2, 0)",
+        "(4, 1)",
+        "(−2, 13)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "y′ = 2x − 4 = 0 at x = 2, where y = 4 − 8 + 1 = −3.",
+      "choiceExplanations": [
+        "y′ = 2x − 4 = 0 at x = 2, where y = 4 − 8 + 1 = −3.",
+        "0 is the slope at x = 2. The height comes from the original equation.",
+        "The slope at x = 4 is 4. This point has the same height as the y-intercept.",
+        "2x − 4 = 0 gives x = 2, not −2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Use y′ to find x, and then use y to find the height.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-6-q06",
+      "topicId": "calcab-2-6",
+      "concept": "lines-and-horizontal-tangents",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Which equation describes the line tangent to y = 2x³ − x² + 4 at x = 1?",
+      "choices": [
+        "y = 4x + 5",
+        "y = 5x",
+        "y = 6x − 1",
+        "y − 5 = 4(x − 1)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "y(1) = 5 and y′(1) = 6 − 2 = 4. In point-slope form, the line is y − 5 = 4(x − 1).",
+      "choiceExplanations": [
+        "5 is the height at x = 1 and not the y-intercept, which is 1.",
+        "This line passes through (1, 5), but its slope should be 4.",
+        "The slope is 6 − 2 = 4. The −x² term was left out.",
+        "y(1) = 5 and y′(1) = 6 − 2 = 4. In point-slope form, the line is y − 5 = 4(x − 1)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Start from point-slope form, so that the point goes in the right place.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-6-q07",
+      "topicId": "calcab-2-6",
+      "concept": "term-by-term",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "If f(x) = (2x − 1)², what is f′(3)?",
+      "choices": [
+        "10",
+        "20",
+        "25",
+        "24"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Expand: f(x) = 4x² − 4x + 1. Then f′(x) = 8x − 4, and f′(3) = 20.",
+      "choiceExplanations": [
+        "2(2x − 1) = 10 at x = 3, but expanding shows that the derivative is twice that.",
+        "Expand: f(x) = 4x² − 4x + 1. Then f′(x) = 8x − 4, and f′(3) = 20.",
+        "This is f(3).",
+        "The expansion has a middle term, −4x, whose derivative is −4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The power rule is for powers of x. Here the base is 2x − 1, so expand first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-2-6-q08",
+      "topicId": "calcab-2-6",
+      "concept": "term-by-term",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Let f(x) = ax² + bx. If f(1) = 5 and f′(1) = 8, what are a and b?",
+      "choices": [
+        "a = 4 and b = 1",
+        "a = 5 and b = 0",
+        "a = 3 and b = 2",
+        "a = 2 and b = 3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f(1) = a + b = 5 and f′(1) = 2a + b = 8. Subtracting gives a = 3, so b = 2.",
+      "choiceExplanations": [
+        "f′(1) = 2a + b would be 9.",
+        "f′(1) would be 10.",
+        "f(1) = a + b = 5 and f′(1) = 2a + b = 8. Subtracting gives a = 3, so b = 2.",
+        "The sum is 5, but f′(1) would be 7."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Both conditions have to hold. Check the slope as well as the height.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-2-6-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "topicId": "calcab-2-6",
+      "title": "Topic 2.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-2-6-q01",
+        "calcab-2-6-q02",
+        "calcab-2-6-q03"
+      ]
+    },
+    {
+      "id": "calcab-2-6-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-2",
+      "topicId": "calcab-2-6",
+      "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-2-6-q04",
+        "calcab-2-6-q05",
+        "calcab-2-6-q06",
+        "calcab-2-6-q07",
+        "calcab-2-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "term-by-term": {
+      "id": "term-by-term",
+      "title": "Four rules for combining.",
+      "section": "term-by-term",
+      "topicId": "calcab-2-6"
+    },
+    "lines-and-horizontal-tangents": {
+      "id": "lines-and-horizontal-tangents",
+      "title": "Put the derivative to work.",
+      "section": "lines-and-horizontal-tangents",
+      "topicId": "calcab-2-6"
+    }
+  },
+  "assets": {}
+}

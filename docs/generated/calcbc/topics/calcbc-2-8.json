@@ -1,0 +1,421 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 and 2 are ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-2",
+    "courseId": "calcbc",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcbc-2-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-1",
+            "questionIds": [
+              "calcbc-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-10",
+            "questionIds": [
+              "calcbc-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcbc-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcbc-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcbc-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcbc-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcbc-2-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-2-8",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 8,
+    "code": "2.8",
+    "title": "The Product Rule",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How to differentiate two functions multiplied together, from formulas, tables, and graphs."
+  },
+  "framework": null,
+  "contentRevision": "91a0937ec999b998",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-2-8",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 8,
+    "code": "2.8",
+    "title": "The Product Rule",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-2-8-product-rule",
+        "topicId": "calcbc-2-8",
+        "term": "Product rule",
+        "definition": "(fg)′ = f′g + fg′ for differentiable functions f and g."
+      },
+      {
+        "id": "calcbc-2-8-factor",
+        "topicId": "calcbc-2-8",
+        "term": "Factor",
+        "definition": "One of the expressions being multiplied."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-rule",
+        "title": "Take turns differentiating.",
+        "conceptTitle": "Take turns differentiating.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If f and g are differentiable, then d/dx [f(x)g(x)] = f′(x)g(x) + f(x)g′(x). Differentiate one factor and keep the other, then switch, and add."
+          },
+          {
+            "type": "paragraph",
+            "text": "Think of a rectangle with sides f and g. If both sides grow a little, the area gains one strip along each side. One strip is (change in f)·g, and the other is f·(change in g). The small corner where they meet is too small to matter in the limit."
+          },
+          {
+            "type": "order",
+            "title": "Differentiate y = x² sin x",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Name the factors: f = x² and g = sin x",
+              "Find both derivatives: f′ = 2x and g′ = cos x",
+              "Write the rule: f′g + fg′",
+              "Substitute: y′ = 2x sin x + x² cos x"
+            ],
+            "why": "Writing the four pieces first makes it hard to lose a term."
+          },
+          {
+            "type": "callout",
+            "title": "Not the product of the derivatives",
+            "text": "(fg)′ is not f′g′. Test it on x · x = x². The derivative is 2x, but 1 · 1 = 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "Factoring helps when you need zeros. For y = x·eˣ, y′ = eˣ + x·eˣ = eˣ(1 + x). Since eˣ is never 0, the only horizontal tangent is at x = −1."
+          }
+        ],
+        "takeaway": "(fg)′ = f′g + fg′."
+      },
+      {
+        "id": "tables-and-graphs",
+        "title": "Use the rule without formulas.",
+        "conceptTitle": "Use the rule without formulas.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Values of f, g, and their derivatives (practice data)",
+            "columns": [
+              "x",
+              "f(x)",
+              "f′(x)",
+              "g(x)",
+              "g′(x)"
+            ],
+            "rows": [
+              [
+                "1",
+                "4",
+                "3",
+                "2",
+                "−1"
+              ],
+              [
+                "2",
+                "7",
+                "2",
+                "1",
+                "−2"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Let p(x) = f(x)g(x). Then p′(1) = f′(1)g(1) + f(1)g′(1) = (3)(2) + (4)(−1) = 2."
+          },
+          {
+            "type": "paragraph",
+            "text": "From a graph, read heights for f and g, and read slopes for f′ and g′."
+          },
+          {
+            "type": "graph",
+            "caption": "Two linear graphs",
+            "alt": "The line f passes through (0, 1) and (4, 3). The line g passes through (0, 5) and (4, 1).",
+            "window": {
+              "x": [
+                -1,
+                6
+              ],
+              "y": [
+                -1,
+                6
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "functions": [
+              {
+                "expr": "0.5x + 1",
+                "label": "f",
+                "labelAt": 5,
+                "labelPosition": "n"
+              },
+              {
+                "expr": "5 - x",
+                "color": 2,
+                "dashed": true,
+                "label": "g",
+                "labelAt": 0.6,
+                "labelPosition": "ne"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "At x = 2, f(2) = 2 and g(2) = 3, with slopes 1/2 and −1. So (fg)′(2) = (1/2)(3) + (2)(−1) = −1/2."
+          }
+        ],
+        "takeaway": "Heights are values and slopes are derivatives. Use two of each."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Strategy",
+        "title": "Sometimes you can skip the rule",
+        "body": "If expanding is quick, expand. x²(x + 3) = x³ + 3x² has derivative 3x² + 6x. The product rule gives the same result: 2x(x + 3) + x². Doing both is a good check.",
+        "transferQuestion": "Differentiate y = x³ ln x.",
+        "feedback": "y′ = 3x² ln x + x³ · (1/x) = 3x² ln x + x²."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan-2",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "How to differentiate two functions multiplied together, from formulas, tables, and graphs.",
+    "minutes": 9,
+    "learningGoals": [
+      "FUN-3.B Calculate derivatives of products and quotients of differentiable functions."
+    ],
+    "bigIdea": "When both factors change, the product changes for two reasons, so its derivative has two terms.",
+    "context": "Topic 2.6 warned that products do not split like sums. Here is the rule that works."
+  },
+  "bankPath": "calcbc/banks/calcbc-2-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "khan-2",
+      "label": "Khan Academy: Quotient rule review",
+      "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-differentiation-1-new/ab-2-9/a/quotient-rule-review",
+      "note": "Checked for how the rule is stated and when to rewrite a quotient as a product."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Calculus Unit 2 overview",
+      "url": "https://fiveable.me/ap-calc/unit-2",
+      "note": "Checked for common mistakes, such as multiplying the derivatives of a product."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Calculus AB Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of all 10 topics."
+    }
+  ],
+  "assets": {}
+}

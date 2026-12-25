@@ -1,0 +1,453 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 and 2 are ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-2",
+    "courseId": "calcbc",
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "quizzes": [
+      {
+        "id": "calcbc-2-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-1",
+            "questionIds": [
+              "calcbc-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-10",
+            "questionIds": [
+              "calcbc-2-10-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-4",
+            "questionIds": [
+              "calcbc-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-8",
+            "questionIds": [
+              "calcbc-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-3",
+            "questionIds": [
+              "calcbc-2-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-7",
+            "questionIds": [
+              "calcbc-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-9",
+            "questionIds": [
+              "calcbc-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-6",
+            "questionIds": [
+              "calcbc-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-5",
+            "questionIds": [
+              "calcbc-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-2-2",
+            "questionIds": [
+              "calcbc-2-2-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-2-1-quiz",
+        "title": "Defining Average and Instantaneous Rates of Change at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-2-quiz",
+        "title": "Defining the Derivative of a Function and Using Derivative Notation topic quiz"
+      },
+      {
+        "id": "calcbc-2-3-quiz",
+        "title": "Estimating Derivatives of a Function at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-2-4-quiz",
+        "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist topic quiz"
+      },
+      {
+        "id": "calcbc-2-5-quiz",
+        "title": "Applying the Power Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-6-quiz",
+        "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple topic quiz"
+      },
+      {
+        "id": "calcbc-2-7-quiz",
+        "title": "Derivatives of cos x, sin x, eˣ, and ln x topic quiz"
+      },
+      {
+        "id": "calcbc-2-8-quiz",
+        "title": "The Product Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-9-quiz",
+        "title": "The Quotient Rule topic quiz"
+      },
+      {
+        "id": "calcbc-2-10-quiz",
+        "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "calcbc-2-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "How to measure change over an interval, and how a limit turns that into change at one instant."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-2-3",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Estimating Derivatives of a Function at a Point",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "How to estimate a derivative when you have a table, a graph, or a calculator instead of a formula."
+  },
+  "framework": null,
+  "contentRevision": "e3f0ca258cf47018",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-2-3",
+    "courseId": "calcbc",
+    "unitId": "calcbc-2",
+    "order": 3,
+    "code": "2.3",
+    "title": "Estimating Derivatives of a Function at a Point",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-2-3-symmetric-difference-quotient",
+        "topicId": "calcbc-2-3",
+        "term": "Symmetric difference quotient",
+        "definition": "(f(c + h) − f(c − h))/(2h), the slope between inputs equally far on each side of c."
+      },
+      {
+        "id": "calcbc-2-3-numerical-derivative",
+        "topicId": "calcbc-2-3",
+        "term": "Numerical derivative",
+        "definition": "A calculator’s estimate of a derivative at one input."
+      }
+    ],
+    "sections": [
+      {
+        "id": "from-a-table",
+        "title": "Use the closest values on both sides.",
+        "conceptTitle": "Use the closest values on both sides.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To estimate f′(c) from a table, choose the nearest inputs on each side of c and find the slope between them."
+          },
+          {
+            "type": "table",
+            "caption": "Water in a tank (practice data)",
+            "columns": [
+              "t (minutes)",
+              "0",
+              "3",
+              "5",
+              "9"
+            ],
+            "rows": [
+              [
+                "W(t) (liters)",
+                "40",
+                "52",
+                "58",
+                "66"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Estimate W′(4). The closest times around 4 are 3 and 5, so W′(4) ≈ (W(5) − W(3))/(5 − 3) = (58 − 52)/2 = 3 liters per minute."
+          },
+          {
+            "type": "paragraph",
+            "text": "Using 0 and 9 would average over the whole table and tell you less about t = 4."
+          },
+          {
+            "type": "callout",
+            "title": "Say what it means",
+            "text": "A full interpretation names the time, the quantity, the direction, and the units: “At t = 4 minutes, the amount of water in the tank is increasing at a rate of about 3 liters per minute.”"
+          },
+          {
+            "type": "sort",
+            "title": "Amount or rate?",
+            "prompt": "W is in liters and t is in minutes. Which does each sentence describe?",
+            "bins": [
+              "W(4)",
+              "W′(4)",
+              "W(5) − W(3)"
+            ],
+            "items": [
+              {
+                "text": "There are about 55 liters in the tank.",
+                "bin": 0,
+                "why": "This is an amount at one time."
+              },
+              {
+                "text": "This is what the gauge on the tank reads at t = 4.",
+                "bin": 0,
+                "why": "A gauge shows an amount and not how fast it changes."
+              },
+              {
+                "text": "The tank is gaining about 3 liters per minute.",
+                "bin": 1,
+                "why": "Liters per minute is a rate."
+              },
+              {
+                "text": "The tank gained 6 liters over 2 minutes.",
+                "bin": 2,
+                "why": "This is a change in the amount over an interval."
+              }
+            ]
+          }
+        ],
+        "takeaway": "f′(c) ≈ the slope between the closest table values on each side of c."
+      },
+      {
+        "id": "from-a-graph",
+        "title": "Draw the tangent line and count.",
+        "conceptTitle": "Draw the tangent line and count.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On a graph, sketch the tangent line at the point. Then choose two points on the line that are easy to read, and find rise over run."
+          },
+          {
+            "type": "graph",
+            "caption": "Tangent line to f at x = 2",
+            "alt": "A curve that rises to the point (2, 3) with a dashed tangent line there. The line also passes through (0, 1) and (4, 5).",
+            "window": {
+              "x": [
+                -1,
+                6
+              ],
+              "y": [
+                -1,
+                7
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "functions": [
+              {
+                "expr": "0.25*x^2 + 2",
+                "label": "f",
+                "labelAt": 3.9,
+                "labelPosition": "nw"
+              },
+              {
+                "expr": "x + 1",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  2,
+                  3
+                ],
+                "label": "(2, 3)",
+                "position": "nw"
+              },
+              {
+                "at": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "at": [
+                  4,
+                  5
+                ],
+                "label": "(4, 5)",
+                "position": "se"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The line passes through (0, 1) and (4, 5), so f′(2) ≈ (5 − 1)/(4 − 0) = 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "Direction gives a quick check. The derivative is positive where the graph rises, negative where it falls, and 0 where the tangent line is horizontal. A steeper graph means a larger absolute value."
+          },
+          {
+            "type": "callout",
+            "title": "On a calculator",
+            "text": "In the calculator sections, you may use the numerical derivative feature. Write what you computed, such as “f′(1.5) = 2.817,” and give three decimal places."
+          }
+        ],
+        "takeaway": "The slope of the curve at a point is the slope of the tangent line there."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Show the quotient",
+        "body": "When a free-response question asks you to approximate a derivative from a table, write the difference and the quotient with the numbers from the table, such as (58 − 52)/(5 − 3). An answer with no supporting work may not earn the point.",
+        "transferQuestion": "Use the tank table to estimate W′(7), with units.",
+        "feedback": "(66 − 58)/(9 − 5) = 2 liters per minute."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-2",
+      "albert-2"
+    ],
+    "summary": "How to estimate a derivative when you have a table, a graph, or a calculator instead of a formula.",
+    "minutes": 9,
+    "learningGoals": [
+      "CHA-2.D Estimate derivatives."
+    ],
+    "bigIdea": "Without a formula, the slope between two nearby points is the best estimate of the slope at a point.",
+    "context": "Measurements come as tables and graphs. This topic uses the difference quotient of Topic 2.1 without the limit."
+  },
+  "bankPath": "calcbc/banks/calcbc-2-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-2",
+      "label": "Fiveable: AP Calculus Unit 2 overview",
+      "url": "https://fiveable.me/ap-calc/unit-2",
+      "note": "Checked for common mistakes, such as multiplying the derivatives of a product."
+    },
+    {
+      "id": "albert-2",
+      "label": "Albert: AP Calculus AB Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of all 10 topics."
+    }
+  ],
+  "assets": {}
+}
