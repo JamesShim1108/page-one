@@ -1,0 +1,632 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-7",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Periodic Trends",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Why size, ionization energy, and electronegativity change across the periodic table, explained with Coulomb’s law."
+  },
+  "framework": null,
+  "contentRevision": "51f271c3cdaba8bf",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-1-7",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Periodic Trends",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-1-7-atomic-radius",
+        "topicId": "chem-1-7",
+        "term": "Atomic radius",
+        "definition": "A measure of the size of an atom."
+      },
+      {
+        "id": "chem-1-7-ionization-energy",
+        "topicId": "chem-1-7",
+        "term": "Ionization energy",
+        "definition": "The energy needed to remove an electron from an atom or ion in the gas phase."
+      },
+      {
+        "id": "chem-1-7-electronegativity",
+        "topicId": "chem-1-7",
+        "term": "Electronegativity",
+        "definition": "The ability of an atom to attract shared electrons in a bond."
+      },
+      {
+        "id": "chem-1-7-electron-affinity",
+        "topicId": "chem-1-7",
+        "term": "Electron affinity",
+        "definition": "The energy change when a neutral atom gains an electron."
+      },
+      {
+        "id": "chem-1-7-periodicity",
+        "topicId": "chem-1-7",
+        "term": "Periodicity",
+        "definition": "The repeating pattern of properties caused by repeating patterns of valence electrons."
+      }
+    ],
+    "sections": [
+      {
+        "id": "two-questions",
+        "title": "Two questions explain every trend.",
+        "conceptTitle": "Two questions explain every trend.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Across a period, protons are added, but electrons go into the same shell. Shielding by core electrons stays about the same, so the effective nuclear charge increases and pulls the valence electrons harder."
+          },
+          {
+            "type": "paragraph",
+            "text": "Down a group, a new shell is added each time. The valence electrons are farther from the nucleus and more shielded, so the attraction is weaker, even though there are more protons."
+          },
+          {
+            "type": "table",
+            "caption": "The two reasons",
+            "columns": [
+              "Direction",
+              "What changes",
+              "Attraction to valence electrons"
+            ],
+            "rows": [
+              [
+                "Across a period, left to right",
+                "More protons, same shell",
+                "Stronger"
+              ],
+              [
+                "Down a group",
+                "More shells, more shielding",
+                "Weaker"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Across: more protons, same shell, stronger pull. Down: more shells, weaker pull."
+      },
+      {
+        "id": "atomic-size",
+        "title": "Atoms and ions change size.",
+        "conceptTitle": "Atoms and ions change size.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A stronger pull draws electrons in. So atomic radius decreases across a period and increases down a group."
+          },
+          {
+            "type": "paragraph",
+            "text": "A cation is smaller than its atom. It has lost electrons, often a whole shell, so the ones that are left are held closer. An anion is larger than its atom. It has gained electrons, which repel each other, with no extra protons to hold them."
+          },
+          {
+            "type": "paragraph",
+            "text": "For ions with the same number of electrons, the one with more protons is smaller: O²⁻ is larger than F⁻, then Na⁺, then Mg²⁺."
+          },
+          {
+            "type": "sort",
+            "title": "Which is larger?",
+            "prompt": "Decide with charge and distance in mind.",
+            "bins": [
+              "The first",
+              "The second"
+            ],
+            "items": [
+              {
+                "text": "Na or Cl",
+                "bin": 0,
+                "why": "They are in the same period. Cl has more protons pulling on the same shell."
+              },
+              {
+                "text": "F or Br",
+                "bin": 1,
+                "why": "Br has two more shells."
+              },
+              {
+                "text": "K or K⁺",
+                "bin": 0,
+                "why": "K⁺ has lost its whole outer shell."
+              },
+              {
+                "text": "S or S²⁻",
+                "bin": 1,
+                "why": "The extra electrons repel each other, and there are no new protons."
+              },
+              {
+                "text": "O²⁻ or Mg²⁺",
+                "bin": 0,
+                "why": "Both have 10 electrons, and Mg²⁺ has more protons."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Stronger attraction means smaller. Cations shrink, and anions grow."
+      },
+      {
+        "id": "ionization-energy",
+        "title": "Ionization energy shows how tightly electrons are held.",
+        "conceptTitle": "Ionization energy shows how tightly electrons are held.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "First ionization energy is the energy needed to remove one electron from a neutral gaseous atom. It generally increases across a period and decreases down a group."
+          },
+          {
+            "type": "graph",
+            "caption": "First ionization energies of elements 3 to 11",
+            "alt": "A line graph that rises from lithium, dips at boron and at oxygen, peaks at neon, and drops sharply at sodium.",
+            "window": {
+              "x": [
+                2,
+                12
+              ],
+              "y": [
+                0,
+                2.4
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 3,
+                  "label": "Li"
+                },
+                {
+                  "at": 4,
+                  "label": "Be"
+                },
+                {
+                  "at": 5,
+                  "label": "B"
+                },
+                {
+                  "at": 6,
+                  "label": "C"
+                },
+                {
+                  "at": 7,
+                  "label": "N"
+                },
+                {
+                  "at": 8,
+                  "label": "O"
+                },
+                {
+                  "at": 9,
+                  "label": "F"
+                },
+                {
+                  "at": 10,
+                  "label": "Ne"
+                },
+                {
+                  "at": 11,
+                  "label": "Na"
+                }
+              ],
+              "y": 0.4
+            },
+            "axisLabels": {
+              "x": "",
+              "y": "MJ/mol"
+            },
+            "segments": [
+              {
+                "from": [
+                  3,
+                  0.52
+                ],
+                "to": [
+                  4,
+                  0.9
+                ]
+              },
+              {
+                "from": [
+                  4,
+                  0.9
+                ],
+                "to": [
+                  5,
+                  0.8
+                ]
+              },
+              {
+                "from": [
+                  5,
+                  0.8
+                ],
+                "to": [
+                  6,
+                  1.09
+                ]
+              },
+              {
+                "from": [
+                  6,
+                  1.09
+                ],
+                "to": [
+                  7,
+                  1.4
+                ]
+              },
+              {
+                "from": [
+                  7,
+                  1.4
+                ],
+                "to": [
+                  8,
+                  1.31
+                ]
+              },
+              {
+                "from": [
+                  8,
+                  1.31
+                ],
+                "to": [
+                  9,
+                  1.68
+                ]
+              },
+              {
+                "from": [
+                  9,
+                  1.68
+                ],
+                "to": [
+                  10,
+                  2.08
+                ]
+              },
+              {
+                "from": [
+                  10,
+                  2.08
+                ],
+                "to": [
+                  11,
+                  0.5
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  3,
+                  0.52
+                ]
+              },
+              {
+                "at": [
+                  4,
+                  0.9
+                ]
+              },
+              {
+                "at": [
+                  5,
+                  0.8
+                ]
+              },
+              {
+                "at": [
+                  6,
+                  1.09
+                ]
+              },
+              {
+                "at": [
+                  7,
+                  1.4
+                ]
+              },
+              {
+                "at": [
+                  8,
+                  1.31
+                ]
+              },
+              {
+                "at": [
+                  9,
+                  1.68
+                ]
+              },
+              {
+                "at": [
+                  10,
+                  2.08
+                ]
+              },
+              {
+                "at": [
+                  11,
+                  0.5
+                ]
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "The graph has two small dips. Boron’s outermost electron is in 2p, which is higher in energy than beryllium’s 2s. Oxygen has two electrons paired in one 2p orbital, and their repulsion makes one easier to remove."
+          },
+          {
+            "type": "paragraph",
+            "text": "Removing a second and third electron takes more and more energy, because the same protons are pulling on fewer electrons. There is a huge jump when you reach the core. For magnesium the values are 738, 1,451, and 7,733 kJ/mol. The jump after the second electron shows that magnesium has 2 valence electrons."
+          }
+        ],
+        "takeaway": "A big jump between ionization energies marks the step from valence electrons to core electrons."
+      },
+      {
+        "id": "electronegativity",
+        "title": "Electronegativity and electron affinity follow the same logic.",
+        "conceptTitle": "Electronegativity and electron affinity follow the same logic.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Electronegativity is how strongly an atom attracts shared electrons in a bond. It increases across a period and decreases down a group, so fluorine is the highest."
+          },
+          {
+            "type": "paragraph",
+            "text": "Electron affinity is the energy change when an atom gains an electron. Atoms with a high effective nuclear charge and room in their valence shell, such as the halogens, release the most energy."
+          },
+          {
+            "type": "callout",
+            "title": "Trends are not reasons",
+            "text": "“Fluorine is up and to the right” will not earn credit. Write: “fluorine has a high effective nuclear charge and only two shells, so its nucleus strongly attracts shared electrons.”"
+          }
+        ],
+        "takeaway": "Name the charge, the distance or shielding, and the result for the attraction."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Electronegativity predicts bonds",
+        "body": "In Unit 2, the difference in electronegativity between two atoms helps you decide whether a bond is ionic, polar covalent, or nonpolar covalent.",
+        "transferQuestion": "An element has ionization energies of 578, 1,817, 2,745, and 11,577 kJ/mol. Which group is it in?",
+        "feedback": "The big jump comes after the third electron, so it has 3 valence electrons and is in group 13. It is aluminum."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert",
+      "princeton"
+    ],
+    "summary": "Why size, ionization energy, and electronegativity change across the periodic table, explained with Coulomb’s law.",
+    "minutes": 13,
+    "learningGoals": [
+      "1.7.A Explain the relationship between trends in atomic properties of elements and electronic structure and periodicity."
+    ],
+    "bigIdea": "The trends are not separate facts. Each one is Coulomb’s law with different numbers for charge and distance.",
+    "context": "You know what attracts electrons and what weakens the attraction. Now you will use it to predict properties you have not looked up."
+  },
+  "bankPath": "chem/banks/chem-1-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Chemistry Unit 1 overview",
+      "url": "https://fiveable.me/ap-chem/unit-1",
+      "note": "Checked for common mistakes, such as rounding a mole ratio of 1.5."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Chemistry Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all eight topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic list of Unit 1."
+    }
+  ],
+  "assets": {}
+}

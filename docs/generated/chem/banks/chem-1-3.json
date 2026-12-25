@@ -1,0 +1,511 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-3",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Elemental Composition of Pure Substances",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Why a compound always has the same composition, and how to turn mass data into a formula."
+  },
+  "framework": null,
+  "contentRevision": "780d4e304fc13f5e",
+  "questions": [
+    {
+      "id": "chem-1-3-q01",
+      "topicId": "chem-1-3",
+      "concept": "definite-proportions",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "A 10 g sample of pure water is 88.8% oxygen by mass. What percent of a 50 g sample of pure water is oxygen?",
+      "choices": [
+        "17.8%",
+        "44.4%",
+        "88.8%",
+        "It cannot be found without another experiment."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A pure compound has the same percent composition in any sample.",
+      "choiceExplanations": [
+        "This divides by 5, but the percentage does not depend on the size of the sample.",
+        "This gives half of the percentage. The amount of oxygen changes, but the share does not.",
+        "A pure compound has the same percent composition in any sample.",
+        "The law of definite proportions gives the answer."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The mass of oxygen is 5 times as great, but so is the mass of water.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-1-3-q02",
+      "topicId": "chem-1-3",
+      "concept": "molecular-formula",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which compound has the empirical formula CH₂O?",
+      "choices": [
+        "C₃H₆O₃",
+        "C₂H₆O",
+        "CH₄O",
+        "C₂H₂O₂"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Dividing each subscript in C₃H₆O₃ by 3 gives CH₂O.",
+      "choiceExplanations": [
+        "Dividing each subscript in C₃H₆O₃ by 3 gives CH₂O.",
+        "This is already in lowest terms and is a different ratio.",
+        "There are 4 hydrogen atoms for each carbon atom.",
+        "This reduces to CHO."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Divide every subscript by the same number, and check all three elements.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-1-3-q03",
+      "topicId": "chem-1-3",
+      "concept": "empirical-formula",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A compound contains 2.4 g of carbon and 0.80 g of hydrogen. What is its empirical formula? (C 12.0, H 1.0 g/mol)",
+      "choices": [
+        "C₃H",
+        "CH₃",
+        "C₂H₈",
+        "CH₄"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Carbon: 2.4/12.0 = 0.20 mol. Hydrogen: 0.80/1.0 = 0.80 mol. The ratio is 1 to 4.",
+      "choiceExplanations": [
+        "This uses the ratio of the masses, 3 to 1.",
+        "This does not divide the hydrogen by 0.20 correctly.",
+        "This has the right ratio but is not in lowest terms.",
+        "Carbon: 2.4/12.0 = 0.20 mol. Hydrogen: 0.80/1.0 = 0.80 mol. The ratio is 1 to 4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare moles and not grams.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-1-3-q04",
+      "topicId": "chem-1-3",
+      "concept": "empirical-formula",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "After dividing by the smallest number of moles, a student gets P 1.00 and O 2.50. What is the empirical formula?",
+      "choices": [
+        "PO₂",
+        "P₂O₅",
+        "PO₃",
+        "P₅O₂"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Multiply both numbers by 2 to get 2 and 5, which are whole numbers.",
+      "choiceExplanations": [
+        "This rounds 2.50 down.",
+        "Multiply both numbers by 2 to get 2 and 5, which are whole numbers.",
+        "This rounds 2.50 up.",
+        "This switches the subscripts."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A ratio that ends in .5 calls for doubling and not for rounding.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-1-3-q05",
+      "topicId": "chem-1-3",
+      "concept": "definite-proportions",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which conclusion do the data in the table best support?",
+      "choices": [
+        "All three samples are the same compound.",
+        "Samples 2 and 3 are the same compound, because they have equal masses of copper.",
+        "Samples 1 and 2 could be the same compound, and sample 3 must be a different one.",
+        "None of the samples can be a pure compound."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Samples 1 and 2 both have 3.97 g of Cu for each gram of O. Sample 3 has 7.94 g.",
+      "choiceExplanations": [
+        "Sample 3 has half as much oxygen for the same mass of copper as sample 2.",
+        "The ratio of copper to oxygen matters, and it differs.",
+        "Samples 1 and 2 both have 3.97 g of Cu for each gram of O. Sample 3 has 7.94 g.",
+        "Each could be pure, since each has a definite ratio."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare ratios within each sample, and not one element across samples.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Invented data for practice: three samples labeled as compounds of copper and oxygen",
+          "columns": [
+            "Sample",
+            "Mass of Cu (g)",
+            "Mass of O (g)"
+          ],
+          "rows": [
+            [
+              "1",
+              "6.35",
+              "1.60"
+            ],
+            [
+              "2",
+              "12.70",
+              "3.20"
+            ],
+            [
+              "3",
+              "12.70",
+              "1.60"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-1-3-q06",
+      "topicId": "chem-1-3",
+      "concept": "definite-proportions",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the percent by mass of nitrogen in NH₄NO₃ (80.04 g/mol)? (N 14.01 g/mol)",
+      "choices": [
+        "17.5%",
+        "22.2%",
+        "28.0%",
+        "35.0%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "2(14.01)/80.04 = 28.02/80.04 = 0.350, or 35.0%.",
+      "choiceExplanations": [
+        "This counts only one of the two nitrogen atoms.",
+        "This is 2 of 9 atoms, which is a percentage by number and not by mass.",
+        "This is the mass of nitrogen in grams, not its share.",
+        "2(14.01)/80.04 = 28.02/80.04 = 0.350, or 35.0%."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Nitrogen appears twice in the formula, so count both.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-1-3-q07",
+      "topicId": "chem-1-3",
+      "concept": "molecular-formula",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A compound is 40.0% C, 6.7% H, and 53.3% O by mass, and its molar mass is 120 g/mol. What is its molecular formula?",
+      "choices": [
+        "C₄H₈O₄",
+        "CH₂O",
+        "C₂H₄O₂",
+        "C₆H₁₂O₆"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In 100 g there are 3.33 mol of C, 6.7 mol of H, and 3.33 mol of O, so the empirical formula is CH₂O (30 g/mol). 120/30 = 4, which gives C₄H₈O₄.",
+      "choiceExplanations": [
+        "In 100 g there are 3.33 mol of C, 6.7 mol of H, and 3.33 mol of O, so the empirical formula is CH₂O (30 g/mol). 120/30 = 4, which gives C₄H₈O₄.",
+        "This is the empirical formula, with a mass of 30 g/mol.",
+        "This has a molar mass of 60 g/mol.",
+        "This has a molar mass of 180 g/mol."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The percentages give only the ratio. The molar mass gives the actual size.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-1-3-q08",
+      "topicId": "chem-1-3",
+      "concept": "empirical-formula",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 3.00 g strip of magnesium reacts completely with oxygen to form 4.97 g of an oxide. Which calculation gives the moles of oxygen atoms in the oxide?",
+      "choices": [
+        "4.97 ÷ 16.00",
+        "(4.97 − 3.00) ÷ 16.00",
+        "(4.97 − 3.00) ÷ 32.00",
+        "3.00 ÷ 24.31"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The added mass, 1.97 g, is oxygen. Dividing by 16.00 g/mol gives moles of O atoms, 0.123, which matches the 0.123 mol of Mg in MgO.",
+      "choiceExplanations": [
+        "This uses the mass of the whole oxide, which includes magnesium.",
+        "The added mass, 1.97 g, is oxygen. Dividing by 16.00 g/mol gives moles of O atoms, 0.123, which matches the 0.123 mol of Mg in MgO.",
+        "This gives moles of O₂ molecules and not of O atoms.",
+        "This gives the moles of magnesium."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Formulas count atoms, so use the molar mass of O and not of O₂.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-1-3-quick",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-3",
+      "title": "Topic 1.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-1-3-q01",
+        "chem-1-3-q02",
+        "chem-1-3-q03"
+      ]
+    },
+    {
+      "id": "chem-1-3-quiz",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-3",
+      "title": "Elemental Composition of Pure Substances topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-1-3-q04",
+        "chem-1-3-q05",
+        "chem-1-3-q06",
+        "chem-1-3-q07",
+        "chem-1-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "definite-proportions": {
+      "id": "definite-proportions",
+      "title": "Pure means a fixed ratio.",
+      "section": "definite-proportions",
+      "topicId": "chem-1-3"
+    },
+    "empirical-formula": {
+      "id": "empirical-formula",
+      "title": "From masses to a formula.",
+      "section": "empirical-formula",
+      "topicId": "chem-1-3"
+    },
+    "molecular-formula": {
+      "id": "molecular-formula",
+      "title": "Empirical and molecular formulas can differ.",
+      "section": "molecular-formula",
+      "topicId": "chem-1-3"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,274 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topics": [
+    {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    {
+      "id": "chem-1-2",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 2,
+      "code": "1.2",
+      "title": "Mass Spectra of Elements",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How to read an element’s mass spectrum and use it to find the average atomic mass."
+    },
+    {
+      "id": "chem-1-3",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 3,
+      "code": "1.3",
+      "title": "Elemental Composition of Pure Substances",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a compound always has the same composition, and how to turn mass data into a formula."
+    },
+    {
+      "id": "chem-1-4",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 4,
+      "code": "1.4",
+      "title": "Composition of Mixtures",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How mixtures differ from pure substances, and how mass data can show what is in one."
+    },
+    {
+      "id": "chem-1-5",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 5,
+      "code": "1.5",
+      "title": "Atomic Structure and Electron Configuration",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Where electrons are in an atom, how to write that down, and how Coulomb’s law explains how tightly they are held."
+    },
+    {
+      "id": "chem-1-6",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 6,
+      "code": "1.6",
+      "title": "Photoelectron Spectroscopy",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How a photoelectron spectrum shows an atom’s subshells, and how to identify an element from one."
+    },
+    {
+      "id": "chem-1-7",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 7,
+      "code": "1.7",
+      "title": "Periodic Trends",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why size, ionization energy, and electronegativity change across the periodic table, explained with Coulomb’s law."
+    },
+    {
+      "id": "chem-1-8",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 8,
+      "code": "1.8",
+      "title": "Valence Electrons and Ionic Compounds",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How valence electrons predict an element’s ions, its compounds, and how it reacts."
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-5",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 5,
+    "code": "1.5",
+    "title": "Atomic Structure and Electron Configuration",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Where electrons are in an atom, how to write that down, and how Coulomb’s law explains how tightly they are held."
+  },
+  "framework": null,
+  "contentRevision": "ab9c8198ac98bb82",
+  "questions": [
+    {
+      "id": "chem-1-5-q01",
+      "topicId": "chem-1-5",
+      "concept": "shells-and-subshells",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is the ground-state electron configuration of phosphorus, which has 15 electrons?",
+      "choices": [
+        "1s² 2s² 2p⁶ 3s² 3p³",
+        "1s² 2s² 2p⁶ 3s² 3p⁵",
+        "1s² 2s² 2p⁶ 3p⁵",
+        "1s² 2s² 2p⁶ 3s² 3d³"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Filling from the lowest energy gives 2 + 2 + 6 + 2 + 3 = 15 electrons.",
+      "choiceExplanations": [
+        "Filling from the lowest energy gives 2 + 2 + 6 + 2 + 3 = 15 electrons.",
+        "The superscripts add to 17, which is chlorine.",
+        "The 3s subshell fills before 3p.",
+        "The 3p subshell fills before 3d."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Add the superscripts. They must equal the number of electrons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-1-5-q02",
+      "topicId": "chem-1-5",
+      "concept": "ions",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "How many valence electrons does an atom with the configuration [Ne] 3s² 3p² have?",
+      "choices": [
+        "2",
+        "12",
+        "14",
+        "4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The outermost shell is the third, and it holds 2 + 2 = 4 electrons.",
+      "choiceExplanations": [
+        "This counts only the 3p electrons.",
+        "This adds the 10 core electrons to only two of the valence electrons.",
+        "This is the total number of electrons.",
+        "The outermost shell is the third, and it holds 2 + 2 = 4 electrons."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Valence electrons include the s and the p electrons of the outermost shell.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-1-5-q03",
+      "topicId": "chem-1-5",
+      "concept": "coulombs-law",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "According to Coulomb’s law, which change makes the attraction between a nucleus and an electron stronger?",
+      "choices": [
+        "Moving the electron from the 1st shell to the 2nd shell",
+        "Adding a neutron to the nucleus",
+        "Increasing the number of protons",
+        "Adding more inner-shell electrons"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Force is proportional to the product of the charges, so a larger nuclear charge attracts the electron more strongly.",
+      "choiceExplanations": [
+        "A greater distance weakens the attraction.",
+        "A neutron has no charge.",
+        "Force is proportional to the product of the charges, so a larger nuclear charge attracts the electron more strongly.",
+        "Inner electrons shield the nucleus and weaken its pull on outer ones."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Extra inner electrons work against the nucleus by shielding it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-5-q04",
+      "topicId": "chem-1-5",
+      "concept": "ions",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "What is the electron configuration of Fe³⁺? (Fe has 26 electrons.)",
+      "choices": [
+        "[Ar] 4s² 3d³",
+        "[Ar] 3d⁵",
+        "[Ar] 4s¹ 3d⁴",
+        "[Ar] 4s² 3d⁶"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fe is [Ar] 4s² 3d⁶. Remove the two 4s electrons, and then one 3d electron.",
+      "choiceExplanations": [
+        "This removes all three electrons from 3d. The 4s electrons leave first.",
+        "Fe is [Ar] 4s² 3d⁶. Remove the two 4s electrons, and then one 3d electron.",
+        "Both 4s electrons are removed before any 3d electron.",
+        "This is a neutral iron atom."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The 4s subshell fills first and also empties first, because it is in the outermost shell.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-1-5-q05",
+      "topicId": "chem-1-5",
+      "concept": "ions",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Which set contains only particles with the same number of electrons?",
+      "choices": [
+        "Na⁺, Mg²⁺, K⁺",
+        "Cl⁻, Br⁻, I⁻",
+        "Ne, Ar, Kr",
+        "F⁻, Ne, Na⁺"
+      ],
+      "correctAnswer": 3,
+      "explanation": "F⁻ has 9 + 1 = 10, Ne has 10, and Na⁺ has 11 − 1 = 10 electrons.",
+      "choiceExplanations": [
+        "K⁺ has 18 electrons, and the others have 10.",
+        "These have equal charges but 18, 36, and 54 electrons.",
+        "Noble gases have different numbers of electrons.",
+        "F⁻ has 9 + 1 = 10, Ne has 10, and Na⁺ has 11 − 1 = 10 electrons."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Count protons and adjust for the charge. Being in the same row or group is not enough.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-1-5-q06",
+      "topicId": "chem-1-5",
+      "concept": "coulombs-law",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Why is a 2s electron in lithium easier to remove than a 1s electron?",
+      "choices": [
+        "The 2s electron is farther from the nucleus and is shielded by the 1s electrons.",
+        "The 2s electron has a smaller negative charge than a 1s electron.",
+        "The 2s electron is attracted to more protons than a 1s electron is.",
+        "The 2s electron has more mass than a 1s electron."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Greater distance and shielding both reduce the attraction to the nucleus.",
+      "choiceExplanations": [
+        "Greater distance and shielding both reduce the attraction to the nucleus.",
+        "Every electron has the same charge.",
+        "Both are in the same atom, which has 3 protons.",
+        "All electrons have the same mass."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The nucleus is the same for both. What differs is distance and shielding.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-5-q07",
+      "topicId": "chem-1-5",
+      "concept": "shells-and-subshells",
+      "difficulty": "hard",
+      "skill": "models",
+      "prompt": "Which element has the ground-state configuration [Ar] 4s² 3d¹⁰ 4p⁴?",
+      "choices": [
+        "Sulfur (atomic number 16)",
+        "Chromium (atomic number 24)",
+        "Selenium (atomic number 34)",
+        "Krypton (atomic number 36)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "18 + 2 + 10 + 4 = 34 electrons, which is a neutral selenium atom.",
+      "choiceExplanations": [
+        "Sulfur has 6 valence electrons too, but they are in the third shell.",
+        "This counts 18 + 2 + 4 and leaves out the 3d electrons.",
+        "18 + 2 + 10 + 4 = 34 electrons, which is a neutral selenium atom.",
+        "Krypton has a full 4p subshell, 4p⁶."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Same group, same number of valence electrons. The shell number tells you the row.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-1-5-q08",
+      "topicId": "chem-1-5",
+      "concept": "coulombs-law",
+      "difficulty": "hard",
+      "skill": "model-analysis",
+      "prompt": "The particles O²⁻, F⁻, and Na⁺ all have 10 electrons. Which holds its electrons most tightly, and why?",
+      "choices": [
+        "O²⁻, because it has the most negative charge",
+        "Na⁺, because it has the most protons for the same number of electrons",
+        "F⁻, because fluorine is the most electronegative element",
+        "All three are equal, because they have the same number of electrons"
+      ],
+      "correctAnswer": 1,
+      "explanation": "With equal numbers of electrons, the particle with the largest nuclear charge, 11 protons, pulls hardest.",
+      "choiceExplanations": [
+        "Extra negative charge means more electron repulsion for fewer protons.",
+        "With equal numbers of electrons, the particle with the largest nuclear charge, 11 protons, pulls hardest.",
+        "Electronegativity describes attraction within a bond and is not the reason here.",
+        "They have different numbers of protons, so the attraction differs."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "When electrons are equal, compare protons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-1-5-quick",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-5",
+      "title": "Topic 1.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-1-5-q01",
+        "chem-1-5-q02",
+        "chem-1-5-q03"
+      ]
+    },
+    {
+      "id": "chem-1-5-quiz",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-5",
+      "title": "Atomic Structure and Electron Configuration topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-1-5-q04",
+        "chem-1-5-q05",
+        "chem-1-5-q06",
+        "chem-1-5-q07",
+        "chem-1-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "coulombs-law": {
+      "id": "coulombs-law",
+      "title": "Coulomb’s law runs the atom.",
+      "section": "coulombs-law",
+      "topicId": "chem-1-5"
+    },
+    "shells-and-subshells": {
+      "id": "shells-and-subshells",
+      "title": "Electrons fill shells and subshells.",
+      "section": "shells-and-subshells",
+      "topicId": "chem-1-5"
+    },
+    "ions": {
+      "id": "ions",
+      "title": "Ions gain or lose outer electrons.",
+      "section": "ions",
+      "topicId": "chem-1-5"
+    }
+  },
+  "assets": {}
+}

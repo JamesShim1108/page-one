@@ -1,0 +1,483 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-8",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 8,
+    "code": "1.8",
+    "title": "Valence Electrons and Ionic Compounds",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How valence electrons predict an element’s ions, its compounds, and how it reacts."
+  },
+  "framework": null,
+  "contentRevision": "386af5aeb4b4452a",
+  "questions": [
+    {
+      "id": "chem-1-8-q01",
+      "topicId": "chem-1-8",
+      "concept": "ionic-formulas",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the formula of the ionic compound formed by magnesium and chlorine?",
+      "choices": [
+        "MgCl",
+        "Mg₂Cl",
+        "MgCl₂",
+        "Mg₂Cl₂"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mg²⁺ needs two Cl⁻ ions to balance its charge.",
+      "choiceExplanations": [
+        "One Cl⁻ cannot balance the 2+ charge of magnesium.",
+        "This would have a charge of 4+ against 1−.",
+        "Mg²⁺ needs two Cl⁻ ions to balance its charge.",
+        "The charges do not balance, and the formula is not in lowest terms."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use the charges of the ions and not a ratio of one to one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-1-8-q02",
+      "topicId": "chem-1-8",
+      "concept": "predicting-ions",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Which ion does an atom with the configuration [Ar] 4s² most likely form?",
+      "choices": [
+        "2+",
+        "2−",
+        "1+",
+        "6−"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Losing both 4s electrons leaves the stable configuration of argon.",
+      "choiceExplanations": [
+        "Losing both 4s electrons leaves the stable configuration of argon.",
+        "A metal with 2 valence electrons loses them instead of gaining more.",
+        "Losing one electron leaves a second valence electron that is also easy to remove.",
+        "Gaining 6 electrons would require far too much repulsion to be overcome."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The jump in ionization energy comes after the second electron and not after the first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-8-q03",
+      "topicId": "chem-1-8",
+      "concept": "ionic-formulas",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Element E forms a compound with oxygen that has the formula E₂O₃. Which formula is most likely for the compound of E and chlorine?",
+      "choices": [
+        "ECl",
+        "E₃Cl",
+        "E₂Cl₃",
+        "ECl₃"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In E₂O₃, three O²⁻ have a total charge of 6−, so each E is 3+. It takes three Cl⁻ to balance one E³⁺.",
+      "choiceExplanations": [
+        "This would require E⁺, but E is 3+ in E₂O₃.",
+        "This reverses the ratio.",
+        "Chloride has a 1− charge and not a 2− charge like oxide.",
+        "In E₂O₃, three O²⁻ have a total charge of 6−, so each E is 3+. It takes three Cl⁻ to balance one E³⁺."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the charge on E first. Do not copy the subscripts.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-8-q04",
+      "topicId": "chem-1-8",
+      "concept": "reactivity",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Why is potassium more reactive than lithium with water?",
+      "choices": [
+        "Potassium has more valence electrons.",
+        "Potassium’s valence electron is held less tightly.",
+        "Potassium has a higher electronegativity.",
+        "Potassium has fewer protons."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Potassium’s valence electron is farther from the nucleus and more shielded, so it is lost more easily.",
+      "choiceExplanations": [
+        "Both have one.",
+        "Potassium’s valence electron is farther from the nucleus and more shielded, so it is lost more easily.",
+        "Electronegativity decreases down the group.",
+        "Potassium has 19, and lithium has 3."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Elements in one group have equal numbers of valence electrons. What changes is how tightly they are held.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-8-q05",
+      "topicId": "chem-1-8",
+      "concept": "reactivity",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A student claims that reactivity always increases down a group. Which example best shows that the claim is wrong?",
+      "choices": [
+        "Cesium is more reactive than sodium.",
+        "Barium is more reactive than magnesium.",
+        "Fluorine is more reactive than iodine.",
+        "Argon and neon both rarely react."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Fluorine is at the top of group 17, and iodine is lower. So for halogens, reactivity decreases down the group.",
+      "choiceExplanations": [
+        "This fits the claim.",
+        "This fits the claim.",
+        "Fluorine is at the top of group 17, and iodine is lower. So for halogens, reactivity decreases down the group.",
+        "This does not show reactivity decreasing down the group."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "One clear counterexample is enough to disprove “always.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-1-8-q06",
+      "topicId": "chem-1-8",
+      "concept": "predicting-ions",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Rubidium has not been studied by a student who knows sodium well. Which prediction about rubidium is best supported by periodicity?",
+      "choices": [
+        "It forms Rb²⁺ ions, because it is a larger atom.",
+        "It forms RbCl₂, because it has more shells.",
+        "It does not react with water, because it is heavier.",
+        "It forms RbCl, because it has one valence electron."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both are in group 1, so rubidium forms compounds analogous to those of sodium.",
+      "choiceExplanations": [
+        "Its second electron would come from the core.",
+        "Extra shells do not change the number of valence electrons.",
+        "Metals in this group react more strongly farther down.",
+        "Both are in group 1, so rubidium forms compounds analogous to those of sodium."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compounds depend on valence electrons, which are the same for the whole group.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-8-q07",
+      "topicId": "chem-1-8",
+      "concept": "predicting-ions",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Which evidence best explains why aluminum forms Al³⁺ and not Al⁴⁺?",
+      "choices": [
+        "The fourth ionization energy of aluminum is much greater than the third.",
+        "The first ionization energy of aluminum is lower than that of magnesium.",
+        "Aluminum has a larger radius than silicon.",
+        "Aluminum is a good conductor of electricity."
+      ],
+      "correctAnswer": 0,
+      "explanation": "After three electrons are removed, the next one must come from the core, which takes far more energy.",
+      "choiceExplanations": [
+        "After three electrons are removed, the next one must come from the core, which takes far more energy.",
+        "This is true, but it is about the first electron only.",
+        "This is true, but it does not explain the charge.",
+        "Conductivity does not show how many electrons an ion loses."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Choose the evidence that concerns the fourth electron.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-1-8-q08",
+      "topicId": "chem-1-8",
+      "concept": "ionic-formulas",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 2.00 mol sample of a metal M loses a total of 6.00 mol of electrons when it reacts with oxygen. What is the formula of the oxide?",
+      "choices": [
+        "MO₃",
+        "M₂O₃",
+        "MO",
+        "M₃O₂"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each mole of M loses 3 mol of electrons, so the ion is M³⁺. With O²⁻, the formula is M₂O₃.",
+      "choiceExplanations": [
+        "This would require M⁶⁺.",
+        "Each mole of M loses 3 mol of electrons, so the ion is M³⁺. With O²⁻, the formula is M₂O₃.",
+        "This would require M²⁺, or 4.00 mol of electrons.",
+        "This reverses the subscripts."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Divide the electrons by the moles of metal to get the charge.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-1-8-quick",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-8",
+      "title": "Topic 1.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-1-8-q01",
+        "chem-1-8-q02",
+        "chem-1-8-q03"
+      ]
+    },
+    {
+      "id": "chem-1-8-quiz",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-8",
+      "title": "Valence Electrons and Ionic Compounds topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-1-8-q04",
+        "chem-1-8-q05",
+        "chem-1-8-q06",
+        "chem-1-8-q07",
+        "chem-1-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "predicting-ions": {
+      "id": "predicting-ions",
+      "title": "Position predicts charge.",
+      "section": "predicting-ions",
+      "topicId": "chem-1-8"
+    },
+    "ionic-formulas": {
+      "id": "ionic-formulas",
+      "title": "Charges must balance.",
+      "section": "ionic-formulas",
+      "topicId": "chem-1-8"
+    },
+    "reactivity": {
+      "id": "reactivity",
+      "title": "Attraction explains reactivity.",
+      "section": "reactivity",
+      "topicId": "chem-1-8"
+    }
+  },
+  "assets": {}
+}

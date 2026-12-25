@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "e2e2f199cdce5100",
+  "revision": "fccceb3bbf638547",
   "courses": [
     {
       "schemaVersion": 1,
@@ -326,6 +326,67 @@
       "indexPath": "psych/index.json",
       "routesPath": "psych/routes.json",
       "customPracticePath": "psych/custom-practice.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chem",
+      "title": "AP Chemistry",
+      "shortTitle": "AP Chemistry",
+      "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+      "status": "ready",
+      "period": "Matter, particles, and energy",
+      "order": 7,
+      "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what.",
+      "readyTopicCount": 8,
+      "previewTopics": [
+        {
+          "id": "chem-1-1",
+          "courseId": "chem",
+          "unitId": "chem-1",
+          "order": 1,
+          "code": "1.1",
+          "title": "Moles and Molar Mass",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+        },
+        {
+          "id": "chem-1-2",
+          "courseId": "chem",
+          "unitId": "chem-1",
+          "order": 2,
+          "code": "1.2",
+          "title": "Mass Spectra of Elements",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "How to read an element’s mass spectrum and use it to find the average atomic mass."
+        },
+        {
+          "id": "chem-1-3",
+          "courseId": "chem",
+          "unitId": "chem-1",
+          "order": 3,
+          "code": "1.3",
+          "title": "Elemental Composition of Pure Substances",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "Why a compound always has the same composition, and how to turn mass data into a formula."
+        }
+      ],
+      "firstTopic": {
+        "id": "chem-1-1",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Moles and Molar Mass",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+      },
+      "indexPath": "chem/index.json",
+      "routesPath": "chem/routes.json",
+      "customPracticePath": "chem/custom-practice.json"
     }
   ]
 }

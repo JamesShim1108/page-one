@@ -1,0 +1,507 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-4",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Composition of Mixtures",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How mixtures differ from pure substances, and how mass data can show what is in one."
+  },
+  "framework": null,
+  "contentRevision": "c9cc88d55869c99d",
+  "questions": [
+    {
+      "id": "chem-1-4-q01",
+      "topicId": "chem-1-4",
+      "concept": "mixtures-vary",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which sample is a mixture?",
+      "choices": [
+        "Helium gas",
+        "Solid carbon dioxide",
+        "Salt water",
+        "Pure copper"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Salt water contains water molecules and dissolved ions in proportions that can vary.",
+      "choiceExplanations": [
+        "Every particle is a helium atom.",
+        "Every particle is a CO₂ molecule.",
+        "Salt water contains water molecules and dissolved ions in proportions that can vary.",
+        "Every particle is a copper atom."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A compound has two elements but only one kind of particle.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-1-4-q02",
+      "topicId": "chem-1-4",
+      "concept": "mixtures-vary",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Two samples contain only iron and sulfur. One is 63.5% Fe, and the other is 50.0% Fe. What can be concluded?",
+      "choices": [
+        "The samples are not the same pure compound.",
+        "Both samples must be mixtures.",
+        "Both samples are pure FeS.",
+        "The samples must have different masses."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A pure compound has a fixed percent composition, so two samples of it cannot differ.",
+      "choiceExplanations": [
+        "A pure compound has a fixed percent composition, so two samples of it cannot differ.",
+        "Either one could be a pure compound with its own ratio.",
+        "A pure compound has only one percent composition.",
+        "Percentages do not depend on the size of the sample."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The data rule out “same pure compound.” They do not show that either sample is a mixture.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-4-q03",
+      "topicId": "chem-1-4",
+      "concept": "purity",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Pure calcium carbonate is 40.0% Ca by mass. A 20.0 g sample of impure limestone contains 6.40 g of Ca, all from calcium carbonate. What is the percent purity of the sample?",
+      "choices": [
+        "32.0%",
+        "40.0%",
+        "64.0%",
+        "80.0%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The mass of CaCO₃ is 6.40/0.400 = 16.0 g, and 16.0/20.0 = 80.0%.",
+      "choiceExplanations": [
+        "This is the percentage of Ca in the sample.",
+        "This is the percentage of Ca in the pure compound.",
+        "This reads 6.40 g as a percentage.",
+        "The mass of CaCO₃ is 6.40/0.400 = 16.0 g, and 16.0/20.0 = 80.0%."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Percent calcium and percent calcium carbonate are different questions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-1-4-q04",
+      "topicId": "chem-1-4",
+      "concept": "between-two-values",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Sample M contains only CuO and Cu₂O. Based on the table, which statement is correct?",
+      "choices": [
+        "It is mostly CuO by mass.",
+        "It is mostly Cu₂O by mass.",
+        "It is half CuO and half Cu₂O by mass.",
+        "It cannot contain both compounds."
+      ],
+      "correctAnswer": 1,
+      "explanation": "86.0% is closer to 88.8% than to 79.9%, so there is more Cu₂O.",
+      "choiceExplanations": [
+        "86.0% is farther from CuO’s 79.9% than from Cu₂O’s 88.8%.",
+        "86.0% is closer to 88.8% than to 79.9%, so there is more Cu₂O.",
+        "A half-and-half mixture would be about 84.4% Cu.",
+        "86.0% is between the two pure values, as expected for a mixture."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the halfway value first, and see which side the sample is on.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Percent copper by mass",
+          "columns": [
+            "Substance",
+            "Percent Cu"
+          ],
+          "rows": [
+            [
+              "CuO",
+              "79.9%"
+            ],
+            [
+              "Cu₂O",
+              "88.8%"
+            ],
+            [
+              "Sample M",
+              "86.0%"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-4-q05",
+      "topicId": "chem-1-4",
+      "concept": "between-two-values",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Pure NaCl is 39.3% Na by mass. A student says that a sample with 45.0% Na could be NaCl mixed with KCl. Which is the best evaluation?",
+      "choices": [
+        "The claim is reasonable, because potassium is similar to sodium.",
+        "The claim is reasonable, because mixtures can have any percentage.",
+        "The claim is wrong, because adding KCl would lower the percentage of Na below 39.3%.",
+        "The claim is wrong, because NaCl and KCl cannot be mixed."
+      ],
+      "correctAnswer": 2,
+      "explanation": "KCl has no sodium, so mixing it with NaCl can only reduce the share of sodium.",
+      "choiceExplanations": [
+        "Similar behavior does not change the percentage of sodium.",
+        "The percentage must lie between the values of the parts, which are 0% and 39.3%.",
+        "KCl has no sodium, so mixing it with NaCl can only reduce the share of sodium.",
+        "They can be mixed in any proportion."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A mixture’s composition can vary, but only between the values of its parts.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-1-4-q06",
+      "topicId": "chem-1-4",
+      "concept": "purity",
+      "difficulty": "medium",
+      "skill": "question-and-method",
+      "prompt": "A chemist finds the purity of a NaCl sample by measuring its chlorine. Which impurity would make the calculated purity too high?",
+      "choices": [
+        "Sand, SiO₂",
+        "Water",
+        "Sodium nitrate, NaNO₃",
+        "Magnesium chloride, MgCl₂"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Chlorine from MgCl₂ would be counted as if it came from NaCl.",
+      "choiceExplanations": [
+        "Sand has no chlorine, so it does not affect the measured mass of chlorine.",
+        "Water has no chlorine. It adds mass to the sample but does not raise the result above the true purity.",
+        "It has no chlorine, so it is not counted as NaCl.",
+        "Chlorine from MgCl₂ would be counted as if it came from NaCl."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The method measures chlorine and not sodium, so look for the impurity with chlorine.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-1-4-q07",
+      "topicId": "chem-1-4",
+      "concept": "between-two-values",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A mixture of only NaCl (60.7% Cl) and KCl (47.6% Cl) is 57.4% Cl by mass. About what percent of the mixture is NaCl?",
+      "choices": [
+        "75%",
+        "25%",
+        "57%",
+        "50%"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Let f be the fraction of NaCl: 60.7f + 47.6(1 − f) = 57.4. Then 13.1f = 9.8, and f = 0.75.",
+      "choiceExplanations": [
+        "Let f be the fraction of NaCl: 60.7f + 47.6(1 − f) = 57.4. Then 13.1f = 9.8, and f = 0.75.",
+        "This is the percentage of KCl.",
+        "This is the percentage of chlorine.",
+        "An equal mixture would be about 54.2% Cl."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "57.4 is closer to 60.7, so there has to be more NaCl than KCl.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-1-4-q08",
+      "topicId": "chem-1-4",
+      "concept": "purity",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 5.00 g tablet contains some aspirin, C₉H₈O₄ (180.16 g/mol), and a filler that has no carbon. Analysis finds 1.80 g of C. What is the mass of aspirin in the tablet? (C 12.01 g/mol)",
+      "choices": [
+        "1.80 g",
+        "3.00 g",
+        "1.08 g",
+        "4.50 g"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Aspirin is 9(12.01)/180.16 = 60.0% C. The mass of aspirin is 1.80/0.600 = 3.00 g.",
+      "choiceExplanations": [
+        "This is the mass of carbon and not of aspirin.",
+        "Aspirin is 9(12.01)/180.16 = 60.0% C. The mass of aspirin is 1.80/0.600 = 3.00 g.",
+        "This multiplies by the fraction of carbon instead of dividing by it.",
+        "This is 90% of the tablet and does not follow from the data."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The compound always has more mass than one of its elements, so the answer must be greater than 1.80 g.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-1-4-quick",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-4",
+      "title": "Topic 1.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-1-4-q01",
+        "chem-1-4-q02",
+        "chem-1-4-q03"
+      ]
+    },
+    {
+      "id": "chem-1-4-quiz",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-4",
+      "title": "Composition of Mixtures topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-1-4-q04",
+        "chem-1-4-q05",
+        "chem-1-4-q06",
+        "chem-1-4-q07",
+        "chem-1-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "mixtures-vary": {
+      "id": "mixtures-vary",
+      "title": "Mixtures can have any proportions.",
+      "section": "mixtures-vary",
+      "topicId": "chem-1-4"
+    },
+    "purity": {
+      "id": "purity",
+      "title": "Elemental analysis reveals purity.",
+      "section": "purity",
+      "topicId": "chem-1-4"
+    },
+    "between-two-values": {
+      "id": "between-two-values",
+      "title": "A mixture of two compounds falls between them.",
+      "section": "between-two-values",
+      "topicId": "chem-1-4"
+    }
+  },
+  "assets": {}
+}

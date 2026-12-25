@@ -1,0 +1,501 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-6",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Photoelectron Spectroscopy",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How a photoelectron spectrum shows an atom’s subshells, and how to identify an element from one."
+  },
+  "framework": null,
+  "contentRevision": "37053f796dcf81bf",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-1-6",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Photoelectron Spectroscopy",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-1-6-photoelectron-spectroscopy",
+        "topicId": "chem-1-6",
+        "term": "Photoelectron spectroscopy",
+        "definition": "A method that measures the energy needed to remove electrons from each subshell of an atom."
+      },
+      {
+        "id": "chem-1-6-binding-energy",
+        "topicId": "chem-1-6",
+        "term": "Binding energy",
+        "definition": "The energy needed to remove an electron from an atom."
+      },
+      {
+        "id": "chem-1-6-photoelectron-spectrum",
+        "topicId": "chem-1-6",
+        "term": "Photoelectron spectrum",
+        "definition": "A graph of the number of electrons against binding energy."
+      }
+    ],
+    "sections": [
+      {
+        "id": "how-it-works",
+        "title": "Energy in, electron out.",
+        "conceptTitle": "Energy in, electron out.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In photoelectron spectroscopy, or PES, high-energy light hits a sample and knocks electrons out of its atoms. The instrument measures how fast they leave. From that you can find the binding energy, which is the energy needed to remove each electron."
+          },
+          {
+            "type": "paragraph",
+            "text": "An electron that is close to the nucleus is held tightly, so its binding energy is high. A valence electron is farther away and shielded, so its binding energy is low."
+          },
+          {
+            "type": "order",
+            "title": "From light to spectrum",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "High-energy light hits an atom",
+              "An electron is knocked out",
+              "The instrument measures the electron’s kinetic energy",
+              "The binding energy is found by subtracting it from the energy of the light",
+              "A peak is recorded at that binding energy"
+            ],
+            "why": "Energy is conserved. What the light brings in is spent on freeing the electron, and what is left is the electron’s motion."
+          }
+        ],
+        "takeaway": "Binding energy is the energy needed to remove an electron. Tighter hold, higher binding energy."
+      },
+      {
+        "id": "reading-pes",
+        "title": "Position is energy, and height is number.",
+        "conceptTitle": "Position is energy, and height is number.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Each peak is one subshell. Its position gives the binding energy. Its height is proportional to the number of electrons in that subshell."
+          },
+          {
+            "type": "graph",
+            "caption": "Simplified photoelectron spectrum of neon",
+            "alt": "Three peaks from left to right: 84.0 with height 2, 4.68 with height 2, and 2.08 with height 6.",
+            "window": {
+              "x": [
+                0,
+                11.5
+              ],
+              "y": [
+                0,
+                7
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 2,
+                  "label": "84"
+                },
+                {
+                  "at": 5,
+                  "label": "4.68"
+                },
+                {
+                  "at": 8,
+                  "label": "2.08"
+                }
+              ],
+              "y": 1
+            },
+            "axisLabels": {
+              "x": "MJ/mol",
+              "y": "electrons"
+            },
+            "height": 260,
+            "functions": [
+              {
+                "expr": "2exp(-30(x - 2)^2) + 2exp(-30(x - 5)^2) + 6exp(-30(x - 8)^2)"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Most spectra put high energies on the left, so the 1s peak comes first. Neon’s peaks have heights 2, 2, and 6. That is 1s² 2s² 2p⁶."
+          },
+          {
+            "type": "table",
+            "caption": "Matching peaks to subshells in neon",
+            "columns": [
+              "Binding energy (MJ/mol)",
+              "Relative height",
+              "Subshell"
+            ],
+            "rows": [
+              [
+                "84.0",
+                "2",
+                "1s"
+              ],
+              [
+                "4.68",
+                "2",
+                "2s"
+              ],
+              [
+                "2.08",
+                "6",
+                "2p"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Look for the big gap",
+            "text": "Peaks in the same shell are close together. A large gap means that you have moved to a different shell. Here 1s is far from 2s and 2p."
+          }
+        ],
+        "takeaway": "Read the heights from left to right to get the electron configuration."
+      },
+      {
+        "id": "comparing-elements",
+        "title": "More protons shift every peak.",
+        "conceptTitle": "More protons shift every peak.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sodium has one more proton than neon. Its 1s electrons are held more tightly, so the 1s peak moves from 84.0 to 104 MJ/mol. Sodium also has a new, small peak at only 0.50 MJ/mol, from its single 3s electron."
+          },
+          {
+            "type": "graph",
+            "caption": "Simplified photoelectron spectrum of sodium",
+            "alt": "Four peaks from left to right: 104 with height 2, 6.84 with height 2, 3.67 with height 6, and 0.50 with height 1.",
+            "window": {
+              "x": [
+                0,
+                14.5
+              ],
+              "y": [
+                0,
+                7
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 2,
+                  "label": "104"
+                },
+                {
+                  "at": 5,
+                  "label": "6.84"
+                },
+                {
+                  "at": 8,
+                  "label": "3.67"
+                },
+                {
+                  "at": 11,
+                  "label": "0.50"
+                }
+              ],
+              "y": 1
+            },
+            "axisLabels": {
+              "x": "MJ/mol",
+              "y": "electrons"
+            },
+            "height": 260,
+            "functions": [
+              {
+                "expr": "2exp(-30(x - 2)^2) + 2exp(-30(x - 5)^2) + 6exp(-30(x - 8)^2) + 1exp(-30(x - 11)^2)"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "To explain a difference between two spectra, use Coulomb’s law. For the same subshell, compare numbers of protons. For different shells, compare distance and shielding."
+          },
+          {
+            "type": "sort",
+            "title": "What explains it?",
+            "prompt": "Choose the main reason.",
+            "bins": [
+              "More protons",
+              "Greater distance and more shielding",
+              "More electrons in the subshell"
+            ],
+            "items": [
+              {
+                "text": "The 1s peak of oxygen is at higher energy than the 1s peak of nitrogen.",
+                "bin": 0,
+                "why": "The subshell is the same, and oxygen has one more proton."
+              },
+              {
+                "text": "The 3s peak of sodium is at far lower energy than its 2p peak.",
+                "bin": 1,
+                "why": "The 3s electron is in an outer shell."
+              },
+              {
+                "text": "The 2p peak of fluorine is taller than the 2p peak of carbon.",
+                "bin": 2,
+                "why": "Fluorine has 5 electrons in 2p, and carbon has 2."
+              },
+              {
+                "text": "The 1s peak of helium is at higher energy than the 1s peak of hydrogen.",
+                "bin": 0,
+                "why": "Helium has 2 protons, and hydrogen has 1."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Same subshell, more protons: the peak moves to higher binding energy."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Explain, and do not just describe",
+        "body": "“The peak is farther left” describes the graph. To earn credit, add why: “because oxygen has more protons, so the attraction to its 1s electrons is stronger.”",
+        "transferQuestion": "How many peaks would the spectrum of aluminum have, and what would their heights be?",
+        "feedback": "Aluminum is 1s² 2s² 2p⁶ 3s² 3p¹, so it has five peaks with heights 2, 2, 6, 2, and 1."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert-pes",
+      "albert"
+    ],
+    "summary": "How a photoelectron spectrum shows an atom’s subshells, and how to identify an element from one.",
+    "minutes": 9,
+    "learningGoals": [
+      "1.6.A Explain the relationship between the photoelectron spectrum of an atom or ion and its ground-state electron configuration and the interactions between the electrons and the nucleus."
+    ],
+    "bigIdea": "Knock electrons out of an atom, measure how much energy each one needed, and you get a map of its subshells.",
+    "context": "Topic 1.5 asked you to trust that electrons fill 1s, then 2s, then 2p. This is the evidence."
+  },
+  "bankPath": "chem/banks/chem-1-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Chemistry Unit 1 overview",
+      "url": "https://fiveable.me/ap-chem/unit-1",
+      "note": "Checked for common mistakes, such as rounding a mole ratio of 1.5."
+    },
+    {
+      "id": "albert-pes",
+      "label": "Albert: Photoelectron spectroscopy, AP Chemistry review",
+      "url": "https://www.albert.io/blog/photoelectron-spectroscopy-ap-chemistry-review/",
+      "note": "Checked for how spectra are read and compared."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Chemistry Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all eight topics."
+    }
+  ],
+  "assets": {}
+}

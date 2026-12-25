@@ -1,0 +1,448 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-8",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 8,
+    "code": "1.8",
+    "title": "Valence Electrons and Ionic Compounds",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How valence electrons predict an element’s ions, its compounds, and how it reacts."
+  },
+  "framework": null,
+  "contentRevision": "386af5aeb4b4452a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-1-8",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 8,
+    "code": "1.8",
+    "title": "Valence Electrons and Ionic Compounds",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-1-8-cation",
+        "topicId": "chem-1-8",
+        "term": "Cation",
+        "definition": "A positive ion, formed when an atom loses electrons."
+      },
+      {
+        "id": "chem-1-8-anion",
+        "topicId": "chem-1-8",
+        "term": "Anion",
+        "definition": "A negative ion, formed when an atom gains electrons."
+      },
+      {
+        "id": "chem-1-8-ionic-compound",
+        "topicId": "chem-1-8",
+        "term": "Ionic compound",
+        "definition": "A compound of cations and anions held together by Coulombic attraction."
+      },
+      {
+        "id": "chem-1-8-analogous-compounds",
+        "topicId": "chem-1-8",
+        "term": "Analogous compounds",
+        "definition": "Compounds with the same type of formula, formed by elements in the same group."
+      }
+    ],
+    "sections": [
+      {
+        "id": "predicting-ions",
+        "title": "Position predicts charge.",
+        "conceptTitle": "Position predicts charge.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Metals hold their valence electrons weakly and tend to lose them. Nonmetals have a high effective nuclear charge and tend to gain electrons until the valence shell is full."
+          },
+          {
+            "type": "table",
+            "caption": "Typical charges of main-group ions",
+            "columns": [
+              "Group",
+              "Valence electrons",
+              "Usual ion",
+              "Example"
+            ],
+            "rows": [
+              [
+                "1",
+                "1",
+                "1+",
+                "Na⁺"
+              ],
+              [
+                "2",
+                "2",
+                "2+",
+                "Ca²⁺"
+              ],
+              [
+                "13",
+                "3",
+                "3+",
+                "Al³⁺"
+              ],
+              [
+                "15",
+                "5",
+                "3−",
+                "N³⁻"
+              ],
+              [
+                "16",
+                "6",
+                "2−",
+                "O²⁻"
+              ],
+              [
+                "17",
+                "7",
+                "1−",
+                "Cl⁻"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Why does sodium form Na⁺ and not Na²⁺? The second electron would come from the core, and removing it takes about nine times as much energy."
+          }
+        ],
+        "takeaway": "Metals lose all their valence electrons, and nonmetals gain enough to fill the shell."
+      },
+      {
+        "id": "ionic-formulas",
+        "title": "Charges must balance.",
+        "conceptTitle": "Charges must balance.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An ionic compound has no net charge, so the total positive charge equals the total negative charge."
+          },
+          {
+            "type": "order",
+            "title": "Write the formula of aluminum oxide",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find the charge of the metal ion: Al³⁺",
+              "Find the charge of the nonmetal ion: O²⁻",
+              "Find the smallest total charge that both can reach: 6",
+              "Use 2 Al³⁺ and 3 O²⁻",
+              "Write the formula without charges: Al₂O₃"
+            ],
+            "why": "The total positive charge, 2 × 3, equals the total negative charge, 3 × 2."
+          },
+          {
+            "type": "paragraph",
+            "text": "Elements in the same group form analogous compounds. If sodium forms NaCl and Na₂O, then potassium forms KCl and K₂O."
+          },
+          {
+            "type": "sort",
+            "title": "Which formula type?",
+            "prompt": "M is the metal and X is the nonmetal. Find the ratio.",
+            "bins": [
+              "MX",
+              "MX₂",
+              "M₂X"
+            ],
+            "items": [
+              {
+                "text": "Calcium and bromine",
+                "bin": 1,
+                "why": "Ca²⁺ needs two Br⁻."
+              },
+              {
+                "text": "Lithium and sulfur",
+                "bin": 2,
+                "why": "S²⁻ needs two Li⁺."
+              },
+              {
+                "text": "Magnesium and oxygen",
+                "bin": 0,
+                "why": "Mg²⁺ and O²⁻ balance one to one."
+              },
+              {
+                "text": "Potassium and iodine",
+                "bin": 0,
+                "why": "K⁺ and I⁻ balance one to one."
+              },
+              {
+                "text": "Barium and fluorine",
+                "bin": 1,
+                "why": "Ba²⁺ needs two F⁻."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Choose the smallest whole numbers of ions that make the total charge zero."
+      },
+      {
+        "id": "reactivity",
+        "title": "Attraction explains reactivity.",
+        "conceptTitle": "Attraction explains reactivity.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Metals in group 1 become more reactive down the group. The valence electron is farther away and more shielded, so it is easier to lose. Potassium reacts with water more violently than sodium does."
+          },
+          {
+            "type": "paragraph",
+            "text": "Halogens become less reactive down the group. A new electron joins a shell that is farther from the nucleus, so the attraction is weaker. Fluorine is the most reactive."
+          },
+          {
+            "type": "paragraph",
+            "text": "Noble gases have full valence shells and high ionization energies, so they rarely react."
+          },
+          {
+            "type": "callout",
+            "title": "One idea, two directions",
+            "text": "For metals, a weak hold on electrons means more reactive. For nonmetals, a strong pull on electrons means more reactive."
+          }
+        ],
+        "takeaway": "Down a group, metals become more reactive and halogens less, for the same reason: weaker attraction."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Unit wrap-up",
+        "title": "One law, eight topics",
+        "body": "Spectra, trends, ions, and reactivity all come from the attraction between protons and electrons. When you are stuck, go back to charge and distance.",
+        "transferQuestion": "Selenium is below sulfur. If sulfur forms H₂S and Na₂S, what would you predict for selenium with hydrogen and with sodium?",
+        "feedback": "H₂Se and Na₂Se, because selenium also has 6 valence electrons."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert",
+      "princeton"
+    ],
+    "summary": "How valence electrons predict an element’s ions, its compounds, and how it reacts.",
+    "minutes": 8,
+    "learningGoals": [
+      "1.8.A Explain the relationship between trends in the reactivity of elements and periodicity."
+    ],
+    "bigIdea": "Elements in the same column have the same number of valence electrons, so they react in similar ways and form similar compounds.",
+    "context": "This topic ends the unit by using everything before it to predict what atoms do. Unit 2 begins with the bonds that result."
+  },
+  "bankPath": "chem/banks/chem-1-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Chemistry Unit 1 overview",
+      "url": "https://fiveable.me/ap-chem/unit-1",
+      "note": "Checked for common mistakes, such as rounding a mole ratio of 1.5."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Chemistry Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all eight topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic list of Unit 1."
+    }
+  ],
+  "assets": {}
+}

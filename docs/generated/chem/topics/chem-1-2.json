@@ -1,0 +1,486 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-2",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Mass Spectra of Elements",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How to read an element’s mass spectrum and use it to find the average atomic mass."
+  },
+  "framework": null,
+  "contentRevision": "990b54f2bc051121",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-1-2",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Mass Spectra of Elements",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-1-2-isotopes",
+        "topicId": "chem-1-2",
+        "term": "Isotopes",
+        "definition": "Atoms of the same element with different numbers of neutrons."
+      },
+      {
+        "id": "chem-1-2-mass-spectrum",
+        "topicId": "chem-1-2",
+        "term": "Mass spectrum",
+        "definition": "A graph of the masses of the isotopes in a sample and their relative abundances."
+      },
+      {
+        "id": "chem-1-2-relative-abundance",
+        "topicId": "chem-1-2",
+        "term": "Relative abundance",
+        "definition": "The percentage of atoms in a sample that are a particular isotope."
+      },
+      {
+        "id": "chem-1-2-average-atomic-mass",
+        "topicId": "chem-1-2",
+        "term": "Average atomic mass",
+        "definition": "The weighted average of the masses of an element’s isotopes."
+      }
+    ],
+    "sections": [
+      {
+        "id": "reading-a-spectrum",
+        "title": "Each peak is one isotope.",
+        "conceptTitle": "Each peak is one isotope.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Isotopes are atoms of the same element with different numbers of neutrons. They have the same number of protons, so they behave almost the same in reactions, but their masses differ."
+          },
+          {
+            "type": "paragraph",
+            "text": "A mass spectrometer sorts atoms by mass. On the graph, the position of a peak gives the mass of an isotope, and its height gives the relative abundance, meaning the share of atoms with that mass."
+          },
+          {
+            "type": "graph",
+            "caption": "Mass spectrum of chlorine",
+            "alt": "Two vertical lines: mass 35 at 76 percent and mass 37 at 24 percent.",
+            "window": {
+              "x": [
+                33,
+                39
+              ],
+              "y": [
+                0,
+                100
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 20
+            },
+            "axisLabels": {
+              "x": "mass (amu)",
+              "y": "%"
+            },
+            "segments": [
+              {
+                "from": [
+                  35,
+                  0
+                ],
+                "to": [
+                  35,
+                  76
+                ],
+                "label": "76%"
+              },
+              {
+                "from": [
+                  37,
+                  0
+                ],
+                "to": [
+                  37,
+                  24
+                ],
+                "label": "24%"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "About 76% of chlorine atoms have a mass near 35 amu, and about 24% have a mass near 37 amu."
+          },
+          {
+            "type": "callout",
+            "title": "Position or height?",
+            "text": "Left to right is mass. Up and down is how common it is. Mixing these up is the most frequent mistake with spectra."
+          }
+        ],
+        "takeaway": "Position tells you the isotope’s mass. Height tells you its share of the sample."
+      },
+      {
+        "id": "weighted-average",
+        "title": "The average is weighted.",
+        "conceptTitle": "The average is weighted.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The average atomic mass counts common isotopes more. Multiply each mass by its fraction of the atoms, and add."
+          },
+          {
+            "type": "paragraph",
+            "text": "For chlorine: 35(0.76) + 37(0.24) = 26.6 + 8.9 = 35.5 amu. A plain average of 35 and 37 would give 36, which is wrong because the two isotopes are not equally common."
+          },
+          {
+            "type": "table",
+            "caption": "Average atomic mass of magnesium",
+            "columns": [
+              "Mass (amu)",
+              "Abundance",
+              "Mass × fraction"
+            ],
+            "rows": [
+              [
+                "24",
+                "79%",
+                "18.96"
+              ],
+              [
+                "25",
+                "10%",
+                "2.50"
+              ],
+              [
+                "26",
+                "11%",
+                "2.86"
+              ],
+              [
+                "Total",
+                "100%",
+                "24.32"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Estimate before you calculate. The average must fall between the lightest and heaviest isotopes, and it sits nearer to the tallest peak."
+          }
+        ],
+        "takeaway": "Average atomic mass = the sum of (mass × fractional abundance)."
+      },
+      {
+        "id": "identify-the-element",
+        "title": "Use the average to identify an element.",
+        "conceptTitle": "Use the average to identify an element.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If you are given a spectrum without a name, find the weighted average and match it to the periodic table."
+          },
+          {
+            "type": "graph",
+            "caption": "Mass spectrum of an unknown element",
+            "alt": "Two vertical lines: mass 69 at 60 percent and mass 71 at 40 percent.",
+            "window": {
+              "x": [
+                67,
+                73
+              ],
+              "y": [
+                0,
+                100
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 20
+            },
+            "axisLabels": {
+              "x": "mass (amu)",
+              "y": "%"
+            },
+            "segments": [
+              {
+                "from": [
+                  69,
+                  0
+                ],
+                "to": [
+                  69,
+                  60
+                ],
+                "label": "60%"
+              },
+              {
+                "from": [
+                  71,
+                  0
+                ],
+                "to": [
+                  71,
+                  40
+                ],
+                "label": "40%"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Here the average is 69(0.60) + 71(0.40) = 69.8 amu. The closest element is gallium, at 69.72."
+          },
+          {
+            "type": "callout",
+            "title": "Exam scope",
+            "text": "The exam uses spectra of a single element with ions of charge 1+. Spectra of mixtures and of molecules are not assessed."
+          }
+        ],
+        "takeaway": "Average the peaks, and then look for that mass on the periodic table."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Another spectrum is coming",
+        "body": "Topic 1.6 has a different graph with peaks, the photoelectron spectrum. There, position gives an energy and height gives a number of electrons. Read the axis labels first.",
+        "transferQuestion": "Boron has isotopes of mass 10 and 11, and its average atomic mass is 10.81. Which is more common?",
+        "feedback": "Boron-11, because 10.81 is much closer to 11 than to 10. It is about 80% of the atoms."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert",
+      "princeton"
+    ],
+    "summary": "How to read an element’s mass spectrum and use it to find the average atomic mass.",
+    "minutes": 8,
+    "learningGoals": [
+      "1.2.A Explain the quantitative relationship between the mass spectrum of an element and the masses of the element’s isotopes."
+    ],
+    "bigIdea": "Most elements are mixtures of isotopes. A mass spectrum shows which isotopes are present and how common each one is.",
+    "context": "Topic 1.1 told you to use 35.45 g/mol for chlorine even though no chlorine atom has that mass. Here is where the number comes from."
+  },
+  "bankPath": "chem/banks/chem-1-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Chemistry Unit 1 overview",
+      "url": "https://fiveable.me/ap-chem/unit-1",
+      "note": "Checked for common mistakes, such as rounding a mole ratio of 1.5."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Chemistry Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all eight topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic list of Unit 1."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,511 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-7",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Periodic Trends",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Why size, ionization energy, and electronegativity change across the periodic table, explained with Coulomb’s law."
+  },
+  "framework": null,
+  "contentRevision": "51f271c3cdaba8bf",
+  "questions": [
+    {
+      "id": "chem-1-7-q01",
+      "topicId": "chem-1-7",
+      "concept": "atomic-size",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Which atom has the largest radius?",
+      "choices": [
+        "Li",
+        "K",
+        "F",
+        "Br"
+      ],
+      "correctAnswer": 1,
+      "explanation": "K has four shells, and it is at the left of its period, where the effective nuclear charge is low.",
+      "choiceExplanations": [
+        "Li has fewer shells than K.",
+        "K has four shells, and it is at the left of its period, where the effective nuclear charge is low.",
+        "F has only two shells and a high effective nuclear charge, so it is small.",
+        "Br is in the same period as K but has many more protons, so it is smaller."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "K and Br both have four shells, so compare their protons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-7-q02",
+      "topicId": "chem-1-7",
+      "concept": "two-questions",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Why does atomic radius decrease from Na to Cl?",
+      "choices": [
+        "Each element has one more electron shell than the last.",
+        "Each element has fewer electrons, and so less repulsion, than the last.",
+        "The effective nuclear charge increases while the shell stays the same.",
+        "Shielding by core electrons increases greatly."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Protons are added, but the valence electrons stay in the third shell and are shielded by the same core, so they are pulled in.",
+      "choiceExplanations": [
+        "All of these elements have three shells.",
+        "The number of electrons increases from 11 to 17.",
+        "Protons are added, but the valence electrons stay in the third shell and are shielded by the same core, so they are pulled in.",
+        "The core is the same, [Ne], for all of them."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Shielding changes a great deal down a group and very little across a period.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-7-q03",
+      "topicId": "chem-1-7",
+      "concept": "ionization-energy",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Based on the table, how many valence electrons does element R have?",
+      "choices": [
+        "2",
+        "3",
+        "1",
+        "5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The large jump from 1,145 to 4,912 shows that the third electron comes from an inner shell.",
+      "choiceExplanations": [
+        "The large jump from 1,145 to 4,912 shows that the third electron comes from an inner shell.",
+        "The third electron is the first one from the core, which is why it is so hard to remove.",
+        "The increase from the first to the second is small, so both are valence electrons.",
+        "This is the number of values in the table."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count the electrons before the jump and not after it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Ionization energies of element R (kJ/mol)",
+          "columns": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th",
+            "5th"
+          ],
+          "rows": [
+            [
+              "590",
+              "1,145",
+              "4,912",
+              "6,491",
+              "8,153"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-1-7-q04",
+      "topicId": "chem-1-7",
+      "concept": "atomic-size",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Which list is in order from smallest to largest radius?",
+      "choices": [
+        "Cl⁻, K⁺, Ca²⁺",
+        "K⁺, Ca²⁺, Cl⁻",
+        "Ca²⁺, Cl⁻, K⁺",
+        "Ca²⁺, K⁺, Cl⁻"
+      ],
+      "correctAnswer": 3,
+      "explanation": "All three have 18 electrons. More protons means a stronger pull and a smaller ion: 20, 19, and 17 protons.",
+      "choiceExplanations": [
+        "This is the reverse order.",
+        "Ca²⁺ has more protons than K⁺ and the same number of electrons, so it is smaller.",
+        "Cl⁻ has the fewest protons, so it is the largest.",
+        "All three have 18 electrons. More protons means a stronger pull and a smaller ion: 20, 19, and 17 protons."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When the electrons are equal, the order of size is the reverse of the order of protons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-7-q05",
+      "topicId": "chem-1-7",
+      "concept": "ionization-energy",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which is the best explanation of why the first ionization energy of K is lower than that of Na?",
+      "choices": [
+        "K is lower on the periodic table than Na, and ionization energy decreases down a group.",
+        "K has more protons, so it holds its electrons less tightly.",
+        "K’s valence electron is farther from the nucleus and more shielded, so it is attracted less.",
+        "K wants to lose its electron more than Na does, because it wants a full shell."
+      ],
+      "correctAnswer": 2,
+      "explanation": "K’s valence electron is in the fourth shell. Greater distance and more shielding reduce the Coulombic attraction.",
+      "choiceExplanations": [
+        "This restates the trend and does not give a reason.",
+        "More protons would increase the attraction if nothing else changed.",
+        "K’s valence electron is in the fourth shell. Greater distance and more shielding reduce the Coulombic attraction.",
+        "Atoms do not want things. The explanation has to involve forces or energy."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A trend tells you what happens. An explanation says why, using charge and distance.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-1-7-q06",
+      "topicId": "chem-1-7",
+      "concept": "atomic-size",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Why is a Cl⁻ ion larger than a Cl atom?",
+      "choices": [
+        "The ion has one more electron and the same number of protons, so repulsion spreads the electrons out.",
+        "The ion has one more proton, so its nucleus is larger.",
+        "The extra electron goes into a new, fourth shell of the chlorine ion, which adds a layer to its outside.",
+        "The ion has lost an electron, so the others move apart."
+      ],
+      "correctAnswer": 0,
+      "explanation": "More electrons share the pull of the same 17 protons and repel each other more.",
+      "choiceExplanations": [
+        "More electrons share the pull of the same 17 protons and repel each other more.",
+        "Forming an ion does not change the number of protons.",
+        "It goes into the third shell, which becomes full.",
+        "An anion has gained an electron."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The new electron fills the shell that is already there. It does not start another.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-7-q07",
+      "topicId": "chem-1-7",
+      "concept": "ionization-energy",
+      "difficulty": "hard",
+      "skill": "model-analysis",
+      "prompt": "The first ionization energy of oxygen is slightly lower than that of nitrogen. Which is the best explanation?",
+      "choices": [
+        "Oxygen has fewer protons than nitrogen, so it attracts its electrons less strongly.",
+        "Oxygen has a pair of electrons in one 2p orbital, and their repulsion makes one easier to remove.",
+        "Oxygen’s valence electrons are in a higher shell than those of nitrogen are.",
+        "Oxygen has a full 2p subshell, so its valence electrons are especially stable."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nitrogen has three unpaired 2p electrons. In oxygen, two electrons share an orbital and repel each other.",
+      "choiceExplanations": [
+        "Oxygen has 8, and nitrogen has 7.",
+        "Nitrogen has three unpaired 2p electrons. In oxygen, two electrons share an orbital and repel each other.",
+        "Both have valence electrons in the second shell.",
+        "Oxygen has 4 electrons in 2p, which can hold 6."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The general trend is about nuclear charge. This exception is about repulsion between electrons.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-7-q08",
+      "topicId": "chem-1-7",
+      "concept": "electronegativity",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Element X is in period 3 with 7 valence electrons. Element Y is in period 5 with 1 valence electron. Which prediction is best supported?",
+      "choices": [
+        "Y has the higher ionization energy, because it has more protons to attract its electrons.",
+        "X has the larger radius, because it has more valence electrons that take up space.",
+        "Y has the higher electronegativity, because it has more shells to hold shared electrons.",
+        "X has the higher electronegativity, because it has a greater effective nuclear charge and fewer shells."
+      ],
+      "correctAnswer": 3,
+      "explanation": "X is chlorine and Y is rubidium. Chlorine’s nucleus attracts shared electrons much more strongly.",
+      "choiceExplanations": [
+        "Y’s valence electron is far away and heavily shielded.",
+        "X has a stronger pull and fewer shells, so it is smaller.",
+        "More shells weaken the attraction to shared electrons.",
+        "X is chlorine and Y is rubidium. Chlorine’s nucleus attracts shared electrons much more strongly."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "More protons do not help if distance and shielding cancel their pull.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-1-7-quick",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-7",
+      "title": "Topic 1.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-1-7-q01",
+        "chem-1-7-q02",
+        "chem-1-7-q03"
+      ]
+    },
+    {
+      "id": "chem-1-7-quiz",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-7",
+      "title": "Periodic Trends topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-1-7-q04",
+        "chem-1-7-q05",
+        "chem-1-7-q06",
+        "chem-1-7-q07",
+        "chem-1-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-questions": {
+      "id": "two-questions",
+      "title": "Two questions explain every trend.",
+      "section": "two-questions",
+      "topicId": "chem-1-7"
+    },
+    "atomic-size": {
+      "id": "atomic-size",
+      "title": "Atoms and ions change size.",
+      "section": "atomic-size",
+      "topicId": "chem-1-7"
+    },
+    "ionization-energy": {
+      "id": "ionization-energy",
+      "title": "Ionization energy shows how tightly electrons are held.",
+      "section": "ionization-energy",
+      "topicId": "chem-1-7"
+    },
+    "electronegativity": {
+      "id": "electronegativity",
+      "title": "Electronegativity and electron affinity follow the same logic.",
+      "section": "electronegativity",
+      "topicId": "chem-1-7"
+    }
+  },
+  "assets": {}
+}

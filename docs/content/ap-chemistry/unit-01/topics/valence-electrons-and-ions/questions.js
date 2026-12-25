@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("1.8", [
+  question(
+    "ionic-formulas",
+    5,
+    "easy",
+    "What is the formula of the ionic compound formed by magnesium and chlorine?",
+    [
+      ["MgCl", "One Cl⁻ cannot balance the 2+ charge of magnesium."],
+      ["Mg₂Cl", "This would have a charge of 4+ against 1−."],
+      ["MgCl₂", null],
+      ["Mg₂Cl₂", "The charges do not balance, and the formula is not in lowest terms."],
+    ],
+    "A",
+    "Mg²⁺ needs two Cl⁻ ions to balance its charge.",
+    "Use the charges of the ions and not a ratio of one to one.",
+  ),
+  question(
+    "predicting-ions",
+    4,
+    "easy",
+    "Which ion does an atom with the configuration [Ar] 4s² most likely form?",
+    [
+      ["2+", null],
+      ["2−", "A metal with 2 valence electrons loses them instead of gaining more."],
+      [
+        "1+",
+        "Losing one electron leaves a second valence electron that is also easy to remove.",
+      ],
+      ["6−", "Gaining 6 electrons would require far too much repulsion to be overcome."],
+    ],
+    "C",
+    "Losing both 4s electrons leaves the stable configuration of argon.",
+    "The jump in ionization energy comes after the second electron and not after the first.",
+  ),
+  question(
+    "ionic-formulas",
+    4,
+    "medium",
+    "Element E forms a compound with oxygen that has the formula E₂O₃. Which formula is most likely for the compound of E and chlorine?",
+    [
+      ["ECl", "This would require E⁺, but E is 3+ in E₂O₃."],
+      ["E₃Cl", "This reverses the ratio."],
+      ["E₂Cl₃", "Chloride has a 1− charge and not a 2− charge like oxide."],
+      ["ECl₃", null],
+    ],
+    "C",
+    "In E₂O₃, three O²⁻ have a total charge of 6−, so each E is 3+. It takes three Cl⁻ to balance one E³⁺.",
+    "Find the charge on E first. Do not copy the subscripts.",
+  ),
+  question(
+    "reactivity",
+    4,
+    "medium",
+    "Why is potassium more reactive than lithium with water?",
+    [
+      ["Potassium has more valence electrons.", "Both have one."],
+      ["Potassium’s valence electron is held less tightly.", null],
+      [
+        "Potassium has a higher electronegativity.",
+        "Electronegativity decreases down the group.",
+      ],
+      ["Potassium has fewer protons.", "Potassium has 19, and lithium has 3."],
+    ],
+    "A",
+    "Potassium’s valence electron is farther from the nucleus and more shielded, so it is lost more easily.",
+    "Elements in one group have equal numbers of valence electrons. What changes is how tightly they are held.",
+  ),
+  question(
+    "reactivity",
+    6,
+    "medium",
+    "A student claims that reactivity always increases down a group. Which example best shows that the claim is wrong?",
+    [
+      ["Cesium is more reactive than sodium.", "This fits the claim."],
+      ["Barium is more reactive than magnesium.", "This fits the claim."],
+      ["Fluorine is more reactive than iodine.", null],
+      [
+        "Argon and neon both rarely react.",
+        "This does not show reactivity decreasing down the group.",
+      ],
+    ],
+    "D",
+    "Fluorine is at the top of group 17, and iodine is lower. So for halogens, reactivity decreases down the group.",
+    "One clear counterexample is enough to disprove “always.”",
+  ),
+  question(
+    "predicting-ions",
+    4,
+    "medium",
+    "Rubidium has not been studied by a student who knows sodium well. Which prediction about rubidium is best supported by periodicity?",
+    [
+      [
+        "It forms Rb²⁺ ions, because it is a larger atom.",
+        "Its second electron would come from the core.",
+      ],
+      [
+        "It forms RbCl₂, because it has more shells.",
+        "Extra shells do not change the number of valence electrons.",
+      ],
+      [
+        "It does not react with water, because it is heavier.",
+        "Metals in this group react more strongly farther down.",
+      ],
+      ["It forms RbCl, because it has one valence electron.", null],
+    ],
+    "B",
+    "Both are in group 1, so rubidium forms compounds analogous to those of sodium.",
+    "Compounds depend on valence electrons, which are the same for the whole group.",
+  ),
+  question(
+    "predicting-ions",
+    6,
+    "hard",
+    "Which evidence best explains why aluminum forms Al³⁺ and not Al⁴⁺?",
+    [
+      ["The fourth ionization energy of aluminum is much greater than the third.", null],
+      [
+        "The first ionization energy of aluminum is lower than that of magnesium.",
+        "This is true, but it is about the first electron only.",
+      ],
+      [
+        "Aluminum has a larger radius than silicon.",
+        "This is true, but it does not explain the charge.",
+      ],
+      [
+        "Aluminum is a good conductor of electricity.",
+        "Conductivity does not show how many electrons an ion loses.",
+      ],
+    ],
+    "B",
+    "After three electrons are removed, the next one must come from the core, which takes far more energy.",
+    "Choose the evidence that concerns the fourth electron.",
+  ),
+  question(
+    "ionic-formulas",
+    5,
+    "hard",
+    "A 2.00 mol sample of a metal M loses a total of 6.00 mol of electrons when it reacts with oxygen. What is the formula of the oxide?",
+    [
+      ["MO₃", "This would require M⁶⁺."],
+      ["M₂O₃", null],
+      ["MO", "This would require M²⁺, or 4.00 mol of electrons."],
+      ["M₃O₂", "This reverses the subscripts."],
+    ],
+    "D",
+    "Each mole of M loses 3 mol of electrons, so the ion is M³⁺. With O²⁻, the formula is M₂O₃.",
+    "Divide the electrons by the moles of metal to get the charge.",
+  ),
+]);

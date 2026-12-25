@@ -1,0 +1,430 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-1",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Moles and Molar Mass",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+  },
+  "framework": null,
+  "contentRevision": "280c58a1050c5df6",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-1-1",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Moles and Molar Mass",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-1-1-mole",
+        "topicId": "chem-1-1",
+        "term": "Mole",
+        "definition": "An amount of substance containing 6.022 × 10²³ particles."
+      },
+      {
+        "id": "chem-1-1-avogadro-s-number",
+        "topicId": "chem-1-1",
+        "term": "Avogadro’s number",
+        "definition": "The number of particles in one mole, 6.022 × 10²³."
+      },
+      {
+        "id": "chem-1-1-molar-mass",
+        "topicId": "chem-1-1",
+        "term": "Molar mass",
+        "definition": "The mass of one mole of a substance, in grams per mole."
+      },
+      {
+        "id": "chem-1-1-atomic-mass-unit",
+        "topicId": "chem-1-1",
+        "term": "Atomic mass unit",
+        "definition": "A unit for the mass of single atoms. One amu is close to the mass of one proton."
+      },
+      {
+        "id": "chem-1-1-dimensional-analysis",
+        "topicId": "chem-1-1",
+        "term": "Dimensional analysis",
+        "definition": "Solving a problem by multiplying by conversion factors so that units cancel."
+      }
+    ],
+    "sections": [
+      {
+        "id": "counting-by-weighing",
+        "title": "Count by weighing.",
+        "conceptTitle": "Count by weighing.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A bank does not count a sack of pennies one at a time. It weighs the sack and divides by the mass of one penny. Chemists do the same with atoms."
+          },
+          {
+            "type": "paragraph",
+            "text": "One mole is 6.022 × 10²³ particles. This is Avogadro’s number, and it is chosen so that two scales match. One atom of carbon has an average mass of 12.01 amu, and one mole of carbon atoms has a mass of 12.01 grams."
+          },
+          {
+            "type": "paragraph",
+            "text": "The mass of one mole is the molar mass, in grams per mole. For a compound, add the molar masses of all its atoms. For water, H₂O, that is 2(1.008) + 16.00 = 18.02 g/mol."
+          },
+          {
+            "type": "callout",
+            "title": "Use the average",
+            "text": "Take molar masses from the periodic table. Chlorine is 35.45 g/mol, not 35, because a natural sample is a mixture of isotopes. Topic 1.2 explains why."
+          }
+        ],
+        "takeaway": "Average atomic mass in amu and molar mass in grams per mole are the same number."
+      },
+      {
+        "id": "road-map",
+        "title": "Moles are the bridge.",
+        "conceptTitle": "Moles are the bridge.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Three quantities and how to convert them",
+            "columns": [
+              "From",
+              "To",
+              "Do this"
+            ],
+            "rows": [
+              [
+                "Grams",
+                "Moles",
+                "Divide by the molar mass: n = m/M"
+              ],
+              [
+                "Moles",
+                "Grams",
+                "Multiply by the molar mass"
+              ],
+              [
+                "Moles",
+                "Particles",
+                "Multiply by 6.022 × 10²³"
+              ],
+              [
+                "Particles",
+                "Moles",
+                "Divide by 6.022 × 10²³"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "There is no direct step from grams to particles. Always go through moles."
+          },
+          {
+            "type": "paragraph",
+            "text": "How many water molecules are in 9.01 g of water? First, 9.01 g ÷ 18.02 g/mol = 0.500 mol. Then 0.500 mol × 6.022 × 10²³ per mole = 3.01 × 10²³ molecules."
+          },
+          {
+            "type": "order",
+            "title": "Grams of CO₂ to atoms of oxygen",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Start with the mass of CO₂ in grams",
+              "Divide by the molar mass, 44.01 g/mol, to get moles of CO₂",
+              "Multiply by Avogadro’s number to get molecules of CO₂",
+              "Multiply by 2, because each molecule has 2 oxygen atoms"
+            ],
+            "why": "Write the units at each step. If they cancel, you are on the right road."
+          }
+        ],
+        "takeaway": "Grams ↔ moles uses molar mass. Moles ↔ particles uses Avogadro’s number."
+      },
+      {
+        "id": "check-the-size",
+        "title": "Check whether the answer makes sense.",
+        "conceptTitle": "Check whether the answer makes sense.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Numbers of atoms are huge, and numbers of moles in a beaker are usually between 0.001 and 10. If you get 10⁻²⁰ atoms, you divided when you should have multiplied."
+          },
+          {
+            "type": "paragraph",
+            "text": "For equal masses, the substance with the smaller molar mass has more moles. A gram of helium has more atoms than a gram of lead, because each helium atom is much lighter."
+          },
+          {
+            "type": "sort",
+            "title": "Which sample has more moles?",
+            "prompt": "Compare 10 g of each substance. No calculator needed.",
+            "bins": [
+              "The first",
+              "The second"
+            ],
+            "items": [
+              {
+                "text": "10 g of He or 10 g of Ne",
+                "bin": 0,
+                "why": "He has the smaller molar mass, 4 against 20 g/mol."
+              },
+              {
+                "text": "10 g of Au or 10 g of Al",
+                "bin": 1,
+                "why": "Al has the smaller molar mass, 27 against 197 g/mol."
+              },
+              {
+                "text": "10 g of H₂O or 10 g of CO₂",
+                "bin": 0,
+                "why": "Water is 18 g/mol, and carbon dioxide is 44 g/mol."
+              },
+              {
+                "text": "10 g of O₂ or 10 g of N₂",
+                "bin": 1,
+                "why": "N₂ is 28 g/mol, and O₂ is 32 g/mol."
+              }
+            ]
+          }
+        ],
+        "takeaway": "At equal mass, lighter particles means more particles."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Moles run chemical reactions",
+        "body": "In Unit 4, a balanced equation gives ratios in moles and not in grams. The conversion you practiced here is the first and last step of those problems.",
+        "transferQuestion": "Which has more atoms: 1 mole of helium or 1 mole of methane, CH₄?",
+        "feedback": "Methane. One mole of each has the same number of particles, but each methane molecule has 5 atoms."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert",
+      "princeton"
+    ],
+    "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles.",
+    "minutes": 9,
+    "learningGoals": [
+      "1.1.A Calculate quantities of a substance or its relative number of particles using dimensional analysis and the mole concept."
+    ],
+    "bigIdea": "Atoms are far too small to count one by one. A mole is a counting unit chosen so that you can count atoms with a balance.",
+    "context": "Almost every calculation in this course passes through moles. Learn this road map now, and later units get easier."
+  },
+  "bankPath": "chem/banks/chem-1-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Chemistry Unit 1 overview",
+      "url": "https://fiveable.me/ap-chem/unit-1",
+      "note": "Checked for common mistakes, such as rounding a mole ratio of 1.5."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Chemistry Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all eight topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic list of Unit 1."
+    }
+  ],
+  "assets": {}
+}

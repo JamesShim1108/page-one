@@ -1,0 +1,429 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-3",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Elemental Composition of Pure Substances",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Why a compound always has the same composition, and how to turn mass data into a formula."
+  },
+  "framework": null,
+  "contentRevision": "780d4e304fc13f5e",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-1-3",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Elemental Composition of Pure Substances",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-1-3-pure-substance",
+        "topicId": "chem-1-3",
+        "term": "Pure substance",
+        "definition": "Matter made of one kind of molecule or formula unit."
+      },
+      {
+        "id": "chem-1-3-law-of-definite-proportions",
+        "topicId": "chem-1-3",
+        "term": "Law of definite proportions",
+        "definition": "The rule that the ratio of element masses in a pure compound is always the same."
+      },
+      {
+        "id": "chem-1-3-empirical-formula",
+        "topicId": "chem-1-3",
+        "term": "Empirical formula",
+        "definition": "The lowest whole-number ratio of atoms in a compound."
+      },
+      {
+        "id": "chem-1-3-molecular-formula",
+        "topicId": "chem-1-3",
+        "term": "Molecular formula",
+        "definition": "The actual number of each kind of atom in a molecule."
+      },
+      {
+        "id": "chem-1-3-percent-composition",
+        "topicId": "chem-1-3",
+        "term": "Percent composition",
+        "definition": "The percentage by mass of each element in a compound."
+      }
+    ],
+    "sections": [
+      {
+        "id": "definite-proportions",
+        "title": "Pure means a fixed ratio.",
+        "conceptTitle": "Pure means a fixed ratio.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Pure substances are made of identical units. Some are molecules, such as H₂O. Others are formula units in a repeating pattern, such as NaCl."
+          },
+          {
+            "type": "paragraph",
+            "text": "Every sample of water has 2 hydrogen atoms for each oxygen atom, so every sample is about 11.2% hydrogen and 88.8% oxygen by mass. This is the law of definite proportions. It holds for a drop and for a lake."
+          },
+          {
+            "type": "paragraph",
+            "text": "To find the percent by mass of an element, divide its mass in one mole by the molar mass. For oxygen in CO₂: 32.00/44.01 = 72.7%."
+          }
+        ],
+        "takeaway": "A compound’s percent composition is the same in every pure sample of any size."
+      },
+      {
+        "id": "empirical-formula",
+        "title": "From masses to a formula.",
+        "conceptTitle": "From masses to a formula.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The empirical formula gives the lowest whole-number ratio of atoms. Masses do not show the ratio directly, because atoms have different masses. Moles do."
+          },
+          {
+            "type": "order",
+            "title": "Find an empirical formula",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Write the mass of each element (for percents, assume 100 g)",
+              "Convert each mass to moles",
+              "Divide every number of moles by the smallest one",
+              "If needed, multiply all of them to get whole numbers",
+              "Write the numbers as subscripts"
+            ],
+            "why": "Convert to moles before you compare. A ratio of grams is not a ratio of atoms."
+          },
+          {
+            "type": "table",
+            "caption": "A compound that is 69.9% Fe and 30.1% O",
+            "columns": [
+              "Element",
+              "Moles in 100 g",
+              "Divide by the smallest",
+              "Multiply by 2"
+            ],
+            "rows": [
+              [
+                "Fe",
+                "69.9/55.85 = 1.25",
+                "1.00",
+                "2"
+              ],
+              [
+                "O",
+                "30.1/16.00 = 1.88",
+                "1.50",
+                "3"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The formula is Fe₂O₃."
+          },
+          {
+            "type": "callout",
+            "title": "Do not round 1.5",
+            "text": "A ratio near a whole number, such as 1.98, can be rounded. A ratio such as 1.5 or 1.33 is telling you to multiply everything by 2 or by 3."
+          }
+        ],
+        "takeaway": "Grams to moles, divide by the smallest, and multiply if a ratio is not whole."
+      },
+      {
+        "id": "molecular-formula",
+        "title": "Empirical and molecular formulas can differ.",
+        "conceptTitle": "Empirical and molecular formulas can differ.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A molecular formula gives the actual number of atoms in a molecule. It is a whole-number multiple of the empirical formula. Glucose is C₆H₁₂O₆, and its empirical formula is CH₂O."
+          },
+          {
+            "type": "paragraph",
+            "text": "To find the multiple, divide the molar mass by the mass of the empirical formula. If a compound with the empirical formula CH₂ (14.03 g/mol) has a molar mass of 56.1 g/mol, then 56.1/14.03 = 4, and the molecule is C₄H₈."
+          },
+          {
+            "type": "sort",
+            "title": "Empirical or not?",
+            "prompt": "Decide whether each formula is already in lowest terms.",
+            "bins": [
+              "Already empirical",
+              "Can be reduced"
+            ],
+            "items": [
+              {
+                "text": "H₂O₂",
+                "bin": 1,
+                "why": "It reduces to HO."
+              },
+              {
+                "text": "C₃H₈",
+                "bin": 0,
+                "why": "3 and 8 have no common factor."
+              },
+              {
+                "text": "N₂O₄",
+                "bin": 1,
+                "why": "It reduces to NO₂."
+              },
+              {
+                "text": "Al₂O₃",
+                "bin": 0,
+                "why": "2 and 3 have no common factor."
+              },
+              {
+                "text": "C₂H₄O₂",
+                "bin": 1,
+                "why": "It reduces to CH₂O."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Molar mass divided by empirical formula mass tells you how many times to repeat the empirical formula."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Link",
+        "title": "Same percents, different compounds",
+        "body": "Acetic acid, C₂H₄O₂, and glucose, C₆H₁₂O₆, have the same percent composition because they share an empirical formula. Percents alone cannot tell them apart.",
+        "transferQuestion": "What extra measurement would tell acetic acid from glucose?",
+        "feedback": "The molar mass. It is about 60 g/mol for acetic acid and 180 g/mol for glucose."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert",
+      "princeton"
+    ],
+    "summary": "Why a compound always has the same composition, and how to turn mass data into a formula.",
+    "minutes": 9,
+    "learningGoals": [
+      "1.3.A Explain the quantitative relationship between the elemental composition by mass and the empirical formula of a pure substance."
+    ],
+    "bigIdea": "A pure compound has the same ratio of atoms in every sample. So it also has the same ratio of masses, and you can work back from one to the other.",
+    "context": "You can convert grams to moles. Now you will do it for each element in a compound and compare the results."
+  },
+  "bankPath": "chem/banks/chem-1-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Chemistry Unit 1 overview",
+      "url": "https://fiveable.me/ap-chem/unit-1",
+      "note": "Checked for common mistakes, such as rounding a mole ratio of 1.5."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Chemistry Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all eight topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic list of Unit 1."
+    }
+  ],
+  "assets": {}
+}

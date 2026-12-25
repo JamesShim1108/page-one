@@ -1,0 +1,653 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-6",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Photoelectron Spectroscopy",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How a photoelectron spectrum shows an atom’s subshells, and how to identify an element from one."
+  },
+  "framework": null,
+  "contentRevision": "37053f796dcf81bf",
+  "questions": [
+    {
+      "id": "chem-1-6-q01",
+      "topicId": "chem-1-6",
+      "concept": "reading-pes",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "In a photoelectron spectrum, what does the relative height of a peak show?",
+      "choices": [
+        "The energy needed to remove an electron",
+        "The number of electrons in the subshell",
+        "The number of protons in the nucleus",
+        "The distance of the electron from the nucleus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each electron removed adds to the signal, so a subshell with more electrons has a taller peak.",
+      "choiceExplanations": [
+        "This is shown by the position of the peak.",
+        "Each electron removed adds to the signal, so a subshell with more electrons has a taller peak.",
+        "The heights show electrons, and protons affect the positions.",
+        "Distance affects the position of a peak and not its height."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Position is energy, and height is a count.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-6-q02",
+      "topicId": "chem-1-6",
+      "concept": "how-it-works",
+      "difficulty": "easy",
+      "skill": "model-analysis",
+      "prompt": "Which electron in a magnesium atom has the highest binding energy?",
+      "choices": [
+        "A 3s electron",
+        "A 2p electron",
+        "A 2s electron",
+        "A 1s electron"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The 1s electrons are closest to the nucleus and have the least shielding.",
+      "choiceExplanations": [
+        "This is a valence electron, which is the easiest to remove.",
+        "It is farther from the nucleus than a 1s electron.",
+        "It is held more tightly than 2p but is still in the second shell.",
+        "The 1s electrons are closest to the nucleus and have the least shielding."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Binding energy is highest where the attraction to the nucleus is strongest.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-6-q03",
+      "topicId": "chem-1-6",
+      "concept": "reading-pes",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Which element is Q?",
+      "choices": [
+        "Sulfur",
+        "Oxygen",
+        "Silicon",
+        "Selenium"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The heights 2, 2, 6, 2, 4 give 1s² 2s² 2p⁶ 3s² 3p⁴, for a total of 16 electrons.",
+      "choiceExplanations": [
+        "The heights 2, 2, 6, 2, 4 give 1s² 2s² 2p⁶ 3s² 3p⁴, for a total of 16 electrons.",
+        "Oxygen has only three subshells, so it would have three peaks.",
+        "Silicon’s last peak would have a height of 2, for 3p².",
+        "Selenium would have more peaks, including 3d and 4s."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Add the heights to get the number of electrons in a neutral atom.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Simplified photoelectron spectrum of element Q",
+          "alt": "Five peaks from left to right with heights 2, 2, 6, 2, and 4. Their binding energies are 239, 22.7, 16.5, 2.05, and 1.00.",
+          "window": {
+            "x": [
+              0,
+              17.5
+            ],
+            "y": [
+              0,
+              7
+            ]
+          },
+          "ticks": {
+            "x": [
+              {
+                "at": 2,
+                "label": "239"
+              },
+              {
+                "at": 5,
+                "label": "22.7"
+              },
+              {
+                "at": 8,
+                "label": "16.5"
+              },
+              {
+                "at": 11,
+                "label": "2.05"
+              },
+              {
+                "at": 14,
+                "label": "1"
+              }
+            ],
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "MJ/mol",
+            "y": "electrons"
+          },
+          "height": 260,
+          "functions": [
+            {
+              "expr": "2exp(-30(x - 2)^2) + 2exp(-30(x - 5)^2) + 6exp(-30(x - 8)^2) + 2exp(-30(x - 11)^2) + 4exp(-30(x - 14)^2)"
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-6-q04",
+      "topicId": "chem-1-6",
+      "concept": "reading-pes",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "In the spectrum of element Q, which peak comes from the electrons that would be removed first in a chemical reaction?",
+      "choices": [
+        "The peak at 239 MJ/mol",
+        "The peak at 16.5 MJ/mol",
+        "The peak at 1.00 MJ/mol",
+        "The peak at 22.7 MJ/mol"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The peak with the lowest binding energy comes from the electrons that are held least tightly, the 3p electrons.",
+      "choiceExplanations": [
+        "These 1s electrons are the hardest to remove.",
+        "This is the tallest peak, but these are core electrons.",
+        "The peak with the lowest binding energy comes from the electrons that are held least tightly, the 3p electrons.",
+        "These 2s electrons are core electrons."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The tallest peak has the most electrons, but that does not make them easy to remove.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Simplified photoelectron spectrum of element Q",
+          "alt": "Five peaks from left to right with heights 2, 2, 6, 2, and 4. Their binding energies are 239, 22.7, 16.5, 2.05, and 1.00.",
+          "window": {
+            "x": [
+              0,
+              17.5
+            ],
+            "y": [
+              0,
+              7
+            ]
+          },
+          "ticks": {
+            "x": [
+              {
+                "at": 2,
+                "label": "239"
+              },
+              {
+                "at": 5,
+                "label": "22.7"
+              },
+              {
+                "at": 8,
+                "label": "16.5"
+              },
+              {
+                "at": 11,
+                "label": "2.05"
+              },
+              {
+                "at": 14,
+                "label": "1"
+              }
+            ],
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "MJ/mol",
+            "y": "electrons"
+          },
+          "height": 260,
+          "functions": [
+            {
+              "expr": "2exp(-30(x - 2)^2) + 2exp(-30(x - 5)^2) + 6exp(-30(x - 8)^2) + 2exp(-30(x - 11)^2) + 4exp(-30(x - 14)^2)"
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-1-6-q05",
+      "topicId": "chem-1-6",
+      "concept": "comparing-elements",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Based on the table, why does the 1s binding energy increase from B to C to N?",
+      "choices": [
+        "The number of 1s electrons increases.",
+        "The 1s electrons are farther from the nucleus in N.",
+        "Shielding of the 1s electrons increases a great deal.",
+        "The number of protons increases, so the attraction is stronger."
+      ],
+      "correctAnswer": 3,
+      "explanation": "B, C, and N have 5, 6, and 7 protons. By Coulomb’s law, a larger nuclear charge pulls harder on the 1s electrons.",
+      "choiceExplanations": [
+        "Each of these atoms has two 1s electrons.",
+        "They are closer, because the attraction is stronger.",
+        "There are no electrons inside 1s to shield it.",
+        "B, C, and N have 5, 6, and 7 protons. By Coulomb’s law, a larger nuclear charge pulls harder on the 1s electrons."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "For the same subshell in neighboring elements, the main change is the nuclear charge.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Binding energies of electrons (MJ/mol)",
+          "columns": [
+            "Element",
+            "1s",
+            "2s",
+            "2p"
+          ],
+          "rows": [
+            [
+              "B",
+              "19.3",
+              "1.36",
+              "0.80"
+            ],
+            [
+              "C",
+              "28.6",
+              "1.72",
+              "1.09"
+            ],
+            [
+              "N",
+              "39.6",
+              "2.45",
+              "1.40"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-6-q06",
+      "topicId": "chem-1-6",
+      "concept": "comparing-elements",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "How would the spectrum of the ion Na⁺ differ from the spectrum of a neutral Na atom?",
+      "choices": [
+        "It would have no peak for 3s.",
+        "It would have no peak for 1s.",
+        "Its 2p peak would be shorter.",
+        "It would have one more peak."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Sodium loses its only 3s electron to form Na⁺, so that peak disappears.",
+      "choiceExplanations": [
+        "Sodium loses its only 3s electron to form Na⁺, so that peak disappears.",
+        "The 1s electrons are core electrons and are not lost.",
+        "The 2p subshell keeps all 6 electrons.",
+        "Losing an electron cannot add a subshell."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A cation loses electrons from the outermost shell.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-1-6-q07",
+      "topicId": "chem-1-6",
+      "concept": "comparing-elements",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A student says that an unknown element with a 1s peak at 33 MJ/mol cannot be B, C, or N, and must be a new element. Based on the table, which is the best evaluation?",
+      "choices": [
+        "The claim is correct, because 33 falls between C and N.",
+        "The claim is correct, because each element can have only one spectrum.",
+        "The claim is doubtful, because no element lies between C and N. The measurement should be checked.",
+        "The claim is doubtful, because the 1s energy does not depend on the element."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Protons come in whole numbers, so no element can have a nuclear charge between those of C and N. An error in measurement is more likely.",
+      "choiceExplanations": [
+        "No element has a number of protons between 6 and 7.",
+        "Elements do have their own spectra, but the periodic table has no gap here.",
+        "Protons come in whole numbers, so no element can have a nuclear charge between those of C and N. An error in measurement is more likely.",
+        "The table shows that it does depend on the element."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "When data conflict with a well-tested model, check the data first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Binding energies of electrons (MJ/mol)",
+          "columns": [
+            "Element",
+            "1s",
+            "2s",
+            "2p"
+          ],
+          "rows": [
+            [
+              "B",
+              "19.3",
+              "1.36",
+              "0.80"
+            ],
+            [
+              "C",
+              "28.6",
+              "1.72",
+              "1.09"
+            ],
+            [
+              "N",
+              "39.6",
+              "2.45",
+              "1.40"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-1-6-q08",
+      "topicId": "chem-1-6",
+      "concept": "how-it-works",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Light with an energy of 120 MJ/mol knocks an electron out of an atom. The electron leaves with a kinetic energy of 36 MJ/mol. What is the electron’s binding energy?",
+      "choices": [
+        "36 MJ/mol",
+        "84 MJ/mol",
+        "120 MJ/mol",
+        "156 MJ/mol"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Binding energy = energy of the light − kinetic energy = 120 − 36 = 84 MJ/mol.",
+      "choiceExplanations": [
+        "This is the energy left over as motion.",
+        "Binding energy = energy of the light − kinetic energy = 120 − 36 = 84 MJ/mol.",
+        "This is the energy of the light.",
+        "This adds the energies instead of subtracting."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The light’s energy is split into two parts, so subtract one part to get the other.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-1-6-quick",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-6",
+      "title": "Topic 1.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-1-6-q01",
+        "chem-1-6-q02",
+        "chem-1-6-q03"
+      ]
+    },
+    {
+      "id": "chem-1-6-quiz",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "topicId": "chem-1-6",
+      "title": "Photoelectron Spectroscopy topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-1-6-q04",
+        "chem-1-6-q05",
+        "chem-1-6-q06",
+        "chem-1-6-q07",
+        "chem-1-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "how-it-works": {
+      "id": "how-it-works",
+      "title": "Energy in, electron out.",
+      "section": "how-it-works",
+      "topicId": "chem-1-6"
+    },
+    "reading-pes": {
+      "id": "reading-pes",
+      "title": "Position is energy, and height is number.",
+      "section": "reading-pes",
+      "topicId": "chem-1-6"
+    },
+    "comparing-elements": {
+      "id": "comparing-elements",
+      "title": "More protons shift every peak.",
+      "section": "comparing-elements",
+      "topicId": "chem-1-6"
+    }
+  },
+  "assets": {}
+}

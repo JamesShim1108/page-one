@@ -1,0 +1,459 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Unit 1 is ready, and eight more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "order": 7,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "chem-1-5",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 5,
+    "code": "1.5",
+    "title": "Atomic Structure and Electron Configuration",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Where electrons are in an atom, how to write that down, and how Coulomb’s law explains how tightly they are held."
+  },
+  "framework": null,
+  "contentRevision": "ab9c8198ac98bb82",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-1-5",
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "order": 5,
+    "code": "1.5",
+    "title": "Atomic Structure and Electron Configuration",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-1-5-coulomb-s-law",
+        "topicId": "chem-1-5",
+        "term": "Coulomb’s law",
+        "definition": "The force between two charges is proportional to the product of the charges and inversely proportional to the square of the distance."
+      },
+      {
+        "id": "chem-1-5-shielding",
+        "topicId": "chem-1-5",
+        "term": "Shielding",
+        "definition": "The reduction in the pull of the nucleus on outer electrons caused by inner electrons."
+      },
+      {
+        "id": "chem-1-5-effective-nuclear-charge",
+        "topicId": "chem-1-5",
+        "term": "Effective nuclear charge",
+        "definition": "The net positive charge that an electron feels after shielding."
+      },
+      {
+        "id": "chem-1-5-aufbau-principle",
+        "topicId": "chem-1-5",
+        "term": "Aufbau principle",
+        "definition": "In the ground state, electrons fill the lowest-energy subshells first."
+      },
+      {
+        "id": "chem-1-5-valence-electrons",
+        "topicId": "chem-1-5",
+        "term": "Valence electrons",
+        "definition": "Electrons in the outermost shell."
+      },
+      {
+        "id": "chem-1-5-core-electrons",
+        "topicId": "chem-1-5",
+        "term": "Core electrons",
+        "definition": "Electrons in the inner shells."
+      },
+      {
+        "id": "chem-1-5-isoelectronic",
+        "topicId": "chem-1-5",
+        "term": "Isoelectronic",
+        "definition": "Having the same number of electrons."
+      }
+    ],
+    "sections": [
+      {
+        "id": "coulombs-law",
+        "title": "Coulomb’s law runs the atom.",
+        "conceptTitle": "Coulomb’s law runs the atom.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An atom has a tiny nucleus of protons and neutrons, surrounded by electrons. The protons attract the electrons."
+          },
+          {
+            "type": "paragraph",
+            "text": "Coulomb’s law says that the force between two charges is proportional to q₁q₂/r². The force grows when the charges are larger and falls quickly when the distance is larger."
+          },
+          {
+            "type": "table",
+            "caption": "What the law means for an electron",
+            "columns": [
+              "If",
+              "The attraction is",
+              "So the electron is"
+            ],
+            "rows": [
+              [
+                "The nucleus has more protons",
+                "Stronger",
+                "Harder to remove"
+              ],
+              [
+                "The electron is farther away",
+                "Weaker",
+                "Easier to remove"
+              ],
+              [
+                "Inner electrons are in the way",
+                "Weaker, because they shield the nucleus",
+                "Easier to remove"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Inner electrons repel outer ones and cancel part of the pull of the nucleus. This is shielding. The net charge that an outer electron feels is the effective nuclear charge."
+          }
+        ],
+        "takeaway": "More protons pull harder. Distance and shielding weaken the pull."
+      },
+      {
+        "id": "shells-and-subshells",
+        "title": "Electrons fill shells and subshells.",
+        "conceptTitle": "Electrons fill shells and subshells.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Electrons are found in shells, numbered 1, 2, 3, and so on outward. Shells are divided into subshells named s, p, d, and f, which hold up to 2, 6, 10, and 14 electrons."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Aufbau principle says that in the ground state, electrons fill the lowest-energy subshells first."
+          },
+          {
+            "type": "order",
+            "title": "Filling order",
+            "prompt": "Put the first seven subshells in the order that they fill.",
+            "steps": [
+              "1s",
+              "2s",
+              "2p",
+              "3s",
+              "3p",
+              "4s",
+              "3d"
+            ],
+            "why": "The surprise is that 4s fills before 3d. You can read this order across the rows of the periodic table."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sulfur has 16 electrons: 1s² 2s² 2p⁶ 3s² 3p⁴. The superscripts add to 16. A shorter way uses the noble gas before it: [Ne] 3s² 3p⁴."
+          },
+          {
+            "type": "paragraph",
+            "text": "The electrons in the outermost shell are valence electrons. The rest are core electrons. Sulfur has 6 valence electrons and 10 core electrons."
+          }
+        ],
+        "takeaway": "Fill from the lowest energy up, and check that the superscripts add to the number of electrons."
+      },
+      {
+        "id": "ions",
+        "title": "Ions gain or lose outer electrons.",
+        "conceptTitle": "Ions gain or lose outer electrons.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For an anion, add electrons. S²⁻ has 18 electrons: [Ne] 3s² 3p⁶, the same as argon."
+          },
+          {
+            "type": "paragraph",
+            "text": "For a cation, remove electrons from the outermost shell first. For transition metals that means removing 4s electrons before 3d electrons. Fe is [Ar] 4s² 3d⁶, and Fe²⁺ is [Ar] 3d⁶."
+          },
+          {
+            "type": "paragraph",
+            "text": "Particles with the same number of electrons are isoelectronic. O²⁻, F⁻, Ne, Na⁺, and Mg²⁺ all have 10 electrons."
+          },
+          {
+            "type": "sort",
+            "title": "How many valence electrons?",
+            "prompt": "Read the outermost shell.",
+            "bins": [
+              "1",
+              "2",
+              "6",
+              "7"
+            ],
+            "items": [
+              {
+                "text": "[Ne] 3s² 3p⁵",
+                "bin": 3,
+                "why": "The third shell has 2 + 5 = 7."
+              },
+              {
+                "text": "[Ar] 4s²",
+                "bin": 1,
+                "why": "The fourth shell has 2."
+              },
+              {
+                "text": "1s² 2s² 2p⁴",
+                "bin": 2,
+                "why": "The second shell has 2 + 4 = 6."
+              },
+              {
+                "text": "[Kr] 5s¹",
+                "bin": 0,
+                "why": "The fifth shell has 1."
+              },
+              {
+                "text": "[Ne] 3s² 3p⁴",
+                "bin": 2,
+                "why": "The third shell has 2 + 4 = 6."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Exam scope",
+            "text": "You do not have to assign quantum numbers to electrons, and configurations that break the usual filling order, such as copper’s, are not assessed."
+          }
+        ],
+        "takeaway": "Remove electrons from the highest shell first, so 4s goes before 3d."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Evidence for shells",
+        "body": "How do we know that electrons are arranged this way? Topic 1.6 shows the experiment, photoelectron spectroscopy, in which each subshell appears as its own peak.",
+        "transferQuestion": "Write the configuration of Ca²⁺. Which noble gas has the same one?",
+        "feedback": "Ca is [Ar] 4s². Removing the two 4s electrons leaves [Ar], the same as argon."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable",
+      "albert",
+      "princeton"
+    ],
+    "summary": "Where electrons are in an atom, how to write that down, and how Coulomb’s law explains how tightly they are held.",
+    "minutes": 12,
+    "learningGoals": [
+      "1.5.A Represent the ground-state electron configuration of an atom of an element or its ions using the Aufbau principle."
+    ],
+    "bigIdea": "Opposite charges attract. Almost everything in this unit follows from two questions: how much positive charge pulls on an electron, and how far away is it?",
+    "context": "The first four topics treated atoms as tiny masses. Now you look inside. The next three topics all use what you learn here."
+  },
+  "bankPath": "chem/banks/chem-1-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Chemistry Unit 1 overview",
+      "url": "https://fiveable.me/ap-chem/unit-1",
+      "note": "Checked for common mistakes, such as rounding a mole ratio of 1.5."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Chemistry Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all eight topics."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: Guide to the AP Chemistry Exam",
+      "url": "https://www.princetonreview.com/college-advice/ap-chemistry-exam",
+      "note": "Checked for the topic list of Unit 1."
+    }
+  ],
+  "assets": {}
+}
