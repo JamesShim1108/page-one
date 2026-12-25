@@ -10,6 +10,7 @@ export const course = {
     "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Unit 1 is ready, and seven more units are on the way.",
   status: "ready",
   period: "Limits, derivatives, and integrals",
+  subject: "Math",
   order: 5,
   previewDescription:
     "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks.",

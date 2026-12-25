@@ -9,22 +9,40 @@ import {
 } from "../ui.js";
 import { icon } from "../icons.js";
 
-function courseCard(course, index) {
+// One tile per course, and the whole tile is the link. The detail line shows on the
+// Courses page; the home page keeps only the name and what is ready.
+function courseTile(course, detail) {
   const available = course.status === "ready" && course.readyTopicCount > 0;
-  const hasCoursePage = available || course.emptyShell === true;
-  return `<article class="course-feature course-catalog-card" aria-labelledby="course-${esc(course.id)}-title">
-    <div class="catalog-number" aria-hidden="true"><strong>${String(index + 1).padStart(2, "0")}</strong></div>
-    <div class="catalog-description">
-      ${badge(available ? "ready" : "soon", available ? `${course.readyTopicCount} topics` : null)}
-      <h2 id="course-${esc(course.id)}-title">${esc(course.title)}</h2>
-      <p class="period">${esc(course.period)}</p><p class="feature-info">${esc(course.description)}</p>
-    </div>
-    <div class="catalog-entry">
-      ${available ? `<p class="eyebrow">${icon("book")}<span class="visually-hidden">Ready to study</span></p>` : ""}
-      ${course.previewTopics.length ? `<ul class="catalog-topics">${course.previewTopics.map((topic) => `<li>${esc(topic.title)}</li>`).join("")}</ul>` : `<p class="catalog-empty">No lessons added yet.</p>`}
-      ${hasCoursePage ? link(`/course/${course.id}`, available ? `Open course ${arrow}` : `View course ${arrow}`, "btn") : badge("soon")}
-    </div>
-  </article>`;
+  const status = available
+    ? badge("ready", `${course.readyTopicCount} topics`)
+    : badge("soon", "Coming soon");
+  return `<li><a class="course-tile ${available ? "is-ready" : ""}" href="#/course/${esc(course.id)}">
+    <span class="course-tile-name">${esc(course.title)}</span>
+    <span class="course-tile-period">${esc(course.period)}</span>
+    ${detail ? `<span class="course-tile-info">${esc(course.description)}</span>` : ""}
+    <span class="course-tile-foot">${status}${arrow}</span></a></li>`;
+}
+
+// Courses grouped by subject. Within a subject, courses with lessons come first.
+function courseGroups(courses, { detail = false, level = "h2" } = {}) {
+  const groups = new Map();
+  for (const course of courses) {
+    if (course.status !== "ready" && course.emptyShell !== true) continue;
+    const subject = course.subject || "More courses";
+    groups.set(subject, [...(groups.get(subject) || []), course]);
+  }
+  const ready = (course) => (course.readyTopicCount > 0 ? 0 : 1);
+  return `<div class="course-groups ${detail ? "course-groups--detail" : ""}">${[
+    ...groups,
+  ]
+    .map(
+      ([subject, list]) =>
+        `<section class="course-group"><${level}>${esc(subject)}</${level}><ul class="course-tiles">${list
+          .toSorted((a, b) => ready(a) - ready(b))
+          .map((course) => courseTile(course, detail))
+          .join("")}</ul></section>`,
+    )
+    .join("")}</div>`;
 }
 
 function coursePreview(courses) {
@@ -163,8 +181,7 @@ export function homePage({ courses }, recent = null) {
     ${satBand()}
     <section class="home-courses" id="courses" aria-labelledby="courses-title">
       <div class="section-heading"><h2 id="courses-title">Find your next chapter</h2>${link("/courses", `View all courses ${arrow}`, "text-link")}</div>
-      <div class="course-catalog">${courses.map(courseCard).join("")}</div>
-      <p class="catalog-note">More courses to come.</p>
+      ${courseGroups(courses, { level: "h3" })}
     </section>
     <section class="how-section"><div class="section-heading"><h2>A little learning. A clearer next step.</h2></div>
       <div class="step-grid">${[
@@ -193,7 +210,7 @@ export function homePage({ courses }, recent = null) {
 export function courseListPage({ courses }) {
   return `<div class="container">${breadcrumbs([["Home", "/"], ["Courses"]])}
     <div class="page-intro"><p class="eyebrow">Choose your starting point</p><h1>Your course. Your pace.</h1><p>Start with a topic, understand the connections, and test what you know.</p></div>
-    <div class="courses-list course-catalog">${courses.map(courseCard).join("")}</div>
+    ${courseGroups(courses, { detail: true })}
   </div>`;
 }
 

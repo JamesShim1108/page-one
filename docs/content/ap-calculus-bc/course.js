@@ -10,6 +10,7 @@ export const course = {
     "Everything in Calculus AB, plus parametric and polar functions and infinite series. Unit 1 is ready, and nine more units are on the way.",
   status: "ready",
   period: "Limits, derivatives, integrals, and series",
+  subject: "Math",
   order: 6,
   previewDescription:
     "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks.",

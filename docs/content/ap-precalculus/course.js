@@ -10,6 +10,7 @@ export const course = {
     "Build the function toolkit that calculus depends on: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
   status: "ready",
   period: "Functions and modeling",
+  subject: "Math",
   order: 3,
   previewDescription:
     "Study how outputs change with inputs, then use polynomial, rational, exponential, logarithmic, and trigonometric functions to describe patterns and build models.",

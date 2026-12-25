@@ -10,6 +10,7 @@ export const course = {
     "Follow energy, water, and nutrients through living systems, and weigh what people change. Unit 1 is ready, and eight more units are on the way.",
   status: "ready",
   period: "Ecosystems, resources, and people",
+  subject: "Science",
   order: 9,
   previewDescription:
     "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for.",
