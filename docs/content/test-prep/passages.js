@@ -269,6 +269,80 @@ const catherPioneers = source(
   "Houghton Mifflin",
   24,
 );
+// Booklets and bulletins that U.S. government agencies published. They read like the
+// research summaries on the real test. Pointers such as "(fig. 3)" are left out.
+const government = (author, title, year, publication, gutenberg) => ({
+  author,
+  title,
+  year,
+  publication,
+  url: `https://www.gutenberg.org/ebooks/${gutenberg}`,
+  basis: "us-government-work",
+  gutenberg,
+});
+const tilling = government(
+  "Robert I. Tilling",
+  "Volcanoes",
+  1996,
+  "U.S. Geological Survey",
+  46894,
+);
+const shedlock = government(
+  "Kaye M. Shedlock and Louis C. Pakiser",
+  "Earthquakes",
+  1996,
+  "U.S. Geological Survey",
+  47340,
+);
+const keefer = government(
+  "William R. Keefer",
+  "The Geologic Story of Yellowstone National Park",
+  1972,
+  "U.S. Geological Survey",
+  60574,
+);
+const crandell = government(
+  "Dwight R. Crandell",
+  "The Geologic Story of Mount Rainier",
+  1969,
+  "U.S. Geological Survey",
+  60234,
+);
+const lohman = government(
+  "S. W. Lohman",
+  "The Geologic Story of Arches National Park",
+  1975,
+  "U.S. Geological Survey",
+  51116,
+);
+const cotter = government(
+  "John L. Cotter and J. Paul Hudson",
+  "New Discoveries at Jamestown",
+  1957,
+  "National Park Service",
+  16277,
+);
+const montezuma = government(
+  "National Park Service",
+  "Montezuma Castle National Monument",
+  1959,
+  "U.S. Government Printing Office",
+  59690,
+);
+const navyYard = government(
+  "National Park Service",
+  "Charlestown Navy Yard",
+  1995,
+  "National Park Service",
+  55010,
+);
+const farmComputers = government(
+  "Deborah Takiff Smith",
+  "Computers on the Farm",
+  1984,
+  "U.S. Department of Agriculture",
+  59316,
+);
 const mansfield = source(
   "Katherine Mansfield",
   "The Garden Party, and Other Stories",
@@ -1553,5 +1627,147 @@ export const passages = [
       "The following text is from James Joyce's 1914 short story “Araby.” A blind street is a street that is closed at one end.",
     text: "North Richmond Street, being blind, was a quiet street except at the hour when the Christian Brothers’ School set the boys free. An uninhabited house of two storeys stood at the blind end, detached from its neighbours in a square ground. The other houses of the street, conscious of decent lives within them, gazed at one another with brown imperturbable faces.",
     source: joyce,
+  },
+  {
+    id: "tp-p-usgs-vulcano",
+    text: 'The word "volcano" comes from the little island of Vulcano in the Mediterranean Sea off Sicily. Centuries ago, the people living in this area believed that Vulcano was the chimney of the forge of Vulcan--the blacksmith of the Roman gods. They thought that the hot lava fragments and clouds of dust erupting from Vulcano came from Vulcan\'s forge as he beat out thunderbolts for Jupiter, king of the gods, and weapons for Mars, the god of war. In Polynesia the people attributed eruptive activity to the beautiful but wrathful Pele, Goddess of Volcanoes, whenever she was angry or spiteful. Today we know that volcanic eruptions are not supernatural but can be studied and interpreted by scientists.',
+    source: tilling,
+  },
+  {
+    id: "tp-p-usgs-caverns",
+    text: "The scientific study of earthquakes is comparatively new. Until the 18th century, few factual descriptions of earthquakes were recorded, and the natural cause of earthquakes was little understood. Those who did look for natural causes often reached conclusions that seem fanciful today; one popular theory was that earthquakes were caused by air rushing out of caverns deep in the Earth's interior.",
+    source: shedlock,
+  },
+  {
+    id: "tp-p-usgs-geyser-steam",
+    text: "Erupting geysers provide spectacular displays of underground energy suddenly unleashed, but their mechanisms are not completely understood. Large amounts of hot water are presumed to fill underground cavities. The water, upon further heating, is violently ejected when a portion of it suddenly flashes into steam. This cycle can be repeated with remarkable regularity, as for example, at Old Faithful Geyser in Yellowstone National Park, which erupts on an average of about once every 65 minutes.",
+    source: tilling,
+  },
+  {
+    id: "tp-p-usgs-geyser-regular",
+    text: "Despite all the variable factors involved in geyser eruptions, and all the changes that can take place from time to time to alter the pattern of those eruptions, several of the Yellowstone geysers function regularly, day after day, week after week, and year after year. Within this group of regulars is the most famous feature of all—Old Faithful—which has not missed an eruption in all the many decades that it has been under close observation. We can only conclude that nature has provided this incredible geyser with a stable plumbing system that is just right to trigger delightfully graceful eruptions at close-enough time intervals to suit the convenience of all Park visitors.",
+    source: keefer,
+  },
+  {
+    id: "tp-p-usgs-impact",
+    text: "Recent studies have shown that not all craters are of volcanic origin. Impact craters, formed by collisions with the Earth of large meteorites, asteroids, or comets, share with volcanoes the imprints of violent origin, as evidenced by severe disruption, and even local melting, of rock. Fragments of meteorites or chemically detectable traces of extraterrestrial materials and indications of strong forces acting from above, rather than from below, distinguish impact from volcanic features.",
+    source: tilling,
+  },
+  {
+    id: "tp-p-usgs-lava",
+    text: "Lava is red hot when it pours or blasts out of a vent but soon changes to dark red, gray, black, or some other color as it cools and solidifies. Very hot, gas-rich lava containing abundant iron and magnesium is fluid and flows like hot tar, whereas cooler, gas-poor lava high in silicon, sodium, and potassium flows sluggishly, like thick honey in some cases or in others like pasty, blocky masses.",
+    source: tilling,
+  },
+  {
+    id: "tp-p-usgs-paricutin",
+    text: "In 1943 a cinder cone started growing on a farm near the village of Paricutin in Mexico. Explosive eruptions caused by gas rapidly expanding and escaping from molten lava formed cinders that fell back around the vent, building up the cone to a height of 1,200 feet. The last explosive eruption left a funnel-shaped crater at the top of the cone. After the excess gases had largely dissipated, the molten rock quietly poured out on the surrounding surface of the cone and moved downslope as lava flows. This order of events--eruption, formation of cone and crater, lava flow--is a common sequence in the formation of cinder cones.",
+    source: tilling,
+  },
+  {
+    id: "tp-p-usgs-submarine",
+    text: "Submarine volcanoes and volcanic vents are common features on certain zones of the ocean floor. Some are active at the present time and, in shallow water, disclose their presence by blasting steam and rock-debris high above the surface of the sea. Many others lie at such great depths that the tremendous weight of the water above them results in high, confining pressure and prevents the formation and explosive release of steam and gases. Even very large, deep-water eruptions may not disturb the ocean surface.",
+    source: tilling,
+  },
+  {
+    id: "tp-p-usgs-mars",
+    text: "Martian and Hawaiian volcanoes closely resemble each other in form. Both are shield volcanoes, have gently sloping flanks, large multiple collapse pits at their centers, and appear to be built of fluid lavas that have left numerous flow features on their flanks. The most obvious difference between the two is size. The Martian shields are enormous. They can grow to over 17 miles in height and more than 350 miles across, in contrast to a maximum height of about 6 miles and width of 74 miles for the Hawaiian shields.",
+    source: tilling,
+  },
+  {
+    id: "tp-p-usgs-stress",
+    text: "Geologists have found that earthquakes tend to reoccur along faults, which reflect zones of weakness in the Earth's crust. Even if a fault zone has recently experienced an earthquake, however, there is no guarantee that all the stress has been relieved. Another earthquake could still occur. In New Madrid, a great earthquake was followed by a large aftershock within 6 hours on December 16, 1811. Furthermore, relieving stress along one part of the fault may increase stress in another part; the New Madrid earthquakes in January and February 1812 may have resulted from this phenomenon.",
+    source: shedlock,
+  },
+  {
+    id: "tp-p-usgs-ground",
+    text: "Earthquakes of large magnitude do not necessarily cause the most intense surface effects. The effect in a given region depends to a large degree on local surface and subsurface geologic conditions. An area underlain by unstable ground (sand, clay, or other unconsolidated materials), for example, is likely to experience much more noticeable effects than an area equally distant from an earthquake's epicenter but underlain by firm ground such as granite.",
+    source: shedlock,
+  },
+  {
+    id: "tp-p-usgs-odds",
+    text: "Scientists study the past frequency of large earthquakes in order to determine the future likelihood of similar large shocks. For example, if a region has experienced four magnitude 7 or larger earthquakes during 200 years of recorded history, and if these shocks occurred randomly in time, then scientists would assign a 50 percent probability (that is, just as likely to happen as not to happen) to the occurrence of another magnitude 7 or larger quake in the region during the next 50 years.",
+    source: shedlock,
+  },
+  {
+    id: "tp-p-usgs-waterfall",
+    text: "If a stream flows over rocks that are more resistant to erosion than the rocks immediately downstream, a ledge or bench will form across the streambed at that place because the less resistant rocks are worn away faster. And, as the ledge becomes higher, the softer downstream rocks will erode even faster. A true waterfall is one in which there is a free, vertical fall of water.",
+    source: keefer,
+  },
+  {
+    id: "tp-p-usgs-young",
+    text: "The existence of many waterfalls in Yellowstone today is due in large part to the fact that, because of recent volcanism and glaciation, much of the region’s topography is very young in terms of geologic time. Streams, even some of the largest ones, have not had enough time to wear away all the features that may produce waterfalls, cascades, or rapids along their channels. This is particularly true along the margins of lava flows, where there are sharp dropoffs between the tops of the flows and the lower ground beyond.",
+    source: keefer,
+  },
+  {
+    id: "tp-p-usgs-plateau",
+    text: "The landscape must have appeared as a gently rolling plateau, drained by sluggish, meandering streams and dotted here and there by volcanoes still rising above the general level of the ground. This plateau surface, however, probably stood at a maximum of only a few thousand feet above sea level, for animals and plants now found as fossils in the Absaroka volcanic rocks indicate that warm-temperature to even subtropical climates existed during the volcanic period.",
+    source: keefer,
+  },
+  {
+    id: "tp-p-usgs-grains",
+    text: "Granodiorite is probably the most attractive rock in the park. It is mostly white, but it contains large dark mineral grains that give it a “salt-and-pepper” appearance. The large size of the grains is a result of the molten rock cooling slowly at a considerable depth below the land surface—the individual minerals had a long time to grow before the “melt” solidified into rock. In contrast, the rocks formed from lavas that flowed onto the ground surface are generally fine grained because the lavas cooled too quickly for the mineral grains to grow appreciably.",
+    source: crandell,
+  },
+  {
+    id: "tp-p-nps-ice-pit",
+    text: "So far unique on Jamestown Island is a circular unlined pit, 14 feet in top diameter, excavated 7 feet into a sandy substratum, and corresponding in general character to known 17th-and 18th-century ice pits in England. This pit which lies 250 feet east of the Visitor Center may have served a spacious house which once stood nearby. It may be assumed that the missing surface structure was circular, probably of brick, had a small door, and was roofed over with thatch or sod for insulation.",
+    source: cotter,
+  },
+  {
+    id: "tp-p-nps-perishable",
+    text: "Most of the early industries at Jamestown were undoubtedly housed in perishable wooden structures that have left the least evident traces, such as frame sheds for forges and wine presses, carpenters' shops, and buildings used by various artisans and craftsmen. So far, only two industrial structures are clearly recognizable (aside from kilns), although their precise use is not certain.",
+    source: cotter,
+  },
+  {
+    id: "tp-p-nps-furniture",
+    text: "Furniture hardware and accessories excavated at Jamestown include hinges, locks, drawer pulls, chest handles, escutcheon plates, upholstering tacks, hasps, and finials. Most of the furniture hardware is of brass (probably used after 1650). Since much of it is skillfully decorated, it is believed that it once was attached to furniture of high quality. Furniture used during the first two decades of the settlement, however, must have been simple with little or no ornamentation.",
+    source: cotter,
+  },
+  {
+    id: "tp-p-nps-glass",
+    text: 'Glass was made at Jamestown in 1608-09, and again in 1621-24. It was, in all probability, the first commodity made by the English in a "factory" in the New World. Many glass fragments were found at the furnace site, but none was large enough to reveal what specific glass objects were made there. It appears that drinking glasses may have been among the items manufactured.',
+    source: cotter,
+  },
+  {
+    id: "tp-p-nps-pottery",
+    text: "The pottery made locally, at Montezuma Castle and in the Verde Valley generally, consisted mainly of plain brown or red ware. The prehistoric people of the Verde, although apparently highly talented along certain other lines, seem never to have developed a really ornamental painted pottery of their own. Instead, they acquired decorated pottery from the north by trade with the Flagstaff area and the Hopi country.",
+    source: montezuma,
+  },
+  {
+    id: "tp-p-nps-caulkers",
+    text: "At times skilled workers attempted to force the Navy’s hand, organizing to protest conditions. When the caulkers struck for higher wages in January 1835, the commandant, Commodore Jesse Elliott, fired them . . . . Two days later the “refractory caulkers,” unable to find work in the middle of the winter, asked to be rehired at their old wages. Wanting to remain on good terms with his employees, Elliott allowed the men to return.",
+    source: navyYard,
+  },
+  {
+    id: "tp-p-nps-walkout",
+    text: "Yard workers considered unreasonable a change in their working hours made in 1852. By this time they were working a straight 10-hour day. But under the new policy, they had to work sunrise to sunset if that period contained even a minute less than 11 hours, thus adding up to an hour to their day during the winter. They walked off the job, forcing the Navy to rescind the policy.",
+    source: navyYard,
+  },
+  {
+    id: "tp-p-usda-third",
+    text: 'The computer can be seen as the "third revolution" in American farming. The first revolution was the use of the horse, which added animal power to human power. The second was the switch from the horse to the tractor, which again expanded the power an individual could wield. But the computer is a different kind of technological advance because it adds to the farmer\'s power to manage.',
+    source: farmComputers,
+  },
+  {
+    id: "tp-p-usda-software",
+    text: "Many computer experts strongly recommend against buying a computer first and then shopping for the software packages. So identify your needs and select the software packages or materials that will help you do what you want to with your computer. Then find the hardware to run the programs.",
+    source: farmComputers,
+  },
+  {
+    id: "tp-p-usgs-petroglyphs",
+    text: "The faces of many older sandstone cliffs or ledges are darkened by desert varnish—a natural pigment of iron and manganese oxides. The prehistoric inhabitants of the Plateau learned that effective and enduring designs, called petroglyphs, could be created simply by chiseling or pecking through the thin dark layer to reveal the buff or tan sandstone beneath. Most petroglyphs were created by the Anasazi, but those showing men mounted on horses were done by Ute tribesmen after the Spaniards brought in horses in the 1500’s.",
+    source: lohman,
+  },
+  {
+    id: "tp-p-usgs-arches",
+    text: "As to the number of arches in the park, I might begin by saying that there is no universal agreement as to how large a rock opening must be to qualify as an arch. The pamphlet formerly handed to visitors entering the park proclaimed that “Nearly 90 arches have been discovered, and others are probably hidden away in remote and rugged parts of the area,” but the average visitor probably sees less than a third of this number.",
+    source: lohman,
+  },
+  {
+    id: "tp-p-ball-craters",
+    intro:
+      "The following text is from Robert S. Ball's 1885 book The Story of the Heavens. Ball is describing a picture of an imaginary volcano on the moon. A rampart is a wall.",
+    text: "We shall now attempt to account for the formation of the lunar craters. The most probable views on the subject seem to be those which have been set forth by Mr. Nasmyth . . . . The eruption is here shown in the fulness of its energy, when the internal forces are hurling forth ashes or stones which fall at a considerable distance from the vent. The materials thus accumulated constitute the rampart surrounding the crater.",
+    source: ballHeavens,
   },
 ];

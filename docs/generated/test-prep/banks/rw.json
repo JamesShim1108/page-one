@@ -5763,6 +5763,1495 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s11-001",
+      "skillId": "rw-cross-text",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-usgs-vulcano",
+        "tp-p-usgs-caverns"
+      ],
+      "stem": "Based on the texts, what do both texts say about early explanations of natural events?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "They have been replaced by scientific knowledge."
+        },
+        {
+          "id": "B",
+          "text": "They came mainly from the religion of ancient Rome."
+        },
+        {
+          "id": "C",
+          "text": "They were closer to the truth than most people suppose."
+        },
+        {
+          "id": "D",
+          "text": "They led directly to the first scientific studies."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "Text 1 ends with what “we know” today. Text 2 says that old conclusions “seem fanciful today.”",
+      "rationales": {
+        "B": "Text 1 also describes Polynesia, and Text 2 does not mention religion.",
+        "C": "Text 1 says that eruptions “are not supernatural,” and Text 2 calls old ideas “fanciful.”",
+        "D": "Neither text says that the old ideas helped science to begin."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-usgs-vulcano",
+          "text": "The word \"volcano\" comes from the little island of Vulcano in the Mediterranean Sea off Sicily. Centuries ago, the people living in this area believed that Vulcano was the chimney of the forge of Vulcan--the blacksmith of the Roman gods. They thought that the hot lava fragments and clouds of dust erupting from Vulcano came from Vulcan's forge as he beat out thunderbolts for Jupiter, king of the gods, and weapons for Mars, the god of war. In Polynesia the people attributed eruptive activity to the beautiful but wrathful Pele, Goddess of Volcanoes, whenever she was angry or spiteful. Today we know that volcanic eruptions are not supernatural but can be studied and interpreted by scientists.",
+          "source": {
+            "author": "Robert I. Tilling",
+            "title": "Volcanoes",
+            "year": 1996,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/46894",
+            "basis": "us-government-work",
+            "gutenberg": 46894
+          }
+        },
+        {
+          "id": "tp-p-usgs-caverns",
+          "text": "The scientific study of earthquakes is comparatively new. Until the 18th century, few factual descriptions of earthquakes were recorded, and the natural cause of earthquakes was little understood. Those who did look for natural causes often reached conclusions that seem fanciful today; one popular theory was that earthquakes were caused by air rushing out of caverns deep in the Earth's interior.",
+          "source": {
+            "author": "Kaye M. Shedlock and Louis C. Pakiser",
+            "title": "Earthquakes",
+            "year": 1996,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/47340",
+            "basis": "us-government-work",
+            "gutenberg": 47340
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-002",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-usgs-geyser-steam",
+        "tp-p-usgs-geyser-regular"
+      ],
+      "stem": "Based on the texts, how would the author of Text 2 most likely explain the “remarkable regularity” described in Text 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "By saying that all geysers in Yellowstone erupt on a schedule"
+        },
+        {
+          "id": "B",
+          "text": "By pointing to an underground system that does not change"
+        },
+        {
+          "id": "C",
+          "text": "By noting that the park controls the timing for its visitors"
+        },
+        {
+          "id": "D",
+          "text": "By claiming that the amount of rain is the same every day"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "Text 2 concludes that Old Faithful has “a stable plumbing system.” This would account for the regular cycle in Text 1.",
+      "rationales": {
+        "A": "Text 2 says only that “several” of them do.",
+        "C": "The mention of the “convenience of all Park visitors” is playful, because Text 2 says that nature is responsible.",
+        "D": "Neither text says anything about daily rain."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-usgs-geyser-steam",
+          "text": "Erupting geysers provide spectacular displays of underground energy suddenly unleashed, but their mechanisms are not completely understood. Large amounts of hot water are presumed to fill underground cavities. The water, upon further heating, is violently ejected when a portion of it suddenly flashes into steam. This cycle can be repeated with remarkable regularity, as for example, at Old Faithful Geyser in Yellowstone National Park, which erupts on an average of about once every 65 minutes.",
+          "source": {
+            "author": "Robert I. Tilling",
+            "title": "Volcanoes",
+            "year": 1996,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/46894",
+            "basis": "us-government-work",
+            "gutenberg": 46894
+          }
+        },
+        {
+          "id": "tp-p-usgs-geyser-regular",
+          "text": "Despite all the variable factors involved in geyser eruptions, and all the changes that can take place from time to time to alter the pattern of those eruptions, several of the Yellowstone geysers function regularly, day after day, week after week, and year after year. Within this group of regulars is the most famous feature of all—Old Faithful—which has not missed an eruption in all the many decades that it has been under close observation. We can only conclude that nature has provided this incredible geyser with a stable plumbing system that is just right to trigger delightfully graceful eruptions at close-enough time intervals to suit the convenience of all Park visitors.",
+          "source": {
+            "author": "William R. Keefer",
+            "title": "The Geologic Story of Yellowstone National Park",
+            "year": 1972,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/60574",
+            "basis": "us-government-work",
+            "gutenberg": 60574
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-003",
+      "skillId": "rw-cross-text",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-ball-craters",
+        "tp-p-usgs-impact"
+      ],
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to the explanation in Text 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "By agreeing with it, because all craters on Earth were made in the same way"
+        },
+        {
+          "id": "B",
+          "text": "By rejecting it, because a volcano cannot leave signs of violent force"
+        },
+        {
+          "id": "C",
+          "text": "By asking whether the rock shows signs of a force that came from above"
+        },
+        {
+          "id": "D",
+          "text": "By asking whether the volcano was larger than those that are found on Earth"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "Text 1 assumes that eruptions from below built the wall. Text 2 says that “strong forces acting from above” show that a crater was made by an impact.",
+      "rationales": {
+        "A": "Text 2 says that “not all craters are of volcanic origin.”",
+        "B": "Text 2 says that volcanoes and impacts both leave “the imprints of violent origin.”",
+        "D": "Text 2 is concerned with where the force came from and not with size."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-ball-craters",
+          "intro": "The following text is from Robert S. Ball's 1885 book The Story of the Heavens. Ball is describing a picture of an imaginary volcano on the moon. A rampart is a wall.",
+          "text": "We shall now attempt to account for the formation of the lunar craters. The most probable views on the subject seem to be those which have been set forth by Mr. Nasmyth . . . . The eruption is here shown in the fulness of its energy, when the internal forces are hurling forth ashes or stones which fall at a considerable distance from the vent. The materials thus accumulated constitute the rampart surrounding the crater.",
+          "source": {
+            "author": "Robert S. Ball",
+            "title": "The Story of the Heavens",
+            "year": 1885,
+            "publication": "Cassell",
+            "url": "https://www.gutenberg.org/ebooks/27378",
+            "basis": "us-pre-1931",
+            "gutenberg": 27378
+          }
+        },
+        {
+          "id": "tp-p-usgs-impact",
+          "text": "Recent studies have shown that not all craters are of volcanic origin. Impact craters, formed by collisions with the Earth of large meteorites, asteroids, or comets, share with volcanoes the imprints of violent origin, as evidenced by severe disruption, and even local melting, of rock. Fragments of meteorites or chemically detectable traces of extraterrestrial materials and indications of strong forces acting from above, rather than from below, distinguish impact from volcanic features.",
+          "source": {
+            "author": "Robert I. Tilling",
+            "title": "Volcanoes",
+            "year": 1996,
+            "publication": "U.S. Geological Survey",
+            "url": "https://www.gutenberg.org/ebooks/46894",
+            "basis": "us-government-work",
+            "gutenberg": 46894
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-004",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-lava",
+      "stem": "According to the text, which kind of lava flows most easily?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Lava that is very hot and contains much gas and iron"
+        },
+        {
+          "id": "B",
+          "text": "Lava that is cool and contains little gas"
+        },
+        {
+          "id": "C",
+          "text": "Lava that is high in silicon and sodium"
+        },
+        {
+          "id": "D",
+          "text": "Lava that has turned dark gray or black"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "“Very hot, gas-rich lava” with a great deal of iron and magnesium “is fluid and flows like hot tar.”",
+      "rationales": {
+        "B": "This kind “flows sluggishly.”",
+        "C": "This describes the thicker kind.",
+        "D": "The color changes as lava cools and hardens."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-lava",
+        "text": "Lava is red hot when it pours or blasts out of a vent but soon changes to dark red, gray, black, or some other color as it cools and solidifies. Very hot, gas-rich lava containing abundant iron and magnesium is fluid and flows like hot tar, whereas cooler, gas-poor lava high in silicon, sodium, and potassium flows sluggishly, like thick honey in some cases or in others like pasty, blocky masses.",
+        "source": {
+          "author": "Robert I. Tilling",
+          "title": "Volcanoes",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/46894",
+          "basis": "us-government-work",
+          "gutenberg": 46894
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-005",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-nps-pottery",
+      "stem": "According to the text, how did the people of the Verde Valley get decorated pottery?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "They found it in the ruins of older towns."
+        },
+        {
+          "id": "B",
+          "text": "They hired painters from the north to teach them."
+        },
+        {
+          "id": "C",
+          "text": "They traded for it with people to the north."
+        },
+        {
+          "id": "D",
+          "text": "They added designs to plain red and brown ware."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "They got it “from the north by trade with the Flagstaff area and the Hopi country.”",
+      "rationales": {
+        "A": "The text does not mention ruins as a source.",
+        "B": "The text says that they never developed painted pottery “of their own.”",
+        "D": "The local ware was plain, and the decorated kind came from elsewhere."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-nps-pottery",
+        "text": "The pottery made locally, at Montezuma Castle and in the Verde Valley generally, consisted mainly of plain brown or red ware. The prehistoric people of the Verde, although apparently highly talented along certain other lines, seem never to have developed a really ornamental painted pottery of their own. Instead, they acquired decorated pottery from the north by trade with the Flagstaff area and the Hopi country.",
+        "source": {
+          "author": "National Park Service",
+          "title": "Montezuma Castle National Monument",
+          "year": 1959,
+          "publication": "U.S. Government Printing Office",
+          "url": "https://www.gutenberg.org/ebooks/59690",
+          "basis": "us-government-work",
+          "gutenberg": 59690
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-006",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-nps-walkout",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Workers in 1852 lost their jobs when they refused to work longer days."
+        },
+        {
+          "id": "B",
+          "text": "Workers in 1852 won the right to a shorter day than they had before."
+        },
+        {
+          "id": "C",
+          "text": "The Navy lengthened the working day because winter days are short."
+        },
+        {
+          "id": "D",
+          "text": "A walkout in 1852 made the Navy give up a change in working hours."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The workers found the change “unreasonable” and “walked off the job,” which forced the Navy to take the rule back.",
+      "rationales": {
+        "A": "They walked off the job, and it was the Navy that gave in.",
+        "B": "They got back their old hours and not shorter ones.",
+        "C": "The rule made winter days longer for workers, but this is a detail and not the main point."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-nps-walkout",
+        "text": "Yard workers considered unreasonable a change in their working hours made in 1852. By this time they were working a straight 10-hour day. But under the new policy, they had to work sunrise to sunset if that period contained even a minute less than 11 hours, thus adding up to an hour to their day during the winter. They walked off the job, forcing the Navy to rescind the policy.",
+        "source": {
+          "author": "National Park Service",
+          "title": "Charlestown Navy Yard",
+          "year": 1995,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/55010",
+          "basis": "us-government-work",
+          "gutenberg": 55010
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-007",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-young",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Yellowstone has many waterfalls because its landscape is young."
+        },
+        {
+          "id": "B",
+          "text": "Yellowstone has more waterfalls than any other region of its size."
+        },
+        {
+          "id": "C",
+          "text": "Volcanoes in Yellowstone have destroyed many of its older streams."
+        },
+        {
+          "id": "D",
+          "text": "Waterfalls in Yellowstone are growing higher as the land wears away."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The cause comes in the first sentence: the land is “very young in terms of geologic time.” Streams “have not had enough time” to wear the falls away.",
+      "rationales": {
+        "B": "The text explains the waterfalls and does not compare regions.",
+        "C": "The text says that streams have not had time to wear the land smooth.",
+        "D": "The text suggests that wear removes waterfalls over time."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-young",
+        "text": "The existence of many waterfalls in Yellowstone today is due in large part to the fact that, because of recent volcanism and glaciation, much of the region’s topography is very young in terms of geologic time. Streams, even some of the largest ones, have not had enough time to wear away all the features that may produce waterfalls, cascades, or rapids along their channels. This is particularly true along the margins of lava flows, where there are sharp dropoffs between the tops of the flows and the lower ground beyond.",
+        "source": {
+          "author": "William R. Keefer",
+          "title": "The Geologic Story of Yellowstone National Park",
+          "year": 1972,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/60574",
+          "basis": "us-government-work",
+          "gutenberg": 60574
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-008",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-stress",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Earthquakes happen more often along old faults than along new ones."
+        },
+        {
+          "id": "B",
+          "text": "The New Madrid earthquakes were the strongest in American history."
+        },
+        {
+          "id": "C",
+          "text": "One earthquake does not mean that a fault is safe from another."
+        },
+        {
+          "id": "D",
+          "text": "Small earthquakes prevent large ones by letting out stress slowly."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "After a quake, “there is no guarantee that all the stress has been relieved.” The two New Madrid examples show what can follow.",
+      "rationales": {
+        "A": "The text does not compare old faults with new ones.",
+        "B": "The text uses them as examples and does not rank them.",
+        "D": "The text says that relief in one place “may increase stress” in another."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-stress",
+        "text": "Geologists have found that earthquakes tend to reoccur along faults, which reflect zones of weakness in the Earth's crust. Even if a fault zone has recently experienced an earthquake, however, there is no guarantee that all the stress has been relieved. Another earthquake could still occur. In New Madrid, a great earthquake was followed by a large aftershock within 6 hours on December 16, 1811. Furthermore, relieving stress along one part of the fault may increase stress in another part; the New Madrid earthquakes in January and February 1812 may have resulted from this phenomenon.",
+        "source": {
+          "author": "Kaye M. Shedlock and Louis C. Pakiser",
+          "title": "Earthquakes",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/47340",
+          "basis": "us-government-work",
+          "gutenberg": 47340
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-009",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-mars",
+      "stem": "Based on the text, how do volcanoes on Mars compare with those in Hawaii?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "They have the same shape but are made of a different kind of lava."
+        },
+        {
+          "id": "B",
+          "text": "They are alike in form but far greater in size."
+        },
+        {
+          "id": "C",
+          "text": "They are older and have been worn down by wind."
+        },
+        {
+          "id": "D",
+          "text": "They are taller but not as wide."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "The two “closely resemble each other in form,” and “the most obvious difference between the two is size.”",
+      "rationales": {
+        "A": "Both “appear to be built of fluid lavas.”",
+        "C": "The text says nothing about age or wind.",
+        "D": "They are wider too: 350 miles across, compared with 74."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-mars",
+        "text": "Martian and Hawaiian volcanoes closely resemble each other in form. Both are shield volcanoes, have gently sloping flanks, large multiple collapse pits at their centers, and appear to be built of fluid lavas that have left numerous flow features on their flanks. The most obvious difference between the two is size. The Martian shields are enormous. They can grow to over 17 miles in height and more than 350 miles across, in contrast to a maximum height of about 6 miles and width of 74 miles for the Hawaiian shields.",
+        "source": {
+          "author": "Robert I. Tilling",
+          "title": "Volcanoes",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/46894",
+          "basis": "us-government-work",
+          "gutenberg": 46894
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-010",
+      "skillId": "rw-central-ideas",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-odds",
+      "stem": "Based on the text, which assumption do scientists make when they give a 50 percent probability in the example?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "That large earthquakes in the region come at regular intervals"
+        },
+        {
+          "id": "B",
+          "text": "That the region will have fewer earthquakes in the future"
+        },
+        {
+          "id": "C",
+          "text": "That records from before the 200 years would show the same number"
+        },
+        {
+          "id": "D",
+          "text": "That the past earthquakes did not follow a pattern in time"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The estimate holds “if these shocks occurred randomly in time.” The word “if” marks the assumption.",
+      "rationales": {
+        "A": "If they were regular, the next one could be timed, and the text says that they “occurred randomly.”",
+        "B": "The estimate depends on the past being a guide to the future.",
+        "C": "The text uses only the 200 years of recorded history."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-odds",
+        "text": "Scientists study the past frequency of large earthquakes in order to determine the future likelihood of similar large shocks. For example, if a region has experienced four magnitude 7 or larger earthquakes during 200 years of recorded history, and if these shocks occurred randomly in time, then scientists would assign a 50 percent probability (that is, just as likely to happen as not to happen) to the occurrence of another magnitude 7 or larger quake in the region during the next 50 years.",
+        "source": {
+          "author": "Kaye M. Shedlock and Louis C. Pakiser",
+          "title": "Earthquakes",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/47340",
+          "basis": "us-government-work",
+          "gutenberg": 47340
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-011",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-petroglyphs",
+      "stem": "Based on the text, how can the subject of a petroglyph help to show when it was made?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A picture of a rider on a horse must be from after the Spaniards arrived."
+        },
+        {
+          "id": "B",
+          "text": "A picture cut deep into the rock must be older than a shallow one."
+        },
+        {
+          "id": "C",
+          "text": "A picture on dark rock must be older than one on light rock."
+        },
+        {
+          "id": "D",
+          "text": "A picture of a person must be by the Anasazi and not by the Ute."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "Horses came with the Spaniards “in the 1500’s,” so nobody in the region could have drawn riders before then.",
+      "rationales": {
+        "B": "The text says nothing about how deep the pictures are.",
+        "C": "The pictures are made by cutting through the dark layer.",
+        "D": "The Ute made pictures of people on horses."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-usgs-petroglyphs",
+        "text": "The faces of many older sandstone cliffs or ledges are darkened by desert varnish—a natural pigment of iron and manganese oxides. The prehistoric inhabitants of the Plateau learned that effective and enduring designs, called petroglyphs, could be created simply by chiseling or pecking through the thin dark layer to reveal the buff or tan sandstone beneath. Most petroglyphs were created by the Anasazi, but those showing men mounted on horses were done by Ute tribesmen after the Spaniards brought in horses in the 1500’s.",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Arches National Park",
+          "year": 1975,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/51116",
+          "basis": "us-government-work",
+          "gutenberg": 51116
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-012",
+      "skillId": "rw-central-ideas",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-nps-ice-pit",
+      "stem": "Based on the text, why do the authors believe that the circular pit was used to store ice?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Remains of a small brick building were found above it."
+        },
+        {
+          "id": "B",
+          "text": "Records of the house nearby mention a place for ice."
+        },
+        {
+          "id": "C",
+          "text": "Traces of straw and sod were found at the bottom of it."
+        },
+        {
+          "id": "D",
+          "text": "It resembles pits that were used for ice in England."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The pit matches “in general character” the “known 17th-and 18th-century ice pits in England.” Everything about the roof is a guess that follows from this.",
+      "rationales": {
+        "A": "The building is “missing,” and its form is “assumed.”",
+        "B": "The text says only that the pit “may have served” a house.",
+        "C": "Thatch and sod are suggested for the roof, and none was found."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-nps-ice-pit",
+        "text": "So far unique on Jamestown Island is a circular unlined pit, 14 feet in top diameter, excavated 7 feet into a sandy substratum, and corresponding in general character to known 17th-and 18th-century ice pits in England. This pit which lies 250 feet east of the Visitor Center may have served a spacious house which once stood nearby. It may be assumed that the missing surface structure was circular, probably of brick, had a small door, and was roofed over with thatch or sod for insulation.",
+        "source": {
+          "author": "John L. Cotter and J. Paul Hudson",
+          "title": "New Discoveries at Jamestown",
+          "year": 1957,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/16277",
+          "basis": "us-government-work",
+          "gutenberg": 16277
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-013",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-submarine",
+      "blank": "may not disturb the ocean surface.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "throw steam and rock high above the sea."
+        },
+        {
+          "id": "B",
+          "text": "may not disturb the ocean surface."
+        },
+        {
+          "id": "C",
+          "text": "turn the water around them into ice."
+        },
+        {
+          "id": "D",
+          "text": "last much longer than those on land."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The great weight of deep water “prevents the formation and explosive release of steam.” So there would be little to see from above.",
+      "rationales": {
+        "A": "This happens in shallow water, and the sentence is about deep water.",
+        "C": "Nothing in the text suggests that the water would freeze.",
+        "D": "The text does not compare how long eruptions last."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-usgs-submarine",
+        "text": "Submarine volcanoes and volcanic vents are common features on certain zones of the ocean floor. Some are active at the present time and, in shallow water, disclose their presence by blasting steam and rock-debris high above the surface of the sea. Many others lie at such great depths that the tremendous weight of the water above them results in high, confining pressure and prevents the formation and explosive release of steam and gases. Even very large, deep-water eruptions may not disturb the ocean surface.",
+        "source": {
+          "author": "Robert I. Tilling",
+          "title": "Volcanoes",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/46894",
+          "basis": "us-government-work",
+          "gutenberg": 46894
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-014",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-grains",
+      "blank": "the lavas cooled too quickly for the mineral grains to grow appreciably.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the lavas contained less water than granodiorite does."
+        },
+        {
+          "id": "B",
+          "text": "the lavas cooled too quickly for the mineral grains to grow appreciably."
+        },
+        {
+          "id": "C",
+          "text": "the lavas were buried too deep for the grains to be seen."
+        },
+        {
+          "id": "D",
+          "text": "the lavas cooled slowly enough for each mineral to separate."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "Granodiorite has large grains because it cooled slowly. “In contrast” tells us that the reason for fine grains is the opposite.",
+      "rationales": {
+        "A": "Water is not mentioned as a cause of the size of grains.",
+        "C": "These lavas flowed “onto the ground surface.”",
+        "D": "Slow cooling gives large grains, as in granodiorite."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-usgs-grains",
+        "text": "Granodiorite is probably the most attractive rock in the park. It is mostly white, but it contains large dark mineral grains that give it a “salt-and-pepper” appearance. The large size of the grains is a result of the molten rock cooling slowly at a considerable depth below the land surface—the individual minerals had a long time to grow before the “melt” solidified into rock. In contrast, the rocks formed from lavas that flowed onto the ground surface are generally fine grained because the lavas cooled too quickly for the mineral grains to grow appreciably.",
+        "source": {
+          "author": "Dwight R. Crandell",
+          "title": "The Geologic Story of Mount Rainier",
+          "year": 1969,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/60234",
+          "basis": "us-government-work",
+          "gutenberg": 60234
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-015",
+      "skillId": "rw-inferences",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-waterfall",
+      "blank": "the less resistant rocks are worn away faster.",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the less resistant rocks are worn away faster."
+        },
+        {
+          "id": "B",
+          "text": "the more resistant rocks are worn away faster."
+        },
+        {
+          "id": "C",
+          "text": "the stream drops its sand where the bed is soft."
+        },
+        {
+          "id": "D",
+          "text": "the water above the ledge flows more slowly."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The rocks upstream resist wear, and those downstream do not. A ledge forms because one side goes down faster than the other.",
+      "rationales": {
+        "B": "“More resistant to erosion” means that they wear away more slowly.",
+        "C": "The text explains the ledge by wear and not by sand that is left behind.",
+        "D": "The speed of the water is not part of the explanation."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-usgs-waterfall",
+        "text": "If a stream flows over rocks that are more resistant to erosion than the rocks immediately downstream, a ledge or bench will form across the streambed at that place because the less resistant rocks are worn away faster. And, as the ledge becomes higher, the softer downstream rocks will erode even faster. A true waterfall is one in which there is a free, vertical fall of water.",
+        "source": {
+          "author": "William R. Keefer",
+          "title": "The Geologic Story of Yellowstone National Park",
+          "year": 1972,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/60574",
+          "basis": "us-government-work",
+          "gutenberg": 60574
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-016",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-nps-caulkers",
+      "stem": "As used in the text, what does the word “refractory” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "stubborn"
+        },
+        {
+          "id": "B",
+          "text": "skillful"
+        },
+        {
+          "id": "C",
+          "text": "exhausted"
+        },
+        {
+          "id": "D",
+          "text": "dishonest"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The caulkers had gone on strike and been fired. The word gives the yard’s view of workers who would not obey.",
+      "rationales": {
+        "B": "They were skilled, but the word describes how they had behaved toward the commandant.",
+        "C": "They were short of money and work, and the text does not call them tired.",
+        "D": "They struck openly and did not deceive anyone."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-nps-caulkers",
+        "text": "At times skilled workers attempted to force the Navy’s hand, organizing to protest conditions. When the caulkers struck for higher wages in January 1835, the commandant, Commodore Jesse Elliott, fired them . . . . Two days later the “refractory caulkers,” unable to find work in the middle of the winter, asked to be rehired at their old wages. Wanting to remain on good terms with his employees, Elliott allowed the men to return.",
+        "source": {
+          "author": "National Park Service",
+          "title": "Charlestown Navy Yard",
+          "year": 1995,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/55010",
+          "basis": "us-government-work",
+          "gutenberg": 55010
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-017",
+      "skillId": "rw-text-structure",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-usda-software",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To argue that most farmers do not need a computer"
+        },
+        {
+          "id": "B",
+          "text": "To explain how computer programs are written"
+        },
+        {
+          "id": "C",
+          "text": "To compare the prices of several kinds of computers"
+        },
+        {
+          "id": "D",
+          "text": "To advise farmers to choose programs first"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "Experts warn “against buying a computer first.” The steps come in order: needs, then programs, and “then find the hardware.”",
+      "rationales": {
+        "A": "The text tells farmers how to buy one.",
+        "B": "The text is about choosing programs and not about writing them.",
+        "C": "Prices are not mentioned."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usda-software",
+        "text": "Many computer experts strongly recommend against buying a computer first and then shopping for the software packages. So identify your needs and select the software packages or materials that will help you do what you want to with your computer. Then find the hardware to run the programs.",
+        "source": {
+          "author": "Deborah Takiff Smith",
+          "title": "Computers on the Farm",
+          "year": 1984,
+          "publication": "U.S. Department of Agriculture",
+          "url": "https://www.gutenberg.org/ebooks/59316",
+          "basis": "us-government-work",
+          "gutenberg": 59316
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-018",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usda-third",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It describes a problem on farms and then offers three ways to solve it."
+        },
+        {
+          "id": "B",
+          "text": "It lists two earlier changes and then shows how a third is different."
+        },
+        {
+          "id": "C",
+          "text": "It argues that a new tool is useful and then admits that it has a weakness."
+        },
+        {
+          "id": "D",
+          "text": "It gives the history of the tractor and then predicts what will replace it."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "The horse and the tractor added physical power. “But the computer is a different kind of technological advance,” because it adds “power to manage.”",
+      "rationales": {
+        "A": "The three things are stages in history and not solutions.",
+        "C": "No weakness of the computer is mentioned.",
+        "D": "The computer adds a new kind of power and does not replace the tractor."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usda-third",
+        "text": "The computer can be seen as the \"third revolution\" in American farming. The first revolution was the use of the horse, which added animal power to human power. The second was the switch from the horse to the tractor, which again expanded the power an individual could wield. But the computer is a different kind of technological advance because it adds to the farmer's power to manage.",
+        "source": {
+          "author": "Deborah Takiff Smith",
+          "title": "Computers on the Farm",
+          "year": 1984,
+          "publication": "U.S. Department of Agriculture",
+          "url": "https://www.gutenberg.org/ebooks/59316",
+          "basis": "us-government-work",
+          "gutenberg": 59316
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-019",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-paricutin",
+      "underline": "This order of events--eruption, formation of cone and crater, lava flow--is a common sequence in the formation of cinder cones.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It shows that the example is typical."
+        },
+        {
+          "id": "B",
+          "text": "It corrects a mistake in the account of the eruption."
+        },
+        {
+          "id": "C",
+          "text": "It explains why the farm was destroyed so quickly."
+        },
+        {
+          "id": "D",
+          "text": "It gives a reason to doubt that the cone was new."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The rest of the text tells the story of one volcano. The last sentence says that others form in the same order.",
+      "rationales": {
+        "B": "The sentence agrees with the account.",
+        "C": "The farm’s fate is not described.",
+        "D": "The cone started growing in 1943, and nothing questions this."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usgs-paricutin",
+        "text": "In 1943 a cinder cone started growing on a farm near the village of Paricutin in Mexico. Explosive eruptions caused by gas rapidly expanding and escaping from molten lava formed cinders that fell back around the vent, building up the cone to a height of 1,200 feet. The last explosive eruption left a funnel-shaped crater at the top of the cone. After the excess gases had largely dissipated, the molten rock quietly poured out on the surrounding surface of the cone and moved downslope as lava flows. This order of events--eruption, formation of cone and crater, lava flow--is a common sequence in the formation of cinder cones.",
+        "source": {
+          "author": "Robert I. Tilling",
+          "title": "Volcanoes",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/46894",
+          "basis": "us-government-work",
+          "gutenberg": 46894
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-020",
+      "skillId": "rw-text-structure",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-usgs-arches",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To praise the visitors who have found many of the arches"
+        },
+        {
+          "id": "B",
+          "text": "To correct a pamphlet that counted the same arches twice"
+        },
+        {
+          "id": "C",
+          "text": "To explain why the number of arches is hard to state"
+        },
+        {
+          "id": "D",
+          "text": "To suggest that the park should be closed to protect the arches"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "There is “no universal agreement” about what counts as an arch, and others may be “hidden away.” Both make an exact number hard to give.",
+      "rationales": {
+        "A": "Visitors see fewer than a third of the arches and are not said to find them.",
+        "B": "The text does not say that anything was counted twice.",
+        "D": "Closing the park is never mentioned."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-usgs-arches",
+        "text": "As to the number of arches in the park, I might begin by saying that there is no universal agreement as to how large a rock opening must be to qualify as an arch. The pamphlet formerly handed to visitors entering the park proclaimed that “Nearly 90 arches have been discovered, and others are probably hidden away in remote and rugged parts of the area,” but the average visitor probably sees less than a third of this number.",
+        "source": {
+          "author": "S. W. Lohman",
+          "title": "The Geologic Story of Arches National Park",
+          "year": 1975,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/51116",
+          "basis": "us-government-work",
+          "gutenberg": 51116
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-021",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "easy",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-nps-glass",
+      "stem": "Which finding, if true, would most directly support the authors’ suggestion about drinking glasses?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Large glass windows were found in several houses at Jamestown."
+        },
+        {
+          "id": "B",
+          "text": "Drinking glasses from England were sold in the colony in the 1650s."
+        },
+        {
+          "id": "C",
+          "text": "The furnace at Jamestown was used for a longer time than experts had believed."
+        },
+        {
+          "id": "D",
+          "text": "The rim of a goblet was found among the waste at the furnace site."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The fragments at the site were too small to identify. A piece that clearly came from a goblet would show that such things were made there.",
+      "rationales": {
+        "A": "This is about windows and not about what the furnace made.",
+        "B": "Glasses from England would not show that any were made at Jamestown.",
+        "C": "This tells how long glass was made and not what kind."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-nps-glass",
+        "text": "Glass was made at Jamestown in 1608-09, and again in 1621-24. It was, in all probability, the first commodity made by the English in a \"factory\" in the New World. Many glass fragments were found at the furnace site, but none was large enough to reveal what specific glass objects were made there. It appears that drinking glasses may have been among the items manufactured.",
+        "source": {
+          "author": "John L. Cotter and J. Paul Hudson",
+          "title": "New Discoveries at Jamestown",
+          "year": 1957,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/16277",
+          "basis": "us-government-work",
+          "gutenberg": 16277
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-022",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-usgs-ground",
+      "stem": "Which finding, if true, would most directly support the author’s claim about surface effects?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Two towns on granite felt an earthquake at slightly different times."
+        },
+        {
+          "id": "B",
+          "text": "A town near an epicenter had more damage than a town that was far away."
+        },
+        {
+          "id": "C",
+          "text": "Of two towns equally far from an epicenter, the one built on sand had more damage."
+        },
+        {
+          "id": "D",
+          "text": "An earthquake of large magnitude caused damage in every town within 100 miles."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The claim is that “unstable ground (sand, clay . . .)” has stronger effects than firm ground at the same distance. This finding holds distance equal and changes the ground.",
+      "rationales": {
+        "A": "Timing is not what the claim is about.",
+        "B": "This supports the role of distance, and the claim is about the ground.",
+        "D": "This does not compare one kind of ground with another."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-usgs-ground",
+        "text": "Earthquakes of large magnitude do not necessarily cause the most intense surface effects. The effect in a given region depends to a large degree on local surface and subsurface geologic conditions. An area underlain by unstable ground (sand, clay, or other unconsolidated materials), for example, is likely to experience much more noticeable effects than an area equally distant from an earthquake's epicenter but underlain by firm ground such as granite.",
+        "source": {
+          "author": "Kaye M. Shedlock and Louis C. Pakiser",
+          "title": "Earthquakes",
+          "year": 1996,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/47340",
+          "basis": "us-government-work",
+          "gutenberg": 47340
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-023",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-nps-furniture",
+      "stem": "Which finding, if true, would most directly weaken the authors’ belief about the furniture?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Skillfully decorated brass handles were often put on cheap furniture in the 1600s."
+        },
+        {
+          "id": "B",
+          "text": "Some of the hinges and locks were made of iron and had no decoration."
+        },
+        {
+          "id": "C",
+          "text": "Furniture in England at the time also had brass handles."
+        },
+        {
+          "id": "D",
+          "text": "Most of the wood from the furniture has rotted away."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The authors reason that decorated hardware “once was attached to furniture of high quality.” If it was also used on cheap furniture, the reasoning fails.",
+      "rationales": {
+        "B": "The belief concerns the decorated pieces.",
+        "C": "This does not bear on the quality of the furniture at Jamestown.",
+        "D": "This explains why only hardware is left and does not weaken the belief."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-nps-furniture",
+        "text": "Furniture hardware and accessories excavated at Jamestown include hinges, locks, drawer pulls, chest handles, escutcheon plates, upholstering tacks, hasps, and finials. Most of the furniture hardware is of brass (probably used after 1650). Since much of it is skillfully decorated, it is believed that it once was attached to furniture of high quality. Furniture used during the first two decades of the settlement, however, must have been simple with little or no ornamentation.",
+        "source": {
+          "author": "John L. Cotter and J. Paul Hudson",
+          "title": "New Discoveries at Jamestown",
+          "year": 1957,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/16277",
+          "basis": "us-government-work",
+          "gutenberg": 16277
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-024",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "hard",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-usgs-plateau",
+      "stem": "Which finding, if true, would most directly weaken the author’s conclusion about the height of the plateau?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Fossils of the same animals have been found in warm lowlands elsewhere."
+        },
+        {
+          "id": "B",
+          "text": "The plateau stands several thousand feet higher today than it did then."
+        },
+        {
+          "id": "C",
+          "text": "Some of the volcanoes rose far above the general level of the ground."
+        },
+        {
+          "id": "D",
+          "text": "The climate was so warm that such plants grew high up."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The author reasons from warm-climate fossils to low ground. If the same plants could live high up at that time, the fossils would no longer show that the land was low.",
+      "rationales": {
+        "A": "This would support the link between the animals and low, warm land.",
+        "B": "The conclusion is about the past, and later rising does not affect it.",
+        "C": "The text already says that volcanoes were “still rising above the general level.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-usgs-plateau",
+        "text": "The landscape must have appeared as a gently rolling plateau, drained by sluggish, meandering streams and dotted here and there by volcanoes still rising above the general level of the ground. This plateau surface, however, probably stood at a maximum of only a few thousand feet above sea level, for animals and plants now found as fossils in the Absaroka volcanic rocks indicate that warm-temperature to even subtropical climates existed during the volcanic period.",
+        "source": {
+          "author": "William R. Keefer",
+          "title": "The Geologic Story of Yellowstone National Park",
+          "year": 1972,
+          "publication": "U.S. Geological Survey",
+          "url": "https://www.gutenberg.org/ebooks/60574",
+          "basis": "us-government-work",
+          "gutenberg": 60574
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s11-025",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-nps-perishable",
+      "stem": "Which finding, if true, would most directly support the authors’ explanation of why so few industrial buildings have been recognized?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Letters from Jamestown complain that there were not enough craftsmen."
+        },
+        {
+          "id": "B",
+          "text": "At another site from the 1600s, a wooden workshop left only stains in the soil."
+        },
+        {
+          "id": "C",
+          "text": "A brick workshop at Jamestown was used for more than one craft."
+        },
+        {
+          "id": "D",
+          "text": "Tools for working wood have been found all over Jamestown."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The authors say that “perishable wooden structures” leave “the least evident traces.” A case in which this happened would support the explanation.",
+      "rationales": {
+        "A": "This would suggest that there were few workshops in the first place.",
+        "C": "This is about a building that did leave traces.",
+        "D": "Tools show that people worked with wood and not what became of the buildings."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-nps-perishable",
+        "text": "Most of the early industries at Jamestown were undoubtedly housed in perishable wooden structures that have left the least evident traces, such as frame sheds for forges and wine presses, carpenters' shops, and buildings used by various artisans and craftsmen. So far, only two industrial structures are clearly recognizable (aside from kilns), although their precise use is not certain.",
+        "source": {
+          "author": "John L. Cotter and J. Paul Hudson",
+          "title": "New Discoveries at Jamestown",
+          "year": 1957,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/16277",
+          "basis": "us-government-work",
+          "gutenberg": 16277
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-wic-001",
       "skillId": "rw-words-in-context",
       "difficulty": "medium",

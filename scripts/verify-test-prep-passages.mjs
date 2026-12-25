@@ -8,7 +8,7 @@
 //
 // Matching ignores line wrapping, underscores used for italics, and the
 // difference between "--" and an em dash, and between straight and curly
-// quotes. ". . ." stands for an omission, and a bracketed edit stands for the
+// quotes. It also ignores pointers such as "(fig. 3)". ". . ." stands for an omission, and a bracketed edit stands for the
 // original words listed in the passage's `edits`.
 import { readFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
@@ -26,15 +26,19 @@ const { passages } = await import(
 );
 
 function normalize(text) {
-  return text
-    .replace(/\r/g, "")
-    .replace(/(?<=\w)\*(?=\s)/g, "") // Footnote marks
-    .replace(/_/g, "")
-    .replace(/[‘’]/g, "'")
-    .replace(/[“”]/g, '"')
-    .replace(/—|--/g, "—")
-    .replace(/\s+/g, " ")
-    .trim();
+  return (
+    text
+      .replace(/\r/g, "")
+      .replace(/(?<=\w)\*(?=\s)/g, "") // Footnote marks
+      .replace(/_/g, "")
+      // Pointers to figures and plates that a practice passage does not show.
+      .replace(/\s?\((?:figs?|pl)\. [^)]*\)/g, "")
+      .replace(/[‘’]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/—|--/g, "—")
+      .replace(/\s+/g, " ")
+      .trim()
+  );
 }
 
 const escapeRegExp = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");

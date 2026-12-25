@@ -403,9 +403,15 @@ function markLine(line, marks) {
   return esc(line);
 }
 
+// Older plain-text editions type a dash as two hyphens. It is shown as a dash.
+const dashes = (text) => (text ? text.replaceAll("--", "—") : text);
+
 // Paragraphs split on blank lines; single line breaks are kept, for verse and
 // for bulleted notes.
-function paragraphs(text, { blank, underline } = {}) {
+function paragraphs(source, found = {}) {
+  const text = dashes(source);
+  const blank = dashes(found.blank);
+  const underline = dashes(found.underline);
   const marks = [
     blank && { text: blank, html: () => BLANK },
     underline && {

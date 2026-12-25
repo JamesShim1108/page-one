@@ -815,7 +815,10 @@ test("authored items fit their tests and never ship verification", async () => {
       );
     if (item.skillId === "math-circles") assert.deepEqual(item.tests, ["sat"]);
     for (const passage of [item.passage, ...(item.passages || [])].filter(Boolean)) {
-      assert.ok(passage.source.year <= 1930, `${passage.id} is public domain`);
+      assert.ok(
+        passage.source.year <= 1930 || passage.source.basis === "us-government-work",
+        `${passage.id} is public domain`,
+      );
       assert.match(passage.source.url, /^https:\/\/www\.gutenberg\.org\/ebooks\/\d+$/);
     }
     if (item.sectionId === "rw")
