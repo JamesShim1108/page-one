@@ -9018,6 +9018,1690 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-math-s13-001",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "If x/5 = 12, what is the value of x/3?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "explanation": "Multiply by 5 to get x = 60. Then x/3 = 20.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-002",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "2(ax − 3) + 4x = 10x + 5\n\nIn the given equation, a is a constant. The equation has no solution. What is the value of a?",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "explanation": "The left side is (2a + 4)x − 6. There is no solution when the x-terms match and the constants do not, so 2a + 4 = 10 and a = 3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-003",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In the xy-plane, a line passes through the points (−2, 7) and (4, −5). The point (k, 3k) also lies on the line. What is the value of k?",
+      "acceptedAnswers": [
+        "3/5",
+        ".6",
+        "0.6"
+      ],
+      "explanation": "The slope is (−5 − 7)/(4 + 2) = −2, and the line is y = −2x + 3. Then 3k = −2k + 3, so 5k = 3 and k = 3/5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-004",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2x + y = 4"
+        },
+        {
+          "id": "B",
+          "text": "y = 2x + 4"
+        },
+        {
+          "id": "C",
+          "text": "x + 2y = 8"
+        },
+        {
+          "id": "D",
+          "text": "2x − y = −4"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "At x = 5, this gives 14 and not −6.",
+        "C": "At x = −3, this gives 5.5 and not 10.",
+        "D": "This is the same as y = 2x + 4, with a slope of the wrong sign."
+      },
+      "stem": "The table shows three values of x and their corresponding values of y. Which equation could represent the relationship?",
+      "table": {
+        "title": "Values of x and y",
+        "columns": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "−3",
+            "10"
+          ],
+          [
+            "0",
+            "4"
+          ],
+          [
+            "5",
+            "−6"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "explanation": "The slope is (4 − 10)/(0 + 3) = −2, and y is 4 when x is 0. So y = −2x + 4, which is the same as 2x + y = 4.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-005",
+      "skillId": "math-linear-functions",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The function C(f) = (5/9)(f − 32) gives the temperature in degrees Celsius that is equal to f degrees Fahrenheit. A temperature rises by 27 degrees Fahrenheit. By how many degrees Celsius does it rise?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "The slope is 5/9, so each rise of 1 degree Fahrenheit is a rise of 5/9 degree Celsius. For 27 degrees, the rise is (5/9)(27) = 15. The 32 does not matter for a change.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-006",
+      "skillId": "math-linear-functions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "For the linear function f, f(2) + f(8) = 30. What is the value of f(5)?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "5 is halfway between 2 and 8. For a linear function, f(5) is then halfway between f(2) and f(8), which is their sum divided by 2, or 15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-007",
+      "skillId": "math-linear-systems",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "2x + 3y = a\n4x + by = 22\n\nIn the given system of equations, a and b are constants. The system has infinitely many solutions. What is the value of a + b?",
+      "acceptedAnswers": [
+        "17"
+      ],
+      "explanation": "The second equation has to be 2 times the first. So b = 2(3) = 6 and 2a = 22, or a = 11. The sum is 17.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-008",
+      "skillId": "math-linear-systems",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A parking lot holds only cars and motorcycles. There are 34 vehicles, and together they have 112 wheels. Each car has 4 wheels, and each motorcycle has 2. How many motorcycles are in the lot?",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "explanation": "If all 34 were cars, there would be 136 wheels. That is 24 too many, and each motorcycle takes away 2, so there are 12 motorcycles.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-009",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "How many integer values of x satisfy the inequality 3 < 9 − 2x ≤ 15?",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "Subtract 9 to get −6 < −2x ≤ 6. Dividing by −2 reverses the signs: 3 > x ≥ −3. The integers are −3, −2, −1, 0, 1, and 2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-010",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(1, 1)"
+        },
+        {
+          "id": "B",
+          "text": "(5, 1)"
+        },
+        {
+          "id": "C",
+          "text": "(1, 3)"
+        },
+        {
+          "id": "D",
+          "text": "(3, 3)"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "rationales": {
+        "B": "Here −x + 4 = −1, and 1 is not less than −1.",
+        "C": "This point is on the line, and the inequality does not include the line.",
+        "D": "Here −x + 4 = 1, and 3 is not less than 1."
+      },
+      "stem": "The graph of y = −x + 4 is shown in the xy-plane. The solutions to y < −x + 4 are all of the points on one side of this line. Which point is a solution to the inequality?",
+      "figure": {
+        "type": "plot",
+        "alt": "The line y = −x + 4, which passes through (0, 4) and (4, 0).",
+        "x": {
+          "min": -2,
+          "max": 7,
+          "step": 1,
+          "label": "x"
+        },
+        "y": {
+          "min": -2,
+          "max": 7,
+          "step": 1,
+          "label": "y"
+        },
+        "lines": [
+          {
+            "points": [
+              [
+                -2,
+                6
+              ],
+              [
+                6,
+                -2
+              ]
+            ]
+          }
+        ]
+      },
+      "explanation": "For (1, 1), −x + 4 = 3, and 1 is less than 3. The point is below the line.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-011",
+      "skillId": "math-ratios-rates",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A rope that is 144 inches long is cut into three pieces. The lengths of the pieces are in the ratio 2 to 3 to 7. What is the length, in feet, of the longest piece? (1 foot = 12 inches)",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "There are 2 + 3 + 7 = 12 parts, so each part is 12 inches, or 1 foot. The longest piece is 7 parts, or 7 feet.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-012",
+      "skillId": "math-ratios-rates",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A truck drives 120 miles to a warehouse at 40 miles per hour and returns by the same road at 60 miles per hour. What is the average speed, in miles per hour, for the whole trip?",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "explanation": "The trip out takes 3 hours, and the trip back takes 2. The average speed is the total distance divided by the total time: 240/5 = 48. It is not 50, because the truck spends more time at the lower speed.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-013",
+      "skillId": "math-percentages",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "At a school of 400 students, 45% are juniors. Of the juniors, 30% take chemistry, and of the other students, 20% take chemistry. How many students at the school take chemistry?",
+      "acceptedAnswers": [
+        "98"
+      ],
+      "explanation": "There are 0.45(400) = 180 juniors and 220 other students. The number who take chemistry is 0.30(180) + 0.20(220) = 54 + 44 = 98.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-014",
+      "skillId": "math-percentages",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "16%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "125%"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This is the number of new members and not the percent.",
+        "B": "This compares the 16 new members with 80, the number at the end.",
+        "D": "This compares the new number, and not the rise, with the old one."
+      },
+      "stem": "The number of members of a club rose from 64 to 80. By what percent did the number rise?",
+      "explanation": "The rise is 16, and 16/64 = 0.25, or 25% of the starting number.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-015",
+      "skillId": "math-two-variable-data",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The scatterplot shows the number of weeks since a pond was cleaned and the number of water lilies in it, along with a line of best fit. According to the line of best fit, by how many lilies does the number increase each week?",
+      "figure": {
+        "type": "plot",
+        "alt": "Scatterplot of lilies against weeks, with a line of best fit that passes through (0, 10) and (10, 50). The points are (1, 12), (2, 21), (4, 24), (5, 32), (7, 36), (8, 45), and (10, 48).",
+        "x": {
+          "min": 0,
+          "max": 10,
+          "step": 2,
+          "label": "Weeks"
+        },
+        "y": {
+          "min": 0,
+          "max": 60,
+          "step": 10,
+          "label": "Lilies"
+        },
+        "points": [
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            4,
+            24
+          ],
+          [
+            5,
+            32
+          ],
+          [
+            7,
+            36
+          ],
+          [
+            8,
+            45
+          ],
+          [
+            10,
+            48
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                0,
+                10
+              ],
+              [
+                10,
+                50
+              ]
+            ]
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "The line passes through (0, 10) and (10, 50), so its slope is (50 − 10)/10 = 4 lilies per week.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-016",
+      "skillId": "math-one-variable-data",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The mean"
+        },
+        {
+          "id": "B",
+          "text": "The median"
+        },
+        {
+          "id": "C",
+          "text": "The range"
+        },
+        {
+          "id": "D",
+          "text": "The standard deviation"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "It is 40/5 = 8 for P and 48/6 = 8 for Q.",
+        "B": "It is 8 for P and (8 + 8)/2 = 8 for Q.",
+        "C": "It is 12 − 3 = 9 for both."
+      },
+      "stem": "Data set P is 3, 5, 8, 12, 12. The number 8 is added to data set P to make data set Q. Which measure is different for the two data sets?",
+      "explanation": "The new number is equal to the mean, so it adds a value with no distance from the center. The typical distance from the mean gets smaller, and so does the standard deviation.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-017",
+      "skillId": "math-probability",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "Each of the 150 people at a meeting is a teacher or a parent, and some are both. There are 90 teachers and 84 parents. If one of the teachers is selected at random, what is the probability that he or she is also a parent?",
+      "acceptedAnswers": [
+        "4/15",
+        "0.266",
+        "0.267",
+        ".2666",
+        ".2667"
+      ],
+      "explanation": "90 + 84 = 174 counts the people who are both twice, so 174 − 150 = 24 people are both. Of the 90 teachers, 24 are parents, and 24/90 = 4/15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-018",
+      "skillId": "math-inference",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "11.1"
+        },
+        {
+          "id": "B",
+          "text": "13.2"
+        },
+        {
+          "id": "C",
+          "text": "13.9"
+        },
+        {
+          "id": "D",
+          "text": "14.6"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This is below 12.4 − 1.1 = 11.3.",
+        "C": "This is above 12.4 + 1.1 = 13.5.",
+        "D": "This adds the margin of error twice."
+      },
+      "stem": "Based on a random sample of customers, the mean time that all customers spend in a store is estimated to be 12.4 minutes, with a margin of error of 1.1 minutes. Which is a plausible value of the mean time, in minutes, for all customers?",
+      "explanation": "Plausible values are from 12.4 − 1.1 = 11.3 to 12.4 + 1.1 = 13.5.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-019",
+      "skillId": "math-statistical-claims",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "He used too few pots to see any difference."
+        },
+        {
+          "id": "B",
+          "text": "He did not choose the pots at random from all lettuce in the world."
+        },
+        {
+          "id": "C",
+          "text": "The two groups differed in temperature as well as in light."
+        },
+        {
+          "id": "D",
+          "text": "He used the same number of pots in each group."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "He did see a difference, and the question is what caused it.",
+        "B": "This would limit where the result applies and not what caused it.",
+        "D": "Equal groups are not a problem."
+      },
+      "stem": "To find out if a new kind of light helps lettuce to grow, a farmer put 30 pots under the new lights in a warm greenhouse and 30 pots under the old lights in a cool shed. The lettuce under the new lights grew taller. Why can the farmer not conclude that the lights caused the difference?",
+      "explanation": "The new lights were in a warm greenhouse, and the old ones were in a cool shed. The warmth could have made the lettuce grow taller.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-020",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The expression x² + 10x + 7 is equivalent to (x + 5)² − k, where k is a constant. What is the value of k?",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "explanation": "(x + 5)² = x² + 10x + 25. To get 7 in place of 25, subtract 18.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-021",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3(x − 2)²"
+        },
+        {
+          "id": "B",
+          "text": "3(x − 2)(x + 2)"
+        },
+        {
+          "id": "C",
+          "text": "3(x − 4)(x + 4)"
+        },
+        {
+          "id": "D",
+          "text": "(3x − 2)(x + 6)"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is 3x² − 12x + 12.",
+        "C": "This is 3x² − 48.",
+        "D": "This has an x-term, 16x."
+      },
+      "stem": "Which expression is equivalent to 3x² − 12?",
+      "explanation": "Factor out 3 to get 3(x² − 4). Then x² − 4 is a difference of squares, (x − 2)(x + 2).",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-022",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The equation x² − 6x + k = 0 has no real solutions, where k is an integer constant. What is the least possible value of k?",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "There are no real solutions when 6² − 4k is less than 0, which means that k is greater than 9. The least integer greater than 9 is 10.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-023",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The length of a rectangular rug is 3 feet greater than its width. The area of the rug is 88 square feet. What is the length, in feet, of the rug?",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "explanation": "If the width is w, then w(w + 3) = 88, so w² + 3w − 88 = 0 and (w + 11)(w − 8) = 0. The width is 8 feet, and the length is 11 feet.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-024",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The function N(t) = 200(3)^(t/5) gives the number of bees in a hive t weeks after it was built. How many bees are in the hive after 15 weeks?",
+      "acceptedAnswers": [
+        "5400"
+      ],
+      "explanation": "At t = 15, the exponent is 15/5 = 3, and 200(3³) = 200(27) = 5,400.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-025",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The function f is defined by f(x) = −2(x − 3)² + 18. In the xy-plane, the graph of y = f(x) crosses the x-axis at two points. What is the distance between these points?",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "Set f(x) equal to 0: (x − 3)² = 9, so x − 3 is 3 or −3. The points are at x = 6 and x = 0, and the distance is 6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-026",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The ball was in the air for 36 seconds."
+        },
+        {
+          "id": "B",
+          "text": "The ball landed 1.5 feet away."
+        },
+        {
+          "id": "C",
+          "text": "The ball was thrown at 36 feet per second."
+        },
+        {
+          "id": "D",
+          "text": "The ball was 36 feet high after 1.5 seconds."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The 36 is a height, and the ball was in the air for 3 seconds.",
+        "B": "The 1.5 is a time.",
+        "C": "The graph shows height and not speed."
+      },
+      "stem": "The graph shows the height, in feet, of a ball t seconds after it was thrown. What does the point (1.5, 36) mean?",
+      "figure": {
+        "type": "plot",
+        "alt": "A parabola that opens downward. It starts at (0, 0), reaches its highest point at (1.5, 36), and returns to (3, 0). The point (1.5, 36) is marked.",
+        "x": {
+          "min": 0,
+          "max": 3.5,
+          "step": 0.5,
+          "label": "Time (seconds)"
+        },
+        "y": {
+          "min": 0,
+          "max": 40,
+          "step": 10,
+          "label": "Height (feet)"
+        },
+        "points": [
+          [
+            1.5,
+            36
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.025,
+                1.19
+              ],
+              [
+                0.05,
+                2.36
+              ],
+              [
+                0.075,
+                3.51
+              ],
+              [
+                0.1,
+                4.64
+              ],
+              [
+                0.125,
+                5.75
+              ],
+              [
+                0.15,
+                6.84
+              ],
+              [
+                0.175,
+                7.91
+              ],
+              [
+                0.2,
+                8.96
+              ],
+              [
+                0.225,
+                9.99
+              ],
+              [
+                0.25,
+                11
+              ],
+              [
+                0.275,
+                11.99
+              ],
+              [
+                0.3,
+                12.96
+              ],
+              [
+                0.325,
+                13.91
+              ],
+              [
+                0.35,
+                14.84
+              ],
+              [
+                0.375,
+                15.75
+              ],
+              [
+                0.4,
+                16.64
+              ],
+              [
+                0.425,
+                17.51
+              ],
+              [
+                0.45,
+                18.36
+              ],
+              [
+                0.475,
+                19.19
+              ],
+              [
+                0.5,
+                20
+              ],
+              [
+                0.525,
+                20.79
+              ],
+              [
+                0.55,
+                21.56
+              ],
+              [
+                0.575,
+                22.31
+              ],
+              [
+                0.6,
+                23.04
+              ],
+              [
+                0.625,
+                23.75
+              ],
+              [
+                0.65,
+                24.44
+              ],
+              [
+                0.675,
+                25.11
+              ],
+              [
+                0.7,
+                25.76
+              ],
+              [
+                0.725,
+                26.39
+              ],
+              [
+                0.75,
+                27
+              ],
+              [
+                0.775,
+                27.59
+              ],
+              [
+                0.8,
+                28.16
+              ],
+              [
+                0.825,
+                28.71
+              ],
+              [
+                0.85,
+                29.24
+              ],
+              [
+                0.875,
+                29.75
+              ],
+              [
+                0.9,
+                30.24
+              ],
+              [
+                0.925,
+                30.71
+              ],
+              [
+                0.95,
+                31.16
+              ],
+              [
+                0.975,
+                31.59
+              ],
+              [
+                1,
+                32
+              ],
+              [
+                1.025,
+                32.39
+              ],
+              [
+                1.05,
+                32.76
+              ],
+              [
+                1.075,
+                33.11
+              ],
+              [
+                1.1,
+                33.44
+              ],
+              [
+                1.125,
+                33.75
+              ],
+              [
+                1.15,
+                34.04
+              ],
+              [
+                1.175,
+                34.31
+              ],
+              [
+                1.2,
+                34.56
+              ],
+              [
+                1.225,
+                34.79
+              ],
+              [
+                1.25,
+                35
+              ],
+              [
+                1.275,
+                35.19
+              ],
+              [
+                1.3,
+                35.36
+              ],
+              [
+                1.325,
+                35.51
+              ],
+              [
+                1.35,
+                35.64
+              ],
+              [
+                1.375,
+                35.75
+              ],
+              [
+                1.4,
+                35.84
+              ],
+              [
+                1.425,
+                35.91
+              ],
+              [
+                1.45,
+                35.96
+              ],
+              [
+                1.475,
+                35.99
+              ],
+              [
+                1.5,
+                36
+              ],
+              [
+                1.525,
+                35.99
+              ],
+              [
+                1.55,
+                35.96
+              ],
+              [
+                1.575,
+                35.91
+              ],
+              [
+                1.6,
+                35.84
+              ],
+              [
+                1.625,
+                35.75
+              ],
+              [
+                1.65,
+                35.64
+              ],
+              [
+                1.675,
+                35.51
+              ],
+              [
+                1.7,
+                35.36
+              ],
+              [
+                1.725,
+                35.19
+              ],
+              [
+                1.75,
+                35
+              ],
+              [
+                1.775,
+                34.79
+              ],
+              [
+                1.8,
+                34.56
+              ],
+              [
+                1.825,
+                34.31
+              ],
+              [
+                1.85,
+                34.04
+              ],
+              [
+                1.875,
+                33.75
+              ],
+              [
+                1.9,
+                33.44
+              ],
+              [
+                1.925,
+                33.11
+              ],
+              [
+                1.95,
+                32.76
+              ],
+              [
+                1.975,
+                32.39
+              ],
+              [
+                2,
+                32
+              ],
+              [
+                2.025,
+                31.59
+              ],
+              [
+                2.05,
+                31.16
+              ],
+              [
+                2.075,
+                30.71
+              ],
+              [
+                2.1,
+                30.24
+              ],
+              [
+                2.125,
+                29.75
+              ],
+              [
+                2.15,
+                29.24
+              ],
+              [
+                2.175,
+                28.71
+              ],
+              [
+                2.2,
+                28.16
+              ],
+              [
+                2.225,
+                27.59
+              ],
+              [
+                2.25,
+                27
+              ],
+              [
+                2.275,
+                26.39
+              ],
+              [
+                2.3,
+                25.76
+              ],
+              [
+                2.325,
+                25.11
+              ],
+              [
+                2.35,
+                24.44
+              ],
+              [
+                2.375,
+                23.75
+              ],
+              [
+                2.4,
+                23.04
+              ],
+              [
+                2.425,
+                22.31
+              ],
+              [
+                2.45,
+                21.56
+              ],
+              [
+                2.475,
+                20.79
+              ],
+              [
+                2.5,
+                20
+              ],
+              [
+                2.525,
+                19.19
+              ],
+              [
+                2.55,
+                18.36
+              ],
+              [
+                2.575,
+                17.51
+              ],
+              [
+                2.6,
+                16.64
+              ],
+              [
+                2.625,
+                15.75
+              ],
+              [
+                2.65,
+                14.84
+              ],
+              [
+                2.675,
+                13.91
+              ],
+              [
+                2.7,
+                12.96
+              ],
+              [
+                2.725,
+                11.99
+              ],
+              [
+                2.75,
+                11
+              ],
+              [
+                2.775,
+                9.99
+              ],
+              [
+                2.8,
+                8.96
+              ],
+              [
+                2.825,
+                7.91
+              ],
+              [
+                2.85,
+                6.84
+              ],
+              [
+                2.875,
+                5.75
+              ],
+              [
+                2.9,
+                4.64
+              ],
+              [
+                2.925,
+                3.51
+              ],
+              [
+                2.95,
+                2.36
+              ],
+              [
+                2.975,
+                1.19
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "explanation": "The first number of the point is the time in seconds, and the second is the height in feet. This is also the greatest height.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-027",
+      "skillId": "math-area-volume",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A cylinder and a cone have the same radius and the same height. The cylinder is filled with 45 cubic inches of water, and then the solid cone is lowered into it, point up, until it rests on the bottom. How many cubic inches of water stay in the cylinder?",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "explanation": "The cone has one-third of the volume of the cylinder, or 15 cubic inches. It pushes out 15 cubic inches of water, and 30 stay.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-028",
+      "skillId": "math-area-volume",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The figure shows a floor with six sides. All of its corners are right angles, and lengths are in feet. What is the area, in square feet, of the floor?",
+      "figure": {
+        "type": "shapes",
+        "alt": "An L-shaped floor. The bottom side is 14, the left side is 10, the top side is 6, and the short right side is 4.",
+        "width": 14,
+        "height": 10,
+        "polygons": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                14,
+                4
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              7,
+              -0.6
+            ],
+            "text": "14"
+          },
+          {
+            "at": [
+              -0.6,
+              5
+            ],
+            "text": "10"
+          },
+          {
+            "at": [
+              3,
+              10.6
+            ],
+            "text": "6"
+          },
+          {
+            "at": [
+              14.6,
+              2
+            ],
+            "text": "4"
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "92"
+      ],
+      "explanation": "Cut the floor into a rectangle that is 14 by 4 and one that is 6 by 10 − 4 = 6. The area is 56 + 36 = 92.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-029",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "In a circle with a radius of 6, a central angle of 2π/3 radians cuts off an arc with a length of kπ. What is the value of k?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "The length of an arc is the radius times the angle in radians: 6(2π/3) = 4π.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-030",
+      "skillId": "math-circles",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(x − 5)² + (y + 3)² = 9"
+        },
+        {
+          "id": "B",
+          "text": "(x + 5)² + (y − 3)² = 25"
+        },
+        {
+          "id": "C",
+          "text": "(x − 5)² + (y + 3)² = 5"
+        },
+        {
+          "id": "D",
+          "text": "(x − 5)² + (y + 3)² = 25"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This circle has a radius of 3 and touches the x-axis.",
+        "B": "The center of this circle is (−5, 3).",
+        "C": "The right side is the square of the radius, and the radius is 5."
+      },
+      "stem": "In the xy-plane, a circle has its center at (5, −3) and touches the y-axis at exactly one point. Which equation represents the circle?",
+      "explanation": "The distance from the center to the y-axis is 5. The circle touches the axis once, so its radius is 5, and the right side is 25.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-031",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "In the figure, line m is parallel to line n. Two other lines cross at a point on line m and form a triangle with line n. What is the value of x?",
+      "figure": {
+        "type": "shapes",
+        "alt": "Two parallel horizontal lines, m above and n below. From a point on line m, two lines go down to line n and form a triangle. The angle between line m and the left side of the triangle, to the left of the point, is 50 degrees. The angle between line m and the right side, to the right of the point, is 65 degrees. The angle at the top of the triangle is x degrees.",
+        "width": 14,
+        "height": 8,
+        "segments": [
+          {
+            "from": [
+              0,
+              7
+            ],
+            "to": [
+              13,
+              7
+            ]
+          },
+          {
+            "from": [
+              0,
+              1
+            ],
+            "to": [
+              13,
+              1
+            ]
+          },
+          {
+            "from": [
+              7,
+              7
+            ],
+            "to": [
+              1.97,
+              1
+            ]
+          },
+          {
+            "from": [
+              7,
+              7
+            ],
+            "to": [
+              9.8,
+              1
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              4.9,
+              6.3
+            ],
+            "text": "50°"
+          },
+          {
+            "at": [
+              8.7,
+              6.3
+            ],
+            "text": "65°"
+          },
+          {
+            "at": [
+              6.8,
+              5.2
+            ],
+            "text": "x°"
+          },
+          {
+            "at": [
+              13.6,
+              7
+            ],
+            "text": "m",
+            "italic": true
+          },
+          {
+            "at": [
+              13.6,
+              1
+            ],
+            "text": "n",
+            "italic": true
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "65"
+      ],
+      "explanation": "The three angles below line m at the point make a straight line, so 50 + x + 65 = 180 and x = 65.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-032",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "Triangle ABC is similar to triangle DEF. Side AB, with a length of 5, corresponds to side DE, with a length of 15. The area of triangle ABC is 12. What is the area of triangle DEF?",
+      "acceptedAnswers": [
+        "108"
+      ],
+      "explanation": "The sides of DEF are 3 times as long. Areas grow by the square of this number, so the area is 9(12) = 108.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-033",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "For an acute angle with a measure of x°, sin(x°) = cos((2x)°). What is the value of x?",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "explanation": "The sine of an acute angle is equal to the cosine of the angle that adds to 90° with it. So x + 2x = 90, and x = 30.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s13-034",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A ladder that is 25 feet long leans against a wall. Its foot is 7 feet from the wall. The foot is then moved to 15 feet from the wall. By how many feet does the top of the ladder slide down?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "At first, the top is at √(25² − 7²) = 24 feet. Afterward, it is at √(25² − 15²) = 20 feet. It slides down 4 feet.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-math-s2-001",
       "skillId": "math-linear-functions",
       "difficulty": "medium",
