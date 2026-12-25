@@ -1,0 +1,492 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 5 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-5",
+    "courseId": "calcab",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcab-5-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-2",
+            "questionIds": [
+              "calcab-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-10",
+            "questionIds": [
+              "calcab-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-3",
+            "questionIds": [
+              "calcab-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-5",
+            "questionIds": [
+              "calcab-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-8",
+            "questionIds": [
+              "calcab-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-11",
+            "questionIds": [
+              "calcab-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcab-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcab-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcab-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcab-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcab-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-5-1",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-5-10",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 10,
+    "code": "5.10",
+    "title": "Introduction to Optimization Problems",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to turn a “greatest” or “least” question into a function of one variable."
+  },
+  "framework": null,
+  "contentRevision": "5b38c9a15ffcbb09",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-5-10",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 10,
+    "code": "5.10",
+    "title": "Introduction to Optimization Problems",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-5-10-objective-function",
+        "topicId": "calcab-5-10",
+        "term": "Objective function",
+        "definition": "The function whose greatest or least value you want."
+      },
+      {
+        "id": "calcab-5-10-constraint",
+        "topicId": "calcab-5-10",
+        "term": "Constraint",
+        "definition": "An equation or a limit that the variables must satisfy."
+      },
+      {
+        "id": "calcab-5-10-optimization",
+        "topicId": "calcab-5-10",
+        "term": "Optimization",
+        "definition": "Finding the greatest or least value of a quantity."
+      }
+    ],
+    "sections": [
+      {
+        "id": "objective-constraint",
+        "title": "What do you want, and what limits you?",
+        "conceptTitle": "What do you want, and what limits you?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The objective is the quantity to make as large or as small as possible. The constraint is a fact that limits your choices. Write an equation for each."
+          },
+          {
+            "type": "graph",
+            "caption": "Every rectangle here has a perimeter of 40",
+            "alt": "A rectangle with one corner at the origin. Its width can be changed from 1 to 19, and its height changes so that the perimeter stays 40. Its area is shown. With width 4 the height is 16 and the area is 64.",
+            "window": {
+              "x": [
+                -1,
+                22
+              ],
+              "y": [
+                -1,
+                21
+              ]
+            },
+            "ticks": {
+              "x": 5,
+              "y": 5
+            },
+            "axisLabels": {
+              "x": "width",
+              "y": "height"
+            },
+            "sliders": [
+              {
+                "name": "w",
+                "label": "Width",
+                "min": 1,
+                "max": 19,
+                "step": 1,
+                "value": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  0,
+                  "20 - w"
+                ],
+                "to": [
+                  "w",
+                  "20 - w"
+                ]
+              },
+              {
+                "from": [
+                  "w",
+                  "20 - w"
+                ],
+                "to": [
+                  "w",
+                  0
+                ]
+              },
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  "w",
+                  0
+                ]
+              },
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  0,
+                  "20 - w"
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "w",
+                  "20 - w"
+                ],
+                "label": "area {w(20 - w)}",
+                "position": "ne"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Find the width that gives the greatest area. The objective is A = wh. The constraint is 2w + 2h = 40, which gives h = 20 − w."
+          },
+          {
+            "type": "sort",
+            "title": "Objective or constraint?",
+            "prompt": "A farmer has 60 meters of fence for a rectangular pen. The pen should be as large as possible.",
+            "bins": [
+              "Objective",
+              "Constraint"
+            ],
+            "items": [
+              {
+                "text": "The area of the pen",
+                "bin": 0,
+                "why": "This is what should be as large as possible."
+              },
+              {
+                "text": "2w + 2h = 60",
+                "bin": 1,
+                "why": "The length of the fence is fixed."
+              },
+              {
+                "text": "A = wh",
+                "bin": 0,
+                "why": "This is the formula for the quantity to maximize."
+              },
+              {
+                "text": "The amount of fence",
+                "bin": 1,
+                "why": "It limits which pens are possible."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Objective: the quantity to optimize. Constraint: the equation that limits it."
+      },
+      {
+        "id": "one-variable",
+        "title": "Get down to one variable, with a domain.",
+        "conceptTitle": "Get down to one variable, with a domain.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You can differentiate only after the objective has a single variable. Use the constraint to replace the others."
+          },
+          {
+            "type": "order",
+            "title": "Set up the 40-unit rectangle",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Name the variables: width w and height h",
+              "Write the objective: A = wh",
+              "Write the constraint: 2w + 2h = 40",
+              "Solve the constraint for one variable: h = 20 − w",
+              "Substitute: A(w) = w(20 − w), for 0 < w < 20"
+            ],
+            "why": "Next, A′(w) = 20 − 2w = 0 gives w = 10. The best rectangle is a 10-by-10 square."
+          },
+          {
+            "type": "callout",
+            "title": "Minimize the square of a distance",
+            "text": "Distance formulas have a square root. The distance is least exactly when its square is least, so you can leave the root out and work with D²."
+          },
+          {
+            "type": "paragraph",
+            "text": "The domain matters. A width cannot be negative, and here it cannot be more than 20. If the domain is a closed interval, its endpoints are candidates too."
+          }
+        ],
+        "takeaway": "Objective → constraint → one variable → domain. Then differentiate."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Common mistake",
+        "title": "Differentiating too soon",
+        "body": "Do not differentiate A = wh with two variables, and do not differentiate the constraint. First use the constraint to write the objective in one variable.",
+        "transferQuestion": "Two positive numbers have a product of 100. Write their sum as a function of one of the numbers, x.",
+        "feedback": "The other number is 100/x, so S(x) = x + 100/x, for x > 0."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "How to turn a “greatest” or “least” question into a function of one variable.",
+    "minutes": 10,
+    "learningGoals": [
+      "FUN-4.B Calculate minimum and maximum values in applied contexts or analysis of functions."
+    ],
+    "bigIdea": "Optimization is the work you already know, finding a maximum or a minimum. The new part is writing the function.",
+    "context": "What shape uses the least metal? Which price brings in the most money? Such questions all have the same structure."
+  },
+  "bankPath": "calcab/banks/calcab-5-10.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Calculus Unit 5 overview",
+      "url": "https://fiveable.me/ap-calc/unit-5",
+      "note": "Checked for common mistakes, such as calling every critical point an extremum."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Calculus AB Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of all twelve topics and for how each test is stated."
+    }
+  ],
+  "assets": {}
+}

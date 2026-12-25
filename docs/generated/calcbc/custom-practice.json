@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "courseId": "calcbc",
-  "revision": "1e3d3a00835bbd21",
+  "revision": "0470a02eef27fed8",
   "pools": [
     {
       "id": "calcbc-1-1:calcbc-1-1-quiz",
@@ -601,6 +601,192 @@
         "calcbc-4-7-q04",
         "calcbc-4-7-q06",
         "calcbc-4-7-q08"
+      ]
+    },
+    {
+      "id": "calcbc-5-1:calcbc-5-1-quiz",
+      "quizId": "calcbc-5-1-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-1",
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "bankPath": "calcbc/banks/calcbc-5-1.json",
+      "questionIds": [
+        "calcbc-5-1-q04",
+        "calcbc-5-1-q05",
+        "calcbc-5-1-q07"
+      ]
+    },
+    {
+      "id": "calcbc-5-2:calcbc-5-2-quiz",
+      "quizId": "calcbc-5-2-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-2",
+      "code": "5.2",
+      "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
+      "bankPath": "calcbc/banks/calcbc-5-2.json",
+      "questionIds": [
+        "calcbc-5-2-q05",
+        "calcbc-5-2-q06",
+        "calcbc-5-2-q07",
+        "calcbc-5-2-q08"
+      ]
+    },
+    {
+      "id": "calcbc-5-3:calcbc-5-3-quiz",
+      "quizId": "calcbc-5-3-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-3",
+      "code": "5.3",
+      "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
+      "bankPath": "calcbc/banks/calcbc-5-3.json",
+      "questionIds": [
+        "calcbc-5-3-q04",
+        "calcbc-5-3-q06",
+        "calcbc-5-3-q07",
+        "calcbc-5-3-q08"
+      ]
+    },
+    {
+      "id": "calcbc-5-4:calcbc-5-4-quiz",
+      "quizId": "calcbc-5-4-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-4",
+      "code": "5.4",
+      "title": "Using the First Derivative Test to Determine Relative (Local) Extrema",
+      "bankPath": "calcbc/banks/calcbc-5-4.json",
+      "questionIds": [
+        "calcbc-5-4-q04",
+        "calcbc-5-4-q07",
+        "calcbc-5-4-q08"
+      ]
+    },
+    {
+      "id": "calcbc-5-5:calcbc-5-5-quiz",
+      "quizId": "calcbc-5-5-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-5",
+      "code": "5.5",
+      "title": "Using the Candidates Test to Determine Absolute (Global) Extrema",
+      "bankPath": "calcbc/banks/calcbc-5-5.json",
+      "questionIds": [
+        "calcbc-5-5-q05",
+        "calcbc-5-5-q06",
+        "calcbc-5-5-q07",
+        "calcbc-5-5-q08"
+      ]
+    },
+    {
+      "id": "calcbc-5-6:calcbc-5-6-quiz",
+      "quizId": "calcbc-5-6-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-6",
+      "code": "5.6",
+      "title": "Determining Concavity of Functions over Their Domains",
+      "bankPath": "calcbc/banks/calcbc-5-6.json",
+      "questionIds": [
+        "calcbc-5-6-q04",
+        "calcbc-5-6-q05",
+        "calcbc-5-6-q07"
+      ]
+    },
+    {
+      "id": "calcbc-5-7:calcbc-5-7-quiz",
+      "quizId": "calcbc-5-7-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-7",
+      "code": "5.7",
+      "title": "Using the Second Derivative Test to Determine Extrema",
+      "bankPath": "calcbc/banks/calcbc-5-7.json",
+      "questionIds": [
+        "calcbc-5-7-q04",
+        "calcbc-5-7-q06",
+        "calcbc-5-7-q07"
+      ]
+    },
+    {
+      "id": "calcbc-5-8:calcbc-5-8-quiz",
+      "quizId": "calcbc-5-8-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-8",
+      "code": "5.8",
+      "title": "Sketching Graphs of Functions and Their Derivatives",
+      "bankPath": "calcbc/banks/calcbc-5-8.json",
+      "questionIds": [
+        "calcbc-5-8-q04",
+        "calcbc-5-8-q06",
+        "calcbc-5-8-q07",
+        "calcbc-5-8-q08"
+      ]
+    },
+    {
+      "id": "calcbc-5-9:calcbc-5-9-quiz",
+      "quizId": "calcbc-5-9-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-9",
+      "code": "5.9",
+      "title": "Connecting a Function, Its First Derivative, and Its Second Derivative",
+      "bankPath": "calcbc/banks/calcbc-5-9.json",
+      "questionIds": [
+        "calcbc-5-9-q04",
+        "calcbc-5-9-q05",
+        "calcbc-5-9-q07"
+      ]
+    },
+    {
+      "id": "calcbc-5-10:calcbc-5-10-quiz",
+      "quizId": "calcbc-5-10-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-10",
+      "code": "5.10",
+      "title": "Introduction to Optimization Problems",
+      "bankPath": "calcbc/banks/calcbc-5-10.json",
+      "questionIds": [
+        "calcbc-5-10-q05",
+        "calcbc-5-10-q06",
+        "calcbc-5-10-q07",
+        "calcbc-5-10-q08"
+      ]
+    },
+    {
+      "id": "calcbc-5-11:calcbc-5-11-quiz",
+      "quizId": "calcbc-5-11-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-11",
+      "code": "5.11",
+      "title": "Solving Optimization Problems",
+      "bankPath": "calcbc/banks/calcbc-5-11.json",
+      "questionIds": [
+        "calcbc-5-11-q04",
+        "calcbc-5-11-q06",
+        "calcbc-5-11-q07",
+        "calcbc-5-11-q08"
+      ]
+    },
+    {
+      "id": "calcbc-5-12:calcbc-5-12-quiz",
+      "quizId": "calcbc-5-12-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-12",
+      "code": "5.12",
+      "title": "Exploring Behaviors of Implicit Relations",
+      "bankPath": "calcbc/banks/calcbc-5-12.json",
+      "questionIds": [
+        "calcbc-5-12-q05",
+        "calcbc-5-12-q06",
+        "calcbc-5-12-q08"
       ]
     }
   ]

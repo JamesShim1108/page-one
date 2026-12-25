@@ -1,0 +1,545 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 5 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-5",
+    "courseId": "calcab",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcab-5-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-2",
+            "questionIds": [
+              "calcab-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-10",
+            "questionIds": [
+              "calcab-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-3",
+            "questionIds": [
+              "calcab-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-5",
+            "questionIds": [
+              "calcab-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-8",
+            "questionIds": [
+              "calcab-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-11",
+            "questionIds": [
+              "calcab-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcab-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcab-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcab-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcab-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcab-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-5-1",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-5-5",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 5,
+    "code": "5.5",
+    "title": "Using the Candidates Test to Determine Absolute (Global) Extrema",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to find the greatest and least values of a function on a closed interval."
+  },
+  "framework": null,
+  "contentRevision": "30b1bd271dd0aae2",
+  "questions": [
+    {
+      "id": "calcab-5-5-q01",
+      "topicId": "calcab-5-5",
+      "concept": "the-method",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "The function f is continuous on [a, b]. Which points must you compare to find its absolute maximum?",
+      "choices": [
+        "Critical points in (a, b), together with a and b",
+        "Critical points in (a, b) only",
+        "The endpoints a and b only",
+        "Critical points of f and zeros of f"
+      ],
+      "correctAnswer": 0,
+      "explanation": "On a closed interval, absolute extrema occur only at critical points or endpoints.",
+      "choiceExplanations": [
+        "On a closed interval, absolute extrema occur only at critical points or endpoints.",
+        "The maximum could be at an endpoint.",
+        "The maximum could be at a critical point.",
+        "Zeros of f are not candidates, and the endpoints are missing."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The endpoints are the part that is easiest to forget.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-5-5-q02",
+      "topicId": "calcab-5-5",
+      "concept": "the-method",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Use the table. What is the absolute maximum value of f on [1, 6]?",
+      "choices": [
+        "0",
+        "6",
+        "1",
+        "2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The candidates are 1, 3, 4, and 6. The greatest value among them is f(1) = 2.",
+      "choiceExplanations": [
+        "This is the greater value at the critical points, but f(1) is greater.",
+        "This is an input.",
+        "This is where the maximum occurs. The value is f(1).",
+        "The candidates are 1, 3, 4, and 6. The greatest value among them is f(1) = 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Include the endpoints, and give the value of f.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Values of a continuous function f on [1, 6]. Its only critical points in the interval are 3 and 4.",
+          "columns": [
+            "x",
+            "1",
+            "3",
+            "4",
+            "6"
+          ],
+          "rows": [
+            [
+              "f(x)",
+              "2",
+              "−5",
+              "0",
+              "−1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-5-5-q03",
+      "topicId": "calcab-5-5",
+      "concept": "the-method",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the absolute maximum value of f(x) = x² − 4x on [0, 5]?",
+      "choices": [
+        "0",
+        "−4",
+        "5",
+        "6"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The only critical point is x = 2. f(0) = 0, f(2) = −4, and f(5) = 5.",
+      "choiceExplanations": [
+        "f(0) = 0, but f(5) is greater.",
+        "This is f(2), the absolute minimum value.",
+        "The only critical point is x = 2. f(0) = 0, f(2) = −4, and f(5) = 5.",
+        "This is f′(5). Compare values of f."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check both endpoints. The right one gives the greatest value.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-5-q04",
+      "topicId": "calcab-5-5",
+      "concept": "watch-the-interval",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the absolute maximum value of f(x) = x³ − 12x on [0, 3]?",
+      "choices": [
+        "16",
+        "0",
+        "−9",
+        "3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f′(x) = 3x² − 12 is 0 at ±2, and only 2 is in [0, 3]. f(0) = 0, f(2) = −16, and f(3) = −9.",
+      "choiceExplanations": [
+        "This is f(−2), but −2 is not in the interval.",
+        "f′(x) = 3x² − 12 is 0 at ±2, and only 2 is in [0, 3]. f(0) = 0, f(2) = −16, and f(3) = −9.",
+        "This is f(3). f(0) is greater.",
+        "This is an endpoint and not a value of f."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Leave out critical points that are not in the interval.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-5-q05",
+      "topicId": "calcab-5-5",
+      "concept": "the-method",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Where does the absolute minimum of f(x) = x − 2 sin x on [0, π] occur?",
+      "choices": [
+        "x = 0",
+        "x = π",
+        "x = π/6",
+        "x = π/3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "f′(x) = 1 − 2 cos x is 0 at x = π/3. f(0) = 0, f(π/3) = π/3 − √3 ≈ −0.68, and f(π) = π.",
+      "choiceExplanations": [
+        "f(0) = 0, but f takes negative values.",
+        "f(π) = π is the greatest value.",
+        "cos(π/6) is about 0.87, and f′(x) = 0 needs cos x = 1/2.",
+        "f′(x) = 1 − 2 cos x is 0 at x = π/3. f(0) = 0, f(π/3) = π/3 − √3 ≈ −0.68, and f(π) = π."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "An endpoint is a candidate, but here the critical point gives a lesser value.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-5-q06",
+      "topicId": "calcab-5-5",
+      "concept": "the-method",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "On [0, 5], f is differentiable, and its only critical point is x = 2. Which is a complete justification that f(2) is the absolute minimum on [0, 5]?",
+      "choices": [
+        "f′(2) = 0",
+        "f(2) < f(0) and f(2) < f(5)",
+        "f′(2) < f′(0) and f′(2) < f′(5)",
+        "f(2) < f(1) and f(2) < f(3)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The candidates are 0, 2, and 5. If f(2) is the least of the three values, it is the absolute minimum.",
+      "choiceExplanations": [
+        "This shows only that 2 is a critical point.",
+        "The candidates are 0, 2, and 5. If f(2) is the least of the three values, it is the absolute minimum.",
+        "Compare values of f and not of f′.",
+        "These are not the candidates. The endpoints are 0 and 5."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The Candidates Test compares f, the function itself, at the critical points and the endpoints.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-5-5-q07",
+      "topicId": "calcab-5-5",
+      "concept": "the-method",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For a differentiable function f on [0, 6], f′(x) < 0 for 0 < x < 4 and f′(x) > 0 for 4 < x < 6. If f(0) = 3 and f(6) = 5, what is the absolute maximum value of f on [0, 6]?",
+      "choices": [
+        "5",
+        "3",
+        "f(4), but its value cannot be determined",
+        "8"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f falls and then rises, so the greatest value is at an endpoint. f(6) = 5 is greater than f(0) = 3.",
+      "choiceExplanations": [
+        "f falls and then rises, so the greatest value is at an endpoint. f(6) = 5 is greater than f(0) = 3.",
+        "f(6) is greater.",
+        "f falls to x = 4 and then rises, so f(4) is the least value.",
+        "Nothing here calls for adding the two values."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The critical point is a minimum, so the maximum must be at one of the endpoints.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-5-5-q08",
+      "topicId": "calcab-5-5",
+      "concept": "watch-the-interval",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "The function f(x) = x³ − 3x² + 1 has its absolute maximum on [−1, b] at x = 0, and b is greater than 0. What is the greatest possible value of b?",
+      "choices": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f(0) = 1. For x > 2, f increases, and f(b) = 1 when b³ − 3b² = 0, so b = 3. For any b past 3, f(b) is greater than 1.",
+      "choiceExplanations": [
+        "f(2) = −3 is a low point, so b can go farther.",
+        "f(1) = −1 is still less than f(0) = 1.",
+        "f(0) = 1. For x > 2, f increases, and f(b) = 1 when b³ − 3b² = 0, so b = 3. For any b past 3, f(b) is greater than 1.",
+        "f(4) = 17 is greater than f(0) = 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find where f climbs back to the height f(0) = 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-5-5-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "topicId": "calcab-5-5",
+      "title": "Topic 5.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-5-5-q01",
+        "calcab-5-5-q02",
+        "calcab-5-5-q03"
+      ]
+    },
+    {
+      "id": "calcab-5-5-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "topicId": "calcab-5-5",
+      "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-5-5-q04",
+        "calcab-5-5-q05",
+        "calcab-5-5-q06",
+        "calcab-5-5-q07",
+        "calcab-5-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-method": {
+      "id": "the-method",
+      "title": "Make a short list and compare.",
+      "section": "the-method",
+      "topicId": "calcab-5-5"
+    },
+    "watch-the-interval": {
+      "id": "watch-the-interval",
+      "title": "The interval decides.",
+      "section": "watch-the-interval",
+      "topicId": "calcab-5-5"
+    }
+  },
+  "assets": {}
+}

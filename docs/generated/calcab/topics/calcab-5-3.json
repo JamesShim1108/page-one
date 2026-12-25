@@ -1,0 +1,458 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 5 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-5",
+    "courseId": "calcab",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcab-5-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-2",
+            "questionIds": [
+              "calcab-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-10",
+            "questionIds": [
+              "calcab-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-3",
+            "questionIds": [
+              "calcab-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-5",
+            "questionIds": [
+              "calcab-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-8",
+            "questionIds": [
+              "calcab-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-11",
+            "questionIds": [
+              "calcab-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcab-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcab-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcab-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcab-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcab-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-5-1",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-5-3",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How the sign of f′ shows where f rises and falls."
+  },
+  "framework": null,
+  "contentRevision": "52f519e3e376953a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-5-3",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-5-3-increasing-on-an-interval",
+        "topicId": "calcab-5-3",
+        "term": "Increasing on an interval",
+        "definition": "For any two inputs in the interval, the greater input has the greater output."
+      },
+      {
+        "id": "calcab-5-3-decreasing-on-an-interval",
+        "topicId": "calcab-5-3",
+        "term": "Decreasing on an interval",
+        "definition": "For any two inputs in the interval, the greater input has the lesser output."
+      },
+      {
+        "id": "calcab-5-3-sign-chart",
+        "topicId": "calcab-5-3",
+        "term": "Sign chart",
+        "definition": "A number line or table that shows where a derivative is positive or negative."
+      }
+    ],
+    "sections": [
+      {
+        "id": "sign-of-f-prime",
+        "title": "Read the sign of the slope.",
+        "conceptTitle": "Read the sign of the slope.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If f′(x) > 0 for all x in an interval, then f is increasing there. If f′(x) < 0, then f is decreasing. The Mean Value Theorem is the reason: if f fell between two points, f′ would have to be negative somewhere between them."
+          },
+          {
+            "type": "graph",
+            "caption": "Slide along the curve and watch the slope",
+            "alt": "The graph of a cubic that rises to a peak at x = −1, falls to a low point at x = 3, and rises again. A short tangent line moves along the curve and shows its slope.",
+            "window": {
+              "x": [
+                -4,
+                6
+              ],
+              "y": [
+                -9,
+                8
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "sliders": [
+              {
+                "name": "a",
+                "label": "x-value of the point",
+                "min": -3,
+                "max": 5,
+                "step": 0.5,
+                "value": -2
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x^3/3 - x^2 - 3x + 2"
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  "a - 0.8",
+                  "a^3/3 - a^2 - 3a + 2 - 0.8(a^2 - 2a - 3)"
+                ],
+                "to": [
+                  "a + 0.8",
+                  "a^3/3 - a^2 - 3a + 2 + 0.8(a^2 - 2a - 3)"
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "a",
+                  "a^3/3 - a^2 - 3a + 2"
+                ],
+                "label": "slope {a^2 - 2a - 3}",
+                "position": "ne"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Height does not matter",
+            "text": "At x = 2 this graph is below the x-axis, and at x = 5 it is above. That says nothing about rising or falling. Only the sign of f′ does."
+          }
+        ],
+        "takeaway": "f′ > 0: f increasing. f′ < 0: f decreasing."
+      },
+      {
+        "id": "sign-chart",
+        "title": "Test one number in each interval.",
+        "conceptTitle": "Test one number in each interval.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "f′ can change sign only where it is 0 or does not exist. So one test value settles a whole interval."
+          },
+          {
+            "type": "order",
+            "title": "Find where f(x) = x³ − 3x² − 9x is increasing",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Differentiate: f′(x) = 3x² − 6x − 9",
+              "Factor: f′(x) = 3(x + 1)(x − 3)",
+              "Mark the critical points, −1 and 3, on a number line",
+              "Test a number in each interval, such as −2, 0, and 4",
+              "Conclude: f is increasing for x < −1 and for x > 3"
+            ],
+            "why": "Factoring first makes the critical points and the signs easy to read."
+          },
+          {
+            "type": "table",
+            "caption": "Sign chart for f′(x) = 3(x + 1)(x − 3)",
+            "columns": [
+              "Interval",
+              "Test value",
+              "Sign of f′",
+              "f is"
+            ],
+            "rows": [
+              [
+                "x < −1",
+                "f′(−2) = 15",
+                "+",
+                "increasing"
+              ],
+              [
+                "−1 < x < 3",
+                "f′(0) = −9",
+                "−",
+                "decreasing"
+              ],
+              [
+                "x > 3",
+                "f′(4) = 15",
+                "+",
+                "increasing"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Mark points where f itself is undefined as well. For f(x) = 1/x, f′(x) = −1/x² is negative on both sides of 0, but f is not decreasing across 0."
+          }
+        ],
+        "takeaway": "Critical points first, then one test value for each interval."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "The chart is not the reason",
+        "body": "Graders do not accept a sign chart by itself as a justification. Write the sentence that it stands for: “f is increasing on (3, ∞) because f′(x) > 0 there.” Name f and f′. Do not write “it.”",
+        "transferQuestion": "On which interval is f(x) = x² − 8x decreasing? Give a reason.",
+        "feedback": "f is decreasing for x < 4, because f′(x) = 2x − 8 is negative there."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "How the sign of f′ shows where f rises and falls.",
+    "minutes": 10,
+    "learningGoals": [
+      "FUN-4.A Justify conclusions about the behavior of a function based on the behavior of its derivatives."
+    ],
+    "bigIdea": "Where f′ is positive, f goes up. Where f′ is negative, f goes down.",
+    "context": "You found critical points in the last topic. They divide the number line into intervals, and on each one f only rises or only falls."
+  },
+  "bankPath": "calcab/banks/calcab-5-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Calculus Unit 5 overview",
+      "url": "https://fiveable.me/ap-calc/unit-5",
+      "note": "Checked for common mistakes, such as calling every critical point an extremum."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Calculus AB Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of all twelve topics and for how each test is stated."
+    }
+  ],
+  "assets": {}
+}

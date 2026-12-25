@@ -1,0 +1,523 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 5 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-5",
+    "courseId": "calcbc",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcbc-5-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-2",
+            "questionIds": [
+              "calcbc-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-10",
+            "questionIds": [
+              "calcbc-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-3",
+            "questionIds": [
+              "calcbc-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-5",
+            "questionIds": [
+              "calcbc-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-8",
+            "questionIds": [
+              "calcbc-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-11",
+            "questionIds": [
+              "calcbc-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcbc-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcbc-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcbc-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcbc-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcbc-5-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-5-11",
+    "courseId": "calcbc",
+    "unitId": "calcbc-5",
+    "order": 11,
+    "code": "5.11",
+    "title": "Solving Optimization Problems",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to solve an optimization problem, prove the answer, and say what it means."
+  },
+  "framework": null,
+  "contentRevision": "f54e01d4d38dbc61",
+  "questions": [
+    {
+      "id": "calcbc-5-11-q01",
+      "topicId": "calcbc-5-11",
+      "concept": "interpret",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "P(x) is the profit, in dollars, from selling x tickets. P has its absolute maximum at x = 50, and P(50) = 800. What does this mean?",
+      "choices": [
+        "The greatest profit is $50, from selling 800 tickets.",
+        "The greatest profit is $800, from selling 50 tickets.",
+        "Each ticket brings a profit of $800.",
+        "The profit always rises as more tickets are sold."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The input, 50, is a number of tickets. The output, 800, is the profit in dollars.",
+      "choiceExplanations": [
+        "This exchanges the input and the output.",
+        "The input, 50, is a number of tickets. The output, 800, is the profit in dollars.",
+        "800 is the total profit and not the profit for one ticket.",
+        "The profit is greatest at 50, so it is not greater for more tickets."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Match each number with its variable before you write the sentence.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-11-q02",
+      "topicId": "calcbc-5-11",
+      "concept": "full-solution",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "The daily profit of a shop is P(x) = −2x² + 80x − 300 dollars when it charges x dollars for an item. Which price gives the greatest profit?",
+      "choices": [
+        "$40",
+        "$500",
+        "$20",
+        "$80"
+      ],
+      "correctAnswer": 2,
+      "explanation": "P′(x) = −4x + 80 = 0 gives x = 20. P″(x) = −4 < 0, so P is greatest there.",
+      "choiceExplanations": [
+        "P′(x) = −4x + 80, which is 0 at 20.",
+        "This is the greatest profit, P(20).",
+        "P′(x) = −4x + 80 = 0 gives x = 20. P″(x) = −4 < 0, so P is greatest there.",
+        "This is P′(0) and not a solution of P′(x) = 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The question asks for the price and not for the profit.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-5-11-q03",
+      "topicId": "calcbc-5-11",
+      "concept": "interpret",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "C(v) is the cost, in dollars, of a trip at a speed of v miles per hour. C has its minimum at v = 45. What are the units of the minimum value, C(45)?",
+      "choices": [
+        "Dollars",
+        "Miles per hour",
+        "Dollars per mile per hour",
+        "Hours"
+      ],
+      "correctAnswer": 0,
+      "explanation": "C(45) is an output of C, so it is a cost in dollars.",
+      "choiceExplanations": [
+        "C(45) is an output of C, so it is a cost in dollars.",
+        "These are the units of the input, v.",
+        "These are the units of C′(v).",
+        "The time of the trip is not one of these variables."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A minimum value has the units of the function.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-5-11-q04",
+      "topicId": "calcbc-5-11",
+      "concept": "full-solution",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A rancher builds a rectangular pen against a long wall and needs fence for only three sides. With 80 meters of fence, what is the greatest possible area?",
+      "choices": [
+        "400 square meters",
+        "1,600 square meters",
+        "20 square meters",
+        "800 square meters"
+      ],
+      "correctAnswer": 3,
+      "explanation": "With width x, the side along the wall is 80 − 2x, so A(x) = x(80 − 2x). A′(x) = 80 − 4x = 0 gives x = 20, and A(20) = 20(40) = 800.",
+      "choiceExplanations": [
+        "This uses fence on all four sides of a 20-by-20 square.",
+        "This multiplies 40 by 40, which would need 120 meters of fence.",
+        "This is the width, in meters.",
+        "With width x, the side along the wall is 80 − 2x, so A(x) = x(80 − 2x). A′(x) = 80 − 4x = 0 gives x = 20, and A(20) = 20(40) = 800."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The fence covers two widths and one length.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-5-11-q05",
+      "topicId": "calcbc-5-11",
+      "concept": "full-solution",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A closed cylindrical can must hold 16π cubic inches. Its surface area is S(r) = 2πr² + 32π/r square inches. Which radius uses the least material?",
+      "choices": [
+        "r = 4 inches",
+        "r = 2 inches",
+        "r = 8 inches",
+        "r = 1 inch"
+      ],
+      "correctAnswer": 1,
+      "explanation": "S′(r) = 4πr − 32π/r² = 0 gives r³ = 8, so r = 2. S″(r) > 0 for all r > 0, so this is the minimum.",
+      "choiceExplanations": [
+        "This is the height when the radius is best.",
+        "S′(r) = 4πr − 32π/r² = 0 gives r³ = 8, so r = 2. S″(r) > 0 for all r > 0, so this is the minimum.",
+        "r³ = 8, so take the cube root.",
+        "S(1) = 34π, but another radius gives 24π."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Multiply S′(r) = 0 by r² to get 4πr³ = 32π.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-5-11-q06",
+      "topicId": "calcbc-5-11",
+      "concept": "full-solution",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The concentration of a dye in a stream is C(t) = 4t/(t² + 9) grams per liter, t hours after a spill, for t ≥ 0. What is the greatest concentration?",
+      "choices": [
+        "3 grams per liter",
+        "4/9 gram per liter",
+        "2/3 gram per liter",
+        "0 grams per liter"
+      ],
+      "correctAnswer": 2,
+      "explanation": "C′(t) = (36 − 4t²)/(t² + 9)² is 0 at t = 3 and changes there from positive to negative. C(3) = 12/18 = 2/3.",
+      "choiceExplanations": [
+        "3 is the time, in hours.",
+        "This is C′(0), the starting rate.",
+        "C′(t) = (36 − 4t²)/(t² + 9)² is 0 at t = 3 and changes there from positive to negative. C(3) = 12/18 = 2/3.",
+        "C(0) = 0 is the least concentration."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Substitute t = 3 in C to find the concentration.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-5-11-q07",
+      "topicId": "calcbc-5-11",
+      "concept": "full-solution",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For x > 0, S(x) has exactly one critical point, x = 4, and S″(4) > 0. Which statement justifies that S(4) is the absolute minimum?",
+      "choices": [
+        "S has a relative minimum at 4, and 4 is the only critical point.",
+        "S′(4) = 0, and every zero of S′ is a minimum.",
+        "S(4) is less than the values at the endpoints of the interval.",
+        "S″(4) > 0, so the graph of S is concave up for all x > 0."
+      ],
+      "correctAnswer": 0,
+      "explanation": "S′(4) = 0 and S″(4) > 0 give a relative minimum. With one critical point on the interval, it is also the absolute minimum.",
+      "choiceExplanations": [
+        "S′(4) = 0 and S″(4) > 0 give a relative minimum. With one critical point on the interval, it is also the absolute minimum.",
+        "A zero of S′ could be a maximum or neither.",
+        "The interval x > 0 has no endpoints to compare.",
+        "One value of S″ does not give the concavity everywhere."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "On an open interval, “the only critical point” is the part that makes the minimum absolute.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-11-q08",
+      "topicId": "calcbc-5-11",
+      "concept": "full-solution",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "A box with a square base and no top has a volume of 32 cubic feet. The base costs $2 per square foot, and the sides cost $1 per square foot. What side length of the base gives the least cost?",
+      "choices": [
+        "4 feet",
+        "2 feet",
+        "32 feet",
+        "∛32 feet"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The cost is C(x) = 2x² + 4x(32/x²) = 2x² + 128/x. C′(x) = 4x − 128/x² = 0 gives x³ = 32, so x = ∛32 ≈ 3.17 feet.",
+      "choiceExplanations": [
+        "This is the answer when all the material costs the same.",
+        "Then the height is 8 feet and the cost is $72.",
+        "4x³ = 128 gives x³ = 32, so take the cube root.",
+        "The cost is C(x) = 2x² + 4x(32/x²) = 2x² + 128/x. C′(x) = 4x − 128/x² = 0 gives x³ = 32, so x = ∛32 ≈ 3.17 feet."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply each area by its own price before you differentiate.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-5-11-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-11",
+      "title": "Topic 5.11 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-5-11-q01",
+        "calcbc-5-11-q02",
+        "calcbc-5-11-q03"
+      ]
+    },
+    {
+      "id": "calcbc-5-11-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-11",
+      "title": "Solving Optimization Problems topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-5-11-q04",
+        "calcbc-5-11-q05",
+        "calcbc-5-11-q06",
+        "calcbc-5-11-q07",
+        "calcbc-5-11-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "full-solution": {
+      "id": "full-solution",
+      "title": "Prove that your answer is the best.",
+      "section": "full-solution",
+      "topicId": "calcbc-5-11"
+    },
+    "interpret": {
+      "id": "interpret",
+      "title": "Say what the numbers mean.",
+      "section": "interpret",
+      "topicId": "calcbc-5-11"
+    }
+  },
+  "assets": {}
+}

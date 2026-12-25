@@ -1,0 +1,556 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 5 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-5",
+    "courseId": "calcab",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcab-5-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-2",
+            "questionIds": [
+              "calcab-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-10",
+            "questionIds": [
+              "calcab-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-3",
+            "questionIds": [
+              "calcab-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-5",
+            "questionIds": [
+              "calcab-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-8",
+            "questionIds": [
+              "calcab-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-11",
+            "questionIds": [
+              "calcab-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcab-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcab-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcab-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcab-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcab-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-5-1",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-5-3",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How the sign of f′ shows where f rises and falls."
+  },
+  "framework": null,
+  "contentRevision": "52f519e3e376953a",
+  "questions": [
+    {
+      "id": "calcab-5-3-q01",
+      "topicId": "calcab-5-3",
+      "concept": "sign-of-f-prime",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The derivative of f is positive for all x in the interval (2, 5). What must be true on this interval?",
+      "choices": [
+        "f(x) is positive.",
+        "f is increasing.",
+        "f′ is increasing.",
+        "f has a relative maximum."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A positive derivative means that the slope is positive, so f is increasing.",
+      "choiceExplanations": [
+        "The sign of f′ gives the direction of f and not its height.",
+        "A positive derivative means that the slope is positive, so f is increasing.",
+        "f′ is positive, but it could be going up or down.",
+        "A relative maximum needs f′ to be 0 or undefined."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Positive” describes f′ here. It tells you that f rises.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-5-3-q02",
+      "topicId": "calcab-5-3",
+      "concept": "sign-chart",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "For which values of x is f(x) = x² − 6x + 1 decreasing?",
+      "choices": [
+        "x > 3",
+        "x < 6",
+        "x < 3",
+        "x < 0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f′(x) = 2x − 6 is negative when x < 3.",
+      "choiceExplanations": [
+        "f′(4) = 2 is positive.",
+        "f′(x) = 2x − 6, which is 0 at x = 3.",
+        "f′(x) = 2x − 6 is negative when x < 3.",
+        "f is decreasing here, but also from 0 to 3."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Solve f′(x) < 0, and check with a test value.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-3-q03",
+      "topicId": "calcab-5-3",
+      "concept": "sign-of-f-prime",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The graph shows f′, the derivative of f. On which interval is f decreasing?",
+      "choices": [
+        "1 < x < 4",
+        "x < 2.5",
+        "x > 2.5",
+        "x < 1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f is decreasing where f′(x) < 0, that is, where the graph of f′ is below the x-axis.",
+      "choiceExplanations": [
+        "f is decreasing where f′(x) < 0, that is, where the graph of f′ is below the x-axis.",
+        "This is where f′ is decreasing.",
+        "This is where f′ is increasing.",
+        "f′ is above the axis here, so f is increasing."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Read the height of the graph of f′ and not its direction.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graph of f′, the derivative of f",
+          "alt": "A parabola that opens up. It crosses the x-axis at x = 1 and x = 4 and is below the axis between them. Its lowest point is at x = 2.5.",
+          "window": {
+            "x": [
+              -1,
+              6
+            ],
+            "y": [
+              -3,
+              5
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "x",
+            "y": "f′(x)"
+          },
+          "functions": [
+            {
+              "expr": "(x - 1)(x - 4)",
+              "label": "f′",
+              "labelAt": 0.4,
+              "labelPosition": "ne"
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-5-3-q04",
+      "topicId": "calcab-5-3",
+      "concept": "sign-chart",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "On which intervals is f(x) = x³ + 3x² − 24x increasing?",
+      "choices": [
+        "−4 < x < 2",
+        "x < −2 and x > 4",
+        "x > −1",
+        "x < −4 and x > 2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "f′(x) = 3x² + 6x − 24 = 3(x + 4)(x − 2), which is positive outside the interval from −4 to 2.",
+      "choiceExplanations": [
+        "f′(0) = −24 is negative.",
+        "These use the wrong signs for the critical points.",
+        "This is where f″(x) = 6x + 6 is positive.",
+        "f′(x) = 3x² + 6x − 24 = 3(x + 4)(x − 2), which is positive outside the interval from −4 to 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Test x = 0, which is easy: f′(0) = −24, so f is decreasing between the critical points.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-3-q05",
+      "topicId": "calcab-5-3",
+      "concept": "sign-chart",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "On which interval is f(x) = xe^(−x) increasing?",
+      "choices": [
+        "x > 1",
+        "x < 1",
+        "All real numbers",
+        "x > 0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f′(x) = e^(−x) − xe^(−x) = e^(−x)(1 − x). Since e^(−x) > 0, the sign is the sign of 1 − x.",
+      "choiceExplanations": [
+        "f′(2) = −e^(−2) is negative.",
+        "f′(x) = e^(−x) − xe^(−x) = e^(−x)(1 − x). Since e^(−x) > 0, the sign is the sign of 1 − x.",
+        "e^(−x) is always positive, but the factor 1 − x is not.",
+        "This is where f(x) is positive."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Factor out e^(−x), which never changes sign.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-3-q06",
+      "topicId": "calcab-5-3",
+      "concept": "sign-chart",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Which is the best justification that f is increasing on (0, 2)?",
+      "choices": [
+        "f(2) is greater than f(0).",
+        "f′ is increasing on (0, 2).",
+        "f′(1) is greater than 0.",
+        "f′(x) > 0 for all x in (0, 2)."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The rule needs a positive derivative on the whole interval.",
+      "choiceExplanations": [
+        "f could fall and then rise and still end higher.",
+        "f′ could be increasing but still negative.",
+        "One value does not settle an interval unless f′ is known not to change sign.",
+        "The rule needs a positive derivative on the whole interval."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“f′ is positive” and “f′ is increasing” are different statements.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-5-3-q07",
+      "topicId": "calcab-5-3",
+      "concept": "sign-chart",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For x > 0, on which interval is f(x) = x + 4/x decreasing?",
+      "choices": [
+        "0 < x < 2",
+        "x > 2",
+        "0 < x < 4",
+        "f is never decreasing for x > 0."
+      ],
+      "correctAnswer": 0,
+      "explanation": "f′(x) = 1 − 4/x² is negative when x² < 4, so for 0 < x < 2.",
+      "choiceExplanations": [
+        "f′(x) = 1 − 4/x² is negative when x² < 4, so for 0 < x < 2.",
+        "f′(4) = 1 − 1/4 is positive.",
+        "f′(x) = 0 when x² = 4, so x = 2.",
+        "f(1) = 5 and f(2) = 4, so f falls between them."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Take the square root when you solve x² = 4.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-3-q08",
+      "topicId": "calcab-5-3",
+      "concept": "sign-chart",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "The derivative of a function f is f′(x) = x²(x − 2). What is the largest open interval on which f is decreasing?",
+      "choices": [
+        "(0, 2)",
+        "(2, ∞)",
+        "(−∞, 2)",
+        "(−∞, 0)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "x² is never negative, so f′ has the sign of x − 2. f′ is negative for all x < 2 except x = 0, and one point with slope 0 does not stop f from decreasing.",
+      "choiceExplanations": [
+        "f′ is also negative for x < 0, because x² is positive there.",
+        "f′(3) = 9 is positive.",
+        "x² is never negative, so f′ has the sign of x − 2. f′ is negative for all x < 2 except x = 0, and one point with slope 0 does not stop f from decreasing.",
+        "f′ is also negative between 0 and 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "f′ does not change sign at a zero that comes from an even power.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-5-3-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "topicId": "calcab-5-3",
+      "title": "Topic 5.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-5-3-q01",
+        "calcab-5-3-q02",
+        "calcab-5-3-q03"
+      ]
+    },
+    {
+      "id": "calcab-5-3-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "topicId": "calcab-5-3",
+      "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-5-3-q04",
+        "calcab-5-3-q05",
+        "calcab-5-3-q06",
+        "calcab-5-3-q07",
+        "calcab-5-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "sign-of-f-prime": {
+      "id": "sign-of-f-prime",
+      "title": "Read the sign of the slope.",
+      "section": "sign-of-f-prime",
+      "topicId": "calcab-5-3"
+    },
+    "sign-chart": {
+      "id": "sign-chart",
+      "title": "Test one number in each interval.",
+      "section": "sign-chart",
+      "topicId": "calcab-5-3"
+    }
+  },
+  "assets": {}
+}

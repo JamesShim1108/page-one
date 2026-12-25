@@ -1,0 +1,523 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 5 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-5",
+    "courseId": "calcbc",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcbc-5-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-2",
+            "questionIds": [
+              "calcbc-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-10",
+            "questionIds": [
+              "calcbc-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-3",
+            "questionIds": [
+              "calcbc-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-5",
+            "questionIds": [
+              "calcbc-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-8",
+            "questionIds": [
+              "calcbc-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-11",
+            "questionIds": [
+              "calcbc-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcbc-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcbc-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcbc-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcbc-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcbc-5-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-5-10",
+    "courseId": "calcbc",
+    "unitId": "calcbc-5",
+    "order": 10,
+    "code": "5.10",
+    "title": "Introduction to Optimization Problems",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to turn a “greatest” or “least” question into a function of one variable."
+  },
+  "framework": null,
+  "contentRevision": "bda39333f3b7d303",
+  "questions": [
+    {
+      "id": "calcbc-5-10-q01",
+      "topicId": "calcbc-5-10",
+      "concept": "objective-constraint",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "A gardener has 200 feet of fence and wants to enclose the largest possible rectangular garden. Which is the constraint?",
+      "choices": [
+        "The area is as large as possible.",
+        "The garden is a square.",
+        "The width is greater than the length.",
+        "The garden uses 200 feet of fence in all."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The amount of fence is fixed, so it limits the possible gardens.",
+      "choiceExplanations": [
+        "This describes the objective.",
+        "This turns out to be true of the best garden, but it is not given.",
+        "Nothing in the problem says this.",
+        "The amount of fence is fixed, so it limits the possible gardens."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The objective is what you want. The constraint is what you have.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-10-q02",
+      "topicId": "calcbc-5-10",
+      "concept": "one-variable",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "A rectangle has a perimeter of 40 and width x. Which function gives its area?",
+      "choices": [
+        "A(x) = x(20 − x)",
+        "A(x) = x(40 − x)",
+        "A(x) = 2x + 2(20 − x)",
+        "A(x) = x²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "2x + 2h = 40 gives h = 20 − x, so A = x(20 − x).",
+      "choiceExplanations": [
+        "2x + 2h = 40 gives h = 20 − x, so A = x(20 − x).",
+        "The width and the height add to half of the perimeter.",
+        "This is the perimeter.",
+        "This assumes that the rectangle is a square."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Divide the perimeter by 2 before you subtract x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-10-q03",
+      "topicId": "calcbc-5-10",
+      "concept": "one-variable",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Two positive numbers have a product of 36. If one number is x, which function gives their sum?",
+      "choices": [
+        "S(x) = x + 36",
+        "S(x) = x(36 − x)",
+        "S(x) = x + 36/x",
+        "S(x) = x + (36 − x)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The constraint xy = 36 gives y = 36/x, so the sum is x + 36/x.",
+      "choiceExplanations": [
+        "The other number is 36/x.",
+        "This is the product of two numbers whose sum is 36.",
+        "The constraint xy = 36 gives y = 36/x, so the sum is x + 36/x.",
+        "This treats 36 as the sum."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "36 is the product. Divide to find the other number.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-10-q04",
+      "topicId": "calcbc-5-10",
+      "concept": "one-variable",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Two positive numbers have a product of 36. What is the least possible value of their sum?",
+      "choices": [
+        "6",
+        "12",
+        "13",
+        "37"
+      ],
+      "correctAnswer": 1,
+      "explanation": "S(x) = x + 36/x and S′(x) = 1 − 36/x² = 0 give x = 6. S″(6) > 0, and the sum is 6 + 6 = 12.",
+      "choiceExplanations": [
+        "This is each number. The sum is 6 + 6.",
+        "S(x) = x + 36/x and S′(x) = 1 − 36/x² = 0 give x = 6. S″(6) > 0, and the sum is 6 + 6 = 12.",
+        "This is 4 + 9, but another pair has a lesser sum.",
+        "This is 1 + 36, a large sum."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Finish by answering the question. It asks for the sum.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-5-10-q05",
+      "topicId": "calcbc-5-10",
+      "concept": "one-variable",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Squares with side x are cut from the corners of a 12-inch by 12-inch sheet, and the sides are folded up to make an open box. What is the domain of the volume function?",
+      "choices": [
+        "0 < x < 6",
+        "0 < x < 12",
+        "x > 0",
+        "0 < x < 2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The base has side 12 − 2x, which must be positive. So x < 6, and a cut must have x > 0.",
+      "choiceExplanations": [
+        "The base has side 12 − 2x, which must be positive. So x < 6, and a cut must have x > 0.",
+        "Two squares are cut from each side, so 2x must be less than 12.",
+        "A cut of 7 inches from each corner is not possible.",
+        "The volume is greatest at 2, but larger cuts are possible."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Each side of the sheet loses a length x at both ends.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-10-q06",
+      "topicId": "calcbc-5-10",
+      "concept": "one-variable",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "An open box made from a 12-inch by 12-inch sheet has volume V(x) = x(12 − 2x)² for 0 < x < 6, where x is the side of each square cut from the corners. Which x gives the greatest volume?",
+      "choices": [
+        "x = 6",
+        "x = 3",
+        "x = 4",
+        "x = 2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "V′(x) = (12 − 2x)² − 4x(12 − 2x) = (12 − 2x)(12 − 6x), which is 0 in the domain only at x = 2. V′ changes from positive to negative there.",
+      "choiceExplanations": [
+        "V(6) = 0, because nothing is left for the base.",
+        "V(3) = 108, but another value gives 128.",
+        "V(4) = 64. The factor 12 − 6x is 0 at 2.",
+        "V′(x) = (12 − 2x)² − 4x(12 − 2x) = (12 − 2x)(12 − 6x), which is 0 in the domain only at x = 2. V′ changes from positive to negative there."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Use the product and chain rules, and then factor out 12 − 2x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-5-10-q07",
+      "topicId": "calcbc-5-10",
+      "concept": "objective-constraint",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "A cylinder with radius r and height h must hold 500 cubic centimeters. Which pair gives the objective and the constraint for using the least material, including both ends?",
+      "choices": [
+        "Objective: πr²h. Constraint: 2πr² + 2πrh = 500.",
+        "Objective: 2πr² + 2πrh. Constraint: πr²h = 500.",
+        "Objective: 2πrh. Constraint: πr²h = 500.",
+        "Objective: πr² + 2πrh. Constraint: πr²h = 500."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The material covers the surface, which should be as small as possible. The volume is fixed at 500.",
+      "choiceExplanations": [
+        "This exchanges the roles of volume and surface area.",
+        "The material covers the surface, which should be as small as possible. The volume is fixed at 500.",
+        "This leaves out the two ends.",
+        "This includes only one end."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask which quantity has a fixed number. That one is the constraint.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-10-q08",
+      "topicId": "calcbc-5-10",
+      "concept": "one-variable",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Which point on the graph of y = √x is closest to the point (4, 0)?",
+      "choices": [
+        "(4, 2)",
+        "(0, 0)",
+        "(7/2, √(7/2))",
+        "(9/2, √(9/2))"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Minimize D² = (x − 4)² + (√x)² = (x − 4)² + x. Its derivative, 2(x − 4) + 1, is 0 at x = 7/2 and changes from negative to positive.",
+      "choiceExplanations": [
+        "This point is directly above (4, 0), at a distance of 2. Another point is closer.",
+        "The distance is 4.",
+        "Minimize D² = (x − 4)² + (√x)² = (x − 4)² + x. Its derivative, 2(x − 4) + 1, is 0 at x = 7/2 and changes from negative to positive.",
+        "Solving 2(x − 4) + 1 = 0 gives a value less than 4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Work with D² so that there is no square root to differentiate.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-5-10-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-10",
+      "title": "Topic 5.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-5-10-q01",
+        "calcbc-5-10-q02",
+        "calcbc-5-10-q03"
+      ]
+    },
+    {
+      "id": "calcbc-5-10-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-10",
+      "title": "Introduction to Optimization Problems topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-5-10-q04",
+        "calcbc-5-10-q05",
+        "calcbc-5-10-q06",
+        "calcbc-5-10-q07",
+        "calcbc-5-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "objective-constraint": {
+      "id": "objective-constraint",
+      "title": "What do you want, and what limits you?",
+      "section": "objective-constraint",
+      "topicId": "calcbc-5-10"
+    },
+    "one-variable": {
+      "id": "one-variable",
+      "title": "Get down to one variable, with a domain.",
+      "section": "one-variable",
+      "topicId": "calcbc-5-10"
+    }
+  },
+  "assets": {}
+}

@@ -195,3 +195,111 @@ test("AP Calculus AB Unit 1 has all 16 CED topics in order", async () => {
   const catalog = await generated("catalog.json");
   assert.equal(catalog.courses.find((entry) => entry.id === "calcab").unitCount ?? 8, 8);
 });
+
+// Unit 5 keys, checked by scanning the function on a fine grid instead of using
+// derivatives. Each entry: question ID, the key's exact text, and the scanned value.
+const grid = (low, high, steps = 60000) =>
+  Array.from({ length: steps + 1 }, (_, index) => low + ((high - low) * index) / steps);
+const lowest = (f, low, high) => grid(low, high).reduce((a, b) => (f(b) < f(a) ? b : a));
+const highest = (f, low, high) => lowest((x) => -f(x), low, high);
+// Inputs in (low, high) where f changes direction, or where its slope does (bend).
+const turns = (f, low, high) => {
+  const xs = grid(low, high, 6000);
+  const found = [];
+  for (let i = 1; i < xs.length - 1; i += 1) {
+    const before = f(xs[i]) - f(xs[i - 1]);
+    const after = f(xs[i + 1]) - f(xs[i]);
+    if (before * after < 0) found.push(xs[i]);
+  }
+  return found;
+};
+const bends = (f, low, high) => turns((x) => near(f, x, 1e-3), low, high);
+const EXTREMA = [
+  ["5-1-q05", "2/√3", 2 / sqrt(3), root((c) => near((x) => x ** 3 - x, c) - 3, 0, 2)],
+  ["5-4-q01", "A relative maximum"],
+  ["5-4-q02", "x = −4", -4, lowest((x) => x * x + 8 * x, -9, 9)],
+  ["5-4-q04", "x = −2", -2, highest((x) => x ** 3 - 12 * x + 1, -3, 1)],
+  ["5-4-q08", "x = 0", 0, highest((x) => cbrt(x) ** 2 * (x - 5), -1, 1)],
+  ["5-5-q05", "x = π/3", Math.PI / 3, lowest((x) => x - 2 * sin(x), 0, Math.PI)],
+  ["5-10-q06", "x = 2", 2, highest((x) => x * (12 - 2 * x) ** 2, 0, 6)],
+  ["5-10-q08", "(7/2, √(7/2))", 3.5, lowest((x) => Math.hypot(x - 4, sqrt(x)), 0, 9)],
+  ["5-11-q02", "$20", 20, highest((x) => -2 * x * x + 80 * x - 300, 0, 60)],
+  ["5-11-q05", "r = 2 inches", 2, lowest((r) => 2 * r * r + 32 / r, 0.1, 9)],
+  ["5-11-q08", "∛32 feet", cbrt(32), lowest((x) => 2 * x * x + 128 / x, 0.5, 9)],
+];
+const VALUES = [
+  ["5-1-q02", "3", root((c) => near((x) => x * x, c) - 6, 0, 9)],
+  ["5-5-q03", "5", Math.max(...grid(0, 5).map((x) => x * x - 4 * x))],
+  ["5-5-q04", "0", Math.max(...grid(0, 3).map((x) => x ** 3 - 12 * x))],
+  ["5-7-q07", "12", Math.min(...grid(0.1, 9).map((x) => x * x + 16 / x))],
+  ["5-10-q04", "12", Math.min(...grid(0.1, 36).map((x) => x + 36 / x))],
+  [
+    "5-11-q04",
+    "800 square meters",
+    Math.max(...grid(0, 40).map((x) => x * (80 - 2 * x))),
+  ],
+  [
+    "5-11-q06",
+    "2/3 gram per liter",
+    Math.max(...grid(0, 30).map((t) => (4 * t) / (t * t + 9))),
+  ],
+  // The upper branch of y² − x² = 9, differentiated twice.
+  ["5-12-q05", "9/125", near((x) => near((u) => sqrt(9 + u * u), x, 1e-3), 4, 1e-3)],
+];
+const TURNS = [
+  [
+    "5-3-q04",
+    "x < −4 and x > 2",
+    [-4, 2],
+    turns((x) => x ** 3 + 3 * x * x - 24 * x, -7, 6),
+  ],
+  ["5-3-q05", "x < 1", [1], turns((x) => x * exp(-x), -1, 4)],
+  ["5-3-q07", "0 < x < 2", [2], turns((x) => x + 4 / x, 0.5, 6)],
+  ["5-6-q02", "x = 2", [2], bends((x) => x ** 3 - 6 * x * x + 5, -3, 7)],
+  ["5-6-q04", "−1 < x < 1", [-1, 1], bends((x) => x ** 4 - 6 * x * x, -3, 3)],
+  ["5-6-q07", "x < −2", [-2], bends((x) => x * exp(x), -5, 1)],
+];
+
+test("AP Calculus Unit 5 keys match a search of each function", async () => {
+  for (const [id, text, exact, scanned] of EXTREMA) {
+    assert.equal(await keyOf(id), text);
+    if (exact !== undefined) assert.ok(abs(exact - scanned) < 2e-3, `${id}: ${scanned}`);
+  }
+  for (const [id, text, scanned] of VALUES) {
+    assert.equal(await keyOf(id), text);
+    assert.ok(abs(numeric(text.split(" ")[0]) - scanned) < 2e-3, `${id}: ${scanned}`);
+  }
+  for (const [id, text, exact, found] of TURNS) {
+    assert.equal(await keyOf(id), text);
+    assert.equal(found.length, exact.length, `${id}: ${found}`);
+    exact.forEach((x, index) => assert.ok(abs(x - found[index]) < 5e-3, id));
+  }
+});
+
+test("AP Calculus Unit 5 free-response keys match the functions they describe", async () => {
+  // The graph of f′ in the first question, as three segments.
+  const prime = (x) => (x <= 2 ? 2 * x - 2 : x <= 4 ? 6 - 2 * x : x - 6);
+  assert.deepEqual([prime(0), prime(2), prime(4), prime(8)], [-2, 2, -2, 2]);
+  assert.deepEqual([1, 3, 6].map(prime), [0, 0, 0]);
+  const f = (x) => x ** 3 - 6 * x * x + 9 * x + 2;
+  assert.deepEqual([0, 1, 3, 5].map(f), [2, 6, 2, 22]);
+  assert.deepEqual(
+    turns(f, 0.0003, 4.9).map((x) => Math.round(x)),
+    [1, 3],
+  );
+  assert.deepEqual(
+    bends(f, 0, 5).map((x) => Math.round(x)),
+    [2],
+  );
+});
+
+test("AP Calculus AB and BC Unit 5 have all 12 CED topics in order", async () => {
+  for (const course of ["calcab", "calcbc"]) {
+    const unit = await generated(`${course}/units/${course}-5.json`);
+    assert.deepEqual(
+      unit.topics.map((topic) => topic.code),
+      Array.from({ length: 12 }, (_, index) => `5.${index + 1}`),
+    );
+    assert.ok(unit.topics.every((topic) => topic.status === "ready"));
+  }
+});

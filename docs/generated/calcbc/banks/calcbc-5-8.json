@@ -1,0 +1,611 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 5 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-5",
+    "courseId": "calcbc",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcbc-5-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-2",
+            "questionIds": [
+              "calcbc-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-10",
+            "questionIds": [
+              "calcbc-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-3",
+            "questionIds": [
+              "calcbc-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-5",
+            "questionIds": [
+              "calcbc-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-8",
+            "questionIds": [
+              "calcbc-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-11",
+            "questionIds": [
+              "calcbc-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcbc-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcbc-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcbc-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcbc-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcbc-5-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-5-8",
+    "courseId": "calcbc",
+    "unitId": "calcbc-5",
+    "order": 8,
+    "code": "5.8",
+    "title": "Sketching Graphs of Functions and Their Derivatives",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to go from f′ and f″ to the shape of f, and back."
+  },
+  "framework": null,
+  "contentRevision": "033618bdae0e18fd",
+  "questions": [
+    {
+      "id": "calcbc-5-8-q01",
+      "topicId": "calcbc-5-8",
+      "concept": "from-f-to-f-prime",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The graph of a differentiable function f has a horizontal tangent line at x = 2. What must be true of the graph of f′?",
+      "choices": [
+        "It has a horizontal tangent line at x = 2.",
+        "It has a maximum or a minimum at x = 2.",
+        "It is undefined at x = 2.",
+        "It meets the x-axis at x = 2."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A horizontal tangent means f′(2) = 0, so the graph of f′ passes through (2, 0).",
+      "choiceExplanations": [
+        "That would describe f″(2) = 0.",
+        "Extrema of f′ go with points of inflection of f.",
+        "A horizontal line has slope 0, which is a number.",
+        "A horizontal tangent means f′(2) = 0, so the graph of f′ passes through (2, 0)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The slope of f is the height of f′.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-8-q02",
+      "topicId": "calcbc-5-8",
+      "concept": "four-shapes",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "On the interval (0, 3), the graph of f is rising and concave down. Which describes f′ on this interval?",
+      "choices": [
+        "Positive and decreasing",
+        "Positive and increasing",
+        "Negative and decreasing",
+        "Negative and increasing"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Rising means that f′ is positive, and concave down means that f′ is decreasing.",
+      "choiceExplanations": [
+        "Rising means that f′ is positive, and concave down means that f′ is decreasing.",
+        "Concave down means that the slopes are decreasing.",
+        "f is rising, so its slopes are positive.",
+        "This describes a graph that falls and is concave up."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Take the two facts one at a time: direction first, and then bend.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-8-q03",
+      "topicId": "calcbc-5-8",
+      "concept": "from-f-to-f-prime",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The graph of f is a line with slope −2. Which describes the graph of f′?",
+      "choices": [
+        "A line with slope −2",
+        "The horizontal line y = −2",
+        "The x-axis",
+        "The vertical line x = −2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The slope of f is −2 at every x, so f′(x) = −2 for all x.",
+      "choiceExplanations": [
+        "This is the graph of f itself.",
+        "The slope of f is −2 at every x, so f′(x) = −2 for all x.",
+        "This would mean that f has slope 0.",
+        "A vertical line is not the graph of a function."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "f′ gives the slope as a height. A constant slope makes a horizontal line.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-8-q04",
+      "topicId": "calcbc-5-8",
+      "concept": "from-f-to-f-prime",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The graph of f is shown. Which best describes the graph of f′?",
+      "choices": [
+        "It is below the x-axis for −2 < x < 1 and above it elsewhere, apart from x = −2 and x = 1.",
+        "It is above the x-axis for −2 < x < 1 and below it elsewhere, apart from x = −2 and x = 1.",
+        "It has a maximum at x = −2 and a minimum at x = 1.",
+        "It is increasing for x < −2."
+      ],
+      "correctAnswer": 0,
+      "explanation": "f rises, falls between −2 and 1, and rises again. So f′ is positive, then negative, and then positive.",
+      "choiceExplanations": [
+        "f rises, falls between −2 and 1, and rises again. So f′ is positive, then negative, and then positive.",
+        "f falls between −2 and 1, so its slopes there are negative.",
+        "These are the extrema of f. f′ is 0 there.",
+        "f is concave down there, so f′ is decreasing."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Turn directions of f into heights of f′.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graph of f",
+          "alt": "A curve that rises from the left to a peak at x = −2, falls to a valley at x = 1, and rises again. It falls most steeply near x = −0.5.",
+          "window": {
+            "x": [
+              -4.5,
+              3.5
+            ],
+            "y": [
+              -4,
+              6
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "0.3(x^3/3 + x^2/2 - 2x) + 1",
+              "label": "f",
+              "labelAt": 2.8,
+              "labelPosition": "nw"
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-8-q05",
+      "topicId": "calcbc-5-8",
+      "concept": "four-shapes",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Use the table. Which describes the graph of f on the interval 5 < x < 8?",
+      "choices": [
+        "It rises and is concave up.",
+        "It falls more and more steeply.",
+        "It rises and levels off.",
+        "It falls and levels off."
+      ],
+      "correctAnswer": 3,
+      "explanation": "f′ < 0 means that f falls. f″ > 0 means that the slopes are increasing, so the graph gets less steep.",
+      "choiceExplanations": [
+        "f′ is negative, so f falls.",
+        "f″ is positive, so the slopes rise toward 0.",
+        "f′ is negative, so f falls.",
+        "f′ < 0 means that f falls. f″ > 0 means that the slopes are increasing, so the graph gets less steep."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A positive f″ with a negative f′ gives slopes such as −5, −3, −1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Signs of the derivatives of a continuous function f",
+          "columns": [
+            "Interval",
+            "0 < x < 2",
+            "2 < x < 5",
+            "5 < x < 8"
+          ],
+          "rows": [
+            [
+              "Sign of f′(x)",
+              "+",
+              "−",
+              "−"
+            ],
+            [
+              "Sign of f″(x)",
+              "−",
+              "−",
+              "+"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-8-q06",
+      "topicId": "calcbc-5-8",
+      "concept": "from-f-to-f-prime",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The function f is continuous. For x < 1 its graph is a line with slope 2, and for x > 1 its graph is a line with slope −1. Which describes the graph of f′ at x = 1?",
+      "choices": [
+        "It passes through the point (1, 0).",
+        "It passes through the point (1, 1/2).",
+        "It has a jump, and f′(1) does not exist.",
+        "It has a vertical asymptote."
+      ],
+      "correctAnswer": 2,
+      "explanation": "f has a corner at 1. The slope is 2 on the left and −1 on the right.",
+      "choiceExplanations": [
+        "The slope of f is never 0. It changes from 2 to −1 at once.",
+        "The average of the two slopes is not a derivative.",
+        "f has a corner at 1. The slope is 2 on the left and −1 on the right.",
+        "The slopes near 1 are 2 and −1, which are not large."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "f has a maximum at 1, but f′(1) is undefined and not 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-8-q07",
+      "topicId": "calcbc-5-8",
+      "concept": "from-f-to-f-prime",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The graph of f′ touches the x-axis at x = 2 and crosses it at x = 4, as shown. What does the graph of f have at x = 2?",
+      "choices": [
+        "A relative minimum with a horizontal tangent",
+        "A horizontal tangent but no relative extremum",
+        "A relative maximum with a horizontal tangent",
+        "A corner but no relative extremum"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f′(2) = 0, so the tangent is horizontal. f′ does not change sign at 2, so f rises, levels off for an instant, and rises again.",
+      "choiceExplanations": [
+        "f′ is positive on both sides of 2, so f does not turn around.",
+        "f′(2) = 0, so the tangent is horizontal. f′ does not change sign at 2, so f rises, levels off for an instant, and rises again.",
+        "The relative maximum of f is at x = 4, where f′ crosses the axis.",
+        "f′(2) exists and equals 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Touching the axis is different from crossing it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graph of f′, the derivative of f",
+          "alt": "A curve that is above the x-axis for x less than 2, touches the axis at x = 2, rises to a small peak near x = 3.3, and crosses below the axis at x = 4.",
+          "window": {
+            "x": [
+              -0.5,
+              5.5
+            ],
+            "y": [
+              -3,
+              5
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "x",
+            "y": "f′(x)"
+          },
+          "functions": [
+            {
+              "expr": "0.6(x - 2)^2 (4 - x)",
+              "label": "f′",
+              "labelAt": 0.7,
+              "labelPosition": "e"
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-8-q08",
+      "topicId": "calcbc-5-8",
+      "concept": "four-shapes",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "For which function are f′(x) > 0 and f″(x) < 0 for all x > 0?",
+      "choices": [
+        "f(x) = eˣ",
+        "f(x) = 1/x",
+        "f(x) = √x",
+        "f(x) = −x²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f′(x) = 1/(2√x) is positive, and f″(x) = −1/(4x√x) is negative. The graph rises and levels off.",
+      "choiceExplanations": [
+        "eˣ rises more and more steeply, so f″ > 0.",
+        "1/x falls, so f′ < 0.",
+        "f′(x) = 1/(2√x) is positive, and f″(x) = −1/(4x√x) is negative. The graph rises and levels off.",
+        "f″ = −2 is negative, but the graph falls for x > 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Both conditions must hold. eˣ rises, but it bends the other way.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-5-8-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-8",
+      "title": "Topic 5.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-5-8-q01",
+        "calcbc-5-8-q02",
+        "calcbc-5-8-q03"
+      ]
+    },
+    {
+      "id": "calcbc-5-8-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-8",
+      "title": "Sketching Graphs of Functions and Their Derivatives topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-5-8-q04",
+        "calcbc-5-8-q05",
+        "calcbc-5-8-q06",
+        "calcbc-5-8-q07",
+        "calcbc-5-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "four-shapes": {
+      "id": "four-shapes",
+      "title": "Two signs, four shapes.",
+      "section": "four-shapes",
+      "topicId": "calcbc-5-8"
+    },
+    "from-f-to-f-prime": {
+      "id": "from-f-to-f-prime",
+      "title": "Draw f′ from a graph of f.",
+      "section": "from-f-to-f-prime",
+      "topicId": "calcbc-5-8"
+    }
+  },
+  "assets": {}
+}

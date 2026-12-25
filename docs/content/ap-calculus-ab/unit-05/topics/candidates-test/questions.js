@@ -1,0 +1,142 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const values = stimulus(
+  table(
+    "Values of a continuous function f on [1, 6]. Its only critical points in the interval are 3 and 4.",
+    ["x", "1", "3", "4", "6"],
+    [["f(x)", "2", "−5", "0", "−1"]],
+  ),
+);
+
+export const bank = build("5.5", [
+  question(
+    "the-method",
+    3,
+    "easy",
+    "The function f is continuous on [a, b]. Which points must you compare to find its absolute maximum?",
+    [
+      ["Critical points in (a, b), together with a and b", null],
+      ["Critical points in (a, b) only", "The maximum could be at an endpoint."],
+      ["The endpoints a and b only", "The maximum could be at a critical point."],
+      [
+        "Critical points of f and zeros of f",
+        "Zeros of f are not candidates, and the endpoints are missing.",
+      ],
+    ],
+    "B",
+    "On a closed interval, absolute extrema occur only at critical points or endpoints.",
+    "The endpoints are the part that is easiest to forget.",
+  ),
+  question(
+    "the-method",
+    2,
+    "easy",
+    "Use the table. What is the absolute maximum value of f on [1, 6]?",
+    [
+      ["0", "This is the greater value at the critical points, but f(1) is greater."],
+      ["6", "This is an input."],
+      ["1", "This is where the maximum occurs. The value is f(1)."],
+      ["2", null],
+    ],
+    "A",
+    "The candidates are 1, 3, 4, and 6. The greatest value among them is f(1) = 2.",
+    "Include the endpoints, and give the value of f.",
+    values,
+  ),
+  question(
+    "the-method",
+    1,
+    "easy",
+    "What is the absolute maximum value of f(x) = x² − 4x on [0, 5]?",
+    [
+      ["0", "f(0) = 0, but f(5) is greater."],
+      ["−4", "This is f(2), the absolute minimum value."],
+      ["5", null],
+      ["6", "This is f′(5). Compare values of f."],
+    ],
+    "A",
+    "The only critical point is x = 2. f(0) = 0, f(2) = −4, and f(5) = 5.",
+    "Check both endpoints. The right one gives the greatest value.",
+  ),
+  question(
+    "watch-the-interval",
+    1,
+    "medium",
+    "What is the absolute maximum value of f(x) = x³ − 12x on [0, 3]?",
+    [
+      ["16", "This is f(−2), but −2 is not in the interval."],
+      ["0", null],
+      ["−9", "This is f(3). f(0) is greater."],
+      ["3", "This is an endpoint and not a value of f."],
+    ],
+    "A",
+    "f′(x) = 3x² − 12 is 0 at ±2, and only 2 is in [0, 3]. f(0) = 0, f(2) = −16, and f(3) = −9.",
+    "Leave out critical points that are not in the interval.",
+  ),
+  question(
+    "the-method",
+    1,
+    "medium",
+    "Where does the absolute minimum of f(x) = x − 2 sin x on [0, π] occur?",
+    [
+      ["x = 0", "f(0) = 0, but f takes negative values."],
+      ["x = π", "f(π) = π is the greatest value."],
+      ["x = π/6", "cos(π/6) is about 0.87, and f′(x) = 0 needs cos x = 1/2."],
+      ["x = π/3", null],
+    ],
+    "A",
+    "f′(x) = 1 − 2 cos x is 0 at x = π/3. f(0) = 0, f(π/3) = π/3 − √3 ≈ −0.68, and f(π) = π.",
+    "An endpoint is a candidate, but here the critical point gives a lesser value.",
+  ),
+  question(
+    "the-method",
+    3,
+    "medium",
+    "On [0, 5], f is differentiable, and its only critical point is x = 2. Which is a complete justification that f(2) is the absolute minimum on [0, 5]?",
+    [
+      ["f′(2) = 0", "This shows only that 2 is a critical point."],
+      ["f(2) < f(0) and f(2) < f(5)", null],
+      ["f′(2) < f′(0) and f′(2) < f′(5)", "Compare values of f and not of f′."],
+      [
+        "f(2) < f(1) and f(2) < f(3)",
+        "These are not the candidates. The endpoints are 0 and 5.",
+      ],
+    ],
+    "C",
+    "The candidates are 0, 2, and 5. If f(2) is the least of the three values, it is the absolute minimum.",
+    "The Candidates Test compares f, the function itself, at the critical points and the endpoints.",
+  ),
+  question(
+    "the-method",
+    3,
+    "medium",
+    "For a differentiable function f on [0, 6], f′(x) < 0 for 0 < x < 4 and f′(x) > 0 for 4 < x < 6. If f(0) = 3 and f(6) = 5, what is the absolute maximum value of f on [0, 6]?",
+    [
+      ["5", null],
+      ["3", "f(6) is greater."],
+      [
+        "f(4), but its value cannot be determined",
+        "f falls to x = 4 and then rises, so f(4) is the least value.",
+      ],
+      ["8", "Nothing here calls for adding the two values."],
+    ],
+    "B",
+    "f falls and then rises, so the greatest value is at an endpoint. f(6) = 5 is greater than f(0) = 3.",
+    "The critical point is a minimum, so the maximum must be at one of the endpoints.",
+  ),
+  question(
+    "watch-the-interval",
+    1,
+    "hard",
+    "The function f(x) = x³ − 3x² + 1 has its absolute maximum on [−1, b] at x = 0, and b is greater than 0. What is the greatest possible value of b?",
+    [
+      ["2", "f(2) = −3 is a low point, so b can go farther."],
+      ["1", "f(1) = −1 is still less than f(0) = 1."],
+      ["3", null],
+      ["4", "f(4) = 17 is greater than f(0) = 1."],
+    ],
+    "A",
+    "f(0) = 1. For x > 2, f increases, and f(b) = 1 when b³ − 3b² = 0, so b = 3. For any b past 3, f(b) is greater than 1.",
+    "Find where f climbs back to the height f(0) = 1.",
+  ),
+]);

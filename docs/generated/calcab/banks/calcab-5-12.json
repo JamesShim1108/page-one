@@ -1,0 +1,560 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 5 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-5",
+    "courseId": "calcab",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcab-5-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-2",
+            "questionIds": [
+              "calcab-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-10",
+            "questionIds": [
+              "calcab-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-3",
+            "questionIds": [
+              "calcab-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-5",
+            "questionIds": [
+              "calcab-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-8",
+            "questionIds": [
+              "calcab-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-11",
+            "questionIds": [
+              "calcab-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcab-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcab-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcab-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcab-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcab-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-5-1",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-5-12",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 12,
+    "code": "5.12",
+    "title": "Exploring Behaviors of Implicit Relations",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to find horizontal and vertical tangents, extrema, and concavity on an implicit curve."
+  },
+  "framework": null,
+  "contentRevision": "6adbc9a9cad5d0eb",
+  "questions": [
+    {
+      "id": "calcab-5-12-q01",
+      "topicId": "calcab-5-12",
+      "concept": "tangents",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "On a curve, dy/dx = (2x − 4)/(3y). At a point on the curve with y ≠ 0, where is the tangent line horizontal?",
+      "choices": [
+        "Where x = 2",
+        "Where y = 0",
+        "Where x = 4",
+        "Where x = 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A horizontal tangent has slope 0, so the numerator must be 0. 2x − 4 = 0 gives x = 2.",
+      "choiceExplanations": [
+        "A horizontal tangent has slope 0, so the numerator must be 0. 2x − 4 = 0 gives x = 2.",
+        "The denominator is 0 there, so the tangent can be vertical.",
+        "2(4) − 4 = 4, which is not 0.",
+        "Then dy/dx = −4/(3y), which is not 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Zero on top is horizontal. Zero on the bottom is vertical.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-12-q02",
+      "topicId": "calcab-5-12",
+      "concept": "tangents",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "On a curve, dy/dx = (2x − 4)/(3y). Which point on the curve could have a vertical tangent line?",
+      "choices": [
+        "(2, 3)",
+        "(0, 1)",
+        "(5, 0)",
+        "(4, 4)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At (5, 0) the denominator is 0 and the numerator is 6, which is not 0.",
+      "choiceExplanations": [
+        "The numerator is 0 here, so the tangent is horizontal.",
+        "dy/dx = −4/3 here.",
+        "At (5, 0) the denominator is 0 and the numerator is 6, which is not 0.",
+        "dy/dx = 4/12 here."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a denominator of 0 with a numerator that is not 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-12-q03",
+      "topicId": "calcab-5-12",
+      "concept": "tangents",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "What is a critical point of an implicit relation?",
+      "choices": [
+        "A point where the curve crosses the x-axis",
+        "A point on the curve where dy/dx is 0 or does not exist",
+        "Any point where x = 0 or y = 0",
+        "A point on the curve where dy/dx is equal to 1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The definition is the same as for functions: the first derivative is 0 or does not exist.",
+      "choiceExplanations": [
+        "This is an x-intercept.",
+        "The definition is the same as for functions: the first derivative is 0 or does not exist.",
+        "These are points on the axes.",
+        "The slope must be 0 or undefined."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Critical points describe slope and not position.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-5-12-q04",
+      "topicId": "calcab-5-12",
+      "concept": "tangents",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For the curve x² + y² − 4x + 2y = 4, dy/dx = (2 − x)/(y + 1). At which points is the tangent line horizontal?",
+      "choices": [
+        "(5, −1) and (−1, −1)",
+        "(2, 0) only",
+        "(2, −1) only",
+        "(2, 2) and (2, −4)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "x = 2 makes the numerator 0. Then 4 + y² − 8 + 2y = 4, so y² + 2y − 8 = 0 and y = 2 or y = −4.",
+      "choiceExplanations": [
+        "The denominator is 0 at these points, so the tangents are vertical.",
+        "This point is not on the curve, since 4 − 8 is not 4.",
+        "This is the center of the circle and not a point on it.",
+        "x = 2 makes the numerator 0. Then 4 + y² − 8 + 2y = 4, so y² + 2y − 8 = 0 and y = 2 or y = −4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Substitute x = 2 in the equation of the curve to find y.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-12-q05",
+      "topicId": "calcab-5-12",
+      "concept": "second-derivative",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For the curve y² − x² = 9, dy/dx = x/y. What is d²y/dx² at the point (4, 5)?",
+      "choices": [
+        "9/125",
+        "1/25",
+        "4/5",
+        "1/5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "d²y/dx² = (y − x · dy/dx)/y² = (5 − 4 · 4/5)/25 = (9/5)/25 = 9/125.",
+      "choiceExplanations": [
+        "d²y/dx² = (y − x · dy/dx)/y² = (5 − 4 · 4/5)/25 = (9/5)/25 = 9/125.",
+        "This leaves out the factor dy/dx in the quotient rule.",
+        "This is dy/dx at the point.",
+        "This treats y as a constant when differentiating x/y."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "y depends on x, so the derivative of y in the quotient rule is dy/dx and not 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-5-12-q06",
+      "topicId": "calcab-5-12",
+      "concept": "second-derivative",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A curve passes through (1, 4). At this point, dy/dx = 0 and d²y/dx² = −2. What does the curve have there?",
+      "choices": [
+        "A relative minimum",
+        "A vertical tangent",
+        "A relative maximum",
+        "A point of inflection"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The tangent is horizontal and the curve is concave down, so the Second Derivative Test gives a relative maximum.",
+      "choiceExplanations": [
+        "The curve bends down at this point.",
+        "The slope is 0, so the tangent is horizontal.",
+        "The tangent is horizontal and the curve is concave down, so the Second Derivative Test gives a relative maximum.",
+        "d²y/dx² is not 0 there."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The test works for implicit curves just as it does for functions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-5-12-q07",
+      "topicId": "calcab-5-12",
+      "concept": "tangents",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "For the curve shown, dy/dx = (y − 2x)/(2y − x). What is the highest point on the curve?",
+      "choices": [
+        "(2, 2)",
+        "(2, 4)",
+        "(4, 2)",
+        "(0, √12)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At the highest point the tangent is horizontal, so y = 2x. Then x² − 2x² + 4x² = 12 gives x = ±2, and the higher point is (2, 4).",
+      "choiceExplanations": [
+        "This point is not on the curve, because 4 − 4 + 4 is 4 and not 12.",
+        "At the highest point the tangent is horizontal, so y = 2x. Then x² − 2x² + 4x² = 12 gives x = ±2, and the higher point is (2, 4).",
+        "This is the rightmost point, where the tangent is vertical.",
+        "The slope there is 1/2, so the curve is still rising."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Set the numerator equal to 0, and then use the equation of the curve.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The curve x² − xy + y² = 12",
+          "alt": "A tilted ellipse centered at the origin. Its highest point is at x = 2, and its rightmost point is at x = 4.",
+          "window": {
+            "x": [
+              -7,
+              7
+            ],
+            "y": [
+              -6,
+              6
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "(x + sqrt(48 - 3x^2))/2",
+              "domain": [
+                -4,
+                4
+              ]
+            },
+            {
+              "expr": "(x - sqrt(48 - 3x^2))/2",
+              "domain": [
+                -4,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-5-12-q08",
+      "topicId": "calcab-5-12",
+      "concept": "tangents",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "For the curve xy² = 4, dy/dx = −y/(2x). Which statement about horizontal tangent lines is correct?",
+      "choices": [
+        "The tangent is horizontal at (4, 0).",
+        "The tangent is horizontal at every point with x = 0.",
+        "The tangent is horizontal at (1, 2).",
+        "There are none, because no point with y = 0 is on the curve."
+      ],
+      "correctAnswer": 3,
+      "explanation": "dy/dx = 0 only if y = 0. But then xy² = 0, which is not 4.",
+      "choiceExplanations": [
+        "4 · 0² = 0, so this point is not on the curve.",
+        "No point with x = 0 is on the curve, and the slope is undefined there.",
+        "dy/dx = −2/2 = −1 at this point.",
+        "dy/dx = 0 only if y = 0. But then xy² = 0, which is not 4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A zero of the numerator counts only if the point is on the curve.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-5-12-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "topicId": "calcab-5-12",
+      "title": "Topic 5.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-5-12-q01",
+        "calcab-5-12-q02",
+        "calcab-5-12-q03"
+      ]
+    },
+    {
+      "id": "calcab-5-12-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "topicId": "calcab-5-12",
+      "title": "Exploring Behaviors of Implicit Relations topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-5-12-q04",
+        "calcab-5-12-q05",
+        "calcab-5-12-q06",
+        "calcab-5-12-q07",
+        "calcab-5-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "tangents": {
+      "id": "tangents",
+      "title": "Zero on top, or zero on the bottom.",
+      "section": "tangents",
+      "topicId": "calcab-5-12"
+    },
+    "second-derivative": {
+      "id": "second-derivative",
+      "title": "Decide between a maximum and a minimum.",
+      "section": "second-derivative",
+      "topicId": "calcab-5-12"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,624 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 5 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-5",
+    "courseId": "calcbc",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcbc-5-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-2",
+            "questionIds": [
+              "calcbc-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-10",
+            "questionIds": [
+              "calcbc-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-3",
+            "questionIds": [
+              "calcbc-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-5",
+            "questionIds": [
+              "calcbc-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-8",
+            "questionIds": [
+              "calcbc-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-11",
+            "questionIds": [
+              "calcbc-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcbc-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcbc-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcbc-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcbc-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcbc-5-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-5-9",
+    "courseId": "calcbc",
+    "unitId": "calcbc-5",
+    "order": 9,
+    "code": "5.9",
+    "title": "Connecting a Function, Its First Derivative, and Its Second Derivative",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How the key features of f, f′, and f″ line up."
+  },
+  "framework": null,
+  "contentRevision": "6fd6f0f768a6f1ec",
+  "questions": [
+    {
+      "id": "calcbc-5-9-q01",
+      "topicId": "calcbc-5-9",
+      "concept": "the-chain",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The graph of f′ has a relative maximum at x = 5. What must the graph of the differentiable function f have at x = 5?",
+      "choices": [
+        "A relative maximum",
+        "A horizontal tangent",
+        "A point of inflection",
+        "An x-intercept"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f′ changes from increasing to decreasing at 5, so f changes from concave up to concave down.",
+      "choiceExplanations": [
+        "f has a relative maximum where f′ changes from positive to negative.",
+        "That needs f′(5) = 0. A relative maximum of f′ can have any height.",
+        "f′ changes from increasing to decreasing at 5, so f changes from concave up to concave down.",
+        "The graph of f′ gives no information about the height of f."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Extrema of f′ go with points of inflection of f.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-9-q02",
+      "topicId": "calcbc-5-9",
+      "concept": "the-chain",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The graph of f′ crosses the x-axis from below to above at x = 4. What does f have at x = 4?",
+      "choices": [
+        "A relative minimum",
+        "A relative maximum",
+        "A point of inflection",
+        "A vertical tangent"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f′ changes from negative to positive, so f falls and then rises.",
+      "choiceExplanations": [
+        "f′ changes from negative to positive, so f falls and then rises.",
+        "That needs f′ to cross from above to below.",
+        "That needs a peak or a valley on the graph of f′.",
+        "f′(4) = 0, so the tangent is horizontal."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Below the axis means that f falls. Above the axis means that f rises.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-9-q03",
+      "topicId": "calcbc-5-9",
+      "concept": "the-chain",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The function f is twice differentiable, and f″(x) > 0 for all x. Which must be true?",
+      "choices": [
+        "f is increasing for all x.",
+        "f(x) is positive for all x.",
+        "f has a relative minimum.",
+        "f′ is increasing for all x."
+      ],
+      "correctAnswer": 3,
+      "explanation": "f″ is the derivative of f′. A positive derivative means that f′ is increasing.",
+      "choiceExplanations": [
+        "x² has f″ = 2 but falls for x < 0.",
+        "x² − 5 has f″ = 2 but is negative at 0.",
+        "eˣ has f″ > 0 but has no relative minimum.",
+        "f″ is the derivative of f′. A positive derivative means that f′ is increasing."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "f″ is one step from f′ and two steps from f.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-9-q04",
+      "topicId": "calcbc-5-9",
+      "concept": "the-chain",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The graph shows f″. On which interval is f′ decreasing?",
+      "choices": [
+        "x > 1",
+        "x < 1",
+        "All real numbers",
+        "No interval"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f′ is decreasing where its derivative, f″, is negative. That is where the line is below the axis.",
+      "choiceExplanations": [
+        "f″ is positive here, so f′ is increasing.",
+        "f′ is decreasing where its derivative, f″, is negative. That is where the line is below the axis.",
+        "f″ is increasing for all x, but it is not negative for all x.",
+        "f″ is below the x-axis for some x."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The line itself always rises. What matters is where it is below the axis.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graph of f″, the second derivative of f",
+          "alt": "A line that rises from left to right. It crosses the x-axis at x = 1, so it is below the axis for x less than 1 and above it for x greater than 1.",
+          "window": {
+            "x": [
+              -3,
+              5
+            ],
+            "y": [
+              -4,
+              4
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "axisLabels": {
+            "x": "x",
+            "y": "f″(x)"
+          },
+          "functions": [
+            {
+              "expr": "x - 1",
+              "label": "f″",
+              "labelAt": 3,
+              "labelPosition": "nw"
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-9-q05",
+      "topicId": "calcbc-5-9",
+      "concept": "which-is-which",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Which matches the three curves with f, f′, and f″?",
+      "choices": [
+        "f = P, f′ = Q, f″ = R",
+        "f = Q, f′ = R, f″ = P",
+        "f = Q, f′ = P, f″ = R",
+        "f = R, f′ = P, f″ = Q"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Q has a peak and a valley at −1 and 1, where P is 0. P has its lowest point at 0, where R is 0.",
+      "choiceExplanations": [
+        "P has its lowest point at x = 0, but Q also is 0 at other places where P is not flat.",
+        "Q is flat at −1 and 1, but R is 0 only at 0.",
+        "Q has a peak and a valley at −1 and 1, where P is 0. P has its lowest point at 0, where R is 0.",
+        "R is a line, so its derivative would be constant."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the zeros under the peaks and valleys of each curve.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The graphs of f, f′, and f″, labeled P, Q, and R in some order",
+          "alt": "P is a parabola that opens up and crosses the x-axis at x = −1 and x = 1. Q is a cubic curve with a peak at x = −1 and a valley at x = 1. R is a line through the origin with slope 2.",
+          "window": {
+            "x": [
+              -2.6,
+              2.6
+            ],
+            "y": [
+              -4,
+              5
+            ]
+          },
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "functions": [
+            {
+              "expr": "x^2 - 1",
+              "label": "P",
+              "labelAt": -1.9,
+              "labelPosition": "ne"
+            },
+            {
+              "expr": "x^3/3 - x",
+              "label": "Q",
+              "labelAt": 2.2,
+              "labelPosition": "se",
+              "color": 2,
+              "dashed": true
+            },
+            {
+              "expr": "2x",
+              "label": "R",
+              "labelAt": 1.9,
+              "labelPosition": "nw",
+              "color": 3
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-9-q06",
+      "topicId": "calcbc-5-9",
+      "concept": "the-chain",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Use the table. Which statement about f on 0 < x < 4 must be true?",
+      "choices": [
+        "f has a relative maximum at x = 2, and its graph is concave down.",
+        "f has a relative minimum at x = 2, and its graph is concave up.",
+        "f has a point of inflection at x = 2, where f′(2) = 0.",
+        "f is decreasing for all x, because f′ is decreasing."
+      ],
+      "correctAnswer": 0,
+      "explanation": "f′ is positive before 2 and negative after it, so f has a relative maximum. f′ is decreasing, so the graph of f is concave down.",
+      "choiceExplanations": [
+        "f′ is positive before 2 and negative after it, so f has a relative maximum. f′ is decreasing, so the graph of f is concave down.",
+        "f′ changes from positive to negative at 2, and it is decreasing.",
+        "f′ is decreasing on both sides of 2, so the concavity does not change.",
+        "f′ is positive for x < 2, so f is increasing there."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Use the sign of f′ for direction and its trend for bend.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Values of f′, which is continuous and strictly decreasing",
+          "columns": [
+            "x",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "rows": [
+            [
+              "f′(x)",
+              "5",
+              "3",
+              "0",
+              "−2",
+              "−6"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-9-q07",
+      "topicId": "calcbc-5-9",
+      "concept": "which-is-which",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "The graph of f′ increases until x = 2 and decreases after it. Which is the best reason that the graph of f has a point of inflection at x = 2?",
+      "choices": [
+        "f′(2) = 0",
+        "f changes from increasing to decreasing at x = 2.",
+        "f″(2) = 0",
+        "f′ changes from increasing to decreasing at x = 2."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Increasing slopes mean concave up, and decreasing slopes mean concave down. So the concavity changes at 2.",
+      "choiceExplanations": [
+        "The graph of f′ has a peak at 2, but its height there is not known.",
+        "f′ has a maximum at 2. This does not say where f′ changes sign.",
+        "This alone is not enough, since f″ must change sign.",
+        "Increasing slopes mean concave up, and decreasing slopes mean concave down. So the concavity changes at 2."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Name the change, and name the function that changes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-9-q08",
+      "topicId": "calcbc-5-9",
+      "concept": "the-chain",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "The function f is twice differentiable, f′(3) = 0, and f″(x) > 0 for all x. Which must be true?",
+      "choices": [
+        "f(3) = 0",
+        "f(5) > f(3)",
+        "f(5) > f(1)",
+        "f′(5) < f′(4)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f′ is increasing and is 0 at 3, so f′(x) > 0 for x > 3. That makes f increasing for x > 3.",
+      "choiceExplanations": [
+        "The height of the graph is not known.",
+        "f′ is increasing and is 0 at 3, so f′(x) > 0 for x > 3. That makes f increasing for x > 3.",
+        "Both are greater than f(3), but they cannot be compared with each other.",
+        "f′ is increasing, so f′(5) > f′(4)."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "f(3) is the least value of f. Values on opposite sides of 3 cannot be ranked.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-5-9-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-9",
+      "title": "Topic 5.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-5-9-q01",
+        "calcbc-5-9-q02",
+        "calcbc-5-9-q03"
+      ]
+    },
+    {
+      "id": "calcbc-5-9-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-9",
+      "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-5-9-q04",
+        "calcbc-5-9-q05",
+        "calcbc-5-9-q06",
+        "calcbc-5-9-q07",
+        "calcbc-5-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-chain": {
+      "id": "the-chain",
+      "title": "One rule, used twice.",
+      "section": "the-chain",
+      "topicId": "calcbc-5-9"
+    },
+    "which-is-which": {
+      "id": "which-is-which",
+      "title": "Tell three unlabeled graphs apart.",
+      "section": "which-is-which",
+      "topicId": "calcbc-5-9"
+    }
+  },
+  "assets": {}
+}

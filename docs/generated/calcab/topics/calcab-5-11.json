@@ -1,0 +1,440 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 5 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-5",
+    "courseId": "calcab",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcab-5-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-2",
+            "questionIds": [
+              "calcab-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-10",
+            "questionIds": [
+              "calcab-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-3",
+            "questionIds": [
+              "calcab-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-5",
+            "questionIds": [
+              "calcab-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-8",
+            "questionIds": [
+              "calcab-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-11",
+            "questionIds": [
+              "calcab-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcab-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcab-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcab-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcab-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcab-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-5-1",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-5-11",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 11,
+    "code": "5.11",
+    "title": "Solving Optimization Problems",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to solve an optimization problem, prove the answer, and say what it means."
+  },
+  "framework": null,
+  "contentRevision": "e76eaf9e55afe9fd",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-5-11",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 11,
+    "code": "5.11",
+    "title": "Solving Optimization Problems",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-5-11-applied-context",
+        "topicId": "calcab-5-11",
+        "term": "Applied context",
+        "definition": "A real situation in which variables have meanings and units."
+      },
+      {
+        "id": "calcab-5-11-optimal-value",
+        "topicId": "calcab-5-11",
+        "term": "Optimal value",
+        "definition": "The greatest or least value of the objective function."
+      }
+    ],
+    "sections": [
+      {
+        "id": "full-solution",
+        "title": "Prove that your answer is the best.",
+        "conceptTitle": "Prove that your answer is the best.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A box with a square base and no top must have a volume of 32 cubic feet. Which dimensions use the least material?"
+          },
+          {
+            "type": "order",
+            "title": "Solve the box problem",
+            "prompt": "The base has side x, and the height is h.",
+            "steps": [
+              "Objective: S = x² + 4xh, the base and four sides",
+              "Constraint: x²h = 32, so h = 32/x²",
+              "One variable: S(x) = x² + 128/x, for x > 0",
+              "Critical point: S′(x) = 2x − 128/x² = 0, so x = 4",
+              "Reason: S″(x) = 2 + 256/x³ > 0, and 4 is the only critical point",
+              "Answer: the base is 4 feet by 4 feet, and the height is 2 feet"
+            ],
+            "why": "The base has side 4, and h = 32/16 = 2. The least amount of material is 48 square feet."
+          },
+          {
+            "type": "graph",
+            "caption": "The amount of material for each base",
+            "alt": "The curve S = x² + 128/x for x > 0. It falls steeply from the left to its lowest point at (4, 48) and then rises.",
+            "window": {
+              "x": [
+                0,
+                11
+              ],
+              "y": [
+                0,
+                160
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 20
+            },
+            "axisLabels": {
+              "x": "side of base (feet)",
+              "y": "material (square feet)"
+            },
+            "functions": [
+              {
+                "expr": "x^2 + 128/x",
+                "domain": [
+                  0.9,
+                  10.5
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  4,
+                  48
+                ],
+                "label": "(4, 48)",
+                "position": "s"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Which reason should you use?",
+            "text": "On a closed interval, use the Candidates Test. On an open interval with one critical point, use the First or Second Derivative Test, and say that it is the only critical point."
+          }
+        ],
+        "takeaway": "Critical point, justification, and answer. Leave none of them out."
+      },
+      {
+        "id": "interpret",
+        "title": "Say what the numbers mean.",
+        "conceptTitle": "Say what the numbers mean.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A maximum comes with two numbers. One says where it happens, and the other says how great it is. Suppose that P(x) is the profit, in dollars, from selling x shirts, and that P has its absolute maximum at x = 50, with P(50) = 800."
+          },
+          {
+            "type": "paragraph",
+            "text": "Then the greatest possible profit is $800, and the shop earns it by selling 50 shirts."
+          },
+          {
+            "type": "sort",
+            "title": "Is this a correct interpretation?",
+            "prompt": "H(t) is the height of a ball in meters, t seconds after it is thrown. Its absolute maximum is H(2) = 25.",
+            "bins": [
+              "Correct",
+              "Incorrect"
+            ],
+            "items": [
+              {
+                "text": "The ball’s greatest height is 25 meters.",
+                "bin": 0,
+                "why": "This is the maximum value."
+              },
+              {
+                "text": "The ball reaches its greatest height 2 seconds after it is thrown.",
+                "bin": 0,
+                "why": "This is when the maximum occurs."
+              },
+              {
+                "text": "The ball’s greatest height is 2 meters.",
+                "bin": 1,
+                "why": "2 is the time, in seconds."
+              },
+              {
+                "text": "The ball is moving fastest at 2 seconds.",
+                "bin": 1,
+                "why": "H′(2) = 0, so its velocity is 0 at that moment."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Give the value, the place or time, and the units."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Read the last sentence again",
+        "body": "Some questions ask for the dimensions, some for the greatest area, and some for the time. Before you finish, read the question again and answer exactly that, with units.",
+        "transferQuestion": "A(x) = x(80 − 2x) is the area, in square meters, of a pen with width x. Its maximum is at x = 20. What is the greatest area?",
+        "feedback": "A(20) = 20(80 − 40) = 800, so the greatest area is 800 square meters."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "How to solve an optimization problem, prove the answer, and say what it means.",
+    "minutes": 11,
+    "learningGoals": [
+      "FUN-4.C Interpret minimum and maximum values calculated in applied contexts."
+    ],
+    "bigIdea": "A solution has three parts: the critical point, a reason that it is the best one, and a sentence that answers the question.",
+    "context": "The last topic was about writing the function. This one takes a problem from the first sketch to the final sentence."
+  },
+  "bankPath": "calcab/banks/calcab-5-11.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Calculus Unit 5 overview",
+      "url": "https://fiveable.me/ap-calc/unit-5",
+      "note": "Checked for common mistakes, such as calling every critical point an extremum."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Calculus AB Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of all twelve topics and for how each test is stated."
+    }
+  ],
+  "assets": {}
+}

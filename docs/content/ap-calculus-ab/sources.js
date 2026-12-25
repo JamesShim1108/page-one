@@ -92,4 +92,16 @@ export const sources = [
     url: "https://www.albert.io/blog/lhospitals-rule-and-indeterminate-forms-ap-calculus-ab-bc-review/",
     note: "Checked for when the rule applies.",
   },
+  {
+    id: "fiveable-5",
+    label: "Fiveable: AP Calculus Unit 5 overview",
+    url: "https://fiveable.me/ap-calc/unit-5",
+    note: "Checked for common mistakes, such as calling every critical point an extremum.",
+  },
+  {
+    id: "albert-5",
+    label: "Albert: AP Calculus AB Unit 5 cheat sheet",
+    url: "https://www.albert.io/blog/ap-calculus-ab-unit-5-cheat-sheet/",
+    note: "Checked for coverage of all twelve topics and for how each test is stated.",
+  },
 ];

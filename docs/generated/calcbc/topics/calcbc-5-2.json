@@ -1,0 +1,462 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 5 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-5",
+    "courseId": "calcbc",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcbc-5-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-2",
+            "questionIds": [
+              "calcbc-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-10",
+            "questionIds": [
+              "calcbc-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-3",
+            "questionIds": [
+              "calcbc-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-5",
+            "questionIds": [
+              "calcbc-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-8",
+            "questionIds": [
+              "calcbc-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-11",
+            "questionIds": [
+              "calcbc-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcbc-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcbc-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcbc-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcbc-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcbc-5-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-5-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-5",
+    "order": 2,
+    "code": "5.2",
+    "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Where the highest and lowest values of a function can be."
+  },
+  "framework": null,
+  "contentRevision": "f4fded3fa63a0ae8",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-5-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-5",
+    "order": 2,
+    "code": "5.2",
+    "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-5-2-extreme-value-theorem",
+        "topicId": "calcbc-5-2",
+        "term": "Extreme Value Theorem",
+        "definition": "A function that is continuous on a closed interval has an absolute maximum and an absolute minimum there."
+      },
+      {
+        "id": "calcbc-5-2-critical-point",
+        "topicId": "calcbc-5-2",
+        "term": "Critical point",
+        "definition": "A point in the domain where f′ is 0 or does not exist."
+      },
+      {
+        "id": "calcbc-5-2-absolute-global-extremum",
+        "topicId": "calcbc-5-2",
+        "term": "Absolute (global) extremum",
+        "definition": "The greatest or least value of a function on its whole domain or interval."
+      },
+      {
+        "id": "calcbc-5-2-relative-local-extremum",
+        "topicId": "calcbc-5-2",
+        "term": "Relative (local) extremum",
+        "definition": "A value that is the greatest or least among nearby values."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-theorem",
+        "title": "When a maximum and a minimum must exist.",
+        "conceptTitle": "When a maximum and a minimum must exist.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Extreme Value Theorem: if f is continuous on the closed interval [a, b], then f has at least one absolute maximum and at least one absolute minimum on [a, b]."
+          },
+          {
+            "type": "graph",
+            "caption": "One function, four points to notice",
+            "alt": "A curve on the closed interval from x = −1.5 to x = 2.5. It starts at about 4.1, rises to 5 at x = −1, falls to 1 at x = 1, and rises to about 11.1 at the right endpoint.",
+            "window": {
+              "x": [
+                -2,
+                3.4
+              ],
+              "y": [
+                0,
+                13
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "functions": [
+              {
+                "expr": "x^3 - 3x + 3",
+                "domain": [
+                  -1.5,
+                  2.5
+                ],
+                "endpoints": [
+                  "closed",
+                  "closed"
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  -1,
+                  5
+                ],
+                "label": "local max",
+                "position": "n"
+              },
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "label": "local and absolute min",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  2.5,
+                  11.125
+                ],
+                "label": "absolute max",
+                "position": "nw"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "An absolute (global) maximum is the greatest value on the whole interval. A relative (local) maximum only has to be the greatest value nearby. Here the relative maximum at x = −1 is beaten by the right endpoint."
+          },
+          {
+            "type": "sort",
+            "title": "Does the theorem guarantee a maximum and a minimum?",
+            "prompt": "Look for continuity and a closed interval.",
+            "bins": [
+              "Yes",
+              "No guarantee"
+            ],
+            "items": [
+              {
+                "text": "x³ − 3x on [−2, 2]",
+                "bin": 0,
+                "why": "A polynomial is continuous, and the interval is closed."
+              },
+              {
+                "text": "x² on (0, 3)",
+                "bin": 1,
+                "why": "The interval is open. x² gets close to 0 and 9 but never reaches them."
+              },
+              {
+                "text": "1/x on [−1, 1]",
+                "bin": 1,
+                "why": "1/x is not continuous at 0. It has no greatest value."
+              },
+              {
+                "text": "sin x on [0, π]",
+                "bin": 0,
+                "why": "sin x is continuous, and the interval is closed."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Continuous + closed interval = an absolute maximum and an absolute minimum."
+      },
+      {
+        "id": "critical-points",
+        "title": "Critical points are the suspects.",
+        "conceptTitle": "Critical points are the suspects.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A critical point of f is a point in the domain where f′(x) = 0 or where f′(x) does not exist."
+          },
+          {
+            "type": "paragraph",
+            "text": "Every relative extremum inside an interval is at a critical point. If f′(c) were positive or negative, the graph would be going up or down through c, and a nearby value would be greater."
+          },
+          {
+            "type": "paragraph",
+            "text": "To find critical points, first find f′(x). Then look for zeros, and also for places where f′ is undefined but f is defined. For f(x) = 3x^(2/3) − 2x, f′(x) = 2/∛x − 2. It is 0 at x = 1 and undefined at x = 0, so both are critical."
+          },
+          {
+            "type": "callout",
+            "title": "A suspect is not always guilty",
+            "text": "For f(x) = x³, f′(0) = 0, but the graph rises on both sides of 0. The critical point is neither a maximum nor a minimum. You need a test, and that is the subject of the next topics."
+          }
+        ],
+        "takeaway": "Relative extrema happen only at critical points. Not every critical point is an extremum."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Common mistake",
+        "title": "A value or a location?",
+        "body": "The maximum value is a y-value. The place where it occurs is an x-value. Read the question to see which one it asks for. “The maximum is 5, at x = −1” answers both.",
+        "transferQuestion": "What are the critical points of f(x) = |x − 4|?",
+        "feedback": "Only x = 4. The slope is −1 on the left and 1 on the right, so f′ is never 0, but f′(4) does not exist."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "Where the highest and lowest values of a function can be.",
+    "minutes": 11,
+    "learningGoals": [
+      "FUN-1.C Justify conclusions about functions by applying the Extreme Value Theorem."
+    ],
+    "bigIdea": "A continuous function on a closed interval always has a highest and a lowest value, and derivatives tell you where to look for them.",
+    "context": "The next three topics each give a test for extrema. This one says when extrema must exist and which points are worth testing."
+  },
+  "bankPath": "calcbc/banks/calcbc-5-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Calculus Unit 5 overview",
+      "url": "https://fiveable.me/ap-calc/unit-5",
+      "note": "Checked for common mistakes, such as calling every critical point an extremum."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Calculus AB Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of all twelve topics and for how each test is stated."
+    }
+  ],
+  "assets": {}
+}

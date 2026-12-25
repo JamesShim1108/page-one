@@ -1,0 +1,552 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 5 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-5",
+    "courseId": "calcbc",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcbc-5-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-2",
+            "questionIds": [
+              "calcbc-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-10",
+            "questionIds": [
+              "calcbc-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-3",
+            "questionIds": [
+              "calcbc-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-5",
+            "questionIds": [
+              "calcbc-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-8",
+            "questionIds": [
+              "calcbc-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-11",
+            "questionIds": [
+              "calcbc-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcbc-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcbc-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcbc-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcbc-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcbc-5-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-5-7",
+    "courseId": "calcbc",
+    "unitId": "calcbc-5",
+    "order": 7,
+    "code": "5.7",
+    "title": "Using the Second Derivative Test to Determine Extrema",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to classify a critical point with one value of f″."
+  },
+  "framework": null,
+  "contentRevision": "a81bcd71b8c51fa5",
+  "questions": [
+    {
+      "id": "calcbc-5-7-q01",
+      "topicId": "calcbc-5-7",
+      "concept": "the-test",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "The function f is twice differentiable, f′(3) = 0, and f″(3) = −4. What does f have at x = 3?",
+      "choices": [
+        "A relative minimum",
+        "A relative maximum",
+        "A point of inflection",
+        "Neither a maximum nor a minimum"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The graph is flat at 3 and concave down, so f(3) is a relative maximum.",
+      "choiceExplanations": [
+        "The graph bends down at 3, so it is the top of a hill.",
+        "The graph is flat at 3 and concave down, so f(3) is a relative maximum.",
+        "f″(3) is not 0.",
+        "The test applies, because f′(3) = 0 and f″(3) is not 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A negative second derivative goes with a maximum. Picture the shape.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-7-q02",
+      "topicId": "calcbc-5-7",
+      "concept": "the-test",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "Which facts are enough to conclude that f has a relative minimum at x = 1?",
+      "choices": [
+        "f′(1) = 0 and f″(1) = 5",
+        "f′(1) = 5 and f″(1) = 0",
+        "f′(1) = 0 and f″(1) = −5",
+        "f(1) = 0 and f″(1) = 5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The graph is flat at 1 and bends up, so 1 is the bottom of a cup.",
+      "choiceExplanations": [
+        "The graph is flat at 1 and bends up, so 1 is the bottom of a cup.",
+        "Here f is increasing at 1, so 1 is not a critical point.",
+        "These give a relative maximum.",
+        "You also need f′(1) = 0. A value of f does not help."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The test starts with f′(1) = 0 and not with f(1) = 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-7-q03",
+      "topicId": "calcbc-5-7",
+      "concept": "the-test",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "For f(x) = x³ − 27x, what does the Second Derivative Test show at x = 3?",
+      "choices": [
+        "f has a relative maximum.",
+        "f has a point of inflection.",
+        "The test is inconclusive.",
+        "f has a relative minimum."
+      ],
+      "correctAnswer": 3,
+      "explanation": "f′(3) = 3(9) − 27 = 0, and f″(3) = 6(3) = 18 > 0.",
+      "choiceExplanations": [
+        "f″(3) = 18 is positive.",
+        "f″(3) = 18 is not 0. The point of inflection is at x = 0.",
+        "f″(3) = 18, so the test gives an answer.",
+        "f′(3) = 3(9) − 27 = 0, and f″(3) = 6(3) = 18 > 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Positive means bending up, and the bottom of a cup is a minimum.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-5-7-q04",
+      "topicId": "calcbc-5-7",
+      "concept": "the-test",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "The function g is twice differentiable, g′(2) = 0, and g″(2) = 0. What can you conclude about g at x = 2?",
+      "choices": [
+        "g has a point of inflection.",
+        "g has neither a maximum nor a minimum.",
+        "Nothing without more information",
+        "g is constant near x = 2."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Second Derivative Test is inconclusive when the second derivative is 0. (x − 2)⁴, −(x − 2)⁴, and (x − 2)³ all fit.",
+      "choiceExplanations": [
+        "g(x) = (x − 2)⁴ fits these facts and has no point of inflection.",
+        "g(x) = (x − 2)⁴ has a minimum at 2.",
+        "The Second Derivative Test is inconclusive when the second derivative is 0. (x − 2)⁴, −(x − 2)⁴, and (x − 2)³ all fit.",
+        "g(x) = (x − 2)³ fits these facts and is not constant."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "No conclusion from this test does not mean that there is no extremum.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-7-q05",
+      "topicId": "calcbc-5-7",
+      "concept": "the-test",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The table gives values of f′ and f″. At which value of x must f have a relative minimum?",
+      "choices": [
+        "x = 1",
+        "x = 2",
+        "x = 3",
+        "x = 4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f′(3) = 0 and f″(3) = 5 > 0.",
+      "choiceExplanations": [
+        "f″(1) is negative, so this is a relative maximum.",
+        "f′(2) = −3, so 2 is not a critical point.",
+        "f′(3) = 0 and f″(3) = 5 > 0.",
+        "f″(4) = 0, so the test is inconclusive there."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "At x = 4 there might be a minimum, but the table does not prove it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Values of the derivatives of a twice-differentiable function f",
+          "columns": [
+            "x",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "rows": [
+            [
+              "f′(x)",
+              "0",
+              "−3",
+              "0",
+              "0"
+            ],
+            [
+              "f″(x)",
+              "−2",
+              "0",
+              "5",
+              "0"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-7-q06",
+      "topicId": "calcbc-5-7",
+      "concept": "only-one",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "The function f is continuous for all real numbers and has exactly one critical point, at x = 4. If f has a relative minimum at x = 4, what else must be true?",
+      "choices": [
+        "f has an absolute minimum at x = 4.",
+        "f has an absolute maximum at some other point.",
+        "f(4) = 0",
+        "f″(4) > 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "To go below f(4), the graph would have to turn around, which would need another critical point.",
+      "choiceExplanations": [
+        "To go below f(4), the graph would have to turn around, which would need another critical point.",
+        "f could increase without bound, as (x − 4)² does.",
+        "The minimum value can be any number.",
+        "f could have a corner at 4, as |x − 4| does, or f″(4) could be 0."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "With a single critical point, a relative extremum is also absolute.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-7-q07",
+      "topicId": "calcbc-5-7",
+      "concept": "only-one",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the minimum value of f(x) = x² + 16/x for x > 0?",
+      "choices": [
+        "2",
+        "8",
+        "6",
+        "12"
+      ],
+      "correctAnswer": 3,
+      "explanation": "f′(x) = 2x − 16/x² = 0 gives x³ = 8, so x = 2. f″(2) = 6 > 0, and it is the only critical point, so the minimum value is f(2) = 4 + 8 = 12.",
+      "choiceExplanations": [
+        "This is where the minimum occurs.",
+        "f(2) = 4 + 8, so add both terms.",
+        "This is f″(2).",
+        "f′(x) = 2x − 16/x² = 0 gives x³ = 8, so x = 2. f″(2) = 6 > 0, and it is the only critical point, so the minimum value is f(2) = 4 + 8 = 12."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The question asks for the value of f and not for x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-5-7-q08",
+      "topicId": "calcbc-5-7",
+      "concept": "the-test",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "A function y = f(x) satisfies dy/dx = x − 2y, and its graph contains the point (4, 2). What does f have at x = 4?",
+      "choices": [
+        "A relative maximum",
+        "A relative minimum",
+        "Neither, because dy/dx is not 0 there",
+        "Neither, because the second derivative is 0 there"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At (4, 2), dy/dx = 0. Differentiating gives d²y/dx² = 1 − 2(dy/dx) = 1 > 0, so f has a relative minimum.",
+      "choiceExplanations": [
+        "The second derivative there is positive.",
+        "At (4, 2), dy/dx = 0. Differentiating gives d²y/dx² = 1 − 2(dy/dx) = 1 > 0, so f has a relative minimum.",
+        "At (4, 2), dy/dx = 4 − 2(2) = 0.",
+        "d²y/dx² = 1 − 2(dy/dx) = 1 at this point."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Differentiate x − 2y with respect to x, and then substitute dy/dx = 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-5-7-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-7",
+      "title": "Topic 5.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-5-7-q01",
+        "calcbc-5-7-q02",
+        "calcbc-5-7-q03"
+      ]
+    },
+    {
+      "id": "calcbc-5-7-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-7",
+      "title": "Using the Second Derivative Test to Determine Extrema topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-5-7-q04",
+        "calcbc-5-7-q05",
+        "calcbc-5-7-q06",
+        "calcbc-5-7-q07",
+        "calcbc-5-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-test": {
+      "id": "the-test",
+      "title": "Flat, and bending which way?",
+      "section": "the-test",
+      "topicId": "calcbc-5-7"
+    },
+    "only-one": {
+      "id": "only-one",
+      "title": "When there is only one critical point.",
+      "section": "only-one",
+      "topicId": "calcbc-5-7"
+    }
+  },
+  "assets": {}
+}

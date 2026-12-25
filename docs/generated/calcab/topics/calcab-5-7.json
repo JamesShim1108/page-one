@@ -1,0 +1,435 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 5 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-5",
+    "courseId": "calcab",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcab-5-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-2",
+            "questionIds": [
+              "calcab-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-10",
+            "questionIds": [
+              "calcab-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-3",
+            "questionIds": [
+              "calcab-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-5",
+            "questionIds": [
+              "calcab-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-8",
+            "questionIds": [
+              "calcab-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-11",
+            "questionIds": [
+              "calcab-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcab-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcab-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcab-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcab-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcab-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-5-1",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-5-7",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 7,
+    "code": "5.7",
+    "title": "Using the Second Derivative Test to Determine Extrema",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to classify a critical point with one value of f″."
+  },
+  "framework": null,
+  "contentRevision": "36e37e9c8f51df11",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-5-7",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 7,
+    "code": "5.7",
+    "title": "Using the Second Derivative Test to Determine Extrema",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-5-7-second-derivative-test",
+        "topicId": "calcab-5-7",
+        "term": "Second Derivative Test",
+        "definition": "If f′(c) = 0, then f″(c) > 0 gives a relative minimum and f″(c) < 0 gives a relative maximum."
+      },
+      {
+        "id": "calcab-5-7-inconclusive",
+        "topicId": "calcab-5-7",
+        "term": "Inconclusive",
+        "definition": "Not giving an answer. The Second Derivative Test is inconclusive when f″(c) = 0."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-test",
+        "title": "Flat, and bending which way?",
+        "conceptTitle": "Flat, and bending which way?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose that f′(c) = 0. If f″(c) > 0, then f has a relative minimum at c. If f″(c) < 0, then f has a relative maximum at c. If f″(c) = 0, the test does not tell you anything."
+          },
+          {
+            "type": "graph",
+            "caption": "f(x) = x³ − 3x, with f″(x) = 6x",
+            "alt": "A cubic curve with a hill at (−1, 2), where the graph bends down, and a valley at (1, −2), where it bends up.",
+            "window": {
+              "x": [
+                -3,
+                3
+              ],
+              "y": [
+                -5,
+                5
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "functions": [
+              {
+                "expr": "x^3 - 3x"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  -1,
+                  2
+                ],
+                "label": "f″(−1) = −6",
+                "position": "n"
+              },
+              {
+                "at": [
+                  1,
+                  -2
+                ],
+                "label": "f″(1) = 6",
+                "position": "s"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "It can feel backward that a negative number gives a maximum. Think of the shape: a negative second derivative bends the graph down, and the top of a hill bends down."
+          },
+          {
+            "type": "sort",
+            "title": "What does the Second Derivative Test say?",
+            "prompt": "Each row gives values at x = c.",
+            "bins": [
+              "Relative maximum",
+              "Relative minimum",
+              "No conclusion"
+            ],
+            "items": [
+              {
+                "text": "f′(c) = 0 and f″(c) = −3",
+                "bin": 0,
+                "why": "Flat and bending down."
+              },
+              {
+                "text": "f′(c) = 0 and f″(c) = 8",
+                "bin": 1,
+                "why": "Flat and bending up."
+              },
+              {
+                "text": "f′(c) = 0 and f″(c) = 0",
+                "bin": 2,
+                "why": "x⁴, −x⁴, and x³ all do this at 0."
+              },
+              {
+                "text": "f′(c) = 2 and f″(c) = −3",
+                "bin": 2,
+                "why": "c is not a critical point, so the test does not apply."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "“No conclusion” is not “no extremum”",
+            "text": "When f″(c) = 0, go back to the First Derivative Test. For x⁴ it finds a relative minimum at 0, and for x³ it finds neither."
+          }
+        ],
+        "takeaway": "f′(c) = 0 with f″(c) > 0: minimum. With f″(c) < 0: maximum. With f″(c) = 0: try another test."
+      },
+      {
+        "id": "only-one",
+        "title": "When there is only one critical point.",
+        "conceptTitle": "When there is only one critical point.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose that a continuous function has just one critical point on an interval, and it is a relative minimum. Then it is also the absolute minimum on that interval. The same is true for a maximum."
+          },
+          {
+            "type": "paragraph",
+            "text": "The reason is simple. To go lower somewhere else, the graph would have to turn around, and each turn would be another critical point."
+          },
+          {
+            "type": "paragraph",
+            "text": "For f(x) = x² + 16/x with x > 0, f′(x) = 2x − 16/x² is 0 only at x = 2, and f″(x) = 2 + 32/x³ is positive there. So f(2) = 12 is the absolute minimum for x > 0. There are no endpoints to compare, and none are needed."
+          }
+        ],
+        "takeaway": "One critical point + relative extremum = absolute extremum on that interval."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "State both facts",
+        "body": "The test has two conditions. Write “f′(2) = 0 and f″(2) = 6 > 0, so f has a relative minimum at x = 2.” If you leave out f′(2) = 0, the argument is not complete.",
+        "transferQuestion": "g is twice differentiable, g′(5) = 0, and g″(5) = −1. What can you conclude about g at x = 5?",
+        "feedback": "g has a relative maximum at x = 5, because g′(5) = 0 and g″(5) < 0."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "How to classify a critical point with one value of f″.",
+    "minutes": 9,
+    "learningGoals": [
+      "FUN-4.A Justify conclusions about the behavior of a function based on the behavior of its derivatives."
+    ],
+    "bigIdea": "If the graph is flat at c and bends up there, c is the bottom of a cup. If it bends down, c is the top of a hill.",
+    "context": "The First Derivative Test needs the sign of f′ on two sides. When f″ is easy to find, this test needs only one number."
+  },
+  "bankPath": "calcab/banks/calcab-5-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Calculus Unit 5 overview",
+      "url": "https://fiveable.me/ap-calc/unit-5",
+      "note": "Checked for common mistakes, such as calling every critical point an extremum."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Calculus AB Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of all twelve topics and for how each test is stated."
+    }
+  ],
+  "assets": {}
+}

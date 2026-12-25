@@ -1,0 +1,490 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 5 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-5",
+    "courseId": "calcab",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcab-5-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-2",
+            "questionIds": [
+              "calcab-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-10",
+            "questionIds": [
+              "calcab-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-3",
+            "questionIds": [
+              "calcab-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-5",
+            "questionIds": [
+              "calcab-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-8",
+            "questionIds": [
+              "calcab-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-11",
+            "questionIds": [
+              "calcab-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcab-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcab-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcab-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcab-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcab-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-5-1",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-5-8",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 8,
+    "code": "5.8",
+    "title": "Sketching Graphs of Functions and Their Derivatives",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to go from f′ and f″ to the shape of f, and back."
+  },
+  "framework": null,
+  "contentRevision": "c6597eaa35a7e3b7",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-5-8",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 8,
+    "code": "5.8",
+    "title": "Sketching Graphs of Functions and Their Derivatives",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-5-8-horizontal-tangent",
+        "topicId": "calcab-5-8",
+        "term": "Horizontal tangent",
+        "definition": "A tangent line with slope 0. It marks a zero of f′."
+      },
+      {
+        "id": "calcab-5-8-sketch",
+        "topicId": "calcab-5-8",
+        "term": "Sketch",
+        "definition": "A drawing that shows the correct direction, bend, and key points, but not an exact scale."
+      }
+    ],
+    "sections": [
+      {
+        "id": "four-shapes",
+        "title": "Two signs, four shapes.",
+        "conceptTitle": "Two signs, four shapes.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "The shape of f from the signs of its derivatives",
+            "columns": [
+              "Signs",
+              "The graph of f",
+              "Example"
+            ],
+            "rows": [
+              [
+                "f′ > 0, f″ > 0",
+                "rises, more and more steeply",
+                "eˣ"
+              ],
+              [
+                "f′ > 0, f″ < 0",
+                "rises, but levels off",
+                "√x"
+              ],
+              [
+                "f′ < 0, f″ > 0",
+                "falls, but levels off",
+                "1/x for x > 0"
+              ],
+              [
+                "f′ < 0, f″ < 0",
+                "falls, more and more steeply",
+                "−x² for x > 0"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "To sketch f, mark the critical points and the places where f″ changes sign. They cut the axis into intervals. Draw the right shape on each one, and join the pieces."
+          },
+          {
+            "type": "sort",
+            "title": "Which shape is it?",
+            "prompt": "Match each description with the signs of f′ and f″.",
+            "bins": [
+              "f′ > 0, f″ > 0",
+              "f′ > 0, f″ < 0",
+              "f′ < 0, f″ > 0",
+              "f′ < 0, f″ < 0"
+            ],
+            "items": [
+              {
+                "text": "A ball falls faster and faster. f is its height.",
+                "bin": 3,
+                "why": "The height falls, and the slope gets more negative."
+              },
+              {
+                "text": "Coffee cools quickly at first and then slowly. f is its temperature.",
+                "bin": 2,
+                "why": "The temperature falls, and the slope rises toward 0."
+              },
+              {
+                "text": "A rumor spreads faster every day. f is the number who have heard it.",
+                "bin": 0,
+                "why": "The number rises, and so does the rate."
+              },
+              {
+                "text": "A plant grows, but less each week. f is its height.",
+                "bin": 1,
+                "why": "The height rises, and the rate falls."
+              }
+            ]
+          }
+        ],
+        "takeaway": "f′ gives the direction, and f″ gives the bend. Together they give the shape."
+      },
+      {
+        "id": "from-f-to-f-prime",
+        "title": "Draw f′ from a graph of f.",
+        "conceptTitle": "Draw f′ from a graph of f.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The height of f′ is the slope of f. So where f has a horizontal tangent, f′ is on the x-axis. Where f rises, f′ is above the axis, and where f falls, f′ is below it."
+          },
+          {
+            "type": "graph",
+            "caption": "The height of the dashed curve is the slope of the solid one",
+            "alt": "A solid cubic curve f with a peak at x = −1 and a valley at x = 1. A dashed parabola f′ crosses the x-axis at −1 and 1 and is lowest at x = 0, where f falls most steeply.",
+            "window": {
+              "x": [
+                -3,
+                3
+              ],
+              "y": [
+                -3,
+                5
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "sliders": [
+              {
+                "name": "a",
+                "label": "x-value of the point",
+                "min": -2,
+                "max": 2,
+                "step": 0.25,
+                "value": -1.5
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x^3/3 - x + 1",
+                "label": "f",
+                "labelAt": 2.1,
+                "labelPosition": "se"
+              },
+              {
+                "expr": "x^2 - 1",
+                "label": "f′",
+                "labelAt": -2.1,
+                "labelPosition": "sw",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  "a - 0.6",
+                  "a^3/3 - a + 1 - 0.6(a^2 - 1)"
+                ],
+                "to": [
+                  "a + 0.6",
+                  "a^3/3 - a + 1 + 0.6(a^2 - 1)"
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "a",
+                  "a^3/3 - a + 1"
+                ]
+              },
+              {
+                "at": [
+                  "a",
+                  "a^2 - 1"
+                ],
+                "label": "{a^2 - 1}",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Move x. The number beside the dashed curve is the slope of the short tangent line on f."
+          },
+          {
+            "type": "callout",
+            "title": "Corners become jumps",
+            "text": "Where f has a corner, f′ does not exist. The graph of f′ jumps from one slope to the other, with open circles at the jump."
+          }
+        ],
+        "takeaway": "Slope of f = height of f′."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Common mistake",
+        "title": "Two graphs on one page",
+        "body": "Before you answer, write down which function is drawn. A peak on a graph labeled f′ is not a maximum of f. It is a place where f has its steepest rise nearby.",
+        "transferQuestion": "f is a straight line that falls 3 units for every 1 unit to the right. Describe the graph of f′.",
+        "feedback": "It is the horizontal line y = −3, because the slope of f is −3 everywhere."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "How to go from f′ and f″ to the shape of f, and back.",
+    "minutes": 11,
+    "learningGoals": [
+      "FUN-4.A Justify conclusions about the behavior of a function based on the behavior of its derivatives."
+    ],
+    "bigIdea": "The signs of f′ and f″ give four basic shapes. Put the shapes side by side, and you have a sketch.",
+    "context": "You can now find where a graph rises, falls, and bends. This topic puts the pieces together, and it also works in reverse."
+  },
+  "bankPath": "calcab/banks/calcab-5-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Calculus Unit 5 overview",
+      "url": "https://fiveable.me/ap-calc/unit-5",
+      "note": "Checked for common mistakes, such as calling every critical point an extremum."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Calculus AB Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of all twelve topics and for how each test is stated."
+    }
+  ],
+  "assets": {}
+}

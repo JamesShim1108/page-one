@@ -1,0 +1,485 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 5 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-5",
+    "courseId": "calcbc",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcbc-5-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-2",
+            "questionIds": [
+              "calcbc-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-10",
+            "questionIds": [
+              "calcbc-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-3",
+            "questionIds": [
+              "calcbc-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-5",
+            "questionIds": [
+              "calcbc-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-8",
+            "questionIds": [
+              "calcbc-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-11",
+            "questionIds": [
+              "calcbc-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcbc-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcbc-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcbc-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcbc-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcbc-5-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcbc-5-frq-1",
+    "version": 1,
+    "courseId": "calcbc",
+    "unitId": "calcbc-5",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Analysis of a graph · 9 points",
+    "instructions": "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
+    "note": "Original practice question in the AP Calculus free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "graph",
+        "caption": "The graph of f′ on the interval 0 ≤ x ≤ 8",
+        "alt": "Three connected line segments. The first rises from (0, −2) to (2, 2). The second falls from (2, 2) to (4, −2). The third rises from (4, −2) to (8, 2). The graph crosses the x-axis at x = 1, x = 3, and x = 6.",
+        "window": {
+          "x": [
+            -0.5,
+            9
+          ],
+          "y": [
+            -3,
+            3
+          ]
+        },
+        "ticks": {
+          "x": 1,
+          "y": 1
+        },
+        "axisLabels": {
+          "x": "x",
+          "y": "f′(x)"
+        },
+        "segments": [
+          {
+            "from": [
+              0,
+              -2
+            ],
+            "to": [
+              2,
+              2
+            ]
+          },
+          {
+            "from": [
+              2,
+              2
+            ],
+            "to": [
+              4,
+              -2
+            ]
+          },
+          {
+            "from": [
+              4,
+              -2
+            ],
+            "to": [
+              8,
+              2
+            ]
+          }
+        ],
+        "points": [
+          {
+            "at": [
+              0,
+              -2
+            ]
+          },
+          {
+            "at": [
+              2,
+              2
+            ],
+            "label": "(2, 2)",
+            "position": "n"
+          },
+          {
+            "at": [
+              4,
+              -2
+            ],
+            "label": "(4, −2)",
+            "position": "s"
+          },
+          {
+            "at": [
+              8,
+              2
+            ],
+            "label": "(8, 2)",
+            "position": "n"
+          }
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Set up",
+        "text": "Write the equation, limit, or derivative that you need before you put in numbers."
+      },
+      {
+        "label": "Check conditions",
+        "text": "Before you use a theorem, say why it applies."
+      },
+      {
+        "label": "Finish the sentence",
+        "text": "Give units when there is a context, and a reason when the part asks you to justify."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Find all values of x in the interval 0 < x < 8 at which f has a relative minimum. Give a reason for your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-5-4",
+            "sectionId": "the-test",
+            "label": "The First Derivative Test"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) On which open intervals is the graph of f both decreasing and concave up? Give a reason for your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-5-6",
+            "sectionId": "bending",
+            "label": "Concavity"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Find the x-coordinate of each point of inflection of the graph of f. Give a reason for your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-5-9",
+            "sectionId": "the-chain",
+            "label": "Connecting f, f′, and f″"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) It is known that f(2) = 3. Let h(x) = (f(x))². Is h increasing or decreasing at x = 2? Show the work that leads to your answer.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-5-3",
+            "sectionId": "sign-of-f-prime",
+            "label": "Increasing and decreasing"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Answer",
+        "points": 1,
+        "guidance": "Earn the point for x = 1 and x = 6."
+      },
+      {
+        "id": "a-p2",
+        "field": "a",
+        "label": "(a) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that f′ changes from negative to positive at these values."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Intervals",
+        "points": 1,
+        "guidance": "Earn the point for 0 < x < 1 and 4 < x < 6."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that f′ is negative and increasing on these intervals."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Answer",
+        "points": 1,
+        "guidance": "Earn the point for x = 2 and x = 4."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that f′ changes from increasing to decreasing at x = 2 and from decreasing to increasing at x = 4."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Derivative of h",
+        "points": 1,
+        "guidance": "Earn the point for h′(x) = 2f(x) · f′(x)."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Value",
+        "points": 1,
+        "guidance": "Earn the point for h′(2) = 2(3)(2) = 12."
+      },
+      {
+        "id": "d-p3",
+        "field": "d",
+        "label": "(d) Conclusion",
+        "points": 1,
+        "guidance": "Earn the point for “increasing, because h′(2) > 0.”"
+      }
+    ],
+    "modelResponse": "(a) f has relative minimums at x = 1 and x = 6, because f′ changes from negative to positive at each of these values.\n\n(b) f is decreasing and its graph is concave up on 0 < x < 1 and on 4 < x < 6, because f′ is negative and increasing on both intervals.\n\n(c) The graph of f has points of inflection at x = 2, where f′ changes from increasing to decreasing, and at x = 4, where f′ changes from decreasing to increasing.\n\n(d) By the chain rule, h′(x) = 2f(x) · f′(x). So h′(2) = 2(3)(2) = 12. Since h′(2) > 0, h is increasing at x = 2.",
+    "alternateModel": "In (c), you can say that f″ changes sign: the slope of the graph of f′ is 2, then −2, and then 1.",
+    "commonErrors": [
+      "Reading the graph as if it showed f, and giving x = 4 as the only minimum in part (a).",
+      "Writing “it changes from negative to positive” without saying that f′ is what changes.",
+      "Giving 0 < x < 2 in part (b). f is increasing on part of that interval.",
+      "Leaving out the factor f′(x) in part (d)."
+    ],
+    "title": "Reading the graph of f′",
+    "headline": "Use the graph of a derivative to describe the function, with reasons.",
+    "prompt": "The function f is differentiable on the closed interval [0, 8]. The graph of f′, the derivative of f, consists of three line segments, as shown."
+  }
+}

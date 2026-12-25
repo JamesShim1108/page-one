@@ -1,0 +1,382 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 5 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-5",
+    "courseId": "calcab",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcab-5-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-2",
+            "questionIds": [
+              "calcab-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-10",
+            "questionIds": [
+              "calcab-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-3",
+            "questionIds": [
+              "calcab-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-5",
+            "questionIds": [
+              "calcab-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-8",
+            "questionIds": [
+              "calcab-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-11",
+            "questionIds": [
+              "calcab-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcab-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcab-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcab-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcab-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcab-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-5-1",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcab-5-practice",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "title": "Unit 5 mixed practice",
+    "quizType": "unit",
+    "selections": [
+      {
+        "topicId": "calcab-5-1",
+        "questionIds": [
+          "calcab-5-1-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-5-4",
+        "questionIds": [
+          "calcab-5-4-q05"
+        ]
+      },
+      {
+        "topicId": "calcab-5-6",
+        "questionIds": [
+          "calcab-5-6-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-5-2",
+        "questionIds": [
+          "calcab-5-2-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-5-10",
+        "questionIds": [
+          "calcab-5-10-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-5-7",
+        "questionIds": [
+          "calcab-5-7-q05"
+        ]
+      },
+      {
+        "topicId": "calcab-5-3",
+        "questionIds": [
+          "calcab-5-3-q05"
+        ]
+      },
+      {
+        "topicId": "calcab-5-12",
+        "questionIds": [
+          "calcab-5-12-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-5-5",
+        "questionIds": [
+          "calcab-5-5-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-5-9",
+        "questionIds": [
+          "calcab-5-9-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-5-8",
+        "questionIds": [
+          "calcab-5-8-q05"
+        ]
+      },
+      {
+        "topicId": "calcab-5-11",
+        "questionIds": [
+          "calcab-5-11-q05"
+        ]
+      },
+      {
+        "topicId": "calcab-5-4",
+        "questionIds": [
+          "calcab-5-4-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-5-7",
+        "questionIds": [
+          "calcab-5-7-q08"
+        ]
+      },
+      {
+        "topicId": "calcab-5-1",
+        "questionIds": [
+          "calcab-5-1-q08"
+        ]
+      },
+      {
+        "topicId": "calcab-5-6",
+        "questionIds": [
+          "calcab-5-6-q08"
+        ]
+      },
+      {
+        "topicId": "calcab-5-12",
+        "questionIds": [
+          "calcab-5-12-q07"
+        ]
+      },
+      {
+        "topicId": "calcab-5-9",
+        "questionIds": [
+          "calcab-5-9-q08"
+        ]
+      }
+    ],
+    "questionIds": [
+      "calcab-5-1-q06",
+      "calcab-5-4-q05",
+      "calcab-5-6-q06",
+      "calcab-5-2-q04",
+      "calcab-5-10-q04",
+      "calcab-5-7-q05",
+      "calcab-5-3-q05",
+      "calcab-5-12-q04",
+      "calcab-5-5-q04",
+      "calcab-5-9-q06",
+      "calcab-5-8-q05",
+      "calcab-5-11-q05",
+      "calcab-5-4-q06",
+      "calcab-5-7-q08",
+      "calcab-5-1-q08",
+      "calcab-5-6-q08",
+      "calcab-5-12-q07",
+      "calcab-5-9-q08"
+    ]
+  },
+  "bankPaths": [
+    "calcab/banks/calcab-5-1.json",
+    "calcab/banks/calcab-5-4.json",
+    "calcab/banks/calcab-5-6.json",
+    "calcab/banks/calcab-5-2.json",
+    "calcab/banks/calcab-5-10.json",
+    "calcab/banks/calcab-5-7.json",
+    "calcab/banks/calcab-5-3.json",
+    "calcab/banks/calcab-5-12.json",
+    "calcab/banks/calcab-5-5.json",
+    "calcab/banks/calcab-5-9.json",
+    "calcab/banks/calcab-5-8.json",
+    "calcab/banks/calcab-5-11.json"
+  ]
+}

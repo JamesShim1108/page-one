@@ -1,11 +1,5 @@
-// Title and weighting follow the CED. Topics are added as they are written.
+// Unit 5 is the same in AB and BC, but its weight on the BC Exam is lower.
+import { unit as shared } from "../../ap-calculus-ab/unit-05/unit.js";
+import { fromAB } from "../from-ab.js";
 
-export const unit = {
-  schemaVersion: 1,
-  id: "calcbc-5",
-  courseId: "calcbc",
-  number: 5,
-  title: "Analytical Applications of Differentiation",
-  period: "AP Exam weighting 10–15%",
-  status: "soon",
-};
+export const unit = { ...fromAB(shared), period: "AP Exam weighting 10–15%" };

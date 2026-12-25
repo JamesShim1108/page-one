@@ -1,0 +1,543 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 5 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-5",
+    "courseId": "calcbc",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcbc-5-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-2",
+            "questionIds": [
+              "calcbc-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-10",
+            "questionIds": [
+              "calcbc-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-3",
+            "questionIds": [
+              "calcbc-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-5",
+            "questionIds": [
+              "calcbc-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-8",
+            "questionIds": [
+              "calcbc-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-11",
+            "questionIds": [
+              "calcbc-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-4",
+            "questionIds": [
+              "calcbc-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-7",
+            "questionIds": [
+              "calcbc-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-1",
+            "questionIds": [
+              "calcbc-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-6",
+            "questionIds": [
+              "calcbc-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-12",
+            "questionIds": [
+              "calcbc-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-5-9",
+            "questionIds": [
+              "calcbc-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcbc-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcbc-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcbc-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcbc-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcbc-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcbc-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcbc-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcbc-5-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-5-1",
+    "courseId": "calcbc",
+    "unitId": "calcbc-5",
+    "order": 1,
+    "code": "5.1",
+    "title": "Using the Mean Value Theorem",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How an average rate of change guarantees an instantaneous one."
+  },
+  "framework": null,
+  "contentRevision": "e9eae7628de5b041",
+  "questions": [
+    {
+      "id": "calcbc-5-1-q01",
+      "topicId": "calcbc-5-1",
+      "concept": "check-conditions",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "Which conditions let you apply the Mean Value Theorem to f on [a, b]?",
+      "choices": [
+        "f is continuous on [a, b] and f(a) = f(b).",
+        "f is differentiable at a and at b.",
+        "f is continuous on [a, b] and differentiable on (a, b).",
+        "f is continuous on (a, b), and f(a) and f(b) both exist."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The theorem needs continuity on the closed interval and differentiability on the open interval.",
+      "choiceExplanations": [
+        "Equal endpoint values are not needed, and differentiability is missing.",
+        "The theorem needs a derivative between the endpoints and not at them.",
+        "The theorem needs continuity on the closed interval and differentiability on the open interval.",
+        "f could jump at an endpoint, and it might not be differentiable inside."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "f(a) = f(b) belongs to Rolle’s Theorem, a special case.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-1-q02",
+      "topicId": "calcbc-5-1",
+      "concept": "the-theorem",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "For f(x) = x² on [1, 5], what value of c does the Mean Value Theorem guarantee?",
+      "choices": [
+        "6",
+        "3",
+        "12",
+        "2.5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The average rate of change is (25 − 1)/(5 − 1) = 6. Since f′(c) = 2c = 6, c = 3.",
+      "choiceExplanations": [
+        "This is the average rate of change. Solve 2c = 6.",
+        "The average rate of change is (25 − 1)/(5 − 1) = 6. Since f′(c) = 2c = 6, c = 3.",
+        "This is f′(6), and 6 is not in the interval.",
+        "This is half of 5. The theorem uses both endpoints."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The average rate of change is a value of f′, and c is an input.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-5-1-q03",
+      "topicId": "calcbc-5-1",
+      "concept": "the-theorem",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The function f is differentiable, f(2) = 3, and f(6) = 11. Which value must f′ take somewhere on (2, 6)?",
+      "choices": [
+        "2",
+        "8",
+        "7",
+        "1/2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The average rate of change is (11 − 3)/(6 − 2) = 2, so f′(c) = 2 for some c in (2, 6).",
+      "choiceExplanations": [
+        "The average rate of change is (11 − 3)/(6 − 2) = 2, so f′(c) = 2 for some c in (2, 6).",
+        "This is the change in f. Divide it by the change in x.",
+        "This is the average of 3 and 11, a value that f must take.",
+        "This divides the change in x by the change in f."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A change of 8 happens over an interval of length 4.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-5-1-q04",
+      "topicId": "calcbc-5-1",
+      "concept": "check-conditions",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Why does the Mean Value Theorem not apply to f(x) = |x − 2| on [0, 4]?",
+      "choices": [
+        "f(0) and f(4) are equal.",
+        "f is not continuous at x = 2.",
+        "f is not differentiable at the endpoints.",
+        "f is not differentiable at x = 2."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The graph has a corner at x = 2, which is inside the interval, so f′(2) does not exist.",
+      "choiceExplanations": [
+        "Equal values are allowed. They make the average rate of change 0.",
+        "The graph has a corner at 2, but it has no break.",
+        "The theorem does not need derivatives at the endpoints.",
+        "The graph has a corner at x = 2, which is inside the interval, so f′(2) does not exist."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A corner breaks differentiability and not continuity.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-1-q05",
+      "topicId": "calcbc-5-1",
+      "concept": "the-theorem",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For f(x) = x³ − x on [0, 2], which value of c satisfies the conclusion of the Mean Value Theorem?",
+      "choices": [
+        "3",
+        "1",
+        "2/√3",
+        "−2/√3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The average rate of change is (6 − 0)/2 = 3. Solving 3c² − 1 = 3 gives c² = 4/3, and only c = 2/√3 is in (0, 2).",
+      "choiceExplanations": [
+        "This is the average rate of change.",
+        "f′(1) = 2, but the average rate of change is 3.",
+        "The average rate of change is (6 − 0)/2 = 3. Solving 3c² − 1 = 3 gives c² = 4/3, and only c = 2/√3 is in (0, 2).",
+        "This solves the equation but is not in (0, 2)."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Keep only the solutions inside the open interval.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-5-1-q06",
+      "topicId": "calcbc-5-1",
+      "concept": "the-theorem",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "The depth D(t) of water in a tank is a differentiable function. Based on the table, which statement must be true?",
+      "choices": [
+        "D′(t) = −1 for some t between 3 and 8.",
+        "D′(t) = 0 at t = 3.",
+        "D′(t) = −5 for some t between 3 and 8.",
+        "D′(t) is negative for all t between 3 and 8."
+      ],
+      "correctAnswer": 0,
+      "explanation": "(D(8) − D(3))/(8 − 3) = (5 − 10)/5 = −1. D is differentiable and so continuous, and the Mean Value Theorem gives a time with D′(t) = −1.",
+      "choiceExplanations": [
+        "(D(8) − D(3))/(8 − 3) = (5 − 10)/5 = −1. D is differentiable and so continuous, and the Mean Value Theorem gives a time with D′(t) = −1.",
+        "The table does not show that the greatest depth is at t = 3.",
+        "The change is −5, but it takes 5 hours.",
+        "The depth could rise for part of that time and still end lower."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The theorem gives a rate, so divide the change by the time.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Depth of water in a tank (data made up for practice)",
+          "columns": [
+            "t (hours)",
+            "0",
+            "3",
+            "8"
+          ],
+          "rows": [
+            [
+              "D(t) (feet)",
+              "4",
+              "10",
+              "5"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-1-q07",
+      "topicId": "calcbc-5-1",
+      "concept": "the-theorem",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A truck enters a toll road at 1:00 and leaves it 130 miles later at 3:00. Its position is a differentiable function of time. What does the Mean Value Theorem show?",
+      "choices": [
+        "The truck traveled at 65 miles per hour for the whole trip.",
+        "The truck’s speed was exactly 65 miles per hour at some moment.",
+        "The truck’s speed was never greater than 65 miles per hour.",
+        "The truck was going exactly 65 miles per hour at 2:00."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The average velocity is 130/2 = 65 miles per hour, so the velocity equals 65 at some moment between 1:00 and 3:00.",
+      "choiceExplanations": [
+        "Only the average is known to be 65.",
+        "The average velocity is 130/2 = 65 miles per hour, so the velocity equals 65 at some moment between 1:00 and 3:00.",
+        "An average of 65 allows faster and slower moments.",
+        "The theorem does not say when the moment happens."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The theorem promises that such a moment exists, but not when it is.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-5-1-q08",
+      "topicId": "calcbc-5-1",
+      "concept": "the-theorem",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "The function f is differentiable for all x, f(0) = 2, and f′(x) ≤ 5 for all x. What is the greatest possible value of f(3)?",
+      "choices": [
+        "15",
+        "7",
+        "5",
+        "17"
+      ],
+      "correctAnswer": 3,
+      "explanation": "By the Mean Value Theorem, (f(3) − 2)/3 = f′(c) ≤ 5. So f(3) ≤ 2 + 15 = 17, and f(x) = 5x + 2 reaches it.",
+      "choiceExplanations": [
+        "This is the greatest possible change. Add it to f(0).",
+        "This adds 5 once, but x increases by 3.",
+        "This is a bound on f′ and not on f.",
+        "By the Mean Value Theorem, (f(3) − 2)/3 = f′(c) ≤ 5. So f(3) ≤ 2 + 15 = 17, and f(x) = 5x + 2 reaches it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Start from f(0) = 2, and then add the greatest change, 3 · 5.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-5-1-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-1",
+      "title": "Topic 5.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-5-1-q01",
+        "calcbc-5-1-q02",
+        "calcbc-5-1-q03"
+      ]
+    },
+    {
+      "id": "calcbc-5-1-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-5",
+      "topicId": "calcbc-5-1",
+      "title": "Using the Mean Value Theorem topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-5-1-q04",
+        "calcbc-5-1-q05",
+        "calcbc-5-1-q06",
+        "calcbc-5-1-q07",
+        "calcbc-5-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-theorem": {
+      "id": "the-theorem",
+      "title": "Somewhere, the tangent is parallel to the secant.",
+      "section": "the-theorem",
+      "topicId": "calcbc-5-1"
+    },
+    "check-conditions": {
+      "id": "check-conditions",
+      "title": "No conditions, no conclusion.",
+      "section": "check-conditions",
+      "topicId": "calcbc-5-1"
+    }
+  },
+  "assets": {}
+}

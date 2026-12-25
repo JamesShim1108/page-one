@@ -1,0 +1,461 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 5 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-5",
+    "courseId": "calcab",
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "quizzes": [
+      {
+        "id": "calcab-5-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-2",
+            "questionIds": [
+              "calcab-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-10",
+            "questionIds": [
+              "calcab-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-3",
+            "questionIds": [
+              "calcab-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-5",
+            "questionIds": [
+              "calcab-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-8",
+            "questionIds": [
+              "calcab-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-11",
+            "questionIds": [
+              "calcab-5-11-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-5-4",
+            "questionIds": [
+              "calcab-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-5-7",
+            "questionIds": [
+              "calcab-5-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-1",
+            "questionIds": [
+              "calcab-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-6",
+            "questionIds": [
+              "calcab-5-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-5-12",
+            "questionIds": [
+              "calcab-5-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-5-9",
+            "questionIds": [
+              "calcab-5-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-5-1-quiz",
+        "title": "Using the Mean Value Theorem topic quiz"
+      },
+      {
+        "id": "calcab-5-2-quiz",
+        "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points topic quiz"
+      },
+      {
+        "id": "calcab-5-3-quiz",
+        "title": "Determining Intervals on Which a Function Is Increasing or Decreasing topic quiz"
+      },
+      {
+        "id": "calcab-5-4-quiz",
+        "title": "Using the First Derivative Test to Determine Relative (Local) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-5-quiz",
+        "title": "Using the Candidates Test to Determine Absolute (Global) Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-6-quiz",
+        "title": "Determining Concavity of Functions over Their Domains topic quiz"
+      },
+      {
+        "id": "calcab-5-7-quiz",
+        "title": "Using the Second Derivative Test to Determine Extrema topic quiz"
+      },
+      {
+        "id": "calcab-5-8-quiz",
+        "title": "Sketching Graphs of Functions and Their Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-5-9-quiz",
+        "title": "Connecting a Function, Its First Derivative, and Its Second Derivative topic quiz"
+      },
+      {
+        "id": "calcab-5-10-quiz",
+        "title": "Introduction to Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-11-quiz",
+        "title": "Solving Optimization Problems topic quiz"
+      },
+      {
+        "id": "calcab-5-12-quiz",
+        "title": "Exploring Behaviors of Implicit Relations topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-5-1",
+      "courseId": "calcab",
+      "unitId": "calcab-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How an average rate of change guarantees an instantaneous one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-5-frq-1",
+        "title": "Reading the graph of f′",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-5-frq-2",
+        "title": "One function, from end to end",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-5-5",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 5,
+    "code": "5.5",
+    "title": "Using the Candidates Test to Determine Absolute (Global) Extrema",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "How to find the greatest and least values of a function on a closed interval."
+  },
+  "framework": null,
+  "contentRevision": "30b1bd271dd0aae2",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-5-5",
+    "courseId": "calcab",
+    "unitId": "calcab-5",
+    "order": 5,
+    "code": "5.5",
+    "title": "Using the Candidates Test to Determine Absolute (Global) Extrema",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-5-5-candidates-test",
+        "topicId": "calcab-5-5",
+        "term": "Candidates Test",
+        "definition": "A method for absolute extrema on a closed interval: compare f at the endpoints and at the critical points inside."
+      },
+      {
+        "id": "calcab-5-5-candidate",
+        "topicId": "calcab-5-5",
+        "term": "Candidate",
+        "definition": "An endpoint or a critical point, where an absolute extremum could be."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-method",
+        "title": "Make a short list and compare.",
+        "conceptTitle": "Make a short list and compare.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By the Extreme Value Theorem, a continuous function on [a, b] has an absolute maximum and an absolute minimum. Each is either at an endpoint or at a critical point inside the interval. Those points are the candidates."
+          },
+          {
+            "type": "order",
+            "title": "Use the Candidates Test on a continuous function",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find f′(x)",
+              "Find the critical points that are inside the interval",
+              "Add the two endpoints to the list",
+              "Evaluate f at every candidate",
+              "Choose the greatest and the least value"
+            ],
+            "why": "The last comparison uses values of f and not values of f′."
+          },
+          {
+            "type": "paragraph",
+            "text": "Take f(x) = x³ − 3x² + 1 on [−1, 4]. f′(x) = 3x(x − 2), so the critical points are 0 and 2, both inside the interval."
+          },
+          {
+            "type": "table",
+            "caption": "Candidates for f(x) = x³ − 3x² + 1 on [−1, 4]",
+            "columns": [
+              "x",
+              "Why it is a candidate",
+              "f(x)"
+            ],
+            "rows": [
+              [
+                "−1",
+                "endpoint",
+                "−3"
+              ],
+              [
+                "0",
+                "f′(0) = 0",
+                "1"
+              ],
+              [
+                "2",
+                "f′(2) = 0",
+                "−3"
+              ],
+              [
+                "4",
+                "endpoint",
+                "17"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The absolute maximum value is 17, at x = 4. The absolute minimum value is −3, and it occurs twice, at x = −1 and x = 2."
+          }
+        ],
+        "takeaway": "Critical points inside the interval, plus both endpoints. Compare values of f."
+      },
+      {
+        "id": "watch-the-interval",
+        "title": "The interval decides.",
+        "conceptTitle": "The interval decides.",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Change the right endpoint",
+            "alt": "The curve y = x³ − 3x² + 1 from x = −0.5 to a movable right endpoint b, which starts at x = 1. The highest point is at x = 0 until b is greater than 3.",
+            "window": {
+              "x": [
+                -1,
+                4.4
+              ],
+              "y": [
+                -4,
+                16
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "sliders": [
+              {
+                "name": "b",
+                "label": "Right endpoint b",
+                "min": 1,
+                "max": 4,
+                "step": 0.25,
+                "value": 1
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x^3 - 3x^2 + 1",
+                "domain": [
+                  -0.5,
+                  "b"
+                ],
+                "endpoints": [
+                  "closed",
+                  "closed"
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "label": "f(0) = 1",
+                "position": "n"
+              },
+              {
+                "at": [
+                  "b",
+                  "b^3 - 3b^2 + 1"
+                ],
+                "label": "f(b) = {b^3 - 3b^2 + 1}",
+                "position": "nw"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Move b to the right. At first the maximum is at x = 0. When b passes 3, the right endpoint takes over. The formula for f never changed."
+          },
+          {
+            "type": "callout",
+            "title": "Drop the points outside",
+            "text": "If a critical point is not in the interval, it is not a candidate. Evaluating it anyway can give a “maximum” that the interval does not include."
+          }
+        ],
+        "takeaway": "Check that each critical point is in the interval before you evaluate it."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "The table is the justification",
+        "body": "For absolute extrema on a closed interval, show every candidate with its value of f, and then state the answer. This is a complete argument. A relative-extremum test alone is not, because it ignores the endpoints.",
+        "transferQuestion": "Find the absolute minimum value of f(x) = x² − 6x on [0, 4].",
+        "feedback": "f(0) = 0, f(3) = −9, and f(4) = −8. The absolute minimum value is −9."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "How to find the greatest and least values of a function on a closed interval.",
+    "minutes": 9,
+    "learningGoals": [
+      "FUN-4.A Justify conclusions about the behavior of a function based on the behavior of its derivatives."
+    ],
+    "bigIdea": "On a closed interval, the absolute extrema can be only at critical points or endpoints. So list those few points, and compare the values of f.",
+    "context": "The First Derivative Test finds relative extrema. To find the absolute ones, you also have to look at the ends of the interval."
+  },
+  "bankPath": "calcab/banks/calcab-5-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Calculus Unit 5 overview",
+      "url": "https://fiveable.me/ap-calc/unit-5",
+      "note": "Checked for common mistakes, such as calling every critical point an extremum."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Calculus AB Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of all twelve topics and for how each test is stated."
+    }
+  ],
+  "assets": {}
+}
