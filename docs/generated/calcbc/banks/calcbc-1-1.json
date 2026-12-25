@@ -1,0 +1,543 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Unit 1 is ready, and nine more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-1",
+    "courseId": "calcbc",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcbc-1-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-1-6",
+            "questionIds": [
+              "calcbc-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-3",
+            "questionIds": [
+              "calcbc-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-11",
+            "questionIds": [
+              "calcbc-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-1",
+            "questionIds": [
+              "calcbc-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-8",
+            "questionIds": [
+              "calcbc-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-13",
+            "questionIds": [
+              "calcbc-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-5",
+            "questionIds": [
+              "calcbc-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-10",
+            "questionIds": [
+              "calcbc-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-14",
+            "questionIds": [
+              "calcbc-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-7",
+            "questionIds": [
+              "calcbc-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-4",
+            "questionIds": [
+              "calcbc-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-12",
+            "questionIds": [
+              "calcbc-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-9",
+            "questionIds": [
+              "calcbc-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-2",
+            "questionIds": [
+              "calcbc-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcbc-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcbc-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcbc-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcbc-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcbc-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcbc-1-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-1-1",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Introducing Calculus: Can Change Occur at an Instant?",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+  },
+  "framework": null,
+  "contentRevision": "0e5d7f4c14b3324d",
+  "questions": [
+    {
+      "id": "calcbc-1-1-q01",
+      "topicId": "calcbc-1-1",
+      "concept": "average-rate",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the average rate of change of f(x) = x² + 1 over the interval [2, 5]?",
+      "choices": [
+        "3",
+        "7",
+        "31/3",
+        "21"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f(5) − f(2) = 26 − 5 = 21, and 21/(5 − 2) = 7.",
+      "choiceExplanations": [
+        "This is the length of the interval, 5 − 2.",
+        "f(5) − f(2) = 26 − 5 = 21, and 21/(5 − 2) = 7.",
+        "This adds f(2) and f(5) instead of subtracting them.",
+        "This is f(5) − f(2) without dividing by the length of the interval."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The change in f is only the numerator. A rate also divides by the change in x.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-1-q02",
+      "topicId": "calcbc-1-1",
+      "concept": "average-rate",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "On the graph of f, what does (f(b) − f(a))/(b − a) represent?",
+      "choices": [
+        "The height of the graph halfway between a and b",
+        "The slope of the tangent line at x = a",
+        "The area under the graph from a to b",
+        "The slope of the secant line through x = a and x = b"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Rise over run between two points on the graph is the slope of the secant line through them.",
+      "choiceExplanations": [
+        "The expression is a ratio of changes, not a height.",
+        "A tangent line involves a single point, and this expression uses two.",
+        "Area comes from accumulating values and not from dividing two changes.",
+        "Rise over run between two points on the graph is the slope of the secant line through them."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Two points give a secant line. One point, approached by a limit, gives a tangent line.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-1-1-q03",
+      "topicId": "calcbc-1-1",
+      "concept": "shrinking-intervals",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For s(t) = t², the average rate of change from t = 3 to t = 3 + h, where h ≠ 0, simplifies to 6 + h. What is the instantaneous rate of change at t = 3?",
+      "choices": [
+        "6",
+        "6 + h",
+        "9",
+        "Undefined, because h cannot equal 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "As h gets close to 0, 6 + h gets close to 6. That is the instantaneous rate.",
+      "choiceExplanations": [
+        "As h gets close to 0, 6 + h gets close to 6. That is the instantaneous rate.",
+        "This is the average rate over an interval of length h, not the rate at an instant.",
+        "This is the position s(3), not a rate.",
+        "The average rate is undefined at h = 0, but the values it approaches are not."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "h never equals 0. The question is what 6 + h approaches as h shrinks.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-1-q04",
+      "topicId": "calcbc-1-1",
+      "concept": "shrinking-intervals",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Based on the table, which is the best estimate of the car’s speed, in miles per hour, at t = 2?",
+      "choices": [
+        "50",
+        "57",
+        "60",
+        "100"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The shortest interval starting at t = 2 is from 2 to 2.01: (100.6 − 100)/0.01 = 60 miles per hour.",
+      "choiceExplanations": [
+        "This is the average speed from t = 0 to t = 2 if the car started at 0 miles.",
+        "This uses the interval from 1.9 to 2, which is longer than the shortest one available.",
+        "The shortest interval starting at t = 2 is from 2 to 2.01: (100.6 − 100)/0.01 = 60 miles per hour.",
+        "This is the distance at t = 2, not a speed."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Shorter intervals usually estimate the rate at an instant better than longer ones.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Distance d(t), in miles, that a car has traveled after t hours",
+          "columns": [
+            "t",
+            "1.9",
+            "2.0",
+            "2.01",
+            "2.1"
+          ],
+          "rows": [
+            [
+              "d(t)",
+              "94.3",
+              "100",
+              "100.6",
+              "106.1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-1-1-q05",
+      "topicId": "calcbc-1-1",
+      "concept": "average-rate",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A student tries to find the instantaneous rate of change of f at x = 4 by computing (f(4) − f(4))/(4 − 4). Why does this fail?",
+      "choices": [
+        "The function f might not be a polynomial",
+        "The numerator should be f(4) + f(4)",
+        "The student should have used x = 0 as the second input",
+        "The change in x is 0, and division by 0 is undefined"
+      ],
+      "correctAnswer": 3,
+      "explanation": "An average rate of change is undefined when the change in the independent variable is zero.",
+      "choiceExplanations": [
+        "The problem occurs for every function, polynomial or not.",
+        "Rates of change use differences and not sums.",
+        "Any single second point gives an average rate, not the rate at an instant.",
+        "An average rate of change is undefined when the change in the independent variable is zero."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The remedy is not one better second point. It is a limit as the second point approaches the first.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-1-q06",
+      "topicId": "calcbc-1-1",
+      "concept": "shrinking-intervals",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Let f(x) = 3x² − x. For h ≠ 0, what is the average rate of change of f from x = 1 to x = 1 + h?",
+      "choices": [
+        "5h + 3h²",
+        "5 + 3h",
+        "6 + 3h",
+        "5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f(1 + h) = 3(1 + 2h + h²) − 1 − h = 2 + 5h + 3h², and f(1) = 2. The change is 5h + 3h², and dividing by h gives 5 + 3h.",
+      "choiceExplanations": [
+        "This is the change in f before dividing by h.",
+        "f(1 + h) = 3(1 + 2h + h²) − 1 − h = 2 + 5h + 3h², and f(1) = 2. The change is 5h + 3h², and dividing by h gives 5 + 3h.",
+        "This drops the −x term, which contributes −1.",
+        "This is the value that the average rate approaches, not the average rate itself."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "An average rate over an interval of length h still depends on h.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-1-q07",
+      "topicId": "calcbc-1-1",
+      "concept": "shrinking-intervals",
+      "difficulty": "medium",
+      "skill": "notation",
+      "prompt": "The temperature of an oven, in degrees Fahrenheit, t minutes after it is turned on is T(t). Which statement describes an instantaneous rate of change?",
+      "choices": [
+        "The oven warmed by 120 degrees in the first 4 minutes.",
+        "The oven warmed by an average of 30 degrees per minute from t = 0 to t = 4.",
+        "At t = 4, the oven was warming at 22 degrees per minute.",
+        "At t = 4, the oven was at 190 degrees."
+      ],
+      "correctAnswer": 2,
+      "explanation": "An instantaneous rate belongs to a single time and has units of degrees per minute.",
+      "choiceExplanations": [
+        "This is a total change over an interval.",
+        "The word “average” and the interval show an average rate.",
+        "An instantaneous rate belongs to a single time and has units of degrees per minute.",
+        "This is a temperature at an instant and not a rate."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for one time together with rate units.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-1-1-q08",
+      "topicId": "calcbc-1-1",
+      "concept": "shrinking-intervals",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "For a function g, the average rates of change from x = 2 to x = 2 + h are 4.1, 4.01, and 4.001 for h = 0.1, 0.01, and 0.001. For h = −0.1, −0.01, and −0.001, they are 3.9, 3.99, and 3.999. Which conclusion is best supported?",
+      "choices": [
+        "The instantaneous rate of change of g at x = 2 is about 4.",
+        "The value of g(2) is about 4.",
+        "The instantaneous rate of change cannot be estimated, because the two sides differ.",
+        "The average rate of change of g is 4 on every interval."
+      ],
+      "correctAnswer": 0,
+      "explanation": "From both sides, the average rates approach 4 as the interval shrinks, so 4 is a reasonable estimate of the rate at x = 2.",
+      "choiceExplanations": [
+        "From both sides, the average rates approach 4 as the interval shrinks, so 4 is a reasonable estimate of the rate at x = 2.",
+        "The numbers given are rates of change and not values of g.",
+        "The two sides approach the same number, 4.",
+        "The listed average rates are all different from 4."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The rates do not have to be equal at each step. They have to approach the same number.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-1-1-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "topicId": "calcbc-1-1",
+      "title": "Topic 1.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-1-1-q01",
+        "calcbc-1-1-q02",
+        "calcbc-1-1-q03"
+      ]
+    },
+    {
+      "id": "calcbc-1-1-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "topicId": "calcbc-1-1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-1-1-q04",
+        "calcbc-1-1-q05",
+        "calcbc-1-1-q06",
+        "calcbc-1-1-q07",
+        "calcbc-1-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "average-rate": {
+      "id": "average-rate",
+      "title": "An average rate compares two points.",
+      "section": "average-rate",
+      "topicId": "calcbc-1-1"
+    },
+    "shrinking-intervals": {
+      "id": "shrinking-intervals",
+      "title": "Shrinking intervals close in on an instant.",
+      "section": "shrinking-intervals",
+      "topicId": "calcbc-1-1"
+    }
+  },
+  "assets": {}
+}

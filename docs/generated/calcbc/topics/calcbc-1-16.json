@@ -1,0 +1,470 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Unit 1 is ready, and nine more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-1",
+    "courseId": "calcbc",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcbc-1-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-1-6",
+            "questionIds": [
+              "calcbc-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-3",
+            "questionIds": [
+              "calcbc-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-11",
+            "questionIds": [
+              "calcbc-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-1",
+            "questionIds": [
+              "calcbc-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-8",
+            "questionIds": [
+              "calcbc-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-13",
+            "questionIds": [
+              "calcbc-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-5",
+            "questionIds": [
+              "calcbc-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-10",
+            "questionIds": [
+              "calcbc-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-14",
+            "questionIds": [
+              "calcbc-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-7",
+            "questionIds": [
+              "calcbc-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-4",
+            "questionIds": [
+              "calcbc-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-12",
+            "questionIds": [
+              "calcbc-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-9",
+            "questionIds": [
+              "calcbc-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-2",
+            "questionIds": [
+              "calcbc-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcbc-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcbc-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcbc-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcbc-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcbc-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcbc-1-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-1-16",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 16,
+    "code": "1.16",
+    "title": "Working with the Intermediate Value Theorem (IVT)",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Why a continuous function cannot skip values, and how to use that fact to prove that a solution exists."
+  },
+  "framework": null,
+  "contentRevision": "f353a95b99122c8b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-1-16",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 16,
+    "code": "1.16",
+    "title": "Working with the Intermediate Value Theorem (IVT)",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-1-16-intermediate-value-theorem",
+        "topicId": "calcbc-1-16",
+        "term": "Intermediate Value Theorem",
+        "definition": "A continuous function on [a, b] takes every value between f(a) and f(b) at some input in between."
+      },
+      {
+        "id": "calcbc-1-16-existence-theorem",
+        "topicId": "calcbc-1-16",
+        "term": "Existence theorem",
+        "definition": "A theorem that guarantees that something exists without telling you where it is."
+      },
+      {
+        "id": "calcbc-1-16-closed-interval",
+        "topicId": "calcbc-1-16",
+        "term": "Closed interval",
+        "definition": "An interval that includes its endpoints, written [a, b]."
+      }
+    ],
+    "sections": [
+      {
+        "id": "statement",
+        "title": "What the theorem says.",
+        "conceptTitle": "What the theorem says.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Intermediate Value Theorem (IVT): if f is continuous on the closed interval [a, b], and d is a number between f(a) and f(b), then there is at least one number c between a and b with f(c) = d."
+          },
+          {
+            "type": "graph",
+            "caption": "Move the height d. The curve always meets it.",
+            "alt": "A continuous curve from (0, 1) to (6, 7), with a horizontal line at height d that a slider moves.",
+            "window": {
+              "x": [
+                -1,
+                7
+              ],
+              "y": [
+                -1,
+                9
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "sliders": [
+              {
+                "name": "d",
+                "label": "d",
+                "min": 1.5,
+                "max": 6.5,
+                "step": 0.5,
+                "value": 4
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x + 1 + 1.5sin(pi*x/3)",
+                "domain": [
+                  0,
+                  6
+                ],
+                "endpoints": [
+                  "closed",
+                  "closed"
+                ],
+                "label": "f",
+                "labelAt": 1.5,
+                "labelPosition": "nw"
+              },
+              {
+                "expr": "d",
+                "color": 2,
+                "dashed": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The theorem promises at least one c. There may be more. It does not say what c is."
+          },
+          {
+            "type": "paragraph",
+            "text": "Both conditions matter. If f has a jump, it can skip values. If d is not between f(a) and f(b), nothing is promised."
+          },
+          {
+            "type": "sort",
+            "title": "Does the IVT guarantee f(c) = 5 for some c in (1, 4)?",
+            "prompt": "Check both conditions.",
+            "bins": [
+              "Guaranteed",
+              "Not guaranteed"
+            ],
+            "items": [
+              {
+                "text": "f is continuous on [1, 4], f(1) = 2, and f(4) = 8.",
+                "bin": 0,
+                "why": "5 is between 2 and 8."
+              },
+              {
+                "text": "f(1) = 2 and f(4) = 8. Nothing else is known.",
+                "bin": 1,
+                "why": "Without continuity, f could skip 5."
+              },
+              {
+                "text": "f is continuous on [1, 4], f(1) = 6, and f(4) = 9.",
+                "bin": 1,
+                "why": "5 is not between 6 and 9. f might still reach 5, but nothing guarantees it."
+              },
+              {
+                "text": "f is continuous on [1, 4], f(1) = 7, and f(4) = −3.",
+                "bin": 0,
+                "why": "5 is between −3 and 7. The function may be going down."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Continuous on [a, b], and d between f(a) and f(b): then f(c) = d for at least one c in between."
+      },
+      {
+        "id": "using-it",
+        "title": "Show that an equation has a solution.",
+        "conceptTitle": "Show that an equation has a solution.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Show that x³ + x = 5 has a solution between 1 and 2."
+          },
+          {
+            "type": "paragraph",
+            "text": "Let f(x) = x³ + x. It is a polynomial, so it is continuous on [1, 2]. f(1) = 2 and f(2) = 10. Since 5 is between 2 and 10, the IVT guarantees a number c in (1, 2) with f(c) = 5."
+          },
+          {
+            "type": "order",
+            "title": "Write an IVT argument",
+            "prompt": "Put the parts in the order a reader needs them.",
+            "steps": [
+              "Name the function and the interval",
+              "State that the function is continuous on the closed interval, and why",
+              "Compute the values at both endpoints",
+              "Point out that the target is between those values",
+              "Conclude by the IVT that some c in the interval reaches the target"
+            ],
+            "why": "Continuity comes before the theorem, because the theorem does not apply without it."
+          },
+          {
+            "type": "callout",
+            "title": "Where points are lost",
+            "text": "The most common missing piece is continuity. If a problem says that f is differentiable, write “f is differentiable, so f is continuous” before you use the IVT."
+          },
+          {
+            "type": "paragraph",
+            "text": "With a table, look for two neighboring entries on opposite sides of the target. If f is continuous, each such pair guarantees at least one solution between them."
+          }
+        ],
+        "takeaway": "State continuity, compute both ends, show that the target is between them, and name the theorem."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Unit wrap-up",
+        "title": "From limits to theorems",
+        "body": "Limits gave you the definition of continuity, and continuity gave you the IVT. Unit 2 uses limits again to define the derivative.",
+        "transferQuestion": "The temperature was 50°F at 6 a.m. and 71°F at noon. Must it have been exactly 60°F at some time between?",
+        "feedback": "Yes, if temperature changes continuously with time, which is a reasonable model. Since 60 is between 50 and 71, the IVT applies."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Why a continuous function cannot skip values, and how to use that fact to prove that a solution exists.",
+    "minutes": 9,
+    "learningGoals": [
+      "FUN-1.A Explain the behavior of a function on an interval using the Intermediate Value Theorem."
+    ],
+    "bigIdea": "If you walk from height 2 to height 9 without a break, you pass through every height in between.",
+    "context": "This is the first of several existence theorems. It guarantees that something happens without saying where."
+  },
+  "bankPath": "calcbc/banks/calcbc-1-16.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "khan",
+      "label": "Khan Academy: AP Calculus AB, Limits and continuity",
+      "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-limits-new",
+      "note": "Unit outline, checked for the order in which ideas and techniques are introduced."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Calculus Unit 1 overview",
+      "url": "https://fiveable.me/ap-calc/unit-1",
+      "note": "Checked for common mistakes, such as stopping at 0/0."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Calculus AB Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all 16 topics."
+    }
+  ],
+  "assets": {}
+}

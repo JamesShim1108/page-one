@@ -1,0 +1,521 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Unit 1 is ready, and nine more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-1",
+    "courseId": "calcbc",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcbc-1-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-1-6",
+            "questionIds": [
+              "calcbc-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-3",
+            "questionIds": [
+              "calcbc-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-11",
+            "questionIds": [
+              "calcbc-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-1",
+            "questionIds": [
+              "calcbc-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-8",
+            "questionIds": [
+              "calcbc-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-13",
+            "questionIds": [
+              "calcbc-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-5",
+            "questionIds": [
+              "calcbc-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-10",
+            "questionIds": [
+              "calcbc-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-14",
+            "questionIds": [
+              "calcbc-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-7",
+            "questionIds": [
+              "calcbc-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-4",
+            "questionIds": [
+              "calcbc-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-12",
+            "questionIds": [
+              "calcbc-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-9",
+            "questionIds": [
+              "calcbc-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-2",
+            "questionIds": [
+              "calcbc-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcbc-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcbc-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcbc-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcbc-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcbc-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcbc-1-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-1-11",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 11,
+    "code": "1.11",
+    "title": "Defining Continuity at a Point",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "The three-part definition of continuity at a point, and how to use it in a written justification."
+  },
+  "framework": null,
+  "contentRevision": "0a5b625c3f02f66b",
+  "questions": [
+    {
+      "id": "calcbc-1-11-q01",
+      "topicId": "calcbc-1-11",
+      "concept": "definition",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "Which statement is equivalent to “f is continuous at x = 6”?",
+      "choices": [
+        "f(6) exists.",
+        "lim x→6 f(x) exists.",
+        "lim x→6⁻ f(x) = lim x→6⁺ f(x)",
+        "lim x→6 f(x) = f(6)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "This one equation says that the limit exists, that the value exists, and that they are equal.",
+      "choiceExplanations": [
+        "This is only one of the three conditions.",
+        "The limit must also equal f(6).",
+        "This shows only that the limit exists.",
+        "This one equation says that the limit exists, that the value exists, and that they are equal."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Matching sides give a limit. Continuity also needs the value to match.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-11-q02",
+      "topicId": "calcbc-1-11",
+      "concept": "definition",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "f(2) = 4 and lim x→2 f(x) = 7. Which condition for continuity at x = 2 fails?",
+      "choices": [
+        "f(2) must exist.",
+        "lim x→2 f(x) must equal f(2).",
+        "lim x→2 f(x) must exist.",
+        "None, so f is continuous at x = 2."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both numbers exist, but 7 ≠ 4.",
+      "choiceExplanations": [
+        "f(2) exists and equals 4.",
+        "Both numbers exist, but 7 ≠ 4.",
+        "The limit exists and equals 7.",
+        "The value and the limit are different numbers."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Existing is not enough. The two numbers have to be the same.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-11-q03",
+      "topicId": "calcbc-1-11",
+      "concept": "justify",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Let f(x) = 3x − 2 for x < 1, f(1) = 1, and f(x) = x² for x > 1. Which statement is true?",
+      "choices": [
+        "f is continuous at x = 1, because both sides and f(1) equal 1.",
+        "f is not continuous at x = 1, because f has three parts.",
+        "f is not continuous at x = 1, because the limit does not exist.",
+        "f is continuous at x = 1, because f(1) is defined."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The left limit is 3 − 2 = 1, the right limit is 1² = 1, and f(1) = 1. All three agree.",
+      "choiceExplanations": [
+        "The left limit is 3 − 2 = 1, the right limit is 1² = 1, and f(1) = 1. All three agree.",
+        "The number of parts does not matter if they meet.",
+        "Both one-sided limits equal 1.",
+        "The value alone is not enough to show continuity."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Two choices reach a true conclusion, but only one gives a complete reason.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-11-q04",
+      "topicId": "calcbc-1-11",
+      "concept": "justify",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Which is a complete justification that g is NOT continuous at x = 0, where g(x) = cos x for x < 0 and g(x) = 2x for x ≥ 0?",
+      "choices": [
+        "g is piecewise, and piecewise functions have breaks.",
+        "g(0) = 2(0) = 0, so g is defined at x = 0.",
+        "lim x→0⁻ g(x) = 1 and lim x→0⁺ g(x) = 0, so lim x→0 g(x) does not exist.",
+        "cos x and 2x are different functions, so they cannot meet."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The one-sided limits differ, so the limit does not exist, and the second condition fails.",
+      "choiceExplanations": [
+        "Many piecewise functions are continuous.",
+        "This is true, but it does not show a break.",
+        "The one-sided limits differ, so the limit does not exist, and the second condition fails.",
+        "Different formulas can meet at the same point."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A justification has to name a condition that fails and show why.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-11-q05",
+      "topicId": "calcbc-1-11",
+      "concept": "definition",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "f is continuous at x = 3, and lim x→3⁻ f(x) = 8. What is f(3)?",
+      "choices": [
+        "8",
+        "3",
+        "It cannot be found from a one-sided limit.",
+        "11"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Continuity means that the two-sided limit exists and equals f(3). The two-sided limit must equal the left-hand limit, 8.",
+      "choiceExplanations": [
+        "Continuity means that the two-sided limit exists and equals f(3). The two-sided limit must equal the left-hand limit, 8.",
+        "This is the input.",
+        "Continuity guarantees that both sides match the value.",
+        "This adds the input and the limit."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Without continuity, the left-hand limit alone would not be enough.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-11-q06",
+      "topicId": "calcbc-1-11",
+      "concept": "justify",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For which function is f continuous at x = 2?",
+      "choices": [
+        "f(x) = (x² − 4)/(x − 2)",
+        "f(x) = x + 2 for x ≠ 2, and f(2) = 0",
+        "f(x) = 1/(x − 2) for x ≠ 2, and f(2) = 0",
+        "f(x) = (x² − 4)/(x − 2) for x ≠ 2, and f(2) = 4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The limit at 2 is 4, and f(2) is defined to be 4, so they match.",
+      "choiceExplanations": [
+        "f(2) is undefined.",
+        "The limit is 4, but the value is 0.",
+        "f is unbounded near 2, so the limit does not exist.",
+        "The limit at 2 is 4, and f(2) is defined to be 4, so they match."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The formula by itself has a hole. The extra line fills it with the right value.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-11-q07",
+      "topicId": "calcbc-1-11",
+      "concept": "definition",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "If f is NOT continuous at x = 5, which must be true?",
+      "choices": [
+        "f(5) is undefined.",
+        "At least one of the three conditions fails at x = 5.",
+        "lim x→5 f(x) does not exist.",
+        "f has a vertical asymptote at x = 5."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Continuity requires all three conditions, so its failure means that at least one of them fails.",
+      "choiceExplanations": [
+        "f(5) might exist but not match the limit.",
+        "Continuity requires all three conditions, so its failure means that at least one of them fails.",
+        "The limit might exist but not match f(5).",
+        "The break could be a hole or a jump."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "“Not all three” does not say which one.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-11-q08",
+      "topicId": "calcbc-1-11",
+      "concept": "justify",
+      "difficulty": "hard",
+      "skill": "notation",
+      "prompt": "A student writes: “lim x→1⁻ f(x) = 2 and lim x→1⁺ f(x) = 2, so f is continuous at x = 1.” What is missing?",
+      "choices": [
+        "A graph of f",
+        "The limit as x→0",
+        "A comparison of the limit with f(1)",
+        "Nothing, because the justification is complete"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The work shows that lim x→1 f(x) = 2. Continuity also needs f(1) = 2.",
+      "choiceExplanations": [
+        "A graph is not required for a justification.",
+        "The limit at another input is not relevant.",
+        "The work shows that lim x→1 f(x) = 2. Continuity also needs f(1) = 2.",
+        "The limit exists, but f(1) might be missing or different."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Matching one-sided limits rule out a jump but not a hole.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-1-11-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "topicId": "calcbc-1-11",
+      "title": "Topic 1.11 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-1-11-q01",
+        "calcbc-1-11-q02",
+        "calcbc-1-11-q03"
+      ]
+    },
+    {
+      "id": "calcbc-1-11-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "topicId": "calcbc-1-11",
+      "title": "Defining Continuity at a Point topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-1-11-q04",
+        "calcbc-1-11-q05",
+        "calcbc-1-11-q06",
+        "calcbc-1-11-q07",
+        "calcbc-1-11-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "definition": {
+      "id": "definition",
+      "title": "Three conditions, all required.",
+      "section": "definition",
+      "topicId": "calcbc-1-11"
+    },
+    "justify": {
+      "id": "justify",
+      "title": "Write it as an argument.",
+      "section": "justify",
+      "topicId": "calcbc-1-11"
+    }
+  },
+  "assets": {}
+}

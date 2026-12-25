@@ -1,0 +1,521 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Unit 1 is ready, and nine more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-1",
+    "courseId": "calcbc",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcbc-1-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-1-6",
+            "questionIds": [
+              "calcbc-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-3",
+            "questionIds": [
+              "calcbc-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-11",
+            "questionIds": [
+              "calcbc-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-1",
+            "questionIds": [
+              "calcbc-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-8",
+            "questionIds": [
+              "calcbc-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-13",
+            "questionIds": [
+              "calcbc-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-5",
+            "questionIds": [
+              "calcbc-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-10",
+            "questionIds": [
+              "calcbc-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-14",
+            "questionIds": [
+              "calcbc-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-7",
+            "questionIds": [
+              "calcbc-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-4",
+            "questionIds": [
+              "calcbc-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-12",
+            "questionIds": [
+              "calcbc-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-9",
+            "questionIds": [
+              "calcbc-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-2",
+            "questionIds": [
+              "calcbc-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcbc-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcbc-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcbc-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcbc-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcbc-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcbc-1-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-1-14",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 14,
+    "code": "1.14",
+    "title": "Connecting Infinite Limits and Vertical Asymptotes",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "How to describe unbounded behavior near a vertical asymptote with one-sided limits."
+  },
+  "framework": null,
+  "contentRevision": "a9b9832d6445c6bc",
+  "questions": [
+    {
+      "id": "calcbc-1-14-q01",
+      "topicId": "calcbc-1-14",
+      "concept": "notation",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "Which statement shows that x = 7 is a vertical asymptote of the graph of f?",
+      "choices": [
+        "f(7) is undefined.",
+        "lim x→7 f(x) = 0",
+        "lim x→7⁺ f(x) = ∞",
+        "lim x→∞ f(x) = 7"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A vertical asymptote at x = 7 means that f is unbounded as x approaches 7 from at least one side.",
+      "choiceExplanations": [
+        "This is also true at a hole.",
+        "Values near 0 are not unbounded.",
+        "A vertical asymptote at x = 7 means that f is unbounded as x approaches 7 from at least one side.",
+        "This gives a horizontal asymptote, y = 7."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Notice which part is infinite. For a vertical asymptote it is the output.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-14-q02",
+      "topicId": "calcbc-1-14",
+      "concept": "sign-analysis",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is lim x→4⁻ 1/(x − 4)?",
+      "choices": [
+        "−∞",
+        "∞",
+        "0",
+        "1/4"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For x just less than 4, x − 4 is a small negative number, so 1/(x − 4) is a large negative number.",
+      "choiceExplanations": [
+        "For x just less than 4, x − 4 is a small negative number, so 1/(x − 4) is a large negative number.",
+        "This is the limit from the right.",
+        "The denominator approaches 0, not the fraction.",
+        "This does not substitute into x − 4."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "On the left of 4, x − 4 is negative.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-14-q03",
+      "topicId": "calcbc-1-14",
+      "concept": "sign-analysis",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is lim x→−2⁺ (x − 1)/(x + 2)?",
+      "choices": [
+        "∞",
+        "1",
+        "−3",
+        "−∞"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Near −2 the numerator is close to −3. From the right, x + 2 is small and positive. Negative over positive is negative, so the limit is −∞.",
+      "choiceExplanations": [
+        "This leaves out the negative sign of the numerator.",
+        "This compares the leading terms, which is for x→∞.",
+        "This is the limit of the numerator alone.",
+        "Near −2 the numerator is close to −3. From the right, x + 2 is small and positive. Negative over positive is negative, so the limit is −∞."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the sign of the numerator as well as the denominator.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-14-q04",
+      "topicId": "calcbc-1-14",
+      "concept": "sign-analysis",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Which statement describes f(x) = 5/(x − 1)² near x = 1?",
+      "choices": [
+        "lim x→1⁻ f(x) = −∞ and lim x→1⁺ f(x) = ∞",
+        "lim x→1⁻ f(x) = ∞ and lim x→1⁺ f(x) = ∞",
+        "lim x→1 f(x) = 5",
+        "lim x→1⁻ f(x) = −∞ and lim x→1⁺ f(x) = −∞"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(x − 1)² is small and positive on each side, so f grows without bound on both.",
+      "choiceExplanations": [
+        "The square makes the denominator positive on both sides.",
+        "(x − 1)² is small and positive on each side, so f grows without bound on both.",
+        "The fraction is unbounded near 1.",
+        "A positive number over a positive number is positive."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "An even power does not change sign at its zero.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-14-q05",
+      "topicId": "calcbc-1-14",
+      "concept": "notation",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Which vertical asymptotes does the graph of f(x) = (x² − x − 2)/(x² − 4) have?",
+      "choices": [
+        "x = 2 and x = −2",
+        "x = 2 only",
+        "x = −2 only",
+        "x = −1 only"
+      ],
+      "correctAnswer": 2,
+      "explanation": "f(x) = ((x − 2)(x + 1))/((x − 2)(x + 2)). After canceling, only x + 2 is left in the denominator.",
+      "choiceExplanations": [
+        "The factor x − 2 cancels, so there is a hole at x = 2.",
+        "This is where the hole is.",
+        "f(x) = ((x − 2)(x + 1))/((x − 2)(x + 2)). After canceling, only x + 2 is left in the denominator.",
+        "This is a zero of the numerator."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Two zeros of the denominator do not have to mean two asymptotes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-14-q06",
+      "topicId": "calcbc-1-14",
+      "concept": "notation",
+      "difficulty": "medium",
+      "skill": "notation",
+      "prompt": "lim x→3 g(x) = ∞. Which is the best interpretation?",
+      "choices": [
+        "The limit exists and equals the number ∞.",
+        "g(3) = ∞",
+        "As x grows without bound, g(x) approaches 3.",
+        "As x approaches 3 from either side, g(x) grows without bound."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The notation describes unbounded growth on both sides of 3. The limit does not exist as a real number.",
+      "choiceExplanations": [
+        "Infinity is not a real number.",
+        "A function’s value cannot be ∞, and the limit says nothing about g(3).",
+        "This describes lim x→∞ g(x) = 3.",
+        "The notation describes unbounded growth on both sides of 3. The limit does not exist as a real number."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The equals sign describes behavior here. It does not assign a value.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-1-14-q07",
+      "topicId": "calcbc-1-14",
+      "concept": "sign-analysis",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is lim x→(π/2)⁻ tan x?",
+      "choices": [
+        "∞",
+        "−∞",
+        "1",
+        "0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "tan x = (sin x)/(cos x). Just to the left of π/2, sin x is near 1 and cos x is small and positive.",
+      "choiceExplanations": [
+        "tan x = (sin x)/(cos x). Just to the left of π/2, sin x is near 1 and cos x is small and positive.",
+        "This is the limit from the right of π/2.",
+        "This is tan(π/4).",
+        "This is the limit of cos x, the denominator of tan x."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Cosine is positive before π/2 and negative after it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-14-q08",
+      "topicId": "calcbc-1-14",
+      "concept": "sign-analysis",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "For which value of n do lim x→0⁻ 1/xⁿ and lim x→0⁺ 1/xⁿ both equal ∞?",
+      "choices": [
+        "n = 1",
+        "n = 3",
+        "n = 5",
+        "n = 4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "x⁴ is positive on both sides of 0, so 1/x⁴ grows without bound in the positive direction on both.",
+      "choiceExplanations": [
+        "1/x approaches −∞ from the left.",
+        "x³ is negative for x < 0, so the left limit is −∞.",
+        "x⁵ is negative for x < 0, so the left limit is −∞.",
+        "x⁴ is positive on both sides of 0, so 1/x⁴ grows without bound in the positive direction on both."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Even powers are positive on both sides, and odd powers change sign.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-1-14-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "topicId": "calcbc-1-14",
+      "title": "Topic 1.14 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-1-14-q01",
+        "calcbc-1-14-q02",
+        "calcbc-1-14-q03"
+      ]
+    },
+    {
+      "id": "calcbc-1-14-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "topicId": "calcbc-1-14",
+      "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-1-14-q04",
+        "calcbc-1-14-q05",
+        "calcbc-1-14-q06",
+        "calcbc-1-14-q07",
+        "calcbc-1-14-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "notation": {
+      "id": "notation",
+      "title": "Infinity describes and does not count.",
+      "section": "notation",
+      "topicId": "calcbc-1-14"
+    },
+    "sign-analysis": {
+      "id": "sign-analysis",
+      "title": "Use signs to find the direction.",
+      "section": "sign-analysis",
+      "topicId": "calcbc-1-14"
+    }
+  },
+  "assets": {}
+}

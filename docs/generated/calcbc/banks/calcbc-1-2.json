@@ -1,0 +1,521 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Unit 1 is ready, and nine more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-1",
+    "courseId": "calcbc",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcbc-1-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-1-6",
+            "questionIds": [
+              "calcbc-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-3",
+            "questionIds": [
+              "calcbc-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-11",
+            "questionIds": [
+              "calcbc-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-1",
+            "questionIds": [
+              "calcbc-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-8",
+            "questionIds": [
+              "calcbc-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-13",
+            "questionIds": [
+              "calcbc-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-5",
+            "questionIds": [
+              "calcbc-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-10",
+            "questionIds": [
+              "calcbc-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-14",
+            "questionIds": [
+              "calcbc-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-7",
+            "questionIds": [
+              "calcbc-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-4",
+            "questionIds": [
+              "calcbc-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-12",
+            "questionIds": [
+              "calcbc-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-9",
+            "questionIds": [
+              "calcbc-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-2",
+            "questionIds": [
+              "calcbc-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcbc-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcbc-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcbc-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcbc-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcbc-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcbc-1-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-1-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Defining Limits and Using Limit Notation",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "What a limit says, how to write it, and why it can differ from the function’s value."
+  },
+  "framework": null,
+  "contentRevision": "8b797b5b2324bbce",
+  "questions": [
+    {
+      "id": "calcbc-1-2-q01",
+      "topicId": "calcbc-1-2",
+      "concept": "meaning",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Which statement is the meaning of lim x→5 f(x) = 8?",
+      "choices": [
+        "f(5) = 8",
+        "As x gets close to 5, f(x) gets close to 8.",
+        "As x gets close to 8, f(x) gets close to 5.",
+        "f(x) is never equal to 8."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The number under “lim” is what the inputs approach, and the number after the equals sign is what the outputs approach.",
+      "choiceExplanations": [
+        "A limit does not say what happens at x = 5 itself.",
+        "The number under “lim” is what the inputs approach, and the number after the equals sign is what the outputs approach.",
+        "This switches the input and the output.",
+        "The function may or may not take the value 8."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "f(5) = 8 might be true, but the limit statement does not say so.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-1-2-q02",
+      "topicId": "calcbc-1-2",
+      "concept": "one-sided-notation",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "Which notation means “the limit of g(x) as x approaches 2 from the left”?",
+      "choices": [
+        "lim x→−2 g(x)",
+        "lim x→2⁺ g(x)",
+        "lim x→2 g(x)",
+        "lim x→2⁻ g(x)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A superscript minus sign on c means that x approaches c through values less than c.",
+      "choiceExplanations": [
+        "This approaches the number −2, not 2 from the left.",
+        "The plus sign means from the right.",
+        "With no sign, the limit is two-sided.",
+        "A superscript minus sign on c means that x approaches c through values less than c."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The position of the minus sign matters: 2⁻ is a direction, and −2 is a number.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-1-2-q03",
+      "topicId": "calcbc-1-2",
+      "concept": "one-sided-notation",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If lim x→4⁻ f(x) = 6, lim x→4⁺ f(x) = 6, and f(4) = 1, what is lim x→4 f(x)?",
+      "choices": [
+        "1",
+        "3.5",
+        "6",
+        "The limit does not exist."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Both one-sided limits equal 6, so the two-sided limit is 6. The value f(4) = 1 has no effect.",
+      "choiceExplanations": [
+        "This is the function’s value at 4, which does not affect the limit.",
+        "Limits are not averages of the function’s value and the one-sided limits.",
+        "Both one-sided limits equal 6, so the two-sided limit is 6. The value f(4) = 1 has no effect.",
+        "The one-sided limits agree, so the two-sided limit exists."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "A limit fails to exist when the two sides disagree, not when f(4) is different.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-2-q04",
+      "topicId": "calcbc-1-2",
+      "concept": "meaning",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Suppose lim x→3 h(x) = 10. Which of the following must be true?",
+      "choices": [
+        "h(x) is close to 10 for all x close enough to 3, except possibly x = 3",
+        "h(3) = 10, so the graph passes through (3, 10)",
+        "h is defined at x = 3 and at every input near 3",
+        "h(2.9) = h(3.1), because the two sides must agree"
+      ],
+      "correctAnswer": 0,
+      "explanation": "This is what the limit statement says. The point x = 3 itself is left out.",
+      "choiceExplanations": [
+        "This is what the limit statement says. The point x = 3 itself is left out.",
+        "The limit does not determine the value at x = 3.",
+        "The limit can exist even when h(3) is undefined.",
+        "Both values are near 10, but they do not have to be equal."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The words “except possibly” are what separate a limit from a function value.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-2-q05",
+      "topicId": "calcbc-1-2",
+      "concept": "one-sided-notation",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For a function f, lim x→1⁻ f(x) = 2 and lim x→1⁺ f(x) = 5. Which statement is true?",
+      "choices": [
+        "lim x→1 f(x) = 3.5",
+        "lim x→1 f(x) = 5",
+        "f(1) does not exist",
+        "lim x→1 f(x) does not exist"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The one-sided limits are different, so there is no single value that f(x) approaches.",
+      "choiceExplanations": [
+        "Averaging the two sides does not give a limit.",
+        "The right side alone does not determine the two-sided limit.",
+        "The one-sided limits say nothing about f(1).",
+        "The one-sided limits are different, so there is no single value that f(x) approaches."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "It is the limit that fails to exist. The value f(1) could be anything or nothing.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-2-q06",
+      "topicId": "calcbc-1-2",
+      "concept": "meaning",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Let f(x) = x + 1 for x ≠ 2 and f(2) = 9. What is lim x→2 f(x)?",
+      "choices": [
+        "9",
+        "3",
+        "6",
+        "The limit does not exist."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Near x = 2, but not at it, f(x) = x + 1. Those values approach 3.",
+      "choiceExplanations": [
+        "This is f(2), the value at the point and not the limit.",
+        "Near x = 2, but not at it, f(x) = x + 1. Those values approach 3.",
+        "This averages 3 and 9.",
+        "Both sides approach the same value, so the limit exists."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Changing one point of a function never changes a limit.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-2-q07",
+      "topicId": "calcbc-1-2",
+      "concept": "one-sided-notation",
+      "difficulty": "hard",
+      "skill": "notation",
+      "prompt": "The population of a colony, in thousands, t days after a study begins is P(t). Which statement means “as the time approaches 10 days from below, the population approaches 40 thousand”?",
+      "choices": [
+        "lim t→40⁻ P(t) = 10",
+        "P(10⁻) = 40",
+        "lim t→10⁻ P(t) = 40",
+        "lim t→10⁻ P(t) = 40,000"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Time is the input and approaches 10 from the left. The output P(t), in thousands, approaches 40.",
+      "choiceExplanations": [
+        "This makes the time approach 40 and the population approach 10.",
+        "The arrow and “lim” are missing, so this is not limit notation.",
+        "Time is the input and approaches 10 from the left. The output P(t), in thousands, approaches 40.",
+        "P is already measured in thousands, so the value is 40."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Check the units of the function before writing the output.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-1-2-q08",
+      "topicId": "calcbc-1-2",
+      "concept": "meaning",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "Functions f and g satisfy f(x) = g(x) for every x except x = 7. If lim x→7 f(x) = 3, which statement must be true?",
+      "choices": [
+        "lim x→7 g(x) = 3",
+        "g(7) = 3",
+        "lim x→7 g(x) does not exist, because f(7) ≠ g(7)",
+        "f(7) = 3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A limit uses only inputs near 7 and never 7 itself. Near 7 the two functions are identical, so their limits are too.",
+      "choiceExplanations": [
+        "A limit uses only inputs near 7 and never 7 itself. Near 7 the two functions are identical, so their limits are too.",
+        "The functions may differ at 7, and a limit gives no information about g(7).",
+        "The values at 7 have no effect on either limit.",
+        "The limit does not determine f(7)."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Two functions that agree near a point share a limit there, whatever they do at the point.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-1-2-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "topicId": "calcbc-1-2",
+      "title": "Topic 1.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-1-2-q01",
+        "calcbc-1-2-q02",
+        "calcbc-1-2-q03"
+      ]
+    },
+    {
+      "id": "calcbc-1-2-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "topicId": "calcbc-1-2",
+      "title": "Defining Limits and Using Limit Notation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-1-2-q04",
+        "calcbc-1-2-q05",
+        "calcbc-1-2-q06",
+        "calcbc-1-2-q07",
+        "calcbc-1-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "meaning": {
+      "id": "meaning",
+      "title": "A limit is about nearby inputs.",
+      "section": "meaning",
+      "topicId": "calcbc-1-2"
+    },
+    "one-sided-notation": {
+      "id": "one-sided-notation",
+      "title": "One-sided limits look from one direction.",
+      "section": "one-sided-notation",
+      "topicId": "calcbc-1-2"
+    }
+  },
+  "assets": {}
+}

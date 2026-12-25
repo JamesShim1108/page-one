@@ -1,0 +1,431 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Unit 1 is ready, and nine more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-1",
+    "courseId": "calcbc",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcbc-1-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-1-6",
+            "questionIds": [
+              "calcbc-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-3",
+            "questionIds": [
+              "calcbc-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-11",
+            "questionIds": [
+              "calcbc-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-1",
+            "questionIds": [
+              "calcbc-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-8",
+            "questionIds": [
+              "calcbc-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-13",
+            "questionIds": [
+              "calcbc-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-5",
+            "questionIds": [
+              "calcbc-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-10",
+            "questionIds": [
+              "calcbc-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-14",
+            "questionIds": [
+              "calcbc-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-7",
+            "questionIds": [
+              "calcbc-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-4",
+            "questionIds": [
+              "calcbc-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-12",
+            "questionIds": [
+              "calcbc-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-9",
+            "questionIds": [
+              "calcbc-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-2",
+            "questionIds": [
+              "calcbc-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcbc-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcbc-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcbc-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcbc-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcbc-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcbc-1-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-1-7",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Selecting Procedures for Determining Limits",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "A short decision path for any limit, and mixed practice in choosing the method."
+  },
+  "framework": null,
+  "contentRevision": "9c17a9ca2c3fd6ce",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-1-7",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 7,
+    "code": "1.7",
+    "title": "Selecting Procedures for Determining Limits",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-1-7-decision-path",
+        "topicId": "calcbc-1-7",
+        "term": "Decision path",
+        "definition": "A fixed order of questions that leads to a method."
+      },
+      {
+        "id": "calcbc-1-7-piecewise-defined-function",
+        "topicId": "calcbc-1-7",
+        "term": "Piecewise-defined function",
+        "definition": "A function with different formulas on different intervals."
+      }
+    ],
+    "sections": [
+      {
+        "id": "decision-path",
+        "title": "Substitute, and then read the result.",
+        "conceptTitle": "Substitute, and then read the result.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "What substitution tells you",
+            "columns": [
+              "Result",
+              "Meaning",
+              "Next step"
+            ],
+            "rows": [
+              [
+                "A real number",
+                "The function is continuous there",
+                "Stop. That is the limit."
+              ],
+              [
+                "A nonzero number over 0",
+                "The function is unbounded near c",
+                "Check the sign on each side"
+              ],
+              [
+                "0/0",
+                "Indeterminate",
+                "Factor, use a conjugate, combine fractions, or use an identity"
+              ],
+              [
+                "Different formulas on each side",
+                "A piecewise function or an absolute value",
+                "Find both one-sided limits"
+              ]
+            ]
+          },
+          {
+            "type": "order",
+            "title": "The decision path",
+            "prompt": "Put the questions in the order you should ask them.",
+            "steps": [
+              "Does the formula change at c? If so, take each side separately",
+              "What happens when I substitute c?",
+              "If the result is 0/0, which rewrite fits the expression?",
+              "After rewriting, does substitution give a number?"
+            ],
+            "why": "Check for a piecewise formula first, because substitution uses only one of the pieces."
+          }
+        ],
+        "takeaway": "Substitution is a diagnosis as well as a method."
+      },
+      {
+        "id": "matching",
+        "title": "Match the method to the expression.",
+        "conceptTitle": "Match the method to the expression.",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Choose a method",
+            "prompt": "Decide the best first move after checking what substitution gives.",
+            "bins": [
+              "Just substitute",
+              "Factor and cancel",
+              "Use a conjugate",
+              "Compare the two sides"
+            ],
+            "items": [
+              {
+                "text": "lim x→1 (x² + 3)/(x + 1)",
+                "bin": 0,
+                "why": "Substitution gives 4/2 = 2."
+              },
+              {
+                "text": "lim x→−2 (x² + 5x + 6)/(x + 2)",
+                "bin": 1,
+                "why": "Substitution gives 0/0, and both parts are polynomials."
+              },
+              {
+                "text": "lim x→1 (√(x + 3) − 2)/(x − 1)",
+                "bin": 2,
+                "why": "Substitution gives 0/0 with a square root."
+              },
+              {
+                "text": "lim x→0 |x|/x",
+                "bin": 3,
+                "why": "The absolute value has a different formula on each side of 0."
+              },
+              {
+                "text": "lim x→π (sin x + cos x)",
+                "bin": 0,
+                "why": "Both functions are continuous, so the limit is 0 + (−1) = −1."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "An absolute value is a piecewise function. In lim x→4 |x − 4|/(x − 4), the expression is −1 for x < 4 and 1 for x > 4, so the limit does not exist."
+          },
+          {
+            "type": "callout",
+            "title": "Do not over-work",
+            "text": "Students often factor when substitution already works. In lim x→5 (x² − 9)/(x − 3), substitution gives 16/2 = 8 right away."
+          }
+        ],
+        "takeaway": "Look at the form of the expression at c, not only at how complicated it seems."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "How to study",
+        "title": "Mix the types",
+        "body": "Practicing one type in a row feels easier, but it hides the hard part, which is deciding what to do. Mixed sets like the topic quiz train that choice.",
+        "transferQuestion": "Which method would you use for lim x→2 (x³ − 8)/(x − 2), and what is the limit?",
+        "feedback": "Substitution gives 0/0 with polynomials, so factor: x³ − 8 = (x − 2)(x² + 2x + 4). The limit is 4 + 4 + 4 = 12."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "A short decision path for any limit, and mixed practice in choosing the method.",
+    "minutes": 8,
+    "learningGoals": [
+      "Choose an appropriate procedure for determining a limit, drawing on objectives LIM-1.C, LIM-1.D, and LIM-1.E."
+    ],
+    "bigIdea": "On an exam nobody tells you which method to use. Substitute first, and let the result tell you what to do next.",
+    "context": "This topic adds no new rules. It mixes the methods of Topics 1.3 to 1.6, because choosing is a separate skill from doing."
+  },
+  "bankPath": "calcbc/banks/calcbc-1-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "khan",
+      "label": "Khan Academy: AP Calculus AB, Limits and continuity",
+      "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-limits-new",
+      "note": "Unit outline, checked for the order in which ideas and techniques are introduced."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Calculus Unit 1 overview",
+      "url": "https://fiveable.me/ap-calc/unit-1",
+      "note": "Checked for common mistakes, such as stopping at 0/0."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Calculus AB Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all 16 topics."
+    }
+  ],
+  "assets": {}
+}

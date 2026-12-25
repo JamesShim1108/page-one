@@ -72,7 +72,10 @@ export const pes = (caption, alt, peaks) => {
     alt,
     window: { x: [0, 2.5 + peaks.length * 3], y: [0, 7] },
     ticks: {
-      x: peaks.map(([energy], index) => ({ at: center(index), label: energy < 1 ? energy.toFixed(2) : String(energy) })),
+      x: peaks.map(([energy], index) => ({
+        at: center(index),
+        label: energy < 1 ? energy.toFixed(2) : String(energy),
+      })),
       y: 1,
     },
     axisLabels: { x: "MJ/mol", y: "electrons" },

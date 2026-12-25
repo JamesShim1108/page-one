@@ -1,0 +1,527 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Unit 1 is ready, and nine more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-1",
+    "courseId": "calcbc",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcbc-1-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-1-6",
+            "questionIds": [
+              "calcbc-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-3",
+            "questionIds": [
+              "calcbc-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-11",
+            "questionIds": [
+              "calcbc-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-1",
+            "questionIds": [
+              "calcbc-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-8",
+            "questionIds": [
+              "calcbc-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-13",
+            "questionIds": [
+              "calcbc-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-5",
+            "questionIds": [
+              "calcbc-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-10",
+            "questionIds": [
+              "calcbc-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-14",
+            "questionIds": [
+              "calcbc-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-7",
+            "questionIds": [
+              "calcbc-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-4",
+            "questionIds": [
+              "calcbc-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-12",
+            "questionIds": [
+              "calcbc-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-9",
+            "questionIds": [
+              "calcbc-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-2",
+            "questionIds": [
+              "calcbc-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcbc-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcbc-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcbc-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcbc-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcbc-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcbc-1-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-1-6",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Determining Limits Using Algebraic Manipulation",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "What to do with 0/0: factor and cancel, multiply by a conjugate, combine fractions, or use an identity."
+  },
+  "framework": null,
+  "contentRevision": "9598ec91fa9913a1",
+  "questions": [
+    {
+      "id": "calcbc-1-6-q01",
+      "topicId": "calcbc-1-6",
+      "concept": "factor-and-cancel",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is lim x→5 (x² − 25)/(x − 5)?",
+      "choices": [
+        "0",
+        "5",
+        "10",
+        "The limit does not exist."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Factor: (x − 5)(x + 5)/(x − 5) = x + 5 for x ≠ 5. The limit is 10.",
+      "choiceExplanations": [
+        "The numerator approaches 0, but the denominator does too.",
+        "This substitutes into x instead of x + 5.",
+        "Factor: (x − 5)(x + 5)/(x − 5) = x + 5 for x ≠ 5. The limit is 10.",
+        "The form 0/0 means that more work is needed, not that there is no limit."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "0/0 is a signal to rewrite the expression, not a conclusion.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-6-q02",
+      "topicId": "calcbc-1-6",
+      "concept": "conjugates",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "To find lim x→0 (√(x + 16) − 4)/x, by which expression should the numerator and denominator both be multiplied?",
+      "choices": [
+        "√(x + 16) + 4",
+        "√(x + 16) − 4",
+        "√(x − 16) + 4",
+        "x"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The conjugate of √(x + 16) − 4 has the opposite sign between the terms.",
+      "choiceExplanations": [
+        "The conjugate of √(x + 16) − 4 has the opposite sign between the terms.",
+        "Squaring the numerator leaves a square root in the middle term.",
+        "The conjugate keeps the expression under the root the same.",
+        "This makes the denominator x² and does not remove the root."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Only the sign between the two terms changes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-6-q03",
+      "topicId": "calcbc-1-6",
+      "concept": "factor-and-cancel",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is lim x→2 (x² + x − 6)/(x² − 4)?",
+      "choices": [
+        "1",
+        "5/4",
+        "3/2",
+        "5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "((x − 2)(x + 3))/((x − 2)(x + 2)) = (x + 3)/(x + 2), which approaches 5/4.",
+      "choiceExplanations": [
+        "This compares the leading terms, which works for x→∞ but not for x→2.",
+        "((x − 2)(x + 3))/((x − 2)(x + 2)) = (x + 3)/(x + 2), which approaches 5/4.",
+        "This divides the constants −6 and −4.",
+        "This substitutes into the numerator but leaves out the denominator, x + 2."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "After canceling, substitute into both the top and the bottom.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-6-q04",
+      "topicId": "calcbc-1-6",
+      "concept": "conjugates",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is lim x→7 (√(x + 2) − 3)/(x − 7)?",
+      "choices": [
+        "6",
+        "1/3",
+        "0",
+        "1/6"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Multiplying by √(x + 2) + 3 turns the numerator into x − 7, which cancels. That leaves 1/(√9 + 3) = 1/6.",
+      "choiceExplanations": [
+        "This leaves √9 + 3 in the numerator, but it belongs in the denominator.",
+        "This uses only one of the two 3s in √(x + 2) + 3.",
+        "Only the numerator was checked, and x − 7 also approaches 0.",
+        "Multiplying by √(x + 2) + 3 turns the numerator into x − 7, which cancels. That leaves 1/(√9 + 3) = 1/6."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "After the cancellation, both terms of the conjugate stay in the denominator.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-6-q05",
+      "topicId": "calcbc-1-6",
+      "concept": "other-rewrites",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is lim x→0 (1/(x + 3) − 1/3)/x?",
+      "choices": [
+        "1/9",
+        "−1/3",
+        "−1/9",
+        "0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The numerator is (3 − (x + 3))/(3(x + 3)) = −x/(3(x + 3)). Dividing by x gives −1/(3(x + 3)), which approaches −1/9.",
+      "choiceExplanations": [
+        "This loses the negative sign that comes from 3 − (x + 3).",
+        "This leaves out one factor of 3 in the denominator.",
+        "The numerator is (3 − (x + 3))/(3(x + 3)) = −x/(3(x + 3)). Dividing by x gives −1/(3(x + 3)), which approaches −1/9.",
+        "Both 1/(x + 3) − 1/3 and x approach 0, so the form is 0/0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Subtract the whole quantity x + 3, so that the x is negative.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-6-q06",
+      "topicId": "calcbc-1-6",
+      "concept": "factor-and-cancel",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Why is it valid to cancel x − 4 when finding lim x→4 ((x − 4)(x + 1))/(x − 4)?",
+      "choices": [
+        "Because x − 4 equals 1 near x = 4",
+        "Because 0/0 equals 1",
+        "Because the original function is defined at x = 4",
+        "Because the limit uses values of x near 4 but not equal to 4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For x ≠ 4, x − 4 is not 0, so it can be divided out. The limit never uses x = 4.",
+      "choiceExplanations": [
+        "Near x = 4 the factor x − 4 is close to 0 and not 1.",
+        "0/0 is undefined.",
+        "The original function is not defined at x = 4.",
+        "For x ≠ 4, x − 4 is not 0, so it can be divided out. The limit never uses x = 4."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The two expressions differ at x = 4, but a limit does not look there.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-1-6-q07",
+      "topicId": "calcbc-1-6",
+      "concept": "other-rewrites",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is lim x→0 (1 − cos² x)/(sin x · (2 + sin x))?",
+      "choices": [
+        "0",
+        "1/2",
+        "1",
+        "The limit does not exist."
+      ],
+      "correctAnswer": 0,
+      "explanation": "1 − cos² x = sin² x. Canceling one sin x leaves sin x/(2 + sin x), which approaches 0/2 = 0.",
+      "choiceExplanations": [
+        "1 − cos² x = sin² x. Canceling one sin x leaves sin x/(2 + sin x), which approaches 0/2 = 0.",
+        "This cancels both factors of sin x, but only one can cancel.",
+        "This treats the denominator as sin² x.",
+        "After a factor of sin x cancels, substitution gives a real number."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Zero over a nonzero number is a perfectly good limit: 0.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-1-6-q08",
+      "topicId": "calcbc-1-6",
+      "concept": "factor-and-cancel",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "For what value of k does lim x→3 (x² − 5x + k)/(x − 3) exist?",
+      "choices": [
+        "3",
+        "6",
+        "−6",
+        "The limit exists for every k."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The denominator approaches 0, so the numerator must too: 9 − 15 + k = 0 gives k = 6. Then the fraction is (x − 2)(x − 3)/(x − 3), with limit 1.",
+      "choiceExplanations": [
+        "Then the numerator at x = 3 is −3, and the function is unbounded.",
+        "The denominator approaches 0, so the numerator must too: 9 − 15 + k = 0 gives k = 6. Then the fraction is (x − 2)(x − 3)/(x − 3), with limit 1.",
+        "This has the wrong sign: 9 − 15 − 6 is −12, not 0.",
+        "Unless the numerator is 0 at x = 3, the function is unbounded there."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Set the numerator equal to 0 at x = 3 and solve carefully.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-1-6-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "topicId": "calcbc-1-6",
+      "title": "Topic 1.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-1-6-q01",
+        "calcbc-1-6-q02",
+        "calcbc-1-6-q03"
+      ]
+    },
+    {
+      "id": "calcbc-1-6-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "topicId": "calcbc-1-6",
+      "title": "Determining Limits Using Algebraic Manipulation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-1-6-q04",
+        "calcbc-1-6-q05",
+        "calcbc-1-6-q06",
+        "calcbc-1-6-q07",
+        "calcbc-1-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "factor-and-cancel": {
+      "id": "factor-and-cancel",
+      "title": "Factor and cancel.",
+      "section": "factor-and-cancel",
+      "topicId": "calcbc-1-6"
+    },
+    "conjugates": {
+      "id": "conjugates",
+      "title": "Multiply by a conjugate.",
+      "section": "conjugates",
+      "topicId": "calcbc-1-6"
+    },
+    "other-rewrites": {
+      "id": "other-rewrites",
+      "title": "Combine fractions, or use an identity.",
+      "section": "other-rewrites",
+      "topicId": "calcbc-1-6"
+    }
+  },
+  "assets": {}
+}

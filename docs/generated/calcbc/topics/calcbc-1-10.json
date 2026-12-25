@@ -1,0 +1,504 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Unit 1 is ready, and nine more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-1",
+    "courseId": "calcbc",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcbc-1-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-1-6",
+            "questionIds": [
+              "calcbc-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-3",
+            "questionIds": [
+              "calcbc-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-11",
+            "questionIds": [
+              "calcbc-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-1",
+            "questionIds": [
+              "calcbc-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-8",
+            "questionIds": [
+              "calcbc-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-13",
+            "questionIds": [
+              "calcbc-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-5",
+            "questionIds": [
+              "calcbc-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-10",
+            "questionIds": [
+              "calcbc-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-14",
+            "questionIds": [
+              "calcbc-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-7",
+            "questionIds": [
+              "calcbc-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-4",
+            "questionIds": [
+              "calcbc-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-12",
+            "questionIds": [
+              "calcbc-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-9",
+            "questionIds": [
+              "calcbc-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-2",
+            "questionIds": [
+              "calcbc-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcbc-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcbc-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcbc-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcbc-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcbc-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcbc-1-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": []
+  },
+  "topic": {
+    "id": "calcbc-1-10",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 10,
+    "code": "1.10",
+    "title": "Exploring Types of Discontinuities",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "The three ways a graph can break: a hole, a jump, or a vertical asymptote."
+  },
+  "framework": null,
+  "contentRevision": "414236e8116209c0",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-1-10",
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "order": 10,
+    "code": "1.10",
+    "title": "Exploring Types of Discontinuities",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-1-10-discontinuity",
+        "topicId": "calcbc-1-10",
+        "term": "Discontinuity",
+        "definition": "An input at which a function is not continuous."
+      },
+      {
+        "id": "calcbc-1-10-removable-discontinuity",
+        "topicId": "calcbc-1-10",
+        "term": "Removable discontinuity",
+        "definition": "A break where the two-sided limit exists but does not equal the function’s value, or the value is missing."
+      },
+      {
+        "id": "calcbc-1-10-jump-discontinuity",
+        "topicId": "calcbc-1-10",
+        "term": "Jump discontinuity",
+        "definition": "A break where the one-sided limits exist but are not equal."
+      },
+      {
+        "id": "calcbc-1-10-infinite-discontinuity",
+        "topicId": "calcbc-1-10",
+        "term": "Infinite discontinuity",
+        "definition": "A break at a vertical asymptote, where the function is unbounded."
+      }
+    ],
+    "sections": [
+      {
+        "id": "three-types",
+        "title": "Three types of discontinuity.",
+        "conceptTitle": "Three types of discontinuity.",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "A function with one break of each type",
+            "alt": "From the left, a line with an open circle at (−4, 2). At x = 0 the curve ends at an open circle at height 6 and a new piece starts at a filled circle at height 1. At x = 4 there is a vertical asymptote.",
+            "window": {
+              "x": [
+                -8,
+                8
+              ],
+              "y": [
+                -3,
+                9
+              ]
+            },
+            "ticks": {
+              "x": 2,
+              "y": 1
+            },
+            "functions": [
+              {
+                "expr": "x + 6",
+                "domain": [
+                  -8,
+                  0
+                ],
+                "endpoints": [
+                  null,
+                  "open"
+                ],
+                "label": "f",
+                "labelAt": -6.5,
+                "labelPosition": "nw"
+              },
+              {
+                "expr": "4/(4 - x)",
+                "domain": [
+                  0,
+                  3.95
+                ],
+                "endpoints": [
+                  "closed",
+                  null
+                ]
+              },
+              {
+                "expr": "4/(4 - x)",
+                "domain": [
+                  4.05,
+                  8
+                ]
+              }
+            ],
+            "asymptotes": [
+              {
+                "x": 4
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  -4,
+                  2
+                ],
+                "open": true
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "How the limits tell the types apart",
+            "columns": [
+              "Type",
+              "What the limits do at c",
+              "What you see"
+            ],
+            "rows": [
+              [
+                "Removable",
+                "The two-sided limit exists, but f(c) is missing or different",
+                "A hole"
+              ],
+              [
+                "Jump",
+                "Both one-sided limits exist, but they are not equal",
+                "A step"
+              ],
+              [
+                "Infinite",
+                "At least one one-sided limit is infinite",
+                "A vertical asymptote"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In the graph, the break at x = −4 is removable, the break at x = 0 is a jump, and the break at x = 4 is infinite."
+          }
+        ],
+        "takeaway": "Removable: the limit exists. Jump: the sides differ. Infinite: the function is unbounded."
+      },
+      {
+        "id": "from-formulas",
+        "title": "Find the type from a formula.",
+        "conceptTitle": "Find the type from a formula.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a rational function, factor first. A factor that cancels completely from the denominator gives a hole. A factor that remains in the denominator gives a vertical asymptote."
+          },
+          {
+            "type": "paragraph",
+            "text": "For f(x) = ((x − 1)(x + 2))/((x − 1)(x − 5)), x = 1 is removable because x − 1 cancels. At x = 5 the discontinuity is infinite."
+          },
+          {
+            "type": "paragraph",
+            "text": "Piecewise functions can have jumps where the formula changes, so compare the one-sided limits there."
+          },
+          {
+            "type": "sort",
+            "title": "Name the discontinuity",
+            "prompt": "Decide the type at the given input.",
+            "bins": [
+              "Removable",
+              "Jump",
+              "Infinite"
+            ],
+            "items": [
+              {
+                "text": "(x² − 16)/(x − 4) at x = 4",
+                "bin": 0,
+                "why": "x − 4 cancels, and the limit is 8."
+              },
+              {
+                "text": "1/(x − 3) at x = 3",
+                "bin": 2,
+                "why": "Nothing cancels, so the function is unbounded."
+              },
+              {
+                "text": "|x|/x at x = 0",
+                "bin": 1,
+                "why": "The one-sided limits are −1 and 1."
+              },
+              {
+                "text": "(x − 2)/(x − 2)² at x = 2",
+                "bin": 2,
+                "why": "One factor of x − 2 is left in the denominator."
+              },
+              {
+                "text": "x + 1 for x < 2 and 5x for x ≥ 2, at x = 2",
+                "bin": 1,
+                "why": "The one-sided limits are 3 and 10."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Common mistake",
+            "text": "A zero in the denominator does not always mean an asymptote. Check whether the factor cancels."
+          }
+        ],
+        "takeaway": "Factor before you decide. A canceled factor means a hole, and a leftover factor means an asymptote."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Only one type can be repaired",
+        "body": "Topic 1.13 shows how to fill a hole by choosing the right value. No single value can repair a jump or an asymptote.",
+        "transferQuestion": "Describe the discontinuities of (x² − x)/(x² − 1).",
+        "feedback": "It factors as x(x − 1)/((x − 1)(x + 1)). There is a removable discontinuity at x = 1 and an infinite one at x = −1."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "The three ways a graph can break: a hole, a jump, or a vertical asymptote.",
+    "minutes": 8,
+    "learningGoals": [
+      "LIM-2.A Justify conclusions about continuity at a point using the definition."
+    ],
+    "bigIdea": "To name a break, look at the limits at that point. They tell you which of three types it is.",
+    "context": "In Topic 1.3 you saw limits fail in different ways. Now those failures help classify the breaks in a graph."
+  },
+  "bankPath": "calcbc/banks/calcbc-1-10.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "khan",
+      "label": "Khan Academy: AP Calculus AB, Limits and continuity",
+      "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-limits-new",
+      "note": "Unit outline, checked for the order in which ideas and techniques are introduced."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Calculus Unit 1 overview",
+      "url": "https://fiveable.me/ap-calc/unit-1",
+      "note": "Checked for common mistakes, such as stopping at 0/0."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Calculus AB Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of all 16 topics."
+    }
+  ],
+  "assets": {}
+}

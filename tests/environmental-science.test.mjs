@@ -43,6 +43,7 @@ test("every kit lesson has an activity, key terms, and a quick check in each cou
   for (const [course, topics] of [
     ["psych", 6],
     ["calcab", 16],
+    ["calcbc", 16],
     ["chem", 8],
     ["apes", 11],
   ])
