@@ -48,3 +48,16 @@ The CED gives the two courses the same topics in Units 1 to 8 except for a few t
 ## Sources
 
 Check scope and exclusions in the Course and Exam Description first, and then compare with Fiveable, Albert, Khan Academy, and The Princeton Review where their pages describe the current exam. List in `sources.js` only pages that were read. Khan Academy pages often cannot be read by automated tools.
+
+## Free-response questions
+
+`frq(unit, number, { title, headline, kind, prompt, blocks, parts, alternate, errors })` builds one question for a unit's `writing.js`. Each entry in a part's `points` is worth one point, and the build checks the total against the real exam: 9 for Calculus, 10 or 4 for Chemistry, 10 for Environmental Science, and 7 for Psychology (`FRQ_POINTS` in `scripts/lib/validate.mjs`).
+
+- Part IDs are `a`, `b`, or `a1`, `a2` for (a) (i) and (a) (ii). Do not change them later, because saved drafts use them.
+- `points` is `[[label, what earns it], ...]`. Say exactly what an answer must contain.
+- `review` is `[topic code, section ID, link text]`.
+- `answer` is one paragraph. The review page shows it beside the student's own answer, one part at a time.
+- Studies and data that are made up must say so in the prompt or the table caption.
+- Calculus BC reuses the AB questions through `from-ab.js`.
+
+Add the numbers in each answer to `tests/frq.test.mjs`, worked out in a second way.

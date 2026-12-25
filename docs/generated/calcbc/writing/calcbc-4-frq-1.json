@@ -1,0 +1,364 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 4 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-4",
+    "courseId": "calcbc",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcbc-4-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-7",
+            "questionIds": [
+              "calcbc-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-1",
+            "questionIds": [
+              "calcbc-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-4",
+            "questionIds": [
+              "calcbc-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-3",
+            "questionIds": [
+              "calcbc-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-6",
+            "questionIds": [
+              "calcbc-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-2",
+            "questionIds": [
+              "calcbc-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-4-5",
+            "questionIds": [
+              "calcbc-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcbc-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcbc-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcbc-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcbc-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcbc-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcbc-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcbc-4-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-4-frq-1",
+        "title": "A particle on the x-axis",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-4-frq-2",
+        "title": "A growing pile of sand",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcbc-4-frq-1",
+    "version": 1,
+    "courseId": "calcbc",
+    "unitId": "calcbc-4",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Straight-line motion · 9 points",
+    "instructions": "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
+    "note": "Original practice question in the AP Calculus free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Set up",
+        "text": "Write the equation, limit, or derivative that you need before you put in numbers."
+      },
+      {
+        "label": "Check conditions",
+        "text": "Before you use a theorem, say why it applies."
+      },
+      {
+        "label": "Finish the sentence",
+        "text": "Give units when there is a context, and a reason when the part asks you to justify."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Find all times t in the interval 0 ≤ t ≤ 6 at which the particle is at rest.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-4-2",
+            "sectionId": "three-functions",
+            "label": "Position, velocity, and acceleration"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) During which time intervals is the particle moving to the left? Give a reason for your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-4-2",
+            "sectionId": "three-functions",
+            "label": "Direction of motion"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Is the speed of the particle increasing or decreasing at t = 3.5? Give a reason for your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-4-2",
+            "sectionId": "speeding-up",
+            "label": "Speeding up and slowing down"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Find the limit of v(t)/(t² − 4) as t approaches 2. Show the work that leads to your answer.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-4-7",
+            "sectionId": "the-rule",
+            "label": "L’Hospital’s Rule"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Velocity",
+        "points": 1,
+        "guidance": "Earn the point for v(t) = 3t² − 18t + 24, set equal to 0."
+      },
+      {
+        "id": "a-p2",
+        "field": "a",
+        "label": "(a) Answer",
+        "points": 1,
+        "guidance": "Earn the point for t = 2 and t = 4."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Interval",
+        "points": 1,
+        "guidance": "Earn the point for 2 < t < 4."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that v(t) < 0 on this interval."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Signs of v and a",
+        "points": 1,
+        "guidance": "Earn the point for finding that v(3.5) = −2.25 is negative and a(3.5) = 3 is positive."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Conclusion with reason",
+        "points": 1,
+        "guidance": "Earn the point for “decreasing, because velocity and acceleration have opposite signs.”"
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Indeterminate form",
+        "points": 1,
+        "guidance": "Earn the point for showing that the limit of v(t) is 0 and that the limit of t² − 4 is 0, as two separate statements."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Derivatives",
+        "points": 1,
+        "guidance": "Earn the point for (6t − 18)/(2t), or for cancelling a factor of t − 2 correctly."
+      },
+      {
+        "id": "d-p3",
+        "field": "d",
+        "label": "(d) Answer",
+        "points": 1,
+        "guidance": "Earn the point for −3/2, with supporting work."
+      }
+    ],
+    "modelResponse": "(a) v(t) = x′(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4). The particle is at rest when v(t) = 0, at t = 2 and t = 4.\n\n(b) The particle moves to the left for 2 < t < 4, because v(t) = 3(t − 2)(t − 4) is negative there.\n\n(c) v(3.5) = 3(1.5)(−0.5) = −2.25, and a(t) = 6t − 18, so a(3.5) = 3. The velocity and the acceleration have opposite signs, so the speed is decreasing.\n\n(d) As t approaches 2, v(t) approaches 0 and t² − 4 approaches 0. By L’Hospital’s Rule, the limit equals the limit of (6t − 18)/(2t), which is −6/4 = −3/2.",
+    "alternateModel": "In (d), factoring works as well: 3(t − 2)(t − 4)/((t − 2)(t + 2)) = 3(t − 4)/(t + 2), which approaches −6/4 = −3/2.",
+    "commonErrors": [
+      "Setting x(t) = 0 in part (a). At rest means that the velocity is 0.",
+      "Using only the sign of the acceleration in part (c).",
+      "Writing that the limit in part (d) “equals 0/0.”",
+      "Using the quotient rule in part (d) in place of L’Hospital’s Rule."
+    ],
+    "title": "A particle on the x-axis",
+    "headline": "Use velocity and acceleration to describe motion, and find a limit.",
+    "prompt": "A particle moves along the x-axis. For 0 ≤ t ≤ 6, its position is x(t) = t³ − 9t² + 24t + 1, and its velocity is v(t)."
+  }
+}

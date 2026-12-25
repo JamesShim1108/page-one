@@ -1,0 +1,455 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-2",
+    "courseId": "apes",
+    "number": 2,
+    "title": "The Living World: Biodiversity",
+    "period": "AP Exam weighting 6–8%",
+    "status": "ready",
+    "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+    "quizzes": [
+      {
+        "id": "apes-2-practice",
+        "courseId": "apes",
+        "unitId": "apes-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q03"
+            ]
+          },
+          {
+            "topicId": "apes-2-1",
+            "questionIds": [
+              "apes-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-3",
+            "questionIds": [
+              "apes-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-2-2",
+            "questionIds": [
+              "apes-2-2-q05"
+            ]
+          },
+          {
+            "topicId": "apes-2-4",
+            "questionIds": [
+              "apes-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-2-5",
+            "questionIds": [
+              "apes-2-5-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-7",
+            "questionIds": [
+              "apes-2-7-q08"
+            ]
+          },
+          {
+            "topicId": "apes-2-6",
+            "questionIds": [
+              "apes-2-6-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-2-1-quiz",
+        "title": "Introduction to Biodiversity topic quiz"
+      },
+      {
+        "id": "apes-2-2-quiz",
+        "title": "Ecosystem Services topic quiz"
+      },
+      {
+        "id": "apes-2-3-quiz",
+        "title": "Island Biogeography topic quiz"
+      },
+      {
+        "id": "apes-2-4-quiz",
+        "title": "Ecological Tolerance topic quiz"
+      },
+      {
+        "id": "apes-2-5-quiz",
+        "title": "Natural Disruptions to Ecosystems topic quiz"
+      },
+      {
+        "id": "apes-2-6-quiz",
+        "title": "Adaptations topic quiz"
+      },
+      {
+        "id": "apes-2-7-quiz",
+        "title": "Ecological Succession topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "apes-2-1",
+      "courseId": "apes",
+      "unitId": "apes-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Introduction to Biodiversity",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "The three levels of biodiversity, and why variety helps living things recover."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-2-frq-1",
+        "title": "A forest cut into pieces",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "apes-2-frq-1",
+    "version": 1,
+    "courseId": "apes",
+    "unitId": "apes-2",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Analyze a problem, with calculations · 10 points",
+    "instructions": "A calculator is allowed. Allow about 23 minutes. Write in complete sentences where a part says describe or explain, and show your work for calculations.",
+    "note": "Original practice question in the AP Environmental Science free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Bird species on three islands (data made up for practice)",
+        "columns": [
+          "Island",
+          "Area (km²)",
+          "Distance from mainland (km)",
+          "Bird species"
+        ],
+        "rows": [
+          [
+            "A",
+            "10",
+            "5",
+            "22"
+          ],
+          [
+            "B",
+            "100",
+            "5",
+            "41"
+          ],
+          [
+            "C",
+            "100",
+            "200",
+            "17"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Read the verb",
+        "text": "Identify needs a short answer. Describe needs details. Explain needs a cause and its effect."
+      },
+      {
+        "label": "Use the data",
+        "text": "When a part mentions the data, include values or the direction of the trend."
+      },
+      {
+        "label": "Show the setup",
+        "text": "For calculations, write the numbers with units before the answer."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) Identify the category of ecosystem service that timber represents.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question. Show the setup for calculations.",
+        "review": [
+          {
+            "topicId": "apes-2-2",
+            "sectionId": "four-categories",
+            "label": "Four categories of services"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": "Part (a) (ii)",
+        "prompt": "(a) (ii) Describe one cultural service that a forest can provide.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question. Show the setup for calculations.",
+        "review": [
+          {
+            "topicId": "apes-2-2",
+            "sectionId": "four-categories",
+            "label": "Four categories of services"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Use the data for two islands to describe the effect of island area on the number of species.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question. Show the setup for calculations.",
+        "review": [
+          {
+            "topicId": "apes-2-3",
+            "sectionId": "size-and-distance",
+            "label": "Size and distance"
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "label": "Part (b) (ii)",
+        "prompt": "(b) (ii) Explain why island C has fewer species than island B.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question. Show the setup for calculations.",
+        "review": [
+          {
+            "topicId": "apes-2-3",
+            "sectionId": "size-and-distance",
+            "label": "Size and distance"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Calculate the area of forest that will remain after 10 years if clearing goes on at the same rate. Show your work.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer the verb in the question. Show the setup for calculations.",
+        "review": [
+          {
+            "topicId": "apes-2-1",
+            "sectionId": "habitat-loss",
+            "label": "Habitat loss"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Part (c) (ii)",
+        "prompt": "(c) (ii) One pair of a certain bird needs 3.5 hectares of forest to raise its young. Calculate the greatest number of pairs that the forest can support after 10 years. Show your work.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question. Show the setup for calculations.",
+        "review": [
+          {
+            "topicId": "apes-2-1",
+            "sectionId": "habitat-loss",
+            "label": "Habitat loss"
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Part (c) (iii)",
+        "prompt": "(c) (iii) Calculate the percent decrease in the area of the forest over the 10 years. Show your work.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question. Show the setup for calculations.",
+        "review": [
+          {
+            "topicId": "apes-2-1",
+            "sectionId": "habitat-loss",
+            "label": "Habitat loss"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Propose a realistic solution that would reduce the harm that clearing does to the birds, and explain how your solution would help.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer the verb in the question. Show the setup for calculations.",
+        "review": [
+          {
+            "topicId": "apes-2-1",
+            "sectionId": "habitat-loss",
+            "label": "Habitat loss"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Category",
+        "points": 1,
+        "guidance": "Earn the point for a provisioning service."
+      },
+      {
+        "id": "a2-p1",
+        "field": "a2",
+        "label": "(a) (ii) Cultural service",
+        "points": 1,
+        "guidance": "Earn the point for a specific benefit that is not a product, such as a place to hike, to camp, or to learn about nature."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Effect of area",
+        "points": 1,
+        "guidance": "Earn the point for comparing A and B, which are at the same distance: the larger island has more species (41 and 22)."
+      },
+      {
+        "id": "b2-p1",
+        "field": "b2",
+        "label": "(b) (ii) Effect of distance",
+        "points": 1,
+        "guidance": "Earn the point for saying that C is much farther from the mainland, so fewer species reach it."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Setup",
+        "points": 1,
+        "guidance": "Earn the point for 1,200 − (36 × 10), with units."
+      },
+      {
+        "id": "c1-p2",
+        "field": "c1",
+        "label": "(c) (i) Answer",
+        "points": 1,
+        "guidance": "Earn the point for 840 hectares."
+      },
+      {
+        "id": "c2-p1",
+        "field": "c2",
+        "label": "(c) (ii) Answer with work",
+        "points": 1,
+        "guidance": "Earn the point for 840 ÷ 3.5 = 240 pairs."
+      },
+      {
+        "id": "c3-p1",
+        "field": "c3",
+        "label": "(c) (iii) Answer with work",
+        "points": 1,
+        "guidance": "Earn the point for (360 ÷ 1,200) × 100% = 30%."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Solution",
+        "points": 1,
+        "guidance": "Earn the point for a specific, realistic action, such as leaving strips of forest that connect the pieces, or protecting one large area from clearing."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) How it helps",
+        "points": 1,
+        "guidance": "Earn the point for linking the action to the birds, such as letting them move between pieces to find food and mates."
+      }
+    ],
+    "modelResponse": "(a) (i) Timber is a provisioning service, because it is a product that people take from the ecosystem.\n\n(a) (ii) People can hike and watch birds in the forest, which gives them recreation and enjoyment.\n\n(b) (i) Islands A and B are both 5 km from the mainland. Island B is ten times as large and has 41 species, and island A has 22. A larger area supports more species.\n\n(b) (ii) The two islands have the same area, but island C is 200 km from the mainland. Few birds can cross that distance, so new species arrive less often.\n\n(c) (i) Area cleared: 36 hectares per year × 10 years = 360 hectares. Area left: 1,200 − 360 = 840 hectares.\n\n(c) (ii) 840 hectares ÷ 3.5 hectares per pair = 240 pairs.\n\n(c) (iii) Percent decrease = (360 ÷ 1,200) × 100% = 30%.\n\n(d) Leave strips of forest that connect the remaining pieces. Birds could then move between the pieces to find food, nest sites, and mates, so small groups would not be cut off from each other.",
+    "alternateModel": "In (d), another good answer is to keep one large block of forest whole. A large block works like a large island: it supports more species than several small ones.",
+    "commonErrors": [
+      "Comparing islands A and C in part (b), which differ in both area and distance.",
+      "Leaving out the setup in part (c). An answer without work may not earn the point.",
+      "Proposing to “stop all clearing” or “pass a law” without saying what would be done.",
+      "Describing a solution in part (d) without explaining how it helps the birds."
+    ],
+    "title": "A forest cut into pieces",
+    "headline": "Use island biogeography, do the math, and propose a solution.",
+    "prompt": "A 1,200-hectare forest supplies timber and is home to many kinds of birds. Farms and roads are replacing the forest. Each year, 36 hectares are cleared. Ecologists compare the forest that remains with a group of islands that they have studied."
+  }
+}

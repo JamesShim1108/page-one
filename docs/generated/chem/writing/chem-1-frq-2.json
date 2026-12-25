@@ -1,0 +1,365 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-1-frq-1",
+        "title": "An oxide of iron",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-1-frq-2",
+        "title": "Reading a photoelectron spectrum",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "chem-1-frq-2",
+    "version": 1,
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Short question · 4 points",
+    "instructions": "A calculator and a periodic table are allowed. Allow about 23 minutes for a 10-point question and 9 minutes for a 4-point question. Show your work with units.",
+    "note": "Original practice question in the AP Chemistry free-response format (4 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Photoelectron spectrum of element X",
+        "columns": [
+          "Peak",
+          "Binding energy (MJ/mol)",
+          "Relative number of electrons"
+        ],
+        "rows": [
+          [
+            "1",
+            "126",
+            "2"
+          ],
+          [
+            "2",
+            "9.07",
+            "2"
+          ],
+          [
+            "3",
+            "5.31",
+            "6"
+          ],
+          [
+            "4",
+            "0.74",
+            "2"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Show the units",
+        "text": "Write units in each step of a calculation, and round only at the end."
+      },
+      {
+        "label": "Name the particles",
+        "text": "When you explain, refer to protons, electrons, ions, and distance."
+      },
+      {
+        "label": "Answer the question asked",
+        "text": "Compare means that you must mention both substances."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Identify element X, and write its electron configuration.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-6",
+            "sectionId": "reading-pes",
+            "label": "Reading a PES graph"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Explain why peak 1 has the highest binding energy.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-6",
+            "sectionId": "how-it-works",
+            "label": "How PES works"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Would the 1s peak of aluminum be at a higher or a lower binding energy than peak 1? Justify your answer.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-6",
+            "sectionId": "comparing-elements",
+            "label": "Comparing elements"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Write the formula of the compound that X forms with chlorine. Use the spectrum to explain the charge on the ion of X.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-8",
+            "sectionId": "ionic-formulas",
+            "label": "Ionic formulas"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Element and configuration",
+        "points": 1,
+        "guidance": "Earn the point for magnesium, with 1s²2s²2p⁶3s²."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Explanation",
+        "points": 1,
+        "guidance": "Earn the point for saying that these are the 1s electrons, which are closest to the nucleus and attracted most strongly."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Prediction with reason",
+        "points": 1,
+        "guidance": "Earn the point for “higher,” because aluminum has one more proton, so its nucleus attracts the 1s electrons more strongly."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Formula with reason",
+        "points": 1,
+        "guidance": "Earn the point for MgCl₂, because X loses the two 3s electrons in peak 4, which have a low binding energy, to form X²⁺."
+      }
+    ],
+    "modelResponse": "(a) The peaks show 2 + 2 + 6 + 2 = 12 electrons, in 1s²2s²2p⁶3s². Element X is magnesium.\n\n(b) Peak 1 comes from the 1s electrons. They are closest to the nucleus, so the attraction is strongest and the most energy is needed to remove them.\n\n(c) It would be higher. An aluminum nucleus has 13 protons, and a magnesium nucleus has 12, so aluminum attracts its 1s electrons more strongly.\n\n(d) The two electrons in peak 4 have a much lower binding energy than the others, so X loses them and forms Mg²⁺. Chlorine forms Cl⁻, so the formula is MgCl₂.",
+    "alternateModel": "In (a), you can count the subshells. Four peaks mean four occupied subshells, 1s, 2s, 2p, and 3s, and the last one holds two electrons.",
+    "commonErrors": [
+      "Reading peak 3 as the 3s subshell. The 2p subshell, with 6 electrons, comes first.",
+      "Saying that the 1s electrons have the most energy. They are the hardest to remove.",
+      "Writing MgCl in part (d). The charges must add to zero."
+    ],
+    "title": "Reading a photoelectron spectrum",
+    "headline": "Identify an element from its peaks, and predict its ion.",
+    "prompt": "The table describes the complete photoelectron spectrum of an unknown element X."
+  }
+}

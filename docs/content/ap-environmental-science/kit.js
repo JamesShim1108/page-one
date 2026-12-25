@@ -26,6 +26,26 @@ const kit = courseKit({
     2.6: "Adaptations",
     2.7: "Ecological Succession",
   },
+  frqStyle: {
+    exam: "AP Environmental Science",
+    instructions:
+      "A calculator is allowed. Allow about 23 minutes. Write in complete sentences where a part says describe or explain, and show your work for calculations.",
+    placeholder: "Answer the verb in the question. Show the setup for calculations.",
+    scaffold: [
+      [
+        "Read the verb",
+        "Identify needs a short answer. Describe needs details. Explain needs a cause and its effect.",
+      ],
+      [
+        "Use the data",
+        "When a part mentions the data, include values or the direction of the trend.",
+      ],
+      [
+        "Show the setup",
+        "For calculations, write the numbers with units before the answer.",
+      ],
+    ],
+  },
   skills: {
     1: "concept-explanation",
     2: "visual-representations",
@@ -36,7 +56,7 @@ const kit = courseKit({
     7: "environmental-solutions",
   },
 });
-export const { lesson, bank, mix } = kit;
+export const { lesson, bank, mix, frq } = kit;
 
 export const image = (assetId, alt, caption, look) => ({
   type: "image",

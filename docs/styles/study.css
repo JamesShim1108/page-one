@@ -761,3 +761,19 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.frq-review-part {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.frq-your-answer {
+  margin: 10px 0 0;
+  padding: 10px 14px;
+  border-left: 3px solid var(--line-strong, var(--line));
+  background: var(--soft);
+  overflow-wrap: anywhere;
+}
+.frq-your-answer p:last-child {
+  margin-bottom: 0;
+}

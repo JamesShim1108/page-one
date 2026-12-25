@@ -64,7 +64,7 @@ function responseField(field, draft, framework, math = false) {
     field.help ||
     (field.required === false
       ? "Optional planning space. It is not included in the self-assessment total."
-      : "Your response is saved locally while you work.");
+      : "");
   return `<section class="writing-part">
     <div class="writing-part-heading"><span class="part-letter" aria-hidden="true">${esc(field.id.slice(0, 2).toUpperCase())}</span>
       <label for="writing-${esc(field.id)}"><span class="visually-hidden">${esc(field.label)}. </span>${esc(field.prompt)}</label>
@@ -73,7 +73,7 @@ function responseField(field, draft, framework, math = false) {
       data-maxlength="${maxResponseLength}" spellcheck="true" ${field.required === false ? "" : "required"} ${draft.reviewed ? "readonly" : ""} aria-describedby="writing-${esc(field.id)}-help"
       placeholder="${esc(placeholder)}">${esc(draft.responses[field.id])}</textarea>
     ${math && !draft.reviewed ? `<div class="writing-math-row">${mathKeysToggle(`writing-${field.id}`)}</div>` : ""}
-    <div class="writing-field-meta"><small id="writing-${esc(field.id)}-help" data-default-text="${esc(help)}">${esc(help)} Maximum ${maxResponseLength.toLocaleString()} characters; longer input is not saved until shortened.</small>
+    <div class="writing-field-meta"><small id="writing-${esc(field.id)}-help" data-default-text="${esc(help)}">${esc(help)}</small>
       <small id="writing-${esc(field.id)}-count">${wordCount(draft.responses[field.id])} words</small>
     </div>
   </section>`;
@@ -121,23 +121,59 @@ export function scoreMessage(store, quiz = null) {
     : `Your self-review score: ${total} / ${maximum}. This is your assessment, not an automatic grade.`;
 }
 
+const points = (count) => `${count} point${count === 1 ? "" : "s"}`;
+
+function rubricRow(criterion, store) {
+  // One point is a yes-or-no question, so it asks that. Larger rows ask for a number.
+  const labels = criterion.points === 1 ? ["Not yet", "Earned it"] : null;
+  return `<article><h4>${esc(criterion.label)} · ${points(criterion.points)}</h4><p>${esc(criterion.guidance)}</p><fieldset class="self-score"><legend class="visually-hidden">Self-assess ${esc(criterion.label)}</legend>${Array.from(
+    { length: criterion.points + 1 },
+    (_, value) =>
+      `<label><input aria-label="${esc(criterion.label)}: ${labels ? `${labels[value]}, ` : ""}${points(value)}" type="radio" name="writing-score-${esc(criterion.id)}" data-writing-score="${esc(criterion.id)}" value="${value}" ${store.draft.scores[criterion.id] === value ? "checked" : ""}>${labels ? labels[value] : value}</label>`,
+  ).join("")}</fieldset></article>`;
+}
+
+const reviewLinks = (reviews) => {
+  const seen = new Map(
+    reviews.map((review) => [`${review.topicId}?section=${review.sectionId}`, review]),
+  );
+  return `<div class="writing-review-links">${[...seen]
+    .map(([path, review]) => link(`/topic/${path}`, `Review ${esc(review.label)}`))
+    .join(" ")}</div>`;
+};
+
+// A free-response question is reviewed one part at a time: your answer, what earns each
+// point, and then the model answer for that part.
+function partReview(field, model, quiz, store) {
+  const answer = (store.draft.responses[field.id] || "").trim();
+  return `<section class="frq-review-part"><h3>${esc(field.label)}</h3>
+    <blockquote class="frq-your-answer"><p class="eyebrow">Your answer</p>${answer ? paragraphs(answer) : '<p class="muted">You left this part blank.</p>'}</blockquote>
+    <div class="typed-rubric">${quiz.rubric
+      .filter((criterion) => criterion.field === field.id)
+      .map((criterion) => rubricRow(criterion, store))
+      .join("")}</div>
+    <details class="model-answer"><summary>Show a model answer</summary><p>${esc(model)}</p></details>
+  </section>`;
+}
+
+const commonErrors = (quiz) =>
+  `<h3>Common errors to check</h3><ul>${quiz.commonErrors.map((error) => `<li>${esc(error)}</li>`).join("")}</ul>`;
+
 function typedReview(quiz, store) {
   const fields = fieldsFor(quiz);
+  const models = quiz.modelResponse.split(/\n{2,}/);
+  const byPart = quiz.exerciseType === "frq" && models.length === fields.length;
+  const rubric = byPart
+    ? `${fields.map((field, index) => partReview(field, models[index], quiz, store)).join("")}
+    <section class="frq-review-part"><h3>Another way to answer</h3><p>${esc(quiz.alternateModel)}</p>${commonErrors(quiz)}</section>`
+    : `<div class="typed-rubric"><h3>Rubric</h3>${quiz.rubric.map((criterion) => rubricRow(criterion, store)).join("")}</div>
+    <details class="model-answer"><summary>Show the annotated model</summary>${paragraphs(quiz.modelResponse)}${quiz.modelNotes?.length ? `<h3>Why this model earns its points</h3><ul class="model-notes">${quiz.modelNotes.map((note) => `<li><strong>${esc(note.label)}.</strong> ${esc(note.text)}</li>`).join("")}</ul>` : ""}<h3>Another defensible route</h3><p>${esc(quiz.alternateModel)}</p>${commonErrors(quiz)}</details>`;
   return `<section class="writing-review" id="writing-review" tabindex="-1" aria-labelledby="writing-review-title">
     <p class="eyebrow">REVIEW / SELF-ASSESSMENT</p><h2 id="writing-review-title">Compare, then revise.</h2>
-    <p>Use the rubric as a checklist. This is practice feedback, not an automatic grade or a College Board score.</p>
+    <p>${byPart ? "Score each part before you open its model answer." : "Use the rubric as a checklist."} This is practice feedback, not an automatic grade or a College Board score.</p>
     <p id="writing-score" class="note" role="status">${scoreMessage(store, quiz)}</p>
-    <div class="typed-rubric"><h3>Rubric</h3>${quiz.rubric.map((criterion) => `<article><h4>${esc(criterion.label)} · ${criterion.points} point${criterion.points === 1 ? "" : "s"}</h4><p>${esc(criterion.guidance)}</p><fieldset class="self-score"><legend>Self-assess ${esc(criterion.label)}</legend>${Array.from({ length: criterion.points + 1 }, (_, value) => `<label><input aria-label="${esc(criterion.label)}: ${value} point${value === 1 ? "" : "s"}" type="radio" name="writing-score-${esc(criterion.id)}" data-writing-score="${esc(criterion.id)}" value="${value}" ${store.draft.scores[criterion.id] === value ? "checked" : ""}>${value}</label>`).join("")}</fieldset></article>`).join("")}</div>
-    <details class="model-answer"><summary>Show the annotated model</summary>${paragraphs(quiz.modelResponse)}${quiz.modelNotes?.length ? `<h3>Why this model earns its points</h3><ul class="model-notes">${quiz.modelNotes.map((note) => `<li><strong>${esc(note.label)}.</strong> ${esc(note.text)}</li>`).join("")}</ul>` : ""}<h3>Another defensible route</h3><p>${esc(quiz.alternateModel)}</p><h3>Common errors to check</h3><ul>${quiz.commonErrors.map((error) => `<li>${esc(error)}</li>`).join("")}</ul></details>
-    <div class="writing-review-links">${fields
-      .flatMap((field) => field.review || [])
-      .map((review) =>
-        link(
-          `/topic/${review.topicId}?section=${review.sectionId}`,
-          `Review ${esc(review.label)}`,
-        ),
-      )
-      .join(" ")}</div>
+    ${rubric}
+    ${reviewLinks(fields.flatMap((field) => field.review || []))}
     <button type="button" class="btn" data-writing-action="revise">Revise responses</button>
     <p class="muted">Revising keeps your writing and clears the self-check scores.</p>
   </section>`;
@@ -277,11 +313,11 @@ export function writingPage(data, store) {
     : "";
   return `<div class="container writing-page">${breadcrumbs(contextCrumbs(data, "Writing practice"))}
     <header class="writing-head"><p class="eyebrow">UNIT ${unit.number} / ${typeLabel(quiz)}</p>
-      <h1>${esc(quiz.headline)}</h1><p class="writing-meta">${typeLabel(quiz).toLowerCase()} · ${fields.length} response field${fields.length === 1 ? "" : "s"} · untimed</p>${sharePanel({ path: `/writing/${quiz.id}`, title: quiz.promptTitle || quiz.headline, label: "Share this prompt without a response or draft." })}${link(`/print?course=${encodeURIComponent(quiz.courseId)}&kind=writing&writing=${encodeURIComponent(quiz.id)}`, "Print preview", "text-link")}
+      <h1>${esc(quiz.headline)}</h1><p class="writing-meta">${typeLabel(quiz).toLowerCase()} · ${fields.length} ${quiz.exerciseType === "frq" ? "part" : "response field"}${fields.length === 1 ? "" : "s"} · untimed</p>
     </header>
     <div class="writing-layout"><div class="writing-paper">
       ${promptContext(quiz, "writing-context--wide")}
-      <details class="writing-prompt-disclosure"><summary>Show prompt</summary>${promptContext(quiz)}</details>
+      <details class="writing-prompt-disclosure" open><summary>Prompt</summary>${promptContext(quiz)}</details>
       ${writingStimulus(quiz, data.assets || {})}
       ${documentPacket(quiz, data.assets || {})}
       <form class="writing-form">${fields.map((field) => responseField(field, store.draft, framework, isMathCourse(quiz.courseId))).join("")}
@@ -289,6 +325,7 @@ export function writingPage(data, store) {
         <div class="writing-save-row"><p id="writing-save" class="muted" role="status" aria-live="polite">${saveMessage(store)}</p>${saveActions(store)}</div>
         ${store.draft.reviewed ? '<p class="note">Responses are ready for review below. Choose Revise responses to edit them.</p>' : `<button class="btn" type="submit">Review my response${fields.length === 1 ? "" : "s"}</button><p class="writing-review-note">Reveals self-check criteria and model reasoning. No automatic grading.</p>`}
       </form>${review}${writingHistory(store)}${exportPanel(quiz, store)}
+      <details class="lesson-tools writing-tools"><summary>Print or share</summary>${sharePanel({ path: `/writing/${quiz.id}`, title: quiz.promptTitle || quiz.headline, label: "Share this prompt without a response or draft." })}${link(`/print?course=${encodeURIComponent(quiz.courseId)}&kind=writing&writing=${encodeURIComponent(quiz.id)}`, "Print preview", "text-link")}</details>
     </div><aside class="writing-sidebar">${quiz.sidebar ? `<div class="side-note"><h2>${esc(quiz.sidebar.title)}</h2>${quiz.sidebar.paragraphs.map((text) => `<p>${esc(text)}</p>`).join("")}</div>` : ""}${frameworkGuide(framework)}<p class="writing-disclosure">${esc(quiz.note)}</p></aside></div>
   </div>`;
 }

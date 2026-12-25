@@ -1,0 +1,400 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-3",
+    "courseId": "calcab",
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "quizzes": [
+      {
+        "id": "calcab-3-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q03"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-6",
+            "questionIds": [
+              "calcab-3-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-4",
+            "questionIds": [
+              "calcab-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-1",
+            "questionIds": [
+              "calcab-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-3-2",
+            "questionIds": [
+              "calcab-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-3-5",
+            "questionIds": [
+              "calcab-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-3-3",
+            "questionIds": [
+              "calcab-3-3-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-3-1-quiz",
+        "title": "The Chain Rule topic quiz"
+      },
+      {
+        "id": "calcab-3-2-quiz",
+        "title": "Implicit Differentiation topic quiz"
+      },
+      {
+        "id": "calcab-3-3-quiz",
+        "title": "Differentiating Inverse Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-4-quiz",
+        "title": "Differentiating Inverse Trigonometric Functions topic quiz"
+      },
+      {
+        "id": "calcab-3-5-quiz",
+        "title": "Selecting Procedures for Calculating Derivatives topic quiz"
+      },
+      {
+        "id": "calcab-3-6-quiz",
+        "title": "Calculating Higher-Order Derivatives topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "calcab-3-1",
+      "courseId": "calcab",
+      "unitId": "calcab-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "The Chain Rule",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "How to differentiate a function inside another function."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-3-frq-1",
+        "title": "A tilted ellipse",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcab-3-frq-1",
+    "version": 1,
+    "courseId": "calcab",
+    "unitId": "calcab-3",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Implicit differentiation · 9 points",
+    "instructions": "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
+    "note": "Original practice question in the AP Calculus free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "graph",
+        "caption": "The curve x² − xy + y² = 12",
+        "alt": "An ellipse centered at the origin and stretched along the line y = x. It passes through (4, 4), (−4, −4), (2, −2), and (−2, 2).",
+        "window": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -6,
+            6
+          ]
+        },
+        "ticks": {
+          "x": 2,
+          "y": 2
+        },
+        "height": 432,
+        "functions": [
+          {
+            "expr": "(x + sqrt(48 - 3x^2))/2",
+            "domain": [
+              -4,
+              4
+            ]
+          },
+          {
+            "expr": "(x - sqrt(48 - 3x^2))/2",
+            "domain": [
+              -4,
+              4
+            ]
+          }
+        ],
+        "points": [
+          {
+            "at": [
+              2,
+              -2
+            ],
+            "label": "(2, −2)",
+            "position": "se"
+          }
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Set up",
+        "text": "Write the equation, limit, or derivative that you need before you put in numbers."
+      },
+      {
+        "label": "Check conditions",
+        "text": "Before you use a theorem, say why it applies."
+      },
+      {
+        "label": "Finish the sentence",
+        "text": "Give units when there is a context, and a reason when the part asks you to justify."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Show that dy/dx = (y − 2x)/(2y − x).",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-3-2",
+            "sectionId": "the-method",
+            "label": "Implicit differentiation"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write an equation for the line tangent to the curve at the point (2, −2).",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-3-2",
+            "sectionId": "tangent-lines",
+            "label": "Tangent lines to a curve"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Find the coordinates of all points on the curve at which the tangent line is horizontal. Show the work that leads to your answer.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-3-2",
+            "sectionId": "tangent-lines",
+            "label": "Horizontal tangents"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Let y = f(x) be the part of the curve near the point (2, −2), and let g(x) = e^(2f(x) + 4). Find g′(2).",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-3-1",
+            "sectionId": "tables-and-layers",
+            "label": "The chain rule with layers"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Implicit differentiation",
+        "points": 1,
+        "guidance": "Earn the point for 2x − y − x · dy/dx + 2y · dy/dx = 0, with the product rule used on xy."
+      },
+      {
+        "id": "a-p2",
+        "field": "a",
+        "label": "(a) Verification",
+        "points": 1,
+        "guidance": "Earn the point for collecting the terms with dy/dx and reaching the given expression with no gaps."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Slope",
+        "points": 1,
+        "guidance": "Earn the point for (−2 − 4)/(−4 − 2) = 1."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Equation",
+        "points": 1,
+        "guidance": "Earn the point for y + 2 = 1(x − 2), or an equivalent equation such as y = x − 4."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Condition",
+        "points": 1,
+        "guidance": "Earn the point for setting y − 2x = 0, or y = 2x."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Substitution",
+        "points": 1,
+        "guidance": "Earn the point for substituting into the equation of the curve to get 3x² = 12."
+      },
+      {
+        "id": "c-p3",
+        "field": "c",
+        "label": "(c) Both points",
+        "points": 1,
+        "guidance": "Earn the point for (2, 4) and (−2, −4)."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Chain rule",
+        "points": 1,
+        "guidance": "Earn the point for g′(x) = e^(2f(x) + 4) · 2f′(x)."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Answer",
+        "points": 1,
+        "guidance": "Earn the point for g′(2) = 2, using f(2) = −2 and f′(2) = 1."
+      }
+    ],
+    "modelResponse": "(a) Differentiate both sides: 2x − (y + x · dy/dx) + 2y · dy/dx = 0. Collect the terms with dy/dx: (2y − x) · dy/dx = y − 2x. Divide: dy/dx = (y − 2x)/(2y − x).\n\n(b) At (2, −2), dy/dx = (−2 − 4)/(−4 − 2) = 1. The tangent line is y + 2 = x − 2, or y = x − 4.\n\n(c) The tangent line is horizontal where y − 2x = 0 and 2y − x ≠ 0. Substitute y = 2x: x² − 2x² + 4x² = 12, so 3x² = 12 and x = ±2. The points are (2, 4) and (−2, −4). At these points 2y − x is 6 and −6, so the slope is 0.\n\n(d) g′(x) = e^(2f(x) + 4) · 2f′(x). Since f(2) = −2 and f′(2) = 1, g′(2) = e⁰ · 2(1) = 2.",
+    "alternateModel": "In (a), you can multiply both sides by −1 first, which gives (2x − y)/(x − 2y). This is the same expression. Show the step that turns it into the form given.",
+    "commonErrors": [
+      "Differentiating xy as dy/dx, without the product rule.",
+      "Forgetting to distribute the minus sign to both terms from xy.",
+      "Stopping at x = 2 and x = −2 in part (c), without the y-coordinates.",
+      "Leaving out the factor f′(x) in part (d)."
+    ],
+    "title": "A tilted ellipse",
+    "headline": "Differentiate a curve implicitly, and find its tangent lines.",
+    "prompt": "Consider the curve given by the equation x² − xy + y² = 12."
+  }
+}

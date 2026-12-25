@@ -1,0 +1,356 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "psych",
+    "title": "AP Psychology",
+    "shortTitle": "AP Psychology",
+    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. Units 1 and 2 are ready, and three more units are on the way.",
+    "status": "ready",
+    "period": "Behavior and mental processes",
+    "subject": "Science",
+    "order": 7,
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "psych-1",
+    "courseId": "psych",
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "period": "AP Exam weighting 15–25%",
+    "status": "ready",
+    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "quizzes": [
+      {
+        "id": "psych-1-practice",
+        "courseId": "psych",
+        "unitId": "psych-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q06",
+              "psych-1-3-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q05",
+              "psych-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q05",
+              "psych-1-6-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-4",
+            "questionIds": [
+              "psych-1-4-q06",
+              "psych-1-4-q08",
+              "psych-1-4-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-2",
+            "questionIds": [
+              "psych-1-2-q06",
+              "psych-1-2-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-5",
+            "questionIds": [
+              "psych-1-5-q07",
+              "psych-1-5-q09"
+            ]
+          },
+          {
+            "topicId": "psych-1-3",
+            "questionIds": [
+              "psych-1-3-q10"
+            ]
+          },
+          {
+            "topicId": "psych-1-6",
+            "questionIds": [
+              "psych-1-6-q10",
+              "psych-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "psych-1-1",
+            "questionIds": [
+              "psych-1-1-q09"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "psych-1-1-quiz",
+        "title": "Interaction of Heredity and Environment topic quiz"
+      },
+      {
+        "id": "psych-1-2-quiz",
+        "title": "Overview of the Nervous System topic quiz"
+      },
+      {
+        "id": "psych-1-3-quiz",
+        "title": "The Neuron and Neural Firing topic quiz"
+      },
+      {
+        "id": "psych-1-4-quiz",
+        "title": "The Brain topic quiz"
+      },
+      {
+        "id": "psych-1-5-quiz",
+        "title": "Sleep topic quiz"
+      },
+      {
+        "id": "psych-1-6-quiz",
+        "title": "Sensation topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "psych-1-1",
+      "courseId": "psych",
+      "unitId": "psych-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Interaction of Heredity and Environment",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How genes and experience work together to shape behavior and mental processes, and how twin, family, and adoption studies try to separate them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "psych-1-frq-1",
+        "title": "AAQ: Short sleep and reaction time",
+        "partCount": 6,
+        "points": 7,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "psych-1-frq-1",
+    "version": 1,
+    "courseId": "psych",
+    "unitId": "psych-1",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Article Analysis Question · 7 points",
+    "instructions": "Allow 25 minutes for an Article Analysis Question and 45 minutes for an Evidence-Based Question, including reading time. Answer each part in complete sentences.",
+    "note": "Original practice question in the AP Psychology free-response format (7 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "callout",
+        "title": "Introduction",
+        "text": "Many people sleep less during the school week than on weekends. The researchers wanted to know whether several short nights in a row slow a person’s responses."
+      },
+      {
+        "type": "callout",
+        "title": "Participants",
+        "text": "The participants were 60 students at one large public university in the United States (38 women and 22 men, mean age 19.8). They volunteered in return for course credit."
+      },
+      {
+        "type": "callout",
+        "title": "Method",
+        "text": "Before the study began, participants read about the procedure and possible discomfort and signed a form agreeing to take part. They were told that they could leave at any time. Each participant was randomly assigned to sleep for 8 hours or for 5 hours a night in a sleep laboratory for five nights. On the sixth morning, each participant sat at a computer and pressed a key as soon as a light appeared. The computer recorded the time in milliseconds between the light and the key press for 50 trials. At the end, the researchers explained the purpose of the study and answered questions."
+      },
+      {
+        "type": "callout",
+        "title": "Results",
+        "text": "The mean reaction time was 262 milliseconds (SD = 24) in the 8-hour group and 318 milliseconds (SD = 41) in the 5-hour group. The difference was statistically significant."
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Use the study",
+        "text": "Point to details of the study in every part."
+      },
+      {
+        "label": "Apply, and do not only define",
+        "text": "Connect the term to what the participants did or how they scored."
+      },
+      {
+        "label": "One idea at a time",
+        "text": "Label each part and answer it directly."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Identify the research method used in the study.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in complete sentences, with details from the study.",
+        "review": [
+          {
+            "topicId": "psych-1-5",
+            "sectionId": "why-sleep-and-dream",
+            "label": "Why we sleep"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) State the operational definition of reaction time in the study.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in complete sentences, with details from the study.",
+        "review": [
+          {
+            "topicId": "psych-1-5",
+            "sectionId": "why-sleep-and-dream",
+            "label": "Why we sleep"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Describe what the standard deviations show about the reaction times of the two groups.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in complete sentences, with details from the study.",
+        "review": [
+          {
+            "topicId": "psych-1-5",
+            "sectionId": "why-sleep-and-dream",
+            "label": "Why we sleep"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Identify at least one ethical guideline that the researchers followed.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in complete sentences, with details from the study.",
+        "review": [
+          {
+            "topicId": "psych-1-5",
+            "sectionId": "why-sleep-and-dream",
+            "label": "Why we sleep"
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "label": "Part (e)",
+        "prompt": "(e) Explain the extent to which the findings may or may not be generalizable, using specific and relevant evidence from the study.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in complete sentences, with details from the study.",
+        "review": [
+          {
+            "topicId": "psych-1-5",
+            "sectionId": "why-sleep-and-dream",
+            "label": "Why we sleep"
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "label": "Part (f)",
+        "prompt": "(f) Explain how at least one of the findings supports or refutes the idea that sleep restores resources that are used up during the day.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in complete sentences, with details from the study.",
+        "review": [
+          {
+            "topicId": "psych-1-5",
+            "sectionId": "why-sleep-and-dream",
+            "label": "Why we sleep"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Research method",
+        "points": 1,
+        "guidance": "Earn the point for an experiment."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Operational definition",
+        "points": 1,
+        "guidance": "Earn the point for the number of milliseconds between the appearance of the light and the key press."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Meaning of the statistic",
+        "points": 1,
+        "guidance": "Earn the point for saying that reaction times varied more in the 5-hour group (41) than in the 8-hour group (24)."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Ethical guideline",
+        "points": 1,
+        "guidance": "Earn the point for one guideline with evidence from the study: informed consent (the signed form), the right to withdraw (they could leave at any time), or debriefing (the explanation at the end)."
+      },
+      {
+        "id": "e-p1",
+        "field": "e",
+        "label": "(e) Generalizability",
+        "points": 1,
+        "guidance": "Earn the point for a claim about who the results apply to, supported by a detail about the participants, such as their age or that they came from one university."
+      },
+      {
+        "id": "f-p1",
+        "field": "f",
+        "label": "(f) Uses a finding",
+        "points": 1,
+        "guidance": "Earn the point for a specific result, such as the slower mean reaction time in the 5-hour group."
+      },
+      {
+        "id": "f-p2",
+        "field": "f",
+        "label": "(f) Explains the link",
+        "points": 1,
+        "guidance": "Earn the point for connecting the result to restoration: with less sleep, the resources needed for quick responses were not fully restored."
+      }
+    ],
+    "modelResponse": "(a) The study is an experiment. The researchers controlled how long participants slept and assigned them to groups at random.\n\n(b) Reaction time was the number of milliseconds between the moment when the light appeared and the moment when the participant pressed the key.\n\n(c) The standard deviation was 41 in the 5-hour group and 24 in the 8-hour group. So reaction times were more spread out around the mean in the group that slept less.\n\n(d) The researchers obtained informed consent. Participants read about the procedure and possible discomfort and signed a form before the study began.\n\n(e) The findings may not apply to older adults or children. All of the participants were students at one university, with a mean age of 19.8, and people of other ages may respond differently to short sleep.\n\n(f) The findings support this idea. After five nights of 5 hours, the mean reaction time was 318 milliseconds, compared with 262 milliseconds after 8 hours. If sleep restores the body and brain, then people who sleep less begin the day with fewer resources. That would explain why they were slower to respond.",
+    "alternateModel": "In (e), you can also argue that the results do generalize to a limited group, such as college students at large universities, because the participants came from that group.",
+    "commonErrors": [
+      "Defining reaction time as “how fast they were” in part (b). An operational definition says how it was measured.",
+      "Giving a dictionary definition of standard deviation in part (c) without using the two values.",
+      "Naming random assignment in part (d). It is part of the design and not an ethical guideline.",
+      "Repeating a result in part (f) without explaining how it connects to restoration."
+    ],
+    "title": "AAQ: Short sleep and reaction time",
+    "headline": "Read one study, and analyze its method, ethics, and findings.",
+    "prompt": "Read the summary of a study, and answer all six parts. This study was invented for practice. It is not a real publication."
+  }
+}

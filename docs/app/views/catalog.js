@@ -230,7 +230,7 @@ function mockExamList(exams = []) {
       const minutes = exam.minutes % 60;
       const time =
         `${hours ? `${hours} h ` : ""}${minutes ? `${minutes} min` : ""}`.trim();
-      const body = `<div><h3>${esc(exam.title)}</h3><p>${esc(exam.description)}</p><p class="muted">${esc(time)} · ${exam.sectionCount} parts${ready ? ` · ${exam.questionCount} multiple-choice questions` : ""}</p></div><div class="status">${badge(ready ? "ready" : "soon", ready ? "Available now" : "In preparation")}${ready ? '<span class="big-arrow" aria-hidden="true">${arrow}</span>' : ""}</div>`;
+      const body = `<div><h3>${esc(exam.title)}</h3><p>${esc(exam.description)}</p><p class="muted">${esc(time)} · ${exam.sectionCount} parts${ready ? ` · ${exam.questionCount} multiple-choice questions` : ""}</p></div><div class="status">${badge(ready ? "ready" : "soon", ready ? "Available now" : "In preparation")}${ready ? `<span class="big-arrow" aria-hidden="true">${icon("arrow")}</span>` : ""}</div>`;
       return ready
         ? `<a href="#/exam/${esc(exam.id)}" class="unit-row is-ready exam-row">${body}</a>`
         : `<div class="unit-row exam-row">${body}</div>`;
@@ -283,6 +283,12 @@ export function coursePage({ course, units, exams = [] }) {
     </aside></div>
   </div>`;
 }
+
+const plural = (count, word) => `${count} ${word}${count === 1 ? "" : "s"}`;
+const writingSize = (quiz) =>
+  quiz.exerciseType === "frq"
+    ? `${plural(quiz.partCount, "part")}, ${plural(quiz.points, "point")}. Score yourself with the rubric.`
+    : `${plural(quiz.partCount, "response field")}. Untimed practice with self-assessment.`;
 
 export function unitPage(data, peekAttempt = () => null) {
   const { unit, topics } = data;
@@ -387,6 +393,12 @@ export function unitPage(data, peekAttempt = () => null) {
         ]
       : []),
   ];
+  // What a student can open now comes first.
+  modes.sort(
+    (a, b) =>
+      Number(Boolean(!a.available || a.pending)) -
+      Number(Boolean(!b.available || b.pending)),
+  );
   modes.forEach((mode, index) => {
     mode.number = String(index + 1).padStart(2, "0");
   });
@@ -427,7 +439,7 @@ export function unitPage(data, peekAttempt = () => null) {
         ${practiceQuizzes.map((quiz) => `<div class="unit-tool"><p class="eyebrow">${icon("target")}<span class="visually-hidden">Practice</span></p><h3>${esc(quiz.title)}</h3><p>${quiz.selections.reduce((sum, selection) => sum + selection.questionIds.length, 0)} questions selected from the Unit ${unit.number} question banks.</p>${quizEntry(quiz, peekAttempt(quiz.id), "Start unit practice")}</div>`).join("")}
         ${!practiceQuizzes.length ? (unit.topicQuizzes || []).map((quiz) => `<div class="unit-tool"><h3>${esc(quiz.title)}</h3>${quizEntry(quiz, peekAttempt(quiz.id))}</div>`).join("") : ""}
       </div>
-      <div id="writing" class="unit-tools writing-groups">${writingGroups.map(([group, items]) => `<section class="writing-group"><p class="eyebrow">${group}</p>${items.map((quiz) => `<div class="unit-tool writing-tool"><h3>${esc(quiz.title)}</h3><p>${quiz.exerciseType === "dbq" && quiz.availability === "blocked" ? "Blocked pending source verification." : `${quiz.partCount} response field${quiz.partCount === 1 ? "" : "s"}. Untimed practice with self-assessment.`}</p>${quiz.availability === "blocked" ? `<span class="muted">Unavailable until verified documents are added.</span>` : link(`/writing/${quiz.id}`, "Open writing practice", "btn")}</div>`).join("")}</section>`).join("")}</div>
+      <div id="writing" class="unit-tools writing-groups">${writingGroups.map(([group, items]) => `<section class="writing-group"><p class="eyebrow">${group}</p>${items.map((quiz) => `<div class="unit-tool writing-tool"><h3>${esc(quiz.title)}</h3><p>${quiz.exerciseType === "dbq" && quiz.availability === "blocked" ? "Blocked pending source verification." : writingSize(quiz)}</p>${quiz.availability === "blocked" ? `<span class="muted">Unavailable until verified documents are added.</span>` : link(`/writing/${quiz.id}`, quiz.exerciseType === "frq" ? "Open question" : "Open writing practice", "btn")}</div>`).join("")}</section>`).join("")}</div>
     </div><aside class="side-note"><p class="eyebrow">Make the connection</p><h3>Explain it in your own words.</h3><p>Compare ideas across topics and support your explanation with specific evidence.</p></aside></div>
     </section>
   </div>`;

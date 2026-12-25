@@ -22,6 +22,20 @@ const kit = courseKit({
     2.7: "Forgetting and Other Memory Challenges",
     2.8: "Intelligence and Achievement",
   },
+  frqStyle: {
+    exam: "AP Psychology",
+    instructions:
+      "Allow 25 minutes for an Article Analysis Question and 45 minutes for an Evidence-Based Question, including reading time. Answer each part in complete sentences.",
+    placeholder: "Answer in complete sentences, with details from the study.",
+    scaffold: [
+      ["Use the study", "Point to details of the study in every part."],
+      [
+        "Apply, and do not only define",
+        "Connect the term to what the participants did or how they scored.",
+      ],
+      ["One idea at a time", "Label each part and answer it directly."],
+    ],
+  },
   skills: {
     1: "concept-application",
     2: "research-methods",
@@ -29,4 +43,4 @@ const kit = courseKit({
     4: "argumentation",
   },
 });
-export const { lesson, bank, mix } = kit;
+export const { lesson, bank, mix, frq } = kit;

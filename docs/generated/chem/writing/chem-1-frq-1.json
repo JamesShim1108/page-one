@@ -1,0 +1,442 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 and 2 are ready, and seven more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-1",
+    "courseId": "chem",
+    "number": 1,
+    "title": "Atomic Structure and Properties",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "quizzes": [
+      {
+        "id": "chem-1-practice",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-7",
+            "questionIds": [
+              "chem-1-7-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-6",
+            "questionIds": [
+              "chem-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-1",
+            "questionIds": [
+              "chem-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-5",
+            "questionIds": [
+              "chem-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-1-4",
+            "questionIds": [
+              "chem-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-1-8",
+            "questionIds": [
+              "chem-1-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-1-3",
+            "questionIds": [
+              "chem-1-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-1-2",
+            "questionIds": [
+              "chem-1-2-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-1-1-quiz",
+        "title": "Moles and Molar Mass topic quiz"
+      },
+      {
+        "id": "chem-1-2-quiz",
+        "title": "Mass Spectra of Elements topic quiz"
+      },
+      {
+        "id": "chem-1-3-quiz",
+        "title": "Elemental Composition of Pure Substances topic quiz"
+      },
+      {
+        "id": "chem-1-4-quiz",
+        "title": "Composition of Mixtures topic quiz"
+      },
+      {
+        "id": "chem-1-5-quiz",
+        "title": "Atomic Structure and Electron Configuration topic quiz"
+      },
+      {
+        "id": "chem-1-6-quiz",
+        "title": "Photoelectron Spectroscopy topic quiz"
+      },
+      {
+        "id": "chem-1-7-quiz",
+        "title": "Periodic Trends topic quiz"
+      },
+      {
+        "id": "chem-1-8-quiz",
+        "title": "Valence Electrons and Ionic Compounds topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-1-frq-1",
+        "title": "An oxide of iron",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-1-frq-2",
+        "title": "Reading a photoelectron spectrum",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "chem-1-frq-1",
+    "version": 1,
+    "courseId": "chem",
+    "unitId": "chem-1",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Long question · 10 points",
+    "instructions": "A calculator and a periodic table are allowed. Allow about 23 minutes for a 10-point question and 9 minutes for a 4-point question. Show your work with units.",
+    "note": "Original practice question in the AP Chemistry free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Mass spectrum of iron",
+        "columns": [
+          "Mass of isotope (amu)",
+          "53.94",
+          "55.93",
+          "56.94",
+          "57.93"
+        ],
+        "rows": [
+          [
+            "Abundance (%)",
+            "5.8",
+            "91.8",
+            "2.1",
+            "0.3"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Show the units",
+        "text": "Write units in each step of a calculation, and round only at the end."
+      },
+      {
+        "label": "Name the particles",
+        "text": "When you explain, refer to protons, electrons, ions, and distance."
+      },
+      {
+        "label": "Answer the question asked",
+        "text": "Compare means that you must mention both substances."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) Calculate the mass of oxygen in the 10.00 g sample.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-3",
+            "sectionId": "definite-proportions",
+            "label": "Definite proportions"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": "Part (a) (ii)",
+        "prompt": "(a) (ii) Determine the empirical formula of the compound. Show your work.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-3",
+            "sectionId": "empirical-formula",
+            "label": "Empirical formulas"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write the complete ground-state electron configuration of an oxygen atom.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-5",
+            "sectionId": "shells-and-subshells",
+            "label": "Shells and subshells"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Use the mass spectrum data to calculate the average atomic mass of iron.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-2",
+            "sectionId": "weighted-average",
+            "label": "Weighted averages"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) Oxygen and sulfur are in the same group. Explain, in terms of atomic structure, why an oxygen atom is smaller than a sulfur atom.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-7",
+            "sectionId": "atomic-size",
+            "label": "Atomic size"
+          }
+        ]
+      },
+      {
+        "id": "d2",
+        "label": "Part (d) (ii)",
+        "prompt": "(d) (ii) Is the first ionization energy of oxygen greater than, less than, or equal to that of sulfur? Justify your answer with Coulomb’s law.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-7",
+            "sectionId": "ionization-energy",
+            "label": "Ionization energy"
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "label": "Part (e)",
+        "prompt": "(e) A 5.00 g sample of the same compound, mixed with sand, contains 3.15 g of iron. Calculate the mass percent of the compound in the mixture. Sand contains no iron.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-1-4",
+            "sectionId": "purity",
+            "label": "Finding purity"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Mass of oxygen",
+        "points": 1,
+        "guidance": "Earn the point for 10.00 g − 6.99 g = 3.01 g."
+      },
+      {
+        "id": "a2-p1",
+        "field": "a2",
+        "label": "(a) (ii) Moles of each element",
+        "points": 1,
+        "guidance": "Earn the point for 0.125 mol of Fe and 0.188 mol of O."
+      },
+      {
+        "id": "a2-p2",
+        "field": "a2",
+        "label": "(a) (ii) Formula",
+        "points": 1,
+        "guidance": "Earn the point for Fe₂O₃, from a ratio of 1 to 1.5, or 2 to 3."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Configuration",
+        "points": 1,
+        "guidance": "Earn the point for 1s²2s²2p⁴."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Setup",
+        "points": 1,
+        "guidance": "Earn the point for multiplying each mass by its abundance as a decimal and adding the products."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Answer",
+        "points": 1,
+        "guidance": "Earn the point for 55.84 amu."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Explanation",
+        "points": 1,
+        "guidance": "Earn the point for saying that oxygen has fewer occupied electron shells (2 and not 3), so its outer electrons are closer to the nucleus."
+      },
+      {
+        "id": "d2-p1",
+        "field": "d2",
+        "label": "(d) (ii) Answer with justification",
+        "points": 1,
+        "guidance": "Earn the point for “greater,” because oxygen’s outer electrons are closer to the nucleus and so are attracted more strongly."
+      },
+      {
+        "id": "e-p1",
+        "field": "e",
+        "label": "(e) Mass of the compound",
+        "points": 1,
+        "guidance": "Earn the point for 3.15 g ÷ 0.699 = 4.51 g."
+      },
+      {
+        "id": "e-p2",
+        "field": "e",
+        "label": "(e) Mass percent",
+        "points": 1,
+        "guidance": "Earn the point for (4.51/5.00)(100%) = 90.2%, or for 90.1% if you did not round first."
+      }
+    ],
+    "modelResponse": "(a) (i) The compound contains only iron and oxygen, so the mass of oxygen is 10.00 g − 6.99 g = 3.01 g.\n\n(a) (ii) 6.99 g ÷ 55.85 g/mol = 0.125 mol Fe, and 3.01 g ÷ 16.00 g/mol = 0.188 mol O. The ratio is 0.188/0.125 = 1.50 mol of O for each mole of Fe, or 3 to 2. The empirical formula is Fe₂O₃.\n\n(b) An oxygen atom has 8 electrons: 1s²2s²2p⁴.\n\n(c) (53.94)(0.058) + (55.93)(0.918) + (56.94)(0.021) + (57.93)(0.003) = 3.13 + 51.34 + 1.20 + 0.17 = 55.84 amu.\n\n(d) (i) The valence electrons of oxygen are in the second shell, and those of sulfur are in the third shell. The third shell is farther from the nucleus, so a sulfur atom is larger.\n\n(d) (ii) It is greater. By Coulomb’s law, attraction is stronger at a shorter distance. The outer electrons of oxygen are closer to the nucleus, so more energy is needed to remove one.\n\n(e) The pure compound is 69.9% iron by mass. So 3.15 g of iron comes from 3.15 g ÷ 0.699 = 4.51 g of the compound. The mass percent is (4.51 g ÷ 5.00 g)(100%) = 90.2%.",
+    "alternateModel": "In (e), you can compare the percent of iron directly. The mixture is 3.15/5.00 = 63.0% iron, and the pure compound is 69.9% iron, so the purity is 63.0/69.9 = 90.1%. The last digit differs only because of rounding.",
+    "commonErrors": [
+      "Rounding a mole ratio of 1.5 to 2 in part (a). Multiply both numbers by 2.",
+      "Using 5.8 in place of 0.058 as an abundance in part (c).",
+      "Writing “because it is higher in the group” in part (d). A position in the table is not an explanation.",
+      "Dividing 3.15 g by 5.00 g and stopping in part (e). That gives the percent of iron."
+    ],
+    "title": "An oxide of iron",
+    "headline": "Find a formula, an average atomic mass, and the purity of a sample.",
+    "prompt": "A student analyzes a pure compound that contains only iron and oxygen. A 10.00 g sample of the compound contains 6.99 g of iron. (Molar masses: Fe 55.85 g/mol, O 16.00 g/mol.)"
+  }
+}

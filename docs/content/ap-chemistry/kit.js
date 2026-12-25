@@ -23,6 +23,26 @@ const kit = courseKit({
     2.6: "Resonance and Formal Charge",
     2.7: "VSEPR and Hybridization",
   },
+  frqStyle: {
+    exam: "AP Chemistry",
+    instructions:
+      "A calculator and a periodic table are allowed. Allow about 23 minutes for a 10-point question and 9 minutes for a 4-point question. Show your work with units.",
+    placeholder: "Show your work with units, or explain in one or two sentences.",
+    scaffold: [
+      [
+        "Show the units",
+        "Write units in each step of a calculation, and round only at the end.",
+      ],
+      [
+        "Name the particles",
+        "When you explain, refer to protons, electrons, ions, and distance.",
+      ],
+      [
+        "Answer the question asked",
+        "Compare means that you must mention both substances.",
+      ],
+    ],
+  },
   skills: {
     1: "models",
     2: "question-and-method",
@@ -32,7 +52,7 @@ const kit = courseKit({
     6: "argumentation",
   },
 });
-export const { lesson, bank, mix } = kit;
+export const { lesson, bank, mix, frq } = kit;
 
 // graph(caption, alt, x window, y window, drawing)
 export const graph = (caption, alt, x, y, drawing) => ({

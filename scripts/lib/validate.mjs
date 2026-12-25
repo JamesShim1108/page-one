@@ -893,6 +893,16 @@ export function validateWriting(
   }
 }
 
+// Points for one free-response question on each AP Exam, from College Board exam pages.
+const FRQ_POINTS = {
+  precalculus: [6],
+  calcab: [9],
+  calcbc: [9],
+  chem: [10, 4],
+  apes: [10],
+  psych: [7],
+};
+
 function validateTypedWriting(
   quiz,
   topics,
@@ -1037,9 +1047,14 @@ function validateTypedWriting(
       );
   }
   if (quiz.exerciseType === "frq") {
-    // AP Precalculus free-response questions are each worth 6 points.
     const total = quiz.rubric.reduce((sum, criterion) => sum + criterion.points, 0);
-    requireValue(total === 6, location, `an FRQ rubric totals 6 points, not ${total}`);
+    const allowed = FRQ_POINTS[quiz.courseId];
+    requireValue(allowed, location, `add ${quiz.courseId} to FRQ_POINTS`);
+    requireValue(
+      allowed.includes(total),
+      location,
+      `an FRQ rubric totals ${allowed.join(" or ")} points here, not ${total}`,
+    );
     quiz.rubric.forEach((criterion) =>
       requireValue(
         quiz.responseFields.some((field) => field.id === criterion.field),

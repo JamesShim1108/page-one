@@ -1,0 +1,364 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 4 are ready, and four more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-4",
+    "courseId": "calcab",
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "quizzes": [
+      {
+        "id": "calcab-4-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-7",
+            "questionIds": [
+              "calcab-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-1",
+            "questionIds": [
+              "calcab-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-4",
+            "questionIds": [
+              "calcab-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-3",
+            "questionIds": [
+              "calcab-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-6",
+            "questionIds": [
+              "calcab-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-4-2",
+            "questionIds": [
+              "calcab-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-4-5",
+            "questionIds": [
+              "calcab-4-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-4-1-quiz",
+        "title": "Interpreting the Meaning of the Derivative in Context topic quiz"
+      },
+      {
+        "id": "calcab-4-2-quiz",
+        "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "calcab-4-3-quiz",
+        "title": "Rates of Change in Applied Contexts Other Than Motion topic quiz"
+      },
+      {
+        "id": "calcab-4-4-quiz",
+        "title": "Introduction to Related Rates topic quiz"
+      },
+      {
+        "id": "calcab-4-5-quiz",
+        "title": "Solving Related Rates Problems topic quiz"
+      },
+      {
+        "id": "calcab-4-6-quiz",
+        "title": "Approximating Values of a Function Using Local Linearity and Linearization topic quiz"
+      },
+      {
+        "id": "calcab-4-7-quiz",
+        "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-4-1",
+      "courseId": "calcab",
+      "unitId": "calcab-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to say what a derivative means in a real situation, with units."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-4-frq-1",
+        "title": "A particle on the x-axis",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-4-frq-2",
+        "title": "A growing pile of sand",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcab-4-frq-2",
+    "version": 1,
+    "courseId": "calcab",
+    "unitId": "calcab-4",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Related rates · 9 points",
+    "instructions": "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
+    "note": "Original practice question in the AP Calculus free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Set up",
+        "text": "Write the equation, limit, or derivative that you need before you put in numbers."
+      },
+      {
+        "label": "Check conditions",
+        "text": "Before you use a theorem, say why it applies."
+      },
+      {
+        "label": "Finish the sentence",
+        "text": "Give units when there is a context, and a reason when the part asks you to justify."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Write the volume of the pile in terms of h only.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-4-5",
+            "sectionId": "finding-the-equation",
+            "label": "Finding the equation"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) How fast is the height of the pile increasing when the pile is 2 feet high? Give units.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-4-5",
+            "sectionId": "the-method",
+            "label": "Solving related rates"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) How fast is the area of the base of the pile increasing when the pile is 2 feet high?",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-4-4",
+            "sectionId": "with-respect-to-t",
+            "label": "Differentiating with respect to t"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Use a tangent line to approximate the height of the pile 0.1 minute after it is 2 feet high. Is the approximation an overestimate or an underestimate? Give a reason for your answer.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcab-4-6",
+            "sectionId": "high-or-low",
+            "label": "Overestimate or underestimate"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Volume",
+        "points": 1,
+        "guidance": "Earn the point for V = (π/3)h³, using r = h."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Differentiates with respect to t",
+        "points": 1,
+        "guidance": "Earn the point for dV/dt = πh² · dh/dt."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Substitutes",
+        "points": 1,
+        "guidance": "Earn the point for 12 = π(2)² · dh/dt."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) Answer with units",
+        "points": 1,
+        "guidance": "Earn the point for 3/π feet per minute."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Derivative of the area",
+        "points": 1,
+        "guidance": "Earn the point for dA/dt = 2πr · dr/dt, or 2πh · dh/dt."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Answer",
+        "points": 1,
+        "guidance": "Earn the point for 12 square feet per minute, or an answer consistent with part (b)."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Approximation",
+        "points": 1,
+        "guidance": "Earn the point for 2 + (3/π)(0.1), which is about 2.095 feet."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Behavior of dh/dt",
+        "points": 1,
+        "guidance": "Earn the point for saying that dh/dt = 12/(πh²) decreases as h increases, so the second derivative of h is negative."
+      },
+      {
+        "id": "d-p3",
+        "field": "d",
+        "label": "(d) Conclusion",
+        "points": 1,
+        "guidance": "Earn the point for “overestimate,” supported by the reason."
+      }
+    ],
+    "modelResponse": "(a) Since r = h, V = (1/3)π(h²)(h) = (π/3)h³.\n\n(b) dV/dt = πh² · dh/dt. When h = 2, 12 = 4π · dh/dt, so dh/dt = 3/π feet per minute.\n\n(c) The area of the base is A = πr² = πh², so dA/dt = 2πh · dh/dt = 2π(2)(3/π) = 12 square feet per minute.\n\n(d) The height is about 2 + (3/π)(0.1) ≈ 2.095 feet. Since dh/dt = 12/(πh²) and h is increasing, dh/dt is decreasing. So the graph of h bends down, its tangent line lies above it, and the approximation is an overestimate.",
+    "alternateModel": "In (c), you can also write A in terms of r and use dr/dt = dh/dt, because r = h at every moment.",
+    "commonErrors": [
+      "Treating r as a constant in part (b), which leaves out part of the derivative.",
+      "Substituting h = 2 before differentiating.",
+      "Leaving the units out of part (b).",
+      "Saying “overestimate because h is increasing” in part (d). What matters is that the rate is decreasing."
+    ],
+    "title": "A growing pile of sand",
+    "headline": "Relate the rates of volume, height, and area, and make an estimate.",
+    "prompt": "Sand falls onto level ground at a constant rate of 12 cubic feet per minute and forms a pile in the shape of a cone. The height h of the pile is always equal to the radius r of its base. (The volume of a cone is V = (1/3)πr²h.)"
+  }
+}

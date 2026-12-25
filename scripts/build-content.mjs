@@ -712,6 +712,9 @@ export async function compileContent(root = projectRoot) {
           id: quiz.id,
           title: quiz.title,
           partCount: quiz.parts?.length || quiz.responseFields?.length || 0,
+          ...(quiz.exerciseType === "frq"
+            ? { points: quiz.rubric.reduce((sum, row) => sum + row.points, 0) }
+            : {}),
           exerciseType: quiz.exerciseType || "saq",
           availability: quiz.availability || "available",
         })),

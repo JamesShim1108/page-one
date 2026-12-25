@@ -1,0 +1,404 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 4 are ready, and six more units are on the way.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-1",
+    "courseId": "calcbc",
+    "number": 1,
+    "title": "Limits and Continuity",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "quizzes": [
+      {
+        "id": "calcbc-1-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-1-6",
+            "questionIds": [
+              "calcbc-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-3",
+            "questionIds": [
+              "calcbc-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-11",
+            "questionIds": [
+              "calcbc-1-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-1",
+            "questionIds": [
+              "calcbc-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-8",
+            "questionIds": [
+              "calcbc-1-8-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-13",
+            "questionIds": [
+              "calcbc-1-13-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-5",
+            "questionIds": [
+              "calcbc-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-10",
+            "questionIds": [
+              "calcbc-1-10-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-14",
+            "questionIds": [
+              "calcbc-1-14-q03"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-7",
+            "questionIds": [
+              "calcbc-1-7-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-4",
+            "questionIds": [
+              "calcbc-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-12",
+            "questionIds": [
+              "calcbc-1-12-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-9",
+            "questionIds": [
+              "calcbc-1-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-2",
+            "questionIds": [
+              "calcbc-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-16",
+            "questionIds": [
+              "calcbc-1-16-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-1-15",
+            "questionIds": [
+              "calcbc-1-15-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-1-1-quiz",
+        "title": "Introducing Calculus: Can Change Occur at an Instant? topic quiz"
+      },
+      {
+        "id": "calcbc-1-2-quiz",
+        "title": "Defining Limits and Using Limit Notation topic quiz"
+      },
+      {
+        "id": "calcbc-1-3-quiz",
+        "title": "Estimating Limit Values from Graphs topic quiz"
+      },
+      {
+        "id": "calcbc-1-4-quiz",
+        "title": "Estimating Limit Values from Tables topic quiz"
+      },
+      {
+        "id": "calcbc-1-5-quiz",
+        "title": "Determining Limits Using Algebraic Properties of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-6-quiz",
+        "title": "Determining Limits Using Algebraic Manipulation topic quiz"
+      },
+      {
+        "id": "calcbc-1-7-quiz",
+        "title": "Selecting Procedures for Determining Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-8-quiz",
+        "title": "Determining Limits Using the Squeeze Theorem topic quiz"
+      },
+      {
+        "id": "calcbc-1-9-quiz",
+        "title": "Connecting Multiple Representations of Limits topic quiz"
+      },
+      {
+        "id": "calcbc-1-10-quiz",
+        "title": "Exploring Types of Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-11-quiz",
+        "title": "Defining Continuity at a Point topic quiz"
+      },
+      {
+        "id": "calcbc-1-12-quiz",
+        "title": "Confirming Continuity over an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-1-13-quiz",
+        "title": "Removing Discontinuities topic quiz"
+      },
+      {
+        "id": "calcbc-1-14-quiz",
+        "title": "Connecting Infinite Limits and Vertical Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-15-quiz",
+        "title": "Connecting Limits at Infinity and Horizontal Asymptotes topic quiz"
+      },
+      {
+        "id": "calcbc-1-16-quiz",
+        "title": "Working with the Intermediate Value Theorem (IVT) topic quiz"
+      }
+    ],
+    "topicCount": 16,
+    "firstTopic": {
+      "id": "calcbc-1-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why a rate at a single instant seems impossible to compute, and how shrinking intervals make it possible."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-1-frq-1",
+        "title": "Limits, continuity, and the IVT",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcbc-1-frq-1",
+    "version": 1,
+    "courseId": "calcbc",
+    "unitId": "calcbc-1",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Limits and continuity · 9 points",
+    "instructions": "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
+    "note": "Original practice question in the AP Calculus free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Set up",
+        "text": "Write the equation, limit, or derivative that you need before you put in numbers."
+      },
+      {
+        "label": "Check conditions",
+        "text": "Before you use a theorem, say why it applies."
+      },
+      {
+        "label": "Finish the sentence",
+        "text": "Give units when there is a context, and a reason when the part asks you to justify."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Find the limit of f(x) as x approaches 3 from the left. Show the work that leads to your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-1-6",
+            "sectionId": "factor-and-cancel",
+            "label": "Factor and cancel"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Find the value of k that makes f continuous at x = 3. Use the definition of continuity to justify your answer.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-1-11",
+            "sectionId": "justify",
+            "label": "Justifying continuity"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Find the equations of all horizontal and vertical asymptotes of the graph of g. Use a limit to justify the horizontal asymptote.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-1-15",
+            "sectionId": "horizontal-asymptotes",
+            "label": "Horizontal asymptotes"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Explain why there must be a value c with 1 < c < 2 such that h(c) = 0.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-1-16",
+            "sectionId": "using-it",
+            "label": "Using the IVT"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Factors or uses an equivalent method",
+        "points": 1,
+        "guidance": "Earn the point for rewriting f(x) as x + 2 for x < 3, with work such as (x − 3)(x + 2)/(x − 3)."
+      },
+      {
+        "id": "a-p2",
+        "field": "a",
+        "label": "(a) Answer",
+        "points": 1,
+        "guidance": "Earn the point for 5, with supporting work."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Limit from the right",
+        "points": 1,
+        "guidance": "Earn the point for finding that the limit from the right, and f(3), equal 3k − 1."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Value of k",
+        "points": 1,
+        "guidance": "Earn the point for solving 3k − 1 = 5 to get k = 2."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) Justification",
+        "points": 1,
+        "guidance": "Earn the point for saying that with k = 2 the two one-sided limits are equal and that they equal f(3)."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Horizontal asymptote, with a limit",
+        "points": 1,
+        "guidance": "Earn the point for y = 3, because the limit of g(x) as x approaches ∞ (and −∞) is 6/2 = 3."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Vertical asymptotes",
+        "points": 1,
+        "guidance": "Earn the point for both x = 2 and x = −2."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Continuity",
+        "points": 1,
+        "guidance": "Earn the point for saying that h is continuous on [1, 2], for example because it is a polynomial."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Values and conclusion",
+        "points": 1,
+        "guidance": "Earn the point for h(1) = −3 and h(2) = 5, and for concluding that 0 is between them, so such a c exists."
+      }
+    ],
+    "modelResponse": "(a) For x < 3, f(x) = (x − 3)(x + 2)/(x − 3) = x + 2. So the limit from the left is 3 + 2 = 5.\n\n(b) From the right, f(x) = kx − 1 approaches 3k − 1, and f(3) = 3k − 1. Setting 3k − 1 = 5 gives k = 2. With k = 2, the limit from the left is 5, the limit from the right is 5, and f(3) = 5. The limit equals the value of the function, so f is continuous at x = 3.\n\n(c) As x approaches ∞ or −∞, g(x) approaches 6/2 = 3, so y = 3 is a horizontal asymptote. The denominator 2x² − 8 is 0 at x = 2 and x = −2. The numerator is 26 at x = 2 and 22 at x = −2, so neither is a hole. The vertical asymptotes are x = 2 and x = −2.\n\n(d) h is a polynomial, so it is continuous on [1, 2]. h(1) = −3 and h(2) = 5. Because 0 is between −3 and 5, the Intermediate Value Theorem says that h(c) = 0 for some c with 1 < c < 2.",
+    "alternateModel": "In (a), a table of values that approach 5 from the left supports an estimate, but factoring shows the exact limit. In (c), dividing the top and bottom of g by x² also shows that the limit is 3.",
+    "commonErrors": [
+      "Writing that the limit “equals 0/0” in part (a).",
+      "Finding k in part (b) without mentioning f(3).",
+      "Naming only x = 2 in part (c), because x² = 4 has two solutions.",
+      "Using the Intermediate Value Theorem in part (d) without saying that h is continuous."
+    ],
+    "title": "Limits, continuity, and the IVT",
+    "headline": "Find limits, make a function continuous, and justify a zero.",
+    "prompt": "Let f(x) = (x² − x − 6)/(x − 3) for x < 3, and f(x) = kx − 1 for x ≥ 3, where k is a constant. Let g(x) = (6x² + x)/(2x² − 8), and let h(x) = x³ + x − 5."
+  }
+}

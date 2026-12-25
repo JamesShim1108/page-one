@@ -77,7 +77,7 @@ export function createWritingController(data, store, repaint, { resume = false }
     if (help) {
       help.textContent = over
         ? `Too long by ${(field.value.length - maxResponseLength).toLocaleString()} characters. Shorten this response before saving.`
-        : `${help.dataset.defaultText || "Your response is saved locally while you work."} Maximum ${maxResponseLength.toLocaleString()} characters; longer input is not saved until shortened.`;
+        : help.dataset.defaultText || "";
     }
     return !over;
   }

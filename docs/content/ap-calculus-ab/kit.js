@@ -48,6 +48,23 @@ const kit = courseKit({
     4.6: "Approximating Values of a Function Using Local Linearity and Linearization",
     4.7: "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms",
   },
+  frqStyle: {
+    exam: "AP Calculus",
+    instructions:
+      "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
+    placeholder: "Write the setup, and then the answer.",
+    scaffold: [
+      [
+        "Set up",
+        "Write the equation, limit, or derivative that you need before you put in numbers.",
+      ],
+      ["Check conditions", "Before you use a theorem, say why it applies."],
+      [
+        "Finish the sentence",
+        "Give units when there is a context, and a reason when the part asks you to justify.",
+      ],
+    ],
+  },
   skills: {
     1: "procedures",
     2: "representations",
@@ -55,7 +72,7 @@ const kit = courseKit({
     4: "notation",
   },
 });
-export const { lesson, bank, mix } = kit;
+export const { lesson, bank, mix, frq } = kit;
 
 // graph(caption, alt, x window, y window, drawing)
 export const graph = (caption, alt, x, y, drawing) => ({

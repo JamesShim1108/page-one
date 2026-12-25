@@ -11,13 +11,7 @@ export const section = (id, title, blocks, takeaway) => ({
   id,
   title,
   conceptTitle: title,
-  blocks: blocks.map((block) =>
-    typeof block === "string"
-      ? { type: "paragraph", text: block }
-      : Array.isArray(block)
-        ? { type: "callout", title: block[0], text: block[1] }
-        : block,
-  ),
+  blocks: blocks.map(toBlock),
   takeaway,
 });
 
@@ -56,13 +50,23 @@ export const question = (
   extra,
 });
 
+// Turns kit shorthand into blocks: a string is a paragraph, [title, text] is a callout,
+// and an object is a ready-made block.
+const toBlock = (block) =>
+  typeof block === "string"
+    ? { type: "paragraph", text: block }
+    : Array.isArray(block)
+      ? { type: "callout", title: block[0], text: block[1] }
+      : block;
+
 /**
- * courseKit({ courseId, topics, skills, learn })
+ * courseKit({ courseId, topics, skills, learn, frqStyle })
  *   topics: { "1.1": "Topic title", ... }, exactly as the CED names them
  *   skills: { 1: "skill-id", ... }, the practice number used in question()
  *   learn: the heading over the lesson, such as "Understand the science."
+ *   frqStyle: { exam, instructions, scaffold }, used by every free-response question
  */
-export function courseKit({ courseId, topics, skills, learn }) {
+export function courseKit({ courseId, topics, skills, learn, frqStyle }) {
   const topicId = (code) => `${courseId}-${code.replace(".", "-")}`;
   const unitOf = (code) => code.split(".")[0];
   const slug = (text) =>
@@ -158,5 +162,57 @@ export function courseKit({ courseId, topics, skills, learn }) {
       (number) => `${topicId(code)}-q${String(number).padStart(2, "0")}`,
     ),
   });
-  return { lesson, bank, mix };
+
+  // frq(unit, number, { title, headline, kind, prompt, blocks, parts, alternate, errors })
+  //   parts: [{ id, ask, points: [[label, what earns it], ...], answer, review }]
+  //   review: [topic code, section ID, link text]
+  // Each entry in points is worth one point, so the total is the number of entries.
+  function frq(unit, number, { parts, blocks, alternate, errors, kind, ...rest }) {
+    const total = parts.reduce((sum, part) => sum + part.points.length, 0);
+    const id = `${courseId}-${unit}-frq-${number}`;
+    const name = (part) =>
+      `(${part.id[0]})${part.id[1] ? ` (${"i".repeat(part.id[1])})` : ""}`;
+    return {
+      id,
+      version: 1,
+      courseId,
+      unitId: `${courseId}-${unit}`,
+      exerciseType: "frq",
+      promptTitle: `Free response · ${kind} · ${total} points`,
+      instructions: frqStyle.instructions,
+      note: `Original practice question in the ${frqStyle.exam} free-response format (${total} points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.`,
+      sourceIds: ["ced"],
+      ...(blocks ? { stimulusBlocks: blocks.map(toBlock) } : {}),
+      scaffold: frqStyle.scaffold.map(([label, text]) => ({ label, text })),
+      responseFields: parts.map((part) => ({
+        id: part.id,
+        label: `Part ${name(part)}`,
+        prompt: `${name(part)} ${part.ask}`,
+        required: true,
+        rows: 4 + 2 * (part.points.length - 1),
+        placeholder: frqStyle.placeholder,
+        review: [
+          {
+            topicId: topicId(part.review[0]),
+            sectionId: part.review[1],
+            label: part.review[2],
+          },
+        ],
+      })),
+      rubric: parts.flatMap((part) =>
+        part.points.map(([label, guidance], index) => ({
+          id: `${part.id}-p${index + 1}`,
+          field: part.id,
+          label: `${name(part)} ${label}`,
+          points: 1,
+          guidance,
+        })),
+      ),
+      modelResponse: parts.map((part) => `${name(part)} ${part.answer}`).join("\n\n"),
+      alternateModel: alternate,
+      commonErrors: errors,
+      ...rest,
+    };
+  }
+  return { lesson, bank, mix, frq };
 }
