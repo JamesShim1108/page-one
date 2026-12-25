@@ -1,0 +1,409 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-3",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Representations of Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to draw a reaction with particles, and how to read such a drawing."
+  },
+  "framework": null,
+  "contentRevision": "7603fbb4aefb6cf3",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-4-3",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Representations of Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-4-3-particulate-model",
+        "topicId": "chem-4-3",
+        "term": "Particulate model",
+        "definition": "A drawing that shows matter as atoms, molecules, or ions."
+      },
+      {
+        "id": "chem-4-3-conservation-of-mass",
+        "topicId": "chem-4-3",
+        "term": "Conservation of mass",
+        "definition": "In a reaction, atoms are rearranged but not made or destroyed, so the total mass stays the same."
+      }
+    ],
+    "sections": [
+      {
+        "id": "reading-a-diagram",
+        "title": "Count molecules, and then count atoms.",
+        "conceptTitle": "Count molecules, and then count atoms.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "chem-reaction-box",
+            "alt": "Two boxes. The Before box has four H₂ molecules and three O₂ molecules. The After box has four H₂O molecules and one O₂ molecule.",
+            "caption": "Particles before and after 2H₂ + O₂ → 2H₂O, drawn by Page One.",
+            "look": {
+              "ask": "Count the atoms of each element in the two boxes. Which molecule was left over, and why?",
+              "answer": "There are 8 H atoms and 6 O atoms in each box. One O₂ molecule is left over. Four H₂ need only two O₂, and there were three."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The diagram does not look like the equation 2H₂ + O₂ → 2H₂O, and it should not. The equation gives the ratio. The diagram shows one real mixture, with something left over."
+          },
+          {
+            "type": "callout",
+            "title": "What must be the same",
+            "text": "The number of atoms of each element is the same in both boxes. The number of molecules can change. Here there are 7 molecules before and 5 after."
+          }
+        ],
+        "takeaway": "Atoms are conserved. Molecules are not."
+      },
+      {
+        "id": "drawing-one",
+        "title": "Draw the “after” box.",
+        "conceptTitle": "Draw the “after” box.",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "3 N₂ and 6 H₂ react: N₂ + 3H₂ → 2NH₃",
+            "prompt": "Put the steps for drawing the final mixture in order.",
+            "steps": [
+              "Read the ratio: each N₂ needs 3 H₂",
+              "Find how many times the reaction can happen: 6 H₂ ÷ 3 = 2 times",
+              "Draw the product: 2 × 2 = 4 NH₃",
+              "Draw what is left over: 3 − 2 = 1 N₂",
+              "Check the atoms: 6 N and 12 H in each box"
+            ],
+            "why": "The H₂ runs out first. The N₂ that is left over must be in the drawing."
+          },
+          {
+            "type": "sort",
+            "title": "Could this diagram be correct?",
+            "prompt": "The reaction is 2CO + O₂ → 2CO₂. The “before” box has 4 CO and 4 O₂.",
+            "bins": [
+              "Possible",
+              "Not possible"
+            ],
+            "items": [
+              {
+                "text": "After: 4 CO₂ and 2 O₂",
+                "bin": 0,
+                "why": "All the CO has reacted. There are 4 C and 12 O atoms, the same as before."
+              },
+              {
+                "text": "After: 4 CO₂ only",
+                "bin": 1,
+                "why": "This has only 8 O atoms, but there were 12."
+              },
+              {
+                "text": "After: 2 CO₂, 2 CO, and 3 O₂",
+                "bin": 0,
+                "why": "The reaction is halfway. There are 4 C and 12 O atoms."
+              },
+              {
+                "text": "After: 6 CO₂",
+                "bin": 1,
+                "why": "This has 6 C atoms, but there were only 4."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In a drawing of a solution, show dissolved salts as separate ions. A solid is drawn as ions packed together at the bottom."
+          }
+        ],
+        "takeaway": "Product, leftovers, and an atom count. A complete drawing has all three."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Do not forget the leftovers",
+        "body": "Many students draw only the product. If one reactant is in excess, the final box must show it. Before you move on, count each kind of atom in both boxes.",
+        "transferQuestion": "A box has 5 H₂ and 3 Cl₂. The reaction is H₂ + Cl₂ → 2HCl. What should the final box contain?",
+        "feedback": "6 HCl and 2 H₂. The 3 Cl₂ use up 3 H₂, and 2 H₂ are left."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "How to draw a reaction with particles, and how to read such a drawing.",
+    "minutes": 9,
+    "learningGoals": [
+      "4.3.A Represent a given chemical reaction or physical process with a consistent particulate model."
+    ],
+    "bigIdea": "A balanced equation is a recipe. A particle diagram shows the kitchen: what was there, what was used, and what is left.",
+    "context": "The AP Exam often shows a box of particles and asks for the equation, or gives the equation and asks you to finish the drawing."
+  },
+  "bankPath": "chem/banks/chem-4-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Chemistry Unit 4 overview",
+      "url": "https://fiveable.me/ap-chem/unit-4",
+      "note": "Checked for common mistakes, such as taking mole ratios from subscripts."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Chemistry Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s nine topics."
+    }
+  ],
+  "assets": {
+    "chem-reaction-box": {
+      "id": "chem-reaction-box",
+      "title": "Particles before and after a reaction",
+      "file": "content/ap-chemistry/assets/reaction-box-1070.webp",
+      "width": 1070,
+      "height": 540,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/reaction-box-640.webp",
+          "width": 640,
+          "height": 323
+        }
+      ]
+    }
+  }
+}

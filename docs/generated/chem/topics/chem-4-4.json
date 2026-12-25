@@ -1,0 +1,429 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-4",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Physical and Chemical Changes",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "What happens to bonds and to forces between particles in each kind of change."
+  },
+  "framework": null,
+  "contentRevision": "2b18ce2712357821",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-4-4",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Physical and Chemical Changes",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-4-4-intermolecular-force",
+        "topicId": "chem-4-4",
+        "term": "Intermolecular force",
+        "definition": "An attraction between molecules. It is weaker than a chemical bond."
+      },
+      {
+        "id": "chem-4-4-chemical-bond",
+        "topicId": "chem-4-4",
+        "term": "Chemical bond",
+        "definition": "A strong attraction that holds atoms or ions together in a substance."
+      }
+    ],
+    "sections": [
+      {
+        "id": "bonds-or-forces",
+        "title": "Inside the molecule, or between molecules?",
+        "conceptTitle": "Inside the molecule, or between molecules?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Boil water, and the molecules move apart. Hydrogen bonds between them are overcome, but every molecule is still H₂O. The O–H bonds inside are not touched."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pass a current through water, and hydrogen gas and oxygen gas form. Now the O–H bonds break, and new H–H and O=O bonds form."
+          },
+          {
+            "type": "table",
+            "caption": "Two things that can happen to water",
+            "columns": [
+              "Feature",
+              "Boiling",
+              "Splitting with electricity"
+            ],
+            "rows": [
+              [
+                "Equation",
+                "H₂O(l) → H₂O(g)",
+                "2H₂O(l) → 2H₂(g) + O₂(g)"
+              ],
+              [
+                "What is overcome",
+                "Forces between molecules",
+                "Covalent bonds inside molecules"
+              ],
+              [
+                "Energy for 1 mol of water",
+                "About 41 kJ",
+                "About 286 kJ"
+              ],
+              [
+                "Kind of change",
+                "Physical",
+                "Chemical"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The energies fit the story. Bonds are much stronger than the forces between molecules, so chemical changes usually involve more energy."
+          },
+          {
+            "type": "sort",
+            "title": "What is broken or overcome?",
+            "prompt": "Decide which interaction changes.",
+            "bins": [
+              "Chemical bonds",
+              "Forces between particles"
+            ],
+            "items": [
+              {
+                "text": "Candle wax melts.",
+                "bin": 1,
+                "why": "The molecules move past each other, but they stay whole."
+              },
+              {
+                "text": "Candle wax burns.",
+                "bin": 0,
+                "why": "C–C and C–H bonds break, and CO₂ and H₂O form."
+              },
+              {
+                "text": "Alcohol evaporates from your skin.",
+                "bin": 1,
+                "why": "Molecules leave the liquid and are not changed."
+              },
+              {
+                "text": "Hydrogen peroxide breaks down into water and oxygen.",
+                "bin": 0,
+                "why": "O–O bonds break, and new substances form."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Bonds broken or formed: chemical. Only forces between particles: physical."
+      },
+      {
+        "id": "dissolving",
+        "title": "Dissolving a salt: a case for both sides.",
+        "conceptTitle": "Dissolving a salt: a case for both sides.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When NaCl dissolves, ionic bonds between Na⁺ and Cl⁻ are broken. That sounds chemical. But no new substance forms, and you can get the salt back by letting the water evaporate. That sounds physical."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Course and Exam Description says that such cases can be argued either way. What counts on the exam is your reasoning, and not which side you choose."
+          },
+          {
+            "type": "table",
+            "caption": "Two arguments about NaCl in water",
+            "columns": [
+              "Claim",
+              "Reason"
+            ],
+            "rows": [
+              [
+                "It is chemical",
+                "Ionic bonds break, and new ion-dipole attractions with water form"
+              ],
+              [
+                "It is physical",
+                "The ions are the same before and after, and evaporation gives back the NaCl"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Sugar is an easier case",
+            "text": "Sugar dissolves as whole molecules. Only the forces between molecules change, so this is a physical change."
+          }
+        ],
+        "takeaway": "For a dissolving salt, choose a side and support it with bonds or with substances."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Common mistake",
+        "title": "Boiling does not make hydrogen gas",
+        "body": "The bubbles in boiling water are water vapor. If boiling broke O–H bonds, a kettle would fill the kitchen with hydrogen and oxygen, which can explode.",
+        "transferQuestion": "I₂(s) turns into a purple gas when it is warmed. Which interactions are overcome, and are any I–I bonds broken?",
+        "feedback": "London dispersion forces between I₂ molecules are overcome. No I–I bonds break, because the gas is made of I₂ molecules."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "What happens to bonds and to forces between particles in each kind of change.",
+    "minutes": 8,
+    "learningGoals": [
+      "4.4.A Explain the relationship between macroscopic characteristics and bond interactions for chemical and physical processes."
+    ],
+    "bigIdea": "In a chemical change, bonds break and form. In a physical change, only the forces between particles change.",
+    "context": "Topic 4.1 sorted changes by what you see. Now you can explain the same changes by what the particles do."
+  },
+  "bankPath": "chem/banks/chem-4-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Chemistry Unit 4 overview",
+      "url": "https://fiveable.me/ap-chem/unit-4",
+      "note": "Checked for common mistakes, such as taking mole ratios from subscripts."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Chemistry Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s nine topics."
+    }
+  ],
+  "assets": {}
+}

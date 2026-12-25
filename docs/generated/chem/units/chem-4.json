@@ -4,7 +4,7 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 3 are ready, and six more units are on the way.",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
@@ -18,19 +18,302 @@
     "number": 4,
     "title": "Chemical Reactions",
     "period": "AP Exam weighting 7–9%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    {
+      "id": "chem-4-2",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 2,
+      "code": "4.2",
+      "title": "Net Ionic Equations",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to write an equation that shows only the particles that change."
+    },
+    {
+      "id": "chem-4-3",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 3,
+      "code": "4.3",
+      "title": "Representations of Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to draw a reaction with particles, and how to read such a drawing."
+    },
+    {
+      "id": "chem-4-4",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 4,
+      "code": "4.4",
+      "title": "Physical and Chemical Changes",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "What happens to bonds and to forces between particles in each kind of change."
+    },
+    {
+      "id": "chem-4-5",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 5,
+      "code": "4.5",
+      "title": "Stoichiometry",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to find how much product you can make, and which reactant runs out."
+    },
+    {
+      "id": "chem-4-6",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 6,
+      "code": "4.6",
+      "title": "Introduction to Titration",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to find an unknown amount by adding just enough of something you know."
+    },
+    {
+      "id": "chem-4-7",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 7,
+      "code": "4.7",
+      "title": "Types of Chemical Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Three kinds of reactions, and the one question that tells them apart."
+    },
+    {
+      "id": "chem-4-8",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 8,
+      "code": "4.8",
+      "title": "Introduction to Acid-Base Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to find the acid, the base, and their partners in a proton transfer."
+    },
+    {
+      "id": "chem-4-9",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 9,
+      "code": "4.9",
+      "title": "Oxidation-Reduction (Redox) Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to balance a redox equation by splitting it into two halves."
+    }
+  ]
 }

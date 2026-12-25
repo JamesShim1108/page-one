@@ -62,4 +62,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-chemistry-vocabulary/intermolecular-forces/",
     note: "Checked for how the forces are ranked for molecules of similar size.",
   },
+  {
+    id: "fiveable-4",
+    label: "Fiveable: AP Chemistry Unit 4 overview",
+    url: "https://fiveable.me/ap-chem/unit-4",
+    note: "Checked for common mistakes, such as taking mole ratios from subscripts.",
+  },
+  {
+    id: "albert-4",
+    label: "Albert: AP Chemistry Unit 4 cheat sheet",
+    url: "https://www.albert.io/blog/ap-chemistry-unit-4-cheat-sheet/",
+    note: "Checked for coverage of the unit’s nine topics.",
+  },
 ];

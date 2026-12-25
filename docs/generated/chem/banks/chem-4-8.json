@@ -1,0 +1,537 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-8",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 8,
+    "code": "4.8",
+    "title": "Introduction to Acid-Base Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to find the acid, the base, and their partners in a proton transfer."
+  },
+  "framework": null,
+  "contentRevision": "64f0e972f8913710",
+  "questions": [
+    {
+      "id": "chem-4-8-q01",
+      "topicId": "chem-4-8",
+      "concept": "proton-transfer",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is a Brønsted-Lowry base?",
+      "choices": [
+        "A particle that donates a proton",
+        "A particle that accepts a proton",
+        "A particle that contains OH",
+        "A particle that loses an electron"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Bases take H⁺ from acids.",
+      "choiceExplanations": [
+        "This is an acid.",
+        "Bases take H⁺ from acids.",
+        "NH₃ is a base and has no OH, and alcohols have OH but are not strong bases.",
+        "This is oxidation."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The definition is about what the particle does and not about its formula.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-8-q02",
+      "topicId": "chem-4-8",
+      "concept": "conjugates",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is the conjugate base of HNO₂?",
+      "choices": [
+        "H₂NO₂⁺",
+        "NO₂",
+        "OH⁻",
+        "NO₂⁻"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Remove one H⁺ from HNO₂, and NO₂⁻ is left.",
+      "choiceExplanations": [
+        "This adds a proton, so it is the conjugate acid.",
+        "Removing H⁺ leaves a charge of 1−.",
+        "This is the conjugate base of water.",
+        "Remove one H⁺ from HNO₂, and NO₂⁻ is left."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When H⁺ leaves, its electron stays. So the charge goes down by 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-8-q03",
+      "topicId": "chem-4-8",
+      "concept": "proton-transfer",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "In HClO + H₂O ⇌ ClO⁻ + H₃O⁺, what does water do?",
+      "choices": [
+        "It acts as a base, because it accepts a proton.",
+        "It acts as an acid, because it donates a proton.",
+        "It acts only as the solvent, because it does not react.",
+        "It acts as an acid, because H₃O⁺ is formed."
+      ],
+      "correctAnswer": 0,
+      "explanation": "H₂O becomes H₃O⁺, so it has taken a proton from HClO.",
+      "choiceExplanations": [
+        "H₂O becomes H₃O⁺, so it has taken a proton from HClO.",
+        "Water becomes H₃O⁺, so it gains a proton.",
+        "Water turns into H₃O⁺.",
+        "H₃O⁺ is the acid that forms from water. Water itself is the base."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare H₂O with H₃O⁺, the product that looks like it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-8-q04",
+      "topicId": "chem-4-8",
+      "concept": "conjugates",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "In CN⁻ + H₂O ⇌ HCN + OH⁻, which are the two conjugate acid-base pairs?",
+      "choices": [
+        "CN⁻ and H₂O; HCN and OH⁻",
+        "CN⁻ and OH⁻; H₂O and HCN",
+        "HCN and CN⁻; H₂O and OH⁻",
+        "HCN and H₂O; CN⁻ and H⁺"
+      ],
+      "correctAnswer": 2,
+      "explanation": "HCN and CN⁻ differ by one H⁺, and so do H₂O and OH⁻.",
+      "choiceExplanations": [
+        "These are the two reactants and the two products.",
+        "These pair the two bases and the two acids.",
+        "HCN and CN⁻ differ by one H⁺, and so do H₂O and OH⁻.",
+        "HCN and H₂O do not differ by one H⁺."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Each pair has one member on each side of the arrow.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-8-q05",
+      "topicId": "chem-4-8",
+      "concept": "conjugates",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Which substance is the conjugate acid of HPO₄²⁻?",
+      "choices": [
+        "PO₄³⁻",
+        "H₂PO₄⁻",
+        "H₃PO₄",
+        "H₂PO₄²⁻"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Add one H⁺: one more H, and the charge goes from 2− to 1−.",
+      "choiceExplanations": [
+        "This is the conjugate base, with one H⁺ less.",
+        "Add one H⁺: one more H, and the charge goes from 2− to 1−.",
+        "This has two more H⁺ than HPO₄²⁻.",
+        "Adding H⁺ raises the charge by 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Acid means one more H⁺. Change both the formula and the charge.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-8-q06",
+      "topicId": "chem-4-8",
+      "concept": "strong-and-weak",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Which statement about the two acids is best supported by the table?",
+      "choices": [
+        "HX is a weak acid, and HY is a strong acid.",
+        "Both are strong acids, because both solutions are 0.10 M.",
+        "In the HY solution, most of the acid is in the form of Y⁻ ions.",
+        "In the HY solution, most of the acid is in the form of HY molecules."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Only 1.3% of HY has ionized, so 98.7% is still HY. This is a weak acid.",
+      "choiceExplanations": [
+        "HX ionizes completely, so it is strong.",
+        "Concentration does not decide strength.",
+        "Only 1.3% has ionized.",
+        "Only 1.3% of HY has ionized, so 98.7% is still HY. This is a weak acid."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Strength is the fraction that ionizes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Particles in 0.10 M solutions of two acids (data made up for practice)",
+          "columns": [
+            "Acid",
+            "Percent that has ionized"
+          ],
+          "rows": [
+            [
+              "HX",
+              "100%"
+            ],
+            [
+              "HY",
+              "1.3%"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-4-8-q07",
+      "topicId": "chem-4-8",
+      "concept": "strong-and-weak",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A student says, “A 0.001 M solution of HCl is a weak acid, because it is so dilute.” What is the best correction?",
+      "choices": [
+        "HCl is a strong acid at any of these concentrations, because it ionizes completely.",
+        "The student is correct, because strength depends on the number of moles per liter.",
+        "HCl becomes strong again only if water is removed from the solution.",
+        "HCl is neither strong nor weak until it reacts with a base."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Strong means that all of the HCl ionizes. Dilute means that there is little of it in each liter.",
+      "choiceExplanations": [
+        "Strong means that all of the HCl ionizes. Dilute means that there is little of it in each liter.",
+        "Strength depends on the fraction that ionizes.",
+        "HCl is strong in dilute solutions as well.",
+        "It ionizes in water without any other base."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Use one word for each idea: strong or weak, and concentrated or dilute.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-4-8-q08",
+      "topicId": "chem-4-8",
+      "concept": "proton-transfer",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "HCO₃⁻ can act as an acid or as a base. In which equation does it act as an acid?",
+      "choices": [
+        "HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O",
+        "HCO₃⁻ + HF ⇌ H₂CO₃ + F⁻",
+        "HCO₃⁻ + OH⁻ → CO₃²⁻ + H₂O",
+        "HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻"
+      ],
+      "correctAnswer": 2,
+      "explanation": "HCO₃⁻ becomes CO₃²⁻, so it has lost a proton.",
+      "choiceExplanations": [
+        "HCO₃⁻ gains a proton here, so it is a base.",
+        "HF gives a proton to HCO₃⁻, so HCO₃⁻ is a base.",
+        "HCO₃⁻ becomes CO₃²⁻, so it has lost a proton.",
+        "HCO₃⁻ takes a proton from water, so it is a base."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look at the product with carbon. CO₃²⁻ means that H⁺ was lost, and H₂CO₃ means that H⁺ was gained.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-4-8-quick",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-8",
+      "title": "Topic 4.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-4-8-q01",
+        "chem-4-8-q02",
+        "chem-4-8-q03"
+      ]
+    },
+    {
+      "id": "chem-4-8-quiz",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-8",
+      "title": "Introduction to Acid-Base Reactions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-4-8-q04",
+        "chem-4-8-q05",
+        "chem-4-8-q06",
+        "chem-4-8-q07",
+        "chem-4-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "proton-transfer": {
+      "id": "proton-transfer",
+      "title": "Who gives, and who takes?",
+      "section": "proton-transfer",
+      "topicId": "chem-4-8"
+    },
+    "conjugates": {
+      "id": "conjugates",
+      "title": "Partners that differ by one H⁺.",
+      "section": "conjugates",
+      "topicId": "chem-4-8"
+    },
+    "strong-and-weak": {
+      "id": "strong-and-weak",
+      "title": "How completely does it ionize?",
+      "section": "strong-and-weak",
+      "topicId": "chem-4-8"
+    }
+  },
+  "assets": {}
+}

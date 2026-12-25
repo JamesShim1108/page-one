@@ -1,0 +1,436 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "chem-4-frq-1",
+    "version": 1,
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Long question · 10 points",
+    "instructions": "A calculator and a periodic table are allowed. Allow about 23 minutes for a 10-point question and 9 minutes for a 4-point question. Show your work with units.",
+    "note": "Original practice question in the AP Chemistry free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Show the units",
+        "text": "Write units in each step of a calculation, and round only at the end."
+      },
+      {
+        "label": "Name the particles",
+        "text": "When you explain, refer to protons, electrons, ions, and distance."
+      },
+      {
+        "label": "Answer the question asked",
+        "text": "Compare means that you must mention both substances."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) Write the balanced net ionic equation for the reaction.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-2",
+            "sectionId": "three-equations",
+            "label": "Net ionic equations"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": "Part (a) (ii)",
+        "prompt": "(a) (ii) Identify the kind of reaction, and justify your answer with oxidation numbers.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-7",
+            "sectionId": "oxidation-numbers",
+            "label": "Oxidation numbers"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Calculate the number of moles of each reactant at the start.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-5",
+            "sectionId": "through-moles",
+            "label": "Finding moles"
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "label": "Part (b) (ii)",
+        "prompt": "(b) (ii) Identify the limiting reactant, and calculate the theoretical yield of copper, in grams.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-5",
+            "sectionId": "limiting",
+            "label": "The limiting reactant"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) The student collects the solid, dries it, and finds a mass of 0.640 g. This is greater than the theoretical yield of copper. The solid was completely dry. Explain the result in terms of what was in the solid.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-5",
+            "sectionId": "yield",
+            "label": "Percent yield"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Explain, in terms of particles, why the blue color of the solution fades.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-1",
+            "sectionId": "the-clues",
+            "label": "Evidence of a reaction"
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "label": "Part (e)",
+        "prompt": "(e) Another student says, “The color faded because the solution was diluted, so this is a physical change.” Give one observation from the experiment that shows a chemical change.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-1",
+            "sectionId": "two-changes",
+            "label": "Physical and chemical changes"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Net ionic equation",
+        "points": 1,
+        "guidance": "Earn the point for Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)."
+      },
+      {
+        "id": "a2-p1",
+        "field": "a2",
+        "label": "(a) (ii) Kind of reaction",
+        "points": 1,
+        "guidance": "Earn the point for oxidation-reduction (redox)."
+      },
+      {
+        "id": "a2-p2",
+        "field": "a2",
+        "label": "(a) (ii) Justification",
+        "points": 1,
+        "guidance": "Earn the point for saying that Zn goes from 0 to +2 or that Cu goes from +2 to 0."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Moles of Zn",
+        "points": 1,
+        "guidance": "Earn the point for 0.654 ÷ 65.4 = 0.0100 mol."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Moles of Cu²⁺",
+        "points": 1,
+        "guidance": "Earn the point for 0.0500 × 0.150 = 0.00750 mol."
+      },
+      {
+        "id": "b2-p1",
+        "field": "b2",
+        "label": "(b) (ii) Limiting reactant",
+        "points": 1,
+        "guidance": "Earn the point for Cu²⁺ (or CuSO₄), because the ratio is 1 to 1 and there are fewer moles of it."
+      },
+      {
+        "id": "b2-p2",
+        "field": "b2",
+        "label": "(b) (ii) Theoretical yield",
+        "points": 1,
+        "guidance": "Earn the point for 0.00750 × 63.55 = 0.477 g."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Explanation",
+        "points": 1,
+        "guidance": "Earn the point for saying that zinc was in excess, so zinc that did not react was mixed with the copper."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Particles",
+        "points": 1,
+        "guidance": "Earn the point for saying that Cu²⁺ ions cause the blue color and that they leave the solution as they become Cu(s)."
+      },
+      {
+        "id": "e-p1",
+        "field": "e",
+        "label": "(e) Evidence",
+        "points": 1,
+        "guidance": "Earn the point for the formation of a new solid, copper, which was not there at the start."
+      }
+    ],
+    "modelResponse": "(a) (i) Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The SO₄²⁻ ion is a spectator, so it is left out.\n\n(a) (ii) It is an oxidation-reduction reaction. The oxidation number of Zn goes from 0 to +2, and that of Cu goes from +2 to 0.\n\n(b) (i) Zn: 0.654 g ÷ 65.4 g/mol = 0.0100 mol. Cu²⁺: 0.0500 L × 0.150 mol/L = 0.00750 mol.\n\n(b) (ii) Zn and Cu²⁺ react 1 to 1, and there is less Cu²⁺, so it is limiting. 0.00750 mol of Cu forms, and its mass is 0.00750 × 63.55 = 0.477 g.\n\n(c) Zinc was in excess. 0.0100 − 0.00750 = 0.0025 mol of Zn, about 0.16 g, did not react and was collected with the 0.477 g of copper.\n\n(d) The blue color comes from Cu²⁺ ions in the solution. As they gain electrons and become solid copper, fewer of them are left, so the color fades.\n\n(e) A new solid, reddish copper metal, formed. Diluting a solution does not make a new substance.",
+    "alternateModel": "In (b), you can find the copper that each reactant could make: 0.636 g from Zn and 0.477 g from Cu²⁺. The smaller mass is the theoretical yield.",
+    "commonErrors": [
+      "Including SO₄²⁻ in the net ionic equation.",
+      "Using 50.0 in place of 0.0500 L in part (b).",
+      "Choosing Zn as the limiting reactant because a small mass was used.",
+      "Saying in part (c) that the solid was wet. The question says that it was dry."
+    ],
+    "title": "A blue solution and a gray metal",
+    "headline": "Write equations, find a limiting reactant, and judge a percent yield.",
+    "prompt": "A student places 0.654 g of zinc, Zn (65.4 g/mol), in 50.0 mL of 0.150 M CuSO₄(aq). Solid copper (63.55 g/mol) forms, and the blue color of the solution fades."
+  }
+}

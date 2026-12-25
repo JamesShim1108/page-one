@@ -1,0 +1,533 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-6",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 6,
+    "code": "4.6",
+    "title": "Introduction to Titration",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to find an unknown amount by adding just enough of something you know."
+  },
+  "framework": null,
+  "contentRevision": "54cea866c3f7ed32",
+  "questions": [
+    {
+      "id": "chem-4-6-q01",
+      "topicId": "chem-4-6",
+      "concept": "the-idea",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "In a titration, what is the titrant?",
+      "choices": [
+        "The substance whose amount is unknown",
+        "The solution of known concentration that is added",
+        "The substance that changes color",
+        "The salt that forms in the reaction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The titrant is in the buret. Its concentration is known, and its volume is measured.",
+      "choiceExplanations": [
+        "This is the analyte.",
+        "The titrant is in the buret. Its concentration is known, and its volume is measured.",
+        "This is the indicator.",
+        "This is a product."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "You know the titrant. You want to know the analyte.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-6-q02",
+      "topicId": "chem-4-6",
+      "concept": "the-idea",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is true at the equivalence point of a titration?",
+      "choices": [
+        "The volumes of the two solutions are equal.",
+        "The concentrations of the two solutions are equal.",
+        "The analyte has just been used up by the titrant.",
+        "Half of the analyte has reacted with the titrant."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The moles of titrant added are exactly enough to react with all of the analyte.",
+      "choiceExplanations": [
+        "The volumes are equal only in special cases.",
+        "The solutions can have very different concentrations.",
+        "The moles of titrant added are exactly enough to react with all of the analyte.",
+        "This is halfway to the equivalence point."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Equivalence is about moles in the ratio of the equation.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-6-q03",
+      "topicId": "chem-4-6",
+      "concept": "the-calculation",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A 25.0 mL sample of HCl needs 30.0 mL of 0.100 M NaOH to reach the equivalence point. What is the concentration of the HCl?",
+      "choices": [
+        "0.120 M",
+        "0.0833 M",
+        "0.100 M",
+        "0.00300 M"
+      ],
+      "correctAnswer": 0,
+      "explanation": "0.0300 × 0.100 = 0.00300 mol NaOH, so there was 0.00300 mol HCl. 0.00300 ÷ 0.0250 = 0.120 M.",
+      "choiceExplanations": [
+        "0.0300 × 0.100 = 0.00300 mol NaOH, so there was 0.00300 mol HCl. 0.00300 ÷ 0.0250 = 0.120 M.",
+        "This exchanges the two volumes.",
+        "This is the concentration of the NaOH.",
+        "This is the number of moles of HCl."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "More base than acid by volume means that the acid is more concentrated.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-6-q04",
+      "topicId": "chem-4-6",
+      "concept": "the-calculation",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 20.0 mL sample of H₂SO₄ reacts completely with 40.0 mL of 0.100 M NaOH: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. What is the concentration of the H₂SO₄?",
+      "choices": [
+        "0.200 M",
+        "0.400 M",
+        "0.0500 M",
+        "0.100 M"
+      ],
+      "correctAnswer": 3,
+      "explanation": "0.0400 × 0.100 = 0.00400 mol NaOH, which reacts with 0.00200 mol H₂SO₄. 0.00200 ÷ 0.0200 = 0.100 M.",
+      "choiceExplanations": [
+        "This uses a ratio of 1 to 1.",
+        "This multiplies by 2. Each H₂SO₄ needs 2 NaOH, so divide.",
+        "This divides by the volume of the NaOH.",
+        "0.0400 × 0.100 = 0.00400 mol NaOH, which reacts with 0.00200 mol H₂SO₄. 0.00200 ÷ 0.0200 = 0.100 M."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The equation needs twice as many moles of base as acid.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-6-q05",
+      "topicId": "chem-4-6",
+      "concept": "the-calculation",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Which volume should be used to calculate the concentration of the HCl, and why?",
+      "choices": [
+        "20.0 mL, the mean of trials 2 to 4, which agree closely",
+        "20.7 mL, the mean of all four trials, because more data is better",
+        "22.6 mL, from trial 1, because the first trial is the most natural",
+        "19.9 mL, from trial 3, because the smallest volume is the most exact"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Trials 2, 3, and 4 are within 0.2 mL of each other. Trial 1 was a rough run to find the approximate volume.",
+      "choiceExplanations": [
+        "Trials 2, 3, and 4 are within 0.2 mL of each other. Trial 1 was a rough run to find the approximate volume.",
+        "The rough trial went past the endpoint, so it should be left out.",
+        "The first trial is only an estimate.",
+        "A small volume is not more exact. The other trials are just as good."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Leave out a value only for a reason. Here the table marks trial 1 as rough.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Volume of 0.150 M NaOH needed for 25.0 mL samples of HCl (data made up for practice)",
+          "columns": [
+            "Trial",
+            "1 (rough)",
+            "2",
+            "3",
+            "4"
+          ],
+          "rows": [
+            [
+              "Volume (mL)",
+              "22.6",
+              "20.1",
+              "19.9",
+              "20.0"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-4-6-q06",
+      "topicId": "chem-4-6",
+      "concept": "the-calculation",
+      "difficulty": "medium",
+      "skill": "question-and-method",
+      "prompt": "A student adds water to the flask to rinse drops of acid down the walls during a titration with NaOH. How does this affect the calculated concentration of the acid?",
+      "choices": [
+        "It is too low, because the acid was diluted.",
+        "It is too high, because the total volume increased.",
+        "It has no effect, because the moles of acid are the same.",
+        "It is too low, because water reacts with the NaOH."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The volume of NaOH depends on the moles of acid in the flask, and water adds none.",
+      "choiceExplanations": [
+        "The dilution does not change the number of moles in the flask.",
+        "The calculation uses the volume of the original sample.",
+        "The volume of NaOH depends on the moles of acid in the flask, and water adds none.",
+        "Water does not use up NaOH."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "In a titration you count moles. The concentration in the flask during the titration does not matter.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-4-6-q07",
+      "topicId": "chem-4-6",
+      "concept": "the-idea",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "During the titration of HCl with NaOH, which particles are in the flask well past the equivalence point, apart from water?",
+      "choices": [
+        "H⁺, Na⁺, and Cl⁻",
+        "Na⁺ and Cl⁻ only",
+        "H⁺, OH⁻, and Cl⁻ in equal amounts",
+        "Na⁺, Cl⁻, and OH⁻"
+      ],
+      "correctAnswer": 3,
+      "explanation": "All of the H⁺ has reacted. The extra NaOH adds Na⁺ and OH⁻ that have nothing to react with.",
+      "choiceExplanations": [
+        "This is the mixture before the equivalence point.",
+        "This is the mixture at the equivalence point.",
+        "H⁺ and OH⁻ react with each other, so they are not both present in large amounts.",
+        "All of the H⁺ has reacted. The extra NaOH adds Na⁺ and OH⁻ that have nothing to react with."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Before: H⁺ is left. At the point: neither. After: OH⁻ is left.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-6-q08",
+      "topicId": "chem-4-6",
+      "concept": "the-calculation",
+      "difficulty": "hard",
+      "skill": "question-and-method",
+      "prompt": "A buret was rinsed with water but not with the NaOH solution, so some water stayed inside. How does this affect the calculated concentration of the HCl in the flask?",
+      "choices": [
+        "It is too low, because the NaOH was diluted.",
+        "It is too high, because a larger volume of NaOH was needed.",
+        "It is too low, because the water neutralized some of the HCl.",
+        "It is not affected, because the moles of HCl did not change."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The NaOH was weaker than its label says. More of it was needed, but the student multiplies the larger volume by the original concentration.",
+      "choiceExplanations": [
+        "Diluted NaOH means that more of it is needed, which raises the calculated value.",
+        "The NaOH was weaker than its label says. More of it was needed, but the student multiplies the larger volume by the original concentration.",
+        "Water does not neutralize an acid.",
+        "The moles of HCl did not change, but the measured volume of NaOH did."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow the error into the calculation: volume up, moles of base up, concentration of acid up.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-4-6-quick",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-6",
+      "title": "Topic 4.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-4-6-q01",
+        "chem-4-6-q02",
+        "chem-4-6-q03"
+      ]
+    },
+    {
+      "id": "chem-4-6-quiz",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-6",
+      "title": "Introduction to Titration topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-4-6-q04",
+        "chem-4-6-q05",
+        "chem-4-6-q06",
+        "chem-4-6-q07",
+        "chem-4-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "the-idea": {
+      "id": "the-idea",
+      "title": "Known meets unknown.",
+      "section": "the-idea",
+      "topicId": "chem-4-6"
+    },
+    "the-calculation": {
+      "id": "the-calculation",
+      "title": "From volume to concentration.",
+      "section": "the-calculation",
+      "topicId": "chem-4-6"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,517 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-2",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 2,
+    "code": "4.2",
+    "title": "Net Ionic Equations",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to write an equation that shows only the particles that change."
+  },
+  "framework": null,
+  "contentRevision": "6b1a1ed87412353b",
+  "questions": [
+    {
+      "id": "chem-4-2-q01",
+      "topicId": "chem-4-2",
+      "concept": "balancing",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the coefficient of O₂ when the equation CH₄ + O₂ → CO₂ + H₂O is balanced with the smallest whole numbers?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O. There are 4 O atoms on each side.",
+      "choiceExplanations": [
+        "Then there would be 2 O atoms on the left and more on the right.",
+        "CH₄ + 2O₂ → CO₂ + 2H₂O. There are 4 O atoms on each side.",
+        "The right side has 2 + 2 = 4 O atoms, and each O₂ has 2.",
+        "There are 4 O atoms, but they come in pairs."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Count atoms first, and then divide by the 2 atoms in O₂.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-2-q02",
+      "topicId": "chem-4-2",
+      "concept": "three-equations",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is a spectator ion?",
+      "choices": [
+        "An ion that appears unchanged on both sides",
+        "An ion that becomes part of a solid",
+        "An ion that gives an electron to another ion",
+        "An ion that is left out of the solution"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Spectator ions are dissolved before and after the reaction, so they cancel.",
+      "choiceExplanations": [
+        "Spectator ions are dissolved before and after the reaction, so they cancel.",
+        "This ion takes part in the reaction.",
+        "This ion is changed by the reaction.",
+        "A spectator ion is in the solution the whole time."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Spectators are present, but they only watch.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-2-q03",
+      "topicId": "chem-4-2",
+      "concept": "three-equations",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which substance should be written as separate ions in a complete ionic equation?",
+      "choices": [
+        "AgCl(s)",
+        "CO₂(g)",
+        "H₂O(l)",
+        "K₂SO₄(aq)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "K₂SO₄ is a dissolved ionic compound, so it is present as 2K⁺ and SO₄²⁻.",
+      "choiceExplanations": [
+        "It is a solid.",
+        "It is a molecular gas.",
+        "Water is a molecule that barely ionizes.",
+        "K₂SO₄ is a dissolved ionic compound, so it is present as 2K⁺ and SO₄²⁻."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at the state symbol. Only (aq) substances can be split, and only if they are strong electrolytes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-2-q04",
+      "topicId": "chem-4-2",
+      "concept": "three-equations",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Solutions of Pb(NO₃)₂ and KI are mixed, and solid PbI₂ forms. What is the net ionic equation?",
+      "choices": [
+        "Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)",
+        "K⁺(aq) + NO₃⁻(aq) → KNO₃(s)",
+        "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)",
+        "Pb²⁺(aq) + I₂(aq) → PbI₂(s)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Pb²⁺ and I⁻ form the solid. K⁺ and NO₃⁻ are spectators.",
+      "choiceExplanations": [
+        "This is the molecular equation.",
+        "K⁺ and NO₃⁻ stay dissolved.",
+        "Pb²⁺ and I⁻ form the solid. K⁺ and NO₃⁻ are spectators.",
+        "The solution contains I⁻ ions and not I₂ molecules. The charge does not balance either."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A net ionic equation leaves out every ion that stays dissolved.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-2-q05",
+      "topicId": "chem-4-2",
+      "concept": "three-equations",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "What is the net ionic equation for the reaction of HNO₃(aq) with NaOH(aq)?",
+      "choices": [
+        "HNO₃(aq) + OH⁻(aq) → H₂O(l) + NO₃⁻(aq)",
+        "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+        "Na⁺(aq) + NO₃⁻(aq) → NaNO₃(aq)",
+        "HNO₃(aq) + NaOH(aq) → NaNO₃(aq) + H₂O(l)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both reactants are strong electrolytes. Na⁺ and NO₃⁻ are spectators, and H⁺ and OH⁻ form water.",
+      "choiceExplanations": [
+        "HNO₃ is a strong acid, so it is already in the form of ions.",
+        "Both reactants are strong electrolytes. Na⁺ and NO₃⁻ are spectators, and H⁺ and OH⁻ form water.",
+        "These ions stay dissolved and do not react.",
+        "This is the molecular equation."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Keep an acid whole only if it is weak.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-2-q06",
+      "topicId": "chem-4-2",
+      "concept": "charge",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Which equation is balanced for both atoms and charge?",
+      "choices": [
+        "Fe(s) + Ag⁺(aq) → Fe²⁺(aq) + Ag(s)",
+        "Fe(s) + 2Ag⁺(aq) → Fe²⁺(aq) + Ag(s)",
+        "2Fe(s) + Ag⁺(aq) → 2Fe²⁺(aq) + Ag(s)",
+        "Fe(s) + 2Ag⁺(aq) → Fe²⁺(aq) + 2Ag(s)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "There is 1 Fe and 2 Ag on each side, and the total charge is 2+ on each side.",
+      "choiceExplanations": [
+        "The charge is 1+ on the left and 2+ on the right.",
+        "The charge balances, but there are 2 Ag on the left and 1 on the right.",
+        "The charge is 1+ on the left and 4+ on the right.",
+        "There is 1 Fe and 2 Ag on each side, and the total charge is 2+ on each side."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Balanced atoms are not enough. Add the charges on each side as well.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-2-q07",
+      "topicId": "chem-4-2",
+      "concept": "balancing",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "When Al + O₂ → Al₂O₃ is balanced with the smallest whole numbers, what is the sum of all the coefficients?",
+      "choices": [
+        "9",
+        "7",
+        "5",
+        "3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "4Al + 3O₂ → 2Al₂O₃, and 4 + 3 + 2 = 9.",
+      "choiceExplanations": [
+        "4Al + 3O₂ → 2Al₂O₃, and 4 + 3 + 2 = 9.",
+        "This leaves out the coefficient 2 of Al₂O₃.",
+        "This leaves out the coefficient 4 of Al.",
+        "The equation is not balanced with a 1 in front of each formula."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Include every coefficient, on both sides.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-2-q08",
+      "topicId": "chem-4-2",
+      "concept": "three-equations",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Acetic acid, HC₂H₃O₂, is a weak acid. Which equation best represents its reaction with NaOH(aq), and why?",
+      "choices": [
+        "H⁺ + OH⁻ → H₂O, because all acids give the same net equation",
+        "HC₂H₃O₂ + NaOH → NaC₂H₃O₂ + H₂O, because the acid is weak",
+        "HC₂H₃O₂ + OH⁻ → C₂H₃O₂⁻ + H₂O, because most of the acid is in the form of molecules",
+        "Na⁺ + C₂H₃O₂⁻ → NaC₂H₃O₂, because the salt is what forms"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A weak acid ionizes only a little, so it is written as a whole molecule. Na⁺ is the only spectator.",
+      "choiceExplanations": [
+        "This is true only for strong acids, which are present as H⁺.",
+        "This is the molecular equation. NaOH and NaC₂H₃O₂ are present as ions.",
+        "A weak acid ionizes only a little, so it is written as a whole molecule. Na⁺ is the only spectator.",
+        "The salt stays dissolved as ions."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Write each substance in the form that most of its particles have.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-4-2-quick",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-2",
+      "title": "Topic 4.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-4-2-q01",
+        "chem-4-2-q02",
+        "chem-4-2-q03"
+      ]
+    },
+    {
+      "id": "chem-4-2-quiz",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-2",
+      "title": "Net Ionic Equations topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-4-2-q04",
+        "chem-4-2-q05",
+        "chem-4-2-q06",
+        "chem-4-2-q07",
+        "chem-4-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "balancing": {
+      "id": "balancing",
+      "title": "Count atoms on both sides.",
+      "section": "balancing",
+      "topicId": "chem-4-2"
+    },
+    "three-equations": {
+      "id": "three-equations",
+      "title": "One reaction, three equations.",
+      "section": "three-equations",
+      "topicId": "chem-4-2"
+    },
+    "charge": {
+      "id": "charge",
+      "title": "Check the charge, too.",
+      "section": "charge",
+      "topicId": "chem-4-2"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,414 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-1",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Introduction for Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to tell from what you see whether a new substance has formed."
+  },
+  "framework": null,
+  "contentRevision": "cb2fb67cf5315a96",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-4-1",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Introduction for Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-4-1-physical-change",
+        "topicId": "chem-4-1",
+        "term": "Physical change",
+        "definition": "A change in form or arrangement that makes no new substance."
+      },
+      {
+        "id": "chem-4-1-chemical-change",
+        "topicId": "chem-4-1",
+        "term": "Chemical change",
+        "definition": "A change that turns substances into different substances."
+      },
+      {
+        "id": "chem-4-1-precipitate",
+        "topicId": "chem-4-1",
+        "term": "Precipitate",
+        "definition": "A solid that forms when two solutions are mixed."
+      }
+    ],
+    "sections": [
+      {
+        "id": "two-changes",
+        "title": "Same substance, or a new one?",
+        "conceptTitle": "Same substance, or a new one?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a physical change, the substances stay the same. Only their form or arrangement changes. Changes of state, such as boiling, are physical changes. So is making a mixture, such as stirring sugar into tea."
+          },
+          {
+            "type": "paragraph",
+            "text": "In a chemical change, also called a chemical reaction, substances turn into different substances with different properties. Rust is not a kind of iron. It is a new compound."
+          },
+          {
+            "type": "sort",
+            "title": "Physical or chemical?",
+            "prompt": "Ask whether a new substance has formed.",
+            "bins": [
+              "Physical change",
+              "Chemical change"
+            ],
+            "items": [
+              {
+                "text": "Ice melts in a glass.",
+                "bin": 0,
+                "why": "It is H₂O before and after."
+              },
+              {
+                "text": "A nail rusts in the rain.",
+                "bin": 1,
+                "why": "Iron and oxygen form iron oxide."
+              },
+              {
+                "text": "Salt and pepper are mixed.",
+                "bin": 0,
+                "why": "Both substances are still there, and you could separate them."
+              },
+              {
+                "text": "Milk turns sour.",
+                "bin": 1,
+                "why": "Bacteria turn the sugar in the milk into an acid."
+              },
+              {
+                "text": "Dry ice disappears into the air.",
+                "bin": 0,
+                "why": "Solid CO₂ becomes CO₂ gas. This is sublimation."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Physical: same substances. Chemical: new substances."
+      },
+      {
+        "id": "the-clues",
+        "title": "Four clues, and how each one can fool you.",
+        "conceptTitle": "Four clues, and how each one can fool you.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Evidence that a chemical change may have happened",
+            "columns": [
+              "Clue",
+              "A chemical example",
+              "A physical change that looks alike"
+            ],
+            "rows": [
+              [
+                "Heat or light is given off",
+                "A match burns",
+                "A light bulb glows"
+              ],
+              [
+                "A gas forms",
+                "Vinegar and baking soda bubble",
+                "Water boils"
+              ],
+              [
+                "A precipitate forms",
+                "Two clear solutions turn cloudy with a solid",
+                "Sugar crystals form as a syrup cools"
+              ],
+              [
+                "The color changes",
+                "A cut apple turns brown",
+                "Food coloring spreads in water"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "What is in the bubbles?",
+            "text": "Bubbles alone do not prove a reaction. In boiling water the bubbles are water vapor, the same substance. In vinegar and baking soda they are carbon dioxide, which was not there before."
+          },
+          {
+            "type": "paragraph",
+            "text": "The more clues you have, the stronger the case. The best evidence is a test which shows that the product has different properties, such as a different melting point."
+          }
+        ],
+        "takeaway": "A clue suggests a reaction. A new substance proves it."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Lab",
+        "title": "Claim, evidence, and another explanation",
+        "body": "In a lab report, state the change, give the observation, and rule out a physical cause. “The mixture became hot” is stronger if you add that neither liquid was heated.",
+        "transferQuestion": "Two clear, colorless solutions are mixed, and a yellow solid appears. What does this suggest, and why?",
+        "feedback": "A chemical change. A precipitate with a new color formed, and neither solution contained a yellow solid."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "How to tell from what you see whether a new substance has formed.",
+    "minutes": 8,
+    "learningGoals": [
+      "4.1.A Identify evidence of chemical and physical changes in matter."
+    ],
+    "bigIdea": "A chemical change makes a new substance. You cannot see that directly, so you look for clues, and you check that nothing simpler explains them.",
+    "context": "The first three units described substances. This unit is about turning one substance into another and keeping count of the particles."
+  },
+  "bankPath": "chem/banks/chem-4-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Chemistry Unit 4 overview",
+      "url": "https://fiveable.me/ap-chem/unit-4",
+      "note": "Checked for common mistakes, such as taking mole ratios from subscripts."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Chemistry Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s nine topics."
+    }
+  ],
+  "assets": {}
+}

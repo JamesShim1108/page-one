@@ -1,0 +1,469 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-8",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 8,
+    "code": "4.8",
+    "title": "Introduction to Acid-Base Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to find the acid, the base, and their partners in a proton transfer."
+  },
+  "framework": null,
+  "contentRevision": "64f0e972f8913710",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-4-8",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 8,
+    "code": "4.8",
+    "title": "Introduction to Acid-Base Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-4-8-br-nsted-lowry-acid",
+        "topicId": "chem-4-8",
+        "term": "Brønsted-Lowry acid",
+        "definition": "A particle that donates a proton, H⁺."
+      },
+      {
+        "id": "chem-4-8-br-nsted-lowry-base",
+        "topicId": "chem-4-8",
+        "term": "Brønsted-Lowry base",
+        "definition": "A particle that accepts a proton, H⁺."
+      },
+      {
+        "id": "chem-4-8-conjugate-acid-base-pair",
+        "topicId": "chem-4-8",
+        "term": "Conjugate acid-base pair",
+        "definition": "Two particles that differ by one H⁺."
+      },
+      {
+        "id": "chem-4-8-strong-acid",
+        "topicId": "chem-4-8",
+        "term": "Strong acid",
+        "definition": "An acid that ionizes completely in water."
+      },
+      {
+        "id": "chem-4-8-weak-acid",
+        "topicId": "chem-4-8",
+        "term": "Weak acid",
+        "definition": "An acid that ionizes only partly in water."
+      },
+      {
+        "id": "chem-4-8-hydronium-ion",
+        "topicId": "chem-4-8",
+        "term": "Hydronium ion",
+        "definition": "H₃O⁺, a water molecule that has accepted a proton."
+      }
+    ],
+    "sections": [
+      {
+        "id": "proton-transfer",
+        "title": "Who gives, and who takes?",
+        "conceptTitle": "Who gives, and who takes?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In the Brønsted-Lowry model, an acid is a proton donor and a base is a proton acceptor. A proton is H⁺, a hydrogen atom without its electron."
+          },
+          {
+            "type": "paragraph",
+            "text": "Look at HF + H₂O ⇌ F⁻ + H₃O⁺. HF gives a proton, so it is the acid. H₂O takes it, so it is the base."
+          },
+          {
+            "type": "order",
+            "title": "Find the acid and the base in NH₃ + H₂O ⇌ NH₄⁺ + OH⁻",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Compare each reactant with the product that looks like it",
+              "NH₃ became NH₄⁺, so it gained H⁺",
+              "H₂O became OH⁻, so it lost H⁺",
+              "So NH₃ is the base, and H₂O is the acid"
+            ],
+            "why": "Follow the H⁺. You do not have to memorize which substance is which."
+          },
+          {
+            "type": "callout",
+            "title": "Water plays both parts",
+            "text": "Water was the base with HF, and it is the acid with NH₃. Its role depends on its partner."
+          }
+        ],
+        "takeaway": "Acid: loses H⁺. Base: gains H⁺."
+      },
+      {
+        "id": "conjugates",
+        "title": "Partners that differ by one H⁺.",
+        "conceptTitle": "Partners that differ by one H⁺.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "After an acid loses its proton, what is left can take one back. It is the conjugate base of the acid. After a base gains a proton, it becomes the conjugate acid."
+          },
+          {
+            "type": "table",
+            "caption": "Conjugate pairs",
+            "columns": [
+              "Acid",
+              "Conjugate base",
+              "Difference"
+            ],
+            "rows": [
+              [
+                "HCl",
+                "Cl⁻",
+                "One H⁺"
+              ],
+              [
+                "HC₂H₃O₂",
+                "C₂H₃O₂⁻",
+                "One H⁺"
+              ],
+              [
+                "NH₄⁺",
+                "NH₃",
+                "One H⁺"
+              ],
+              [
+                "H₃O⁺",
+                "H₂O",
+                "One H⁺"
+              ],
+              [
+                "H₂O",
+                "OH⁻",
+                "One H⁺"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "To find a conjugate base, remove one H⁺ and lower the charge by 1. To find a conjugate acid, add one H⁺ and raise the charge by 1."
+          },
+          {
+            "type": "sort",
+            "title": "Is it a conjugate pair?",
+            "prompt": "The two must differ by exactly one H⁺.",
+            "bins": [
+              "Conjugate pair",
+              "Not a pair"
+            ],
+            "items": [
+              {
+                "text": "HNO₃ and NO₃⁻",
+                "bin": 0,
+                "why": "They differ by one H⁺."
+              },
+              {
+                "text": "H₂SO₄ and SO₄²⁻",
+                "bin": 1,
+                "why": "They differ by two H⁺. The conjugate base of H₂SO₄ is HSO₄⁻."
+              },
+              {
+                "text": "HCO₃⁻ and CO₃²⁻",
+                "bin": 0,
+                "why": "They differ by one H⁺."
+              },
+              {
+                "text": "H₃O⁺ and OH⁻",
+                "bin": 1,
+                "why": "They differ by two H⁺. The conjugate base of H₃O⁺ is H₂O."
+              }
+            ]
+          }
+        ],
+        "takeaway": "One H⁺ apart: a conjugate pair."
+      },
+      {
+        "id": "strong-and-weak",
+        "title": "How completely does it ionize?",
+        "conceptTitle": "How completely does it ionize?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A strong acid, such as HCl or HNO₃, ionizes completely in water. Almost no HCl molecules are left. A weak acid, such as HF or acetic acid, ionizes only a little. Most of its molecules stay whole."
+          },
+          {
+            "type": "paragraph",
+            "text": "The equation shows this. A single arrow, →, is used for a strong acid. A double arrow, ⇌, is used for a weak one."
+          },
+          {
+            "type": "callout",
+            "title": "Strong is not the same as concentrated",
+            "text": "Strength is about the fraction that ionizes. Concentration is about how much acid is in each liter. A dilute solution of a strong acid is still a strong acid."
+          }
+        ],
+        "takeaway": "Strong: all ions. Weak: mostly molecules."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Looking ahead",
+        "title": "Strong acid, weak partner",
+        "body": "A strong acid gives up its proton so easily that its conjugate base hardly wants it back. That is why Cl⁻ does not act as a base in water. The conjugate base of a weak acid, such as F⁻, does take back protons.",
+        "transferQuestion": "In HSO₄⁻ + H₂O ⇌ SO₄²⁻ + H₃O⁺, identify the two conjugate pairs.",
+        "feedback": "HSO₄⁻ (acid) with SO₄²⁻ (its conjugate base), and H₂O (base) with H₃O⁺ (its conjugate acid)."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "How to find the acid, the base, and their partners in a proton transfer.",
+    "minutes": 9,
+    "learningGoals": [
+      "4.8.A Identify species as Brønsted-Lowry acids, bases, and/or conjugate acid-base pairs, based on proton transfer."
+    ],
+    "bigIdea": "An acid gives away a proton, and a base takes it. What is left of each can go the other way.",
+    "context": "This is a first look. Unit 8 builds on it with pH, buffers, and weak acids."
+  },
+  "bankPath": "chem/banks/chem-4-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Chemistry Unit 4 overview",
+      "url": "https://fiveable.me/ap-chem/unit-4",
+      "note": "Checked for common mistakes, such as taking mole ratios from subscripts."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Chemistry Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s nine topics."
+    }
+  ],
+  "assets": {}
+}

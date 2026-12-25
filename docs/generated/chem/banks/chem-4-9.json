@@ -1,0 +1,511 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-9",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 9,
+    "code": "4.9",
+    "title": "Oxidation-Reduction (Redox) Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to balance a redox equation by splitting it into two halves."
+  },
+  "framework": null,
+  "contentRevision": "17f2df2e57401d9c",
+  "questions": [
+    {
+      "id": "chem-4-9-q01",
+      "topicId": "chem-4-9",
+      "concept": "half-reactions",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which half-reaction shows an oxidation?",
+      "choices": [
+        "Ag⁺ + e⁻ → Ag",
+        "Br₂ + 2e⁻ → 2Br⁻",
+        "Ni → Ni²⁺ + 2e⁻",
+        "Sn⁴⁺ + 2e⁻ → Sn²⁺"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Nickel loses two electrons. They appear on the right side.",
+      "choiceExplanations": [
+        "The electron is gained.",
+        "The electrons are gained.",
+        "Nickel loses two electrons. They appear on the right side.",
+        "The charge goes down, so this is a reduction."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Electrons on the right were lost. Loss is oxidation.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-9-q02",
+      "topicId": "chem-4-9",
+      "concept": "half-reactions",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "How many electrons are lost when one Cr atom becomes Cr³⁺?",
+      "choices": [
+        "3",
+        "1",
+        "2",
+        "6"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Cr → Cr³⁺ + 3e⁻. The charge goes from 0 to 3+.",
+      "choiceExplanations": [
+        "Cr → Cr³⁺ + 3e⁻. The charge goes from 0 to 3+.",
+        "The charge changes by 3, and each electron has a charge of 1−.",
+        "This would make Cr²⁺.",
+        "This is for two Cr atoms."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "One electron lost raises the charge by 1.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-9-q03",
+      "topicId": "chem-4-9",
+      "concept": "acid-method",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "When a half-reaction in acidic solution is balanced, what is added to balance oxygen atoms?",
+      "choices": [
+        "O₂ molecules",
+        "OH⁻ ions",
+        "H⁺ ions",
+        "H₂O molecules"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Add one H₂O for each O atom that is needed. Then balance H with H⁺.",
+      "choiceExplanations": [
+        "O₂ is an element that would change the redox reaction.",
+        "There is almost no OH⁻ in an acidic solution.",
+        "H⁺ is used to balance hydrogen.",
+        "Add one H₂O for each O atom that is needed. Then balance H with H⁺."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Water brings the O, and H⁺ fixes the H that the water brought along.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-9-q04",
+      "topicId": "chem-4-9",
+      "concept": "half-reactions",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "When Al + Cu²⁺ → Al³⁺ + Cu is balanced with the smallest whole numbers, how many electrons are transferred in total?",
+      "choices": [
+        "2",
+        "6",
+        "3",
+        "5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "2Al → 2Al³⁺ + 6e⁻ and 3Cu²⁺ + 6e⁻ → 3Cu. The equation is 2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu.",
+      "choiceExplanations": [
+        "This is for one Cu²⁺.",
+        "2Al → 2Al³⁺ + 6e⁻ and 3Cu²⁺ + 6e⁻ → 3Cu. The equation is 2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu.",
+        "This is for one Al.",
+        "Do not add 2 and 3. Find a number that both divide."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Electrons lost equal electrons gained, so use the least common multiple of 3 and 2.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-9-q05",
+      "topicId": "chem-4-9",
+      "concept": "acid-method",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "In acidic solution, what is the coefficient of H⁺ in the balanced half-reaction NO₃⁻ + H⁺ + e⁻ → NO + H₂O?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "NO₃⁻ + 4H⁺ + 3e⁻ → NO + 2H₂O. Two O atoms leave as 2 H₂O, which needs 4 H⁺.",
+      "choiceExplanations": [
+        "2 H₂O contain 4 H atoms.",
+        "This is the number of electrons.",
+        "NO₃⁻ + 4H⁺ + 3e⁻ → NO + 2H₂O. Two O atoms leave as 2 H₂O, which needs 4 H⁺.",
+        "One H⁺ is not enough to form the water that is needed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Balance O first. The number of water molecules decides the number of H⁺.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-9-q06",
+      "topicId": "chem-4-9",
+      "concept": "acid-method",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. How many moles of Fe²⁺ react with 0.0040 mol of MnO₄⁻?",
+      "choices": [
+        "0.020",
+        "0.00080",
+        "0.0040",
+        "0.032"
+      ],
+      "correctAnswer": 0,
+      "explanation": "0.0040 mol MnO₄⁻ × (5 mol Fe²⁺ / 1 mol MnO₄⁻) = 0.020 mol Fe²⁺.",
+      "choiceExplanations": [
+        "0.0040 mol MnO₄⁻ × (5 mol Fe²⁺ / 1 mol MnO₄⁻) = 0.020 mol Fe²⁺.",
+        "This divides by 5. Each MnO₄⁻ needs 5 Fe²⁺.",
+        "This uses a ratio of 1 to 1.",
+        "This uses the coefficient of H⁺."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The answer must be greater than 0.0040, because more Fe²⁺ is needed.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-9-q07",
+      "topicId": "chem-4-9",
+      "concept": "half-reactions",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A student writes Zn + Ag⁺ → Zn²⁺ + Ag and says that it is balanced. What is the best response?",
+      "choices": [
+        "It is balanced, because there is one Zn and one Ag on each side.",
+        "It is not balanced, because Zn gains two electrons and Ag⁺ gains one.",
+        "It is not balanced, because the total charge must be zero on each side.",
+        "It is not balanced, because Zn loses two electrons and Ag⁺ gains only one."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The charge is 1+ on the left and 2+ on the right. The balanced equation is Zn + 2Ag⁺ → Zn²⁺ + 2Ag.",
+      "choiceExplanations": [
+        "Atoms are balanced, but charge is not.",
+        "Zn loses electrons.",
+        "The charge only has to be the same on both sides.",
+        "The charge is 1+ on the left and 2+ on the right. The balanced equation is Zn + 2Ag⁺ → Zn²⁺ + 2Ag."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "In a redox equation, check charge as well as atoms.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-4-9-q08",
+      "topicId": "chem-4-9",
+      "concept": "acid-method",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "In acidic solution, Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O. It reacts with Fe²⁺ → Fe³⁺ + e⁻. What is the sum of the charges on each side of the balanced equation?",
+      "choices": [
+        "6+",
+        "24+",
+        "12+",
+        "0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Multiply the iron half by 6: Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O. Left: −2 + 14 + 12 = 24. Right: 6 + 18 = 24.",
+      "choiceExplanations": [
+        "This is the sum of the charges of 2Cr³⁺. The Fe³⁺ ions also count.",
+        "Multiply the iron half by 6: Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O. Left: −2 + 14 + 12 = 24. Right: 6 + 18 = 24.",
+        "This is the charge on the left of the Cr half-reaction without the electrons.",
+        "The charges on the two sides must be equal, but they do not have to be 0."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Combine the halves first, and then add the charges of all the ions on one side.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-4-9-quick",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-9",
+      "title": "Topic 4.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-4-9-q01",
+        "chem-4-9-q02",
+        "chem-4-9-q03"
+      ]
+    },
+    {
+      "id": "chem-4-9-quiz",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-9",
+      "title": "Oxidation-Reduction (Redox) Reactions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-4-9-q04",
+        "chem-4-9-q05",
+        "chem-4-9-q06",
+        "chem-4-9-q07",
+        "chem-4-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "half-reactions": {
+      "id": "half-reactions",
+      "title": "Split it in two.",
+      "section": "half-reactions",
+      "topicId": "chem-4-9"
+    },
+    "acid-method": {
+      "id": "acid-method",
+      "title": "When there is oxygen: use H₂O and H⁺.",
+      "section": "acid-method",
+      "topicId": "chem-4-9"
+    }
+  },
+  "assets": {}
+}

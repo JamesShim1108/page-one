@@ -56,4 +56,15 @@ export const assets = [
     license: "Original work by Page One",
     variants: [{ file: "./assets/chromatogram-640.webp", width: 640, height: 361 }],
   },
+  {
+    id: "chem-reaction-box",
+    title: "Particles before and after a reaction",
+    file: "./assets/reaction-box-1070.webp",
+    width: 1070,
+    height: 540,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/reaction-box-640.webp", width: 640, height: 323 }],
+  },
 ];

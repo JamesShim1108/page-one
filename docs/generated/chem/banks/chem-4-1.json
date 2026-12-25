@@ -1,0 +1,544 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-1",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Introduction for Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to tell from what you see whether a new substance has formed."
+  },
+  "framework": null,
+  "contentRevision": "cb2fb67cf5315a96",
+  "questions": [
+    {
+      "id": "chem-4-1-q01",
+      "topicId": "chem-4-1",
+      "concept": "two-changes",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which of the following is a chemical change?",
+      "choices": [
+        "Water boils in a pot.",
+        "Sugar dissolves in tea.",
+        "Butter melts in a pan.",
+        "Wood burns in a fire."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Burning turns wood into carbon dioxide, water, and ash, which are new substances.",
+      "choiceExplanations": [
+        "Water becomes water vapor, which is the same substance.",
+        "This makes a mixture. The sugar is still sugar.",
+        "Melting is a change of state.",
+        "Burning turns wood into carbon dioxide, water, and ash, which are new substances."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "A substance that dissolves seems to vanish, but it can be recovered.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-1-q02",
+      "topicId": "chem-4-1",
+      "concept": "the-clues",
+      "difficulty": "easy",
+      "skill": "question-and-method",
+      "prompt": "Which observation is the strongest evidence of a chemical change?",
+      "choices": [
+        "Mixing two clear solutions produces a yellow solid.",
+        "A liquid turns into a solid in a freezer.",
+        "A blue solution becomes lighter when water is added.",
+        "A gas fills a balloon when it is warmed."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A precipitate with a new color shows that a new substance has formed.",
+      "choiceExplanations": [
+        "A precipitate with a new color shows that a new substance has formed.",
+        "Freezing is a change of state.",
+        "The color is only spread through more liquid.",
+        "The gas expands, but it is the same gas."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Dilution changes how dark a color is. It does not make a new substance.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-4-1-q03",
+      "topicId": "chem-4-1",
+      "concept": "the-clues",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is a precipitate?",
+      "choices": [
+        "A gas that bubbles out of a solution",
+        "A liquid that floats on top of another liquid",
+        "A solid that forms when solutions are mixed",
+        "A solid that dissolves when water is added"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Ions from the two solutions join to form a solid that does not dissolve.",
+      "choiceExplanations": [
+        "A gas can be a sign of a reaction, but it is not a precipitate.",
+        "These are two liquids that do not mix.",
+        "Ions from the two solutions join to form a solid that does not dissolve.",
+        "A precipitate comes out of solution."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Precipitates appear in a solution. They do not disappear into it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-1-q04",
+      "topicId": "chem-4-1",
+      "concept": "the-clues",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Based on the table, in which trial did a chemical change most likely take place?",
+      "choices": [
+        "Trial 1",
+        "Trial 2",
+        "Trial 3",
+        "Trial 4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A solid formed when two clear solutions were mixed, and the temperature stayed at 22°C, so nothing froze.",
+      "choiceExplanations": [
+        "Water was boiling, so the bubbles were water vapor.",
+        "A solid formed when two clear solutions were mixed, and the temperature stayed at 22°C, so nothing froze.",
+        "The salt dissolved to make a mixture.",
+        "The solid melted, which is a change of state."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "For the bubbles in trial 1, ask what the gas was.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Observations from four trials (data made up for practice)",
+          "columns": [
+            "Trial",
+            "What was done",
+            "What was seen"
+          ],
+          "rows": [
+            [
+              "1",
+              "Water was heated to 100°C",
+              "Bubbles formed"
+            ],
+            [
+              "2",
+              "Two clear solutions were mixed at 22°C",
+              "A white solid formed"
+            ],
+            [
+              "3",
+              "Salt was stirred into water",
+              "The salt disappeared"
+            ],
+            [
+              "4",
+              "A solid was warmed gently",
+              "It became a liquid"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-4-1-q05",
+      "topicId": "chem-4-1",
+      "concept": "two-changes",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "A piece of dry ice (solid CO₂) is dropped into warm water, and thick white fog pours out. What kind of change happens to the CO₂?",
+      "choices": [
+        "A chemical change, because fog is a new substance",
+        "A chemical change, because a gas is produced",
+        "A physical change, because solid CO₂ becomes gaseous CO₂",
+        "A physical change, because CO₂ melts and then freezes"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The CO₂ sublimes. The molecules move apart, but they are still CO₂.",
+      "choiceExplanations": [
+        "The fog is water from the air that has condensed into drops.",
+        "The gas is CO₂, the same substance as the solid.",
+        "The CO₂ sublimes. The molecules move apart, but they are still CO₂.",
+        "The solid turns directly into a gas."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Gas is a clue for a reaction only if the gas is a new substance.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-1-q06",
+      "topicId": "chem-4-1",
+      "concept": "the-clues",
+      "difficulty": "medium",
+      "skill": "question-and-method",
+      "prompt": "A student sees bubbles when a tablet is dropped into water at 20°C. Which test would best show that a chemical change took place?",
+      "choices": [
+        "Measure how long the bubbles last.",
+        "Drop the tablet into a larger amount of water.",
+        "Weigh the tablet before it is dropped into the water.",
+        "Collect the gas and find out which substance it is."
+      ],
+      "correctAnswer": 3,
+      "explanation": "If the gas is not water vapor or air, a new substance has formed.",
+      "choiceExplanations": [
+        "This tells how fast the gas forms and not what it is.",
+        "The amount of water does not identify the gas.",
+        "One mass does not show that a new substance formed.",
+        "If the gas is not water vapor or air, a new substance has formed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The question is about identity, so the test must identify the gas.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-4-1-q07",
+      "topicId": "chem-4-1",
+      "concept": "two-changes",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A student says, “Dissolving salt in water is a chemical change, because the salt disappears.” Which observation best challenges the student’s reason?",
+      "choices": [
+        "When the water evaporates, solid salt is left.",
+        "Salt water boils at a slightly higher temperature than pure water.",
+        "Salt dissolves faster in hot water than it does in cold water.",
+        "The mass of the salt water is greater than that of the water alone."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Getting the same salt back shows that it did not turn into another substance.",
+      "choiceExplanations": [
+        "Getting the same salt back shows that it did not turn into another substance.",
+        "This is a property of the mixture and does not address whether the salt is gone.",
+        "The speed does not show what happens to the salt.",
+        "This shows that the salt adds mass, but it does not show that it is still salt."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "“Disappear” means only that you cannot see it. Look for proof that it is still there and unchanged.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-4-1-q08",
+      "topicId": "chem-4-1",
+      "concept": "the-clues",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A copper wire glows red when a current passes through it. When the current stops, the wire cools and looks and weighs the same as before. A second wire, heated in a flame, turns black and gains mass. Which conclusion is best supported?",
+      "choices": [
+        "Both wires changed chemically, because both gave off light or changed color.",
+        "Only the second wire changed chemically, because its mass and color changed for good.",
+        "Only the first wire changed chemically, because light was given off.",
+        "Neither wire changed chemically, because both were still solid."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The second wire joined with oxygen from the air. This added mass and made a black compound, copper oxide.",
+      "choiceExplanations": [
+        "Light and color are clues, but the first wire returned to its first state.",
+        "The second wire joined with oxygen from the air. This added mass and made a black compound, copper oxide.",
+        "The light came from the hot metal, which was still copper afterward.",
+        "A new solid can form. Copper oxide is a black solid."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A clue such as light needs a check: is the substance different afterward?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-4-1-quick",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-1",
+      "title": "Topic 4.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-4-1-q01",
+        "chem-4-1-q02",
+        "chem-4-1-q03"
+      ]
+    },
+    {
+      "id": "chem-4-1-quiz",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-1",
+      "title": "Introduction for Reactions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-4-1-q04",
+        "chem-4-1-q05",
+        "chem-4-1-q06",
+        "chem-4-1-q07",
+        "chem-4-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-changes": {
+      "id": "two-changes",
+      "title": "Same substance, or a new one?",
+      "section": "two-changes",
+      "topicId": "chem-4-1"
+    },
+    "the-clues": {
+      "id": "the-clues",
+      "title": "Four clues, and how each one can fool you.",
+      "section": "the-clues",
+      "topicId": "chem-4-1"
+    }
+  },
+  "assets": {}
+}

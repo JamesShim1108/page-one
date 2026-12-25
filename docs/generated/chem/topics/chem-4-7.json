@@ -1,0 +1,479 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-7",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 7,
+    "code": "4.7",
+    "title": "Types of Chemical Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Three kinds of reactions, and the one question that tells them apart."
+  },
+  "framework": null,
+  "contentRevision": "ed1a61b92e0c4442",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-4-7",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 7,
+    "code": "4.7",
+    "title": "Types of Chemical Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-4-7-acid-base-reaction",
+        "topicId": "chem-4-7",
+        "term": "Acid-base reaction",
+        "definition": "A reaction in which a proton is transferred."
+      },
+      {
+        "id": "chem-4-7-oxidation-reduction-redox-reaction",
+        "topicId": "chem-4-7",
+        "term": "Oxidation-reduction (redox) reaction",
+        "definition": "A reaction in which electrons are transferred."
+      },
+      {
+        "id": "chem-4-7-precipitation-reaction",
+        "topicId": "chem-4-7",
+        "term": "Precipitation reaction",
+        "definition": "A reaction in which dissolved ions form a solid."
+      },
+      {
+        "id": "chem-4-7-combustion",
+        "topicId": "chem-4-7",
+        "term": "Combustion",
+        "definition": "A redox reaction of a substance with oxygen that gives off heat."
+      },
+      {
+        "id": "chem-4-7-oxidation-number",
+        "topicId": "chem-4-7",
+        "term": "Oxidation number",
+        "definition": "A number that shows how many electrons an atom has lost or gained, if every bond is treated as ionic."
+      },
+      {
+        "id": "chem-4-7-oxidation",
+        "topicId": "chem-4-7",
+        "term": "Oxidation",
+        "definition": "A loss of electrons. The oxidation number goes up."
+      },
+      {
+        "id": "chem-4-7-reduction",
+        "topicId": "chem-4-7",
+        "term": "Reduction",
+        "definition": "A gain of electrons. The oxidation number goes down."
+      }
+    ],
+    "sections": [
+      {
+        "id": "three-kinds",
+        "title": "What is transferred?",
+        "conceptTitle": "What is transferred?",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "The three kinds of reactions",
+            "columns": [
+              "Kind",
+              "What happens",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Acid-base",
+                "A proton, H⁺, moves from one particle to another",
+                "HCl + NH₃ → NH₄⁺ + Cl⁻"
+              ],
+              [
+                "Oxidation-reduction (redox)",
+                "Electrons move from one particle to another",
+                "Zn + Cu²⁺ → Zn²⁺ + Cu"
+              ],
+              [
+                "Precipitation",
+                "Dissolved ions join to form a solid",
+                "Ba²⁺ + SO₄²⁻ → BaSO₄(s)"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Combustion is a kind of redox reaction. A substance reacts with O₂. If it contains carbon and hydrogen, and there is enough oxygen, the products are CO₂ and H₂O."
+          },
+          {
+            "type": "sort",
+            "title": "Which kind of reaction is it?",
+            "prompt": "Look for a proton, a change in oxidation numbers, or a solid made of ions.",
+            "bins": [
+              "Acid-base",
+              "Redox",
+              "Precipitation"
+            ],
+            "items": [
+              {
+                "text": "HNO₃ + KOH → KNO₃ + H₂O",
+                "bin": 0,
+                "why": "H⁺ moves from HNO₃ to OH⁻."
+              },
+              {
+                "text": "2Na + Cl₂ → 2NaCl",
+                "bin": 1,
+                "why": "Na goes from 0 to +1, and Cl from 0 to −1."
+              },
+              {
+                "text": "Pb²⁺ + 2I⁻ → PbI₂(s)",
+                "bin": 2,
+                "why": "Ions join to form a solid, and their charges do not change."
+              },
+              {
+                "text": "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O",
+                "bin": 1,
+                "why": "This is combustion. O goes from 0 to −2."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Protons, electrons, or a solid."
+      },
+      {
+        "id": "oxidation-numbers",
+        "title": "Track electrons with oxidation numbers.",
+        "conceptTitle": "Track electrons with oxidation numbers.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An oxidation number tells how many electrons an atom has gained or lost compared with the neutral atom, if you treat every bond as ionic. If any oxidation number changes in a reaction, it is redox."
+          },
+          {
+            "type": "table",
+            "caption": "How to assign oxidation numbers",
+            "columns": [
+              "Rule",
+              "Example"
+            ],
+            "rows": [
+              [
+                "An element by itself is 0",
+                "Fe is 0, and O₂ is 0"
+              ],
+              [
+                "An ion of one atom has its own charge",
+                "Ca²⁺ is +2"
+              ],
+              [
+                "Fluorine in a compound is −1",
+                "F in HF is −1"
+              ],
+              [
+                "Oxygen in a compound is usually −2 (−1 in peroxides)",
+                "O in H₂O is −2, and O in H₂O₂ is −1"
+              ],
+              [
+                "Hydrogen with a nonmetal is +1",
+                "H in CH₄ is +1"
+              ],
+              [
+                "The numbers add up to the total charge",
+                "In SO₄²⁻: S + 4(−2) = −2, so S is +6"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "OIL RIG",
+            "text": "Oxidation Is Loss of electrons, and Reduction Is Gain. In oxidation the number goes up. In reduction it goes down."
+          },
+          {
+            "type": "paragraph",
+            "text": "In Zn + Cu²⁺ → Zn²⁺ + Cu, zinc goes from 0 to +2, so it is oxidized. Copper goes from +2 to 0, so it is reduced. One cannot happen without the other."
+          }
+        ],
+        "takeaway": "Number goes up: oxidized. Number goes down: reduced."
+      },
+      {
+        "id": "solubility",
+        "title": "Which salts to know.",
+        "conceptTitle": "Which salts to know.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You need to remember one short rule: all sodium, potassium, ammonium, and nitrate salts are soluble in water. The exam will give you any other solubility information that you need."
+          },
+          {
+            "type": "paragraph",
+            "text": "This rule is enough to find many precipitates. Mix Pb(NO₃)₂ and K₂CrO₄. The possible products are KNO₃ and PbCrO₄. KNO₃ is soluble, so the solid must be PbCrO₄."
+          }
+        ],
+        "takeaway": "Na⁺, K⁺, NH₄⁺, and NO₃⁻ salts always dissolve. They are spectators in a precipitation reaction."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Prove that it is redox",
+        "body": "To justify “redox,” name an element and give its oxidation number before and after. “Zn goes from 0 to +2” earns the point. “Electrons are transferred” alone may not.",
+        "transferQuestion": "Is CaCO₃ → CaO + CO₂ a redox reaction? Use oxidation numbers.",
+        "feedback": "No. Ca is +2, C is +4, and O is −2 on both sides. No oxidation number changes."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "Three kinds of reactions, and the one question that tells them apart.",
+    "minutes": 11,
+    "learningGoals": [
+      "4.7.A Identify a reaction as acid-base, oxidation-reduction, or precipitation."
+    ],
+    "bigIdea": "Ask what moves. A proton: acid-base. Electrons: redox. Ions that join into a solid: precipitation.",
+    "context": "The next two topics look closely at acid-base and redox reactions. First you need to know which one is in front of you."
+  },
+  "bankPath": "chem/banks/chem-4-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Chemistry Unit 4 overview",
+      "url": "https://fiveable.me/ap-chem/unit-4",
+      "note": "Checked for common mistakes, such as taking mole ratios from subscripts."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Chemistry Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s nine topics."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,537 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-3",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Representations of Reactions",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to draw a reaction with particles, and how to read such a drawing."
+  },
+  "framework": null,
+  "contentRevision": "7603fbb4aefb6cf3",
+  "questions": [
+    {
+      "id": "chem-4-3-q01",
+      "topicId": "chem-4-3",
+      "concept": "reading-a-diagram",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "In particle diagrams of a reaction in a closed container, what must be the same before and after the reaction?",
+      "choices": [
+        "The number of molecules",
+        "The kinds of molecules",
+        "The number of atoms of each element",
+        "The distance between the particles"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Atoms are rearranged in a reaction. None are made or destroyed.",
+      "choiceExplanations": [
+        "Molecules can join or split, so their number can change.",
+        "A reaction makes new substances.",
+        "Atoms are rearranged in a reaction. None are made or destroyed.",
+        "This can change, for example if a solid forms."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Count atoms and not molecules.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-3-q02",
+      "topicId": "chem-4-3",
+      "concept": "drawing-one",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "The reaction is 2H₂ + O₂ → 2H₂O. If 6 H₂ molecules react completely with O₂, how many H₂O molecules form?",
+      "choices": [
+        "6",
+        "3",
+        "12",
+        "2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "H₂ and H₂O have the same coefficient, so 6 H₂ make 6 H₂O.",
+      "choiceExplanations": [
+        "H₂ and H₂O have the same coefficient, so 6 H₂ make 6 H₂O.",
+        "This is the number of O₂ molecules that are used.",
+        "The ratio of H₂ to H₂O is 2 to 2 and not 1 to 2.",
+        "This is the coefficient. The actual number depends on how much reacts."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Use the ratio between the two substances that the question names.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-3-q03",
+      "topicId": "chem-4-3",
+      "concept": "drawing-one",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "How should KCl(aq) be shown in a particle diagram?",
+      "choices": [
+        "As KCl molecules spread through the water",
+        "As K atoms and Cl₂ molecules in the water",
+        "As a block of ions at the bottom of the container",
+        "As separate K⁺ and Cl⁻ ions spread through the water"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A soluble salt separates into ions, and the ions move around on their own.",
+      "choiceExplanations": [
+        "KCl is ionic and does not form molecules.",
+        "Dissolving does not make neutral atoms or Cl₂.",
+        "This shows a solid that has not dissolved.",
+        "A soluble salt separates into ions, and the ions move around on their own."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The symbol (aq) for a salt means separate ions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-3-q04",
+      "topicId": "chem-4-3",
+      "concept": "reading-a-diagram",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Which substance was in excess in the mixture shown?",
+      "choices": [
+        "H₂, because more H₂ molecules were present at the start",
+        "O₂, because some O₂ remained after the reaction",
+        "H₂O, because it is the substance that was made",
+        "Neither, because the numbers of atoms are equal in both boxes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "One O₂ is left in the After box, and no H₂ is left. So there was more O₂ than the reaction needed.",
+      "choiceExplanations": [
+        "There were 4 H₂, but all of them were used.",
+        "One O₂ is left in the After box, and no H₂ is left. So there was more O₂ than the reaction needed.",
+        "A product is not a reactant in excess.",
+        "This is always true. It does not tell which reactant is left."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at what is left at the end and not at which one there was more of at the start.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "image",
+          "assetId": "chem-reaction-box",
+          "caption": "A mixture before and after a reaction, drawn by Page One.",
+          "alt": "Two boxes. The Before box has four H₂ molecules and three O₂ molecules. The After box has four H₂O molecules and one O₂ molecule."
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-4-3-q05",
+      "topicId": "chem-4-3",
+      "concept": "drawing-one",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "A container holds 4 N₂ and 6 H₂ molecules. They react as completely as possible: N₂ + 3H₂ → 2NH₃. What is in the container at the end?",
+      "choices": [
+        "8 NH₃",
+        "4 NH₃",
+        "2 NH₃ and 3 N₂",
+        "4 NH₃ and 2 N₂"
+      ],
+      "correctAnswer": 3,
+      "explanation": "6 H₂ ÷ 3 = 2, so the reaction happens twice. It makes 4 NH₃, uses 2 N₂, and leaves 2 N₂.",
+      "choiceExplanations": [
+        "This would need 12 H₂ molecules.",
+        "The N₂ that did not react is missing.",
+        "The reaction can happen twice, because there are 6 H₂.",
+        "6 H₂ ÷ 3 = 2, so the reaction happens twice. It makes 4 NH₃, uses 2 N₂, and leaves 2 N₂."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Always include the reactant that is left over.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-3-q06",
+      "topicId": "chem-4-3",
+      "concept": "reading-a-diagram",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "A diagram shows 2 X₂ and 6 Y₂ molecules turning into 4 XY₃ molecules, with nothing left over. What is the balanced equation in its simplest form?",
+      "choices": [
+        "X₂ + 3Y₂ → 2XY₃",
+        "2X₂ + 6Y₂ → 4XY₃",
+        "X + 3Y → XY₃",
+        "X₂ + Y₂ → XY₃"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The ratio 2 : 6 : 4 becomes 1 : 3 : 2. Both sides have 2 X and 6 Y atoms.",
+      "choiceExplanations": [
+        "The ratio 2 : 6 : 4 becomes 1 : 3 : 2. Both sides have 2 X and 6 Y atoms.",
+        "This describes the diagram, but the coefficients can be divided by 2.",
+        "The reactants are X₂ and Y₂ molecules.",
+        "The atoms do not balance."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count the molecules in the diagram, and then reduce the ratio.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-4-3-q07",
+      "topicId": "chem-4-3",
+      "concept": "drawing-one",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Solutions of AgNO₃ and NaCl are mixed in equal amounts, and AgCl(s) forms. Which description of the final diagram is best?",
+      "choices": [
+        "AgCl units at the bottom, and NaNO₃ units at the bottom",
+        "Separate Ag⁺, Cl⁻, Na⁺, and NO₃⁻ ions spread through the water",
+        "Ag⁺ and Cl⁻ packed together at the bottom, with Na⁺ and NO₃⁻ apart in the water",
+        "AgCl molecules floating in the water, with NaNO₃ molecules between them"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The precipitate is a solid of Ag⁺ and Cl⁻ ions. The spectator ions remain dissolved and apart.",
+      "choiceExplanations": [
+        "NaNO₃ is soluble, so its ions stay in the solution.",
+        "This shows no solid.",
+        "The precipitate is a solid of Ag⁺ and Cl⁻ ions. The spectator ions remain dissolved and apart.",
+        "AgCl is an ionic solid, and NaNO₃ is present as ions."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Show each substance in its own state: solid together, dissolved apart.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-4-3-q08",
+      "topicId": "chem-4-3",
+      "concept": "reading-a-diagram",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A student draws 3 CH₄ and 4 O₂ in a “before” box and 3 CO₂ and 6 H₂O in an “after” box, for CH₄ + 2O₂ → CO₂ + 2H₂O. What is wrong with the drawing?",
+      "choices": [
+        "Carbon is not conserved, because CH₄ was in excess.",
+        "Oxygen is not conserved, because 4 O₂ can react with only 2 CH₄.",
+        "Hydrogen is not conserved, because water has fewer H atoms than CH₄ does.",
+        "Nothing is wrong, because the numbers match the coefficients of the equation."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The correct “after” box has 2 CO₂, 4 H₂O, and 1 CH₄ left over, with 8 O atoms in each box.",
+      "choiceExplanations": [
+        "There are 3 C atoms in each box.",
+        "The correct “after” box has 2 CO₂, 4 H₂O, and 1 CH₄ left over, with 8 O atoms in each box.",
+        "There are 12 H atoms in each box.",
+        "The “after” box has 12 O atoms, but the “before” box has only 8."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Check each element. The products follow the equation, but there was not enough O₂.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-4-3-quick",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-3",
+      "title": "Topic 4.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-4-3-q01",
+        "chem-4-3-q02",
+        "chem-4-3-q03"
+      ]
+    },
+    {
+      "id": "chem-4-3-quiz",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-3",
+      "title": "Representations of Reactions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-4-3-q04",
+        "chem-4-3-q05",
+        "chem-4-3-q06",
+        "chem-4-3-q07",
+        "chem-4-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "reading-a-diagram": {
+      "id": "reading-a-diagram",
+      "title": "Count molecules, and then count atoms.",
+      "section": "reading-a-diagram",
+      "topicId": "chem-4-3"
+    },
+    "drawing-one": {
+      "id": "drawing-one",
+      "title": "Draw the “after” box.",
+      "section": "drawing-one",
+      "topicId": "chem-4-3"
+    }
+  },
+  "assets": {
+    "chem-reaction-box": {
+      "id": "chem-reaction-box",
+      "title": "Particles before and after a reaction",
+      "file": "content/ap-chemistry/assets/reaction-box-1070.webp",
+      "width": 1070,
+      "height": 540,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-chemistry/assets/reaction-box-640.webp",
+          "width": 640,
+          "height": 323
+        }
+      ]
+    }
+  }
+}

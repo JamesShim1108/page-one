@@ -1,0 +1,348 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "chem-4-frq-2",
+    "version": 1,
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Short question · 4 points",
+    "instructions": "A calculator and a periodic table are allowed. Allow about 23 minutes for a 10-point question and 9 minutes for a 4-point question. Show your work with units.",
+    "note": "Original practice question in the AP Chemistry free-response format (4 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Show the units",
+        "text": "Write units in each step of a calculation, and round only at the end."
+      },
+      {
+        "label": "Name the particles",
+        "text": "When you explain, refer to protons, electrons, ions, and distance."
+      },
+      {
+        "label": "Answer the question asked",
+        "text": "Compare means that you must mention both substances."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Write the balanced net ionic equation for the reaction of acetic acid with NaOH.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-2",
+            "sectionId": "three-equations",
+            "label": "Net ionic equations"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Calculate the concentration of acetic acid in the vinegar, in mol/L.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-6",
+            "sectionId": "the-calculation",
+            "label": "Titration calculations"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Identify the conjugate base of acetic acid.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-8",
+            "sectionId": "conjugates",
+            "label": "Conjugate pairs"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) The student added a few drops of NaOH after the color had changed and recorded the final volume. Is the calculated concentration too high, too low, or unaffected? Justify your answer.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your work with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "chem-4-6",
+            "sectionId": "the-calculation",
+            "label": "Errors in a titration"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Net ionic equation",
+        "points": 1,
+        "guidance": "Earn the point for HC₂H₃O₂ + OH⁻ → C₂H₃O₂⁻ + H₂O, with the weak acid written as a molecule."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Concentration",
+        "points": 1,
+        "guidance": "Earn the point for (0.0168 × 0.500) ÷ 0.0100 = 0.840 M, with supporting work."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Conjugate base",
+        "points": 1,
+        "guidance": "Earn the point for C₂H₃O₂⁻."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Effect with reason",
+        "points": 1,
+        "guidance": "Earn the point for “too high,” because the recorded volume of NaOH, and so the calculated moles of acid, is too large."
+      }
+    ],
+    "modelResponse": "(a) HC₂H₃O₂(aq) + OH⁻(aq) → C₂H₃O₂⁻(aq) + H₂O(l). Acetic acid is weak, so it is written as a molecule, and Na⁺ is a spectator.\n\n(b) 0.0168 L × 0.500 mol/L = 0.00840 mol NaOH. The ratio is 1 to 1, so there was 0.00840 mol of acid. 0.00840 ÷ 0.0100 L = 0.840 M.\n\n(c) C₂H₃O₂⁻. It is what is left after acetic acid gives up one H⁺.\n\n(d) It is too high. The recorded volume includes NaOH that did not react with acid. The calculation gives more moles of NaOH, and so more moles of acid, than there really were.",
+    "alternateModel": "In (b), because the ratio is 1 to 1, you can use M₁V₁ = M₂V₂: (0.500)(16.8) = M(10.0), so M = 0.840 M.",
+    "commonErrors": [
+      "Writing H⁺ in place of HC₂H₃O₂ in part (a). Only strong acids are written as ions.",
+      "Dividing by 16.8 mL in part (b), which gives the concentration of the base.",
+      "Answering H₂O or OH⁻ in part (c). Conjugate pairs differ by one H⁺."
+    ],
+    "title": "How much acid is in the vinegar?",
+    "headline": "Use a titration to find a concentration, and follow an error.",
+    "prompt": "A student titrates 10.0 mL of vinegar with 0.500 M NaOH. The acid in vinegar is acetic acid, HC₂H₃O₂, a weak acid. The endpoint is reached when 16.8 mL of NaOH has been added."
+  }
+}

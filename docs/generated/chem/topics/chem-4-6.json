@@ -1,0 +1,470 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-6",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 6,
+    "code": "4.6",
+    "title": "Introduction to Titration",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to find an unknown amount by adding just enough of something you know."
+  },
+  "framework": null,
+  "contentRevision": "54cea866c3f7ed32",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-4-6",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 6,
+    "code": "4.6",
+    "title": "Introduction to Titration",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-4-6-titration",
+        "topicId": "chem-4-6",
+        "term": "Titration",
+        "definition": "A way to find an unknown amount by reacting it with a solution of known concentration."
+      },
+      {
+        "id": "chem-4-6-titrant",
+        "topicId": "chem-4-6",
+        "term": "Titrant",
+        "definition": "The solution of known concentration that is added."
+      },
+      {
+        "id": "chem-4-6-analyte",
+        "topicId": "chem-4-6",
+        "term": "Analyte",
+        "definition": "The substance whose amount is being measured."
+      },
+      {
+        "id": "chem-4-6-equivalence-point",
+        "topicId": "chem-4-6",
+        "term": "Equivalence point",
+        "definition": "The point at which the titrant has reacted with all of the analyte."
+      },
+      {
+        "id": "chem-4-6-endpoint",
+        "topicId": "chem-4-6",
+        "term": "Endpoint",
+        "definition": "The point at which a visible change, such as a color change, happens."
+      },
+      {
+        "id": "chem-4-6-indicator",
+        "topicId": "chem-4-6",
+        "term": "Indicator",
+        "definition": "A substance that changes color near the equivalence point."
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-idea",
+        "title": "Known meets unknown.",
+        "conceptTitle": "Known meets unknown.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The titrant is the solution of known concentration, in the buret. The analyte is the substance that you are measuring, in the flask. You add titrant slowly until the analyte is used up."
+          },
+          {
+            "type": "paragraph",
+            "text": "At the equivalence point, the titrant that you have added is exactly enough to react with all of the analyte, in the ratio of the balanced equation."
+          },
+          {
+            "type": "graph",
+            "caption": "Particles in the flask as 0.100 M NaOH is added to 25.0 mL of 0.120 M HCl",
+            "alt": "Two straight lines. The amount of H⁺ falls from 3.0 millimoles to 0 at 30 mL and stays there. The amount of OH⁻ left over is 0 until 30 mL and then rises.",
+            "window": {
+              "x": [
+                0,
+                50
+              ],
+              "y": [
+                0,
+                3.5
+              ]
+            },
+            "axisLabels": {
+              "x": "NaOH added (mL)",
+              "y": "millimoles"
+            },
+            "ticks": {
+              "x": 10,
+              "y": 0.5
+            },
+            "functions": [
+              {
+                "expr": "3 - 0.1x",
+                "domain": [
+                  0,
+                  30
+                ],
+                "label": "H⁺",
+                "labelAt": 12,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "0.1x - 3",
+                "domain": [
+                  30,
+                  50
+                ],
+                "label": "OH⁻ left over",
+                "labelAt": 43,
+                "labelPosition": "nw",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  30,
+                  0
+                ],
+                "label": "equivalence point",
+                "position": "nw"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Up to 30.0 mL, every OH⁻ is used as soon as it is added. After that there is no H⁺ left to react with, and OH⁻ builds up."
+          },
+          {
+            "type": "callout",
+            "title": "Equivalence point and endpoint",
+            "text": "The equivalence point is about moles. The endpoint is what you see, usually a color change of an indicator. A good indicator changes color very close to the equivalence point."
+          }
+        ],
+        "takeaway": "Equivalence point: the moles match. Endpoint: the color changes."
+      },
+      {
+        "id": "the-calculation",
+        "title": "From volume to concentration.",
+        "conceptTitle": "From volume to concentration.",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "25.0 mL of HCl needs 30.0 mL of 0.100 M NaOH",
+            "prompt": "HCl + NaOH → NaCl + H₂O. Put the steps in order.",
+            "steps": [
+              "Moles of titrant: 0.0300 L × 0.100 M = 0.00300 mol NaOH",
+              "Use the ratio: 1 HCl to 1 NaOH, so 0.00300 mol HCl",
+              "Divide by the volume of the sample: 0.00300 mol ÷ 0.0250 L",
+              "Concentration of HCl: 0.120 M"
+            ],
+            "why": "Divide by the volume of the analyte and not by the volume of the titrant."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the ratio is not 1 to 1, the middle step matters. For H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, 0.00400 mol of NaOH reacts with only 0.00200 mol of H₂SO₄."
+          },
+          {
+            "type": "sort",
+            "title": "Too high, too low, or no effect?",
+            "prompt": "How does each mistake change the calculated concentration of the acid in the flask?",
+            "bins": [
+              "Too high",
+              "Too low",
+              "No effect"
+            ],
+            "items": [
+              {
+                "text": "You add base well past the endpoint.",
+                "bin": 0,
+                "why": "The volume of titrant is too large, so the acid seems more concentrated."
+              },
+              {
+                "text": "You rinse the flask with water before you add the acid.",
+                "bin": 2,
+                "why": "The moles of acid in the flask do not change."
+              },
+              {
+                "text": "You spill some of the acid from the flask before you begin.",
+                "bin": 1,
+                "why": "Less acid is left, so less base is needed."
+              },
+              {
+                "text": "You rinse the buret with water, and some water stays in it.",
+                "bin": 0,
+                "why": "The base is diluted, so you need more of it."
+              }
+            ]
+          }
+        ],
+        "takeaway": "M × L of the titrant → mole ratio → divide by liters of the analyte."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Lab",
+        "title": "Slow down near the end",
+        "body": "Close to the endpoint, add one drop at a time and swirl. A drop is about 0.05 mL. Repeat the titration until two volumes agree closely, and leave out the first rough trial.",
+        "transferQuestion": "20.0 mL of H₂SO₄ needs 40.0 mL of 0.100 M NaOH. What is the concentration of the acid?",
+        "feedback": "0.0400 L × 0.100 M = 0.00400 mol NaOH. Half as much acid reacts, 0.00200 mol. 0.00200 ÷ 0.0200 L = 0.100 M."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "How to find an unknown amount by adding just enough of something you know.",
+    "minutes": 10,
+    "learningGoals": [
+      "4.6.A Identify the equivalence point in a titration based on the amounts of the titrant and analyte."
+    ],
+    "bigIdea": "Add a solution of known concentration until it has reacted with all of the unknown. The volume you used tells you how much there was.",
+    "context": "A titration is stoichiometry with a buret. In Unit 8 you will follow the pH during one. Here you only need to know when it is finished."
+  },
+  "bankPath": "chem/banks/chem-4-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Chemistry Unit 4 overview",
+      "url": "https://fiveable.me/ap-chem/unit-4",
+      "note": "Checked for common mistakes, such as taking mole ratios from subscripts."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Chemistry Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s nine topics."
+    }
+  ],
+  "assets": {}
+}

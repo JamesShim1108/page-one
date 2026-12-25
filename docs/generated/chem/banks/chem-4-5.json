@@ -1,0 +1,517 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-4",
+    "courseId": "chem",
+    "number": 4,
+    "title": "Chemical Reactions",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "quizzes": [
+      {
+        "id": "chem-4-practice",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "chem-4-1",
+            "questionIds": [
+              "chem-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-2",
+            "questionIds": [
+              "chem-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-7",
+            "questionIds": [
+              "chem-4-7-q05"
+            ]
+          },
+          {
+            "topicId": "chem-4-3",
+            "questionIds": [
+              "chem-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-8",
+            "questionIds": [
+              "chem-4-8-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-6",
+            "questionIds": [
+              "chem-4-6-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-5",
+            "questionIds": [
+              "chem-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-4-4",
+            "questionIds": [
+              "chem-4-4-q08"
+            ]
+          },
+          {
+            "topicId": "chem-4-9",
+            "questionIds": [
+              "chem-4-9-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-4-1-quiz",
+        "title": "Introduction for Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-2-quiz",
+        "title": "Net Ionic Equations topic quiz"
+      },
+      {
+        "id": "chem-4-3-quiz",
+        "title": "Representations of Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-4-quiz",
+        "title": "Physical and Chemical Changes topic quiz"
+      },
+      {
+        "id": "chem-4-5-quiz",
+        "title": "Stoichiometry topic quiz"
+      },
+      {
+        "id": "chem-4-6-quiz",
+        "title": "Introduction to Titration topic quiz"
+      },
+      {
+        "id": "chem-4-7-quiz",
+        "title": "Types of Chemical Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-8-quiz",
+        "title": "Introduction to Acid-Base Reactions topic quiz"
+      },
+      {
+        "id": "chem-4-9-quiz",
+        "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "chem-4-1",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Introduction for Reactions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "How to tell from what you see whether a new substance has formed."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-4-frq-1",
+        "title": "A blue solution and a gray metal",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-4-frq-2",
+        "title": "How much acid is in the vinegar?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-4-5",
+    "courseId": "chem",
+    "unitId": "chem-4",
+    "order": 5,
+    "code": "4.5",
+    "title": "Stoichiometry",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How to find how much product you can make, and which reactant runs out."
+  },
+  "framework": null,
+  "contentRevision": "cb909403ee98e12e",
+  "questions": [
+    {
+      "id": "chem-4-5-q01",
+      "topicId": "chem-4-5",
+      "concept": "through-moles",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "For CH₄ + 2O₂ → CO₂ + 2H₂O, how many moles of O₂ react with 2.5 mol of CH₄?",
+      "choices": [
+        "1.25",
+        "2.5",
+        "10.",
+        "5.0"
+      ],
+      "correctAnswer": 3,
+      "explanation": "2.5 mol CH₄ × (2 mol O₂ / 1 mol CH₄) = 5.0 mol O₂.",
+      "choiceExplanations": [
+        "This divides by 2. Each CH₄ needs 2 O₂.",
+        "This uses a ratio of 1 to 1, but O₂ has a coefficient of 2.",
+        "This uses the subscript in O₂ as well as the coefficient.",
+        "2.5 mol CH₄ × (2 mol O₂ / 1 mol CH₄) = 5.0 mol O₂."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Put the substance that you want on top of the ratio.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-5-q02",
+      "topicId": "chem-4-5",
+      "concept": "limiting",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is the limiting reactant?",
+      "choices": [
+        "The reactant that is used up first in the reaction",
+        "The reactant with the smaller mass",
+        "The reactant with the smaller coefficient",
+        "The reactant that is left at the end"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When one reactant runs out, no more product can form.",
+      "choiceExplanations": [
+        "When one reactant runs out, no more product can form.",
+        "A small mass can still be more than enough.",
+        "The coefficient gives the ratio needed and not the amount present.",
+        "This is the reactant in excess."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "It “limits” the product because the reaction stops when it is gone.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-4-5-q03",
+      "topicId": "chem-4-5",
+      "concept": "yield",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "The theoretical yield of a reaction is 20.0 g. A student collects 15.0 g of dry product. What is the percent yield?",
+      "choices": [
+        "133%",
+        "25.0%",
+        "75.0%",
+        "5.00%"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(15.0 ÷ 20.0) × 100% = 75.0%.",
+      "choiceExplanations": [
+        "This divides the theoretical yield by the actual yield.",
+        "This is the percent that is missing.",
+        "(15.0 ÷ 20.0) × 100% = 75.0%.",
+        "This is the difference in grams and not a percent."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What you got goes on top. What you expected goes on the bottom.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-5-q04",
+      "topicId": "chem-4-5",
+      "concept": "through-moles",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "For N₂ + 3H₂ → 2NH₃, what mass of NH₃ (17.03 g/mol) forms from 14.0 g of N₂ (28.02 g/mol) with excess H₂?",
+      "choices": [
+        "8.51 g",
+        "17.0 g",
+        "28.0 g",
+        "34.1 g"
+      ],
+      "correctAnswer": 1,
+      "explanation": "14.0 ÷ 28.02 = 0.500 mol N₂. This makes 1.00 mol NH₃, which has a mass of 17.0 g.",
+      "choiceExplanations": [
+        "This uses a ratio of 1 to 1 and leaves out the 2 in front of NH₃.",
+        "14.0 ÷ 28.02 = 0.500 mol N₂. This makes 1.00 mol NH₃, which has a mass of 17.0 g.",
+        "This doubles the mass of N₂. The ratio is for moles and not for grams.",
+        "This is the mass of 2 mol. Only 1.00 mol forms."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The coefficient 2 multiplies moles, and it must be used once.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-5-q05",
+      "topicId": "chem-4-5",
+      "concept": "limiting",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "For 2Al + 3Cl₂ → 2AlCl₃, how many moles of AlCl₃ can form from 4.0 mol of Al and 3.0 mol of Cl₂?",
+      "choices": [
+        "4.0",
+        "3.0",
+        "7.0",
+        "2.0"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Al could make 4.0 mol. Cl₂ could make 3.0 × (2/3) = 2.0 mol. Cl₂ is limiting, so 2.0 mol forms.",
+      "choiceExplanations": [
+        "This is what the Al could make if there were enough Cl₂.",
+        "This uses a ratio of 1 to 1 for Cl₂ and AlCl₃.",
+        "This adds the moles of the two reactants.",
+        "Al could make 4.0 mol. Cl₂ could make 3.0 × (2/3) = 2.0 mol. Cl₂ is limiting, so 2.0 mol forms."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Calculate the product from both reactants, and take the smaller amount.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-5-q06",
+      "topicId": "chem-4-5",
+      "concept": "through-moles",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Heating 10.0 g of CaCO₃ (100.1 g/mol) gives CaO and CO₂. What volume of CO₂ forms at 1.00 atm and 300. K? (R = 0.08206 L·atm/(mol·K))",
+      "choices": [
+        "2.46 L",
+        "24.6 L",
+        "246 L",
+        "0.246 L"
+      ],
+      "correctAnswer": 0,
+      "explanation": "10.0 ÷ 100.1 = 0.0999 mol CaCO₃, which gives 0.0999 mol CO₂. V = nRT/P = (0.0999)(0.08206)(300.)/1.00 = 2.46 L.",
+      "choiceExplanations": [
+        "10.0 ÷ 100.1 = 0.0999 mol CaCO₃, which gives 0.0999 mol CO₂. V = nRT/P = (0.0999)(0.08206)(300.)/1.00 = 2.46 L.",
+        "This is the volume of 1.00 mol. There is 0.0999 mol here.",
+        "This uses 10.0 as the number of moles.",
+        "The number of moles is about 0.100 and not 0.0100."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Change grams to moles before you use the gas law.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-5-q07",
+      "topicId": "chem-4-5",
+      "concept": "through-moles",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Excess NaCl is added to 50.0 mL of 0.200 M AgNO₃. What mass of AgCl (143.3 g/mol) forms?",
+      "choices": [
+        "1,430 g",
+        "28.7 g",
+        "1.43 g",
+        "0.0100 g"
+      ],
+      "correctAnswer": 2,
+      "explanation": "0.0500 L × 0.200 mol/L = 0.0100 mol Ag⁺. This makes 0.0100 mol AgCl, or 1.43 g.",
+      "choiceExplanations": [
+        "The volume must be in liters.",
+        "This leaves out the volume of the solution.",
+        "0.0500 L × 0.200 mol/L = 0.0100 mol Ag⁺. This makes 0.0100 mol AgCl, or 1.43 g.",
+        "This is the number of moles."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Molarity times liters gives moles. The mass comes last.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-4-5-q08",
+      "topicId": "chem-4-5",
+      "concept": "yield",
+      "difficulty": "hard",
+      "skill": "question-and-method",
+      "prompt": "A student filters a precipitate, weighs it at once, and calculates a percent yield of 112%. What is the most likely cause?",
+      "choices": [
+        "Some of the precipitate was lost when it was poured into the filter.",
+        "The precipitate still contained water when it was weighed.",
+        "The student used too little of the limiting reactant in the reaction.",
+        "The reaction made more product than the equation allows."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Water adds to the mass, so the actual yield seems larger than it is. Drying the solid until its mass stays constant solves the problem.",
+      "choiceExplanations": [
+        "Losing product makes the yield too low.",
+        "Water adds to the mass, so the actual yield seems larger than it is. Drying the solid until its mass stays constant solves the problem.",
+        "Then the theoretical yield would also be smaller, so the percent would not rise.",
+        "Atoms are conserved, so this cannot happen."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Above 100% means that the measured mass is too large. Look for something extra on the balance.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-4-5-quick",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-5",
+      "title": "Topic 4.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-4-5-q01",
+        "chem-4-5-q02",
+        "chem-4-5-q03"
+      ]
+    },
+    {
+      "id": "chem-4-5-quiz",
+      "courseId": "chem",
+      "unitId": "chem-4",
+      "topicId": "chem-4-5",
+      "title": "Stoichiometry topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-4-5-q04",
+        "chem-4-5-q05",
+        "chem-4-5-q06",
+        "chem-4-5-q07",
+        "chem-4-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "through-moles": {
+      "id": "through-moles",
+      "title": "All roads go through moles.",
+      "section": "through-moles",
+      "topicId": "chem-4-5"
+    },
+    "limiting": {
+      "id": "limiting",
+      "title": "Which one runs out?",
+      "section": "limiting",
+      "topicId": "chem-4-5"
+    },
+    "yield": {
+      "id": "yield",
+      "title": "What you expected, and what you got.",
+      "section": "yield",
+      "topicId": "chem-4-5"
+    }
+  },
+  "assets": {}
+}

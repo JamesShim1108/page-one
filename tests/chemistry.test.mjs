@@ -46,6 +46,16 @@ const KEYS = {
   "3-13-q04": 0.9 / (1.2 / 0.1),
   "3-13-q05": 1.2 * 0.5,
   "3-13-q08": (0.5 / 250) * (100 / 10),
+  "4-5-q01": 2.5 * 2,
+  "4-5-q03": (15 / 20) * 100,
+  "4-5-q04": (14 / 28.02) * 2 * 17.03,
+  "4-5-q05": Math.min(4, 3 * (2 / 3)),
+  "4-5-q06": ((10 / 100.1) * 0.08206 * 300) / 1,
+  "4-5-q07": 0.05 * 0.2 * 143.3,
+  "4-6-q03": (30 * 0.1) / 25,
+  "4-6-q04": (40 * 0.1) / 2 / 20,
+  "4-6-q05": (20.1 + 19.9 + 20) / 3,
+  "4-9-q06": 0.004 * 5,
 };
 const SUPERSCRIPTS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 
@@ -108,4 +118,63 @@ test("AP Chemistry Unit 1 has all eight CED topics in order", async () => {
     unit.topics.map((topic) => topic.code),
     Array.from({ length: 8 }, (_, index) => `1.${index + 1}`),
   );
+});
+
+// Reads the atoms and the charge on one side of an equation, such as "2Al + 3Cu²⁺".
+function countSide(side) {
+  const total = { charge: 0 };
+  const digits = (text) =>
+    Number(text.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, (d) => SUPERSCRIPTS.indexOf(d)));
+  const add = (key, value) => (total[key] = (total[key] || 0) + value);
+  for (const term of side.replace(/\((s|l|g|aq)\)/g, "").split(" + ")) {
+    let [, times, formula, size, sign] = /^(\d*)(.+?)([⁰¹²³⁴⁵⁶⁷⁸⁹]*)([⁺⁻]?)$/.exec(
+      term.trim(),
+    );
+    times = Number(times || 1);
+    if (sign) add("charge", times * digits(size || "¹") * (sign === "⁺" ? 1 : -1));
+    if (formula === "e") continue;
+    formula = formula.replace(/[₀₁₂₃₄₅₆₇₈₉]/g, (d) => "₀₁₂₃₄₅₆₇₈₉".indexOf(d));
+    formula = formula.replace(/\(([^)]+)\)(\d+)/g, (_, group, n) =>
+      group.repeat(Number(n)),
+    );
+    for (const [, atom, n] of formula.matchAll(/([A-Z][a-z]?)(\d*)/g))
+      add(atom, times * Number(n || 1));
+  }
+  return Object.fromEntries(Object.entries(total).sort());
+}
+
+test("equations in Chemistry Unit 4 explanations balance in atoms and charge", async () => {
+  const equations = [
+    "CH₄ + 2O₂ → CO₂ + 2H₂O",
+    "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+    "4Al + 3O₂ → 2Al₂O₃",
+    "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)",
+    "Fe(s) + 2Ag⁺(aq) → Fe²⁺(aq) + 2Ag(s)",
+    "2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu",
+    "HC₂H₃O₂ + OH⁻ → C₂H₃O₂⁻ + H₂O",
+    "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+    "NO₃⁻ + 4H⁺ + 3e⁻ → NO + 2H₂O",
+    "MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O",
+    "Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O",
+  ];
+  let text = "";
+  for (let topic = 1; topic <= 9; topic += 1) {
+    text += JSON.stringify(await generated(`chem/banks/chem-4-${topic}.json`));
+    text += JSON.stringify(await generated(`chem/topics/chem-4-${topic}.json`));
+  }
+  for (const equation of equations) {
+    assert.ok(text.includes(equation), equation);
+    const [left, right] = equation.split(/ → /).map(countSide);
+    assert.deepEqual(left, right, equation);
+  }
+  assert.equal(countSide("Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺").charge, 24);
+});
+
+test("AP Chemistry Unit 4 has all nine CED topics in order", async () => {
+  const unit = await generated("chem/units/chem-4.json");
+  assert.deepEqual(
+    unit.topics.map((topic) => topic.code),
+    Array.from({ length: 9 }, (_, index) => `4.${index + 1}`),
+  );
+  assert.ok(unit.topics.every((topic) => topic.status === "ready"));
 });
