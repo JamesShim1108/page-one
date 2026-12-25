@@ -89,14 +89,15 @@ export function orderModule(items, section) {
 
 // One module: the blueprint's count from each domain, drawn at random with the
 // requested difficulty mix, then put in official order. `exclude` keeps a
-// full-length test from repeating questions. Returns null when a domain lacks
+// full-length test from repeating questions, and `seen` (progress records by item)
+// puts new questions first. Returns null when a domain lacks
 // enough items.
 export function drawModule(
   items,
   test,
   sectionId,
   random = Math.random,
-  { moduleIndex = 0, mix = "mixed", exclude = [] } = {},
+  { moduleIndex = 0, mix = "mixed", exclude = [], seen = {} } = {},
 ) {
   const section = test.sections.find((entry) => entry.id === sectionId);
   if (!section) return null;
@@ -108,7 +109,12 @@ export function drawModule(
       (item) => !skip.has(item.id),
     );
     if (pool.length < needed) return null;
-    chosen.push(...pickByMix(shuffled(pool, random), needed, MIXES[mix]));
+    // Questions the student has not met come first, then the least recent ones.
+    const last = (item) => seen[item.id]?.last || 0;
+    const ordered = shuffled(pool, random).sort(
+      (left, right) => last(left) - last(right),
+    );
+    chosen.push(...pickByMix(ordered, needed, MIXES[mix]));
   }
   return orderModule(chosen, section).map((item) => item.id);
 }

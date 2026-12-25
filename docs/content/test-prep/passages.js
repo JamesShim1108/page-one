@@ -152,6 +152,68 @@ const montgomery = source(
 
 // Each passage belongs to exactly one question, as on the real test, and opens
 // with a line naming the author, the work, and the year.
+// Sources for the third Reading and Writing set.
+const ballAstronomers = source(
+  "Robert S. Ball",
+  "Great Astronomers",
+  1895,
+  "Isbister",
+  2298,
+);
+const ballHeavens = source(
+  "Robert S. Ball",
+  "The Story of the Heavens",
+  1885,
+  "Cassell",
+  27378,
+);
+const james = source(
+  "William James",
+  "Talks to Teachers on Psychology",
+  1899,
+  "Henry Holt",
+  16287,
+);
+const chopin = source("Kate Chopin", "The Awakening", 1899, "Herbert S. Stone", 160);
+const cather = source("Willa Cather", "My Ántonia", 1918, "Houghton Mifflin", 242);
+const melville = source(
+  "Herman Melville",
+  "Moby-Dick",
+  1851,
+  "Harper and Brothers",
+  2701,
+);
+const darwinExpression = source(
+  "Charles Darwin",
+  "The Expression of the Emotions in Man and Animals",
+  1872,
+  "John Murray",
+  1227,
+);
+const fabreSpider = source(
+  "J. Henri Fabre, translated by Alexander Teixeira de Mattos",
+  "The Life of the Spider",
+  1912,
+  "Dodd, Mead",
+  1887,
+);
+const fabreBees = source(
+  "J. Henri Fabre, translated by Alexander Teixeira de Mattos",
+  "Bramble-Bees and Others",
+  1915,
+  "Dodd, Mead",
+  3421,
+);
+const maeterlinck = source(
+  "Maurice Maeterlinck, translated by Alfred Sutro",
+  "The Life of the Bee",
+  1901,
+  "Dodd, Mead",
+  4511,
+);
+const whitman = source("Walt Whitman", "Leaves of Grass", 1892, "David McKay", 1322);
+const dickinson = source("Emily Dickinson", "Poems", 1890, "Roberts Brothers", 2678);
+
 export const passages = [
   {
     id: "tp-p-muir-hitched",
@@ -718,5 +780,159 @@ export const passages = [
       "The following text is from Charles Darwin's 1881 book The Formation of Vegetable Mould, through the Action of Worms.",
     text: "In this table we see that castings which had been ejected at the mouth of the same burrow, and which in most cases appeared fresh and always retained their vermiform configuration, generally exceeded an ounce in weight after being dried, and sometimes nearly equalled a quarter of a pound.",
     source: darwin,
+  },
+  {
+    id: "tp-p-galileo-moons",
+    intro:
+      "The following text is from Robert Ball's 1895 book Great Astronomers. Ball is describing what Galileo saw when he first turned a telescope on the sky.",
+    text: "But the greatest discovery made by the telescope in these early days, perhaps, indeed, the greatest discovery that the telescope has ever accomplished, was the detection of the system of four satellites revolving around the great planet Jupiter. This phenomenon was so wholly unexpected by Galileo that, at first, he could hardly believe his eyes. However, the reality of the existence of a system of four moons attending the great planet was soon established beyond all question.",
+    source: ballAstronomers,
+  },
+  {
+    id: "tp-p-james-nonplussed",
+    intro:
+      "The following text is from William James's 1899 book Talks to Teachers on Psychology.",
+    text: "An 'uneducated' person is one who is nonplussed by all but the most habitual situations. On the contrary, one who is educated is able practically to extricate himself, by means of the examples with which his memory is stored and of the abstract conceptions which he has acquired, from circumstances in which he never was placed before.",
+    source: james,
+  },
+  {
+    id: "tp-p-ptolemy",
+    intro: "The following text is from Robert Ball's 1895 book Great Astronomers.",
+    text: "Ptolemy is, without doubt, the greatest figure in ancient astronomy. He gathered up the wisdom of the philosophers who had preceded him. He incorporated this with the results of his own observations, and illumined it with his theories. His speculations, even when they were, as we now know, quite erroneous, had such an astonishing verisimilitude to the actual facts of nature that they commanded universal assent. Even in these modern days we not unfrequently find lovers of paradox who maintain that Ptolemy's doctrines not only seem true, but actually are true.",
+    source: ballAstronomers,
+  },
+  {
+    id: "tp-p-chopin-boys",
+    intro: "The following text is from Kate Chopin's 1899 novel The Awakening.",
+    text: "If one of the little Pontellier boys took a tumble whilst at play, he was not apt to rush crying to his mother's arms for comfort; he would more likely pick himself up, wipe the water out of his eyes and the sand out of his mouth, and go on playing. Tots as they were, they pulled together and stood their ground in childish battles with doubled fists and uplifted voices, which usually prevailed against the other mother-tots.",
+    source: chopin,
+  },
+  {
+    id: "tp-p-cather-hedge",
+    intro:
+      "The following text is from Willa Cather's 1918 novel My Ántonia. The narrator, a boy, is seeing his grandparents' Nebraska farm for the first time.",
+    text: "North of the house, inside the ploughed fire-breaks, grew a thick-set strip of box-elder trees, low and bushy, their leaves already turning yellow. This hedge was nearly a quarter of a mile long, but I had to look very hard to see it at all. The little trees were insignificant against the grass. It seemed as if the grass were about to run over them, and over the plum-patch behind the sod chicken-house.",
+    source: cather,
+  },
+  {
+    id: "tp-p-ball-rectangle",
+    intro: "The following text is from Robert Ball's 1885 book The Story of the Heavens.",
+    text: "The next fine night try to count how many stars are visible within that rectangle. On a very fine night, without a moon, perhaps a dozen might be perceived, or even more, according to the keenness of the eyesight. But when the opera-glass is directed to the same part of the constellation an astonishing sight is witnessed. A hundred stars can now be seen with the greatest ease.",
+    source: ballHeavens,
+  },
+  {
+    id: "tp-p-galileo-sceptics",
+    intro:
+      "The following text is from Robert Ball's 1895 book Great Astronomers. Galileo has just announced that he has seen four moons circling Jupiter.",
+    text: "Of course there were, as usual, a few incredulous people who refused to believe the assertion that four more moving bodies had to be added to the planetary system. They scoffed at the notion; they said the satellites may have been in the telescope, but that they were not in the sky. One sceptical philosopher is reported to have affirmed, that even if he saw the moons of Jupiter himself he would not believe in them, as their existence was contrary to the principles of common-sense!",
+    source: ballAstronomers,
+  },
+  {
+    id: "tp-p-cather-afternoons",
+    intro:
+      "The following text is from Willa Cather's 1918 novel My Ántonia. The narrator is remembering his childhood in Nebraska.",
+    text: "All those fall afternoons were the same, but I never got used to them. As far as we could see, the miles of copper-red grass were drenched in sunlight that was stronger and fiercer than at any other time of the day. The blond cornfields were red gold, the haystacks turned rosy and threw long shadows. The whole prairie was like the bush that burned with fire and was not consumed. That hour always had the exultation of victory, of triumphant ending, like a hero's death—heroes who died young and gloriously. It was a sudden transfiguration, a lifting-up of day.",
+    source: cather,
+  },
+  {
+    id: "tp-p-melville-city",
+    intro:
+      "The following text is from Herman Melville's 1851 novel Moby-Dick. The narrator is describing Manhattan.",
+    text: "Circumambulate the city of a dreamy Sabbath afternoon. Go from Corlears Hook to Coenties Slip, and from thence, by Whitehall, northward. What do you see?—Posted like silent sentinels all around the town, stand thousands upon thousands of mortal men fixed in ocean reveries. Some leaning against the spiles; some seated upon the pier-heads; some looking over the bulwarks of ships from China; some high aloft in the rigging, as if striving to get a still better seaward peep. But these are all landsmen; of week days pent up in lath and plaster—tied to counters, nailed to benches, clinched to desks. How then is this? Are the green fields gone? What do they here?",
+    source: melville,
+  },
+  {
+    id: "tp-p-kepler-tycho",
+    intro:
+      "The following text is from Robert Ball's 1895 book Great Astronomers. The astronomer Johannes Kepler had been working as an assistant to Tycho Brahe.",
+    text: "On Tycho's death, which occurred soon after, an opening presented itself which gave Kepler the opportunity his genius demanded. He was appointed to succeed Tycho in the position of imperial mathematician. But a far more important point, both for Kepler and for science, was that to him was confided the use of Tycho's observations. It was, indeed, by the discussion of Tycho's results that Kepler was enabled to make the discoveries which form such an important part of astronomical history.",
+    source: ballAstronomers,
+  },
+  {
+    id: "tp-p-darwin-kitten",
+    intro:
+      "The following text is from Charles Darwin's 1872 book The Expression of the Emotions in Man and Animals.",
+    text: "It is well known that cats dislike wetting their feet, owing, it is probable, to their having aboriginally inhabited the dry country of Egypt; and when they wet their feet they shake them violently. My daughter poured some water into a glass close to the head of a kitten; and it immediately shook its feet in the usual manner; so that here we have an habitual movement falsely excited by an associated sound instead of by the sense of touch.",
+    source: darwinExpression,
+  },
+  {
+    id: "tp-p-cather-eyes",
+    intro:
+      "The following text is from Willa Cather's 1918 novel My Ántonia. The narrator and his new neighbors, Ántonia and Yulka, do not yet share a language.",
+    text: "We sat down and made a nest in the long red grass. Yulka curled up like a baby rabbit and played with a grasshopper. Antonia pointed up to the sky and questioned me with her glance. I gave her the word, but she was not satisfied and pointed to my eyes. I told her, and she repeated the word, making it sound like 'ice.' She pointed up to the sky, then to my eyes, then back to the sky, with movements so quick and impulsive that she distracted me, and I had no idea what she wanted. She got up on her knees and wrung her hands. She pointed to her own eyes and shook her head, then to mine and to the sky, nodding violently.",
+    source: cather,
+  },
+  {
+    id: "tp-p-fabre-locust",
+    intro:
+      "The following text is from J. Henri Fabre's The Life of the Spider, translated by Alexander Teixeira de Mattos in 1912.",
+    text: "The Locust in particular, the fiery Locust, who releases the spring of his long shanks at random, often falls into the trap. One imagines that his strength ought to frighten the Spider; the kick of his spurred levers should enable him to make a hole, then and there, in the web and to get away. But not at all. If he does not free himself at the first effort, the Locust is lost.",
+    source: fabreSpider,
+  },
+  {
+    id: "tp-p-cather-road",
+    intro: "The following text is from Willa Cather's 1918 novel My Ántonia.",
+    text: "I could hardly wait to see what lay beyond that cornfield; but there was only red grass like ours, and nothing else, though from the high wagon-seat one could look off a long way. The road ran about like a wild thing, avoiding the deep draws, crossing them where they were wide and shallow. And all along it, wherever it looped or ran, the sunflowers grew; some of them were as big as little trees, with great rough leaves and many branches which bore dozens of blossoms. They made a gold ribbon across the prairie.",
+    source: cather,
+  },
+  {
+    id: "tp-p-fabre-zigzag",
+    intro:
+      "The following text is from J. Henri Fabre's The Life of the Spider, translated by Alexander Teixeira de Mattos in 1912. Some spiders finish a web by adding a thick zigzag of silk near its center.",
+    text: "That the Spider feels satisfied when, after passing and repassing from spoke to spoke, she finishes her spiral, is beyond a doubt: the work achieved ensures her food for a few days to come. But, in this particular case, the vanity of the spinstress has naught to say to the matter: the strong silk zigzag is added to impart greater firmness to the web.",
+    source: fabreSpider,
+  },
+  {
+    id: "tp-p-maeterlinck-winters",
+    intro:
+      "The following text is from Maurice Maeterlinck's 1901 book The Life of the Bee, translated by Alfred Sutro. Maeterlinck is discussing hives that send out several new swarms in a single season.",
+    text: "Such extraordinary multiplication is above all noticeable after disastrous winters; and one might almost believe that the bees, forever in touch with the secret desires of nature, are conscious of the dangers that menace their race. But at ordinary times this fever will rarely occur in a strong and well-governed hive. There are many that swarm only once; and some, indeed, not at all.",
+    source: maeterlinck,
+  },
+  {
+    id: "tp-p-copernicus-ship",
+    intro: "The following text is from Robert Ball's 1895 book Great Astronomers.",
+    text: "Copernicus shows clearly how the observed phenomena could be accounted for just as completely by a rotation of the earth as by a rotation of the heavens. He alludes to the fact that, to those on board a vessel which is moving through smooth water, the vessel itself appears to be at rest, while the objects on shore seem to be moving past. If, therefore, the earth were rotating uniformly, we dwellers upon the earth, oblivious of our own movement, would wrongly attribute to the stars the displacement which was actually the consequence of our own motion.",
+    source: ballAstronomers,
+  },
+  {
+    id: "tp-p-ball-swallow",
+    intro: "The following text is from Robert Ball's 1885 book The Story of the Heavens.",
+    text: "In all directions the sun pours forth, with the most prodigal liberality, its torrents of light and of heat. The earth can only grasp the merest fraction, less than the 2,000,000,000th part of the whole. Our fellow planets and the moon also intercept a trifle; but how small is the portion of the mighty flood which they can utilise! The sip that a flying swallow takes from a river is as far from exhausting the water in the river as are the planets from using all the heat which streams from the sun.",
+    source: ballHeavens,
+  },
+  {
+    id: "tp-p-maeterlinck-mistakes",
+    intro:
+      "Text 1 is from Maurice Maeterlinck's 1901 book The Life of the Bee, translated by Alfred Sutro. Reaumur was an earlier naturalist.",
+    text: 'The bees, however, are not infallible, nor does their certainty appear mechanical. They will commit grave errors at times, when circumstances present unusual difficulty. They will often leave too much space, or too little, between the combs. This they will remedy as best they can, either by giving an oblique twist to the comb that too nearly approaches the other, or by introducing an irregular comb into the gap. "The bees sometimes make mistakes," Reaumur remarks on this subject, "and herein we may find yet another fact which appears to prove that they reason."',
+    source: maeterlinck,
+  },
+  {
+    id: "tp-p-fabre-barricades",
+    intro:
+      "Text 2 is from J. Henri Fabre's Bramble-Bees and Others, translated by Alexander Teixeira de Mattos in 1915. The Megachile is a kind of bee that seals its nest with pieces of leaves.",
+    text: "The long and useless barricades then belong to the last hours of the Megachile's life, when the eggs are all laid; the mother, whose ovaries are exhausted, persists in building. Her instinct is to cut out and heap up pieces of leaves; obeying this impulse, she cuts out and heaps up even when the supreme reason for this labour ceases. The eggs are no longer there, but some strength remains; and that strength is expended as the safety of the species demanded in the beginning. The wheels of action go on turning in the absence of the motives for action; they continue their movement as though by a sort of acquired velocity. What clearer proof can we hope to find of the unconsciousness of the animal stimulated by instinct?",
+    source: fabreBees,
+  },
+  {
+    id: "tp-p-whitman-astronomer",
+    intro:
+      "Text 1 is a poem by Walt Whitman, as printed in the 1892 edition of Leaves of Grass.",
+    text: "When I heard the learn'd astronomer,\nWhen the proofs, the figures, were ranged in columns before me,\nWhen I was shown the charts and diagrams, to add, divide, and measure them,\nWhen I sitting heard the astronomer where he lectured with much applause in the lecture-room,\nHow soon unaccountable I became tired and sick,\nTill rising and gliding out I wander'd off by myself,\nIn the mystical moist night-air, and from time to time,\nLook'd up in perfect silence at the stars.",
+    source: whitman,
+  },
+  {
+    id: "tp-p-ball-venus",
+    intro:
+      "Text 2 is from Robert Ball's 1885 book The Story of the Heavens. Ball is describing the planet Venus.",
+    text: "Who has not been delighted with the view of this glorious object? It is not to be seen at all times. For months together the star of evening is hidden from mortal gaze. Its beauties are even enhanced by the caprice and the uncertainty which attend its appearance. We do not say that there is any caprice in the movements of Venus, as known to those who diligently consult their almanacs. The movements of the lovely planet are there prescribed with a prosaic detail hardly in harmony with the character usually ascribed to the Goddess of Love. But to those who do not devote particular attention to the stars, the very unexpectedness of its appearance is one of its greatest charms.",
+    source: ballHeavens,
+  },
+  {
+    id: "tp-p-dickinson-success",
+    intro: "The following text is a poem by Emily Dickinson, published in 1890.",
+    text: "Success is counted sweetest\nBy those who ne'er succeed.\nTo comprehend a nectar\nRequires sorest need.\n\nNot one of all the purple host\nWho took the flag to-day\nCan tell the definition,\nSo clear, of victory,\n\nAs he, defeated, dying,\nOn whose forbidden ear\nThe distant strains of triumph\nBreak, agonized and clear!",
+    source: dickinson,
   },
 ];

@@ -176,6 +176,7 @@ export function createFullTest({
       moduleIndex,
       mix,
       exclude: sectionModules.flatMap((record) => record.ids),
+      seen: progress.value.items,
     });
     if (!ids) {
       notice = "There are not enough questions to build this module.";

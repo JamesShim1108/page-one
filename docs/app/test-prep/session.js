@@ -174,7 +174,10 @@ export function createTestPrepSession({
   };
 
   function startModule() {
-    ids = drawModule(items, test, scope.section) || [];
+    ids =
+      drawModule(items, test, scope.section, Math.random, {
+        seen: progress.value.items,
+      }) || [];
     index = 0;
     responses = {};
     flags = new Set();

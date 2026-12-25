@@ -4,15 +4,19 @@ A separate section at `#/test-prep` for PSAT 8/9, PSAT 10, PSAT/NMSQT, and SAT. 
 
 ## Pages
 
-| Route                                             | Page                                                     |
-| ------------------------------------------------- | -------------------------------------------------------- |
-| `#/test-prep`                                     | Test selection: four cards                               |
-| `#/test-prep/<test>`                              | One test's sections, domains, skills, and item counts    |
-| `#/test-practice/<test>?skill=<id>`               | Skill practice, one item at a time, with feedback        |
-| `#/test-practice/<test>?domain=<id>`              | Domain practice                                          |
-| `#/test-practice/<test>?section=<rw or math>`     | Every item in a section                                  |
-| `#/test-practice/<test>?section=<id>&mode=module` | Timed module, scored at the end with a practice estimate |
-| `#/test-practice/<test>?mode=full`                | Full-length adaptive practice test                       |
+| Route                                             | Page                                                         |
+| ------------------------------------------------- | ------------------------------------------------------------ |
+| `#/test-prep`                                     | Test selection: four cards                                   |
+| `#/test-prep/<test>`                              | One test's sections, domains, skills, and item counts        |
+| `#/test-practice/<test>?skill=<id>`               | Skill practice, one item at a time, with feedback            |
+| `#/test-practice/<test>?domain=<id>`              | Domain practice                                              |
+| `#/test-practice/<test>?section=<rw or math>`     | Every item in a section                                      |
+| `#/test-practice/<test>?section=<id>&mode=module` | Timed module, scored at the end with a practice estimate     |
+| `#/test-practice/<test>?mode=full`                | Full-length adaptive practice test                           |
+| `#/test-practice/<test>?mode=smart`               | Mixed set of 10 (`size=5` or `20`, optional `section`)       |
+| `#/test-practice/<test>?mode=missed`              | Questions last answered incorrectly                          |
+| `#/test-practice/<test>?skill=<id>&mode=endless`  | Generated math questions for one skill                       |
+| `#/test-skill/<test>?skill=<id>`                  | Skill guide: spot it, three moves, trap, worked example, lab |
 
 Test IDs are `psat89`, `psat10`, `psatnmsqt`, and `sat`. Practice and single modules keep answers in the open tab only. The full-length test saves its progress in the browser (`localStorage`, key `page-one:test-prep:full:<test>`), pauses the timer while the page is closed, and offers to resume.
 
@@ -36,6 +40,31 @@ Test IDs are `psat89`, `psat10`, `psatnmsqt`, and `sat`. Practice and single mod
 | Styles                                          | `docs/styles/test-prep.css`             |
 
 The build writes `docs/generated/test-prep/index.json` and one bank per section in `docs/generated/test-prep/banks/`. Item files are read in filename order, which is also the order the bank checks use.
+
+## Study system
+
+Saved answers feed a skill map and decide what comes next. Everything stays in this browser (`localStorage`, key `page-one:test-prep:progress`); generated questions count toward a skill but are never scheduled, because that exact question does not return.
+
+| Idea                 | What the site does                                                                                                                        | Source                                                                                                                   |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Retrieval practice   | Levels come only from answered questions, never from reading                                                                              | [Dunlosky et al., 2013](https://scholars.duke.edu/publication/954654)                                                    |
+| Spacing              | Reviews after 1, 3, 7, 16, then 35 days; a miss returns the same day; no gap is longer than a fifth of the time left before the test date | [Cepeda et al., 2008](https://pubmed.ncbi.nlm.nih.gov/19076480/)                                                         |
+| Interleaving         | A mixed set never puts two questions on one skill side by side when it can avoid it                                                       | [Rohrer et al., 2020](https://ies.ed.gov/ncee/wwc/Study/88770)                                                           |
+| Worked examples      | Each guide steps through one solved question, and the student chooses every move                                                          | [MIT Open Learning](https://openlearning.mit.edu/mit-faculty/research-based-learning-findings/worked-and-faded-examples) |
+| Honest self-checking | “I’m guessing” keeps a lucky answer from counting as mastery; a miss asks what happened                                                   | Page One's own design                                                                                                    |
+
+These effects are averages, not promises. A 2024 review notes that none of them [always helps](https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551).
+
+| Change                                         | File                               |
+| ---------------------------------------------- | ---------------------------------- |
+| Review gaps, levels, miss reasons              | `docs/app/test-prep/progress.js`   |
+| What goes in a mixed set                       | `docs/app/test-prep/smart-set.js`  |
+| Math question templates                        | `docs/app/test-prep/generators.js` |
+| Hands-on labs                                  | `docs/app/test-prep/labs.js`       |
+| Guide text and worked examples (one per skill) | `docs/content/test-prep/guides.js` |
+| Guide page                                     | `docs/app/test-prep/skill.js`      |
+
+A math template returns a stem, a key, wrong answers built from named mistakes, and a `proof`, a second route to the key. `npm test` builds 250 questions from every template and fails if any proof disagrees.
 
 ## Hierarchy
 
