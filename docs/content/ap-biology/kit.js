@@ -24,6 +24,11 @@ const kit = courseKit({
     2.8: "Mechanisms of Transport",
     2.9: "Cell Compartmentalization",
     "2.10": "Origins of Cell Compartmentalization",
+    3.1: "Enzymes",
+    3.2: "Environmental Impacts on Enzyme Function",
+    3.3: "Cellular Energy",
+    3.4: "Photosynthesis",
+    3.5: "Cellular Respiration",
   },
   frqStyle: {
     exam: "AP Biology",

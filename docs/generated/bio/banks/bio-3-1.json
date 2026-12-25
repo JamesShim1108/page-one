@@ -1,0 +1,515 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-3-1",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Enzymes",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Your cells do in a thousandth of a second what would take years without help."
+  },
+  "framework": null,
+  "contentRevision": "6223530e52b63827",
+  "questions": [
+    {
+      "id": "bio-3-1-q01",
+      "topicId": "bio-3-1",
+      "concept": "hill",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "How does an enzyme speed up a reaction?",
+      "choices": [
+        "It adds energy to the substrate.",
+        "It raises the temperature of the cell.",
+        "It lowers the activation energy.",
+        "It makes the products hold less energy."
+      ],
+      "correctAnswer": 2,
+      "explanation": "With a lower hill to climb, more molecules can react each second.",
+      "choiceExplanations": [
+        "Enzymes do not supply energy.",
+        "The temperature does not change.",
+        "With a lower hill to climb, more molecules can react each second.",
+        "The energy of the products stays the same."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think about what has to happen before a reaction can start.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-1-q02",
+      "topicId": "bio-3-1",
+      "concept": "fit",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Where does a substrate bind to an enzyme?",
+      "choices": [
+        "At the active site",
+        "At any amino acid on the surface",
+        "At the end of the protein chain",
+        "At the peptide bonds"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The site has a shape and charge that match the substrate.",
+      "choiceExplanations": [
+        "The site has a shape and charge that match the substrate.",
+        "Only one region has the right shape and charge.",
+        "The position in the chain is not what matters. The folded shape is.",
+        "These hold the enzyme’s own amino acids together."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "It is a pocket.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-1-q03",
+      "topicId": "bio-3-1",
+      "concept": "check",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What happens to an enzyme after it has released its products?",
+      "choices": [
+        "It is broken down into amino acids.",
+        "It becomes part of the products.",
+        "It turns into the substrate.",
+        "It can bind another substrate."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A catalyst comes out of the reaction unchanged.",
+      "choiceExplanations": [
+        "It is not used up in the reaction.",
+        "The products come from the substrate.",
+        "Enzyme and substrate are different molecules.",
+        "A catalyst comes out of the reaction unchanged."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Why does a cell need only a little of each enzyme?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-1-q04",
+      "topicId": "bio-3-1",
+      "concept": "hill",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which statement do the data best support?",
+      "choices": [
+        "The enzyme made the reaction release more energy.",
+        "The enzyme lowered only the activation energy.",
+        "The enzyme lowered both the activation energy and the energy released.",
+        "The enzyme turned the reaction into one that needs energy."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The activation energy fell from 75 to 25, and the energy released stayed at 20.",
+      "choiceExplanations": [
+        "It is 20 in both rows.",
+        "The activation energy fell from 75 to 25, and the energy released stayed at 20.",
+        "Only one of these changed.",
+        "It still releases 20 kJ/mol."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare the two rows, one column at a time.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "One reaction, with and without an enzyme (made up for practice)",
+          "columns": [
+            "Condition",
+            "Activation energy (kJ/mol)",
+            "Energy released (kJ/mol)",
+            "Rate (relative)"
+          ],
+          "rows": [
+            [
+              "No enzyme",
+              "75",
+              "20",
+              "1"
+            ],
+            [
+              "With enzyme",
+              "25",
+              "20",
+              "1,000,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-3-1-q05",
+      "topicId": "bio-3-1",
+      "concept": "fit",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "The active site of an enzyme has several negatively charged R groups. Which substrate is most likely to bind there?",
+      "choices": [
+        "One with a positive charge in the right place",
+        "One with a negative charge in the right place",
+        "One that is entirely nonpolar",
+        "One that is much larger than the site"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Opposite charges attract, and the shape has to match as well.",
+      "choiceExplanations": [
+        "Opposite charges attract, and the shape has to match as well.",
+        "Like charges repel each other.",
+        "It would not be drawn to a charged site.",
+        "It would not fit."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Shape is only half of the match.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-1-q06",
+      "topicId": "bio-3-1",
+      "concept": "fit",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What does “induced fit” mean?",
+      "choices": [
+        "The substrate is cut until it fits.",
+        "The enzyme is stiff, like a lock.",
+        "The cell chooses which enzyme to make.",
+        "The enzyme shifts its shape as the substrate binds."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The active site closes a little around the substrate, as a glove does around a hand.",
+      "choiceExplanations": [
+        "The substrate reacts after it has bound.",
+        "This is the older picture. The enzyme moves.",
+        "This is about controlling genes.",
+        "The active site closes a little around the substrate, as a glove does around a hand."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What moves when the two meet?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-1-q07",
+      "topicId": "bio-3-1",
+      "concept": "check",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A mutation changes one amino acid that is far from the active site, and the enzyme stops working. What is the best explanation?",
+      "choices": [
+        "Every amino acid in an enzyme touches the substrate.",
+        "A mutation always destroys the whole protein.",
+        "The change altered how the protein folds, and so the shape of the active site.",
+        "The enzyme now makes the reaction release less energy."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The active site is made by the folding of the whole chain. A change in one place can move parts that are far away.",
+      "choiceExplanations": [
+        "Only a few do.",
+        "Many mutations have little effect.",
+        "The active site is made by the folding of the whole chain. A change in one place can move parts that are far away.",
+        "Enzymes do not change the energy released."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What decides the shape of the active site?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-1-q08",
+      "topicId": "bio-3-1",
+      "concept": "hill",
+      "difficulty": "hard",
+      "skill": "questions-and-methods",
+      "prompt": "A student wants to show that an enzyme, and not something else in a cell extract, speeds up a reaction. Which control is best?",
+      "choices": [
+        "The same extract, boiled first and then cooled",
+        "The same extract at a higher temperature",
+        "The substrate with no extract, in another color of tube",
+        "Twice as much of the same extract"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Boiling destroys the enzyme’s shape and leaves most other substances in place. If the boiled extract does not work, the enzyme is the likely cause.",
+      "choiceExplanations": [
+        "Boiling destroys the enzyme’s shape and leaves most other substances in place. If the boiled extract does not work, the enzyme is the likely cause.",
+        "This tests the effect of temperature.",
+        "This changes two things and does not test the enzyme.",
+        "This tests the amount and does not separate the enzyme from the rest."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How could you remove only the enzyme’s activity?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-3-1-quick",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "topicId": "bio-3-1",
+      "title": "Topic 3.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-3-1-q01",
+        "bio-3-1-q02",
+        "bio-3-1-q03"
+      ]
+    },
+    {
+      "id": "bio-3-1-quiz",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "topicId": "bio-3-1",
+      "title": "Enzymes topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-3-1-q04",
+        "bio-3-1-q05",
+        "bio-3-1-q06",
+        "bio-3-1-q07",
+        "bio-3-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "hill": {
+      "id": "hill",
+      "title": "Lower the hill.",
+      "section": "hill",
+      "topicId": "bio-3-1"
+    },
+    "fit": {
+      "id": "fit",
+      "title": "A place that fits.",
+      "section": "fit",
+      "topicId": "bio-3-1"
+    },
+    "check": {
+      "id": "check",
+      "title": "True of enzymes, or not?",
+      "section": "check",
+      "topicId": "bio-3-1"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,320 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "bio-3-frq-2",
+    "version": 1,
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "exerciseType": "frq",
+    "promptTitle": "Free response · Short question · 4 points",
+    "instructions": "A calculator is allowed. Allow about 25 minutes for a long question and 10 for a short one. Write in complete sentences.",
+    "note": "Original practice question in the AP Biology free-response format (4 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Read the verb",
+        "text": "Identify needs a short answer. Describe needs details. Explain needs a reason. Justify needs evidence and reasoning."
+      },
+      {
+        "label": "Name it",
+        "text": "Say which bond, part, or molecule you mean. “It breaks down” is too vague to score."
+      },
+      {
+        "label": "Go from structure to function",
+        "text": "Link each change in structure to what the molecule or cell can no longer do."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Describe the normal role of the proton gradient across the inner membrane of a mitochondrion.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-3-5",
+            "sectionId": "chain",
+            "label": "The electron transport chain"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Explain why a person who has taken DNP makes less ATP from the same amount of food.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-3-5",
+            "sectionId": "chain",
+            "label": "The electron transport chain"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Predict the effect of DNP on the person’s body temperature.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-3-5",
+            "sectionId": "chain",
+            "label": "The electron transport chain"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Justify your prediction.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-3-5",
+            "sectionId": "chain",
+            "label": "The electron transport chain"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Role",
+        "points": 1,
+        "guidance": "Earn the point for saying that protons flow down the gradient through ATP synthase, and this drives the making of ATP."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Explanation",
+        "points": 1,
+        "guidance": "Earn the point for saying that the gradient is reduced, so fewer protons pass through ATP synthase."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Prediction",
+        "points": 1,
+        "guidance": "Earn the point for saying that it will rise."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Justification",
+        "points": 1,
+        "guidance": "Earn the point for saying that energy that would have been stored in ATP is released as heat."
+      }
+    ],
+    "modelResponse": "(a) Protons are more concentrated outside the matrix. They flow back in through ATP synthase, and the flow provides the energy to make ATP from ADP and phosphate.\n\n(b) DNP lets protons go back into the matrix by another route. The gradient becomes weaker, and fewer protons pass through ATP synthase, so less ATP is made for each glucose.\n\n(c) The person’s body temperature will rise.\n\n(d) The electron transport chain keeps running and releasing energy from food. Because the energy of the gradient is not stored in ATP, it is released as heat. This overheating is what made the drug deadly.",
+    "alternateModel": "In (d), you can compare DNP with the protein that hibernating animals use to stay warm. Both let protons pass without making ATP. The animal can control its protein, and a person cannot control the drug.",
+    "commonErrors": [
+      "Saying that DNP stops the electron transport chain. It does the reverse: the chain runs faster.",
+      "Saying that ATP synthase pumps protons. In a mitochondrion, protons flow through it down their gradient.",
+      "Predicting a temperature in (c) with no link to energy in (d)."
+    ],
+    "title": "A leaky membrane",
+    "headline": "Follow the effect of a lost gradient through a mitochondrion.",
+    "prompt": "In the 1930s, some people took a drug called DNP to lose weight. DNP carries protons across the inner membrane of a mitochondrion, so that they do not pass through ATP synthase. The drug was banned after it caused deaths."
+  }
+}

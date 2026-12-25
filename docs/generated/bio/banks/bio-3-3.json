@@ -1,0 +1,522 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-3-3",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Cellular Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "You are a very tidy thing in an untidy universe, and it costs you lunch every day."
+  },
+  "framework": null,
+  "contentRevision": "6d8d14384d9b1555",
+  "questions": [
+    {
+      "id": "bio-3-3-q01",
+      "topicId": "bio-3-3",
+      "concept": "order-costs",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Why does a living cell need a constant supply of energy?",
+      "choices": [
+        "To stay organized and do work",
+        "To keep its reactions from ever starting",
+        "To turn all of its proteins into heat",
+        "To make energy out of nothing"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Order is lost unless energy keeps coming in.",
+      "choiceExplanations": [
+        "Order is lost unless energy keeps coming in.",
+        "A cell depends on its reactions.",
+        "Heat is given off, and it is not the aim.",
+        "Energy cannot be created."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What happens to a room that nobody tidies?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-3-q02",
+      "topicId": "bio-3-3",
+      "concept": "coupling",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What happens when ATP becomes ADP?",
+      "choices": [
+        "A phosphate is added, and energy is stored.",
+        "A sugar is removed, and energy is stored.",
+        "A phosphate is removed, and energy is released.",
+        "An amino acid is removed, and energy is released."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The cell uses this energy to do work.",
+      "choiceExplanations": [
+        "This is how ATP is made.",
+        "The sugar stays in place.",
+        "The cell uses this energy to do work.",
+        "ATP has no amino acids."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The T stands for three, and the D stands for two.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-3-q03",
+      "topicId": "bio-3-3",
+      "concept": "pathways",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "In a metabolic pathway, what usually becomes of the product of one step?",
+      "choices": [
+        "It leaves the cell as waste.",
+        "It becomes the enzyme for the next step.",
+        "It turns back into the first reactant.",
+        "It is the reactant for the next step."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The steps form a chain.",
+      "choiceExplanations": [
+        "This may happen at the end of a pathway.",
+        "Enzymes are proteins that are made separately.",
+        "A pathway leads onward.",
+        "The steps form a chain."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think of an assembly line.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-3-q04",
+      "topicId": "bio-3-3",
+      "concept": "coupling",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Joining two amino acids needs energy. How can a cell make this happen?",
+      "choices": [
+        "By waiting until the amino acids gain energy by themselves",
+        "By linking it to the breakdown of ATP",
+        "By using an enzyme that supplies the energy",
+        "By linking it to another reaction that needs energy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ATP breakdown releases more energy than the joining needs, so the two together can go forward.",
+      "choiceExplanations": [
+        "Reactions that need energy do not go forward this way.",
+        "ATP breakdown releases more energy than the joining needs, so the two together can go forward.",
+        "Enzymes lower the activation energy and do not supply energy.",
+        "Two costs do not make a payment."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What kind of reaction could pay for it?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-3-q05",
+      "topicId": "bio-3-3",
+      "concept": "pathways",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which enzyme is most likely missing in the mutant cells?",
+      "choices": [
+        "The one that changes W to X",
+        "The one that changes Y to Z",
+        "The one that changes Z to W",
+        "The one that changes X to Y"
+      ],
+      "correctAnswer": 3,
+      "explanation": "X builds up to 95, and there is no Y or Z. The line is blocked right after X.",
+      "choiceExplanations": [
+        "Plenty of X is made.",
+        "Y would build up, and there is none.",
+        "This is not a step in the pathway.",
+        "X builds up to 95, and there is no Y or Z. The line is blocked right after X."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find where the material piles up.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Amounts of the molecules in a pathway W → X → Y → Z in normal cells and in mutant cells (relative, made up for practice)",
+          "columns": [
+            "Molecule",
+            "Normal",
+            "Mutant"
+          ],
+          "rows": [
+            [
+              "W",
+              "10",
+              "11"
+            ],
+            [
+              "X",
+              "8",
+              "95"
+            ],
+            [
+              "Y",
+              "9",
+              "0"
+            ],
+            [
+              "Z",
+              "50",
+              "0"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-3-3-q06",
+      "topicId": "bio-3-3",
+      "concept": "order-costs",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A student says, “Living things become more ordered as they grow, so they break the laws of energy.” What is the best response?",
+      "choices": [
+        "The student is right, and life cannot be explained by science.",
+        "The student is wrong, because living things do not become more ordered.",
+        "The student is wrong, because living things take in energy.",
+        "The student is right, but only about organisms that eat other organisms."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The order inside is paid for by energy from outside, and the surroundings become more disordered.",
+      "choiceExplanations": [
+        "Life obeys the same laws as everything else.",
+        "They do build ordered structures.",
+        "The order inside is paid for by energy from outside, and the surroundings become more disordered.",
+        "The laws hold for all organisms."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Is a living thing cut off from its surroundings?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-3-q07",
+      "topicId": "bio-3-3",
+      "concept": "pathways",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Glycolysis takes place in the cytosol, needs no oxygen, and is found in nearly all organisms. What does this suggest?",
+      "choices": [
+        "It arose very early, before the major groups of life split apart.",
+        "It arose recently and spread as animals moved to new places.",
+        "It arose separately in each group because all cells need oxygen.",
+        "It arose in mitochondria and moved to the cytosol later."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A trait that is shared by all groups was probably present in their common ancestor. Early Earth had little oxygen, which also fits.",
+      "choiceExplanations": [
+        "A trait that is shared by all groups was probably present in their common ancestor. Early Earth had little oxygen, which also fits.",
+        "It is found in bacteria and archaea, which are ancient groups.",
+        "It does not use oxygen.",
+        "Many organisms that have it have no mitochondria."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "When could all of these organisms have gotten the same pathway?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-3-q08",
+      "topicId": "bio-3-3",
+      "concept": "coupling",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Reaction 1 needs 14 units of energy. Reaction 2 releases 31 units. If a cell couples them, what happens to the energy?",
+      "choices": [
+        "45 units are released, because the two amounts add.",
+        "All 31 units are stored in the product of reaction 1.",
+        "17 more units have to be supplied before either can go.",
+        "17 units are left over, and much of this is lost as heat."
+      ],
+      "correctAnswer": 3,
+      "explanation": "31 − 14 = 17. Because energy is left over, the pair can go forward.",
+      "choiceExplanations": [
+        "One reaction uses energy that the other releases.",
+        "Only 14 are needed there.",
+        "Reaction 2 releases more than enough.",
+        "31 − 14 = 17. Because energy is left over, the pair can go forward."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Subtract the cost from the payment.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-3-3-quick",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "topicId": "bio-3-3",
+      "title": "Topic 3.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-3-3-q01",
+        "bio-3-3-q02",
+        "bio-3-3-q03"
+      ]
+    },
+    {
+      "id": "bio-3-3-quiz",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "topicId": "bio-3-3",
+      "title": "Cellular Energy topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-3-3-q04",
+        "bio-3-3-q05",
+        "bio-3-3-q06",
+        "bio-3-3-q07",
+        "bio-3-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "order-costs": {
+      "id": "order-costs",
+      "title": "Order costs energy.",
+      "section": "order-costs",
+      "topicId": "bio-3-3"
+    },
+    "coupling": {
+      "id": "coupling",
+      "title": "Let one reaction pay for another.",
+      "section": "coupling",
+      "topicId": "bio-3-3"
+    },
+    "pathways": {
+      "id": "pathways",
+      "title": "Step by step.",
+      "section": "pathways",
+      "topicId": "bio-3-3"
+    }
+  },
+  "assets": {}
+}

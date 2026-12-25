@@ -1,0 +1,474 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-3-2",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Environmental Impacts on Enzyme Function",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Too hot, too acidic, or crowded out: four ways to slow an enzyme down."
+  },
+  "framework": null,
+  "contentRevision": "26d968eff9200bf3",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-3-2",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Environmental Impacts on Enzyme Function",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-3-2-denaturation",
+        "topicId": "bio-3-2",
+        "term": "Denaturation",
+        "definition": "The loss of a protein’s shape, and so of its function."
+      },
+      {
+        "id": "bio-3-2-optimum",
+        "topicId": "bio-3-2",
+        "term": "Optimum",
+        "definition": "The temperature or pH at which an enzyme works fastest."
+      },
+      {
+        "id": "bio-3-2-competitive-inhibitor",
+        "topicId": "bio-3-2",
+        "term": "Competitive inhibitor",
+        "definition": "A molecule that binds to the active site and keeps the substrate out."
+      },
+      {
+        "id": "bio-3-2-noncompetitive-inhibitor",
+        "topicId": "bio-3-2",
+        "term": "Noncompetitive inhibitor",
+        "definition": "A molecule that binds away from the active site and changes the enzyme’s shape."
+      },
+      {
+        "id": "bio-3-2-allosteric-site",
+        "topicId": "bio-3-2",
+        "term": "Allosteric site",
+        "definition": "A place on an enzyme, away from the active site, where a molecule can bind and change the enzyme."
+      },
+      {
+        "id": "bio-3-2-saturation",
+        "topicId": "bio-3-2",
+        "term": "Saturation",
+        "definition": "The state in which all of the active sites are in use."
+      }
+    ],
+    "sections": [
+      {
+        "id": "temperature-ph",
+        "title": "Temperature and pH.",
+        "conceptTitle": "Temperature and pH.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "As it gets warmer, molecules move faster, and enzymes meet their substrates more often. The rate goes up. But past a certain point, the bonds that hold the enzyme in shape begin to break. The enzyme is denatured: it loses its shape, the substrate no longer fits, and the rate falls quickly."
+          },
+          {
+            "type": "paragraph",
+            "text": "A pH that is too high or too low also denatures an enzyme, because it changes the charges that hold the shape together. Each enzyme has an optimum. Pepsin works in the stomach at about pH 2. Trypsin works in the small intestine at about pH 8."
+          },
+          {
+            "type": "callout",
+            "title": "Unfolded, not cut up",
+            "text": "Denaturing breaks the weak bonds that hold the fold. It does not break the peptide bonds of the chain. Sometimes the enzyme can fold again when the conditions return to normal."
+          }
+        ],
+        "takeaway": "Faster up to the optimum, and then the shape is lost."
+      },
+      {
+        "id": "concentration",
+        "title": "How much substrate?",
+        "conceptTitle": "How much substrate?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "With more substrate, the active sites are filled more often, so the rate goes up. When nearly every site is busy, the rate levels off. The enzyme is saturated."
+          },
+          {
+            "type": "graph",
+            "caption": "Add an inhibitor",
+            "alt": "Rate against the amount of substrate. The dashed curve, with no inhibitor, rises and levels off near 10. The solid curve has a competitive inhibitor. A slider changes the amount of the inhibitor. With more of it, the curve rises more slowly but still heads toward 10.",
+            "window": {
+              "x": [
+                0,
+                40
+              ],
+              "y": [
+                0,
+                12
+              ]
+            },
+            "axisLabels": {
+              "x": "substrate",
+              "y": "rate"
+            },
+            "ticks": {
+              "x": 10,
+              "y": 2
+            },
+            "sliders": [
+              {
+                "name": "I",
+                "label": "Competitive inhibitor",
+                "min": 0,
+                "max": 8,
+                "step": 1,
+                "value": 3
+              }
+            ],
+            "functions": [
+              {
+                "expr": "10*x/(x + 2*(1 + I))"
+              },
+              {
+                "expr": "10*x/(x + 2)",
+                "dashed": true
+              }
+            ]
+          }
+        ],
+        "takeaway": "A plateau means that the active sites are full."
+      },
+      {
+        "id": "inhibitors",
+        "title": "Two kinds of inhibitors.",
+        "conceptTitle": "Two kinds of inhibitors.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "bio-inhibitors",
+            "alt": "Three enzymes. First, normal: the substrate sits in the active site. Second, competitive: an inhibitor with a similar shape sits in the active site, and the substrate is shut out. Third, noncompetitive: an inhibitor is bound at another place, and the active site has changed shape, so the substrate does not fit.",
+            "caption": "Look at where each inhibitor binds.",
+            "look": {
+              "ask": "In which case would it help to add a great deal more substrate?",
+              "answer": "In the competitive case. The substrate and the inhibitor want the same place, so if there is much more substrate, it wins most of the time. In the noncompetitive case, the site itself is changed."
+            }
+          },
+          {
+            "type": "table",
+            "caption": "Compare",
+            "columns": [
+              "Question",
+              "Competitive",
+              "Noncompetitive"
+            ],
+            "rows": [
+              [
+                "Where does it bind?",
+                "The active site",
+                "An allosteric site, somewhere else"
+              ],
+              [
+                "What does it do?",
+                "Blocks the substrate",
+                "Changes the enzyme’s shape"
+              ],
+              [
+                "Does more substrate help?",
+                "Yes",
+                "No"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "What is slowing the enzyme?",
+            "prompt": "Choose the best label.",
+            "bins": [
+              "Denatured",
+              "Competitive",
+              "Noncompetitive"
+            ],
+            "items": [
+              {
+                "text": "An egg white turns solid in a hot pan.",
+                "bin": 0,
+                "why": "Heat has unfolded the proteins."
+              },
+              {
+                "text": "A drug that is shaped like the substrate fills the active site.",
+                "bin": 1,
+                "why": "They compete for one place."
+              },
+              {
+                "text": "The final product of a pathway binds to the first enzyme, away from its active site.",
+                "bin": 2,
+                "why": "It binds at an allosteric site. This lets a cell stop when it has enough."
+              },
+              {
+                "text": "Vinegar keeps pickles from spoiling.",
+                "bin": 0,
+                "why": "The acid destroys the shape of enzymes in bacteria."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Same place, or a different place?"
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Medicine",
+        "title": "Treating one poison with another",
+        "body": "Methanol, found in some antifreeze, is not very harmful itself. An enzyme in the liver turns it into something that can blind or kill. Doctors may treat the patient with a drug that fills the active site of this enzyme.",
+        "transferQuestion": "Which kind of inhibitor is the drug, and how does it protect the patient?",
+        "feedback": "It is a competitive inhibitor. While the drug is in the active site, methanol cannot bind, so little of the harmful product is made. The body has time to get rid of the methanol unchanged."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Too hot, too acidic, or crowded out: four ways to slow an enzyme down.",
+    "minutes": 8,
+    "learningGoals": [
+      "3.2.A Explain how changes to the structure of an enzyme may affect its function.",
+      "3.2.B Explain how the cellular environment affects enzyme activity."
+    ],
+    "bigIdea": "Whatever changes an enzyme’s shape, or blocks its active site, changes how fast it works.",
+    "context": "This topic is a favorite for data questions. Ask of every graph: why does it go up, and why does it stop?"
+  },
+  "bankPath": "bio/banks/bio-3-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Biology Unit 3 review",
+      "url": "https://fiveable.me/ap-bio/unit-3",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Biology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-inhibitors": {
+      "id": "bio-inhibitors",
+      "title": "Two kinds of enzyme inhibitors",
+      "file": "content/ap-biology/assets/inhibitors-1100.webp",
+      "width": 1100,
+      "height": 520,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/inhibitors-640.webp",
+          "width": 640,
+          "height": 303
+        }
+      ]
+    }
+  }
+}

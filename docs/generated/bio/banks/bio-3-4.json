@@ -1,0 +1,528 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-3-4",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Photosynthesis",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Light goes in one side, sugar comes out the other, and two small molecules carry the energy between."
+  },
+  "framework": null,
+  "contentRevision": "820614939d240e73",
+  "questions": [
+    {
+      "id": "bio-3-4-q01",
+      "topicId": "bio-3-4",
+      "concept": "two-parts",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Where in the chloroplast do the light reactions take place?",
+      "choices": [
+        "In the stroma",
+        "In the thylakoids",
+        "In the outer membrane",
+        "In the nucleus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The membranes hold the pigments, the electron carriers, and ATP synthase.",
+      "choiceExplanations": [
+        "The Calvin cycle takes place there.",
+        "The membranes hold the pigments, the electron carriers, and ATP synthase.",
+        "This separates the chloroplast from the cytosol.",
+        "This is another organelle."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where is the chlorophyll?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-4-q02",
+      "topicId": "bio-3-4",
+      "concept": "two-parts",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Where does the oxygen gas that plants release come from?",
+      "choices": [
+        "From carbon dioxide",
+        "From glucose",
+        "From the soil",
+        "From water"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Water is split in the light reactions to replace electrons, and oxygen is left over.",
+      "choiceExplanations": [
+        "Its oxygen atoms go into sugar and water.",
+        "This is a product of photosynthesis.",
+        "Roots take in minerals and water.",
+        "Water is split in the light reactions to replace electrons, and oxygen is left over."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which molecule is split when light is captured?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-4-q03",
+      "topicId": "bio-3-4",
+      "concept": "calvin",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What do the light reactions supply to the Calvin cycle?",
+      "choices": [
+        "ATP and NADPH",
+        "Oxygen and water",
+        "Glucose and oxygen",
+        "Carbon dioxide and light"
+      ],
+      "correctAnswer": 0,
+      "explanation": "One carries energy, and the other carries electrons.",
+      "choiceExplanations": [
+        "One carries energy, and the other carries electrons.",
+        "Oxygen is released, and water is used in the light reactions.",
+        "Sugar is what the Calvin cycle makes.",
+        "Carbon dioxide comes from the air."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does building sugar cost?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-4-q04",
+      "topicId": "bio-3-4",
+      "concept": "light",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "In a chloroplast, which way do protons flow as ATP synthase makes ATP?",
+      "choices": [
+        "From the stroma into the thylakoid",
+        "From the cytosol into the stroma",
+        "From the thylakoid to the stroma",
+        "From the stroma out to the cytosol"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Protons are crowded inside the thylakoid, and they move down their gradient.",
+      "choiceExplanations": [
+        "They are pumped in this direction, and that uses energy.",
+        "ATP synthase is in the thylakoid membrane.",
+        "Protons are crowded inside the thylakoid, and they move down their gradient.",
+        "ATP synthase is in the thylakoid membrane."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where are they more concentrated?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-3-4-q05",
+      "topicId": "bio-3-4",
+      "concept": "calvin",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which statement do the data best support?",
+      "choices": [
+        "The Calvin cycle runs faster in the dark.",
+        "The Calvin cycle uses light directly.",
+        "The Calvin cycle does not need ATP or NADPH.",
+        "The Calvin cycle runs until its ATP and NADPH run out."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Ten seconds after the light is off, it is still at 85. When ATP and NADPH fall to 6, it falls to 12.",
+      "choiceExplanations": [
+        "The use of CO₂ falls almost to zero.",
+        "It goes on for a short time after the light is off.",
+        "It slows as they run out.",
+        "Ten seconds after the light is off, it is still at 85. When ATP and NADPH fall to 6, it falls to 12."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare how the two columns fall.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Amounts in a leaf before and after the light is turned off (relative, made up for practice)",
+          "columns": [
+            "Time",
+            "ATP and NADPH",
+            "Rate of CO₂ use"
+          ],
+          "rows": [
+            [
+              "Light on",
+              "100",
+              "100"
+            ],
+            [
+              "10 seconds after",
+              "40",
+              "85"
+            ],
+            [
+              "1 minute after",
+              "6",
+              "12"
+            ],
+            [
+              "5 minutes after",
+              "2",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-3-4-q06",
+      "topicId": "bio-3-4",
+      "concept": "light",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A chemical makes thylakoid membranes leak protons. The light and the electron chain still work. What is the most likely effect?",
+      "choices": [
+        "Less ATP is made, because the proton gradient is lost.",
+        "More ATP is made, because protons move faster.",
+        "No oxygen is made, because water cannot be split.",
+        "Nothing changes, because ATP synthase uses light."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The gradient is what drives ATP synthase. If protons leak across, there is no flow through it.",
+      "choiceExplanations": [
+        "The gradient is what drives ATP synthase. If protons leak across, there is no flow through it.",
+        "They pass through the leaks and not through ATP synthase.",
+        "The electron chain still works, so water is still split.",
+        "It uses the flow of protons."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What turns ATP synthase?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-4-q07",
+      "topicId": "bio-3-4",
+      "concept": "two-parts",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Plants are given water made with a heavy form of oxygen and normal carbon dioxide. Where will the heavy oxygen appear first?",
+      "choices": [
+        "In the sugar that is made",
+        "In the carbon dioxide around the leaf",
+        "In the oxygen gas that is released",
+        "In the ATP that is made"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The light reactions split water and release its oxygen as a gas.",
+      "choiceExplanations": [
+        "The oxygen in sugar comes from carbon dioxide.",
+        "Photosynthesis takes this in and does not make it.",
+        "The light reactions split water and release its oxygen as a gas.",
+        "The making of ATP does not take oxygen from the split water."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow the oxygen atom in water.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-4-q08",
+      "topicId": "bio-3-4",
+      "concept": "calvin",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "On a hot day, a plant closes the pores in its leaves, and carbon dioxide inside the leaf runs low. The sun is bright. Why does the plant soon release less oxygen?",
+      "choices": [
+        "The Calvin cycle releases oxygen, and it has stopped.",
+        "The light reactions run short of ADP and NADP⁺.",
+        "Oxygen gas is made from carbon dioxide.",
+        "Chlorophyll cannot absorb light without carbon dioxide."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Without carbon dioxide, the Calvin cycle stops using ATP and NADPH. Then there is little ADP and NADP⁺ to go back to the light reactions, and they slow down.",
+      "choiceExplanations": [
+        "The light reactions release the oxygen.",
+        "Without carbon dioxide, the Calvin cycle stops using ATP and NADPH. Then there is little ADP and NADP⁺ to go back to the light reactions, and they slow down.",
+        "It is made from water.",
+        "It still absorbs light, but the electrons have nowhere to go."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What does the Calvin cycle send back?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-3-4-quick",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "topicId": "bio-3-4",
+      "title": "Topic 3.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-3-4-q01",
+        "bio-3-4-q02",
+        "bio-3-4-q03"
+      ]
+    },
+    {
+      "id": "bio-3-4-quiz",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "topicId": "bio-3-4",
+      "title": "Photosynthesis topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-3-4-q04",
+        "bio-3-4-q05",
+        "bio-3-4-q06",
+        "bio-3-4-q07",
+        "bio-3-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-parts": {
+      "id": "two-parts",
+      "title": "Two parts, two places.",
+      "section": "two-parts",
+      "topicId": "bio-3-4"
+    },
+    "light": {
+      "id": "light",
+      "title": "Inside the thylakoid.",
+      "section": "light",
+      "topicId": "bio-3-4"
+    },
+    "calvin": {
+      "id": "calvin",
+      "title": "The Calvin cycle needs the day’s work.",
+      "section": "calvin",
+      "topicId": "bio-3-4"
+    },
+    "history": {
+      "id": "history",
+      "title": "It began with bacteria.",
+      "section": "history",
+      "topicId": "bio-3-4"
+    }
+  },
+  "assets": {}
+}

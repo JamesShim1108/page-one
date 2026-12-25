@@ -1,0 +1,449 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-3-1",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Enzymes",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Your cells do in a thousandth of a second what would take years without help."
+  },
+  "framework": null,
+  "contentRevision": "6223530e52b63827",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-3-1",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Enzymes",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-3-1-enzyme",
+        "topicId": "bio-3-1",
+        "term": "Enzyme",
+        "definition": "A biological catalyst, usually a protein, that speeds up a reaction."
+      },
+      {
+        "id": "bio-3-1-catalyst",
+        "topicId": "bio-3-1",
+        "term": "Catalyst",
+        "definition": "Something that speeds up a reaction and is not used up."
+      },
+      {
+        "id": "bio-3-1-activation-energy",
+        "topicId": "bio-3-1",
+        "term": "Activation energy",
+        "definition": "The energy that is needed to start a reaction."
+      },
+      {
+        "id": "bio-3-1-substrate",
+        "topicId": "bio-3-1",
+        "term": "Substrate",
+        "definition": "The molecule that an enzyme works on."
+      },
+      {
+        "id": "bio-3-1-active-site",
+        "topicId": "bio-3-1",
+        "term": "Active site",
+        "definition": "The part of an enzyme where the substrate binds."
+      },
+      {
+        "id": "bio-3-1-induced-fit",
+        "topicId": "bio-3-1",
+        "term": "Induced fit",
+        "definition": "The small change in an enzyme’s shape when the substrate binds."
+      }
+    ],
+    "sections": [
+      {
+        "id": "hill",
+        "title": "Lower the hill.",
+        "conceptTitle": "Lower the hill.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Many reactions release energy and still do not start by themselves. Paper does not burst into flame on your desk. A reaction first needs a push, called activation energy. An enzyme is a catalyst: it lowers the activation energy, so that more molecules have enough energy to react."
+          },
+          {
+            "type": "graph",
+            "caption": "Change the height of the hill",
+            "alt": "Energy during a reaction. The curve begins at 6, rises over a hill, and ends at 3. A slider changes how high the hill is. The dashed line shows the reaction without an enzyme, with its top near 12. The start and the end do not move.",
+            "window": {
+              "x": [
+                0,
+                10
+              ],
+              "y": [
+                0,
+                14
+              ]
+            },
+            "axisLabels": {
+              "x": "progress",
+              "y": "energy"
+            },
+            "ticks": {
+              "x": 2,
+              "y": 2
+            },
+            "sliders": [
+              {
+                "name": "h",
+                "label": "Height of the hill",
+                "min": 1,
+                "max": 7.5,
+                "step": 0.5,
+                "value": 3
+              }
+            ],
+            "functions": [
+              {
+                "expr": "6 - 3/(1 + exp(-2.5*(x - 5))) + h*exp(-(x - 4.7)^2/1.6)"
+              },
+              {
+                "expr": "6 - 3/(1 + exp(-2.5*(x - 5))) + 7.5*exp(-(x - 4.7)^2/1.6)",
+                "dashed": true
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "What an enzyme does not do",
+            "text": "It does not add energy. It does not change the energy of the reactants or the products. In the graph, both ends of the curve stay where they are."
+          }
+        ],
+        "takeaway": "Same start, same end, lower hill."
+      },
+      {
+        "id": "fit",
+        "title": "A place that fits.",
+        "conceptTitle": "A place that fits.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The molecule that an enzyme works on is its substrate. It binds at the active site, a pocket in the enzyme. For this to work, the shape and the charge of the substrate must match those of the site. That is why one enzyme works on one substrate or on a small group of similar ones."
+          },
+          {
+            "type": "paragraph",
+            "text": "The fit is not stiff. When the substrate binds, the enzyme changes shape a little and holds it more closely. This is called induced fit."
+          },
+          {
+            "type": "table",
+            "caption": "One turn of the cycle",
+            "columns": [
+              "Step",
+              "What happens"
+            ],
+            "rows": [
+              [
+                "Bind",
+                "The substrate enters the active site"
+              ],
+              [
+                "React",
+                "Bonds are strained, and the products form"
+              ],
+              [
+                "Release",
+                "The products leave, and the enzyme is unchanged"
+              ],
+              [
+                "Repeat",
+                "The same enzyme takes the next substrate"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Shape and charge both have to match."
+      },
+      {
+        "id": "check",
+        "title": "True of enzymes, or not?",
+        "conceptTitle": "True of enzymes, or not?",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Sort the statements",
+            "prompt": "Decide if each one is true of enzymes.",
+            "bins": [
+              "True",
+              "False"
+            ],
+            "items": [
+              {
+                "text": "They can be used again and again.",
+                "bin": 0,
+                "why": "They are not used up."
+              },
+              {
+                "text": "They make a reaction release more energy.",
+                "bin": 1,
+                "why": "The energy of the products and reactants does not change."
+              },
+              {
+                "text": "They lower the activation energy.",
+                "bin": 0,
+                "why": "This is how they speed up a reaction."
+              },
+              {
+                "text": "They work equally well on any substrate.",
+                "bin": 1,
+                "why": "The substrate has to fit the active site."
+              },
+              {
+                "text": "Most of them are proteins.",
+                "bin": 0,
+                "why": "Their shape comes from how the protein folds."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Faster, and not more."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Body",
+        "title": "Why milk upsets some stomachs",
+        "body": "The enzyme lactase splits lactose, the sugar in milk. Many adults make little of it. The lactose passes on to the large intestine, where bacteria feed on it and make gas.",
+        "transferQuestion": "Another digestive enzyme, amylase, works on starch. Why can it not take over the work of lactase?",
+        "feedback": "Its active site fits starch and not lactose. The shape and charge of lactose do not match it, so lactose cannot bind there and react."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Your cells do in a thousandth of a second what would take years without help.",
+    "minutes": 6,
+    "learningGoals": [
+      "3.1.A Explain how enzymes affect the rate of biological reactions."
+    ],
+    "bigIdea": "An enzyme makes it easier to start a reaction. It does not change what comes out of it or how much energy is released.",
+    "context": "You know from Unit 1 that a protein’s shape decides its job. Enzymes are the best example."
+  },
+  "bankPath": "bio/banks/bio-3-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Biology Unit 3 review",
+      "url": "https://fiveable.me/ap-bio/unit-3",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Biology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,476 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-3-4",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Photosynthesis",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Light goes in one side, sugar comes out the other, and two small molecules carry the energy between."
+  },
+  "framework": null,
+  "contentRevision": "820614939d240e73",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-3-4",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Photosynthesis",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-3-4-light-reactions",
+        "topicId": "bio-3-4",
+        "term": "Light reactions",
+        "definition": "The part of photosynthesis that uses light to make ATP and NADPH and releases oxygen."
+      },
+      {
+        "id": "bio-3-4-calvin-cycle",
+        "topicId": "bio-3-4",
+        "term": "Calvin cycle",
+        "definition": "The part of photosynthesis that uses ATP and NADPH to build carbohydrate from carbon dioxide."
+      },
+      {
+        "id": "bio-3-4-thylakoid",
+        "topicId": "bio-3-4",
+        "term": "Thylakoid",
+        "definition": "A flat sac in a chloroplast. Its membrane holds the photosystems."
+      },
+      {
+        "id": "bio-3-4-stroma",
+        "topicId": "bio-3-4",
+        "term": "Stroma",
+        "definition": "The fluid in a chloroplast, outside the thylakoids."
+      },
+      {
+        "id": "bio-3-4-photosystem",
+        "topicId": "bio-3-4",
+        "term": "Photosystem",
+        "definition": "A group of proteins and pigments that captures light energy."
+      },
+      {
+        "id": "bio-3-4-nadph",
+        "topicId": "bio-3-4",
+        "term": "NADPH",
+        "definition": "A molecule that carries electrons from the light reactions to the Calvin cycle."
+      },
+      {
+        "id": "bio-3-4-atp-synthase",
+        "topicId": "bio-3-4",
+        "term": "ATP synthase",
+        "definition": "An enzyme in a membrane that makes ATP as protons flow through it."
+      },
+      {
+        "id": "bio-3-4-proton-gradient",
+        "topicId": "bio-3-4",
+        "term": "Proton gradient",
+        "definition": "A difference in the concentration of H⁺ across a membrane."
+      }
+    ],
+    "sections": [
+      {
+        "id": "two-parts",
+        "title": "Two parts, two places.",
+        "conceptTitle": "Two parts, two places.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "bio-photosynthesis-map",
+            "alt": "A chloroplast with a stack of thylakoids on the left and the Calvin cycle in the stroma on the right. Light and water go into the thylakoids, and oxygen comes out. ATP and NADPH go from the thylakoids to the Calvin cycle, and ADP and NADP plus come back. Carbon dioxide goes into the Calvin cycle, and sugar comes out.",
+            "caption": "Light reactions on the left, and the Calvin cycle on the right.",
+            "look": {
+              "ask": "If the supply of carbon dioxide runs out, what happens to the light reactions?",
+              "answer": "They slow down too. The Calvin cycle stops using ATP and NADPH, so there is no ADP and NADP⁺ coming back for the light reactions to refill."
+            }
+          },
+          {
+            "type": "table",
+            "caption": "What goes in, and what comes out",
+            "columns": [
+              "Part",
+              "Where",
+              "In → out"
+            ],
+            "rows": [
+              [
+                "Light reactions",
+                "Thylakoid membranes",
+                "Light and water → oxygen, ATP, and NADPH"
+              ],
+              [
+                "Calvin cycle",
+                "Stroma, the fluid around them",
+                "CO₂, ATP, and NADPH → sugar"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Oxygen comes from water",
+            "text": "The oxygen gas that a plant gives off comes from splitting water and not from carbon dioxide. The carbon in the sugar comes from carbon dioxide."
+          }
+        ],
+        "takeaway": "Thylakoid: catch the light. Stroma: build the sugar."
+      },
+      {
+        "id": "light",
+        "title": "Inside the thylakoid.",
+        "conceptTitle": "Inside the thylakoid.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Chlorophyll and other pigments are held in two groups of proteins, called photosystems II and I. When light strikes them, electrons gain energy and are passed down a chain of proteins. Water is split to replace the electrons, which is where the oxygen comes from."
+          },
+          {
+            "type": "order",
+            "title": "Follow the energy",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Light gives energy to electrons in chlorophyll",
+              "The electrons move along a chain of proteins in the membrane",
+              "Their energy pumps protons (H⁺) into the thylakoid",
+              "Protons flow back out through ATP synthase",
+              "ATP synthase uses the flow to make ATP"
+            ],
+            "why": "At the end of the chain, the electrons are given to NADP⁺ to make NADPH."
+          },
+          {
+            "type": "paragraph",
+            "text": "The protons are like water behind a dam. They are crowded inside the thylakoid and can leave only through ATP synthase, which turns as they pass."
+          }
+        ],
+        "takeaway": "Light → electrons → proton gradient → ATP."
+      },
+      {
+        "id": "calvin",
+        "title": "The Calvin cycle needs the day’s work.",
+        "conceptTitle": "The Calvin cycle needs the day’s work.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In the stroma, enzymes add carbon dioxide to molecules that are already there. They use energy from ATP and electrons from NADPH to build carbohydrate."
+          },
+          {
+            "type": "paragraph",
+            "text": "This part does not use light directly, and so some books call it the “dark reactions.” The name misleads people. Without light, ATP and NADPH soon run out, and the cycle stops."
+          },
+          {
+            "type": "sort",
+            "title": "Light reactions or Calvin cycle?",
+            "prompt": "Choose where each thing happens.",
+            "bins": [
+              "Light reactions",
+              "Calvin cycle"
+            ],
+            "items": [
+              {
+                "text": "Water is split.",
+                "bin": 0,
+                "why": "This replaces the electrons that chlorophyll lost."
+              },
+              {
+                "text": "Carbon dioxide is used.",
+                "bin": 1,
+                "why": "Its carbon ends up in sugar."
+              },
+              {
+                "text": "Oxygen is released.",
+                "bin": 0,
+                "why": "It comes from water."
+              },
+              {
+                "text": "ATP is used up.",
+                "bin": 1,
+                "why": "It pays for building sugar."
+              },
+              {
+                "text": "NADPH is made.",
+                "bin": 0,
+                "why": "It carries electrons to the Calvin cycle."
+              }
+            ]
+          }
+        ],
+        "takeaway": "No light, no ATP or NADPH, no sugar."
+      },
+      {
+        "id": "history",
+        "title": "It began with bacteria.",
+        "conceptTitle": "It began with bacteria.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Photosynthesis first arose in prokaryotes, long before there were plants. The kind that cyanobacteria carry out released oxygen into an atmosphere that had almost none. This made it possible for organisms that use oxygen to spread."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chloroplasts are the descendants of such bacteria, as you saw in Topic 2.10."
+          }
+        ],
+        "takeaway": "Bacteria filled the air with oxygen."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "History",
+        "title": "Where does a tree get its wood?",
+        "body": "In the 1600s, Jan van Helmont planted a small willow in a pot of soil that he had weighed. After five years, the tree had gained about 160 pounds, and the soil had lost only 2 ounces. He decided that the tree was made of water.",
+        "transferQuestion": "What did he miss?",
+        "feedback": "He missed the air. Most of the dry mass of wood is carbon and oxygen from carbon dioxide, which the leaves take in as a gas. Water supplies the hydrogen, and soil supplies only small amounts of minerals."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Light goes in one side, sugar comes out the other, and two small molecules carry the energy between.",
+    "minutes": 9,
+    "learningGoals": [
+      "3.4.A Describe the photosynthetic processes and structural features of the chloroplast that allow organisms to capture and store energy.",
+      "3.4.B Explain how cells capture energy from light and transfer it to biological molecules for storage and use."
+    ],
+    "bigIdea": "The light reactions turn light into ATP and NADPH. The Calvin cycle spends them to build sugar.",
+    "context": "You do not have to memorize the steps of the Calvin cycle or the full names of the carriers. You do have to know what goes in, what comes out, and where."
+  },
+  "bankPath": "bio/banks/bio-3-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Biology Unit 3 review",
+      "url": "https://fiveable.me/ap-bio/unit-3",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Biology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-photosynthesis-map": {
+      "id": "bio-photosynthesis-map",
+      "title": "The two parts of photosynthesis",
+      "file": "content/ap-biology/assets/photosynthesis-map-1100.webp",
+      "width": 1100,
+      "height": 620,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/photosynthesis-map-640.webp",
+          "width": 640,
+          "height": 361
+        }
+      ]
+    }
+  }
+}

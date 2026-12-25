@@ -1,0 +1,593 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-3-2",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Environmental Impacts on Enzyme Function",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Too hot, too acidic, or crowded out: four ways to slow an enzyme down."
+  },
+  "framework": null,
+  "contentRevision": "26d968eff9200bf3",
+  "questions": [
+    {
+      "id": "bio-3-2-q01",
+      "topicId": "bio-3-2",
+      "concept": "temperature-ph",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What happens to an enzyme when it is denatured?",
+      "choices": [
+        "It is cut into single amino acids.",
+        "It turns into a substrate.",
+        "It binds more tightly to its substrate.",
+        "It loses its shape and stops working."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Without its folded shape, there is no working active site.",
+      "choiceExplanations": [
+        "The peptide bonds are not broken.",
+        "It is still a protein chain.",
+        "The active site no longer fits.",
+        "Without its folded shape, there is no working active site."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of an egg white in a hot pan.",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-2-q02",
+      "topicId": "bio-3-2",
+      "concept": "inhibitors",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Where does a competitive inhibitor bind?",
+      "choices": [
+        "To the substrate",
+        "To the active site of the enzyme",
+        "To an allosteric site on the enzyme",
+        "To the products"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It competes with the substrate for one place.",
+      "choiceExplanations": [
+        "It binds to the enzyme.",
+        "It competes with the substrate for one place.",
+        "This describes a noncompetitive inhibitor.",
+        "It keeps the substrate from binding in the first place."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What are the two molecules competing for?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-2-q03",
+      "topicId": "bio-3-2",
+      "concept": "temperature-ph",
+      "difficulty": "easy",
+      "skill": "data-analysis",
+      "prompt": "What is the optimum temperature of the bacterial enzyme, among those tested?",
+      "choices": [
+        "70°C",
+        "37°C",
+        "50°C",
+        "90°C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Its rate is highest, 100, at 70°C.",
+      "choiceExplanations": [
+        "Its rate is highest, 100, at 70°C.",
+        "This is the best for the human enzyme.",
+        "Its rate here is 45.",
+        "Its rate here has fallen to 40."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look down the last column for the largest number.",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Rate of a reaction with an enzyme from a human and one from a hot-spring bacterium (relative, made up for practice)",
+          "columns": [
+            "Temperature (°C)",
+            "Human enzyme",
+            "Bacterial enzyme"
+          ],
+          "rows": [
+            [
+              "20",
+              "35",
+              "5"
+            ],
+            [
+              "37",
+              "100",
+              "18"
+            ],
+            [
+              "50",
+              "30",
+              "45"
+            ],
+            [
+              "70",
+              "0",
+              "100"
+            ],
+            [
+              "90",
+              "0",
+              "40"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-3-2-q04",
+      "topicId": "bio-3-2",
+      "concept": "temperature-ph",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why does the human enzyme have no activity at 70°C?",
+      "choices": [
+        "The substrate has been used up by then.",
+        "Molecules move too slowly at this temperature.",
+        "The bacterial enzyme has blocked its active site.",
+        "Heat has broken the bonds that hold its shape."
+      ],
+      "correctAnswer": 3,
+      "explanation": "It is denatured, so the substrate no longer fits the active site.",
+      "choiceExplanations": [
+        "The bacterial enzyme still has substrate at this temperature.",
+        "They move faster when it is hot.",
+        "The two were tested separately.",
+        "It is denatured, so the substrate no longer fits the active site."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What does high heat do to a protein that is adapted to 37°C?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Rate of a reaction with an enzyme from a human and one from a hot-spring bacterium (relative, made up for practice)",
+          "columns": [
+            "Temperature (°C)",
+            "Human enzyme",
+            "Bacterial enzyme"
+          ],
+          "rows": [
+            [
+              "20",
+              "35",
+              "5"
+            ],
+            [
+              "37",
+              "100",
+              "18"
+            ],
+            [
+              "50",
+              "30",
+              "45"
+            ],
+            [
+              "70",
+              "0",
+              "100"
+            ],
+            [
+              "90",
+              "0",
+              "40"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-2-q05",
+      "topicId": "bio-3-2",
+      "concept": "inhibitors",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which inhibitor is most likely competitive, and how do you know?",
+      "choices": [
+        "P, because a large amount of substrate overcomes it",
+        "Q, because a large amount of substrate overcomes it",
+        "P, because it lowers the rate at low substrate",
+        "Q, because it lowers the highest rate"
+      ],
+      "correctAnswer": 0,
+      "explanation": "With P, the rate rises from 20 to 98 when there is plenty of substrate, almost as high as with no inhibitor.",
+      "choiceExplanations": [
+        "With P, the rate rises from 20 to 98 when there is plenty of substrate, almost as high as with no inhibitor.",
+        "With Q, the rate reaches only 50.",
+        "Both of them do this.",
+        "This is a sign of a noncompetitive inhibitor."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What happens to each one when substrate crowds in?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Rate of a reaction at two amounts of substrate (relative, made up for practice)",
+          "columns": [
+            "Added to the enzyme",
+            "Low substrate",
+            "Very high substrate"
+          ],
+          "rows": [
+            [
+              "Nothing",
+              "50",
+              "100"
+            ],
+            [
+              "Inhibitor P",
+              "20",
+              "98"
+            ],
+            [
+              "Inhibitor Q",
+              "25",
+              "50"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-3-2-q06",
+      "topicId": "bio-3-2",
+      "concept": "concentration",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "On a graph of rate against substrate concentration, the curve levels off. What change would raise the level part of the curve?",
+      "choices": [
+        "Adding more substrate",
+        "Adding a competitive inhibitor",
+        "Adding more enzyme",
+        "Removing some of the substrate"
+      ],
+      "correctAnswer": 2,
+      "explanation": "More enzyme means more active sites, so more substrate can be handled each second.",
+      "choiceExplanations": [
+        "The active sites are already full.",
+        "This slows the reaction.",
+        "More enzyme means more active sites, so more substrate can be handled each second.",
+        "This would lower the rate."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is in short supply on the flat part?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-3-2-q07",
+      "topicId": "bio-3-2",
+      "concept": "inhibitors",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "In a pathway, enzyme 1 changes A to B, enzyme 2 changes B to C, and enzyme 3 changes C to D. D binds to an allosteric site on enzyme 1 and slows it. What is the advantage for the cell?",
+      "choices": [
+        "The cell makes D faster and faster as time goes on.",
+        "The cell stops making D when it already has enough of it.",
+        "The cell stores large amounts of B and C for later use.",
+        "The cell can do without enzymes 2 and 3 from then on."
+      ],
+      "correctAnswer": 1,
+      "explanation": "When there is a lot of D, enzyme 1 is slowed. When D is used up, enzyme 1 works again. No material or energy is wasted.",
+      "choiceExplanations": [
+        "D slows its own production.",
+        "When there is a lot of D, enzyme 1 is slowed. When D is used up, enzyme 1 works again. No material or energy is wasted.",
+        "With enzyme 1 slowed, less B is made.",
+        "They are still needed when D runs low."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What happens at enzyme 1 when there is a lot of D? And when there is little?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-2-q08",
+      "topicId": "bio-3-2",
+      "concept": "temperature-ph",
+      "difficulty": "hard",
+      "skill": "questions-and-methods",
+      "prompt": "A student heats an enzyme to 60°C, and its activity stops. She cools it to 37°C, and the activity comes back. What does this show?",
+      "choices": [
+        "The heat had broken the enzyme’s peptide bonds.",
+        "The enzyme works best at 60°C.",
+        "The substrate, and not the enzyme, had changed.",
+        "The enzyme had unfolded and was able to fold again."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Denaturation can sometimes be reversed if the chain is whole and the conditions return to normal.",
+      "choiceExplanations": [
+        "These would not form again by cooling.",
+        "It did not work at all at 60°C.",
+        "The enzyme was the thing that was heated.",
+        "Denaturation can sometimes be reversed if the chain is whole and the conditions return to normal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which bonds can form again by themselves?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-3-2-quick",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "topicId": "bio-3-2",
+      "title": "Topic 3.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-3-2-q01",
+        "bio-3-2-q02",
+        "bio-3-2-q03"
+      ]
+    },
+    {
+      "id": "bio-3-2-quiz",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "topicId": "bio-3-2",
+      "title": "Environmental Impacts on Enzyme Function topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-3-2-q04",
+        "bio-3-2-q05",
+        "bio-3-2-q06",
+        "bio-3-2-q07",
+        "bio-3-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "temperature-ph": {
+      "id": "temperature-ph",
+      "title": "Temperature and pH.",
+      "section": "temperature-ph",
+      "topicId": "bio-3-2"
+    },
+    "concentration": {
+      "id": "concentration",
+      "title": "How much substrate?",
+      "section": "concentration",
+      "topicId": "bio-3-2"
+    },
+    "inhibitors": {
+      "id": "inhibitors",
+      "title": "Two kinds of inhibitors.",
+      "section": "inhibitors",
+      "topicId": "bio-3-2"
+    }
+  },
+  "assets": {}
+}

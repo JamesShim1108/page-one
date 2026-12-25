@@ -1,0 +1,483 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-3-5",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Cellular Respiration",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Take sugar apart slowly, catch the electrons, and let them pay for everything."
+  },
+  "framework": null,
+  "contentRevision": "6e1232c531687054",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-3-5",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Cellular Respiration",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-3-5-cellular-respiration",
+        "topicId": "bio-3-5",
+        "term": "Cellular respiration",
+        "definition": "The breaking down of food molecules to make ATP."
+      },
+      {
+        "id": "bio-3-5-glycolysis",
+        "topicId": "bio-3-5",
+        "term": "Glycolysis",
+        "definition": "The splitting of glucose into pyruvate in the cytosol, with a gain of 2 ATP."
+      },
+      {
+        "id": "bio-3-5-krebs-cycle",
+        "topicId": "bio-3-5",
+        "term": "Krebs cycle",
+        "definition": "Reactions in the matrix that release carbon dioxide and load electrons onto carriers."
+      },
+      {
+        "id": "bio-3-5-electron-transport-chain",
+        "topicId": "bio-3-5",
+        "term": "Electron transport chain",
+        "definition": "Proteins in a membrane that pass electrons along and use their energy to pump protons."
+      },
+      {
+        "id": "bio-3-5-oxidative-phosphorylation",
+        "topicId": "bio-3-5",
+        "term": "Oxidative phosphorylation",
+        "definition": "The making of ATP with energy from electrons that pass to oxygen."
+      },
+      {
+        "id": "bio-3-5-nadh",
+        "topicId": "bio-3-5",
+        "term": "NADH",
+        "definition": "A molecule that carries electrons from food to the electron transport chain."
+      },
+      {
+        "id": "bio-3-5-fermentation",
+        "topicId": "bio-3-5",
+        "term": "Fermentation",
+        "definition": "A process that frees NAD⁺ without oxygen, so that glycolysis can go on."
+      },
+      {
+        "id": "bio-3-5-mitochondrial-matrix",
+        "topicId": "bio-3-5",
+        "term": "Mitochondrial matrix",
+        "definition": "The space inside the inner membrane of a mitochondrion."
+      }
+    ],
+    "sections": [
+      {
+        "id": "map",
+        "title": "Three stages.",
+        "conceptTitle": "Three stages.",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "bio-respiration-map",
+            "alt": "A cell with a mitochondrion. In the cytosol, glycolysis splits glucose into pyruvate and makes a little ATP and NADH. Pyruvate enters the mitochondrion. In the matrix, the Krebs cycle releases carbon dioxide and makes NADH, FADH2, and a little ATP. On the inner membrane, the electron transport chain uses oxygen, makes water, and makes most of the ATP.",
+            "caption": "One glucose, three stages, and most of the ATP at the end.",
+            "look": {
+              "ask": "Which gas do you breathe out, and at which stage was it made?",
+              "answer": "Carbon dioxide. It is released in the matrix, as pyruvate is broken down before and during the Krebs cycle. The oxygen that you breathe in is used later, at the end of the chain."
+            }
+          },
+          {
+            "type": "table",
+            "caption": "The map in words",
+            "columns": [
+              "Stage",
+              "Where",
+              "What comes out"
+            ],
+            "rows": [
+              [
+                "Glycolysis",
+                "Cytosol",
+                "Pyruvate, 2 ATP (net), NADH"
+              ],
+              [
+                "Krebs cycle",
+                "Mitochondrial matrix",
+                "CO₂, NADH, FADH₂, a little ATP"
+              ],
+              [
+                "Electron transport chain",
+                "Inner membrane",
+                "Water, and most of the ATP"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Cytosol, matrix, inner membrane."
+      },
+      {
+        "id": "chain",
+        "title": "The electron transport chain.",
+        "conceptTitle": "The electron transport chain.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "NADH and FADH₂ carry electrons to the inner membrane. The electrons pass from one protein to the next and lose energy as they go. The proteins use this energy to pump protons out of the matrix."
+          },
+          {
+            "type": "order",
+            "title": "From NADH to ATP",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "NADH gives its electrons to the chain",
+              "The electrons move along, and their energy pumps protons out of the matrix",
+              "At the end, oxygen takes the electrons, and water forms",
+              "Protons flow back into the matrix through ATP synthase",
+              "ATP is made from ADP and phosphate"
+            ],
+            "why": "The pumping and the flow go on together all the time. The order shows how each step depends on the one before."
+          },
+          {
+            "type": "callout",
+            "title": "What oxygen is for",
+            "text": "Oxygen takes the used electrons away. Without it, the chain backs up, NADH cannot unload, and pumping stops. The oxygen becomes water and not carbon dioxide."
+          },
+          {
+            "type": "paragraph",
+            "text": "The folds of the inner membrane give more room for these proteins. Some animals let protons leak back without making ATP. The energy becomes heat, which keeps hibernating animals and babies warm."
+          }
+        ],
+        "takeaway": "Electrons down the chain, protons out, protons back, ATP."
+      },
+      {
+        "id": "fermentation",
+        "title": "When there is no oxygen.",
+        "conceptTitle": "When there is no oxygen.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Glycolysis needs NAD⁺. When there is no oxygen, NADH cannot unload at the chain, and NAD⁺ runs out. Fermentation solves this. It gives the electrons to pyruvate, and NAD⁺ is free again. Then glycolysis can go on and make its 2 ATP."
+          },
+          {
+            "type": "table",
+            "caption": "Two kinds of fermentation",
+            "columns": [
+              "Kind",
+              "Who does it",
+              "Product"
+            ],
+            "rows": [
+              [
+                "Lactic acid",
+                "Your muscles, and bacteria in yogurt",
+                "Lactic acid"
+              ],
+              [
+                "Alcohol",
+                "Yeast",
+                "Ethanol and CO₂"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Where does it happen?",
+            "prompt": "Choose the place in a eukaryotic cell.",
+            "bins": [
+              "Cytosol",
+              "Matrix",
+              "Inner membrane"
+            ],
+            "items": [
+              {
+                "text": "Glucose is split into pyruvate.",
+                "bin": 0,
+                "why": "This is glycolysis."
+              },
+              {
+                "text": "Carbon dioxide is released in the Krebs cycle.",
+                "bin": 1,
+                "why": "The cycle runs in the matrix."
+              },
+              {
+                "text": "Oxygen takes electrons and becomes water.",
+                "bin": 2,
+                "why": "This is the end of the chain."
+              },
+              {
+                "text": "Lactic acid is made.",
+                "bin": 0,
+                "why": "Fermentation stays with glycolysis."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Fermentation makes no ATP of its own",
+            "text": "Its use is to supply NAD⁺. The ATP comes from glycolysis."
+          }
+        ],
+        "takeaway": "Fermentation gives back NAD⁺ so that glycolysis can go on."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "Two organelles, one trick",
+        "body": "Chloroplasts and mitochondria both send electrons down a chain, pile up protons on one side of a membrane, and let them flow back through ATP synthase.",
+        "transferQuestion": "Where do the protons pile up in each one, and where do the electrons begin and end?",
+        "feedback": "In a chloroplast, protons pile up inside the thylakoid. Electrons begin in water and end in NADPH. In a mitochondrion, protons pile up between the two membranes. Electrons begin in food and end in water. The shared trick is one more sign that both organelles came from bacteria."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "Take sugar apart slowly, catch the electrons, and let them pay for everything.",
+    "minutes": 9,
+    "learningGoals": [
+      "3.5.A Describe the processes and structural features of mitochondria that allow organisms to use energy stored in biological macromolecules.",
+      "3.5.B Explain how cells obtain energy from biological macromolecules in order to power cellular functions."
+    ],
+    "bigIdea": "Most of the ATP is not made when sugar is broken. It is made afterward, when the electrons from the sugar fall down a chain to oxygen.",
+    "context": "This is the most-missed topic in the unit, at about 38 percent. Learn the map first: where, what goes in, and what comes out."
+  },
+  "bankPath": "bio/banks/bio-3-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Biology Unit 3 review",
+      "url": "https://fiveable.me/ap-bio/unit-3",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Biology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-respiration-map": {
+      "id": "bio-respiration-map",
+      "title": "The three stages of respiration",
+      "file": "content/ap-biology/assets/respiration-map-1100.webp",
+      "width": 1100,
+      "height": 700,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/respiration-map-640.webp",
+          "width": 640,
+          "height": 407
+        }
+      ]
+    }
+  }
+}

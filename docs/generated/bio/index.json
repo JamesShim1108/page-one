@@ -4,13 +4,13 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do. Units 1 and 2 are ready, and six more units are on the way.",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
     "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for.",
-    "readyTopicCount": 17,
+    "readyTopicCount": 22,
     "previewTopics": [
       {
         "id": "bio-1-1",
@@ -461,19 +461,174 @@
       "number": 3,
       "title": "Cellular Energetics",
       "period": "AP Exam weighting 12–16%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+      "quizzes": [
+        {
+          "id": "bio-3-practice",
+          "courseId": "bio",
+          "unitId": "bio-3",
+          "title": "Unit 3 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "bio-3-1",
+              "questionIds": [
+                "bio-3-1-q04"
+              ]
+            },
+            {
+              "topicId": "bio-3-4",
+              "questionIds": [
+                "bio-3-4-q04"
+              ]
+            },
+            {
+              "topicId": "bio-3-2",
+              "questionIds": [
+                "bio-3-2-q04"
+              ]
+            },
+            {
+              "topicId": "bio-3-5",
+              "questionIds": [
+                "bio-3-5-q04"
+              ]
+            },
+            {
+              "topicId": "bio-3-3",
+              "questionIds": [
+                "bio-3-3-q04"
+              ]
+            },
+            {
+              "topicId": "bio-3-4",
+              "questionIds": [
+                "bio-3-4-q05"
+              ]
+            },
+            {
+              "topicId": "bio-3-2",
+              "questionIds": [
+                "bio-3-2-q05"
+              ]
+            },
+            {
+              "topicId": "bio-3-5",
+              "questionIds": [
+                "bio-3-5-q05"
+              ]
+            },
+            {
+              "topicId": "bio-3-1",
+              "questionIds": [
+                "bio-3-1-q06"
+              ]
+            },
+            {
+              "topicId": "bio-3-3",
+              "questionIds": [
+                "bio-3-3-q05"
+              ]
+            },
+            {
+              "topicId": "bio-3-5",
+              "questionIds": [
+                "bio-3-5-q06"
+              ]
+            },
+            {
+              "topicId": "bio-3-4",
+              "questionIds": [
+                "bio-3-4-q06"
+              ]
+            },
+            {
+              "topicId": "bio-3-2",
+              "questionIds": [
+                "bio-3-2-q07"
+              ]
+            },
+            {
+              "topicId": "bio-3-3",
+              "questionIds": [
+                "bio-3-3-q08"
+              ]
+            },
+            {
+              "topicId": "bio-3-4",
+              "questionIds": [
+                "bio-3-4-q08"
+              ]
+            },
+            {
+              "topicId": "bio-3-5",
+              "questionIds": [
+                "bio-3-5-q08"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "bio-3-1-quiz",
+          "title": "Enzymes topic quiz"
+        },
+        {
+          "id": "bio-3-2-quiz",
+          "title": "Environmental Impacts on Enzyme Function topic quiz"
+        },
+        {
+          "id": "bio-3-3-quiz",
+          "title": "Cellular Energy topic quiz"
+        },
+        {
+          "id": "bio-3-4-quiz",
+          "title": "Photosynthesis topic quiz"
+        },
+        {
+          "id": "bio-3-5-quiz",
+          "title": "Cellular Respiration topic quiz"
+        }
+      ],
+      "topicCount": 5,
+      "firstTopic": {
+        "id": "bio-3-1",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "order": 1,
+        "code": "3.1",
+        "title": "Enzymes",
+        "period": "Unit 3",
+        "status": "ready",
+        "summary": "Your cells do in a thousandth of a second what would take years without help."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "bio-3-frq-1",
+          "title": "An enzyme from a stomach",
+          "partCount": 7,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "bio-3-frq-2",
+          "title": "A leaky membrane",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

@@ -38,4 +38,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-biology-unit-2-cheat-sheet/",
     note: "Checked for coverage of the unit’s ten topics and for exam tips.",
   },
+  {
+    id: "fiveable-3",
+    label: "Fiveable: AP Biology Unit 3 review",
+    url: "https://fiveable.me/ap-bio/unit-3",
+    note: "Checked for common mistakes and for the topics that students miss most.",
+  },
+  {
+    id: "albert-3",
+    label: "Albert: AP Biology Unit 3 cheat sheet",
+    url: "https://www.albert.io/blog/ap-biology-unit-3-cheat-sheet/",
+    note: "Checked for coverage of the unit’s five topics and for exam tips.",
+  },
 ];

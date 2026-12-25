@@ -1,0 +1,515 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-3-5",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Cellular Respiration",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Take sugar apart slowly, catch the electrons, and let them pay for everything."
+  },
+  "framework": null,
+  "contentRevision": "6e1232c531687054",
+  "questions": [
+    {
+      "id": "bio-3-5-q01",
+      "topicId": "bio-3-5",
+      "concept": "map",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Where does glycolysis take place?",
+      "choices": [
+        "In the mitochondrial matrix",
+        "On the inner mitochondrial membrane",
+        "In the cytosol",
+        "In the nucleus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Even cells with no mitochondria can carry it out.",
+      "choiceExplanations": [
+        "The Krebs cycle takes place there.",
+        "The electron transport chain is there.",
+        "Even cells with no mitochondria can carry it out.",
+        "This holds DNA."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which stage do bacteria share with you?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-5-q02",
+      "topicId": "bio-3-5",
+      "concept": "chain",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is the role of oxygen in aerobic respiration?",
+      "choices": [
+        "It takes electrons at the end.",
+        "It is turned into carbon dioxide.",
+        "It splits glucose into pyruvate.",
+        "It carries electrons to the chain."
+      ],
+      "correctAnswer": 0,
+      "explanation": "It becomes water when it takes the electrons and some protons.",
+      "choiceExplanations": [
+        "It becomes water when it takes the electrons and some protons.",
+        "The oxygen becomes water. The CO₂ comes from the food.",
+        "Enzymes do this without oxygen.",
+        "NADH and FADH₂ do this."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What happens at the very end of the chain?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-5-q03",
+      "topicId": "bio-3-5",
+      "concept": "fermentation",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is the main use of fermentation to a cell?",
+      "choices": [
+        "It makes a large amount of ATP.",
+        "It supplies oxygen to the mitochondria.",
+        "It releases energy as heat to warm the cell.",
+        "It frees NAD⁺ so glycolysis can go on."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Glycolysis stops if there is no NAD⁺ to take electrons.",
+      "choiceExplanations": [
+        "Fermentation itself makes none.",
+        "It takes place when there is no oxygen.",
+        "This is not its main use.",
+        "Glycolysis stops if there is no NAD⁺ to take electrons."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What does glycolysis run out of?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-5-q04",
+      "topicId": "bio-3-5",
+      "concept": "map",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "Which stage makes most of the ATP in a cell that has oxygen?",
+      "choices": [
+        "Glycolysis",
+        "The electron transport chain",
+        "The Krebs cycle",
+        "Fermentation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The electrons from food power a proton gradient, and this drives ATP synthase.",
+      "choiceExplanations": [
+        "It makes a net gain of 2 for each glucose.",
+        "The electrons from food power a proton gradient, and this drives ATP synthase.",
+        "It makes only a little ATP itself. Its main products are loaded carriers.",
+        "It makes none and is used without oxygen."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Where do NADH and FADH₂ unload?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-3-5-q05",
+      "topicId": "bio-3-5",
+      "concept": "fermentation",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Why did the yeast use so much more glucose without oxygen?",
+      "choices": [
+        "Fermentation makes glucose enter the cell faster.",
+        "Glucose is needed to make oxygen.",
+        "Each glucose gives far less ATP than before.",
+        "Ethanol is turned back into glucose."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Without the electron transport chain, a cell gets only the 2 ATP from glycolysis for each glucose.",
+      "choiceExplanations": [
+        "The cells need more glucose because each one gives so little ATP.",
+        "Yeast do not make oxygen.",
+        "Without the electron transport chain, a cell gets only the 2 ATP from glycolysis for each glucose.",
+        "The ethanol builds up."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How much ATP does one glucose give in each condition?",
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Yeast grown on glucose for one hour (relative, made up for practice)",
+          "columns": [
+            "Condition",
+            "Glucose used",
+            "Ethanol made",
+            "Oxygen used"
+          ],
+          "rows": [
+            [
+              "With oxygen",
+              "5",
+              "0",
+              "30"
+            ],
+            [
+              "Without oxygen",
+              "78",
+              "150",
+              "0"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-3-5-q06",
+      "topicId": "bio-3-5",
+      "concept": "chain",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Cyanide stops the last protein of the electron transport chain from passing electrons to oxygen. What happens next?",
+      "choices": [
+        "Protons are no longer pumped, and little ATP is made.",
+        "Protons are pumped faster, and more ATP is made.",
+        "Oxygen is used up more quickly than before.",
+        "The Krebs cycle makes enough ATP to replace what is lost."
+      ],
+      "correctAnswer": 0,
+      "explanation": "When the electrons cannot leave, the whole chain backs up, and the gradient fades.",
+      "choiceExplanations": [
+        "When the electrons cannot leave, the whole chain backs up, and the gradient fades.",
+        "Pumping depends on moving electrons.",
+        "Oxygen cannot take the electrons, so it is not used.",
+        "It makes little, and it soon stops because NADH cannot unload."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What happens to a line when nobody can get out at the end?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-5-q07",
+      "topicId": "bio-3-5",
+      "concept": "chain",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A hibernating animal has a protein that lets protons flow into the matrix without passing through ATP synthase. What is the result?",
+      "choices": [
+        "More ATP is made from each glucose.",
+        "The electron transport chain stops.",
+        "The animal needs no oxygen.",
+        "Energy from food is released as heat."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The energy of the gradient is not used to make ATP, and so it warms the animal.",
+      "choiceExplanations": [
+        "Protons that go around ATP synthase make no ATP.",
+        "It runs freely, because the protons can return.",
+        "The chain still runs, and it needs oxygen.",
+        "The energy of the gradient is not used to make ATP, and so it warms the animal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where does the energy go if it does not go into ATP?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-3-5-q08",
+      "topicId": "bio-3-5",
+      "concept": "map",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A student says, “Plants do not need mitochondria, because their chloroplasts make ATP.” What is the best response?",
+      "choices": [
+        "The student is right, because plant cells have no mitochondria.",
+        "The student is wrong, because that ATP is spent on sugar.",
+        "The student is right, except for plants that live in the dark.",
+        "The student is wrong, because chloroplasts do not make any ATP."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Roots, and leaves at night, have no light. All of the cells break down sugar in mitochondria to get ATP for their other work.",
+      "choiceExplanations": [
+        "They have both organelles.",
+        "Roots, and leaves at night, have no light. All of the cells break down sugar in mitochondria to get ATP for their other work.",
+        "All plants carry out respiration all the time.",
+        "They do make it, in the light reactions."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Where is the ATP from the light reactions spent?",
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-3-5-quick",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "topicId": "bio-3-5",
+      "title": "Topic 3.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-3-5-q01",
+        "bio-3-5-q02",
+        "bio-3-5-q03"
+      ]
+    },
+    {
+      "id": "bio-3-5-quiz",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "topicId": "bio-3-5",
+      "title": "Cellular Respiration topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-3-5-q04",
+        "bio-3-5-q05",
+        "bio-3-5-q06",
+        "bio-3-5-q07",
+        "bio-3-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "map": {
+      "id": "map",
+      "title": "Three stages.",
+      "section": "map",
+      "topicId": "bio-3-5"
+    },
+    "chain": {
+      "id": "chain",
+      "title": "The electron transport chain.",
+      "section": "chain",
+      "topicId": "bio-3-5"
+    },
+    "fermentation": {
+      "id": "fermentation",
+      "title": "When there is no oxygen.",
+      "section": "fermentation",
+      "topicId": "bio-3-5"
+    }
+  },
+  "assets": {}
+}

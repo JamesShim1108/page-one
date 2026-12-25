@@ -1,0 +1,409 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 3 are ready, and five more units are on the way.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-3",
+    "courseId": "bio",
+    "number": 3,
+    "title": "Cellular Energetics",
+    "period": "AP Exam weighting 12–16%",
+    "status": "ready",
+    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "quizzes": [
+      {
+        "id": "bio-3-practice",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-1",
+            "questionIds": [
+              "bio-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q05"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-3-2",
+            "questionIds": [
+              "bio-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "bio-3-3",
+            "questionIds": [
+              "bio-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-4",
+            "questionIds": [
+              "bio-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-3-5",
+            "questionIds": [
+              "bio-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-3-1-quiz",
+        "title": "Enzymes topic quiz"
+      },
+      {
+        "id": "bio-3-2-quiz",
+        "title": "Environmental Impacts on Enzyme Function topic quiz"
+      },
+      {
+        "id": "bio-3-3-quiz",
+        "title": "Cellular Energy topic quiz"
+      },
+      {
+        "id": "bio-3-4-quiz",
+        "title": "Photosynthesis topic quiz"
+      },
+      {
+        "id": "bio-3-5-quiz",
+        "title": "Cellular Respiration topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-3-1",
+      "courseId": "bio",
+      "unitId": "bio-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Enzymes",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Your cells do in a thousandth of a second what would take years without help."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-3-frq-1",
+        "title": "An enzyme from a stomach",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-3-frq-2",
+        "title": "A leaky membrane",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-3-3",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Cellular Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "You are a very tidy thing in an untidy universe, and it costs you lunch every day."
+  },
+  "framework": null,
+  "contentRevision": "6d8d14384d9b1555",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-3-3",
+    "courseId": "bio",
+    "unitId": "bio-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Cellular Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-3-3-atp",
+        "topicId": "bio-3-3",
+        "term": "ATP",
+        "definition": "The molecule that carries energy from reactions that release it to processes that need it."
+      },
+      {
+        "id": "bio-3-3-coupled-reactions",
+        "topicId": "bio-3-3",
+        "term": "Coupled reactions",
+        "definition": "Reactions that are linked so that the energy released by one drives the other."
+      },
+      {
+        "id": "bio-3-3-metabolic-pathway",
+        "topicId": "bio-3-3",
+        "term": "Metabolic pathway",
+        "definition": "A series of reactions in which the product of one is the reactant of the next."
+      },
+      {
+        "id": "bio-3-3-metabolism",
+        "topicId": "bio-3-3",
+        "term": "Metabolism",
+        "definition": "All of the chemical reactions in an organism."
+      },
+      {
+        "id": "bio-3-3-common-ancestry",
+        "topicId": "bio-3-3",
+        "term": "Common ancestry",
+        "definition": "The descent of different organisms from one ancestor."
+      }
+    ],
+    "sections": [
+      {
+        "id": "order-costs",
+        "title": "Order costs energy.",
+        "conceptTitle": "Order costs energy.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Things tend to become disordered. A room gets messy by itself and never gets tidy by itself. Yet a cell builds large, orderly molecules from small ones. This does not break the laws of energy, because the cell takes in energy all the time and gives off heat and waste."
+          },
+          {
+            "type": "paragraph",
+            "text": "More energy has to come in than goes out. If the supply stops, order is lost, and the cell dies."
+          },
+          {
+            "type": "callout",
+            "title": "Plants, animals, everyone",
+            "text": "Some organisms capture energy from light. Others eat. All of them need a constant supply."
+          }
+        ],
+        "takeaway": "Energy in must be greater than energy lost."
+      },
+      {
+        "id": "coupling",
+        "title": "Let one reaction pay for another.",
+        "conceptTitle": "Let one reaction pay for another.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Some reactions release energy, such as breaking down sugar. Others need it, such as building a protein. A cell couples them: the energy released by one drives the other. The usual go-between is ATP."
+          },
+          {
+            "type": "paragraph",
+            "text": "When a cell breaks the last phosphate off ATP, it gets ADP and a phosphate, and energy is released. The cell then uses energy from food to put the phosphate back. You use and rebuild each ATP many times a day."
+          },
+          {
+            "type": "table",
+            "caption": "Which way does energy go?",
+            "columns": [
+              "Reaction",
+              "Energy",
+              "Linked to ATP"
+            ],
+            "rows": [
+              [
+                "Breaking down glucose",
+                "Released",
+                "ADP + phosphate → ATP"
+              ],
+              [
+                "Building a protein",
+                "Needed",
+                "ATP → ADP + phosphate"
+              ],
+              [
+                "Pumping sodium out of a cell",
+                "Needed",
+                "ATP → ADP + phosphate"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Releases or needs?",
+            "prompt": "Does each process release energy or need it?",
+            "bins": [
+              "Releases energy",
+              "Needs energy"
+            ],
+            "items": [
+              {
+                "text": "Starch is broken down to sugar.",
+                "bin": 0,
+                "why": "Large molecules are taken apart."
+              },
+              {
+                "text": "Amino acids are joined into an enzyme.",
+                "bin": 1,
+                "why": "Something large and orderly is built."
+              },
+              {
+                "text": "A muscle shortens.",
+                "bin": 1,
+                "why": "Movement is work, and ATP pays for it."
+              },
+              {
+                "text": "ATP loses a phosphate.",
+                "bin": 0,
+                "why": "This is how it pays."
+              }
+            ]
+          }
+        ],
+        "takeaway": "ATP carries energy from the reactions that release it to the ones that need it."
+      },
+      {
+        "id": "pathways",
+        "title": "Step by step.",
+        "conceptTitle": "Step by step.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A cell does not burn sugar in one flash. It uses a pathway, a chain of reactions in which the product of one step is the reactant of the next. Each step has its own enzyme. This lets the cell catch the energy in small amounts and control the speed."
+          },
+          {
+            "type": "paragraph",
+            "text": "The central pathways are nearly the same in all living things. Bacteria, archaea, mushrooms, and people all break down glucose by glycolysis. This is strong evidence that they share a common ancestor that did it first."
+          }
+        ],
+        "takeaway": "Each product is the next reactant, and nearly everyone uses the same path."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday",
+        "title": "A battery, not a warehouse",
+        "body": "Your body holds only a small amount of ATP at any moment, enough for a few seconds of hard work. In a day, you may use your own weight in it.",
+        "transferQuestion": "How can you use so much of something that you have so little of?",
+        "feedback": "It is recycled. Each ATP is broken down and rebuilt hundreds of times a day, as a phone battery is used and charged. Fat and glycogen are the warehouse."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-3",
+      "albert-3"
+    ],
+    "summary": "You are a very tidy thing in an untidy universe, and it costs you lunch every day.",
+    "minutes": 6,
+    "learningGoals": [
+      "3.3.A Describe the role of energy in living organisms.",
+      "3.3.B Explain how shared, conserved, and fundamental processes and features support the concept of common ancestry for all organisms."
+    ],
+    "bigIdea": "Life needs a steady supply of energy to stay in order. Cells spend it by linking a reaction that pays to one that costs.",
+    "context": "Fiveable students miss this topic about 36 percent of the time. You do not need the equation for free energy. You do need the idea."
+  },
+  "bankPath": "bio/banks/bio-3-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-3",
+      "label": "Fiveable: AP Biology Unit 3 review",
+      "url": "https://fiveable.me/ap-bio/unit-3",
+      "note": "Checked for common mistakes and for the topics that students miss most."
+    },
+    {
+      "id": "albert-3",
+      "label": "Albert: AP Biology Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

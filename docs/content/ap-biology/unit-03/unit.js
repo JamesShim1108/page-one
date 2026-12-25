@@ -1,4 +1,5 @@
-// Title and weighting follow the CED. Topics are added as they are written.
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
 
 export const unit = {
   schemaVersion: 1,
@@ -7,5 +8,34 @@ export const unit = {
   number: 3,
   title: "Cellular Energetics",
   period: "AP Exam weighting 12–16%",
-  status: "soon",
+  status: "ready",
+  description:
+    "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+  quizzes: [
+    {
+      id: "bio-3-practice",
+      courseId: "bio",
+      unitId: "bio-3",
+      title: "Unit 3 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("3.1", [4]),
+        mix("3.4", [4]),
+        mix("3.2", [4]),
+        mix("3.5", [4]),
+        mix("3.3", [4]),
+        mix("3.4", [5]),
+        mix("3.2", [5]),
+        mix("3.5", [5]),
+        mix("3.1", [6]),
+        mix("3.3", [5]),
+        mix("3.5", [6]),
+        mix("3.4", [6]),
+        mix("3.2", [7]),
+        mix("3.3", [8]),
+        mix("3.4", [8]),
+        mix("3.5", [8]),
+      ],
+    },
+  ],
 };
