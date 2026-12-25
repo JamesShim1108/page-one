@@ -1,5 +1,6 @@
-// Builder and standard question stems for Reading and Writing items on passages.
-// Each file of items calls passageItems() with its own ID prefix.
+// Builders and standard question stems for Reading and Writing items. Each file of items
+// calls passageItems() (questions on passages) or writingItems() (conventions,
+// transitions, and notes, with original texts) with its own ID prefix.
 
 const ids = ["A", "B", "C", "D"];
 export const PRECISE =
@@ -38,3 +39,67 @@ export const passageItems = (prefix) =>
       ),
     };
   };
+
+export const CONVENTIONS =
+  "Which choice completes the text so that it conforms to the conventions of Standard English?";
+export const TRANSITION =
+  "Which choice completes the text with the most logical transition?";
+const goal = (aim) =>
+  `The student wants to ${aim}. Which choice most effectively uses relevant information from the notes to accomplish this goal?`;
+export const notes = (...lines) =>
+  [
+    "While researching a topic, a student has taken the following notes:",
+    ...lines.map((line) => `• ${line}`),
+  ].join("\n");
+
+export function writingItems(prefix) {
+  // options: [[text, why it misses, or null for the answer], ...]. In a completion item
+  // the text marks the blank with [_]; it is stored whole, and the build hides the
+  // answer's wording.
+  function build(
+    id,
+    skillId,
+    difficulty,
+    stem,
+    text,
+    near,
+    options,
+    explanation,
+    extra = {},
+  ) {
+    const position = options.findIndex(([, why]) => why === null);
+    const { completes: asked, ...rest } = extra;
+    const completes = stem === CONVENTIONS || stem === TRANSITION || asked;
+    return {
+      schemaVersion: 1,
+      id: `${prefix}-${id}`,
+      skillId,
+      difficulty,
+      format: "single-select",
+      originalText: text.replace("[_]", options[position][0]),
+      ...(completes ? { blank: options[position][0] } : {}),
+      stem,
+      choices: options.map(([choice], index) => ({ id: ids[index], text: choice })),
+      answer: ids[position],
+      nearMiss: near,
+      explanation,
+      rationales: Object.fromEntries(
+        options
+          .map(([, why], index) => [ids[index], why])
+          .filter(([, why]) => why !== null),
+      ),
+      ...rest,
+    };
+  }
+  return {
+    build,
+    boundary: (id, level, ...rest) =>
+      build(id, "rw-boundaries", level, CONVENTIONS, ...rest),
+    form: (id, level, ...rest) =>
+      build(id, "rw-form-structure-sense", level, CONVENTIONS, ...rest),
+    transition: (id, level, ...rest) =>
+      build(id, "rw-transitions", level, TRANSITION, ...rest),
+    synthesis: (id, level, aim, ...rest) =>
+      build(id, "rw-rhetorical-synthesis", level, goal(aim), ...rest),
+  };
+}

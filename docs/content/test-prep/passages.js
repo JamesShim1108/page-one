@@ -1010,4 +1010,84 @@ export const passages = [
     text: "In a wee wooden schoolhouse, something put it into the boys' and girls' heads to buy gorgeous visiting-cards--ten cents a package--and exchange. The exchange was merry, till one girl, a tall newcomer, refused my card,--refused it peremptorily, with a glance. Then it dawned upon me with a certain suddenness that I was different from the others; or like, mayhap, in heart and life and longing, but shut out from their world by a vast veil.",
     source: dubois,
   },
+  {
+    id: "tp-p-darwin-valparaiso",
+    intro:
+      "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is in the hills of Chile. Anson was an earlier British naval commander.",
+    text: "The evening was fine, and the atmosphere so clear, that the masts of the vessels at anchor in the bay of Valparaiso, although no less than twenty-six geographical miles distant, could be distinguished clearly as little black streaks. A ship doubling the point under sail, appeared as a bright white speck. Anson expresses much surprise, in his voyage, at the distance at which his vessels were discovered from the coast; but he did not sufficiently allow for the height of the land, and the great transparency of the air.",
+    source: darwinBeagle,
+  },
+  {
+    id: "tp-p-maeterlinck-obeys",
+    intro:
+      "The following text is from Maurice Maeterlinck's 1901 book The Life of the Bee, translated by Alfred Sutro. The calyces are the parts of flowers that hold nectar.",
+    text: "And whom does the queen-bee obey? She is ruled by nourishment given her; for she does not take her own food, but is fed like a child by the very workers whom her fecundity harasses. And the food these workers deal out is nicely proportioned to the abundance of flowers, to the spoil brought back by those who visit the calyces. Here, then, as everywhere else in the world, one part of the circle is wrapped in darkness; here, as everywhere, it is from without, from an unknown power, that the supreme order issues; and the bees, like ourselves, obey the nameless lord of the wheel that incessantly turns on itself, and crushes the wills that have set it in motion.",
+    source: maeterlinck,
+  },
+  {
+    id: "tp-p-james-cramming",
+    intro:
+      "The following text is from William James's 1899 book Talks to Teachers on Psychology.",
+    text: "You now see why 'cramming' must be so poor a mode of study. Cramming seeks to stamp things in by intense application immediately before the ordeal. But a thing thus learned can form but few associations. On the other hand, the same thing recurring on different days, in different contexts, read, recited on, referred to again and again, related to other things and reviewed, gets well wrought into the mental structure. This is the reason why you should enforce on your pupils habits of continuous application. There is no moral turpitude in cramming. It would be the best, because the most economical, mode of study if it led to the results desired. But it does not, and your older pupils can readily be made to see the reason why.",
+    source: james,
+  },
+  {
+    id: "tp-p-ball-gravity",
+    intro: "The following text is from Robert Ball's 1885 book The Story of the Heavens.",
+    text: "We are accustomed to regard gravitation as a force of stupendous magnitude. Does not gravitation control the moon in its revolution around the earth? Is not even the mighty earth itself retained in its path around the sun by the surpassing power of the sun's attraction? No doubt the actual force which keeps the earth in its path, as well as that which retains the moon in our neighbourhood, is of vast intensity, but that is because gravitation is in such cases associated with bodies of enormous mass. No one can deny that all bodies accessible to our observation appear to attract each other in accordance with the law of gravitation; but it must be confessed that, unless one or both of the attracting bodies is of gigantic dimensions, the intensity is almost immeasurably small.",
+    source: ballHeavens,
+  },
+  {
+    id: "tp-p-james-memory",
+    intro:
+      "The following text is from William James's 1899 book Talks to Teachers on Psychology.",
+    text: "We have, then, not so much a faculty of memory as many faculties of memory. We have as many as we have systems of objects habitually thought of in connection with each other. A given object is held in the memory by the associates it has acquired within its own system exclusively. Learning the facts of another system will in no wise help it to stay in the mind, for the simple reason that it has no 'cues' within that other system.",
+    source: james,
+  },
+  {
+    id: "tp-p-cather-oration",
+    intro:
+      "The following text is from Willa Cather's 1918 novel My Ántonia. The narrator, Jim, has just graduated from high school. Mrs. Harling is a neighbor.",
+    text: "I thought my oration very good. It stated with fervour a great many things I had lately discovered. Mrs. Harling came to the Opera House to hear the Commencement exercises, and I looked at her most of the time while I made my speech. Her keen, intelligent eyes never left my face. Afterward she came back to the dressing-room where we stood, with our diplomas in our hands, walked up to me, and said heartily: 'You surprised me, Jim. I didn't believe you could do as well as that. You didn't get that speech out of books.' Among my graduation presents there was a silk umbrella from Mrs. Harling, with my name on the handle.",
+    source: cather,
+  },
+  {
+    id: "tp-p-darwin-potatoes",
+    intro:
+      "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is crossing the Andes with two companions. A Papin's digester is an early pressure cooker.",
+    text: 'At the place where we slept water necessarily boiled, from the diminished pressure of the atmosphere, at a lower temperature than it does in a less lofty country; the case being the converse of that of a Papin\'s digester. Hence the potatoes, after remaining for some hours in the boiling water, were nearly as hard as ever. The pot was left on the fire all night, and next morning it was boiled again, but yet the potatoes were not cooked. I found out this, by overhearing my two companions discussing the cause, they had come to the simple conclusion, "that the cursed pot [which was a new one] did not choose to boil potatoes."',
+    source: darwinBeagle,
+  },
+  {
+    id: "tp-p-ball-moonmap",
+    intro: "The following text is from Robert Ball's 1885 book The Story of the Heavens.",
+    text: "We often notice large blank spaces on maps of Africa and of Australia which indicate our ignorance of parts of the interior of those great continents. We can find no such blank spaces in the map of the moon. Astronomers know the surface of the moon better than geographers know the interior of Africa. Every spot on the face of the moon which is as large as an English parish has been mapped, and all the more important objects have been named.",
+    source: ballHeavens,
+  },
+  {
+    id: "tp-p-maeterlinck-novice",
+    intro:
+      "The following text is from Maurice Maeterlinck's 1901 book The Life of the Bee, translated by Alfred Sutro.",
+    text: "The first impression of the novice before whom an observation-hive is opened will be one of some disappointment. He had been told that this little glass case contained an unparalleled activity, an infinite number of wise laws, and a startling amalgam of mystery, experience, genius, calculation, science, of various industries, of certitude and prescience, of intelligent habits and curious feelings and virtues. All that he sees is a confused mass of little reddish groups, somewhat resembling roasted coffee-berries, or bunches of raisins piled against the glass. They look more dead than alive; their movements are slow, incoherent, and incomprehensible.",
+    source: maeterlinck,
+  },
+  {
+    id: "tp-p-kepler-gratz",
+    intro: "The following text is from Robert Ball's 1895 book Great Astronomers.",
+    text: "The career of a scientific professor in those early days appears generally to have been marked by rather more striking vicissitudes than usually befall a professor in a modern university. Kepler was a Protestant, and as such he had been appointed to his professorship at Gratz. A change, however, having taken place in the religious belief entertained by the ruling powers of the University, the Protestant professors were expelled. It seems that special influence having been exerted in Kepler's case on account of his exceptional eminence, he was recalled to Gratz and reinstated in the tenure of his chair.",
+    source: ballAstronomers,
+  },
+  {
+    id: "tp-p-darwin-earthquake",
+    intro:
+      "Text 1 is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is writing about life in Chile.",
+    text: 'It is impossible to be much surprised at the fear which natives and old residents, though some of them known to be men of great command of mind, so generally experience during earthquakes. I think, however, this excess of panic may be partly attributed to a want of habit in governing their fear, as it is not a feeling they are ashamed of. Indeed, the natives do not like to see a person indifferent. I heard of two Englishmen who, sleeping in the open air during a smart shock, knowing that there was no danger, did not rise. The natives cried out indignantly, "Look at those heretics, they do not even get out of their beds!"',
+    source: darwinBeagle,
+  },
+  {
+    id: "tp-p-james-habits",
+    intro: "Text 2 is from William James's 1899 book Talks to Teachers on Psychology.",
+    text: "It is very important that teachers should realize the importance of habit, and psychology helps us greatly at this point. We speak, it is true, of good habits and of bad habits; but, when people use the word 'habit,' in the majority of instances it is a bad habit which they have in mind. They talk of the smoking-habit and the swearing-habit and the drinking-habit, but not of the abstention-habit or the moderation-habit or the courage-habit. But the fact is that our virtues are habits as much as our vices. All our life, so far as it has definite form, is but a mass of habits,--practical, emotional, and intellectual,--systematically organized for our weal or woe, and bearing us irresistibly toward our destiny, whatever the latter may be.",
+    source: james,
+  },
 ];

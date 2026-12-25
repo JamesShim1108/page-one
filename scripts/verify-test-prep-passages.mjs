@@ -28,6 +28,7 @@ const { passages } = await import(
 function normalize(text) {
   return text
     .replace(/\r/g, "")
+    .replace(/(?<=\w)\*(?=\s)/g, "") // Footnote marks
     .replace(/_/g, "")
     .replace(/[‘’]/g, "'")
     .replace(/[“”]/g, '"')

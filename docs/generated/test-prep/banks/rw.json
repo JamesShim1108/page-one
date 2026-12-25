@@ -9004,6 +9004,1066 @@
           }
         }
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-001",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-maeterlinck-novice",
+      "blank": "disappointment",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "relief"
+        },
+        {
+          "id": "B",
+          "text": "disappointment"
+        },
+        {
+          "id": "C",
+          "text": "admiration"
+        },
+        {
+          "id": "D",
+          "text": "impatience"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "The novice was promised “unparalleled activity” but sees insects that “look more dead than alive.” The feeling that follows when a sight falls short of what was promised is disappointment.",
+      "rationales": {
+        "A": "The novice had expected something wonderful, so a dull sight would not relieve anyone.",
+        "C": "The novice was told to expect marvels, but what appears is only “a confused mass.”",
+        "D": "The text compares what was promised with what is seen, and nobody is kept waiting."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-maeterlinck-novice",
+        "intro": "The following text is from Maurice Maeterlinck's 1901 book The Life of the Bee, translated by Alfred Sutro.",
+        "text": "The first impression of the novice before whom an observation-hive is opened will be one of some disappointment. He had been told that this little glass case contained an unparalleled activity, an infinite number of wise laws, and a startling amalgam of mystery, experience, genius, calculation, science, of various industries, of certitude and prescience, of intelligent habits and curious feelings and virtues. All that he sees is a confused mass of little reddish groups, somewhat resembling roasted coffee-berries, or bunches of raisins piled against the glass. They look more dead than alive; their movements are slow, incoherent, and incomprehensible.",
+        "source": {
+          "author": "Maurice Maeterlinck, translated by Alfred Sutro",
+          "title": "The Life of the Bee",
+          "year": 1901,
+          "publication": "Dodd, Mead",
+          "url": "https://www.gutenberg.org/ebooks/4511",
+          "basis": "us-pre-1931",
+          "gutenberg": 4511
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-002",
+      "skillId": "rw-words-in-context",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-kepler-gratz",
+      "blank": "vicissitudes",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "vicissitudes"
+        },
+        {
+          "id": "B",
+          "text": "privileges"
+        },
+        {
+          "id": "C",
+          "text": "rivalries"
+        },
+        {
+          "id": "D",
+          "text": "accomplishments"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "Kepler is appointed, expelled, and then recalled. “Vicissitudes” are changes of fortune, good and bad, which fits this series of ups and downs.",
+      "rationales": {
+        "B": "Kepler was called back to his post, but he had first been expelled from it.",
+        "C": "The text describes a change of rulers and policy and no contest between scholars.",
+        "D": "The events in the text happen to Kepler, and none of them is something he achieved."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-kepler-gratz",
+        "intro": "The following text is from Robert Ball's 1895 book Great Astronomers.",
+        "text": "The career of a scientific professor in those early days appears generally to have been marked by rather more striking vicissitudes than usually befall a professor in a modern university. Kepler was a Protestant, and as such he had been appointed to his professorship at Gratz. A change, however, having taken place in the religious belief entertained by the ruling powers of the University, the Protestant professors were expelled. It seems that special influence having been exerted in Kepler's case on account of his exceptional eminence, he was recalled to Gratz and reinstated in the tenure of his chair.",
+        "source": {
+          "author": "Robert S. Ball",
+          "title": "Great Astronomers",
+          "year": 1895,
+          "publication": "Isbister",
+          "url": "https://www.gutenberg.org/ebooks/2298",
+          "basis": "us-pre-1931",
+          "gutenberg": 2298
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-003",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-darwin-valparaiso",
+      "underline": "A ship doubling the point under sail, appeared as a bright white speck.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It identifies the ship that Anson commanded."
+        },
+        {
+          "id": "B",
+          "text": "It corrects a mistake about the distance to the bay."
+        },
+        {
+          "id": "C",
+          "text": "It explains why the air near the coast was so clear."
+        },
+        {
+          "id": "D",
+          "text": "It gives a second example of how far the author could see."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The first sentence says that the air was so clear that masts could be seen from twenty-six miles away. The underlined sentence adds another distant object that was visible: a ship under sail.",
+      "rationales": {
+        "A": "Anson is mentioned later, as someone who sailed on an earlier voyage.",
+        "B": "The distance is stated earlier and is not questioned.",
+        "C": "The sentence describes what could be seen and gives no cause."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-darwin-valparaiso",
+        "intro": "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is in the hills of Chile. Anson was an earlier British naval commander.",
+        "text": "The evening was fine, and the atmosphere so clear, that the masts of the vessels at anchor in the bay of Valparaiso, although no less than twenty-six geographical miles distant, could be distinguished clearly as little black streaks. A ship doubling the point under sail, appeared as a bright white speck. Anson expresses much surprise, in his voyage, at the distance at which his vessels were discovered from the coast; but he did not sufficiently allow for the height of the land, and the great transparency of the air.",
+        "source": {
+          "author": "Charles Darwin",
+          "title": "The Voyage of the Beagle",
+          "year": 1845,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/944",
+          "basis": "us-pre-1931",
+          "gutenberg": 944
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-004",
+      "skillId": "rw-text-structure",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-maeterlinck-obeys",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It raises a question, traces a chain of causes to answer it, and ends with a broad reflection."
+        },
+        {
+          "id": "B",
+          "text": "It raises a question, compares two possible answers to it, and then chooses the one with more support."
+        },
+        {
+          "id": "C",
+          "text": "It describes an experiment with a hive and then draws a conclusion about how queens are fed."
+        },
+        {
+          "id": "D",
+          "text": "It states a common belief about bees and then presents observations that prove it wrong."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The question is “whom does the queen-bee obey?” The answer runs from her food to the workers to the flowers, and then outward to “an unknown power” that rules bees and people alike.",
+      "rationales": {
+        "B": "The text follows one line of causes and never weighs two answers against each other.",
+        "C": "No experiment is described, and the feeding is reported as a general fact.",
+        "D": "The text begins with a question and not with a belief that it goes on to reject."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-maeterlinck-obeys",
+        "intro": "The following text is from Maurice Maeterlinck's 1901 book The Life of the Bee, translated by Alfred Sutro. The calyces are the parts of flowers that hold nectar.",
+        "text": "And whom does the queen-bee obey? She is ruled by nourishment given her; for she does not take her own food, but is fed like a child by the very workers whom her fecundity harasses. And the food these workers deal out is nicely proportioned to the abundance of flowers, to the spoil brought back by those who visit the calyces. Here, then, as everywhere else in the world, one part of the circle is wrapped in darkness; here, as everywhere, it is from without, from an unknown power, that the supreme order issues; and the bees, like ourselves, obey the nameless lord of the wheel that incessantly turns on itself, and crushes the wills that have set it in motion.",
+        "source": {
+          "author": "Maurice Maeterlinck, translated by Alfred Sutro",
+          "title": "The Life of the Bee",
+          "year": 1901,
+          "publication": "Dodd, Mead",
+          "url": "https://www.gutenberg.org/ebooks/4511",
+          "basis": "us-pre-1931",
+          "gutenberg": 4511
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-005",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-james-cramming",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To describe the methods that students use when they cram"
+        },
+        {
+          "id": "B",
+          "text": "To argue that cramming is dishonest and should be punished"
+        },
+        {
+          "id": "C",
+          "text": "To explain why repeated study over time works better than cramming"
+        },
+        {
+          "id": "D",
+          "text": "To show teachers how to help students cram more efficiently"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "James says that crammed facts “can form but few associations,” while the same thing met “on different days, in different contexts” becomes fixed in the mind.",
+      "rationales": {
+        "A": "Cramming is defined in one sentence, but the text is about whether it works.",
+        "B": "The author says that there is “no moral turpitude in cramming.”",
+        "D": "The author wants teachers to encourage “continuous application” in its place."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-james-cramming",
+        "intro": "The following text is from William James's 1899 book Talks to Teachers on Psychology.",
+        "text": "You now see why 'cramming' must be so poor a mode of study. Cramming seeks to stamp things in by intense application immediately before the ordeal. But a thing thus learned can form but few associations. On the other hand, the same thing recurring on different days, in different contexts, read, recited on, referred to again and again, related to other things and reviewed, gets well wrought into the mental structure. This is the reason why you should enforce on your pupils habits of continuous application. There is no moral turpitude in cramming. It would be the best, because the most economical, mode of study if it led to the results desired. But it does not, and your older pupils can readily be made to see the reason why.",
+        "source": {
+          "author": "William James",
+          "title": "Talks to Teachers on Psychology",
+          "year": 1899,
+          "publication": "Henry Holt",
+          "url": "https://www.gutenberg.org/ebooks/16287",
+          "basis": "us-pre-1931",
+          "gutenberg": 16287
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-006",
+      "skillId": "rw-text-structure",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-ball-gravity",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It presents two theories of gravitation and then explains which of them astronomers accept."
+        },
+        {
+          "id": "B",
+          "text": "It presents a common impression, supports it with examples, and then shows its limits."
+        },
+        {
+          "id": "C",
+          "text": "It describes the motions of the moon and the earth and then predicts how they will change."
+        },
+        {
+          "id": "D",
+          "text": "It asks several questions about gravitation and then admits that they cannot be answered."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The text begins with the idea that gravitation is stupendous, gives the moon and the earth as examples, and then says that the force is tiny unless one of the bodies is enormous.",
+      "rationales": {
+        "A": "Only one law of gravitation is discussed, and nobody is said to dispute it.",
+        "C": "The motions are examples of strong gravitation, and no change is predicted.",
+        "D": "The questions make a point about the strength of gravitation, and their answers are plain."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-ball-gravity",
+        "intro": "The following text is from Robert Ball's 1885 book The Story of the Heavens.",
+        "text": "We are accustomed to regard gravitation as a force of stupendous magnitude. Does not gravitation control the moon in its revolution around the earth? Is not even the mighty earth itself retained in its path around the sun by the surpassing power of the sun's attraction? No doubt the actual force which keeps the earth in its path, as well as that which retains the moon in our neighbourhood, is of vast intensity, but that is because gravitation is in such cases associated with bodies of enormous mass. No one can deny that all bodies accessible to our observation appear to attract each other in accordance with the law of gravitation; but it must be confessed that, unless one or both of the attracting bodies is of gigantic dimensions, the intensity is almost immeasurably small.",
+        "source": {
+          "author": "Robert S. Ball",
+          "title": "The Story of the Heavens",
+          "year": 1885,
+          "publication": "Cassell",
+          "url": "https://www.gutenberg.org/ebooks/27378",
+          "basis": "us-pre-1931",
+          "gutenberg": 27378
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-007",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-james-memory",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "People with strong memories have learned to connect every subject to every other subject."
+        },
+        {
+          "id": "B",
+          "text": "Memory grows weaker as a person tries to learn more systems of facts."
+        },
+        {
+          "id": "C",
+          "text": "Learning in one subject strengthens memory in general and so helps with other subjects."
+        },
+        {
+          "id": "D",
+          "text": "Memory for a fact depends on its links to related facts and not on one general ability."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "James replaces a single “faculty of memory” with many. A fact is held by the associates “within its own system exclusively,” so knowledge in another system does not help.",
+      "rationales": {
+        "A": "The author says that each system of facts is separate and does not describe people with strong memories.",
+        "B": "The author says that a second system does not help the first, and he never says that it does harm.",
+        "C": "This is the view that the author rejects, because another system has no “cues” to offer."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-james-memory",
+        "intro": "The following text is from William James's 1899 book Talks to Teachers on Psychology.",
+        "text": "We have, then, not so much a faculty of memory as many faculties of memory. We have as many as we have systems of objects habitually thought of in connection with each other. A given object is held in the memory by the associates it has acquired within its own system exclusively. Learning the facts of another system will in no wise help it to stay in the mind, for the simple reason that it has no 'cues' within that other system.",
+        "source": {
+          "author": "William James",
+          "title": "Talks to Teachers on Psychology",
+          "year": 1899,
+          "publication": "Henry Holt",
+          "url": "https://www.gutenberg.org/ebooks/16287",
+          "basis": "us-pre-1931",
+          "gutenberg": 16287
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-008",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-cather-oration",
+      "stem": "According to the text, why was Mrs. Harling surprised?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Jim looked at her during most of the speech."
+        },
+        {
+          "id": "B",
+          "text": "Jim repeated ideas that he had read in books."
+        },
+        {
+          "id": "C",
+          "text": "Jim’s speech was better than she had expected."
+        },
+        {
+          "id": "D",
+          "text": "Jim had decided to give a speech at the last minute."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "Mrs. Harling tells Jim, “I didn’t believe you could do as well as that.”",
+      "rationales": {
+        "A": "Jim did look at her, but she does not mention it.",
+        "B": "She says the opposite: “You didn’t get that speech out of books.”",
+        "D": "Nothing in the text says when Jim decided to speak."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-cather-oration",
+        "intro": "The following text is from Willa Cather's 1918 novel My Ántonia. The narrator, Jim, has just graduated from high school. Mrs. Harling is a neighbor.",
+        "text": "I thought my oration very good. It stated with fervour a great many things I had lately discovered. Mrs. Harling came to the Opera House to hear the Commencement exercises, and I looked at her most of the time while I made my speech. Her keen, intelligent eyes never left my face. Afterward she came back to the dressing-room where we stood, with our diplomas in our hands, walked up to me, and said heartily: 'You surprised me, Jim. I didn't believe you could do as well as that. You didn't get that speech out of books.' Among my graduation presents there was a silk umbrella from Mrs. Harling, with my name on the handle.",
+        "source": {
+          "author": "Willa Cather",
+          "title": "My Ántonia",
+          "year": 1918,
+          "publication": "Houghton Mifflin",
+          "url": "https://www.gutenberg.org/ebooks/242",
+          "basis": "us-pre-1931",
+          "gutenberg": 242
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-009",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-darwin-potatoes",
+      "stem": "According to the text, why did the potatoes stay hard?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The water boiled at a lower temperature than it does at lower elevations."
+        },
+        {
+          "id": "B",
+          "text": "The potatoes were taken out of the water after only a few minutes."
+        },
+        {
+          "id": "C",
+          "text": "The fire went out during the night, so the water cooled."
+        },
+        {
+          "id": "D",
+          "text": "The pot was new and had not been used for cooking before."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "Darwin says that because of “the diminished pressure of the atmosphere,” water boiled at a lower temperature, and “hence the potatoes . . . were nearly as hard as ever.”",
+      "rationales": {
+        "B": "They were in boiling water “for some hours,” and then were left on the fire all night.",
+        "C": "The pot “was left on the fire all night” and was boiled again in the morning.",
+        "D": "This is what the companions believed, and Darwin treats it as a joke."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-darwin-potatoes",
+        "intro": "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is crossing the Andes with two companions. A Papin's digester is an early pressure cooker.",
+        "text": "At the place where we slept water necessarily boiled, from the diminished pressure of the atmosphere, at a lower temperature than it does in a less lofty country; the case being the converse of that of a Papin's digester. Hence the potatoes, after remaining for some hours in the boiling water, were nearly as hard as ever. The pot was left on the fire all night, and next morning it was boiled again, but yet the potatoes were not cooked. I found out this, by overhearing my two companions discussing the cause, they had come to the simple conclusion, \"that the cursed pot [which was a new one] did not choose to boil potatoes.\"",
+        "source": {
+          "author": "Charles Darwin",
+          "title": "The Voyage of the Beagle",
+          "year": 1845,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/944",
+          "basis": "us-pre-1931",
+          "gutenberg": 944
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-010",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-ball-moonmap",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Maps of Africa and Australia contain many errors that astronomers have noticed."
+        },
+        {
+          "id": "B",
+          "text": "The surface of the moon is known more completely than parts of the earth are."
+        },
+        {
+          "id": "C",
+          "text": "The moon has fewer large features than the earth, so it is easier to map."
+        },
+        {
+          "id": "D",
+          "text": "Geographers should use the methods of astronomers to explore the interior of Africa."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The author contrasts maps that have “large blank spaces” with a map of the moon that has none, and says that astronomers know the moon better than geographers know the interior of Africa.",
+      "rationales": {
+        "A": "The text mentions blank spaces on those maps and not errors.",
+        "C": "The text does not compare the number of features or say that the moon was easy to map.",
+        "D": "The text compares what the two groups know and gives no advice."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-ball-moonmap",
+        "intro": "The following text is from Robert Ball's 1885 book The Story of the Heavens.",
+        "text": "We often notice large blank spaces on maps of Africa and of Australia which indicate our ignorance of parts of the interior of those great continents. We can find no such blank spaces in the map of the moon. Astronomers know the surface of the moon better than geographers know the interior of Africa. Every spot on the face of the moon which is as large as an English parish has been mapped, and all the more important objects have been named.",
+        "source": {
+          "author": "Robert S. Ball",
+          "title": "The Story of the Heavens",
+          "year": 1885,
+          "publication": "Cassell",
+          "url": "https://www.gutenberg.org/ebooks/27378",
+          "basis": "us-pre-1931",
+          "gutenberg": 27378
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-011",
+      "skillId": "rw-cross-text",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-darwin-earthquake",
+        "tp-p-james-habits"
+      ],
+      "stem": "Based on the texts, how would James (Text 2) most likely respond to Darwin’s explanation of the panic described in Text 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "He would doubt it, because he believes that habits are formed only by bad behavior."
+        },
+        {
+          "id": "B",
+          "text": "He would agree with it, because he believes that fear is a virtue that people should develop."
+        },
+        {
+          "id": "C",
+          "text": "He would agree with it, because he believes that courage, like other virtues, comes from habit."
+        },
+        {
+          "id": "D",
+          "text": "He would doubt it, because he believes that people cannot change the lives they are destined to have."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "Darwin credits the panic partly to “a want of habit in governing their fear.” James names a “courage-habit” and says that virtues are habits, so he would find it reasonable that people who had not practiced courage would panic.",
+      "rationales": {
+        "A": "James says that people wrongly think only of bad habits, and that “our virtues are habits as much as our vices.”",
+        "B": "James lists courage as a habit worth having and says nothing in favor of fear.",
+        "D": "James says that habits carry people toward their destiny, so habits are what shape it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-darwin-earthquake",
+          "intro": "Text 1 is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin is writing about life in Chile.",
+          "text": "It is impossible to be much surprised at the fear which natives and old residents, though some of them known to be men of great command of mind, so generally experience during earthquakes. I think, however, this excess of panic may be partly attributed to a want of habit in governing their fear, as it is not a feeling they are ashamed of. Indeed, the natives do not like to see a person indifferent. I heard of two Englishmen who, sleeping in the open air during a smart shock, knowing that there was no danger, did not rise. The natives cried out indignantly, \"Look at those heretics, they do not even get out of their beds!\"",
+          "source": {
+            "author": "Charles Darwin",
+            "title": "The Voyage of the Beagle",
+            "year": 1845,
+            "publication": "John Murray",
+            "url": "https://www.gutenberg.org/ebooks/944",
+            "basis": "us-pre-1931",
+            "gutenberg": 944
+          }
+        },
+        {
+          "id": "tp-p-james-habits",
+          "intro": "Text 2 is from William James's 1899 book Talks to Teachers on Psychology.",
+          "text": "It is very important that teachers should realize the importance of habit, and psychology helps us greatly at this point. We speak, it is true, of good habits and of bad habits; but, when people use the word 'habit,' in the majority of instances it is a bad habit which they have in mind. They talk of the smoking-habit and the swearing-habit and the drinking-habit, but not of the abstention-habit or the moderation-habit or the courage-habit. But the fact is that our virtues are habits as much as our vices. All our life, so far as it has definite form, is but a mass of habits,--practical, emotional, and intellectual,--systematically organized for our weal or woe, and bearing us irresistibly toward our destiny, whatever the latter may be.",
+          "source": {
+            "author": "William James",
+            "title": "Talks to Teachers on Psychology",
+            "year": 1899,
+            "publication": "Henry Holt",
+            "url": "https://www.gutenberg.org/ebooks/16287",
+            "basis": "us-pre-1931",
+            "gutenberg": 16287
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-012",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Gwendolyn Brooks (1917–2000) was an American poet.\n• She spent most of her life in Chicago.\n• Many of her poems portray everyday life in the city’s Black neighborhoods.\n• In 1950, she became the first Black writer to win a Pulitzer Prize.\n• She won the prize for her book Annie Allen.",
+      "stem": "The student wants to introduce Gwendolyn Brooks to an audience unfamiliar with her. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Gwendolyn Brooks, an American poet who portrayed life in Chicago’s Black neighborhoods, was the first Black writer to win a Pulitzer Prize."
+        },
+        {
+          "id": "B",
+          "text": "Annie Allen won a Pulitzer Prize in 1950."
+        },
+        {
+          "id": "C",
+          "text": "Like many other writers, Brooks spent most of her life in one city, and that city appears in many of the poems that she published during her career."
+        },
+        {
+          "id": "D",
+          "text": "Brooks’s 1950 prize was for Annie Allen, which came out before many of her other poems."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "An introduction for people who do not know Brooks should say who she was and why she is important. Only this choice does both.",
+      "rationales": {
+        "B": "This names the book and not the poet who wrote it.",
+        "C": "This does not say who Brooks was or why she matters, and it leaves out her first name.",
+        "D": "This assumes that the audience already knows who Brooks was."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-013",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• The Suez Canal opened in 1869.\n• It connects the Mediterranean Sea and the Red Sea.\n• It has no locks, because the seas at its two ends are at nearly the same level.\n• The Panama Canal opened in 1914.\n• It connects the Atlantic and Pacific Oceans.\n• Its locks lift ships up to a lake and then lower them again.",
+      "stem": "The student wants to emphasize a difference in how the two canals work. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The Suez Canal opened in 1869, whereas the Panama Canal did not open until 1914."
+        },
+        {
+          "id": "B",
+          "text": "Both the Suez Canal and the Panama Canal let ships pass from one large body of water to another."
+        },
+        {
+          "id": "C",
+          "text": "Ships are lifted and lowered by locks in the Panama Canal, while the Suez Canal needs no locks."
+        },
+        {
+          "id": "D",
+          "text": "The Panama Canal joins two oceans, but the Suez Canal joins the Mediterranean Sea and the Red Sea."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The goal has two parts: a difference, and one about how the canals work. The locks are the only working part that the notes contrast.",
+      "rationales": {
+        "A": "This is a difference in age and not in how the canals work.",
+        "B": "This is a similarity.",
+        "D": "This is a difference in what the canals connect."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-014",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• In 1854, cholera broke out in the Soho district of London.\n• Many doctors believed that bad air spread the disease.\n• The physician John Snow marked the locations of cholera deaths on a map.\n• Most of the deaths were near a water pump on Broad Street.\n• Snow concluded that contaminated water was spreading the disease.",
+      "stem": "The student wants to present the conclusion that John Snow reached. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "In 1854, many doctors in London believed that bad air spread cholera."
+        },
+        {
+          "id": "B",
+          "text": "John Snow found that most cholera deaths in Soho had occurred near one water pump."
+        },
+        {
+          "id": "C",
+          "text": "To study the 1854 outbreak, John Snow marked cholera deaths on a map of Soho."
+        },
+        {
+          "id": "D",
+          "text": "John Snow determined that the 1854 cholera outbreak in Soho was spread by contaminated water."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "A conclusion is what the researcher decided the evidence showed. For Snow, it was that contaminated water spread cholera.",
+      "rationales": {
+        "A": "This is the view of other doctors, which Snow came to reject.",
+        "B": "This is the evidence that led to his conclusion.",
+        "C": "This describes his method."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-015",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Jacob Lawrence was an American painter.\n• In 1941, he completed The Migration Series, a set of 60 panels.\n• The panels tell the story of Black Americans who moved from the rural South to the North.\n• The Museum of Modern Art and the Phillips Collection both wanted to buy the series.\n• They agreed that one would buy the even-numbered panels and the other the odd-numbered ones.",
+      "stem": "The student wants to explain why the panels of the series are divided between two museums. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The 60 panels of Jacob Lawrence’s The Migration Series tell the story of Black Americans who moved from the rural South to the North."
+        },
+        {
+          "id": "B",
+          "text": "The panels of The Migration Series are held by two museums because both wanted to buy the series and agreed to split it."
+        },
+        {
+          "id": "C",
+          "text": "The Museum of Modern Art and the Phillips Collection each hold half of the panels of The Migration Series, a set of 60 completed in 1941."
+        },
+        {
+          "id": "D",
+          "text": "Jacob Lawrence completed The Migration Series in 1941, and its panels are numbered from 1 to 60."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "The goal asks for a reason. Both museums wanted the series, so they agreed to share it.",
+      "rationales": {
+        "A": "This describes what the series shows and does not mention the museums.",
+        "C": "This says that the panels are divided but gives no reason.",
+        "D": "The numbering is how the panels were split and not why."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-016",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Plants do not have muscles or nerves.\n• Some plants move quickly when they are touched.\n• The Venus flytrap snaps its leaves shut when an insect brushes the hairs inside.\n• The sensitive plant folds its leaflets when it is touched.\n• Folding may discourage animals from eating the plant.",
+      "stem": "The student wants to make a generalization about plants and support it with a specific example. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Some plants move quickly when touched: the Venus flytrap, for instance, snaps shut when an insect brushes its hairs."
+        },
+        {
+          "id": "B",
+          "text": "The Venus flytrap snaps its leaves shut, and the sensitive plant folds its leaflets."
+        },
+        {
+          "id": "C",
+          "text": "Plants have no muscles or nerves, yet some plants can move quickly when they are touched."
+        },
+        {
+          "id": "D",
+          "text": "When it is touched, the sensitive plant quickly folds its leaflets, which may keep hungry animals from eating the plant."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The goal has two parts. This choice makes a statement about some plants in general and then supports it with the flytrap.",
+      "rationales": {
+        "B": "This gives two examples but does not state what they show about plants.",
+        "C": "This states a generalization but gives no example.",
+        "D": "This is about one plant and makes no general statement."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-017",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The bones in a bat’s wing match the bones in a human hand, although the bat’s finger bones are much longer. Similarly, a whale’s flipper contains finger bones, hidden beneath smooth skin.",
+      "blank": "Similarly,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "As a result,"
+        },
+        {
+          "id": "B",
+          "text": "Instead,"
+        },
+        {
+          "id": "C",
+          "text": "Similarly,"
+        },
+        {
+          "id": "D",
+          "text": "Nevertheless,"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "Both sentences describe an animal whose limb contains finger bones like those of a hand. “Similarly” adds a matching case.",
+      "rationales": {
+        "A": "The whale’s flipper is not caused by the bat’s wing.",
+        "B": "The whale does not replace the bat’s case or contradict it.",
+        "D": "The second sentence agrees with the pattern in the first."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-018",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Since 1967, the length of a second has been defined by the vibrations of cesium atoms. Before then, it had been based on the motion of the earth, which is not perfectly regular.",
+      "blank": "Before then,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "In particular,"
+        },
+        {
+          "id": "B",
+          "text": "Consequently,"
+        },
+        {
+          "id": "C",
+          "text": "Since then,"
+        },
+        {
+          "id": "D",
+          "text": "Before then,"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The verb “had been based” places the second sentence earlier in time than 1967. “Before then” marks that step back.",
+      "rationales": {
+        "A": "The second sentence describes an older definition and not a detail of the new one.",
+        "B": "The older definition did not result from the newer one.",
+        "C": "The phrase “had been based” refers to a time before 1967."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-019",
+      "skillId": "rw-transitions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "The library’s new scanner can copy an entire rare book in an hour, a job that once took a full day. Even so, some volumes are so fragile that a person must still photograph them by hand, one page at a time.",
+      "blank": "Even so,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Even so,"
+        },
+        {
+          "id": "B",
+          "text": "That is,"
+        },
+        {
+          "id": "C",
+          "text": "Moreover,"
+        },
+        {
+          "id": "D",
+          "text": "Accordingly,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The first sentence praises the scanner. The second gives a case that it cannot handle, so the transition must concede the first point and then turn: “even so.”",
+      "rationales": {
+        "B": "The second sentence does not restate the first in other words.",
+        "C": "The second sentence limits the scanner’s usefulness and does not add to it.",
+        "D": "The need to work by hand does not follow from the scanner’s speed."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s5-020",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "In the 1860s, workers for the Central Pacific Railroad laid track eastward from Sacramento, California. At the same time, workers for the Union Pacific were building westward from Nebraska. The two lines met in Utah in 1869.",
+      "blank": "At the same time,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "In conclusion,"
+        },
+        {
+          "id": "B",
+          "text": "Afterward,"
+        },
+        {
+          "id": "C",
+          "text": "For example,"
+        },
+        {
+          "id": "D",
+          "text": "At the same time,"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "The two crews worked toward each other during the same years. “At the same time” shows that the actions overlap.",
+      "rationales": {
+        "A": "The second sentence reports a new fact and does not sum up the first.",
+        "B": "The lines met in the middle, so the two companies were building in the same years.",
+        "C": "The Union Pacific’s work is not an example of the Central Pacific’s."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
     }
   ]
 }
