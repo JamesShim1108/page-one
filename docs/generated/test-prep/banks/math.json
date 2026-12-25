@@ -4786,6 +4786,874 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-math-s10-001",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "144"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the value of x, and the question asks for x + 1.",
+        "C": "This subtracts 4 from 36 instead of dividing by 4.",
+        "D": "This multiplies 36 by 4 instead of dividing."
+      },
+      "stem": "If 4(x + 1) = 36, what is the value of x + 1?",
+      "explanation": "Divide both sides by 4 to get x + 1 = 9, with no need to find x.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-002",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "A streaming service charges $6 to join and $4 for each month after that. Noor has paid $50 in all. For how many months has she paid?",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "explanation": "If m is the number of months, then 6 + 4m = 50. Subtracting 6 gives 4m = 44, so m = 11.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-003",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "−3"
+        },
+        {
+          "id": "D",
+          "text": "−8"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This is the y-intercept.",
+        "B": "The sign of the coefficient of x is negative.",
+        "D": "This is the opposite of the y-intercept."
+      },
+      "stem": "What is the slope of the line with equation y = 8 − 3x in the xy-plane?",
+      "explanation": "In the form y = mx + b, the equation is y = −3x + 8, so the slope is −3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-004",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "In the xy-plane, the graph of 5x + 2y = 30 crosses the y-axis at the point (0, b). What is the value of b?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "On the y-axis, x is 0. Then 2y = 30, so y = 15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-005",
+      "skillId": "math-linear-functions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Each additional tray raises the height of the stack by 5 centimeters."
+        },
+        {
+          "id": "B",
+          "text": "The stack is 5 centimeters high before any trays are added."
+        },
+        {
+          "id": "C",
+          "text": "The cart can hold at most 5 trays."
+        },
+        {
+          "id": "D",
+          "text": "Every 5 added trays raise the height by 1 centimeter."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "The height before any trays are added is h(0), which is 12.",
+        "C": "The function says nothing about a limit.",
+        "D": "This reverses the rate, because 5 trays add 25 centimeters."
+      },
+      "stem": "The function h(t) = 12 + 5t gives the height, in centimeters, of a stack of trays, where t is the number of trays added to a cart that already holds some. What is the best interpretation of 5 in this context?",
+      "explanation": "The 5 multiplies t, so it is the change in height for each additional tray.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-006",
+      "skillId": "math-linear-functions",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "The table shows three values of x and the corresponding values of f(x) for the linear function f. What is the value of f(5)?",
+      "table": {
+        "title": "Values of f",
+        "data": "illustrative",
+        "columns": [
+          "x",
+          "f(x)"
+        ],
+        "rows": [
+          [
+            "1",
+            "10"
+          ],
+          [
+            "2",
+            "17"
+          ],
+          [
+            "3",
+            "24"
+          ]
+        ]
+      },
+      "acceptedAnswers": [
+        "38"
+      ],
+      "explanation": "Each increase of 1 in x adds 7 to f(x), so f(4) = 31 and f(5) = 38.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-007",
+      "skillId": "math-linear-systems",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(15, 5)"
+        },
+        {
+          "id": "B",
+          "text": "(4, 16)"
+        },
+        {
+          "id": "C",
+          "text": "(5, 15)"
+        },
+        {
+          "id": "D",
+          "text": "(6, 18)"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This switches the values of x and y.",
+        "B": "The values add to 20, but 16 is not 3 times 4.",
+        "D": "The y-value is 3 times the x-value, but they add to 24."
+      },
+      "stem": "y = 3x\nx + y = 20\n\nWhat is the solution (x, y) to the given system of equations?",
+      "explanation": "Substituting 3x for y gives 4x = 20, so x = 5 and y = 15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-008",
+      "skillId": "math-linear-systems",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "2x + y = 17\n2x − y = 7\n\nIf (x, y) is the solution to the given system of equations, what is the value of x?",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "Adding the equations gives 4x = 24, so x = 6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-009",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This gives 26, which is not less than 20.",
+        "B": "This gives exactly 20, and 20 is not less than 20.",
+        "C": "This gives 23, which is not less than 20."
+      },
+      "stem": "Which value of x is a solution to the inequality 3x + 5 < 20?",
+      "explanation": "Subtracting 5 and dividing by 3 gives x < 5, and only 4 is less than 5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-010",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "Mateo has $60 to spend on seed packets that cost $7 each, including tax. What is the greatest number of packets that he can buy?",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "If p is the number of packets, then 7p ≤ 60, so p is at most about 8.57. He can buy 8 whole packets for $56.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-011",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5x² − 2x"
+        },
+        {
+          "id": "B",
+          "text": "9x² + 8x"
+        },
+        {
+          "id": "C",
+          "text": "5x² + 8x"
+        },
+        {
+          "id": "D",
+          "text": "9x² − 2x"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The minus sign changes −5x to +5x.",
+        "B": "The squared terms should be subtracted.",
+        "D": "This adds the two expressions instead of subtracting."
+      },
+      "stem": "Which expression is equivalent to (7x² + 3x) − (2x² − 5x)?",
+      "explanation": "Distributing the minus sign gives 7x² + 3x − 2x² + 5x, which combines to 5x² + 8x.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-012",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6x(x² + 3)"
+        },
+        {
+          "id": "B",
+          "text": "6x(x² + 18)"
+        },
+        {
+          "id": "C",
+          "text": "6x³(1 + 3x)"
+        },
+        {
+          "id": "D",
+          "text": "24x⁴"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "Distributing this gives 6x³ + 108x.",
+        "C": "Distributing this gives 6x³ + 18x⁴.",
+        "D": "The two terms have different powers of x, so they cannot be combined."
+      },
+      "stem": "Which expression is equivalent to 6x³ + 18x?",
+      "explanation": "Both terms have the factor 6x, and dividing each term by 6x leaves x² + 3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-013",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "x² − 81 = 0\n\nWhat is the positive solution to the given equation?",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "Adding 81 gives x² = 81, so x is 9 or −9. The positive one is 9.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-014",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "−3 and 8"
+        },
+        {
+          "id": "B",
+          "text": "3 and −8"
+        },
+        {
+          "id": "C",
+          "text": "3 and 8"
+        },
+        {
+          "id": "D",
+          "text": "−24 and 0"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "Each solution makes its factor equal to 0, so the signs are reversed.",
+        "C": "The factor x + 8 is 0 when x is negative 8.",
+        "D": "The number −24 is the product of −3 and 8, not a solution."
+      },
+      "stem": "What are the solutions to (x − 3)(x + 8) = 0?",
+      "explanation": "A product is 0 when one of its factors is 0. That happens when x = 3 and when x = −8.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-015",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "The function g is defined by g(x) = x² − 4x + 10. What is the value of g(6)?",
+      "acceptedAnswers": [
+        "22"
+      ],
+      "explanation": "Substituting 6 for x gives 36 − 24 + 10 = 22.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-016",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "120"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This is the factor by which the number grows each hour.",
+        "B": "This is the number after 1 hour.",
+        "C": "The model gives 40 when t is 0."
+      },
+      "stem": "The function N(t) = 40(3)ᵗ models the number of bacteria in a dish t hours after an experiment began. How many bacteria were in the dish when the experiment began?",
+      "explanation": "When the experiment began, t was 0, and N(0) = 40 · 1 = 40.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-017",
+      "skillId": "math-ratios-rates",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "A recipe uses 2 cups of rice for every 3 cups of water. How many cups of water are needed for 10 cups of rice?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "There are 5 times as many cups of rice, so 5 times as many cups of water are needed: 5 · 3 = 15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-018",
+      "skillId": "math-ratios-rates",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "45"
+        },
+        {
+          "id": "B",
+          "text": "450"
+        },
+        {
+          "id": "C",
+          "text": "4,500"
+        },
+        {
+          "id": "D",
+          "text": "45,000"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This multiplies by 10 instead of 1,000.",
+        "B": "This multiplies by 100 instead of 1,000.",
+        "D": "This multiplies by 10,000 instead of 1,000."
+      },
+      "stem": "A trail is 4.5 kilometers long. How long is the trail in meters? (1 kilometer = 1,000 meters)",
+      "explanation": "Each kilometer is 1,000 meters, and 4.5 · 1,000 = 4,500.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-019",
+      "skillId": "math-percentages",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "175"
+        },
+        {
+          "id": "B",
+          "text": "180"
+        },
+        {
+          "id": "C",
+          "text": "75"
+        },
+        {
+          "id": "D",
+          "text": "70"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "rationales": {
+        "B": "This subtracts 70 from 250 instead of finding 70% of it.",
+        "C": "This is the number of empty seats.",
+        "D": "This is the percent and not the number of seats."
+      },
+      "stem": "A theater has 250 seats, and 70% of them are filled. How many seats are filled?",
+      "explanation": "70% of 250 is 0.70 · 250 = 175.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-020",
+      "skillId": "math-one-variable-data",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "The list shows the number of books that 5 students read over the summer: 3, 8, 4, 6, 9. What is the mean number of books?",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "The numbers add up to 30, and 30 ÷ 5 = 6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-021",
+      "skillId": "math-statistical-claims",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Plant all 60 in the new soil and measure them after a month."
+        },
+        {
+          "id": "B",
+          "text": "Randomly assign 30 of the plants to the new soil and the other 30 to the usual soil."
+        },
+        {
+          "id": "C",
+          "text": "Put the 30 tallest plants in the new soil and the other 30 in the usual soil."
+        },
+        {
+          "id": "D",
+          "text": "Ask 60 gardeners which soil they like best."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "With no plants in the usual soil, there is nothing to compare.",
+        "C": "The groups would differ in height from the start.",
+        "D": "Opinions about soil do not measure how tall the plants grow."
+      },
+      "stem": "A researcher wants to know if a new kind of soil makes tomato plants grow taller. She has 60 similar plants. Which plan would best let her decide if the soil causes a difference in height?",
+      "explanation": "Random assignment makes the two groups alike at the start, so a later difference can be credited to the soil.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-022",
+      "skillId": "math-inference",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "In a random sample of 50 light bulbs from a shipment, 2 did not work. The shipment has 1,500 bulbs. Based on the sample, what is the best estimate of the number of bulbs in the shipment that do not work?",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "explanation": "In the sample, 2/50, or 4%, of the bulbs did not work, and 4% of 1,500 is 60.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-023",
+      "skillId": "math-two-variable-data",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "29"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This adds 4, 5, and 9.",
+        "B": "This is 4x, without the 9.",
+        "C": "This is 5 · 9."
+      },
+      "stem": "A line of best fit for a set of data is y = 4x + 9. What value of y does the line predict when x = 5?",
+      "explanation": "Substituting 5 for x gives 4(5) + 9 = 29.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-024",
+      "skillId": "math-area-volume",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "A rectangular box is 8 inches long, 5 inches wide, and 3 inches tall. What is the volume, in cubic inches, of the box?",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "explanation": "The volume of a box is length times width times height: 8 · 5 · 3 = 120.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-025",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "24/25"
+        },
+        {
+          "id": "B",
+          "text": "7/24"
+        },
+        {
+          "id": "C",
+          "text": "7/25"
+        },
+        {
+          "id": "D",
+          "text": "25/7"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is cos A, because AC = 24 is adjacent to angle A.",
+        "B": "This is tan A.",
+        "D": "This is the hypotenuse over the opposite side, which is upside down."
+      },
+      "stem": "In right triangle ABC, angle C is a right angle, AB = 25, and BC = 7. What is the value of sin A?",
+      "explanation": "Side BC is opposite angle A, and AB is the hypotenuse, so sin A = 7/25.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s10-026",
+      "skillId": "math-circles",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "The graph of (x − 2)² + (y + 6)² = 64 in the xy-plane is a circle. What is the radius of the circle?",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "The number on the right is the radius squared, and √64 = 8.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-math-s2-001",
       "skillId": "math-linear-functions",
       "difficulty": "medium",
