@@ -4427,6 +4427,1342 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s10-001",
+      "skillId": "rw-cross-text",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-forster-baedeker",
+        "tp-p-twain-genoa"
+      ],
+      "stem": "Based on the texts, which statement would Miss Lavish (Text 1) and Twain (Text 2) most likely both accept?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Guidebooks are more reliable than local guides."
+        },
+        {
+          "id": "B",
+          "text": "Italy is best understood through its languages."
+        },
+        {
+          "id": "C",
+          "text": "Travelers should visit only the most famous places."
+        },
+        {
+          "id": "D",
+          "text": "Relying on a guide can leave a traveler poorly informed."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "Miss Lavish says that the guidebook does “but touch the surface of things.” Twain’s guide shows him the wrong birthplace.",
+      "rationales": {
+        "A": "Miss Lavish thinks little of a guidebook, and Twain does not mention one.",
+        "B": "Twain’s guide boasts of his English, but neither text says this about Italy.",
+        "C": "Miss Lavish wants Lucy to look beyond “the surface of things.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-forster-baedeker",
+          "intro": "The following text is from E. M. Forster's 1908 novel A Room with a View. Miss Lavish is speaking to Lucy, a visitor to Florence. Baedeker was a publisher of travel guidebooks.",
+          "text": "\"Tut, tut! Miss Lucy! I hope we shall soon emancipate you from Baedeker. He does but touch the surface of things. As to the true Italy--he does not even dream of it. The true Italy is only to be found by patient observation.\"",
+          "source": {
+            "author": "E. M. Forster",
+            "title": "A Room with a View",
+            "year": 1908,
+            "publication": "Edward Arnold",
+            "url": "https://www.gutenberg.org/ebooks/2641",
+            "basis": "us-pre-1931",
+            "gutenberg": 2641
+          }
+        },
+        {
+          "id": "tp-p-twain-genoa",
+          "intro": "The following text is from Mark Twain's 1869 book The Innocents Abroad. Twain is traveling in Italy.",
+          "text": "This one said he was the most gifted linguist in Genoa, as far as English was concerned, and that only two persons in the city beside himself could talk the language at all. He showed us the birthplace of Christopher Columbus, and after we had reflected in silent awe before it for fifteen minutes, he said it was not the birthplace of Columbus, but of Columbus' grandmother!",
+          "source": {
+            "author": "Mark Twain",
+            "title": "The Innocents Abroad",
+            "year": 1869,
+            "publication": "American Publishing Company",
+            "url": "https://www.gutenberg.org/ebooks/3176",
+            "basis": "us-pre-1931",
+            "gutenberg": 3176
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-002",
+      "skillId": "rw-cross-text",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-franklin-cocker",
+        "tp-p-washington-eighteen"
+      ],
+      "stem": "Based on the texts, what do Franklin (Text 1) and Washington (Text 2) have in common?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Both learned about numbers outside of school."
+        },
+        {
+          "id": "B",
+          "text": "Both were ashamed of what they did not know."
+        },
+        {
+          "id": "C",
+          "text": "Both were taught to count by a member of the family."
+        },
+        {
+          "id": "D",
+          "text": "Both studied from a book of arithmetic."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "Franklin went through an arithmetic book “by myself.” Washington came to know “18” by seeing it on barrels at work.",
+      "rationales": {
+        "B": "Franklin was “asham’d,” but Washington mentions no such feeling.",
+        "C": "Washington’s stepfather had a number, but nobody is said to have taught him.",
+        "D": "Franklin did, but Washington learned from a mark on barrels."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-franklin-cocker",
+          "intro": "The following text is from Benjamin Franklin's autobiography, first published in 1791. Franklin is about sixteen years old.",
+          "text": "And now it was that, being on some occasion made asham'd of my ignorance in figures, which I had twice failed in learning when at school, I took Cocker's book of Arithmetick, and went through the whole by myself with great ease.",
+          "source": {
+            "author": "Benjamin Franklin",
+            "title": "Autobiography of Benjamin Franklin",
+            "year": 1791,
+            "publication": "Henry Holt and Company, 1916",
+            "url": "https://www.gutenberg.org/ebooks/20203",
+            "basis": "us-pre-1931",
+            "gutenberg": 20203
+          }
+        },
+        {
+          "id": "tp-p-washington-eighteen",
+          "intro": "The following text is from Booker T. Washington's 1901 autobiography Up from Slavery. As a boy, Washington worked in a salt-furnace, a place where salt was made.",
+          "text": "The number allotted to my stepfather was \"18.\" At the close of the day's work the boss of the packers would come around and put \"18\" on each of our barrels, and I soon learned to recognize that figure wherever I saw it, and after a while got to the point where I could make that figure, though I knew nothing about any other figures or letters.",
+          "source": {
+            "author": "Booker T. Washington",
+            "title": "Up from Slavery: An Autobiography",
+            "year": 1901,
+            "publication": "Doubleday, Page & Co.",
+            "url": "https://www.gutenberg.org/ebooks/2376",
+            "basis": "us-pre-1931",
+            "gutenberg": 2376
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-003",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-darwin-plain",
+        "tp-p-cather-grass"
+      ],
+      "stem": "Based on the texts, how does the view of a plain in Text 1 differ from the view in Text 2?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Darwin sees motion in the plain, and Cather’s narrator sees only stillness."
+        },
+        {
+          "id": "B",
+          "text": "Darwin finds the plain dull, and Cather’s narrator finds it full of color and life."
+        },
+        {
+          "id": "C",
+          "text": "Darwin compares the plain to the sea, and Cather’s narrator does not."
+        },
+        {
+          "id": "D",
+          "text": "Darwin is frightened by the plain, and Cather’s narrator is bored by it."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "Darwin’s plain is like the sea “without its beautiful colour.” Cather’s has “the colour of winestains” and seems “to be running.”",
+      "rationales": {
+        "A": "It is Cather’s narrator who sees “so much motion.”",
+        "C": "Both of them compare the land to the sea.",
+        "D": "Darwin is “disappointed,” and the narrator is anything but bored."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-darwin-plain",
+          "intro": "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin has climbed a mountain in Argentina.",
+          "text": "I was, on the whole, disappointed with this ascent. Even the view was . . . a plain like the sea, but without its beautiful colour and defined outline.",
+          "source": {
+            "author": "Charles Darwin",
+            "title": "The Voyage of the Beagle",
+            "year": 1845,
+            "publication": "John Murray",
+            "url": "https://www.gutenberg.org/ebooks/944",
+            "basis": "us-pre-1931",
+            "gutenberg": 944
+          }
+        },
+        {
+          "id": "tp-p-cather-grass",
+          "intro": "The following text is from Willa Cather's 1918 novel My Ántonia. The narrator, a boy, has just arrived in Nebraska.",
+          "text": "As I looked about me I felt that the grass was the country, as the water is the sea. The red of the grass made all the great prairie the colour of winestains, or of certain seaweeds when they are first washed up. And there was so much motion in it; the whole country seemed, somehow, to be running.",
+          "source": {
+            "author": "Willa Cather",
+            "title": "My Ántonia",
+            "year": 1918,
+            "publication": "Houghton Mifflin",
+            "url": "https://www.gutenberg.org/ebooks/242",
+            "basis": "us-pre-1931",
+            "gutenberg": 242
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-004",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-lewis-main-street",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The town in the story is like towns in many parts of the country."
+        },
+        {
+          "id": "B",
+          "text": "The town in the story is the only one with a street named Main Street."
+        },
+        {
+          "id": "C",
+          "text": "The town in the story has changed greatly over the years."
+        },
+        {
+          "id": "D",
+          "text": "The town in the story is larger than those in Ohio or Montana."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The author says that the story “would be the same” in state after state. The town stands for many others.",
+      "rationales": {
+        "B": "The text says that its Main Street is “the continuation of Main Streets everywhere.”",
+        "C": "The text compares places and says nothing about changes over time.",
+        "D": "The text says that the towns are alike and does not mention size."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-lewis-main-street",
+        "intro": "The following text is from the opening of Sinclair Lewis's 1920 novel Main Street.",
+        "text": "The town is, in our tale, called \"Gopher Prairie, Minnesota.\" But its Main Street is the continuation of Main Streets everywhere. The story would be the same in Ohio or Montana, in Kansas or Kentucky or Illinois, and not very differently would it be told Up York State or in the Carolina hills.",
+        "source": {
+          "author": "Sinclair Lewis",
+          "title": "Main Street",
+          "year": 1920,
+          "publication": "Harcourt, Brace and Howe",
+          "url": "https://www.gutenberg.org/ebooks/543",
+          "basis": "us-pre-1931",
+          "gutenberg": 543
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-005",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-dickens-slice",
+      "stem": "According to the text, why does Pip not eat his slice?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "He has already eaten and is not hungry."
+        },
+        {
+          "id": "B",
+          "text": "He wants to keep it for the man who threatened him."
+        },
+        {
+          "id": "C",
+          "text": "He has been told by Mrs. Joe that he may not have it."
+        },
+        {
+          "id": "D",
+          "text": "He thinks that the bread has been stolen."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "Pip feels that he “must have something in reserve for my dreadful acquaintance.” That is the escaped prisoner.",
+      "rationales": {
+        "A": "Pip says, “I was hungry.”",
+        "C": "He fears that her cupboard will be empty, but she has not taken the slice from him.",
+        "D": "He expects to steal other food later, but the slice is his own."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-dickens-slice",
+        "intro": "The following text is from Charles Dickens's 1861 novel Great Expectations. An escaped prisoner has threatened Pip, a young boy, and ordered him to bring food. Mrs. Joe is Pip's sister, and a safe is a cupboard for food.",
+        "text": "On the present occasion, though I was hungry, I dared not eat my slice. I felt that I must have something in reserve for my dreadful acquaintance, and his ally the still more dreadful young man. I knew Mrs. Joe's housekeeping to be of the strictest kind, and that my larcenous researches might find nothing available in the safe. Therefore I resolved to put my hunk of bread and butter down the leg of my trousers.",
+        "source": {
+          "author": "Charles Dickens",
+          "title": "Great Expectations",
+          "year": 1861,
+          "publication": "Chapman and Hall",
+          "url": "https://www.gutenberg.org/ebooks/1400",
+          "basis": "us-pre-1931",
+          "gutenberg": 1400
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-006",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-austen-knightley",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Emma is displeased when Mr. Knightley finds fault with her, so she asks her father to stop him."
+        },
+        {
+          "id": "B",
+          "text": "Mr. Knightley tells Emma’s father about her faults, although she has asked him not to."
+        },
+        {
+          "id": "C",
+          "text": "Emma’s father sees her faults more clearly than Mr. Knightley does."
+        },
+        {
+          "id": "D",
+          "text": "Mr. Knightley speaks openly to Emma about her faults, and she keeps this from her father."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "He is “the only one who ever told her of them.” She “would not have him really suspect,” and “him” is her father.",
+      "rationales": {
+        "A": "She would rather that her father not know about it at all.",
+        "B": "The text says that he tells Emma herself, and that her father does not suspect it.",
+        "C": "Her father believes that everybody thinks her perfect."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-austen-knightley",
+        "intro": "The following text is from Jane Austen's 1815 novel Emma.",
+        "text": "Mr. Knightley, in fact, was one of the few people who could see faults in Emma Woodhouse, and the only one who ever told her of them: and though this was not particularly agreeable to Emma herself, she knew it would be so much less so to her father, that she would not have him really suspect such a circumstance as her not being thought perfect by every body.",
+        "source": {
+          "author": "Jane Austen",
+          "title": "Emma",
+          "year": 1815,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/158",
+          "basis": "us-pre-1931",
+          "gutenberg": 158
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-007",
+      "skillId": "rw-central-ideas",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-eliot-sisters",
+      "stem": "Based on the text, how does Celia compare with her sister, Dorothea?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "She is as innocent as the neighbors believe, and Dorothea is not."
+        },
+        {
+          "id": "B",
+          "text": "She is less well liked, because of Dorothea’s striking eyes."
+        },
+        {
+          "id": "C",
+          "text": "She knows more of the world, although she does not look it."
+        },
+        {
+          "id": "D",
+          "text": "She is more religious, although she tries to hide it."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "Compared with Dorothea, “the innocent-looking Celia was knowing and worldly-wise.” The narrator’s point is that looks can mislead.",
+      "rationales": {
+        "A": "The narrator says that Celia only looks innocent.",
+        "B": "Opinion was “generally in favor of Celia.”",
+        "D": "It is Dorothea’s religion that is mentioned, and nothing is said to be hidden."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-eliot-sisters",
+        "intro": "The following text is from George Eliot's 1871 novel Middlemarch. Dorothea Brooke and her sister, Celia, have come to live in the country.",
+        "text": "The rural opinion about the new young ladies, even among the cottagers, was generally in favor of Celia, as being so amiable and innocent-looking, while Miss Brooke's large eyes seemed, like her religion, too unusual and striking. Poor Dorothea! compared with her, the innocent-looking Celia was knowing and worldly-wise; so much subtler is a human mind than the outside tissues which make a sort of blazonry or clock-face for it.",
+        "source": {
+          "author": "George Eliot",
+          "title": "Middlemarch",
+          "year": 1871,
+          "publication": "William Blackwood and Sons",
+          "url": "https://www.gutenberg.org/ebooks/145",
+          "basis": "us-pre-1931",
+          "gutenberg": 145
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-008",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-jerome-cats",
+      "stem": "As used in the text, what does the word “derogatory” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "insulting"
+        },
+        {
+          "id": "B",
+          "text": "puzzling"
+        },
+        {
+          "id": "C",
+          "text": "flattering"
+        },
+        {
+          "id": "D",
+          "text": "frightening"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The word “while” sets the remark against “a neatly turned compliment.” So the remark must be the opposite of a compliment.",
+      "rationales": {
+        "B": "A cat that only failed to understand a remark would have no reason to leave.",
+        "C": "The remark is the opposite of the “compliment” that makes cats purr.",
+        "D": "The cat leaves because its vanity is hurt and not because it is afraid."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-jerome-cats",
+        "intro": "The following text is from Jerome K. Jerome's 1886 book The Idle Thoughts of an Idle Fellow.",
+        "text": "As for cats, they nearly equal human beings for vanity. I have known a cat get up and walk out of the room on a remark derogatory to her species being made by a visitor, while a neatly turned compliment will set them purring for an hour.",
+        "source": {
+          "author": "Jerome K. Jerome",
+          "title": "The Idle Thoughts of an Idle Fellow",
+          "year": 1886,
+          "publication": "Field & Tuer",
+          "url": "https://www.gutenberg.org/ebooks/849",
+          "basis": "us-pre-1931",
+          "gutenberg": 849
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-009",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-joyce-street",
+      "stem": "As used in the text, what does the word “imperturbable” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "unfriendly"
+        },
+        {
+          "id": "B",
+          "text": "curious"
+        },
+        {
+          "id": "C",
+          "text": "damaged"
+        },
+        {
+          "id": "D",
+          "text": "calm"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The houses are like respectable neighbors on a quiet street. Their “faces” show no feeling, as if nothing could disturb them.",
+      "rationales": {
+        "A": "“Quiet” and “decent” describe calm, and nothing in the text shows that the houses dislike each other.",
+        "B": "The houses gaze, but faces that show curiosity would not fit such a quiet street.",
+        "C": "One house is empty, but the others are “conscious of decent lives within them.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-joyce-street",
+        "intro": "The following text is from James Joyce's 1914 short story “Araby.” A blind street is a street that is closed at one end.",
+        "text": "North Richmond Street, being blind, was a quiet street except at the hour when the Christian Brothers’ School set the boys free. An uninhabited house of two storeys stood at the blind end, detached from its neighbours in a square ground. The other houses of the street, conscious of decent lives within them, gazed at one another with brown imperturbable faces.",
+        "source": {
+          "author": "James Joyce",
+          "title": "Dubliners",
+          "year": 1914,
+          "publication": "Grant Richards",
+          "url": "https://www.gutenberg.org/ebooks/2814",
+          "basis": "us-pre-1931",
+          "gutenberg": 2814
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-010",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-washington-newspaper",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To describe the news that people in the town most wanted to hear"
+        },
+        {
+          "id": "B",
+          "text": "To show how much the ability to read was admired"
+        },
+        {
+          "id": "C",
+          "text": "To explain how the writer himself learned to read"
+        },
+        {
+          "id": "D",
+          "text": "To argue that newspapers were hard to find at the time"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "Crowds gathered to hear the young man, and Washington envied him. Both details show how highly people valued reading.",
+      "rationales": {
+        "A": "The text never says what the news was.",
+        "C": "He envies someone who can read and does not say how he learned.",
+        "D": "A newspaper “was secured,” with no word about any difficulty."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-washington-newspaper",
+        "intro": "The following text is from Booker T. Washington's 1901 autobiography Up from Slavery. Washington, then a boy, is living in Malden, West Virginia, soon after the Civil War.",
+        "text": "As soon as the coloured people found out that he could read, a newspaper was secured, and at the close of nearly every day's work this young man would be surrounded by a group of men and women who were anxious to hear him read the news contained in the papers. How I used to envy this man! He seemed to me to be the one young man in all the world who ought to be satisfied with his attainments.",
+        "source": {
+          "author": "Booker T. Washington",
+          "title": "Up from Slavery: An Autobiography",
+          "year": 1901,
+          "publication": "Doubleday, Page & Co.",
+          "url": "https://www.gutenberg.org/ebooks/2376",
+          "basis": "us-pre-1931",
+          "gutenberg": 2376
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-011",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "variant": "textual",
+      "passageId": "tp-p-dubois-music",
+      "stem": "Which finding, if true, would most directly support Du Bois’s claim about where the music began?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Songs with very similar rhythms and melodies have long been sung in West Africa."
+        },
+        {
+          "id": "B",
+          "text": "Collections of the songs were printed in the United States after the Civil War."
+        },
+        {
+          "id": "C",
+          "text": "Audiences in Europe admired the songs when choirs performed them there."
+        },
+        {
+          "id": "D",
+          "text": "Many of the songs were changed as they passed from one singer to another."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "Du Bois says that the music came from Africa, “where its counterpart can still be heard.” Similar songs in West Africa would be that counterpart.",
+      "rationales": {
+        "B": "This shows that the songs were written down and not where they began.",
+        "C": "Admiration in Europe tells nothing about the origin of the songs.",
+        "D": "This supports the claim that the music changed and not the claim about where it began."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence",
+      "passage": {
+        "id": "tp-p-dubois-music",
+        "intro": "The following text is from W. E. B. Du Bois's 1903 book The Souls of Black Folk.",
+        "text": "Sprung from the African forests, where its counterpart can still be heard, it was adapted, changed, and intensified by the tragic soul-life of the slave, until, under the stress of law and whip, it became the one true expression of a people's sorrow, despair, and hope.",
+        "source": {
+          "author": "W. E. B. Du Bois",
+          "title": "The Souls of Black Folk",
+          "year": 1903,
+          "publication": "A. C. McClurg & Co.",
+          "url": "https://www.gutenberg.org/ebooks/408",
+          "basis": "us-pre-1931",
+          "gutenberg": 408
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-012",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-mansfield-stanley",
+      "stem": "Based on the text, how does Stanley think of his morning swim?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "As something that he has to make himself do"
+        },
+        {
+          "id": "B",
+          "text": "As a chance to talk with his friends"
+        },
+        {
+          "id": "C",
+          "text": "As a contest that he has won"
+        },
+        {
+          "id": "D",
+          "text": "As a new experience that he may not repeat"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "He is proud to be “first man in,” and he thinks that he has “beaten them all again.” These are the words of someone in a race.",
+      "rationales": {
+        "A": "He wades out “exulting,” so he does not need to be forced.",
+        "B": "He is pleased that nobody else is in the water yet.",
+        "D": "He is first “as usual,” so he has done this many times."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-mansfield-stanley",
+        "intro": "The following text is from Katherine Mansfield's 1922 short story “At the Bay.” Stanley is going for an early swim.",
+        "text": "The water bubbled round his legs as Stanley Burnell waded out exulting. First man in as usual! He'd beaten them all again. And he swooped down to souse his head and neck.",
+        "source": {
+          "author": "Katherine Mansfield",
+          "title": "The Garden Party, and Other Stories",
+          "year": 1922,
+          "publication": "Constable",
+          "url": "https://www.gutenberg.org/ebooks/1429",
+          "basis": "us-pre-1931",
+          "gutenberg": 1429
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-013",
+      "skillId": "rw-boundaries",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The axolotl, a salamander from the lakes near Mexico City, can grow back a leg that it has lost. Scientists study the animal in the hope of learning how this healing works.",
+      "blank": "City, can",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "City can"
+        },
+        {
+          "id": "B",
+          "text": "City, can"
+        },
+        {
+          "id": "C",
+          "text": "City; can"
+        },
+        {
+          "id": "D",
+          "text": "City: can"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The words from “a salamander” to “City” rename the axolotl. They can be taken out, so they need a comma at each end.",
+      "rationales": {
+        "A": "The phrase that begins with “a salamander” has a comma before it and needs one after it.",
+        "C": "A semicolon must have a complete sentence on each side.",
+        "D": "A colon must follow a complete sentence."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-014",
+      "skillId": "rw-boundaries",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The word “robot” was introduced in a 1920 play by Karel Čapek; it comes from a Czech word for forced labor. In the play, the robots are workers that look like people.",
+      "blank": "Čapek; it",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Čapek; it"
+        },
+        {
+          "id": "B",
+          "text": "Čapek, it"
+        },
+        {
+          "id": "C",
+          "text": "Čapek it"
+        },
+        {
+          "id": "D",
+          "text": "Čapek, and, it"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "“The word ‘robot’ was introduced” and “it comes” are both complete sentences. A semicolon can join them.",
+      "rationales": {
+        "B": "“It comes from a Czech word” is a complete sentence, so a comma is not strong enough before it.",
+        "C": "Two complete sentences run together with nothing between them.",
+        "D": "There is no reason for a comma after “and.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-015",
+      "skillId": "rw-boundaries",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "What puzzled the engineers was not that the bridge moved, since all bridges do, but how far it moved in a light wind. Within a week, they had closed it to traffic.",
+      "blank": "do, but",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "do but"
+        },
+        {
+          "id": "B",
+          "text": "do; but"
+        },
+        {
+          "id": "C",
+          "text": "do, but"
+        },
+        {
+          "id": "D",
+          "text": "do. But"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "Take out the interruption, and the sentence reads “was not that the bridge moved but how far it moved.” The interruption needs a comma on each side.",
+      "rationales": {
+        "A": "The words “since all bridges do” interrupt the sentence, so they need a comma after them as well.",
+        "B": "What follows is not a complete sentence, so a semicolon cannot come before it.",
+        "D": "“How far it moved in a light wind” is not a complete sentence."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-016",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "Each of the seven bridges in the old city has its own keeper, who lives in a small stone house beside it. The oldest of these houses was built in 1702.",
+      "blank": "has",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "have"
+        },
+        {
+          "id": "B",
+          "text": "are having"
+        },
+        {
+          "id": "C",
+          "text": "have had"
+        },
+        {
+          "id": "D",
+          "text": "has"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The subject is “each,” which is singular. “Of the seven bridges” comes between the subject and the verb.",
+      "rationales": {
+        "A": "This is plural, and the subject is “each.”",
+        "B": "This is plural and also describes something going on at the moment.",
+        "C": "This is plural too, and the subject is singular."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-017",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "By the time a ship reached Elephant Island in August 1916, the men of Ernest Shackleton’s crew had been waiting on its shore for more than four months. All of them were rescued.",
+      "blank": "had been waiting",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "had been waiting"
+        },
+        {
+          "id": "B",
+          "text": "have been waiting"
+        },
+        {
+          "id": "C",
+          "text": "are waiting"
+        },
+        {
+          "id": "D",
+          "text": "will have been waiting"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "“By the time a ship reached” names a moment in the past. What came before that moment takes “had.”",
+      "rationales": {
+        "B": "This connects the past with the present, and the wait ended in 1916.",
+        "C": "The rest of the sentence is about the past.",
+        "D": "This is about a time in the future."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-018",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Two cities that are close to each other can have very different weather. Because cool fog often comes in from the ocean, the average summer temperature in San Francisco is lower than that in Sacramento, which is farther inland.",
+      "blank": "that in Sacramento, which is farther inland.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sacramento, which is farther inland."
+        },
+        {
+          "id": "B",
+          "text": "those in Sacramento, which is farther inland."
+        },
+        {
+          "id": "C",
+          "text": "that in Sacramento, which is farther inland."
+        },
+        {
+          "id": "D",
+          "text": "in Sacramento’s, which is farther inland."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "A temperature has to be compared with a temperature. “That” stands for “the average summer temperature.”",
+      "rationales": {
+        "A": "This compares a temperature with a city.",
+        "B": "“Those” is plural, and “temperature” is singular.",
+        "D": "This leaves out the noun, so nothing in Sacramento is being compared."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-019",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "Bamboo has hard, woody stems, and it can grow as tall as an oak. However, it is not a tree at all but a kind of grass. Like other grasses, it can grow back after it has been cut.",
+      "blank": "However,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Therefore,"
+        },
+        {
+          "id": "B",
+          "text": "For example,"
+        },
+        {
+          "id": "C",
+          "text": "Similarly,"
+        },
+        {
+          "id": "D",
+          "text": "However,"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The first sentence makes bamboo sound like a tree. The second says that it is not one.",
+      "rationales": {
+        "A": "Being tall and woody would not cause bamboo to be a grass.",
+        "B": "Being a grass is not an example of being as tall as an oak.",
+        "C": "The second sentence goes against what the first one leads us to expect."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-020",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "In the 1600s, printers had no cheap way to print in color. As a result, many buyers paid an artist to paint the black-and-white pictures in their books by hand.",
+      "blank": "As a result,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "As a result,"
+        },
+        {
+          "id": "B",
+          "text": "In contrast,"
+        },
+        {
+          "id": "C",
+          "text": "In other words,"
+        },
+        {
+          "id": "D",
+          "text": "Even so,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "Color printing was not possible at a low price, so people found another way. The first sentence is the cause of the second.",
+      "rationales": {
+        "B": "Painting by hand is a response to the problem and not its opposite.",
+        "C": "The second sentence gives a new fact and does not repeat the first.",
+        "D": "This would mean that hand painting is surprising, but it makes sense if printing in color is too costly."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-021",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The Inca ran a large empire without a system of writing like ours. Instead, officials kept records on quipus, sets of cords in which the kind of knot and its place stood for a number.",
+      "blank": "Instead,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nevertheless,"
+        },
+        {
+          "id": "B",
+          "text": "Instead,"
+        },
+        {
+          "id": "C",
+          "text": "Similarly,"
+        },
+        {
+          "id": "D",
+          "text": "For this purpose,"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The first sentence says what the Inca did not use. The second says what they used in its place.",
+      "rationales": {
+        "A": "Using cords does not go against having no such writing, because the cords took its place.",
+        "C": "The two sentences are not about two things that are alike.",
+        "D": "Having no writing is not a purpose."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-022",
+      "skillId": "rw-transitions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "The study followed only 40 families, all from one town, for a single year. Still, its results are close to those of several much larger studies, so they should not be dismissed.",
+      "blank": "Still,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Still,"
+        },
+        {
+          "id": "B",
+          "text": "Accordingly,"
+        },
+        {
+          "id": "C",
+          "text": "Likewise,"
+        },
+        {
+          "id": "D",
+          "text": "That is,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The first sentence gives a reason for doubt, and the second gives a reason for trust. “Still” joins the two.",
+      "rationales": {
+        "B": "A small size would not lead to results that match those of larger studies.",
+        "C": "The first sentence gives a weakness, and the second gives a strength.",
+        "D": "The second sentence does not explain the first in other words."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-023",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Ada Lovelace was born in London in 1815.\n• In 1843, she published a set of steps for a machine to follow.\n• The machine, designed by Charles Babbage, was never finished.\n• Grace Hopper was born in New York City in 1906.\n• In the 1950s, she helped to create programs that turned words into instructions for computers.",
+      "stem": "The student wants to emphasize a similarity between Ada Lovelace and Grace Hopper. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ada Lovelace was born in London in 1815, and Grace Hopper was born in New York City in 1906."
+        },
+        {
+          "id": "B",
+          "text": "Both Ada Lovelace and Grace Hopper worked on instructions for machines."
+        },
+        {
+          "id": "C",
+          "text": "Unlike Grace Hopper, Ada Lovelace wrote steps for a machine that was never finished."
+        },
+        {
+          "id": "D",
+          "text": "Grace Hopper helped to create programs that turned words into instructions for computers."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "A similarity has to be true of both women, and “both” makes it clear.",
+      "rationales": {
+        "A": "This gives two facts that differ.",
+        "C": "“Unlike” introduces a difference.",
+        "D": "This leaves out Lovelace."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-024",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Eratosthenes was a Greek scholar who lived in Alexandria, Egypt.\n• In about 240 BCE, he estimated the distance around Earth.\n• At noon on the longest day of the year, the sun shone straight down a well in the city of Syene.\n• At the same moment, a rod in Alexandria cast a shadow at an angle of about 7 degrees.\n• He combined this angle with the distance between the two cities.\n• His result was close to the modern figure.",
+      "stem": "The student wants to describe the method that Eratosthenes used. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Eratosthenes, a Greek scholar in Alexandria, estimated the distance around Earth in about 240 BCE."
+        },
+        {
+          "id": "B",
+          "text": "More than 2,000 years ago, Eratosthenes made an estimate that was close to the modern figure."
+        },
+        {
+          "id": "C",
+          "text": "To estimate the distance around Earth, Eratosthenes combined the angle of a shadow in Alexandria with the distance to Syene, where the sun was overhead."
+        },
+        {
+          "id": "D",
+          "text": "On the longest day of the year, the sun shone straight down a well in Syene, a city some distance from Alexandria."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "A method is a way of doing something. Only this choice says what he measured and how he put it together.",
+      "rationales": {
+        "A": "This says what he estimated and not how.",
+        "B": "This is about how good the result was.",
+        "D": "This gives one fact that he used but not what he did with it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s10-025",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• In the 1820s, Nicéphore Niépce made one of the first photographs from nature.\n• It took at least several hours of light.\n• In 1839, Louis Daguerre made his process public.\n• His early pictures took several minutes each.\n• In 1878, Eadweard Muybridge photographed a galloping horse.\n• Each of his pictures took a small fraction of a second.",
+      "stem": "The student wants to show how the time needed to take a photograph changed during the 1800s. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Daguerre’s early pictures took several minutes each, and he made his process public in 1839."
+        },
+        {
+          "id": "B",
+          "text": "Niépce, Daguerre, and Muybridge all helped to develop photography during the 1800s."
+        },
+        {
+          "id": "C",
+          "text": "Muybridge was able to photograph a galloping horse in 1878 because each picture took a small fraction of a second."
+        },
+        {
+          "id": "D",
+          "text": "A photograph that took hours in the 1820s took minutes by 1839 and only a fraction of a second by 1878."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "A change needs at least two points in time. This choice gives three, in order, and each has its own length.",
+      "rationales": {
+        "A": "This gives only one point in time, so it cannot show a change.",
+        "B": "This names three people and says nothing about time.",
+        "C": "This is about one year and why the pictures were possible."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-wic-001",
       "skillId": "rw-words-in-context",
       "difficulty": "medium",

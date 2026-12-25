@@ -269,6 +269,42 @@ const catherPioneers = source(
   "Houghton Mifflin",
   24,
 );
+const mansfield = source(
+  "Katherine Mansfield",
+  "The Garden Party, and Other Stories",
+  1922,
+  "Constable",
+  1429,
+);
+const eliot = source(
+  "George Eliot",
+  "Middlemarch",
+  1871,
+  "William Blackwood and Sons",
+  145,
+);
+const lewis = source(
+  "Sinclair Lewis",
+  "Main Street",
+  1920,
+  "Harcourt, Brace and Howe",
+  543,
+);
+const joyce = source("James Joyce", "Dubliners", 1914, "Grant Richards", 2814);
+const forsterRoom = source(
+  "E. M. Forster",
+  "A Room with a View",
+  1908,
+  "Edward Arnold",
+  2641,
+);
+const twainInnocents = source(
+  "Mark Twain",
+  "The Innocents Abroad",
+  1869,
+  "American Publishing Company",
+  3176,
+);
 const dickinson = source("Emily Dickinson", "Poems", 1890, "Roberts Brothers", 2678);
 
 export const passages = [
@@ -1413,5 +1449,109 @@ export const passages = [
       "The following text is from G. K. Chesterton's 1908 book All Things Considered. Parts of London have been flooded.",
     text: "Nothing beyond inconvenience seems really to have been caused by them; and inconvenience, as I have said, is only one aspect, and that the most unimaginative and accidental aspect of a really romantic situation. An adventure is only an inconvenience rightly considered. An inconvenience is only an adventure wrongly considered.",
     source: chesterton,
+  },
+  {
+    id: "tp-p-forster-baedeker",
+    intro:
+      "The following text is from E. M. Forster's 1908 novel A Room with a View. Miss Lavish is speaking to Lucy, a visitor to Florence. Baedeker was a publisher of travel guidebooks.",
+    text: '"Tut, tut! Miss Lucy! I hope we shall soon emancipate you from Baedeker. He does but touch the surface of things. As to the true Italy--he does not even dream of it. The true Italy is only to be found by patient observation."',
+    source: forsterRoom,
+  },
+  {
+    id: "tp-p-twain-genoa",
+    intro:
+      "The following text is from Mark Twain's 1869 book The Innocents Abroad. Twain is traveling in Italy.",
+    text: "This one said he was the most gifted linguist in Genoa, as far as English was concerned, and that only two persons in the city beside himself could talk the language at all. He showed us the birthplace of Christopher Columbus, and after we had reflected in silent awe before it for fifteen minutes, he said it was not the birthplace of Columbus, but of Columbus' grandmother!",
+    source: twainInnocents,
+  },
+  {
+    id: "tp-p-franklin-cocker",
+    intro:
+      "The following text is from Benjamin Franklin's autobiography, first published in 1791. Franklin is about sixteen years old.",
+    text: "And now it was that, being on some occasion made asham'd of my ignorance in figures, which I had twice failed in learning when at school, I took Cocker's book of Arithmetick, and went through the whole by myself with great ease.",
+    source: franklin,
+  },
+  {
+    id: "tp-p-washington-eighteen",
+    intro:
+      "The following text is from Booker T. Washington's 1901 autobiography Up from Slavery. As a boy, Washington worked in a salt-furnace, a place where salt was made.",
+    text: 'The number allotted to my stepfather was "18." At the close of the day\'s work the boss of the packers would come around and put "18" on each of our barrels, and I soon learned to recognize that figure wherever I saw it, and after a while got to the point where I could make that figure, though I knew nothing about any other figures or letters.',
+    source: washington,
+  },
+  {
+    id: "tp-p-darwin-plain",
+    intro:
+      "The following text is from Charles Darwin's 1845 book The Voyage of the Beagle. Darwin has climbed a mountain in Argentina.",
+    text: "I was, on the whole, disappointed with this ascent. Even the view was . . . a plain like the sea, but without its beautiful colour and defined outline.",
+    source: darwinBeagle,
+  },
+  {
+    id: "tp-p-cather-grass",
+    intro:
+      "The following text is from Willa Cather's 1918 novel My Ántonia. The narrator, a boy, has just arrived in Nebraska.",
+    text: "As I looked about me I felt that the grass was the country, as the water is the sea. The red of the grass made all the great prairie the colour of winestains, or of certain seaweeds when they are first washed up. And there was so much motion in it; the whole country seemed, somehow, to be running.",
+    source: cather,
+  },
+  {
+    id: "tp-p-lewis-main-street",
+    intro:
+      "The following text is from the opening of Sinclair Lewis's 1920 novel Main Street.",
+    text: 'The town is, in our tale, called "Gopher Prairie, Minnesota." But its Main Street is the continuation of Main Streets everywhere. The story would be the same in Ohio or Montana, in Kansas or Kentucky or Illinois, and not very differently would it be told Up York State or in the Carolina hills.',
+    source: lewis,
+  },
+  {
+    id: "tp-p-dickens-slice",
+    intro:
+      "The following text is from Charles Dickens's 1861 novel Great Expectations. An escaped prisoner has threatened Pip, a young boy, and ordered him to bring food. Mrs. Joe is Pip's sister, and a safe is a cupboard for food.",
+    text: "On the present occasion, though I was hungry, I dared not eat my slice. I felt that I must have something in reserve for my dreadful acquaintance, and his ally the still more dreadful young man. I knew Mrs. Joe's housekeeping to be of the strictest kind, and that my larcenous researches might find nothing available in the safe. Therefore I resolved to put my hunk of bread and butter down the leg of my trousers.",
+    source: dickens,
+  },
+  {
+    id: "tp-p-austen-knightley",
+    intro: "The following text is from Jane Austen's 1815 novel Emma.",
+    text: "Mr. Knightley, in fact, was one of the few people who could see faults in Emma Woodhouse, and the only one who ever told her of them: and though this was not particularly agreeable to Emma herself, she knew it would be so much less so to her father, that she would not have him really suspect such a circumstance as her not being thought perfect by every body.",
+    source: austenEmma,
+  },
+  {
+    id: "tp-p-eliot-sisters",
+    intro:
+      "The following text is from George Eliot's 1871 novel Middlemarch. Dorothea Brooke and her sister, Celia, have come to live in the country.",
+    text: "The rural opinion about the new young ladies, even among the cottagers, was generally in favor of Celia, as being so amiable and innocent-looking, while Miss Brooke's large eyes seemed, like her religion, too unusual and striking. Poor Dorothea! compared with her, the innocent-looking Celia was knowing and worldly-wise; so much subtler is a human mind than the outside tissues which make a sort of blazonry or clock-face for it.",
+    source: eliot,
+  },
+  {
+    id: "tp-p-jerome-cats",
+    intro:
+      "The following text is from Jerome K. Jerome's 1886 book The Idle Thoughts of an Idle Fellow.",
+    text: "As for cats, they nearly equal human beings for vanity. I have known a cat get up and walk out of the room on a remark derogatory to her species being made by a visitor, while a neatly turned compliment will set them purring for an hour.",
+    source: jerome,
+  },
+  {
+    id: "tp-p-washington-newspaper",
+    intro:
+      "The following text is from Booker T. Washington's 1901 autobiography Up from Slavery. Washington, then a boy, is living in Malden, West Virginia, soon after the Civil War.",
+    text: "As soon as the coloured people found out that he could read, a newspaper was secured, and at the close of nearly every day's work this young man would be surrounded by a group of men and women who were anxious to hear him read the news contained in the papers. How I used to envy this man! He seemed to me to be the one young man in all the world who ought to be satisfied with his attainments.",
+    source: washington,
+  },
+  {
+    id: "tp-p-dubois-music",
+    intro:
+      "The following text is from W. E. B. Du Bois's 1903 book The Souls of Black Folk.",
+    text: "Sprung from the African forests, where its counterpart can still be heard, it was adapted, changed, and intensified by the tragic soul-life of the slave, until, under the stress of law and whip, it became the one true expression of a people's sorrow, despair, and hope.",
+    source: dubois,
+  },
+  {
+    id: "tp-p-mansfield-stanley",
+    intro:
+      "The following text is from Katherine Mansfield's 1922 short story “At the Bay.” Stanley is going for an early swim.",
+    text: "The water bubbled round his legs as Stanley Burnell waded out exulting. First man in as usual! He'd beaten them all again. And he swooped down to souse his head and neck.",
+    source: mansfield,
+  },
+  {
+    id: "tp-p-joyce-street",
+    intro:
+      "The following text is from James Joyce's 1914 short story “Araby.” A blind street is a street that is closed at one end.",
+    text: "North Richmond Street, being blind, was a quiet street except at the hour when the Christian Brothers’ School set the boys free. An uninhabited house of two storeys stood at the blind end, detached from its neighbours in a square ground. The other houses of the street, conscious of decent lives within them, gazed at one another with brown imperturbable faces.",
+    source: joyce,
   },
 ];
