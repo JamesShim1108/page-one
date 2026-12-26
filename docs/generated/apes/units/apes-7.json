@@ -18,19 +18,323 @@
     "number": 7,
     "title": "Atmospheric Pollution",
     "period": "AP Exam weighting 7–10%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Trace what we put into the air, how it changes there, and what we can do about it.",
+    "quizzes": [
+      {
+        "id": "apes-7-practice",
+        "courseId": "apes",
+        "unitId": "apes-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-7-1",
+            "questionIds": [
+              "apes-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-7-2",
+            "questionIds": [
+              "apes-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "apes-7-3",
+            "questionIds": [
+              "apes-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-7-4",
+            "questionIds": [
+              "apes-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "apes-7-5",
+            "questionIds": [
+              "apes-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-7-6",
+            "questionIds": [
+              "apes-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "apes-7-7",
+            "questionIds": [
+              "apes-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-7-8",
+            "questionIds": [
+              "apes-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "apes-7-1",
+            "questionIds": [
+              "apes-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-7-2",
+            "questionIds": [
+              "apes-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-7-3",
+            "questionIds": [
+              "apes-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-7-4",
+            "questionIds": [
+              "apes-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-7-5",
+            "questionIds": [
+              "apes-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-7-6",
+            "questionIds": [
+              "apes-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-7-7",
+            "questionIds": [
+              "apes-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-7-8",
+            "questionIds": [
+              "apes-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-7-1",
+            "questionIds": [
+              "apes-7-1-q07"
+            ]
+          },
+          {
+            "topicId": "apes-7-2",
+            "questionIds": [
+              "apes-7-2-q07"
+            ]
+          },
+          {
+            "topicId": "apes-7-3",
+            "questionIds": [
+              "apes-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "apes-7-4",
+            "questionIds": [
+              "apes-7-4-q07"
+            ]
+          },
+          {
+            "topicId": "apes-7-5",
+            "questionIds": [
+              "apes-7-5-q07"
+            ]
+          },
+          {
+            "topicId": "apes-7-6",
+            "questionIds": [
+              "apes-7-6-q07"
+            ]
+          },
+          {
+            "topicId": "apes-7-7",
+            "questionIds": [
+              "apes-7-7-q07"
+            ]
+          },
+          {
+            "topicId": "apes-7-8",
+            "questionIds": [
+              "apes-7-8-q07"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "apes-7-1-quiz",
+        "title": "Introduction to Air Pollution topic quiz"
+      },
+      {
+        "id": "apes-7-2-quiz",
+        "title": "Photochemical Smog topic quiz"
+      },
+      {
+        "id": "apes-7-3-quiz",
+        "title": "Thermal Inversion topic quiz"
+      },
+      {
+        "id": "apes-7-4-quiz",
+        "title": "Atmospheric CO₂ and Particulates topic quiz"
+      },
+      {
+        "id": "apes-7-5-quiz",
+        "title": "Indoor Air Pollutants topic quiz"
+      },
+      {
+        "id": "apes-7-6-quiz",
+        "title": "Reduction of Air Pollutants topic quiz"
+      },
+      {
+        "id": "apes-7-7-quiz",
+        "title": "Acid Rain topic quiz"
+      },
+      {
+        "id": "apes-7-8-quiz",
+        "title": "Noise Pollution topic quiz"
+      }
+    ],
+    "topicCount": 8,
+    "firstTopic": {
+      "id": "apes-7-1",
+      "courseId": "apes",
+      "unitId": "apes-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Introduction to Air Pollution",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Some pollutants come out of a pipe. Others are made in the sky from what came out of the pipe."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "apes-7-frq-1",
+        "title": "A brown sky by afternoon",
+        "partCount": 9,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-7-frq-2",
+        "title": "Dead fish in a mountain lake",
+        "partCount": 9,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "apes-7-1",
+      "courseId": "apes",
+      "unitId": "apes-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Introduction to Air Pollution",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Some pollutants come out of a pipe. Others are made in the sky from what came out of the pipe."
+    },
+    {
+      "id": "apes-7-2",
+      "courseId": "apes",
+      "unitId": "apes-7",
+      "order": 2,
+      "code": "7.2",
+      "title": "Photochemical Smog",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Morning traffic supplies the ingredients. The afternoon sun does the cooking."
+    },
+    {
+      "id": "apes-7-3",
+      "courseId": "apes",
+      "unitId": "apes-7",
+      "order": 3,
+      "code": "7.3",
+      "title": "Thermal Inversion",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Warm air rises and carries smoke away. Put a lid of warm air on top, and the smoke stays with you."
+    },
+    {
+      "id": "apes-7-4",
+      "courseId": "apes",
+      "unitId": "apes-7",
+      "order": 4,
+      "code": "7.4",
+      "title": "Atmospheric CO₂ and Particulates",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Volcanoes, forests, and your own lungs all add carbon dioxide to the air."
+    },
+    {
+      "id": "apes-7-5",
+      "courseId": "apes",
+      "unitId": "apes-7",
+      "order": 5,
+      "code": "7.5",
+      "title": "Indoor Air Pollutants",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Most people spend most of the day indoors. Some of the most dangerous air is there with them."
+    },
+    {
+      "id": "apes-7-6",
+      "courseId": "apes",
+      "unitId": "apes-7",
+      "order": 6,
+      "code": "7.6",
+      "title": "Reduction of Air Pollutants",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Clean air costs money at the source. Dirty air costs more, but someone else pays."
+    },
+    {
+      "id": "apes-7-7",
+      "courseId": "apes",
+      "unitId": "apes-7",
+      "order": 7,
+      "code": "7.7",
+      "title": "Acid Rain",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "The smoke leaves one state. The dead lake is in another."
+    },
+    {
+      "id": "apes-7-8",
+      "courseId": "apes",
+      "unitId": "apes-7",
+      "order": 8,
+      "code": "7.8",
+      "title": "Noise Pollution",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A whale’s call can cross an ocean. So can the sound of a ship’s engine."
+    }
+  ]
 }

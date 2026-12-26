@@ -1,0 +1,153 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const birds = stimulus(
+  table(
+    "Songbirds counted at five distances from a highway (made up for practice)",
+    ["Distance (m)", "Noise (dB)", "Birds per hectare"],
+    [
+      ["50", "70", "3"],
+      ["200", "60", "6"],
+      ["400", "50", "10"],
+      ["800", "40", "13"],
+      ["1,600", "35", "13"],
+    ],
+  ),
+);
+
+export const bank = build("7.8", [
+  question(
+    "sources",
+    1,
+    "easy",
+    "What is noise pollution?",
+    [
+      [
+        "Any sound that people make with machines or voices",
+        "Quiet sounds are not pollution.",
+      ],
+      ["Sound loud enough to cause stress or hearing loss", null],
+      ["Sound that travels under water", "The place does not decide this."],
+      ["Smoke from loud machines", "This is air pollution."],
+    ],
+    "C",
+    "The level has to be high enough to do harm.",
+    "When does a sound become a problem?",
+  ),
+  question(
+    "sources",
+    1,
+    "easy",
+    "Which is a common source of noise pollution in cities?",
+    [
+      ["Rain on leaves", "This is a quiet natural sound."],
+      ["Solar panels", "They make almost no sound."],
+      ["Public libraries", "They are quiet."],
+      ["Construction", null],
+    ],
+    "A",
+    "Drills, trucks, and hammers are loud and often close to homes.",
+    "Which one uses heavy machines?",
+  ),
+  question(
+    "sources",
+    1,
+    "medium",
+    "How can noise from ships harm whales?",
+    [
+      ["It hides their calls.", null],
+      ["It adds oxygen to the water.", "Sound adds nothing to the water."],
+      [
+        "It makes the water too warm for them.",
+        "Sound does not heat the sea enough to matter.",
+      ],
+      ["It attracts more fish for them to eat.", "This would not be a harm."],
+    ],
+    "C",
+    "Covering one sound with another is called masking.",
+    "What do whales use sound for?",
+  ),
+  question(
+    "sources",
+    1,
+    "medium",
+    "Which is an effect of noise pollution on people?",
+    [
+      ["Lung cancer", "Radon and smoke cause this."],
+      ["Lead poisoning", "This comes from old paint and pipes."],
+      ["Loss of hearing", null],
+      ["Acid in the blood", "Noise does not cause this."],
+    ],
+    "D",
+    "Loud sound damages cells in the ear, and constant noise raises stress and disturbs sleep.",
+    "Which part of the body does sound reach first?",
+  ),
+  question(
+    "sources",
+    5,
+    "medium",
+    "What relationship do the data show?",
+    [
+      ["More birds live where it is louder.", "The loudest place has the fewest birds."],
+      ["Noise and birds are not related.", "One falls as the other rises."],
+      ["Birds stop living beyond 800 m.", "There are 13 per hectare at 1,600 m."],
+      ["Fewer birds live where it is louder.", null],
+    ],
+    "B",
+    "At 70 dB, there are 3 birds per hectare. At 40 dB, there are 13.",
+    "Compare the first row with the fourth.",
+    birds,
+  ),
+  question(
+    "decibels",
+    6,
+    "medium",
+    "How many times as great is the intensity of the sound at 50 m as at 400 m?",
+    [
+      ["20 times", "This is the difference in decibels."],
+      ["100 times", null],
+      ["2 times", "There are two steps of 10 dB, and each is a factor of 10."],
+      ["1.4 times", "This is 70 ÷ 50."],
+    ],
+    "A",
+    "70 − 50 = 20 dB, which is two steps of 10 dB. 10 × 10 = 100.",
+    "Each 10 dB is a factor of 10.",
+    birds,
+  ),
+  question(
+    "decibels",
+    7,
+    "medium",
+    "Which step would reduce highway noise in a neighborhood most directly?",
+    [
+      ["Repaint the lines and signs on the road", "Paint does not change the noise."],
+      ["Add a lane so that more cars can pass", "More cars would add noise."],
+      ["Build a wall beside the road", null],
+      ["Plant flowers beside the road", "Low flowers block little sound."],
+    ],
+    "A",
+    "A solid wall blocks and reflects sound. Lower speed limits would also help.",
+    "What could stand between the noise and the people?",
+  ),
+  question(
+    "sources",
+    3,
+    "hard",
+    "An author uses these data to claim, “Highway noise drives birds away.” Which is the best criticism of the claim?",
+    [
+      ["Other things also change with distance from a highway.", null],
+      [
+        "The author counted birds, and birds are not affected by sound.",
+        "They use sound to communicate.",
+      ],
+      ["The data show more birds near the highway.", "They show fewer."],
+      [
+        "The author should have measured only one distance.",
+        "This would show no pattern at all.",
+      ],
+    ],
+    "C",
+    "The data show that the two go together. They do not show that noise is the cause.",
+    "What else is near a highway besides noise?",
+    birds,
+  ),
+]);

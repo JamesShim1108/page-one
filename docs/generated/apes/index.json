@@ -10,8 +10,8 @@
     "subject": "Science",
     "order": 9,
     "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for.",
-    "readyTopicCount": 66,
-    "questionCount": 528,
+    "readyTopicCount": 74,
+    "questionCount": 592,
     "unitStates": [
       1,
       1,
@@ -19,7 +19,7 @@
       1,
       1,
       1,
-      0,
+      1,
       0,
       0
     ],
@@ -1357,19 +1357,234 @@
       "number": 7,
       "title": "Atmospheric Pollution",
       "period": "AP Exam weighting 7–10%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Trace what we put into the air, how it changes there, and what we can do about it.",
+      "quizzes": [
+        {
+          "id": "apes-7-practice",
+          "courseId": "apes",
+          "unitId": "apes-7",
+          "title": "Unit 7 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-7-1",
+              "questionIds": [
+                "apes-7-1-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-2",
+              "questionIds": [
+                "apes-7-2-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-3",
+              "questionIds": [
+                "apes-7-3-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-4",
+              "questionIds": [
+                "apes-7-4-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-5",
+              "questionIds": [
+                "apes-7-5-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-6",
+              "questionIds": [
+                "apes-7-6-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-7",
+              "questionIds": [
+                "apes-7-7-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-8",
+              "questionIds": [
+                "apes-7-8-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-1",
+              "questionIds": [
+                "apes-7-1-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-2",
+              "questionIds": [
+                "apes-7-2-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-3",
+              "questionIds": [
+                "apes-7-3-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-4",
+              "questionIds": [
+                "apes-7-4-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-5",
+              "questionIds": [
+                "apes-7-5-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-6",
+              "questionIds": [
+                "apes-7-6-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-7",
+              "questionIds": [
+                "apes-7-7-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-8",
+              "questionIds": [
+                "apes-7-8-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-1",
+              "questionIds": [
+                "apes-7-1-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-2",
+              "questionIds": [
+                "apes-7-2-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-3",
+              "questionIds": [
+                "apes-7-3-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-4",
+              "questionIds": [
+                "apes-7-4-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-5",
+              "questionIds": [
+                "apes-7-5-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-6",
+              "questionIds": [
+                "apes-7-6-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-7",
+              "questionIds": [
+                "apes-7-7-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-8",
+              "questionIds": [
+                "apes-7-8-q07"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "apes-7-1-quiz",
+          "title": "Introduction to Air Pollution topic quiz"
+        },
+        {
+          "id": "apes-7-2-quiz",
+          "title": "Photochemical Smog topic quiz"
+        },
+        {
+          "id": "apes-7-3-quiz",
+          "title": "Thermal Inversion topic quiz"
+        },
+        {
+          "id": "apes-7-4-quiz",
+          "title": "Atmospheric CO₂ and Particulates topic quiz"
+        },
+        {
+          "id": "apes-7-5-quiz",
+          "title": "Indoor Air Pollutants topic quiz"
+        },
+        {
+          "id": "apes-7-6-quiz",
+          "title": "Reduction of Air Pollutants topic quiz"
+        },
+        {
+          "id": "apes-7-7-quiz",
+          "title": "Acid Rain topic quiz"
+        },
+        {
+          "id": "apes-7-8-quiz",
+          "title": "Noise Pollution topic quiz"
+        }
+      ],
+      "topicCount": 8,
+      "firstTopic": {
+        "id": "apes-7-1",
+        "courseId": "apes",
+        "unitId": "apes-7",
+        "order": 1,
+        "code": "7.1",
+        "title": "Introduction to Air Pollution",
+        "period": "Unit 7",
+        "status": "ready",
+        "summary": "Some pollutants come out of a pipe. Others are made in the sky from what came out of the pipe."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "apes-7-frq-1",
+          "title": "A brown sky by afternoon",
+          "partCount": 9,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "apes-7-frq-2",
+          "title": "Dead fish in a mountain lake",
+          "partCount": 9,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

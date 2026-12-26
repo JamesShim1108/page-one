@@ -1,0 +1,150 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const lakes = stimulus(
+  table(
+    "Two lakes that get the same rain (made up for practice)",
+    ["Year", "Lake A (pH)", "Lake B (pH)"],
+    [
+      ["1950", "6.6", "7.2"],
+      ["1970", "5.6", "7.1"],
+      ["1990", "4.6", "7.0"],
+    ],
+  ),
+);
+
+export const bank = build("7.7", [
+  question(
+    "form",
+    1,
+    "easy",
+    "Which two pollutants are the main causes of acid rain?",
+    [
+      [
+        "Carbon monoxide and particles of lead",
+        "Neither one forms strong acid in the air.",
+      ],
+      ["Sulfur dioxide and nitrogen oxides", null],
+      ["Radon from soil and ozone from the sky", "They do not cause acid rain."],
+      ["Methane and dust", "They do not cause acid rain."],
+    ],
+    "A",
+    "In the air, they become sulfuric acid and nitric acid.",
+    "Which elements are in sulfuric acid and nitric acid?",
+  ),
+  question(
+    "form",
+    1,
+    "easy",
+    "What is the largest source of the sulfur dioxide that causes acid rain?",
+    [
+      ["Wind farms", "They burn nothing."],
+      ["Pumps at gas stations", "They release VOCs."],
+      ["Cattle ranches", "They release methane."],
+      ["Coal plants", null],
+    ],
+    "C",
+    "Coal often contains sulfur, which becomes SO₂ when it burns.",
+    "Which fuel contains the most sulfur?",
+  ),
+  question(
+    "form",
+    1,
+    "medium",
+    "Why can acid rain fall far from the place where the pollution was made?",
+    [
+      ["Wind carries the gases.", null],
+      ["Fish carry it from lake to lake.", "Fish cannot leave their lakes."],
+      ["Acid travels through underground pipes.", "It moves in the air."],
+      [
+        "Tall chimneys stop the gases from leaving.",
+        "They send the gases higher and farther.",
+      ],
+    ],
+    "B",
+    "The gases can travel hundreds of kilometers. Places downwind get the acid.",
+    "What moves the gases?",
+  ),
+  question(
+    "effects",
+    1,
+    "medium",
+    "How does acid rain harm forests?",
+    [
+      ["It adds too much calcium to the soil and the roots.", "It washes calcium out."],
+      ["It blocks sunlight from the leaves.", "Rain does not do this for long."],
+      ["It washes nutrients out of the soil.", null],
+      ["It raises the pH of the soil.", "It lowers the pH."],
+    ],
+    "A",
+    "Trees that lack calcium and magnesium grow poorly, and aluminum harms their roots.",
+    "What happens to nutrients when soil becomes acidic?",
+  ),
+  question(
+    "rock",
+    2,
+    "medium",
+    "Which explanation best fits the difference between the lakes?",
+    [
+      ["Lake A lies on limestone, and Lake B lies on granite.", "This is reversed."],
+      ["Lake A is farther from the sun.", "This makes no sense for two lakes on Earth."],
+      ["Lake B gets no rain for most of the year.", "Both lakes get the same rain."],
+      ["Lake B lies on limestone, and Lake A lies on granite.", null],
+    ],
+    "C",
+    "Limestone neutralizes acid, so Lake B hardly changed. Granite does not.",
+    "Which rock can neutralize acid?",
+    lakes,
+  ),
+  question(
+    "form",
+    6,
+    "medium",
+    "How many times as acidic was Lake A in 1990 as in 1950?",
+    [
+      ["2 times", "The pH changed by 2, but each step is a factor of 10."],
+      ["100 times", null],
+      ["20 times", "The factors of 10 are multiplied and not added."],
+      ["0.7 times", "This divides one pH by the other."],
+    ],
+    "A",
+    "The pH fell from 6.6 to 4.6, which is 2 steps. 10 × 10 = 100.",
+    "Each step of 1 on the pH scale is a factor of 10.",
+    lakes,
+  ),
+  question(
+    "effects",
+    1,
+    "medium",
+    "A marble statue has lost its sharp edges over the past century. How could acid rain have caused this?",
+    [
+      ["The acid added layers of new stone to the statue.", "This would make it larger."],
+      [
+        "The acid froze in the marble and cooled it.",
+        "Cooling would not remove the edges.",
+      ],
+      ["The acid dissolved the calcium carbonate in the marble.", null],
+      ["The acid turned the marble into granite.", "This cannot happen."],
+    ],
+    "A",
+    "Marble and limestone are both made of calcium carbonate, which reacts with acid.",
+    "What is marble made of?",
+  ),
+  question(
+    "rock",
+    7,
+    "hard",
+    "A state wants to help lakes that acid rain has harmed. Which plan deals with the cause and not only the effect?",
+    [
+      ["Require scrubbers on coal plants that lie upwind", null],
+      ["Bring in fish that can live in acidic water", "This accepts the damage."],
+      ["Ask visitors to stay out of the water", "This does nothing for the lakes."],
+      [
+        "Add crushed limestone to the lakes each year",
+        "This raises the pH for a time but does not stop the acid.",
+      ],
+    ],
+    "D",
+    "Scrubbers remove SO₂ before it reaches the air, so less acid forms.",
+    "Which choice stops the acid from forming?",
+  ),
+]);

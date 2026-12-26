@@ -1,0 +1,148 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const homes = stimulus(
+  table(
+    "Radon in four homes (made up for practice). The EPA advises action at 4 pCi/L or more.",
+    ["Home", "Basement (pCi/L)", "Second floor (pCi/L)"],
+    [
+      ["1", "9.0", "3.5"],
+      ["2", "2.0", "0.8"],
+      ["3", "14.0", "5.0"],
+      ["4", "3.0", "1.1"],
+    ],
+  ),
+);
+
+export const bank = build("7.5", [
+  question(
+    "radon",
+    1,
+    "easy",
+    "Where does radon come from?",
+    [
+      ["Furniture and carpets that are new", "These can release formaldehyde."],
+      ["Decay of uranium", null],
+      ["Burning wood", "This releases carbon monoxide and particulates."],
+      ["Mold on damp walls", "Mold is a living thing and makes no radon."],
+    ],
+    "C",
+    "Uranium decays through several steps, and one of them is radon-222, a gas.",
+    "Radon is radioactive. What does it form from?",
+  ),
+  question(
+    "co",
+    1,
+    "easy",
+    "Which indoor air pollutant is an asphyxiant?",
+    [
+      ["Dust from carpets", "It is a particulate."],
+      ["Asbestos", "It is a fiber that harms the lungs over many years."],
+      ["Mold on walls", "It can cause allergies."],
+      ["Carbon monoxide", null],
+    ],
+    "A",
+    "An asphyxiant keeps the body from getting oxygen.",
+    "Which gas takes the place of oxygen in the blood?",
+  ),
+  question(
+    "three",
+    1,
+    "medium",
+    "Which list has only human-made sources of indoor air pollution?",
+    [
+      ["Formaldehyde and lead paint", null],
+      ["Radon, paint with lead, and mold", "Radon and mold are natural."],
+      ["Radon, mold, and dust from outdoors", "These are natural."],
+      ["Dust, tobacco smoke, and pollen", "Dust and pollen are natural."],
+    ],
+    "C",
+    "People made and installed these materials.",
+    "Which ones would not exist without a factory?",
+  ),
+  question(
+    "radon",
+    1,
+    "medium",
+    "What is the main health effect of long exposure to radon?",
+    [
+      ["Loss of hearing", "Noise causes this."],
+      ["Irritation of the skin", "This is not the main effect."],
+      ["Lung cancer", null],
+      ["Lead poisoning", "Lead causes this."],
+    ],
+    "B",
+    "People breathe in the radioactive gas, and its radiation damages cells in the lungs.",
+    "Which organ does the gas reach?",
+  ),
+  question(
+    "radon",
+    5,
+    "medium",
+    "What pattern do the four homes share?",
+    [
+      ["The second floor has more radon than the basement.", "It has less in each home."],
+      ["All of the basements are above 4 pCi/L.", "Homes 2 and 4 are below it."],
+      ["Radon is the same on both floors.", "The values differ in each home."],
+      ["The basement has more radon than the second floor.", null],
+    ],
+    "B",
+    "Radon enters from the ground, so it is highest in the lowest part of the house.",
+    "Compare the two columns for each home.",
+    homes,
+  ),
+  question(
+    "radon",
+    7,
+    "medium",
+    "Which home needs action most urgently, and what should be done?",
+    [
+      ["Home 1: replace the carpets", "Carpets are not a source of radon."],
+      ["Home 3: seal cracks and vent gas from under the floor", null],
+      [
+        "Home 3: install a carbon monoxide detector",
+        "A detector for another gas would not lower radon.",
+      ],
+      [
+        "Home 2: install a pipe that vents gas from under the floor",
+        "The fix is right, but this home is below 4 pCi/L.",
+      ],
+    ],
+    "A",
+    "Its basement is at 14.0 pCi/L, the highest. Sealing and venting keep the gas out.",
+    "Find the highest value, and then match the fix to the gas.",
+    homes,
+  ),
+  question(
+    "co",
+    1,
+    "medium",
+    "Why does every home with a gas furnace need a carbon monoxide detector?",
+    [
+      ["The gas turns the air brown.", "It has no color."],
+      [
+        "The gas smells of rotten eggs.",
+        "It has no smell. Hydrogen sulfide smells this way.",
+      ],
+      ["The gas has no color or smell.", null],
+      ["The gas is found only outdoors.", "Furnaces and stoves can release it indoors."],
+    ],
+    "A",
+    "People cannot notice it before it makes them ill, so they need a device that can.",
+    "How would you know that it was there?",
+  ),
+  question(
+    "co",
+    1,
+    "hard",
+    "In a village, women who cook indoors over wood fires have much more lung disease than men do. Which explanation is best?",
+    [
+      ["They breathe in more particulates from the smoke.", null],
+      ["Women in the village breathe less often.", "There is no reason to think so."],
+      ["Wood smoke contains radon.", "Radon comes from the ground."],
+      ["The men drink cleaner water.", "Water would not explain a disease of the lungs."],
+    ],
+    "C",
+    "Those who spend the most time beside the fire breathe the most smoke. A chimney or a cleaner stove would help.",
+    "Who spends the most time near the fire?",
+  ),
+]);

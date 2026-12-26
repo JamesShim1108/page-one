@@ -1,0 +1,152 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const slides = stimulus(
+  table(
+    "Particles counted on sticky slides after 24 hours (made up for practice)",
+    ["Place", "Slide 1", "Slide 2", "Slide 3", "Mean"],
+    [
+      ["Beside a road", "82", "74", "90", "82"],
+      ["School roof", "31", "27", "35", "31"],
+      ["City park", "18", "22", "20", "20"],
+    ],
+  ),
+);
+
+export const bank = build("7.4", [
+  question(
+    "sources",
+    1,
+    "easy",
+    "Which is a natural source of carbon dioxide?",
+    [
+      ["A gasoline engine", "People burn the fuel."],
+      ["The decomposition of dead leaves", null],
+      ["A coal power plant", "People burn the coal."],
+      ["A cement factory", "People heat the limestone."],
+    ],
+    "A",
+    "Decomposers release carbon dioxide as they respire.",
+    "Which one would happen without people?",
+  ),
+  question(
+    "sources",
+    1,
+    "easy",
+    "Which is a natural source of particulate matter?",
+    [
+      ["A tire factory", "It is an industrial source too."],
+      ["A diesel truck", "Its soot comes from burning fuel."],
+      ["A steel mill", "It is an industrial source."],
+      ["A volcano", null],
+    ],
+    "B",
+    "Volcanoes throw fine ash into the air. Dust storms and pollen are other natural sources.",
+    "Look for an event that people do not cause.",
+  ),
+  question(
+    "balance",
+    1,
+    "medium",
+    "Why do human emissions of carbon dioxide matter, although nature releases more?",
+    [
+      ["Natural processes also take up what they release.", null],
+      ["Nature stopped releasing carbon dioxide a long time ago.", "It still does."],
+      ["Carbon dioxide from people is a different gas.", "It is the same molecule."],
+      [
+        "Human emissions fall to the ground in a day.",
+        "Much of the gas stays in the air for a very long time.",
+      ],
+    ],
+    "C",
+    "Photosynthesis and the ocean roughly balance natural sources. They cannot take up all of the extra.",
+    "What takes carbon dioxide out of the air?",
+  ),
+  question(
+    "balance",
+    1,
+    "medium",
+    "Why is PM₂.₅ more dangerous than PM₁₀?",
+    [
+      ["It is heavier and falls faster.", "It is lighter and stays in the air longer."],
+      ["It comes only from volcanoes.", "Much of it comes from burning fuel."],
+      ["It goes deeper into the lungs.", null],
+      ["It smells worse and makes the eyes water.", "Smell is not a measure of danger."],
+    ],
+    "B",
+    "The nose and throat catch many large particles. The smallest ones pass through.",
+    "What do the numbers 2.5 and 10 measure?",
+  ),
+  question(
+    "measure",
+    4,
+    "medium",
+    "What is the independent variable in this study?",
+    [
+      [
+        "The number of particles",
+        "This is what was measured, so it is the dependent variable.",
+      ],
+      ["The time that the slides were left out", "This was the same for all of them."],
+      [
+        "The person who counted the particles",
+        "This should be the same for all of the slides.",
+      ],
+      ["The place where the slides were left", null],
+    ],
+    "A",
+    "The students chose the places in order to compare them.",
+    "What did the students change on purpose?",
+    slides,
+  ),
+  question(
+    "measure",
+    4,
+    "medium",
+    "Why did the students use three slides at each place?",
+    [
+      ["To make the counts higher", "More slides do not change the count on each one."],
+      ["To reduce the effect of chance", null],
+      ["To test three kinds of pollution", "All of the slides measured the same thing."],
+      ["To have a control at each place", "Repeated slides are not controls."],
+    ],
+    "C",
+    "One slide might catch a gust of dust. The mean of three is more reliable.",
+    "What could go wrong with only one slide?",
+    slides,
+  ),
+  question(
+    "measure",
+    6,
+    "medium",
+    "How many times as many particles were counted beside the road as in the park, on average?",
+    [
+      ["62 times", "This is the difference, 82 − 20."],
+      ["0.24 times", "This is 20 ÷ 82. Turn the division around."],
+      ["4.1 times", null],
+      ["2.6 times", "This compares the road with the roof."],
+    ],
+    "B",
+    "82 ÷ 20 = 4.1.",
+    "Divide the mean for the road by the mean for the park.",
+    slides,
+  ),
+  question(
+    "measure",
+    4,
+    "hard",
+    "Which question could this method not answer?",
+    [
+      ["Did the particles come from cars or from a wildfire?", null],
+      ["Do counts on the roof vary from slide to slide?", "They go from 27 to 35."],
+      ["Which of the three places had the fewest particles?", "The park did."],
+      [
+        "Is there more particulate matter beside the road than in the park?",
+        "The means answer this.",
+      ],
+    ],
+    "D",
+    "The slides show how many particles landed, and not where they came from. A chemical test could help to answer that.",
+    "What does a count not tell you?",
+    slides,
+  ),
+]);

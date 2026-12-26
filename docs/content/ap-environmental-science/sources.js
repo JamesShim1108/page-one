@@ -170,4 +170,28 @@ export const sources = [
     url: "https://images.nasa.gov/details/iss019e007720",
     note: "The photograph in Topic 6.9.",
   },
+  {
+    id: "fiveable-7",
+    label: "Fiveable: AP Environmental Science Unit 7 review",
+    url: "https://fiveable.me/ap-enviro/unit-7",
+    note: "Checked for common mistakes, such as calling ozone a primary pollutant.",
+  },
+  {
+    id: "albert-7",
+    label: "Albert: AP Environmental Science Unit 7 cheat sheet",
+    url: "https://www.albert.io/blog/ap-environmental-science-unit-7-cheat-sheet/",
+    note: "Checked for coverage of the unit’s eight topics, for common mistakes, and for pH and decibel calculations.",
+  },
+  {
+    id: "princeton-9",
+    label: "The Princeton Review: AP Environmental Science, pollution drill",
+    url: "https://content.randomhouse.com/assets/9780525568629/pdfs/Chapter_9_Drill.pdf",
+    note: "Checked for the terms and skills that its practice questions test. No questions are reproduced.",
+  },
+  {
+    id: "nasa-haze",
+    label: "NASA: Haze over eastern China",
+    url: "https://images.nasa.gov/details/GSFC_20171208_Archive_e001269",
+    note: "The satellite image in Topic 7.1.",
+  },
 ];
