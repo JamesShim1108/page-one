@@ -1,0 +1,499 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-4",
+    "courseId": "phys1",
+    "number": 4,
+    "title": "Linear Momentum",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "quizzes": [
+      {
+        "id": "phys1-4-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-4-1-quiz",
+        "title": "Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-2-quiz",
+        "title": "Change in Momentum and Impulse topic quiz"
+      },
+      {
+        "id": "phys1-4-3-quiz",
+        "title": "Conservation of Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-4-quiz",
+        "title": "Elastic and Inelastic Collisions topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-4-1",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Mass times velocity. One simple product that makes crashes easy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-4-frq-1",
+        "title": "Clay on a cart",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-4-frq-2",
+        "title": "Which ball knocks over the block?",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-4-3",
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Conservation of Linear Momentum",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Whatever momentum one part of a system gains, another part loses."
+  },
+  "framework": null,
+  "contentRevision": "4ac399b23f326661",
+  "questions": [
+    {
+      "id": "phys1-4-3-q01",
+      "topicId": "phys1-4-3",
+      "concept": "law",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A 3 kg cart at 4 m/s hits a 1 kg cart at rest. They stick together. How fast do they move?",
+      "choices": [
+        "4 m/s",
+        "3 m/s",
+        "2 m/s",
+        "12 m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "3(4) = (3 + 1)v, so v = 3 m/s.",
+      "choiceExplanations": [
+        "The same momentum is now shared by more mass.",
+        "3(4) = (3 + 1)v, so v = 3 m/s.",
+        "This is the average of 4 and 0. The masses are not equal.",
+        "This is the total momentum. Divide it by the total mass."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which total mass moves after the collision?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-3-q02",
+      "topicId": "phys1-4-3",
+      "concept": "law",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 50 kg skater and a 75 kg skater stand still and push off from each other. The lighter one moves at 3 m/s to the left. What does the heavier one do?",
+      "choices": [
+        "She moves at 3 m/s to the right.",
+        "She moves at 4.5 m/s to the right.",
+        "She stays at rest, because she is heavier.",
+        "She moves at 2 m/s to the right."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The total stays zero: 50(−3) + 75v = 0, so v = +2 m/s.",
+      "choiceExplanations": [
+        "Equal speeds would need equal masses.",
+        "The heavier skater must be slower.",
+        "She gets an impulse of the same size.",
+        "The total stays zero: 50(−3) + 75v = 0, so v = +2 m/s."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The two momenta have the same size and opposite signs.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-3-q03",
+      "topicId": "phys1-4-3",
+      "concept": "choose",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A ball falls toward the ground and speeds up. Is its momentum constant?",
+      "choices": [
+        "No, because Earth pulls on it from outside the system.",
+        "Yes, because its mass is constant.",
+        "No, because gravity destroys momentum.",
+        "Yes, because momentum is always conserved."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The ball alone has a net external force on it. For the ball and Earth together, the total momentum is constant.",
+      "choiceExplanations": [
+        "The ball alone has a net external force on it. For the ball and Earth together, the total momentum is constant.",
+        "Its velocity changes.",
+        "Gravity moves momentum between the ball and Earth.",
+        "Momentum is never destroyed, but it can enter the system that you chose."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is the system? Does anything outside it exert a force?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-3-q04",
+      "topicId": "phys1-4-3",
+      "concept": "center",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Two carts move toward each other on a smooth track. Before they collide, their center of mass moves at 0.5 m/s to the right. What is its velocity after they collide and bounce apart?",
+      "choices": [
+        "0.5 m/s to the left",
+        "0 m/s",
+        "0.5 m/s to the right",
+        "It depends on whether the collision is elastic."
+      ],
+      "correctAnswer": 2,
+      "explanation": "No external force acts along the track, so the velocity of the center of mass does not change.",
+      "choiceExplanations": [
+        "The carts turn around, but the center of mass does not.",
+        "The total momentum is not zero, so the center of mass keeps moving.",
+        "No external force acts along the track, so the velocity of the center of mass does not change.",
+        "The kind of collision changes the kinetic energy, not the total momentum."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What would it take to change the velocity of the center of mass?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-3-q05",
+      "topicId": "phys1-4-3",
+      "concept": "two",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Puck 1 moves east and hits puck 2, which is at rest on smooth ice. Afterward, puck 1 moves to the northeast. What must be true of puck 2?",
+      "choices": [
+        "It moves straight to the south.",
+        "It moves to the northeast as well.",
+        "It stays at rest.",
+        "Its momentum has a part that points south."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Before the collision there was no north–south momentum. So the south part of puck 2’s momentum balances the north part of puck 1’s.",
+      "choiceExplanations": [
+        "This would balance the north part only if the east part also worked out, which it need not.",
+        "Then the total would have a north part that was not there before.",
+        "Then nothing would balance the northward momentum of puck 1.",
+        "Before the collision there was no north–south momentum. So the south part of puck 2’s momentum balances the north part of puck 1’s."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at the north–south direction by itself.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-3-q06",
+      "topicId": "phys1-4-3",
+      "concept": "law",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Right is positive. A 4 kg cart at +5 m/s collides with a 6 kg cart at −2 m/s. After the collision the 4 kg cart moves at −1 m/s. What is the velocity of the 6 kg cart?",
+      "choices": [
+        "+0.67 m/s",
+        "+2 m/s",
+        "−2 m/s",
+        "+4 m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Before: 20 − 12 = +8 kg·m/s. After: −4 + 6v = 8, so v = +2 m/s.",
+      "choiceExplanations": [
+        "This leaves out the momentum that the 4 kg cart has afterward.",
+        "Before: 20 − 12 = +8 kg·m/s. After: −4 + 6v = 8, so v = +2 m/s.",
+        "The 4 kg cart changed its velocity, so the 6 kg cart did too.",
+        "This leaves out the minus sign on the first velocity of the 6 kg cart."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Write the total before with signs.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-3-q07",
+      "topicId": "phys1-4-3",
+      "concept": "choose",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "A child stands at rest on a cart that is at rest and can roll freely. She throws a heavy ball to the right. She and the cart roll to the left. For which system is the horizontal momentum constant?",
+      "choices": [
+        "The ball alone",
+        "The child and the cart",
+        "The child, the cart, and the ball",
+        "The cart alone"
+      ],
+      "correctAnswer": 2,
+      "explanation": "With all three in the system, every horizontal force is internal, so the total stays at zero.",
+      "choiceExplanations": [
+        "The child pushes the ball from outside this system.",
+        "The ball pushes back on the child from outside this system.",
+        "With all three in the system, every horizontal force is internal, so the total stays at zero.",
+        "The child’s feet push the cart from outside this system."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which system contains both ends of every horizontal force?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-3-q08",
+      "topicId": "phys1-4-3",
+      "concept": "law",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 2,000 kg railroad car rolls freely at 6 m/s. A load of 1,000 kg of grain falls straight down into it. Then a hole opens in the floor, and the grain falls out straight down as seen from the car. How fast does the car move at the end?",
+      "choices": [
+        "4 m/s",
+        "3 m/s",
+        "2 m/s",
+        "6 m/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When the grain lands: 2,000(6) = 3,000v, so v = 4 m/s. The grain that leaves keeps moving at 4 m/s, so the car’s velocity does not change.",
+      "choiceExplanations": [
+        "When the grain lands: 2,000(6) = 3,000v, so v = 4 m/s. The grain that leaves keeps moving at 4 m/s, so the car’s velocity does not change.",
+        "The car has 2/3 of its first speed after the grain lands, not 1/2.",
+        "The car slows down once, not twice.",
+        "The falling grain has the same horizontal velocity as the car, so it takes its momentum with it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What horizontal velocity does the grain have as it leaves?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-4-3-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "topicId": "phys1-4-3",
+      "title": "Topic 4.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-4-3-q01",
+        "phys1-4-3-q02",
+        "phys1-4-3-q03"
+      ]
+    },
+    {
+      "id": "phys1-4-3-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "topicId": "phys1-4-3",
+      "title": "Conservation of Linear Momentum topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-4-3-q04",
+        "phys1-4-3-q05",
+        "phys1-4-3-q06",
+        "phys1-4-3-q07",
+        "phys1-4-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "law": {
+      "id": "law",
+      "title": "Before equals after",
+      "section": "law",
+      "topicId": "phys1-4-3"
+    },
+    "choose": {
+      "id": "choose",
+      "title": "Conserved for whom?",
+      "section": "choose",
+      "topicId": "phys1-4-3"
+    },
+    "center": {
+      "id": "center",
+      "title": "The center of mass moves on",
+      "section": "center",
+      "topicId": "phys1-4-3"
+    },
+    "two": {
+      "id": "two",
+      "title": "In two dimensions",
+      "section": "two",
+      "topicId": "phys1-4-3"
+    }
+  },
+  "assets": {}
+}

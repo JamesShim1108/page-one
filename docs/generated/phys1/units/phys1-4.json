@@ -18,20 +18,215 @@
     "number": 4,
     "title": "Linear Momentum",
     "period": "AP Exam weighting 10–15%",
-    "status": "soon",
-    "description": "",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "quizzes": [
+      {
+        "id": "phys1-4-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "phys1-4-1-quiz",
+        "title": "Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-2-quiz",
+        "title": "Change in Momentum and Impulse topic quiz"
+      },
+      {
+        "id": "phys1-4-3-quiz",
+        "title": "Conservation of Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-4-quiz",
+        "title": "Elastic and Inelastic Collisions topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-4-1",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Mass times velocity. One simple product that makes crashes easy."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "phys1-4-frq-1",
+        "title": "Clay on a cart",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-4-frq-2",
+        "title": "Which ball knocks over the block?",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "phys1-4-1",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Mass times velocity. One simple product that makes crashes easy."
+    },
+    {
+      "id": "phys1-4-2",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 2,
+      "code": "4.2",
+      "title": "Change in Momentum and Impulse",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "To stop, you have to lose all your momentum. You get to choose how long it takes."
+    },
+    {
+      "id": "phys1-4-3",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 3,
+      "code": "4.3",
+      "title": "Conservation of Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Whatever momentum one part of a system gains, another part loses."
+    },
+    {
+      "id": "phys1-4-4",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 4,
+      "code": "4.4",
+      "title": "Elastic and Inelastic Collisions",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Momentum survives every crash. Kinetic energy usually does not."
+    }
+  ]
 }

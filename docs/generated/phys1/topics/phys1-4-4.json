@@ -1,0 +1,411 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-4",
+    "courseId": "phys1",
+    "number": 4,
+    "title": "Linear Momentum",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "quizzes": [
+      {
+        "id": "phys1-4-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-4-1-quiz",
+        "title": "Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-2-quiz",
+        "title": "Change in Momentum and Impulse topic quiz"
+      },
+      {
+        "id": "phys1-4-3-quiz",
+        "title": "Conservation of Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-4-quiz",
+        "title": "Elastic and Inelastic Collisions topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-4-1",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Mass times velocity. One simple product that makes crashes easy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-4-frq-1",
+        "title": "Clay on a cart",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-4-frq-2",
+        "title": "Which ball knocks over the block?",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-4-4",
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Elastic and Inelastic Collisions",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Momentum survives every crash. Kinetic energy usually does not."
+  },
+  "framework": null,
+  "contentRevision": "90a7b4fb931521b2",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-4-4",
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Elastic and Inelastic Collisions",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-4-4-elastic-collision",
+        "topicId": "phys1-4-4",
+        "term": "Elastic collision",
+        "definition": "A collision in which the total kinetic energy of the system stays the same."
+      },
+      {
+        "id": "phys1-4-4-inelastic-collision",
+        "topicId": "phys1-4-4",
+        "term": "Inelastic collision",
+        "definition": "A collision in which some of the total kinetic energy changes into other forms."
+      },
+      {
+        "id": "phys1-4-4-perfectly-inelastic-collision",
+        "topicId": "phys1-4-4",
+        "term": "Perfectly inelastic collision",
+        "definition": "A collision after which the objects move together with one velocity."
+      }
+    ],
+    "sections": [
+      {
+        "id": "kinds",
+        "title": "Elastic or not",
+        "conceptTitle": "Elastic or not",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In an elastic collision, the total kinetic energy is the same before and after. One object can lose kinetic energy to the other, but the sum does not change. Hard steel balls come close."
+          },
+          {
+            "type": "paragraph",
+            "text": "In an inelastic collision, some kinetic energy turns into thermal energy, sound, or bent metal. If the objects stick together, the collision is perfectly inelastic, and the loss of kinetic energy is as large as it can be."
+          },
+          {
+            "type": "table",
+            "caption": "Three kinds of collisions",
+            "columns": [
+              "Kind",
+              "Total momentum",
+              "Total kinetic energy",
+              "What you see"
+            ],
+            "rows": [
+              [
+                "Elastic",
+                "Same",
+                "Same",
+                "They bounce apart"
+              ],
+              [
+                "Inelastic",
+                "Same",
+                "Less",
+                "They bounce apart, more slowly"
+              ],
+              [
+                "Perfectly inelastic",
+                "Same",
+                "Least possible",
+                "They stick together"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Momentum is not lost",
+            "text": "“They stuck together, so momentum was lost” is wrong. If no outside force acts, momentum is conserved in all three kinds. Only the kinetic energy tells them apart."
+          }
+        ],
+        "takeaway": "Check the kinetic energy to name the collision."
+      },
+      {
+        "id": "test",
+        "title": "Test a collision",
+        "conceptTitle": "Test a collision",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Cart 1 has a mass of 2 kg and moves at +4 m/s. Cart 2 has a mass of 2 kg and is at rest. After the collision, cart 1 moves at +1 m/s and cart 2 at +3 m/s."
+          },
+          {
+            "type": "paragraph",
+            "text": "Momentum: 8 before, and 2 + 6 = 8 after. Kinetic energy: 16 J before, and 1 + 9 = 10 J after. Six joules are gone, so the collision was inelastic."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the collision had been elastic, cart 1 would have stopped, and cart 2 would have moved at +4 m/s. Equal masses trade velocities."
+          },
+          {
+            "type": "sort",
+            "title": "Name the collision",
+            "prompt": "Two carts of 1 kg each. Cart A moves at 6 m/s toward cart B, which is at rest (K = 18 J).",
+            "bins": [
+              "Elastic",
+              "Inelastic",
+              "Impossible"
+            ],
+            "items": [
+              {
+                "text": "A stops, and B moves at 6 m/s.",
+                "bin": 0,
+                "why": "The momentum is 6, and K = 18 J, as before."
+              },
+              {
+                "text": "Both move together at 3 m/s.",
+                "bin": 1,
+                "why": "The momentum is 6, but K = 9 J. This one is perfectly inelastic."
+              },
+              {
+                "text": "A moves at 1 m/s, and B at 5 m/s.",
+                "bin": 1,
+                "why": "The momentum is 6, and K = 13 J."
+              },
+              {
+                "text": "A moves back at 2 m/s, and B moves forward at 8 m/s.",
+                "bin": 2,
+                "why": "The momentum is 6, but K = 34 J. There is no source for the additional energy."
+              },
+              {
+                "text": "Both move together at 6 m/s.",
+                "bin": 2,
+                "why": "The momentum would double."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Compute p first, and then K."
+      },
+      {
+        "id": "steps",
+        "title": "Two laws, one at a time",
+        "conceptTitle": "Two laws, one at a time",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A lump of clay hits a hanging block and sticks, and then the two swing up. During the hit, use momentum, because kinetic energy is not conserved. During the swing, use energy, because gravity is an external force and the momentum changes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Say that a 0.10 kg lump hits a 0.90 kg block at 20 m/s. The hit: 0.10(20) = 1.0v, so v = 2.0 m/s. The swing: ½v² = gh, so h = 4.0/20 = 0.20 m."
+          },
+          {
+            "type": "callout",
+            "title": "Do not jump over the crash with energy",
+            "text": "If you set ½(0.10)(20²) equal to mgh, you get 2.0 m, which is ten times too high. Most of the kinetic energy went into the clay and the block as heat."
+          }
+        ],
+        "takeaway": "Momentum for the crash. Energy for the ride."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Same idea, new place",
+        "title": "Run it backward",
+        "body": "Two carts are held together with a squeezed spring between them, at rest. The spring is let go, and they fly apart.",
+        "transferQuestion": "What happens to the total momentum and to the total kinetic energy?",
+        "feedback": "The momentum stays at zero. The kinetic energy grows, because the energy of the spring turns into motion. It is like a perfectly inelastic collision in reverse."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert4"
+    ],
+    "summary": "Momentum survives every crash. Kinetic energy usually does not.",
+    "minutes": 8,
+    "learningGoals": [
+      "4.4.A Describe whether an interaction is elastic or inelastic."
+    ],
+    "bigIdea": "Ask two questions about a collision. Is the total momentum the same? Always, if no outside force acts. Is the total kinetic energy the same? Only if the collision is elastic.",
+    "context": "You can find velocities with momentum alone. Energy tells you what kind of collision it was."
+  },
+  "bankPath": "phys1/banks/phys1-4-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert4",
+      "label": "Albert: AP Physics 1 Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as dropping the signs of velocities or saying that momentum is lost in an inelastic collision."
+    }
+  ],
+  "assets": {}
+}

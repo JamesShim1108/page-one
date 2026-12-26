@@ -1,0 +1,519 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-4",
+    "courseId": "phys1",
+    "number": 4,
+    "title": "Linear Momentum",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "quizzes": [
+      {
+        "id": "phys1-4-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-4-1-quiz",
+        "title": "Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-2-quiz",
+        "title": "Change in Momentum and Impulse topic quiz"
+      },
+      {
+        "id": "phys1-4-3-quiz",
+        "title": "Conservation of Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-4-quiz",
+        "title": "Elastic and Inelastic Collisions topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-4-1",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Mass times velocity. One simple product that makes crashes easy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-4-frq-1",
+        "title": "Clay on a cart",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-4-frq-2",
+        "title": "Which ball knocks over the block?",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-4-4",
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Elastic and Inelastic Collisions",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Momentum survives every crash. Kinetic energy usually does not."
+  },
+  "framework": null,
+  "contentRevision": "90a7b4fb931521b2",
+  "questions": [
+    {
+      "id": "phys1-4-4-q01",
+      "topicId": "phys1-4-4",
+      "concept": "kinds",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Two carts collide on a smooth track and stick together. Which totals are the same before and after?",
+      "choices": [
+        "Momentum and kinetic energy",
+        "Momentum only",
+        "Neither momentum nor kinetic energy",
+        "Kinetic energy only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "This collision is perfectly inelastic. Momentum is conserved, and kinetic energy is not.",
+      "choiceExplanations": [
+        "Some kinetic energy turns into other forms when objects stick.",
+        "This collision is perfectly inelastic. Momentum is conserved, and kinetic energy is not.",
+        "No outside force acts, so the total momentum cannot change.",
+        "The kinetic energy falls. The momentum stays the same."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Does an outside force act? Do the carts bounce?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-4-q02",
+      "topicId": "phys1-4-4",
+      "concept": "test",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 1 kg cart at 6 m/s hits a 2 kg cart at rest, and they stick together. How much kinetic energy changes into other forms?",
+      "choices": [
+        "6 J",
+        "0 J",
+        "18 J",
+        "12 J"
+      ],
+      "correctAnswer": 3,
+      "explanation": "v = 6/3 = 2 m/s. Before: ½(1)(36) = 18 J. After: ½(3)(4) = 6 J. The difference is 12 J.",
+      "choiceExplanations": [
+        "This is the kinetic energy that is left.",
+        "The carts stick, so the collision is inelastic.",
+        "This is all of the kinetic energy. The carts still move afterward.",
+        "v = 6/3 = 2 m/s. Before: ½(1)(36) = 18 J. After: ½(3)(4) = 6 J. The difference is 12 J."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the common speed with momentum first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-4-q03",
+      "topicId": "phys1-4-4",
+      "concept": "test",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A 2 kg ball at 3 m/s hits a 2 kg ball at rest. Afterward the first ball is at rest, and the second moves at 3 m/s. What kind of collision was it?",
+      "choices": [
+        "Elastic, because the total kinetic energy did not change",
+        "Perfectly inelastic, because one ball stopped",
+        "Impossible, because the first ball cannot stop",
+        "Inelastic, because the first ball lost all of its energy"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Before and after, K = 9 J. One ball gave all of its kinetic energy to the other.",
+      "choiceExplanations": [
+        "Before and after, K = 9 J. One ball gave all of its kinetic energy to the other.",
+        "In that case the two would move together.",
+        "Equal masses can trade velocities.",
+        "Look at the total. The second ball has all of that energy."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Add the kinetic energies of both balls, before and after.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-4-q04",
+      "topicId": "phys1-4-4",
+      "concept": "steps",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A bullet hits a wooden block that hangs from a cord, and it stays inside. Then the block swings up. Which law connects the speed of the bullet with the speed of the block just after the hit?",
+      "choices": [
+        "Conservation of kinetic energy",
+        "Conservation of mechanical energy for the bullet and the block",
+        "Conservation of momentum for the bullet and the block",
+        "The work–energy theorem with gravity"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The hit is perfectly inelastic and very short. Momentum is conserved, and kinetic energy is not.",
+      "choiceExplanations": [
+        "Much of the kinetic energy turns into heat inside the wood.",
+        "This works for the swing that follows, not for the hit.",
+        "The hit is perfectly inelastic and very short. Momentum is conserved, and kinetic energy is not.",
+        "Gravity does almost no work during the short hit."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Do the bullet and the block stick together?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-4-q05",
+      "topicId": "phys1-4-4",
+      "concept": "test",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What do the data show about the collision?",
+      "choices": [
+        "Momentum is not conserved, and the collision is inelastic.",
+        "Momentum is conserved, and the collision is inelastic.",
+        "Momentum is not conserved, and the collision is elastic.",
+        "Momentum is conserved, and the collision is elastic."
+      ],
+      "correctAnswer": 3,
+      "explanation": "p is 0.12 kg·m/s before and after. K is 0.036 J before, and 0.004 + 0.032 = 0.036 J after.",
+      "choiceExplanations": [
+        "Before: 0.12. After: −0.04 + 0.16 = 0.12.",
+        "The first part is right. Work out the kinetic energies: 0.036 J before.",
+        "Put the minus sign in for glider 1.",
+        "p is 0.12 kg·m/s before and after. K is 0.036 J before, and 0.004 + 0.032 = 0.036 J after."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Calculate p with signs, and then K without them.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Two gliders on an air track (right is positive)",
+          "columns": [
+            "Glider",
+            "Mass (kg)",
+            "Velocity before (m/s)",
+            "Velocity after (m/s)"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.20",
+              "+0.60",
+              "−0.20"
+            ],
+            [
+              "2",
+              "0.40",
+              "0",
+              "+0.40"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-4-q06",
+      "topicId": "phys1-4-4",
+      "concept": "kinds",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "In an elastic collision between two balls, which statement is always true?",
+      "choices": [
+        "Each ball keeps its own kinetic energy.",
+        "The total kinetic energy of the two balls stays the same.",
+        "The balls stop moving after the collision.",
+        "Each ball keeps its own momentum."
+      ],
+      "correctAnswer": 1,
+      "explanation": "This is the definition of an elastic collision. Each ball’s share can change.",
+      "choiceExplanations": [
+        "Only the total stays the same. Energy can pass from one to the other.",
+        "This is the definition of an elastic collision. Each ball’s share can change.",
+        "Then the kinetic energy would be gone.",
+        "The balls exert impulses on each other."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Is the statement about one ball or about the total?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-4-q07",
+      "topicId": "phys1-4-4",
+      "concept": "kinds",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Where does the “missing” kinetic energy go when two cars crash and crumple?",
+      "choices": [
+        "Into the momentum of the cars",
+        "It is destroyed in the crash.",
+        "Into thermal energy, sound, and bent metal",
+        "Into gravitational potential energy"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Nonconservative forces turn part of the kinetic energy into other forms.",
+      "choiceExplanations": [
+        "Momentum is not a form of energy.",
+        "Energy is never destroyed.",
+        "Nonconservative forces turn part of the kinetic energy into other forms.",
+        "The cars do not rise."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What would you hear, see, and feel after the crash?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-4-q08",
+      "topicId": "phys1-4-4",
+      "concept": "steps",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 1 kg lump of clay slides at 8 m/s on smooth ice, hits a 3 kg block at rest, and sticks to it. The two then slide up a smooth ramp. How high do they rise?",
+      "choices": [
+        "0.20 m",
+        "0.80 m",
+        "0.10 m",
+        "3.2 m"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The hit: 8 = 4v, so v = 2 m/s. The ramp: h = v²/(2g) = 4/20 = 0.20 m.",
+      "choiceExplanations": [
+        "The hit: 8 = 4v, so v = 2 m/s. The ramp: h = v²/(2g) = 4/20 = 0.20 m.",
+        "This sets all the first kinetic energy, 32 J, equal to the energy at the top.",
+        "This leaves out the square on the speed.",
+        "This uses the clay’s first speed, as if nothing were lost in the hit."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Use momentum for the hit, and energy only after it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-4-4-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "topicId": "phys1-4-4",
+      "title": "Topic 4.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-4-4-q01",
+        "phys1-4-4-q02",
+        "phys1-4-4-q03"
+      ]
+    },
+    {
+      "id": "phys1-4-4-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "topicId": "phys1-4-4",
+      "title": "Elastic and Inelastic Collisions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-4-4-q04",
+        "phys1-4-4-q05",
+        "phys1-4-4-q06",
+        "phys1-4-4-q07",
+        "phys1-4-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "kinds": {
+      "id": "kinds",
+      "title": "Elastic or not",
+      "section": "kinds",
+      "topicId": "phys1-4-4"
+    },
+    "test": {
+      "id": "test",
+      "title": "Test a collision",
+      "section": "test",
+      "topicId": "phys1-4-4"
+    },
+    "steps": {
+      "id": "steps",
+      "title": "Two laws, one at a time",
+      "section": "steps",
+      "topicId": "phys1-4-4"
+    }
+  },
+  "assets": {}
+}

@@ -17,7 +17,7 @@ AP Psychology, Calculus AB, Calculus BC, Chemistry, Macroeconomics, Biology, Env
 | English Language      | `lang`   | `ap-english-language`      | 1 to 4      | Passages are in `excerpts.js`. Essays use the 6-point rubric rows in `kit.js`. Unit and topic titles are Page One's, because the CED gives none.                                                 |
 | English Literature    | `lit`    | `ap-english-literature`    | 1 to 3      | Passages are in `excerpts.js`. Topic titles are Page One's.                                                                                                                                      |
 | Macroeconomics        | `macro`  | `ap-macroeconomics`        | All 6       | `sketch(caption, alt, axes, curves, marks)` in `kit.js` draws a labeled graph with no scale, such as AD–AS. Long questions are worth 10 points, and short ones 5.                                |
-| Physics 1             | `phys1`  | `ap-physics-1`             | 1 to 2      | `forces(caption, alt, arrows, options)` in `kit.js` draws a free-body diagram from a list of labels, angles, and lengths. Free-response questions are worth 8, 10, or 12 points, as on the exam. |
+| Physics 1             | `phys1`  | `ap-physics-1`             | 1 to 4      | `forces(caption, alt, arrows, options)` in `kit.js` draws a free-body diagram from a list of labels, angles, and lengths. Free-response questions are worth 8, 10, or 12 points, as on the exam. |
 | Environmental Science | `apes`   | `ap-environmental-science` | 1 to 4      | Data in graphs is checked against the agency that cites it.                                                                                                                                      |
 
 ## A topic

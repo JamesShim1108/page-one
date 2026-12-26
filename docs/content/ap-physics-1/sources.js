@@ -27,4 +27,40 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-physics-1-unit-2-cheat-sheet/",
     note: "Checked for coverage of Topics 2.1 to 2.9 and for common mistakes, such as drawing a centripetal force or treating mg and the normal force as a third-law pair.",
   },
+  {
+    id: "albert3",
+    label: "Albert: AP Physics 1 Unit 3 cheat sheet",
+    url: "https://www.albert.io/blog/ap-physics-1-unit-3-cheat-sheet/",
+    note: "Checked for coverage of the unit’s topics and for common mistakes, such as counting gravity both as work and as potential energy.",
+  },
+  {
+    id: "albert4",
+    label: "Albert: AP Physics 1 Unit 4 cheat sheet",
+    url: "https://www.albert.io/blog/ap-physics-1-unit-4-cheat-sheet/",
+    note: "Checked for coverage of the unit’s topics and for common mistakes, such as dropping the signs of velocities or saying that momentum is lost in an inelastic collision.",
+  },
+  {
+    id: "albert5",
+    label: "Albert: AP Physics 1 Unit 5 cheat sheet",
+    url: "https://www.albert.io/blog/ap-physics-1-unit-5-cheat-sheet/",
+    note: "Checked for coverage of the unit’s topics and for common mistakes, such as forgetting the weight of a beam or using degrees in place of radians.",
+  },
+  {
+    id: "albert6",
+    label: "Albert: AP Physics 1 Unit 6 cheat sheet",
+    url: "https://www.albert.io/blog/ap-physics-1-unit-6-cheat-sheet/",
+    note: "Checked for coverage of the unit’s topics and for common mistakes, such as thinking that a heavier object rolls down a ramp faster.",
+  },
+  {
+    id: "albert7",
+    label: "Albert: AP Physics 1 Unit 7 cheat sheet",
+    url: "https://www.albert.io/blog/ap-physics-1-unit-7-cheat-sheet/",
+    note: "Checked for coverage of the unit’s topics and for common mistakes, such as thinking that a larger amplitude changes the period.",
+  },
+  {
+    id: "albert8",
+    label: "Albert: AP Physics 1 Unit 8 cheat sheet",
+    url: "https://www.albert.io/blog/ap-physics-1-unit-8-cheat-sheet/",
+    note: "Checked for coverage of the unit’s topics and for common mistakes, such as using the object’s density in place of the fluid’s density for the buoyant force.",
+  },
 ];

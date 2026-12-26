@@ -1,0 +1,486 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-4",
+    "courseId": "phys1",
+    "number": 4,
+    "title": "Linear Momentum",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "quizzes": [
+      {
+        "id": "phys1-4-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-4-1-quiz",
+        "title": "Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-2-quiz",
+        "title": "Change in Momentum and Impulse topic quiz"
+      },
+      {
+        "id": "phys1-4-3-quiz",
+        "title": "Conservation of Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-4-quiz",
+        "title": "Elastic and Inelastic Collisions topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-4-1",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Mass times velocity. One simple product that makes crashes easy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-4-frq-1",
+        "title": "Clay on a cart",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-4-frq-2",
+        "title": "Which ball knocks over the block?",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-4-3",
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Conservation of Linear Momentum",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Whatever momentum one part of a system gains, another part loses."
+  },
+  "framework": null,
+  "contentRevision": "4ac399b23f326661",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-4-3",
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Conservation of Linear Momentum",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-4-3-conservation-of-momentum",
+        "topicId": "phys1-4-3",
+        "term": "Conservation of momentum",
+        "definition": "The total momentum of a system stays constant if the net external force on it is zero."
+      },
+      {
+        "id": "phys1-4-3-velocity-of-the-center-of-mass",
+        "topicId": "phys1-4-3",
+        "term": "Velocity of the center of mass",
+        "definition": "A system’s total momentum divided by its total mass."
+      }
+    ],
+    "sections": [
+      {
+        "id": "law",
+        "title": "Before equals after",
+        "conceptTitle": "Before equals after",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When A and B collide, A gives B an impulse, and B gives A an impulse of the same size in the opposite direction. One gains exactly the momentum that the other loses. For the pair, m₁v₁ + m₂v₂ is the same before and after."
+          },
+          {
+            "type": "paragraph",
+            "text": "A 2 kg cart at +6 m/s hits a 1 kg cart at rest, and they stick together. Before: p = 12 kg·m/s. After: 3v = 12, so v = +4 m/s."
+          },
+          {
+            "type": "paragraph",
+            "text": "Two skaters stand still and push off. Their total momentum is zero before, so it is zero after: (60)(−2) + (40)v = 0, and v = +3 m/s."
+          },
+          {
+            "type": "order",
+            "title": "Solve a collision",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Choose the system, and check that the net external force is zero or can be ignored",
+              "Choose a positive direction",
+              "Write the total momentum before, with signs",
+              "Write the total momentum after, with signs",
+              "Set the two equal, and solve"
+            ],
+            "why": "Name the system first. For one of the two objects alone, momentum is not conserved, because the other one pushes on it."
+          }
+        ],
+        "takeaway": "Total p before = total p after."
+      },
+      {
+        "id": "choose",
+        "title": "Conserved for whom?",
+        "conceptTitle": "Conserved for whom?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The momentum of a system changes only when a net external force acts on it. The change equals the impulse of that force."
+          },
+          {
+            "type": "sort",
+            "title": "Is the momentum of the system constant?",
+            "prompt": "Look for a net external force along the direction of motion.",
+            "bins": [
+              "Constant",
+              "Changes"
+            ],
+            "items": [
+              {
+                "text": "Two carts collide on a smooth track. System: both carts.",
+                "bin": 0,
+                "why": "The forces between the carts are internal."
+              },
+              {
+                "text": "Two carts collide on a smooth track. System: the first cart.",
+                "bin": 1,
+                "why": "The second cart pushes on it from outside."
+              },
+              {
+                "text": "A ball falls. System: the ball.",
+                "bin": 1,
+                "why": "Gravity from Earth is an external force."
+              },
+              {
+                "text": "A ball falls. System: the ball and Earth.",
+                "bin": 0,
+                "why": "Now gravity is internal. Earth’s momentum changes by the same amount the other way."
+              },
+              {
+                "text": "A car brakes. System: the car.",
+                "bin": 1,
+                "why": "The road pushes on the car from outside."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "“Conserved” does not mean “constant for my system”",
+            "text": "Momentum is conserved in every interaction in nature: none is made or destroyed. But it can move into or out of the system that you chose."
+          }
+        ],
+        "takeaway": "No net external force, no change."
+      },
+      {
+        "id": "center",
+        "title": "The center of mass moves on",
+        "conceptTitle": "The center of mass moves on",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The velocity of the center of mass is the total momentum divided by the total mass: v_cm = (m₁v₁ + m₂v₂)/(m₁ + m₂). If the total momentum is constant, so is this velocity. It is the same before, during, and after a collision."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the first example, v_cm = 12/3 = 4 m/s the whole time. After the carts stick together, they simply move with it."
+          }
+        ],
+        "takeaway": "A collision does not change v_cm."
+      },
+      {
+        "id": "two",
+        "title": "In two dimensions",
+        "conceptTitle": "In two dimensions",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Momentum is a vector, so it is conserved along each axis separately. The total p_x stays the same, and the total p_y stays the same."
+          },
+          {
+            "type": "graph",
+            "caption": "A glancing collision, seen from above",
+            "alt": "Before the collision, ball 1 moves to the right along a dashed line. After it, ball 1 moves up and to the right, and ball 2 moves down and to the right. The vertical parts of the two arrows have the same length.",
+            "window": {
+              "x": [
+                -5.5,
+                6
+              ],
+              "y": [
+                -3.4,
+                3.4
+              ]
+            },
+            "height": 290,
+            "axes": false,
+            "tickLabels": false,
+            "grid": false,
+            "segments": [
+              {
+                "from": [
+                  -5,
+                  0
+                ],
+                "to": [
+                  -1.2,
+                  0
+                ],
+                "arrow": true,
+                "label": "p before",
+                "labelAt": -3.4,
+                "labelPosition": "n"
+              },
+              {
+                "from": [
+                  -1,
+                  0
+                ],
+                "to": [
+                  5.6,
+                  0
+                ],
+                "dashed": true,
+                "color": 4
+              },
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  2.2,
+                  2
+                ],
+                "arrow": true,
+                "color": 2,
+                "label": "ball 1 after",
+                "labelAt": 2.2,
+                "labelPosition": "ne"
+              },
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  1.6,
+                  -2
+                ],
+                "arrow": true,
+                "color": 3,
+                "label": "ball 2 after",
+                "labelAt": 1.6,
+                "labelPosition": "se"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  0
+                ]
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Before the collision there was no momentum up or down. So afterward, the upward momentum of ball 1 has to match the downward momentum of ball 2. On the exam you set up such equations and reason about them. You do not have to solve two equations at once."
+          },
+          {
+            "type": "callout",
+            "title": "Never add speeds across directions",
+            "text": "Add the x-components, and then add the y-components. Only at the end combine them."
+          }
+        ],
+        "takeaway": "Conserve p_x and p_y separately."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Try it",
+        "title": "Rain in a wagon",
+        "body": "A wagon rolls freely on a level, smooth track. Rain falls straight down into it.",
+        "transferQuestion": "What happens to the wagon’s speed?",
+        "feedback": "It gets smaller. The rain brings no horizontal momentum. The same horizontal momentum is now shared by more mass."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert4"
+    ],
+    "summary": "Whatever momentum one part of a system gains, another part loses.",
+    "minutes": 10,
+    "learningGoals": [
+      "4.3.A Use the conservation of linear momentum to describe a system.",
+      "4.3.B Explain how the choice of a system decides whether its momentum changes."
+    ],
+    "bigIdea": "If the net external force on a system is zero, its total momentum stays the same.",
+    "context": "The third law says that two objects push each other equally for the same time. So their impulses are equal and opposite, and the total cannot change."
+  },
+  "bankPath": "phys1/banks/phys1-4-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert4",
+      "label": "Albert: AP Physics 1 Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as dropping the signs of velocities or saying that momentum is lost in an inelastic collision."
+    }
+  ],
+  "assets": {}
+}

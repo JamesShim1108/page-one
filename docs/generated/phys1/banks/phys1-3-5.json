@@ -1,0 +1,578 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-3-5",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Power",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Two people climb the same stairs. They do the same work. The one who runs has more power."
+  },
+  "framework": null,
+  "contentRevision": "2c1d526ba9745160",
+  "questions": [
+    {
+      "id": "phys1-3-5-q01",
+      "topicId": "phys1-3-5",
+      "concept": "rate",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A motor does 6,000 J of work in 20 s. What is its average power?",
+      "choices": [
+        "120,000 W",
+        "300 W",
+        "6,000 W",
+        "0.0033 W"
+      ],
+      "correctAnswer": 1,
+      "explanation": "P = W/Δt = 6,000/20 = 300 W.",
+      "choiceExplanations": [
+        "This multiplies the work by the time.",
+        "P = W/Δt = 6,000/20 = 300 W.",
+        "This would be the power if the work took 1 s.",
+        "This is the time divided by the work."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Watts are joules per second.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-5-q02",
+      "topicId": "phys1-3-5",
+      "concept": "rate",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Two students with the same mass climb the same stairs. Ana takes 10 s, and Ben takes 20 s. Which statement is correct?",
+      "choices": [
+        "Ana does more work, and her power is the same.",
+        "Ben does more work, because he climbs for a longer time.",
+        "They do the same work with the same power.",
+        "They do the same work, and Ana’s power is twice Ben’s."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both do mgh. Ana does it in half the time, so her rate is twice as large.",
+      "choiceExplanations": [
+        "Both gain the same height, so the work against gravity is the same.",
+        "Work against gravity depends on the height, not on the time.",
+        "The work is the same, but the times are different.",
+        "Both do mgh. Ana does it in half the time, so her rate is twice as large."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the work first, and then the time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-5-q03",
+      "topicId": "phys1-3-5",
+      "concept": "velocity",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A cyclist pushes against a total resistance of 25 N at a steady 8 m/s. What power does she need?",
+      "choices": [
+        "200 W",
+        "33 W",
+        "800 W",
+        "3.1 W"
+      ],
+      "correctAnswer": 0,
+      "explanation": "At a steady speed, her push balances the resistance. P = Fv = 25(8) = 200 W.",
+      "choiceExplanations": [
+        "At a steady speed, her push balances the resistance. P = Fv = 25(8) = 200 W.",
+        "This adds the force and the speed.",
+        "This squares the speed and halves. Multiply force by speed.",
+        "This divides the force by the speed."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How large is her forward force at a steady speed?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-5-q04",
+      "topicId": "phys1-3-5",
+      "concept": "rate",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "An elevator with a mass of 800 kg rises 15 m in 10 s at a constant speed. What is the average power of the motor? Ignore friction.",
+      "choices": [
+        "1,200 W",
+        "120,000 W",
+        "12,000 W",
+        "8,000 W"
+      ],
+      "correctAnswer": 2,
+      "explanation": "W = mgh = 800(10)(15) = 120,000 J, and 120,000/10 = 12,000 W.",
+      "choiceExplanations": [
+        "This leaves out g.",
+        "This is the work in joules. Divide it by the time.",
+        "W = mgh = 800(10)(15) = 120,000 J, and 120,000/10 = 12,000 W.",
+        "This is the weight in newtons."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the work first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-5-q05",
+      "topicId": "phys1-3-5",
+      "concept": "velocity",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A car’s engine works at a constant power. As the car speeds up, what happens to the forward force?",
+      "choices": [
+        "It grows, because the car moves faster.",
+        "It stays the same, because the power is constant.",
+        "It falls to zero as soon as the car moves.",
+        "It gets smaller, because P = Fv is constant."
+      ],
+      "correctAnswer": 3,
+      "explanation": "F = P/v. As v grows, F falls.",
+      "choiceExplanations": [
+        "With the same power, a larger speed goes with a smaller force.",
+        "The power is force times speed, and the speed changes.",
+        "The force is P/v, which is not zero at any real speed.",
+        "F = P/v. As v grows, F falls."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What has to happen to F if v grows and Fv does not change?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-5-q06",
+      "topicId": "phys1-3-5",
+      "concept": "rate",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Which of these is a unit of energy, not of power?",
+      "choices": [
+        "Watt",
+        "Kilowatt-hour (kWh), as on an electric bill",
+        "Newton-meter per second",
+        "Joule per second"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A kilowatt-hour is a power multiplied by a time, which gives an energy: 3.6 million joules.",
+      "choiceExplanations": [
+        "One watt is one joule per second, a rate.",
+        "A kilowatt-hour is a power multiplied by a time, which gives an energy: 3.6 million joules.",
+        "A newton-meter is a joule, so this is a watt.",
+        "This is the same as a watt."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which one is a power multiplied by a time?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-5-q07",
+      "topicId": "phys1-3-5",
+      "concept": "rate",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the power of the motor at t = 6 s?",
+      "choices": [
+        "100 W",
+        "150 W",
+        "50 W",
+        "117 W"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The power is the slope: (800 − 600)/(8 − 4) = 50 W.",
+      "choiceExplanations": [
+        "This is the average over all 8 s.",
+        "This is the power during the first 4 s.",
+        "The power is the slope: (800 − 600)/(8 − 4) = 50 W.",
+        "This divides the energy at 6 s by 6 s. Use the slope there."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the slope of the part that contains 6 s.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Energy delivered by a motor",
+          "alt": "A graph of energy against time. The energy rises in a straight line from 0 to 600 J in the first 4 s, and then more slowly to 800 J at 8 s.",
+          "window": {
+            "x": [
+              0,
+              9
+            ],
+            "y": [
+              0,
+              1000
+            ]
+          },
+          "height": 280,
+          "ticks": {
+            "x": 1,
+            "y": 200
+          },
+          "axisLabels": {
+            "x": "t (s)",
+            "y": "E (J)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                4,
+                600
+              ]
+            },
+            {
+              "from": [
+                4,
+                600
+              ],
+              "to": [
+                8,
+                800
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                4,
+                600
+              ]
+            },
+            {
+              "at": [
+                8,
+                800
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-5-q08",
+      "topicId": "phys1-3-5",
+      "concept": "velocity",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 1,000 kg car drives up a hill at a steady 20 m/s. The road climbs 1 m for every 10 m of road. Ignore air resistance and friction. What power does the car need?",
+      "choices": [
+        "20,000 W",
+        "2,000 W",
+        "10,000 W",
+        "200,000 W"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The car climbs 2 m each second, so the potential energy grows by 1,000(10)(2) = 20,000 J each second.",
+      "choiceExplanations": [
+        "The car climbs 2 m each second, so the potential energy grows by 1,000(10)(2) = 20,000 J each second.",
+        "This multiplies the mass by 2, the climb each second. Multiply by g as well.",
+        "This leaves out the speed or part of it.",
+        "This uses the full weight. Only the part along the road counts."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How many meters does the car climb each second?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-3-5-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "topicId": "phys1-3-5",
+      "title": "Topic 3.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-3-5-q01",
+        "phys1-3-5-q02",
+        "phys1-3-5-q03"
+      ]
+    },
+    {
+      "id": "phys1-3-5-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "topicId": "phys1-3-5",
+      "title": "Power topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-3-5-q04",
+        "phys1-3-5-q05",
+        "phys1-3-5-q06",
+        "phys1-3-5-q07",
+        "phys1-3-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "rate": {
+      "id": "rate",
+      "title": "Energy per second",
+      "section": "rate",
+      "topicId": "phys1-3-5"
+    },
+    "velocity": {
+      "id": "velocity",
+      "title": "Power at one moment",
+      "section": "velocity",
+      "topicId": "phys1-3-5"
+    }
+  },
+  "assets": {}
+}

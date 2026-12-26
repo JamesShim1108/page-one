@@ -1,0 +1,550 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-4",
+    "courseId": "phys1",
+    "number": 4,
+    "title": "Linear Momentum",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "quizzes": [
+      {
+        "id": "phys1-4-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-4-1-quiz",
+        "title": "Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-2-quiz",
+        "title": "Change in Momentum and Impulse topic quiz"
+      },
+      {
+        "id": "phys1-4-3-quiz",
+        "title": "Conservation of Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-4-quiz",
+        "title": "Elastic and Inelastic Collisions topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-4-1",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Mass times velocity. One simple product that makes crashes easy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-4-frq-1",
+        "title": "Clay on a cart",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-4-frq-2",
+        "title": "Which ball knocks over the block?",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-4-2",
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "order": 2,
+    "code": "4.2",
+    "title": "Change in Momentum and Impulse",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "To stop, you have to lose all your momentum. You get to choose how long it takes."
+  },
+  "framework": null,
+  "contentRevision": "0d1d00b97d03be39",
+  "questions": [
+    {
+      "id": "phys1-4-2-q01",
+      "topicId": "phys1-4-2",
+      "concept": "theorem",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A net force of 20 N acts on a 4 kg cart for 3 s. How much does its momentum change?",
+      "choices": [
+        "240 kg·m/s",
+        "60 kg·m/s",
+        "6.7 kg·m/s",
+        "15 kg·m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Δp = FΔt = 20(3) = 60 kg·m/s.",
+      "choiceExplanations": [
+        "The mass is not needed. The impulse is force times time.",
+        "Δp = FΔt = 20(3) = 60 kg·m/s.",
+        "This divides the force by the time.",
+        "This is the change in velocity, 15 m/s, with the wrong unit."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which quantity equals the change in momentum?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-2-q02",
+      "topicId": "phys1-4-2",
+      "concept": "theorem",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Right is positive. A 0.50 kg ball hits a wall at +8 m/s and bounces back at −6 m/s. What impulse does the wall give to the ball?",
+      "choices": [
+        "−1 N·s",
+        "+7 N·s",
+        "−4 N·s",
+        "−7 N·s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "J = Δp = 0.50(−6) − 0.50(8) = −3 − 4 = −7 N·s.",
+      "choiceExplanations": [
+        "This uses 8 − 6. The ball turned around, so the change is larger.",
+        "The size is right, but the wall pushes the ball to the left.",
+        "This only stops the ball. The wall also sends it back.",
+        "J = Δp = 0.50(−6) − 0.50(8) = −3 − 4 = −7 N·s."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Final minus initial, with both signs.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-2-q03",
+      "topicId": "phys1-4-2",
+      "concept": "time",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "How does an airbag protect a driver in a crash?",
+      "choices": [
+        "It makes the stop last longer, so the average force is smaller.",
+        "It reduces the impulse on the driver.",
+        "It increases the force so that the driver stops sooner.",
+        "It reduces the driver’s change in momentum."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Δp is fixed by the speed before the crash. F_avg = Δp/Δt, so a longer time means a smaller force.",
+      "choiceExplanations": [
+        "Δp is fixed by the speed before the crash. F_avg = Δp/Δt, so a longer time means a smaller force.",
+        "The impulse equals the change in momentum, which is the same.",
+        "A shorter stop means a larger force, which hurts more.",
+        "The driver still goes from the same speed to zero."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which quantity is fixed, and which one can the airbag change?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-2-q04",
+      "topicId": "phys1-4-2",
+      "concept": "graphs",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "The cart starts from rest. How fast does it move at t = 4 s?",
+      "choices": [
+        "30 m/s",
+        "20 m/s",
+        "15 m/s",
+        "10 m/s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The area is 10(2) + ½(2)(10) = 30 N·s. v = 30/2 = 15 m/s.",
+      "choiceExplanations": [
+        "This is the impulse in N·s. Divide it by the mass.",
+        "This uses 10 N for all 4 s. The force falls after 2 s.",
+        "The area is 10(2) + ½(2)(10) = 30 N·s. v = 30/2 = 15 m/s.",
+        "This leaves out the triangle after 2 s."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the area under the graph.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Net force on a 2 kg cart",
+          "alt": "A graph of net force against time. The force is a constant 10 N from 0 to 2 s and then falls in a straight line to 0 at 4 s.",
+          "window": {
+            "x": [
+              0,
+              5
+            ],
+            "y": [
+              0,
+              14
+            ]
+          },
+          "height": 270,
+          "ticks": {
+            "x": 1,
+            "y": 2
+          },
+          "axisLabels": {
+            "x": "t (s)",
+            "y": "F_net (N)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                10
+              ],
+              "to": [
+                2,
+                10
+              ]
+            },
+            {
+              "from": [
+                2,
+                10
+              ],
+              "to": [
+                4,
+                0
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                2,
+                10
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-2-q05",
+      "topicId": "phys1-4-2",
+      "concept": "theorem",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Two balls with the same mass and speed hit a wall. Ball 1 sticks, and ball 2 bounces straight back at the same speed. Which one gets the larger impulse from the wall?",
+      "choices": [
+        "Ball 1, because it stops completely",
+        "Neither, because their speeds were equal",
+        "Neither, because ball 2 has no change in speed",
+        "Ball 2, because its velocity changes by 2v"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Ball 1 has a change of size mv, and ball 2 has a change of size 2mv.",
+      "choiceExplanations": [
+        "Stopping takes an impulse of size mv. Bouncing takes more.",
+        "Their velocities after the hit are different.",
+        "Its velocity changes from +v to −v.",
+        "Ball 1 has a change of size mv, and ball 2 has a change of size 2mv."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Write the change in velocity for each ball.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-2-q06",
+      "topicId": "phys1-4-2",
+      "concept": "graphs",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "What does the slope of a graph of an object’s momentum against time tell you?",
+      "choices": [
+        "Its velocity",
+        "The net force on it",
+        "Its kinetic energy",
+        "The impulse on it"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The rate of change of momentum is the net force: F_net = Δp/Δt.",
+      "choiceExplanations": [
+        "Velocity is momentum divided by mass.",
+        "The rate of change of momentum is the net force: F_net = Δp/Δt.",
+        "Kinetic energy depends on the square of the momentum.",
+        "Impulse is a change in momentum, not a rate."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What are the units of momentum divided by time?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-2-q07",
+      "topicId": "phys1-4-2",
+      "concept": "theorem",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "The same net force acts on a light cart and a heavy cart, both from rest, for the same time. Which statement is correct at the end?",
+      "choices": [
+        "The heavy cart has more momentum, because it has more mass.",
+        "Both have the same momentum and the same kinetic energy.",
+        "Both have the same momentum, and the light cart has more kinetic energy.",
+        "The light cart has more momentum, because it is faster."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Δp = FΔt is equal for both. K = p²/(2m) is larger for the smaller mass.",
+      "choiceExplanations": [
+        "Both get the same impulse.",
+        "The momentum is equal. For equal p, the smaller mass has more kinetic energy.",
+        "Δp = FΔt is equal for both. K = p²/(2m) is larger for the smaller mass.",
+        "Its larger speed is balanced by its smaller mass."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the impulses, and then compare how far each cart moved.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-2-q08",
+      "topicId": "phys1-4-2",
+      "concept": "time",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 70 kg person jumps down and lands at 6 m/s. She comes to rest in 0.35 s. What is the average force of the ground on her during the landing?",
+      "choices": [
+        "1,900 N",
+        "500 N",
+        "700 N",
+        "1,200 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "F_net = 70(6)/0.35 = 1,200 N up. F_N − 700 = 1,200, so F_N = 1,900 N.",
+      "choiceExplanations": [
+        "F_net = 70(6)/0.35 = 1,200 N up. F_N − 700 = 1,200, so F_N = 1,900 N.",
+        "This subtracts the weight. The ground pushes up against gravity as well.",
+        "This is her weight, which would not slow her down.",
+        "This is the net force. The ground also has to hold up her weight."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Is the force of the ground the only force on her?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-4-2-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "topicId": "phys1-4-2",
+      "title": "Topic 4.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-4-2-q01",
+        "phys1-4-2-q02",
+        "phys1-4-2-q03"
+      ]
+    },
+    {
+      "id": "phys1-4-2-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "topicId": "phys1-4-2",
+      "title": "Change in Momentum and Impulse topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-4-2-q04",
+        "phys1-4-2-q05",
+        "phys1-4-2-q06",
+        "phys1-4-2-q07",
+        "phys1-4-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "theorem": {
+      "id": "theorem",
+      "title": "Impulse changes momentum",
+      "section": "theorem",
+      "topicId": "phys1-4-2"
+    },
+    "time": {
+      "id": "time",
+      "title": "Buy more time",
+      "section": "time",
+      "topicId": "phys1-4-2"
+    },
+    "graphs": {
+      "id": "graphs",
+      "title": "Two graphs",
+      "section": "graphs",
+      "topicId": "phys1-4-2"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,511 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-3-2",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Work",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Work is energy on the move. A force does work only along the direction of motion."
+  },
+  "framework": null,
+  "contentRevision": "244152982e6c0b8d",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-3-2",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Work",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-3-2-work",
+        "topicId": "phys1-3-2",
+        "term": "Work",
+        "definition": "Energy that a force transfers into or out of a system as something moves."
+      },
+      {
+        "id": "phys1-3-2-work-energy-theorem",
+        "topicId": "phys1-3-2",
+        "term": "Work–energy theorem",
+        "definition": "The net work on an object equals the change in its kinetic energy."
+      },
+      {
+        "id": "phys1-3-2-conservative-force",
+        "topicId": "phys1-3-2",
+        "term": "Conservative force",
+        "definition": "A force whose work depends only on the start and end points, such as gravity."
+      },
+      {
+        "id": "phys1-3-2-nonconservative-force",
+        "topicId": "phys1-3-2",
+        "term": "Nonconservative force",
+        "definition": "A force whose work depends on the path, such as friction."
+      }
+    ],
+    "sections": [
+      {
+        "id": "define",
+        "title": "Force along the motion",
+        "conceptTitle": "Force along the motion",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Work is the energy that a force transfers as something moves. For a constant force, W = Fd cos θ, where θ is the angle between the force and the displacement. Only the part of the force along the motion counts."
+          },
+          {
+            "type": "paragraph",
+            "text": "You pull a suitcase 10 m with a force of 40 N at 60° above the horizontal. The work is 40(10)(cos 60°) = 200 J."
+          },
+          {
+            "type": "table",
+            "caption": "The sign of work",
+            "columns": [
+              "Angle between force and motion",
+              "Work",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Less than 90°",
+                "Positive: energy goes in",
+                "You push a cart forward"
+              ],
+              [
+                "Exactly 90°",
+                "Zero",
+                "The floor pushes up on the cart"
+              ],
+              [
+                "More than 90°",
+                "Negative: energy comes out",
+                "Friction on a sliding box"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Positive, zero, or negative?",
+            "prompt": "Find the sign of the work done by the force in each case.",
+            "bins": [
+              "Positive",
+              "Zero",
+              "Negative"
+            ],
+            "items": [
+              {
+                "text": "Gravity on a ball that falls",
+                "bin": 0,
+                "why": "Force and displacement both point down."
+              },
+              {
+                "text": "Gravity on a ball that rises",
+                "bin": 2,
+                "why": "The force is down, and the displacement is up."
+              },
+              {
+                "text": "The string on a ball that moves in a circle",
+                "bin": 1,
+                "why": "The tension always points at a right angle to the motion."
+              },
+              {
+                "text": "Friction from the road on a skidding tire",
+                "bin": 2,
+                "why": "Friction points against the sliding."
+              },
+              {
+                "text": "The normal force on a book that slides across a level table",
+                "bin": 1,
+                "why": "The force is up, and the motion is sideways."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Holding is not work",
+            "text": "Hold a heavy box still, and your arms get tired. You do no work on the box, because it does not move. Its energy does not change."
+          }
+        ],
+        "takeaway": "W = Fd cos θ."
+      },
+      {
+        "id": "theorem",
+        "title": "The work–energy theorem",
+        "conceptTitle": "The work–energy theorem",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Add the work of all the forces on an object. The sum is the change in its kinetic energy: W_net = ΔK. This is Newton’s second law, written with distance in place of time."
+          },
+          {
+            "type": "paragraph",
+            "text": "A 2 kg cart moves at 3 m/s. A net force of 8 N pushes it forward for 2 m. K₀ = 9 J, and the work is 16 J, so K = 25 J and v = 5 m/s. No acceleration was needed, and no time."
+          },
+          {
+            "type": "order",
+            "title": "Use the work–energy theorem",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Choose the object, and draw the forces on it",
+              "Find the work of each force, with its sign",
+              "Add them to get the net work",
+              "Set the net work equal to ½mv² − ½mv₀²",
+              "Solve for the unknown speed, force, or distance"
+            ],
+            "why": "The signs matter most. Decide on the sign of each work before you add."
+          }
+        ],
+        "takeaway": "W_net = ΔK."
+      },
+      {
+        "id": "area",
+        "title": "When the force changes",
+        "conceptTitle": "When the force changes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the force is not constant, use a graph. The work is the area under a graph of force along the motion against displacement. Area below the axis is negative work."
+          },
+          {
+            "type": "graph",
+            "caption": "Stretching a spring",
+            "alt": "A straight line of force against stretch from the origin to 40 N at 0.4 m. The triangle under the line is shaded.",
+            "window": {
+              "x": [
+                0,
+                0.5
+              ],
+              "y": [
+                0,
+                50
+              ]
+            },
+            "height": 280,
+            "ticks": {
+              "x": 0.1,
+              "y": 10
+            },
+            "axisLabels": {
+              "x": "stretch (m)",
+              "y": "force (N)"
+            },
+            "functions": [
+              {
+                "expr": "100x",
+                "domain": [
+                  0,
+                  0.4
+                ]
+              }
+            ],
+            "regions": [
+              {
+                "expr": "100x",
+                "base": "0",
+                "from": 0,
+                "to": 0.4
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0.4,
+                  40
+                ]
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "The triangle has an area of ½(0.4)(40) = 8 J. That is the work that it takes to stretch this spring by 0.4 m."
+          }
+        ],
+        "takeaway": "Work is the area under force–displacement."
+      },
+      {
+        "id": "paths",
+        "title": "Does the path matter?",
+        "conceptTitle": "Does the path matter?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Carry a book up a straight ladder or up a long winding stair. Gravity does the same work, because only the change in height counts. A force like this is conservative. Spring forces are conservative too. On a round trip back to the start, their total work is zero."
+          },
+          {
+            "type": "paragraph",
+            "text": "Friction is different. A longer path means more work by friction, and a round trip does not undo it. Friction and air resistance are nonconservative. The energy that friction takes from the motion is usually F_f times the length of the path, and it ends up as thermal energy and sound."
+          }
+        ],
+        "takeaway": "Gravity: only the ends matter. Friction: every meter matters."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Same idea, new place",
+        "title": "Why a gentle ramp helps",
+        "body": "You slide a crate up a smooth ramp instead of lifting it straight up to the same height.",
+        "transferQuestion": "Do you do less work?",
+        "feedback": "No. The work against gravity is the same, mgh. The ramp lets you use a smaller force over a longer distance."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert3"
+    ],
+    "summary": "Work is energy on the move. A force does work only along the direction of motion.",
+    "minutes": 11,
+    "learningGoals": [
+      "3.2.A Describe the work done on an object or system by a force or a set of forces."
+    ],
+    "bigIdea": "The net work on an object equals the change in its kinetic energy.",
+    "context": "Kinetic energy has to come from somewhere. Work is how it gets in and out."
+  },
+  "bankPath": "phys1/banks/phys1-3-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert3",
+      "label": "Albert: AP Physics 1 Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as counting gravity both as work and as potential energy."
+    }
+  ],
+  "assets": {}
+}

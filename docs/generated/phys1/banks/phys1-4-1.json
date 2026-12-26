@@ -1,0 +1,487 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-4",
+    "courseId": "phys1",
+    "number": 4,
+    "title": "Linear Momentum",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "quizzes": [
+      {
+        "id": "phys1-4-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-4-1-quiz",
+        "title": "Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-2-quiz",
+        "title": "Change in Momentum and Impulse topic quiz"
+      },
+      {
+        "id": "phys1-4-3-quiz",
+        "title": "Conservation of Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-4-quiz",
+        "title": "Elastic and Inelastic Collisions topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-4-1",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Mass times velocity. One simple product that makes crashes easy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-4-frq-1",
+        "title": "Clay on a cart",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-4-frq-2",
+        "title": "Which ball knocks over the block?",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-4-1",
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Linear Momentum",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Mass times velocity. One simple product that makes crashes easy."
+  },
+  "framework": null,
+  "contentRevision": "7c40d9a12f291e22",
+  "questions": [
+    {
+      "id": "phys1-4-1-q01",
+      "topicId": "phys1-4-1",
+      "concept": "define",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the momentum of a 60 kg skater who moves at 5 m/s to the east?",
+      "choices": [
+        "750 kg·m/s to the east",
+        "300 kg·m/s to the east",
+        "300 kg·m/s, with no direction",
+        "12 kg·m/s to the east"
+      ],
+      "correctAnswer": 1,
+      "explanation": "p = mv = 60(5) = 300 kg·m/s, in the direction of the velocity.",
+      "choiceExplanations": [
+        "This is ½mv², the kinetic energy in joules.",
+        "p = mv = 60(5) = 300 kg·m/s, in the direction of the velocity.",
+        "Momentum has the direction of the velocity.",
+        "This divides the mass by the speed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply, and keep the direction.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-1-q02",
+      "topicId": "phys1-4-1",
+      "concept": "define",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "Right is positive. A 3 kg cart moves at +4 m/s, and a 2 kg cart moves at −5 m/s. What is the total momentum?",
+      "choices": [
+        "+22 kg·m/s",
+        "−1 kg·m/s",
+        "−2 kg·m/s",
+        "+2 kg·m/s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "3(4) + 2(−5) = 12 − 10 = +2 kg·m/s.",
+      "choiceExplanations": [
+        "This ignores the direction of the second cart.",
+        "This adds the velocities without the masses.",
+        "Check the subtraction: 12 − 10.",
+        "3(4) + 2(−5) = 12 − 10 = +2 kg·m/s."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Give each momentum its sign before you add.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-1-q03",
+      "topicId": "phys1-4-1",
+      "concept": "define",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "The speed of a car doubles. What happens to the sizes of its momentum and its kinetic energy?",
+      "choices": [
+        "The momentum becomes 2 times and the energy 4 times as large.",
+        "Both become 4 times as large.",
+        "The momentum becomes 4 times and the energy 2 times as large.",
+        "Both become 2 times as large."
+      ],
+      "correctAnswer": 0,
+      "explanation": "p = mv doubles, and K = ½mv² grows by a factor of 2² = 4.",
+      "choiceExplanations": [
+        "p = mv doubles, and K = ½mv² grows by a factor of 2² = 4.",
+        "The momentum is proportional to the speed itself.",
+        "The two factors are switched.",
+        "The speed is squared in the kinetic energy."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which of the two formulas has a square in it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-1-q04",
+      "topicId": "phys1-4-1",
+      "concept": "models",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Which event fits the model of an explosion?",
+      "choices": [
+        "A ball of clay hits a wall and sticks.",
+        "Two billiard balls bounce off each other.",
+        "A swimmer pushes off from a small raft that floats at rest.",
+        "A book slides to a stop on a table."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Internal forces push the swimmer and the raft away from each other.",
+      "choiceExplanations": [
+        "Here the parts come together.",
+        "This is a collision.",
+        "Internal forces push the swimmer and the raft away from each other.",
+        "Friction from outside stops the book."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "In which event do parts of one system push each other apart?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-1-q05",
+      "topicId": "phys1-4-1",
+      "concept": "define",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 0.050 kg arrow has the same momentum as a 5.0 kg bowling ball that rolls at 0.60 m/s. How fast is the arrow?",
+      "choices": [
+        "0.0060 m/s",
+        "6.0 m/s",
+        "30 m/s",
+        "60 m/s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "p = 5.0(0.60) = 3.0 kg·m/s, and v = 3.0/0.050 = 60 m/s.",
+      "choiceExplanations": [
+        "This divides the wrong way. The lighter object has to be faster.",
+        "The masses differ by a factor of 100, not 10.",
+        "This divides 0.60 by 0.020 or so. Use p = 3.0 kg·m/s.",
+        "p = 5.0(0.60) = 3.0 kg·m/s, and v = 3.0/0.050 = 60 m/s."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the momentum of the ball first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-1-q06",
+      "topicId": "phys1-4-1",
+      "concept": "define",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Can a system of two moving objects have zero total momentum and also zero total kinetic energy?",
+      "choices": [
+        "Yes, if their masses are equal",
+        "No, because the momenta can cancel, but the energies cannot",
+        "No, because neither total can ever be zero while something moves",
+        "Yes, if they move in opposite directions"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Momentum has a sign, and kinetic energy does not. If anything moves, the total kinetic energy is more than zero.",
+      "choiceExplanations": [
+        "Equal masses can cancel in momentum. Their kinetic energies still add.",
+        "Momentum has a sign, and kinetic energy does not. If anything moves, the total kinetic energy is more than zero.",
+        "The total momentum can be zero.",
+        "The momenta can cancel, but energies cannot."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which of the two is a vector?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-1-q07",
+      "topicId": "phys1-4-1",
+      "concept": "models",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Why can you usually ignore friction during a collision between two cars?",
+      "choices": [
+        "Friction does not act on cars that are moving.",
+        "Friction acts only after the cars have stopped.",
+        "The forces between the cars are much larger during that short time.",
+        "Friction is an internal force of the two cars."
+      ],
+      "correctAnswer": 2,
+      "explanation": "In a very short time, friction has almost no effect on the total momentum.",
+      "choiceExplanations": [
+        "It does. It is just small compared with the crash forces.",
+        "Friction acts while they skid.",
+        "In a very short time, friction has almost no effect on the total momentum.",
+        "The road is outside the system of the two cars."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare the size of the forces, and think about how long the collision lasts.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-4-1-q08",
+      "topicId": "phys1-4-1",
+      "concept": "define",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Two objects have the same kinetic energy. Object A has 4 times the mass of object B. How does the size of A’s momentum compare with B’s?",
+      "choices": [
+        "2 times as large",
+        "Half as large",
+        "Equal",
+        "4 times as large"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The same K with 4 times the mass means half the speed. So p_A = (4m)(v/2) = 2mv.",
+      "choiceExplanations": [
+        "The same K with 4 times the mass means half the speed. So p_A = (4m)(v/2) = 2mv.",
+        "A is half as fast, and it has 4 times the mass.",
+        "Equal kinetic energies do not mean equal momenta.",
+        "Then A would have to be as fast as B, but it is slower."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the ratio of the speeds first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-4-1-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "topicId": "phys1-4-1",
+      "title": "Topic 4.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-4-1-q01",
+        "phys1-4-1-q02",
+        "phys1-4-1-q03"
+      ]
+    },
+    {
+      "id": "phys1-4-1-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "topicId": "phys1-4-1",
+      "title": "Linear Momentum topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-4-1-q04",
+        "phys1-4-1-q05",
+        "phys1-4-1-q06",
+        "phys1-4-1-q07",
+        "phys1-4-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "define": {
+      "id": "define",
+      "title": "How hard is it to stop?",
+      "section": "define",
+      "topicId": "phys1-4-1"
+    },
+    "models": {
+      "id": "models",
+      "title": "Collisions and explosions",
+      "section": "models",
+      "topicId": "phys1-4-1"
+    }
+  },
+  "assets": {}
+}

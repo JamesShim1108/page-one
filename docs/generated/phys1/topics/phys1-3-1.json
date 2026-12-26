@@ -1,0 +1,434 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-3-1",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Translational Kinetic Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+  },
+  "framework": null,
+  "contentRevision": "bedd4754a9d191ed",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-3-1",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Translational Kinetic Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-3-1-kinetic-energy",
+        "topicId": "phys1-3-1",
+        "term": "Kinetic energy",
+        "definition": "The energy that an object has because it moves: K = ½mv² for motion from place to place."
+      },
+      {
+        "id": "phys1-3-1-joule",
+        "topicId": "phys1-3-1",
+        "term": "Joule",
+        "definition": "The unit of energy and work, equal to 1 newton times 1 meter."
+      }
+    ],
+    "sections": [
+      {
+        "id": "formula",
+        "title": "Energy of motion",
+        "conceptTitle": "Energy of motion",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An object that moves has translational kinetic energy, K = ½mv². The unit is the joule (J), and 1 J = 1 kg·m²/s² = 1 N·m."
+          },
+          {
+            "type": "paragraph",
+            "text": "A 1,500 kg car at 20 m/s has K = ½(1,500)(20²) = 300,000 J. At 40 m/s it has 1,200,000 J, which is four times as much."
+          },
+          {
+            "type": "graph",
+            "caption": "Kinetic energy and speed",
+            "alt": "A curve of kinetic energy against speed that starts at the origin and gets steeper. A slider sets the mass from 1 to 4 kg.",
+            "window": {
+              "x": [
+                0,
+                6.4
+              ],
+              "y": [
+                0,
+                80
+              ]
+            },
+            "height": 290,
+            "ticks": {
+              "x": 1,
+              "y": 10
+            },
+            "axisLabels": {
+              "x": "v (m/s)",
+              "y": "K (J)"
+            },
+            "functions": [
+              {
+                "expr": "m*x^2/2",
+                "domain": [
+                  0,
+                  6.4
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  3,
+                  "4.5*m"
+                ]
+              },
+              {
+                "at": [
+                  6,
+                  "18*m"
+                ]
+              }
+            ],
+            "sliders": [
+              {
+                "name": "m",
+                "min": 1,
+                "max": 4,
+                "step": 1,
+                "value": 2,
+                "label": "Mass (kg)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The two dots are at 3 m/s and 6 m/s. For every mass, the second one is four times as high as the first."
+          }
+        ],
+        "takeaway": "Twice the speed, four times the energy."
+      },
+      {
+        "id": "scalar",
+        "title": "A scalar, and never negative",
+        "conceptTitle": "A scalar, and never negative",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Kinetic energy has no direction. Two equal carts that move toward each other at the same speed have a total kinetic energy of 2K, not zero. A cart at −3 m/s has the same kinetic energy as a cart at +3 m/s, because the square removes the sign."
+          },
+          {
+            "type": "paragraph",
+            "text": "It does depend on who measures. A bag on your lap in a train has no kinetic energy in the frame of the train, and a lot of it in the frame of the ground."
+          },
+          {
+            "type": "sort",
+            "title": "How does the kinetic energy change?",
+            "prompt": "Compare the new kinetic energy with the old one, K.",
+            "bins": [
+              "2K",
+              "4K",
+              "K"
+            ],
+            "items": [
+              {
+                "text": "The mass doubles, and the speed stays the same.",
+                "bin": 0,
+                "why": "K is proportional to the mass."
+              },
+              {
+                "text": "The speed doubles, and the mass stays the same.",
+                "bin": 1,
+                "why": "2² = 4."
+              },
+              {
+                "text": "The object turns around at the same speed.",
+                "bin": 2,
+                "why": "The direction does not matter."
+              },
+              {
+                "text": "The mass falls to half, and the speed doubles.",
+                "bin": 0,
+                "why": "½ × 4 = 2."
+              },
+              {
+                "text": "The mass becomes four times as large, and the speed falls to half.",
+                "bin": 2,
+                "why": "4 × ¼ = 1."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Add kinetic energies like plain numbers."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday physics",
+        "title": "Braking distance",
+        "body": "The brakes of a car remove kinetic energy at a steady rate for each meter.",
+        "transferQuestion": "A car goes 1.5 times as fast. How much longer is its braking distance?",
+        "feedback": "1.5² = 2.25 times as long. The kinetic energy grows with the square of the speed, and so does the distance."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert3"
+    ],
+    "summary": "Double the speed of a car, and it carries four times the energy into the wall.",
+    "minutes": 5,
+    "learningGoals": [
+      "3.1.A Describe the translational kinetic energy of an object in terms of its mass and velocity."
+    ],
+    "bigIdea": "K = ½mv². Speed counts twice, because it is squared.",
+    "context": "Forces and accelerations tell you what happens from moment to moment. Energy lets you compare the start and the end and skip the middle."
+  },
+  "bankPath": "phys1/banks/phys1-3-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert3",
+      "label": "Albert: AP Physics 1 Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as counting gravity both as work and as potential energy."
+    }
+  ],
+  "assets": {}
+}

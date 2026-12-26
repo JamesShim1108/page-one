@@ -1,0 +1,527 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-3-3",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Potential Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Lift a book, and the energy does not vanish. It is stored in the arrangement of the book and Earth."
+  },
+  "framework": null,
+  "contentRevision": "6dafde6a6ef6ffbd",
+  "questions": [
+    {
+      "id": "phys1-3-3-q01",
+      "topicId": "phys1-3-3",
+      "concept": "height",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "You lift a 2 kg bag by 1.5 m. By how much does the potential energy of the bag–Earth system grow?",
+      "choices": [
+        "3 J",
+        "30 J",
+        "13 J",
+        "20 J"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ΔU_g = mgΔh = 2(10)(1.5) = 30 J.",
+      "choiceExplanations": [
+        "This leaves out g.",
+        "ΔU_g = mgΔh = 2(10)(1.5) = 30 J.",
+        "This divides the weight by the height.",
+        "This is the weight of the bag in newtons."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply the weight by the change in height.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-3-q02",
+      "topicId": "phys1-3-3",
+      "concept": "spring",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A spring with k = 400 N/m is squeezed by 0.10 m. How much energy does it store?",
+      "choices": [
+        "40 J",
+        "4 J",
+        "20 J",
+        "2 J"
+      ],
+      "correctAnswer": 3,
+      "explanation": "U_s = ½(400)(0.10²) = 2 J.",
+      "choiceExplanations": [
+        "This is the force, kx = 40 N.",
+        "This leaves out the ½.",
+        "This leaves out the square on x.",
+        "U_s = ½(400)(0.10²) = 2 J."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Square the 0.10 first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-3-q03",
+      "topicId": "phys1-3-3",
+      "concept": "store",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Why is it more exact to say “the potential energy of the ball–Earth system” than “the potential energy of the ball”?",
+      "choices": [
+        "The energy comes from their interaction, which takes two objects.",
+        "The ball has potential energy only while it touches Earth.",
+        "The potential energy is stored inside Earth.",
+        "Earth has almost all of the kinetic energy."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Potential energy depends on the positions of objects that exert forces on each other. One object alone has none.",
+      "choiceExplanations": [
+        "Potential energy depends on the positions of objects that exert forces on each other. One object alone has none.",
+        "A ball in the air has more of it.",
+        "It belongs to the arrangement, not to one of the two.",
+        "The ball has nearly all of it, and the question is about potential energy."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What would the ball’s potential energy be if Earth were not there?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-3-q04",
+      "topicId": "phys1-3-3",
+      "concept": "store",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Which force has a potential energy that goes with it?",
+      "choices": [
+        "Friction between a box and a floor",
+        "Air resistance on a falling leaf",
+        "The force of an ideal spring on a block",
+        "The push of your hand on a door"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Only conservative forces have a potential energy. An ideal spring gives back all the energy that it stores.",
+      "choiceExplanations": [
+        "Its work depends on the path, and the energy cannot be recovered.",
+        "It is nonconservative.",
+        "Only conservative forces have a potential energy. An ideal spring gives back all the energy that it stores.",
+        "Your push does not depend only on the door’s position."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which of these forces gives back the energy that is put in?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-3-q05",
+      "topicId": "phys1-3-3",
+      "concept": "spring",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A toy launcher’s spring stores 3 J when it is squeezed by 2 cm. How much does it store when it is squeezed by 6 cm?",
+      "choices": [
+        "9 J",
+        "18 J",
+        "1 J",
+        "27 J"
+      ],
+      "correctAnswer": 3,
+      "explanation": "6 cm is 3 times 2 cm, and 3² = 9. So the energy is 9 × 3 = 27 J.",
+      "choiceExplanations": [
+        "The energy depends on the square of the compression.",
+        "This doubles 9 J. Square the factor of 3.",
+        "A larger compression stores more, not less.",
+        "6 cm is 3 times 2 cm, and 3² = 9. So the energy is 9 × 3 = 27 J."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "By what factor does x² grow?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-3-q06",
+      "topicId": "phys1-3-3",
+      "concept": "height",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Student 1 takes the floor as the zero of height, and student 2 takes the tabletop. A ball falls from the table to the floor. What do the two agree on?",
+      "choices": [
+        "The potential energy when the ball is on the table",
+        "The change in potential energy during the fall",
+        "Nothing, because the zero is different",
+        "The potential energy when the ball is on the floor"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both find ΔU = −mgh, where h is the height of the table. Only changes have a physical meaning.",
+      "choiceExplanations": [
+        "Student 2 calls it zero, and student 1 does not.",
+        "Both find ΔU = −mgh, where h is the height of the table. Only changes have a physical meaning.",
+        "The change does not depend on the zero.",
+        "Student 1 calls it zero, and student 2 says that it is negative."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Subtract the two values for each student.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-3-q07",
+      "topicId": "phys1-3-3",
+      "concept": "far",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "A spacecraft moves away from a planet, very far from any other object. What happens to the gravitational potential energy of the spacecraft and the planet, with U = 0 at an infinite distance?",
+      "choices": [
+        "It is positive, and it falls toward zero.",
+        "It is negative, and it becomes more negative.",
+        "It is negative, and it rises toward zero.",
+        "It is always zero in empty space."
+      ],
+      "correctAnswer": 2,
+      "explanation": "U = −Gm₁m₂/r. As r grows, the fraction gets smaller, so U comes closer to zero from below.",
+      "choiceExplanations": [
+        "With this zero, the energy of two masses that attract is negative.",
+        "That happens when the two come closer.",
+        "U = −Gm₁m₂/r. As r grows, the fraction gets smaller, so U comes closer to zero from below.",
+        "Gravity still acts, so the energy is zero only at an infinite distance."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Put a larger r into U = −Gm₁m₂/r.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-3-q08",
+      "topicId": "phys1-3-3",
+      "concept": "far",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Three equal masses sit at the corners of a triangle with equal sides. One pair by itself has the potential energy −U₀. What is the total potential energy of the three?",
+      "choices": [
+        "−3U₀",
+        "−2U₀",
+        "−9U₀",
+        "−U₀"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Three masses form three pairs, each with −U₀.",
+      "choiceExplanations": [
+        "Three masses form three pairs, each with −U₀.",
+        "There is one more pair. Name them: 1–2, 1–3, and 2–3.",
+        "This squares the number of masses.",
+        "This counts only one pair."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count the pairs.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-3-3-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "topicId": "phys1-3-3",
+      "title": "Topic 3.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-3-3-q01",
+        "phys1-3-3-q02",
+        "phys1-3-3-q03"
+      ]
+    },
+    {
+      "id": "phys1-3-3-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "topicId": "phys1-3-3",
+      "title": "Potential Energy topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-3-3-q04",
+        "phys1-3-3-q05",
+        "phys1-3-3-q06",
+        "phys1-3-3-q07",
+        "phys1-3-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "store": {
+      "id": "store",
+      "title": "Energy in an arrangement",
+      "section": "store",
+      "topicId": "phys1-3-3"
+    },
+    "height": {
+      "id": "height",
+      "title": "Near Earth’s surface",
+      "section": "height",
+      "topicId": "phys1-3-3"
+    },
+    "spring": {
+      "id": "spring",
+      "title": "In a spring",
+      "section": "spring",
+      "topicId": "phys1-3-3"
+    },
+    "far": {
+      "id": "far",
+      "title": "Far from the surface",
+      "section": "far",
+      "topicId": "phys1-3-3"
+    }
+  },
+  "assets": {}
+}

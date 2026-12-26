@@ -1,0 +1,543 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-3-1",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 1,
+    "code": "3.1",
+    "title": "Translational Kinetic Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+  },
+  "framework": null,
+  "contentRevision": "bedd4754a9d191ed",
+  "questions": [
+    {
+      "id": "phys1-3-1-q01",
+      "topicId": "phys1-3-1",
+      "concept": "formula",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the kinetic energy of a 4 kg ball that moves at 5 m/s?",
+      "choices": [
+        "20 J",
+        "50 J",
+        "10 J",
+        "100 J"
+      ],
+      "correctAnswer": 1,
+      "explanation": "K = ½(4)(5²) = 50 J.",
+      "choiceExplanations": [
+        "This is mv, the momentum. Square the speed and take half.",
+        "K = ½(4)(5²) = 50 J.",
+        "This takes half of mv. The speed has to be squared.",
+        "This leaves out the ½."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Square the speed before you multiply.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-1-q02",
+      "topicId": "phys1-3-1",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A car speeds up from 10 m/s to 30 m/s. By what factor does its kinetic energy grow?",
+      "choices": [
+        "3",
+        "6",
+        "20",
+        "9"
+      ],
+      "correctAnswer": 3,
+      "explanation": "K is proportional to v², and 3² = 9.",
+      "choiceExplanations": [
+        "The speed triples, but the energy depends on the square of the speed.",
+        "This doubles the factor of 3. Square it.",
+        "This is the change in speed, not a ratio.",
+        "K is proportional to v², and 3² = 9."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What happens to v² when v triples?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-1-q03",
+      "topicId": "phys1-3-1",
+      "concept": "scalar",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Two identical carts move toward each other at the same speed. Each has the kinetic energy K. What is the total kinetic energy of the pair?",
+      "choices": [
+        "2K, because energy has no direction",
+        "K, because one of the two is negative",
+        "It cannot be found without the direction.",
+        "0, because the velocities cancel"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Kinetic energy is a scalar that is never negative, so the two amounts add.",
+      "choiceExplanations": [
+        "Kinetic energy is a scalar that is never negative, so the two amounts add.",
+        "Kinetic energy is never negative.",
+        "The direction does not matter for a scalar.",
+        "Velocities are vectors and can cancel. Energies cannot."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Does a square ever come out negative?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-1-q04",
+      "topicId": "phys1-3-1",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Object X has twice the mass of object Y. Both have the same kinetic energy. How does the speed of X compare with the speed of Y?",
+      "choices": [
+        "X is 2 times as fast.",
+        "X is ½ as fast.",
+        "X is about 0.71 times as fast.",
+        "They have the same speed."
+      ],
+      "correctAnswer": 2,
+      "explanation": "2m·v_X² = m·v_Y² gives v_X = v_Y/√2, or about 0.71 v_Y.",
+      "choiceExplanations": [
+        "The heavier object must be slower to have the same energy.",
+        "Then ½mv² would be only half as large for X. Remember the square.",
+        "2m·v_X² = m·v_Y² gives v_X = v_Y/√2, or about 0.71 v_Y.",
+        "Then X would have twice the energy."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Set the two kinetic energies equal, and solve for the ratio of the speeds.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-1-q05",
+      "topicId": "phys1-3-1",
+      "concept": "scalar",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A passenger walks to the front of a moving train. Why do a person on the train and a person on the ground find different values for the passenger’s kinetic energy?",
+      "choices": [
+        "One of them has made an error, because energy is conserved.",
+        "The passenger’s mass is different in the two frames.",
+        "Kinetic energy depends on the direction of motion.",
+        "They measure different speeds for the passenger."
+      ],
+      "correctAnswer": 3,
+      "explanation": "K = ½mv², and the speed depends on the reference frame.",
+      "choiceExplanations": [
+        "Conserved means constant in time. It does not mean the same in all frames.",
+        "The mass is the same in this course.",
+        "It depends only on the speed.",
+        "K = ½mv², and the speed depends on the reference frame."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which quantity in ½mv² depends on the observer?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-1-q06",
+      "topicId": "phys1-3-1",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 0.20 kg ball has a kinetic energy of 40 J. What is its speed?",
+      "choices": [
+        "400 m/s",
+        "20 m/s",
+        "200 m/s",
+        "14 m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "40 = ½(0.20)v², so v² = 400, and v = 20 m/s.",
+      "choiceExplanations": [
+        "This value is the square of the speed.",
+        "40 = ½(0.20)v², so v² = 400, and v = 20 m/s.",
+        "This divides the energy by the mass and stops.",
+        "Do not drop the ½ from ½mv²."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Solve for v² first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-1-q07",
+      "topicId": "phys1-3-1",
+      "concept": "formula",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "A student wants a straight-line graph from these data. What should she plot against the kinetic energy, and what is the slope of K against that quantity?",
+      "choices": [
+        "The speed, with a slope equal to half of the mass",
+        "The speed, with a slope equal to the momentum",
+        "The square of the speed, with a slope equal to half of the mass",
+        "The square of the speed, with a slope equal to the mass"
+      ],
+      "correctAnswer": 2,
+      "explanation": "K = (½m)v² is a straight line in v², with the slope ½m = 0.40 kg.",
+      "choiceExplanations": [
+        "K against v is a curve, because v is squared.",
+        "K against v is a curve, because v is squared.",
+        "K = (½m)v² is a straight line in v², with the slope ½m = 0.40 kg.",
+        "The axis is right. Look at the ½ in the equation."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which power of the speed is in the equation?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Kinetic energy of a cart at different speeds",
+          "columns": [
+            "Speed (m/s)",
+            "Kinetic energy (J)"
+          ],
+          "rows": [
+            [
+              "1.0",
+              "0.40"
+            ],
+            [
+              "2.0",
+              "1.6"
+            ],
+            [
+              "3.0",
+              "3.6"
+            ],
+            [
+              "4.0",
+              "6.4"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-1-q08",
+      "topicId": "phys1-3-1",
+      "concept": "scalar",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "A cart with kinetic energy K hits a wall and bounces back at half of its speed. What is its kinetic energy after the bounce?",
+      "choices": [
+        "K/4",
+        "K/2",
+        "−K/4",
+        "−K/2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(½)² = ¼. The direction does not matter.",
+      "choiceExplanations": [
+        "(½)² = ¼. The direction does not matter.",
+        "Half the speed does not give half the energy.",
+        "The size is right. The change of direction does not make it negative.",
+        "Kinetic energy is never negative, and the speed is squared."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Square the factor, and then think about the sign.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-3-1-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "topicId": "phys1-3-1",
+      "title": "Topic 3.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-3-1-q01",
+        "phys1-3-1-q02",
+        "phys1-3-1-q03"
+      ]
+    },
+    {
+      "id": "phys1-3-1-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "topicId": "phys1-3-1",
+      "title": "Translational Kinetic Energy topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-3-1-q04",
+        "phys1-3-1-q05",
+        "phys1-3-1-q06",
+        "phys1-3-1-q07",
+        "phys1-3-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "formula": {
+      "id": "formula",
+      "title": "Energy of motion",
+      "section": "formula",
+      "topicId": "phys1-3-1"
+    },
+    "scalar": {
+      "id": "scalar",
+      "title": "A scalar, and never negative",
+      "section": "scalar",
+      "topicId": "phys1-3-1"
+    }
+  },
+  "assets": {}
+}

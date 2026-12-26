@@ -1,0 +1,381 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-4",
+    "courseId": "phys1",
+    "number": 4,
+    "title": "Linear Momentum",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "quizzes": [
+      {
+        "id": "phys1-4-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-4-1-quiz",
+        "title": "Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-2-quiz",
+        "title": "Change in Momentum and Impulse topic quiz"
+      },
+      {
+        "id": "phys1-4-3-quiz",
+        "title": "Conservation of Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-4-quiz",
+        "title": "Elastic and Inelastic Collisions topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-4-1",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Mass times velocity. One simple product that makes crashes easy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-4-frq-1",
+        "title": "Clay on a cart",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-4-frq-2",
+        "title": "Which ball knocks over the block?",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-4-1",
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Linear Momentum",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Mass times velocity. One simple product that makes crashes easy."
+  },
+  "framework": null,
+  "contentRevision": "7c40d9a12f291e22",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-4-1",
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Linear Momentum",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-4-1-momentum",
+        "topicId": "phys1-4-1",
+        "term": "Momentum",
+        "definition": "The product of an object’s mass and velocity. It is a vector, measured in kg·m/s."
+      },
+      {
+        "id": "phys1-4-1-collision",
+        "topicId": "phys1-4-1",
+        "term": "Collision",
+        "definition": "A short interaction in which the forces between the objects are much larger than any outside force."
+      },
+      {
+        "id": "phys1-4-1-explosion",
+        "topicId": "phys1-4-1",
+        "term": "Explosion",
+        "definition": "An interaction in which internal forces push the parts of a system apart."
+      }
+    ],
+    "sections": [
+      {
+        "id": "define",
+        "title": "How hard is it to stop?",
+        "conceptTitle": "How hard is it to stop?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Momentum is mass times velocity: p = mv. Its unit is kg·m/s. A slow truck and a fast baseball can have the same momentum."
+          },
+          {
+            "type": "paragraph",
+            "text": "Momentum points the way the velocity points. A 2 kg cart at −3 m/s has a momentum of −6 kg·m/s."
+          },
+          {
+            "type": "paragraph",
+            "text": "The momentum of a system is the vector sum of the momenta of its parts. Two equal carts that move toward each other at the same speed have a total momentum of zero, although both are moving."
+          },
+          {
+            "type": "table",
+            "caption": "Momentum and kinetic energy",
+            "columns": [
+              "Compare",
+              "Momentum",
+              "Kinetic energy"
+            ],
+            "rows": [
+              [
+                "Formula",
+                "mv",
+                "½mv²"
+              ],
+              [
+                "Kind",
+                "Vector, with a sign",
+                "Scalar, never negative"
+              ],
+              [
+                "Speed doubles",
+                "2 times",
+                "4 times"
+              ],
+              [
+                "Two equal carts that approach at the same speed",
+                "Total is zero",
+                "Total is 2K"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Equal, larger, or smaller?",
+            "prompt": "Compare the size of each momentum with that of a 1,000 kg car at 10 m/s.",
+            "bins": [
+              "Larger",
+              "Equal",
+              "Smaller"
+            ],
+            "items": [
+              {
+                "text": "A 2,000 kg van at 5 m/s",
+                "bin": 1,
+                "why": "2,000 × 5 = 10,000 kg·m/s."
+              },
+              {
+                "text": "The same car at 12 m/s",
+                "bin": 0,
+                "why": "12,000 kg·m/s."
+              },
+              {
+                "text": "A 100 kg motorcycle at 50 m/s",
+                "bin": 2,
+                "why": "5,000 kg·m/s."
+              },
+              {
+                "text": "The same car at 10 m/s in the opposite direction",
+                "bin": 1,
+                "why": "The direction is different, and the size is the same."
+              }
+            ]
+          }
+        ],
+        "takeaway": "p = mv, with a sign."
+      },
+      {
+        "id": "models",
+        "title": "Collisions and explosions",
+        "conceptTitle": "Collisions and explosions",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a collision, two objects push on each other for a short time, and those internal forces are much larger than any outside force. In an explosion, internal forces push the parts of a system away from each other. A person who jumps off a skateboard is an explosion in this sense."
+          },
+          {
+            "type": "paragraph",
+            "text": "In both cases, you look at two moments only: just before and just after. What happens in between can be as messy as it likes."
+          }
+        ],
+        "takeaway": "Compare just before with just after."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "Same momentum, different energy",
+        "body": "A truck and a bullet have the same momentum.",
+        "transferQuestion": "Which one has more kinetic energy?",
+        "feedback": "The bullet. K = p²/(2m), so with the same momentum, the smaller mass has more kinetic energy."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert4"
+    ],
+    "summary": "Mass times velocity. One simple product that makes crashes easy.",
+    "minutes": 5,
+    "learningGoals": [
+      "4.1.A Describe the linear momentum of an object or system."
+    ],
+    "bigIdea": "p = mv. Momentum is a vector, so its sign matters as much as its size.",
+    "context": "In a crash, forces are huge, brief, and hard to measure. Momentum lets you compare before and after without them."
+  },
+  "bankPath": "phys1/banks/phys1-4-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert4",
+      "label": "Albert: AP Physics 1 Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as dropping the signs of velocities or saying that momentum is lost in an inelastic collision."
+    }
+  ],
+  "assets": {}
+}

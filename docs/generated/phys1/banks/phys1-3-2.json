@@ -1,0 +1,596 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-3-2",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 2,
+    "code": "3.2",
+    "title": "Work",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Work is energy on the move. A force does work only along the direction of motion."
+  },
+  "framework": null,
+  "contentRevision": "244152982e6c0b8d",
+  "questions": [
+    {
+      "id": "phys1-3-2-q01",
+      "topicId": "phys1-3-2",
+      "concept": "define",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "You push a crate 6 m across a floor with a horizontal force of 50 N. How much work do you do on the crate?",
+      "choices": [
+        "8.3 J",
+        "300 J",
+        "3,000 J",
+        "0 J"
+      ],
+      "correctAnswer": 1,
+      "explanation": "W = Fd = 50(6) = 300 J.",
+      "choiceExplanations": [
+        "This divides the force by the distance.",
+        "W = Fd = 50(6) = 300 J.",
+        "This multiplies by 10 as well. The weight is not in this problem.",
+        "The force has the direction of the motion, so it does work."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The force points along the motion.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-2-q02",
+      "topicId": "phys1-3-2",
+      "concept": "define",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A waiter carries a tray across a level room at a constant velocity. How much work does the upward force of his hand do on the tray?",
+      "choices": [
+        "Positive work, because he gets tired",
+        "Negative work, because gravity pulls the tray down",
+        "Positive work, because the tray moves",
+        "No work, because the force is at a right angle to the motion"
+      ],
+      "correctAnswer": 3,
+      "explanation": "cos 90° = 0. The upward force does not change the energy of the tray.",
+      "choiceExplanations": [
+        "Tired muscles do not mean that energy goes into the tray.",
+        "The question is about his hand. Its force is up, and the motion is sideways.",
+        "The force has to have a part along the motion.",
+        "cos 90° = 0. The upward force does not change the energy of the tray."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What is the angle between the force and the displacement?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-2-q03",
+      "topicId": "phys1-3-2",
+      "concept": "theorem",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 3 kg block slides at 4 m/s. A net force does 30 J of work on it. What is its new speed?",
+      "choices": [
+        "6.0 m/s",
+        "14 m/s",
+        "8.5 m/s",
+        "4.5 m/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "K₀ = ½(3)(16) = 24 J. K = 24 + 30 = 54 J, so v² = 36, and v = 6.0 m/s.",
+      "choiceExplanations": [
+        "K₀ = ½(3)(16) = 24 J. K = 24 + 30 = 54 J, so v² = 36, and v = 6.0 m/s.",
+        "This adds 10 to the first speed. Add energies, not speeds.",
+        "This adds 4.5 m/s to the first speed. Speeds do not add in this way.",
+        "This uses only the 30 J. The block had kinetic energy already."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the first kinetic energy, and then add the work.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-2-q04",
+      "topicId": "phys1-3-2",
+      "concept": "area",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the net work on the cart from x = 0 to x = 8 m?",
+      "choices": [
+        "60 J",
+        "80 J",
+        "40 J",
+        "50 J"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The areas are 40 J from 0 to 4 m, 10 J from 4 to 6 m, and −10 J from 6 to 8 m. The sum is 40 J.",
+      "choiceExplanations": [
+        "This counts the area below the axis as positive.",
+        "This is 10 N × 8 m, but the force does not stay at 10 N.",
+        "The areas are 40 J from 0 to 4 m, 10 J from 4 to 6 m, and −10 J from 6 to 8 m. The sum is 40 J.",
+        "This stops at 6 m. The force does negative work after that."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Split the area into three parts, and give each a sign.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Net force on a cart along its path",
+          "alt": "A graph of net force against position. The force is a constant 10 N from 0 to 4 m, falls in a straight line to 0 at 6 m, and continues down to −10 N at 8 m.",
+          "window": {
+            "x": [
+              0,
+              9
+            ],
+            "y": [
+              -12,
+              14
+            ]
+          },
+          "height": 290,
+          "ticks": {
+            "x": 1,
+            "y": 4
+          },
+          "axisLabels": {
+            "x": "x (m)",
+            "y": "F (N)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                10
+              ],
+              "to": [
+                4,
+                10
+              ]
+            },
+            {
+              "from": [
+                4,
+                10
+              ],
+              "to": [
+                8,
+                -10
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                4,
+                10
+              ]
+            },
+            {
+              "at": [
+                6,
+                0
+              ]
+            },
+            {
+              "at": [
+                8,
+                -10
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-2-q05",
+      "topicId": "phys1-3-2",
+      "concept": "paths",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A hiker walks from a camp to a peak by a steep, short path. Another hiker with the same mass takes a long, gentle path between the same two points. How does the work done by gravity compare?",
+      "choices": [
+        "It is larger in size for the steep path, because the slope is steeper.",
+        "It is larger in size for the long path, because the distance is greater.",
+        "It is zero for both, because they start and end at rest.",
+        "It is the same, because the change in height is the same."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Gravity is conservative, so its work depends only on the start and the end.",
+      "choiceExplanations": [
+        "A steeper slope is shorter. The two effects cancel.",
+        "That would be true for friction, but not for gravity.",
+        "The net work is zero. Gravity alone does negative work.",
+        "Gravity is conservative, so its work depends only on the start and the end."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Is gravity a conservative force?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-2-q06",
+      "topicId": "phys1-3-2",
+      "concept": "theorem",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "You lift a book from the floor to a shelf at a constant speed. What is the net work on the book while it moves at that speed?",
+      "choices": [
+        "Positive, because the book gains height",
+        "Zero, because the kinetic energy does not change",
+        "It depends on how high the shelf is.",
+        "Negative, because gravity acts against the motion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "W_net = ΔK = 0. Your positive work and the negative work of gravity cancel.",
+      "choiceExplanations": [
+        "Your work is positive. The net work includes the work of gravity.",
+        "W_net = ΔK = 0. Your positive work and the negative work of gravity cancel.",
+        "The height changes the size of each work, but not their sum.",
+        "Gravity does negative work, but you do just as much positive work."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which change does the net work equal?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-2-q07",
+      "topicId": "phys1-3-2",
+      "concept": "define",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A child pulls a 5 kg sled 20 m with a force of 30 N at 37° above the horizontal. (cos 37° = 0.80, sin 37° = 0.60) Friction on the sled is 10 N. What is the net work on the sled?",
+      "choices": [
+        "480 J",
+        "400 J",
+        "280 J",
+        "160 J"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The child does 30(0.80)(20) = 480 J, and friction does −10(20) = −200 J. The sum is 280 J.",
+      "choiceExplanations": [
+        "This is the work of the child alone.",
+        "This leaves out the angle: (30 − 10)(20).",
+        "The child does 30(0.80)(20) = 480 J, and friction does −10(20) = −200 J. The sum is 280 J.",
+        "This uses the sine in place of the cosine."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the work of each force with its sign, and then add.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-2-q08",
+      "topicId": "phys1-3-2",
+      "concept": "theorem",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A car that skids at 15 m/s stops in 20 m. On the same road, how far does it skid from 30 m/s? The friction is the same.",
+      "choices": [
+        "80 m",
+        "60 m",
+        "30 m",
+        "40 m"
+      ],
+      "correctAnswer": 0,
+      "explanation": "F_f d = ½mv². Twice the speed gives 4 times the kinetic energy, so the distance is 4 × 20 = 80 m.",
+      "choiceExplanations": [
+        "F_f d = ½mv². Twice the speed gives 4 times the kinetic energy, so the distance is 4 × 20 = 80 m.",
+        "This is the additional distance, not the total.",
+        "This adds the speeds in place of comparing the energies.",
+        "The distance grows with the square of the speed."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the kinetic energies that friction has to remove.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-3-2-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "topicId": "phys1-3-2",
+      "title": "Topic 3.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-3-2-q01",
+        "phys1-3-2-q02",
+        "phys1-3-2-q03"
+      ]
+    },
+    {
+      "id": "phys1-3-2-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "topicId": "phys1-3-2",
+      "title": "Work topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-3-2-q04",
+        "phys1-3-2-q05",
+        "phys1-3-2-q06",
+        "phys1-3-2-q07",
+        "phys1-3-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "define": {
+      "id": "define",
+      "title": "Force along the motion",
+      "section": "define",
+      "topicId": "phys1-3-2"
+    },
+    "theorem": {
+      "id": "theorem",
+      "title": "The work–energy theorem",
+      "section": "theorem",
+      "topicId": "phys1-3-2"
+    },
+    "area": {
+      "id": "area",
+      "title": "When the force changes",
+      "section": "area",
+      "topicId": "phys1-3-2"
+    },
+    "paths": {
+      "id": "paths",
+      "title": "Does the path matter?",
+      "section": "paths",
+      "topicId": "phys1-3-2"
+    }
+  },
+  "assets": {}
+}

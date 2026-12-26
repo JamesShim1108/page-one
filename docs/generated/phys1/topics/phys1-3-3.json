@@ -1,0 +1,470 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-3-3",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Potential Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Lift a book, and the energy does not vanish. It is stored in the arrangement of the book and Earth."
+  },
+  "framework": null,
+  "contentRevision": "6dafde6a6ef6ffbd",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-3-3",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 3,
+    "code": "3.3",
+    "title": "Potential Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-3-3-potential-energy",
+        "topicId": "phys1-3-3",
+        "term": "Potential energy",
+        "definition": "Energy that is stored in the positions of objects that exert conservative forces on each other."
+      },
+      {
+        "id": "phys1-3-3-elastic-potential-energy",
+        "topicId": "phys1-3-3",
+        "term": "Elastic potential energy",
+        "definition": "The energy stored in a stretched or squeezed spring: ½kx²."
+      }
+    ],
+    "sections": [
+      {
+        "id": "store",
+        "title": "Energy in an arrangement",
+        "conceptTitle": "Energy in an arrangement",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When you lift a book, you do work, and the book ends at rest. The energy is now stored in the system of the book and Earth. It is called potential energy, U. One object alone has none, because there is nothing for it to interact with."
+          },
+          {
+            "type": "paragraph",
+            "text": "Only conservative forces, such as gravity and spring forces, have a potential energy. There is no potential energy of friction. You cannot get that energy back by letting go."
+          },
+          {
+            "type": "paragraph",
+            "text": "You choose where U is zero. Only changes in U matter, so put the zero where it makes the numbers easy, such as the lowest point."
+          }
+        ],
+        "takeaway": "Potential energy belongs to a system."
+      },
+      {
+        "id": "height",
+        "title": "Near Earth’s surface",
+        "conceptTitle": "Near Earth’s surface",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Close to the ground, gravity is constant, and ΔU_g = mgΔh. Lift a 3 kg book by 2 m, and the system gains 3(10)(2) = 60 J."
+          },
+          {
+            "type": "paragraph",
+            "text": "The path does not matter, and neither does the sideways distance. Only the change in height counts."
+          }
+        ],
+        "takeaway": "ΔU_g = mgΔh."
+      },
+      {
+        "id": "spring",
+        "title": "In a spring",
+        "conceptTitle": "In a spring",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A spring that is stretched or squeezed by x stores U_s = ½kx². Stretch it twice as far, and it stores four times the energy."
+          },
+          {
+            "type": "graph",
+            "caption": "Energy in a spring",
+            "alt": "A parabola of potential energy against x, the change in length, with its lowest point at zero. A slider sets the spring constant from 100 to 400 newtons per meter.",
+            "window": {
+              "x": [
+                -0.42,
+                0.42
+              ],
+              "y": [
+                0,
+                22
+              ]
+            },
+            "height": 290,
+            "ticks": {
+              "x": 0.1,
+              "y": 5
+            },
+            "axisLabels": {
+              "x": "x (m)",
+              "y": "U_s (J)"
+            },
+            "functions": [
+              {
+                "expr": "k*x^2/2",
+                "domain": [
+                  -0.42,
+                  0.42
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0.1,
+                  "k*0.005"
+                ]
+              },
+              {
+                "at": [
+                  0.2,
+                  "k*0.02"
+                ]
+              }
+            ],
+            "sliders": [
+              {
+                "name": "k",
+                "min": 100,
+                "max": 400,
+                "step": 50,
+                "value": 200,
+                "label": "Spring constant k (N/m)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The curve is the same on both sides. Stretching and squeezing by the same amount store the same energy."
+          },
+          {
+            "type": "sort",
+            "title": "Which energy grows?",
+            "prompt": "Look at the system in each case.",
+            "bins": [
+              "Gravitational potential energy",
+              "Spring potential energy",
+              "Neither"
+            ],
+            "items": [
+              {
+                "text": "A chairlift carries a skier up a mountain.",
+                "bin": 0,
+                "why": "The skier and Earth move apart."
+              },
+              {
+                "text": "You press down the spring in a toy.",
+                "bin": 1,
+                "why": "The spring is squeezed."
+              },
+              {
+                "text": "A puck slides at a steady speed across level ice.",
+                "bin": 2,
+                "why": "Its height does not change, and there is no spring."
+              },
+              {
+                "text": "An archer’s bow bends as the string is pulled back.",
+                "bin": 1,
+                "why": "The bow acts like a spring."
+              },
+              {
+                "text": "A box slides across a level, rough floor to a stop.",
+                "bin": 2,
+                "why": "Friction turns its kinetic energy into thermal energy. Nothing is stored."
+              }
+            ]
+          }
+        ],
+        "takeaway": "U_s = ½kx²."
+      },
+      {
+        "id": "far",
+        "title": "Far from the surface",
+        "conceptTitle": "Far from the surface",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Over large distances gravity gets weaker, so mgh no longer works. For two round masses whose centers are r apart, U_g = −Gm₁m₂/r. The zero is at an infinite distance."
+          },
+          {
+            "type": "paragraph",
+            "text": "The minus sign says that you would have to add energy to pull the masses apart. As they move apart, U_g rises toward zero."
+          },
+          {
+            "type": "paragraph",
+            "text": "For three masses, add the energy of every pair: 1 and 2, 1 and 3, 2 and 3."
+          }
+        ],
+        "takeaway": "Far apart is zero. Closer is negative."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Real use",
+        "title": "A battery made of water",
+        "body": "Some power plants pump water up to a lake at night and let it run down through turbines in the day.",
+        "transferQuestion": "About how much energy is stored when 1,000 kg of water is lifted 300 m?",
+        "feedback": "mgh = 1,000 × 10 × 300 = 3,000,000 J, or about 0.8 kilowatt-hours. A useful plant needs a very large lake."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert3"
+    ],
+    "summary": "Lift a book, and the energy does not vanish. It is stored in the arrangement of the book and Earth.",
+    "minutes": 8,
+    "learningGoals": [
+      "3.3.A Describe the potential energy of a system."
+    ],
+    "bigIdea": "Potential energy belongs to a system of objects that pull or push on each other, and it depends on where they are.",
+    "context": "Gravity and springs give back all the work that is done against them. That makes it possible to store energy."
+  },
+  "bankPath": "phys1/banks/phys1-3-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert3",
+      "label": "Albert: AP Physics 1 Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as counting gravity both as work and as potential energy."
+    }
+  ],
+  "assets": {}
+}

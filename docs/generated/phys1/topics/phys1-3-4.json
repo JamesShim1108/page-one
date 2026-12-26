@@ -1,0 +1,527 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-3-4",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Conservation of Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Energy changes its form, and the total never changes. The trick is to say what your system is."
+  },
+  "framework": null,
+  "contentRevision": "44c8d27a991b2ee6",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-3-4",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Conservation of Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-3-4-mechanical-energy",
+        "topicId": "phys1-3-4",
+        "term": "Mechanical energy",
+        "definition": "The sum of the kinetic and potential energies of a system."
+      },
+      {
+        "id": "phys1-3-4-conservation-of-energy",
+        "topicId": "phys1-3-4",
+        "term": "Conservation of energy",
+        "definition": "Energy is never made or destroyed. It changes form or moves between a system and its surroundings."
+      },
+      {
+        "id": "phys1-3-4-dissipated-energy",
+        "topicId": "phys1-3-4",
+        "term": "Dissipated energy",
+        "definition": "Mechanical energy that friction or air resistance has turned into thermal energy or sound."
+      }
+    ],
+    "sections": [
+      {
+        "id": "mechanical",
+        "title": "Mechanical energy",
+        "conceptTitle": "Mechanical energy",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Mechanical energy is the kinetic energy plus the potential energy of a system: E = K + U. If no outside force does work on the system, and no friction acts inside it, then E stays the same: K₁ + U₁ = K₂ + U₂."
+          },
+          {
+            "type": "graph",
+            "caption": "A 1 kg ball falls 20 m",
+            "alt": "Two straight lines against height, from 0 to 20 m. Potential energy rises from 0 to 200 J. Kinetic energy falls from 200 to 0 J. A dashed line at 200 J shows the total. A slider sets the height, and dots mark both energies.",
+            "window": {
+              "x": [
+                0,
+                27
+              ],
+              "y": [
+                0,
+                230
+              ]
+            },
+            "height": 310,
+            "ticks": {
+              "x": 4,
+              "y": 50
+            },
+            "axisLabels": {
+              "x": "height (m)",
+              "y": "energy (J)"
+            },
+            "functions": [
+              {
+                "expr": "10x",
+                "domain": [
+                  0,
+                  20
+                ],
+                "label": "U",
+                "labelAt": 17,
+                "labelPosition": "nw"
+              },
+              {
+                "expr": "200 - 10x",
+                "domain": [
+                  0,
+                  20
+                ],
+                "color": 2,
+                "label": "K",
+                "labelAt": 3,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "200",
+                "domain": [
+                  0,
+                  20
+                ],
+                "dashed": true,
+                "color": 4,
+                "label": "total",
+                "labelAt": 10
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "h",
+                  "10*h"
+                ]
+              },
+              {
+                "at": [
+                  "h",
+                  "200 - 10*h"
+                ],
+                "color": 2
+              }
+            ],
+            "sliders": [
+              {
+                "name": "h",
+                "min": 0,
+                "max": 20,
+                "step": 1,
+                "value": 15,
+                "label": "Height (m)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A roller coaster starts from rest 45 m above the bottom of a track without friction. How fast is it at the bottom? mgh = ½mv², so v = √(2gh) = √900 = 30 m/s. The mass cancels, and the shape of the track does not matter."
+          }
+        ],
+        "takeaway": "No friction, no outside work: K + U is constant."
+      },
+      {
+        "id": "system",
+        "title": "Your system decides the equation",
+        "conceptTitle": "Your system decides the equation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Is gravity a force that does work, or is it part of the potential energy? That depends on what you call the system."
+          },
+          {
+            "type": "table",
+            "caption": "A ball falls",
+            "columns": [
+              "System",
+              "What you write"
+            ],
+            "rows": [
+              [
+                "The ball alone",
+                "Gravity is external and does work: W = mgh = ΔK. There is no U."
+              ],
+              [
+                "The ball and Earth",
+                "Gravity is internal: ΔK + ΔU = 0. No work comes from outside."
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Do not count gravity twice",
+            "text": "Use the work done by gravity, or use mgh as potential energy. Never use both in one equation. The same rule holds for a spring."
+          },
+          {
+            "type": "paragraph",
+            "text": "A single object, treated as a point, can have only kinetic energy. For potential energy, the system needs at least two objects that interact, or an object that changes its shape, such as a spring."
+          }
+        ],
+        "takeaway": "Work by gravity or mgh. Never both."
+      },
+      {
+        "id": "friction",
+        "title": "When friction acts",
+        "conceptTitle": "When friction acts",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Friction turns mechanical energy into thermal energy and sound. The energy is not destroyed. It is just no longer in K or U. Write: K₁ + U₁ = K₂ + U₂ + F_f d."
+          },
+          {
+            "type": "paragraph",
+            "text": "A 4 kg box slides from rest down a rough ramp that is 5 m long and 3 m high. Friction is 12 N. At the top U = 120 J. Friction takes 12(5) = 60 J. That leaves 60 J of kinetic energy at the bottom, so v = √30 = 5.5 m/s."
+          },
+          {
+            "type": "paragraph",
+            "text": "If something pushes from outside, add its work to the left side. A motor puts energy in, and brakes take it out."
+          },
+          {
+            "type": "order",
+            "title": "Write an energy equation",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Choose the system",
+              "Choose the start and the end, and set the zero for height",
+              "List the kinetic and potential energy at the start and at the end",
+              "Add the work of outside forces and the energy that friction takes",
+              "Solve, and check that the answer makes sense"
+            ],
+            "why": "The system comes first, because it decides which energies and which works appear."
+          }
+        ],
+        "takeaway": "Friction moves energy out of K + U."
+      },
+      {
+        "id": "charts",
+        "title": "Energy bar charts",
+        "conceptTitle": "Energy bar charts",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A bar chart shows each kind of energy as a bar at the start and at the end. The bars at the end have the same total height as the bars at the start, plus or minus any work from outside."
+          },
+          {
+            "type": "sort",
+            "title": "Which energy is largest?",
+            "prompt": "A block is pushed against a spring and let go. It slides along a smooth floor and then up a smooth ramp, where it stops for an instant.",
+            "bins": [
+              "Spring energy",
+              "Kinetic energy",
+              "Gravitational energy"
+            ],
+            "items": [
+              {
+                "text": "The block is held against the squeezed spring.",
+                "bin": 0,
+                "why": "All the energy is in the spring."
+              },
+              {
+                "text": "The block slides along the floor after it leaves the spring.",
+                "bin": 1,
+                "why": "The spring is relaxed, and the height is zero."
+              },
+              {
+                "text": "The block stops for an instant on the ramp.",
+                "bin": 2,
+                "why": "The speed is zero, and the height is greatest."
+              },
+              {
+                "text": "The block comes back to the floor.",
+                "bin": 1,
+                "why": "The height is zero again, and the energy is in the motion."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Same total, different bars."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Combine two topics",
+        "title": "Safe through the loop?",
+        "body": "A car starts from rest at height h on a smooth track and goes through a loop with radius r. At the top of the loop it needs v² = gr (Topic 2.9).",
+        "transferQuestion": "What is the smallest h?",
+        "feedback": "The top of the loop is at 2r. Energy: mgh = mg(2r) + ½m(gr), so h = 2.5r."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert3"
+    ],
+    "summary": "Energy changes its form, and the total never changes. The trick is to say what your system is.",
+    "minutes": 13,
+    "learningGoals": [
+      "3.4.A Describe the energies in a system.",
+      "3.4.B Use the conservation of mechanical energy to describe a system.",
+      "3.4.C Explain how the choice of a system decides whether its energy changes."
+    ],
+    "bigIdea": "Whatever leaves one form of energy shows up in another form, or in another place.",
+    "context": "You have kinetic energy, potential energy, and work. Put them in one equation."
+  },
+  "bankPath": "phys1/banks/phys1-3-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert3",
+      "label": "Albert: AP Physics 1 Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as counting gravity both as work and as potential energy."
+    }
+  ],
+  "assets": {}
+}

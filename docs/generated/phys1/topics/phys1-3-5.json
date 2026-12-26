@@ -1,0 +1,431 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-3-5",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Power",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Two people climb the same stairs. They do the same work. The one who runs has more power."
+  },
+  "framework": null,
+  "contentRevision": "2c1d526ba9745160",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-3-5",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 5,
+    "code": "3.5",
+    "title": "Power",
+    "period": "Unit 3",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-3-5-power",
+        "topicId": "phys1-3-5",
+        "term": "Power",
+        "definition": "The rate at which energy is transferred or changed from one form to another."
+      },
+      {
+        "id": "phys1-3-5-watt",
+        "topicId": "phys1-3-5",
+        "term": "Watt",
+        "definition": "The unit of power, equal to one joule each second."
+      }
+    ],
+    "sections": [
+      {
+        "id": "rate",
+        "title": "Energy per second",
+        "conceptTitle": "Energy per second",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Average power is the energy transferred divided by the time: P = ΔE/Δt, or P = W/Δt. The unit is the watt (W), and 1 W = 1 J/s."
+          },
+          {
+            "type": "paragraph",
+            "text": "A 60 kg student climbs 4 m of stairs. The work against gravity is 60(10)(4) = 2,400 J. In 8 s that is 300 W. In 3 s it is 800 W."
+          },
+          {
+            "type": "sort",
+            "title": "Same work or same power?",
+            "prompt": "Two cranes each lift a crate at a steady speed.",
+            "bins": [
+              "Same work, different power",
+              "Different work, same power",
+              "Same work, same power"
+            ],
+            "items": [
+              {
+                "text": "Both lift 500 kg by 10 m. One takes 20 s, and the other takes 40 s.",
+                "bin": 0,
+                "why": "mgh is the same, but the times are different."
+              },
+              {
+                "text": "Both lift 500 kg by 10 m in 20 s.",
+                "bin": 2,
+                "why": "Work and time are both the same."
+              },
+              {
+                "text": "One lifts 500 kg by 10 m in 20 s. The other lifts 500 kg by 20 m in 40 s.",
+                "bin": 1,
+                "why": "Twice the work in twice the time gives the same rate."
+              },
+              {
+                "text": "Both lift 200 kg by 15 m. One is an old crane that needs three times as long.",
+                "bin": 0,
+                "why": "The gain in height is the same, and the old crane is slower."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "A kilowatt-hour is energy",
+            "text": "It is a power multiplied by a time: 1,000 W × 3,600 s = 3.6 million J. Your electric bill charges you for energy, not for power."
+          }
+        ],
+        "takeaway": "P = W/Δt."
+      },
+      {
+        "id": "velocity",
+        "title": "Power at one moment",
+        "conceptTitle": "Power at one moment",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a force along the motion, P = Fv. If the force makes an angle θ with the velocity, P = Fv cos θ."
+          },
+          {
+            "type": "paragraph",
+            "text": "A car needs 600 N to push through the air at a steady 30 m/s. The power is 600(30) = 18,000 W."
+          },
+          {
+            "type": "graph",
+            "caption": "One engine, 24 kW",
+            "alt": "A curve of force against speed. The force falls as the speed rises: 2,400 N at 10 m/s, 1,200 N at 20 m/s, and 600 N at 40 m/s.",
+            "window": {
+              "x": [
+                0,
+                45
+              ],
+              "y": [
+                0,
+                2800
+              ]
+            },
+            "height": 280,
+            "ticks": {
+              "x": 10,
+              "y": 400
+            },
+            "axisLabels": {
+              "x": "v (m/s)",
+              "y": "force (N)"
+            },
+            "functions": [
+              {
+                "expr": "24000/x",
+                "domain": [
+                  9.7,
+                  45
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  10,
+                  2400
+                ]
+              },
+              {
+                "at": [
+                  20,
+                  1200
+                ]
+              },
+              {
+                "at": [
+                  40,
+                  600
+                ]
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "An engine at full power can push hard at a low speed, or gently at a high speed. That is why a truck climbs a steep hill slowly in a low gear."
+          }
+        ],
+        "takeaway": "P = Fv cos θ."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Combine two topics",
+        "title": "A graph of energy",
+        "body": "You have a graph of the energy delivered by a motor against time.",
+        "transferQuestion": "What does the slope of this graph mean? And the area under a graph of power against time?",
+        "feedback": "The slope is the power. The area under a power–time graph is the energy that was transferred. The pattern is the same as for position and velocity."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert3"
+    ],
+    "summary": "Two people climb the same stairs. They do the same work. The one who runs has more power.",
+    "minutes": 5,
+    "learningGoals": [
+      "3.5.A Describe the transfer of energy into, out of, or within a system in terms of power."
+    ],
+    "bigIdea": "Power is how fast energy is transferred, not how much.",
+    "context": "Work and energy say nothing about time. Power brings the clock back."
+  },
+  "bankPath": "phys1/banks/phys1-3-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert3",
+      "label": "Albert: AP Physics 1 Unit 3 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-3-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as counting gravity both as work and as potential energy."
+    }
+  ],
+  "assets": {}
+}

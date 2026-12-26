@@ -1,0 +1,527 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-3-4",
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "order": 4,
+    "code": "3.4",
+    "title": "Conservation of Energy",
+    "period": "Unit 3",
+    "status": "ready",
+    "summary": "Energy changes its form, and the total never changes. The trick is to say what your system is."
+  },
+  "framework": null,
+  "contentRevision": "44c8d27a991b2ee6",
+  "questions": [
+    {
+      "id": "phys1-3-4-q01",
+      "topicId": "phys1-3-4",
+      "concept": "mechanical",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A ball is dropped from rest from a height of 5 m. Ignore air resistance. How fast is it just before it lands?",
+      "choices": [
+        "50 m/s",
+        "10 m/s",
+        "100 m/s",
+        "7.1 m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "mgh = ½mv², so v = √(2(10)(5)) = 10 m/s.",
+      "choiceExplanations": [
+        "This multiplies g by the height.",
+        "mgh = ½mv², so v = √(2(10)(5)) = 10 m/s.",
+        "You found v². One more step gives v.",
+        "This leaves out the 2: √(gh)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "All of the potential energy turns into kinetic energy.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-4-q02",
+      "topicId": "phys1-3-4",
+      "concept": "mechanical",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Three children start from rest at the top of three smooth slides. The slides have the same height and different shapes. Who is fastest at the bottom?",
+      "choices": [
+        "The child on the steepest slide",
+        "The child on the longest slide",
+        "The heaviest child",
+        "All three have the same speed"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The same height means that the same potential energy turns into kinetic energy for each kilogram. The shape changes only the time.",
+      "choiceExplanations": [
+        "That child may arrive first, but with the same speed.",
+        "The length does not matter without friction.",
+        "The mass cancels.",
+        "The same height means that the same potential energy turns into kinetic energy for each kilogram. The shape changes only the time."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does v = √(2gh) depend on?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-4-q03",
+      "topicId": "phys1-3-4",
+      "concept": "system",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A student studies a falling rock and writes: “Gravity does work mgh on the rock, and the rock also loses potential energy mgh, so ΔK = 2mgh.” What is wrong?",
+      "choices": [
+        "The student counts the effect of gravity twice.",
+        "The rock gains potential energy as it falls.",
+        "Kinetic energy cannot come from gravity.",
+        "The work done by gravity on a falling rock is negative."
+      ],
+      "correctAnswer": 0,
+      "explanation": "For the rock alone, gravity does work, and there is no potential energy. For the rock and Earth, there is potential energy, and no outside work.",
+      "choiceExplanations": [
+        "For the rock alone, gravity does work, and there is no potential energy. For the rock and Earth, there is potential energy, and no outside work.",
+        "The potential energy of the rock–Earth system goes down.",
+        "It does: ΔK = mgh.",
+        "The force and the motion both point down, so it is positive."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is the system in each half of the sentence?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-4-q04",
+      "topicId": "phys1-3-4",
+      "concept": "friction",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 2 kg block slides from rest down a rough track and drops 4 m in height. It reaches the bottom at 6 m/s. How much mechanical energy was dissipated?",
+      "choices": [
+        "80 J",
+        "36 J",
+        "44 J",
+        "116 J"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At the start U = 2(10)(4) = 80 J. At the end K = ½(2)(36) = 36 J. The difference is 80 − 36 = 44 J.",
+      "choiceExplanations": [
+        "This is all of the potential energy at the start.",
+        "This is the kinetic energy at the bottom.",
+        "At the start U = 2(10)(4) = 80 J. At the end K = ½(2)(36) = 36 J. The difference is 80 − 36 = 44 J.",
+        "This adds the two. Subtract them."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the energy at the top with the energy at the bottom.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-4-q05",
+      "topicId": "phys1-3-4",
+      "concept": "mechanical",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 0.50 kg block is pushed against a spring with k = 200 N/m, which is squeezed by 0.10 m. The block is let go on a smooth level floor. How fast does it leave the spring?",
+      "choices": [
+        "4.0 m/s",
+        "1.4 m/s",
+        "20 m/s",
+        "2.0 m/s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "½(200)(0.10²) = 1 J = ½(0.50)v², so v² = 4.0, and v = 2.0 m/s.",
+      "choiceExplanations": [
+        "This is v². Take the square root.",
+        "This leaves out one of the two factors of ½.",
+        "This is the force of the spring at the start.",
+        "½(200)(0.10²) = 1 J = ½(0.50)v², so v² = 4.0, and v = 2.0 m/s."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Set the energy of the spring equal to the kinetic energy.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-4-q06",
+      "topicId": "phys1-3-4",
+      "concept": "charts",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A block slides across a rough, level floor and stops. The system is the block and the floor. Which statement about the energy is correct?",
+      "choices": [
+        "The energy of the system is destroyed by friction.",
+        "The kinetic energy turns into thermal energy in the system.",
+        "The energy of the system falls to zero.",
+        "The kinetic energy turns into potential energy."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Friction acts inside the system. The total stays the same, and the thermal energy grows as the kinetic energy falls.",
+      "choiceExplanations": [
+        "Energy is never destroyed.",
+        "Friction acts inside the system. The total stays the same, and the thermal energy grows as the kinetic energy falls.",
+        "The block and the floor now have more thermal energy.",
+        "The height does not change, and friction has no potential energy."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Feel the brakes of a bicycle after a stop. Where did the energy go?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-4-q07",
+      "topicId": "phys1-3-4",
+      "concept": "system",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "A crane lifts a crate at a constant speed. The system is the crate and Earth. Is the mechanical energy of the system conserved?",
+      "choices": [
+        "Yes, because the speed of the crate is constant.",
+        "Yes, because energy is always conserved.",
+        "No, because the crane does work from outside the system.",
+        "No, because gravity does negative work on the system."
+      ],
+      "correctAnswer": 2,
+      "explanation": "K stays the same, and U grows. The additional energy comes from the crane, which is outside the system.",
+      "choiceExplanations": [
+        "The kinetic energy is constant, but the potential energy grows.",
+        "Energy as a whole is, but this system receives energy from outside.",
+        "K stays the same, and U grows. The additional energy comes from the crane, which is outside the system.",
+        "Gravity is internal to the crate and Earth."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Does K + U change? What is outside?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-3-4-q08",
+      "topicId": "phys1-3-4",
+      "concept": "mechanical",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A pendulum bob is pulled to the side until it is 0.45 m above its lowest point, and it is let go from rest. The cord is 1.0 m long, and the bob’s mass is 2 kg. What is the tension in the cord at the lowest point?",
+      "choices": [
+        "38 N",
+        "18 N",
+        "29 N",
+        "20 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Energy: v² = 2(10)(0.45) = 9 m²/s². Then F_T − 20 = 2(9)/1.0 = 18, so F_T = 38 N.",
+      "choiceExplanations": [
+        "Energy: v² = 2(10)(0.45) = 9 m²/s². Then F_T − 20 = 2(9)/1.0 = 18, so F_T = 38 N.",
+        "This is mv²/r, the net force. The cord also has to balance the weight.",
+        "This adds only half of the needed net force. Use v², not ½v².",
+        "This is the weight. The bob moves in a circle, so the cord has to pull harder."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Use energy to find v², and then use the second law for a circle.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-3-4-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "topicId": "phys1-3-4",
+      "title": "Topic 3.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-3-4-q01",
+        "phys1-3-4-q02",
+        "phys1-3-4-q03"
+      ]
+    },
+    {
+      "id": "phys1-3-4-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "topicId": "phys1-3-4",
+      "title": "Conservation of Energy topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-3-4-q04",
+        "phys1-3-4-q05",
+        "phys1-3-4-q06",
+        "phys1-3-4-q07",
+        "phys1-3-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "mechanical": {
+      "id": "mechanical",
+      "title": "Mechanical energy",
+      "section": "mechanical",
+      "topicId": "phys1-3-4"
+    },
+    "system": {
+      "id": "system",
+      "title": "Your system decides the equation",
+      "section": "system",
+      "topicId": "phys1-3-4"
+    },
+    "friction": {
+      "id": "friction",
+      "title": "When friction acts",
+      "section": "friction",
+      "topicId": "phys1-3-4"
+    },
+    "charts": {
+      "id": "charts",
+      "title": "Energy bar charts",
+      "section": "charts",
+      "topicId": "phys1-3-4"
+    }
+  },
+  "assets": {}
+}
