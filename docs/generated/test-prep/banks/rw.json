@@ -12854,6 +12854,1727 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s16-001",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-krat-census",
+      "blank": "simply by counting the mounds",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "simply by counting the mounds"
+        },
+        {
+          "id": "B",
+          "text": "by counting the mounds and multiplying by the size of a family"
+        },
+        {
+          "id": "C",
+          "text": "only by trapping every animal in the area"
+        },
+        {
+          "id": "D",
+          "text": "by measuring the height of each mound"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The authors have decided that each mound holds “but a single animal.” One mound means one adult, so counting mounds counts adults.",
+      "rationales": {
+        "B": "This would fit the first idea, that a family lives in each den, which the authors gave up.",
+        "C": "The text says that a census can “readily” be made.",
+        "D": "Nothing links the height of a mound to the number of animals in it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-krat-census",
+        "intro": "The following text is from Charles T. Vorhies and Walter P. Taylor’s 1922 government bulletin on the banner-tailed kangaroo rat, a desert animal that digs its den in a mound of earth.",
+        "text": "One’s first impression of a well-occupied spectabilis area is that a large family must inhabit each den, but, as previously mentioned, we have gradually been compelled to shift from this conception to the idea of but a single animal to a mound, except when the young are present. Therefore a census of the adult kangaroo rat population can readily be made, simply by counting the mounds.",
+        "source": {
+          "author": "Charles T. Vorhies and Walter P. Taylor",
+          "title": "Life History of the Kangaroo Rat",
+          "year": 1922,
+          "publication": "U.S. Department of Agriculture",
+          "url": "https://www.gutenberg.org/ebooks/17966",
+          "basis": "us-government-work",
+          "gutenberg": 17966
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-002",
+      "skillId": "rw-inferences",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-wolf-sharing",
+      "blank": "they did not need to share them",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "they were weaker than the wolves that lived in packs"
+        },
+        {
+          "id": "B",
+          "text": "packs had stopped hunting deer by that time"
+        },
+        {
+          "id": "C",
+          "text": "they had to share each one with several others"
+        },
+        {
+          "id": "D",
+          "text": "they did not need to share them"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The pack’s rate per wolf was lower even though killing deer was easy for all. The difference is that a single wolf keeps the whole deer, so it kills more for each wolf counted.",
+      "rationales": {
+        "A": "They killed more deer for each wolf, which does not suggest weakness.",
+        "B": "The pack had a lower rate and not a rate of zero.",
+        "C": "Sharing is what a wolf in a pack must do."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-wolf-sharing",
+        "intro": "The following text is from L. David Mech and others’ 1971 study of wolves in Minnesota. A wolf’s “kill rate” is the number of deer killed in a period divided by the number of wolves.",
+        "text": "It is significant that the pack of five wolves had a lower kill rate per wolf than did single wolves and pairs. This is explainable because the ability of wolves to kill deer during early 1969 was much greater than usual. Thus single wolves probably could kill deer just as easily as could packs, but they did not need to share them.",
+        "source": {
+          "author": "L. David Mech and others",
+          "title": "Ecological Studies of the Timber Wolf in Northeastern Minnesota",
+          "year": 1971,
+          "publication": "U.S. Forest Service",
+          "url": "https://www.gutenberg.org/ebooks/37595",
+          "basis": "us-government-work",
+          "gutenberg": 37595
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-003",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-wolf-surplus",
+      "blank": "wolves may use more of their energy for traveling than for hunting",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "wolves may need more of their energy for hunting than for traveling"
+        },
+        {
+          "id": "B",
+          "text": "deer may be able to travel farther than wolves"
+        },
+        {
+          "id": "C",
+          "text": "wolves may use more of their energy for traveling than for hunting"
+        },
+        {
+          "id": "D",
+          "text": "the supply of food may run out before the snow melts"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "Hunting took less time, food was plentiful, and the wolves were traveling farther. It follows that energy once spent on hunting went to travel.",
+      "rationales": {
+        "A": "The text says that they needed less time for hunting.",
+        "B": "Deep snow made deer easier to catch.",
+        "D": "The text describes a surplus and does not say that it will end."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-wolf-surplus",
+        "intro": "The following text is from L. David Mech and others’ 1971 study of wolves in Minnesota. The authors are explaining why some wolves traveled farther each day after heavy snow fell.",
+        "text": "For one thing, the wolves apparently did not need to spend so much time hunting as before. Because of the deep snow, the ability of wolves to capture deer increased, and the animals had a surplus of food. Perhaps under such conditions wolves may use more of their energy for traveling than for hunting.",
+        "source": {
+          "author": "L. David Mech and others",
+          "title": "Ecological Studies of the Timber Wolf in Northeastern Minnesota",
+          "year": 1971,
+          "publication": "U.S. Forest Service",
+          "url": "https://www.gutenberg.org/ebooks/37595",
+          "basis": "us-government-work",
+          "gutenberg": 37595
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-004",
+      "skillId": "rw-inferences",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-wolf-density",
+      "blank": "the population density from 1967 to 1969 may have been higher than from 1948 to 1953",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the population density from 1967 to 1969 may have been higher than from 1948 to 1953"
+        },
+        {
+          "id": "B",
+          "text": "the packs seen from 1948 to 1953 were probably counted twice"
+        },
+        {
+          "id": "C",
+          "text": "wolves in the later study must have hunted alone more often than before"
+        },
+        {
+          "id": "D",
+          "text": "the trapping, snaring, and hunting of wolves had probably increased between the two studies"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "The average pack grew from 2.8 to 4.2 wolves. Larger packs suggest that more wolves lived in the area, and the authors say “may” because the evidence is indirect.",
+      "rationales": {
+        "B": "Counting twice would make the earlier number too high, and it was low.",
+        "C": "Larger packs point the other way.",
+        "D": "The text says that there was a “reduction” in these."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-wolf-density",
+        "intro": "The following text is from L. David Mech and others’ 1971 study of wolves in Minnesota. The authors are comparing an earlier study, from 1948 to 1953, with their own.",
+        "text": "The average “pack” size in the earlier years was 2.8, compared with 4.2 at present; thus pack sizes are significantly larger at present (95 percent level). This indicates that the population density from 1967 to 1969 may have been higher than from 1948 to 1953. This apparent change may be attributable to a reduction in snaring, trapping, and aerial hunting that took place between the two periods as a result of changes in State game regulations.",
+        "source": {
+          "author": "L. David Mech and others",
+          "title": "Ecological Studies of the Timber Wolf in Northeastern Minnesota",
+          "year": 1971,
+          "publication": "U.S. Forest Service",
+          "url": "https://www.gutenberg.org/ebooks/37595",
+          "basis": "us-government-work",
+          "gutenberg": 37595
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-005",
+      "skillId": "rw-inferences",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-io-volcanoes",
+      "blank": "is undergoing continuous volcanic activity",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "has not had a volcano for millions of years"
+        },
+        {
+          "id": "B",
+          "text": "is undergoing continuous volcanic activity"
+        },
+        {
+          "id": "C",
+          "text": "will soon have no active volcanoes left"
+        },
+        {
+          "id": "D",
+          "text": "is much larger than scientists had thought"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "Six of seven volcanoes were still active four months later, and only one had stopped. This suggests activity that goes on all the time.",
+      "rationales": {
+        "A": "Volcanoes were seen on both visits.",
+        "C": "One had stopped, but six of the seven that were seen were still active.",
+        "D": "The text does not discuss its size."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-io-volcanoes",
+        "intro": "The following text is from a 1979 report by the National Aeronautics and Space Administration (NASA). Two spacecraft, Voyager 1 and Voyager 2, had flown past Jupiter’s moon Io four months apart. Of the seven volcanoes that Voyager 2 could see, six were still active.",
+        "text": "The giant volcano observed by Voyager 1 over the “hoofprint” region had become inactive. Scientists, therefore, believe that the satellite is undergoing continuous volcanic activity, making Io’s surface the most active in the solar system.",
+        "source": {
+          "author": "National Aeronautics and Space Administration",
+          "title": "Voyager Encounters Jupiter",
+          "year": 1979,
+          "publication": "National Aeronautics and Space Administration",
+          "url": "https://www.gutenberg.org/ebooks/55975",
+          "basis": "us-government-work",
+          "gutenberg": 55975
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-006",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-europa-crust",
+      "blank": "young and probably warm a few kilometers below the surface",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "ancient and has not changed since it was formed"
+        },
+        {
+          "id": "B",
+          "text": "older than the crusts of Ganymede and Callisto"
+        },
+        {
+          "id": "C",
+          "text": "too bright to be photographed clearly from a passing spacecraft"
+        },
+        {
+          "id": "D",
+          "text": "young and probably warm a few kilometers below the surface"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "Craters build up over time. Europa has very few, so its surface has not been there for long.",
+      "rationales": {
+        "A": "An ancient surface would have had time to collect many craters.",
+        "B": "Europa has fewer craters than they do, which suggests that it is younger.",
+        "C": "The text describes details that were seen on the surface."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-europa-crust",
+        "intro": "The following text is from a 1979 report by the National Aeronautics and Space Administration (NASA) on the moons of Jupiter.",
+        "text": "Europa, approximately the same size and density as our Moon, is the brightest Galilean satellite. The surface displays a complex array of streaks, indicating that the crust has been fractured. In contrast to its icy neighbors Ganymede and Callisto, Europa has very few impact craters. The relative absence of features and low topography indicate that the crust is young and probably warm a few kilometers below the surface.",
+        "source": {
+          "author": "National Aeronautics and Space Administration",
+          "title": "Voyager Encounters Jupiter",
+          "year": 1979,
+          "publication": "National Aeronautics and Space Administration",
+          "url": "https://www.gutenberg.org/ebooks/55975",
+          "basis": "us-government-work",
+          "gutenberg": 55975
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-007",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-glades-roads",
+      "blank": "tended to replace the pines",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "tended to replace the pines"
+        },
+        {
+          "id": "B",
+          "text": "were cut down by farmers along the new roads"
+        },
+        {
+          "id": "C",
+          "text": "began to die out along with the pines"
+        },
+        {
+          "id": "D",
+          "text": "became better able to survive a fire"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "Fire had kept the hardwoods from spreading. When roads and canals stopped the fires, nothing held them back, and they could take the place of the pines.",
+      "rationales": {
+        "B": "The text says that farmers put out fires, not that they cut these trees.",
+        "C": "Fire had held the hardwoods back, so fewer fires would help them.",
+        "D": "Fewer fires would not make the trees resist fire."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-glades-roads",
+        "intro": "The following text is from Jean Craighead George’s 1972 handbook on the Everglades of Florida. Fires had once swept often through the pine forests there.",
+        "text": "With the opening up of south Florida for farming and industry, man’s works—particularly roads and canals—soon crisscrossed the region, forming barriers to the spread of the fires. Suppression of fire by farmers, lumbermen, and park managers also lessened their effect. Thus the hardwoods, which previously had been held back by fire, tended to replace the pines.",
+        "source": {
+          "author": "Jean Craighead George",
+          "title": "Everglades Wildguide",
+          "year": 1972,
+          "publication": "National Park Service",
+          "url": "https://www.gutenberg.org/ebooks/54970",
+          "basis": "us-government-work",
+          "gutenberg": 54970
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-008",
+      "skillId": "rw-inferences",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-dna-marking",
+      "blank": "is one that is soon destined to divide",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "is one that has just finished dividing"
+        },
+        {
+          "id": "B",
+          "text": "can never be marked with an isotope"
+        },
+        {
+          "id": "C",
+          "text": "is one that is soon destined to divide"
+        },
+        {
+          "id": "D",
+          "text": "has lost some of the DNA that it once had"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "If making new DNA means that a cell must divide, then a cell seen making DNA is about to divide.",
+      "rationales": {
+        "A": "The text says that a cell makes DNA and then “must divide.”",
+        "B": "The next sentence describes marking such cells.",
+        "D": "It is making DNA and not losing it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-dna-marking",
+        "intro": "The following text is from Walter E. Kisieleski and Renato Baserga’s 1967 booklet on the study of cells.",
+        "text": "Once we realize that a cell that is making new DNA (as most cells do) must divide to keep the amount of DNA per cell constant, it follows that a cell that is making DNA is one that is soon destined to divide. If we can now mark newly made DNA with a radioactive isotope, we can actually mark and thus identify cells that are preparing to divide.",
+        "source": {
+          "author": "Walter E. Kisieleski and Renato Baserga",
+          "title": "Radioisotopes and Life Processes",
+          "year": 1967,
+          "publication": "U.S. Atomic Energy Commission",
+          "url": "https://www.gutenberg.org/ebooks/49334",
+          "basis": "us-government-work",
+          "gutenberg": 49334
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-009",
+      "skillId": "rw-inferences",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-krat-drought",
+      "blank": "the effects of rodent damage not only become apparent, but may be a critical factor",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the kangaroo rats leave the area in search of better land"
+        },
+        {
+          "id": "B",
+          "text": "the damage done by rodents becomes too small to measure"
+        },
+        {
+          "id": "C",
+          "text": "ranchers no longer need to know how much grass there is"
+        },
+        {
+          "id": "D",
+          "text": "the effects of rodent damage not only become apparent, but may be a critical factor"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "In good years, extra grass hides what rodents take. The word “but” signals a contrast for dry years: when little grows, the same amount is a large share.",
+      "rationales": {
+        "A": "The sentence goes on to describe a factor that limits grazing.",
+        "B": "It is small in good years, when there is more than enough grass.",
+        "C": "In a drought, the amount of grass matters more."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-krat-drought",
+        "intro": "The following text is from Charles T. Vorhies and Walter P. Taylor’s 1922 government bulletin on the kangaroo rat, a small animal that eats and stores grass.",
+        "text": "On the United States Range Reserve the food material appropriated by the kangaroo rat during good years is inappreciable. There is such an excess of forage grass produced that all the rodents together make very little difference. But with the periodic recurrence of lean years, when drought conditions are such that little or no grass grows, the effects of rodent damage not only become apparent, but may be a critical factor determining whether a given number of domestic animals can be grazed on the area.",
+        "source": {
+          "author": "Charles T. Vorhies and Walter P. Taylor",
+          "title": "Life History of the Kangaroo Rat",
+          "year": 1922,
+          "publication": "U.S. Department of Agriculture",
+          "url": "https://www.gutenberg.org/ebooks/17966",
+          "basis": "us-government-work",
+          "gutenberg": 17966
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-010",
+      "skillId": "rw-inferences",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-rainier-lightning",
+      "blank": "seems much less than it is",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "seems much less than it is"
+        },
+        {
+          "id": "B",
+          "text": "has grown worse in every year since it was"
+        },
+        {
+          "id": "C",
+          "text": "is just as easy to see as it is"
+        },
+        {
+          "id": "D",
+          "text": "seems much greater than it is"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "The text lists reasons why fires do not spread there: few trees catch fire, rain puts fires out, and the air is cool and damp. All of them mean less danger.",
+      "rationales": {
+        "B": "The text compares places and not years.",
+        "C": "The reasons given are about how damp the forest is.",
+        "D": "Cool, damp air and rain that puts out fires make the danger smaller."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-rainier-lightning",
+        "intro": "The following text is from Grenville F. Allen’s 1916 booklet on the forests of Mount Rainier.",
+        "text": "No considerable part of the lower forests of the park has been burned. The principal danger is from lightning. However, few of the trees struck are ignited and these fires are usually extinguished by the rain. On account of the coolness of the air and its greater humidity the fire danger in the forests on the lower slopes of Mount Rainier seems much less than it is in corresponding situations in the main range of the Cascades.",
+        "source": {
+          "author": "Grenville F. Allen",
+          "title": "The Forests of Mount Rainier National Park",
+          "year": 1916,
+          "publication": "U.S. Department of the Interior",
+          "url": "https://www.gutenberg.org/ebooks/31994",
+          "basis": "us-government-work",
+          "gutenberg": 31994
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-011",
+      "skillId": "rw-cross-text",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-rainier-burning",
+        "tp-p-glades-hardwoods"
+      ],
+      "stem": "Based on the texts, both authors would most likely agree with which statement?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "People should never be allowed to set fires in a forest."
+        },
+        {
+          "id": "B",
+          "text": "Regular fires can keep some plants from taking over the land."
+        },
+        {
+          "id": "C",
+          "text": "Lightning causes more forest fires than people do."
+        },
+        {
+          "id": "D",
+          "text": "Forests grow best when they are protected from fires of every kind."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "In Text 1, fires “kept down the brush.” In Text 2, fires “prune back” the hardwoods that would crowd out the pines.",
+      "rationales": {
+        "A": "Text 1 describes the good that such fires did for the people who set them.",
+        "C": "Only Text 2 mentions lightning, and it makes no comparison.",
+        "D": "Text 2 says that pines would be replaced without fire."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-rainier-burning",
+          "intro": "Text 1 is from Grenville F. Allen’s 1916 booklet on the forests of Mount Rainier. The author is describing the Klickitat people, who came to the mountain each summer to hunt and to pick berries.",
+          "text": "It was also their custom to systematically set out fires as they returned. Burning made the country better for the Indians. The fires kept down the brush and made it more accessible. Deer could be more easily seen and tracked and the huckleberry patches spread more widely over the hills.",
+          "source": {
+            "author": "Grenville F. Allen",
+            "title": "The Forests of Mount Rainier National Park",
+            "year": 1916,
+            "publication": "U.S. Department of the Interior",
+            "url": "https://www.gutenberg.org/ebooks/31994",
+            "basis": "us-government-work",
+            "gutenberg": 31994
+          }
+        },
+        {
+          "id": "tp-p-glades-hardwoods",
+          "intro": "Text 2 is from Jean Craighead George’s 1972 handbook on the Everglades of Florida.",
+          "text": "What would happen if the pinelands were protected from fire? Examine a pine forest where there have been no recent fires. You will note that there are many small hardwood (broadleaved) trees growing in the shade of the pines. These hardwoods would eventually shade out the light-demanding pine seedlings, and take over as the old pines died off. But under normal conditions, lightning-caused fires sweep at fairly frequent intervals through the pineland. Since the hardwoods have little resistance to fire, they are pruned back.",
+          "source": {
+            "author": "Jean Craighead George",
+            "title": "Everglades Wildguide",
+            "year": 1972,
+            "publication": "National Park Service",
+            "url": "https://www.gutenberg.org/ebooks/54970",
+            "basis": "us-government-work",
+            "gutenberg": 54970
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-012",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-darwin-gardener",
+        "tp-p-krat-soil"
+      ],
+      "stem": "Based on the texts, how would the authors of Text 2 most likely respond to Darwin’s description of earthworms in Text 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "By adding that another animal may also turn over the soil and improve it"
+        },
+        {
+          "id": "B",
+          "text": "By arguing that worms do not live long enough to affect the soil"
+        },
+        {
+          "id": "C",
+          "text": "By objecting that only people can plow and cultivate land"
+        },
+        {
+          "id": "D",
+          "text": "By warning that animals that dig make the soil less fertile"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "Darwin compares worms with a gardener. The authors of Text 2 use the same kind of image, “plowing and cultivating,” for the kangaroo rat.",
+      "rationales": {
+        "B": "Text 2 says nothing about worms.",
+        "C": "They say that kangaroo rats have plowed “the whole surface layer.”",
+        "D": "They say that the animals may increase fertility."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-darwin-gardener",
+          "intro": "Text 1 is from Charles Darwin’s 1881 book on earthworms. “Mould” here means soil.",
+          "text": "They periodically expose the mould to the air, and sift it so that no stones larger than the particles which they can swallow are left in it. They mingle the whole intimately together, like a gardener who prepares fine soil for his choicest plants.",
+          "source": {
+            "author": "Charles Darwin",
+            "title": "The Formation of Vegetable Mould, through the Action of Worms",
+            "year": 1881,
+            "publication": "John Murray",
+            "url": "https://www.gutenberg.org/ebooks/2355",
+            "basis": "us-pre-1931",
+            "gutenberg": 2355
+          }
+        },
+        {
+          "id": "tp-p-krat-soil",
+          "intro": "Text 2 is from Charles T. Vorhies and Walter P. Taylor’s 1922 government bulletin on the kangaroo rat, a desert animal whose tunnels often fall in.",
+          "text": "Since collapses are rather frequent during rainy seasons . . . the kangaroo rats, where abundant, as on the Range Reserve, may well be a factor in increasing soil porosity and fertility; for in the course of time they probably have succeeded in plowing and cultivating the whole surface layer of the soil.",
+          "source": {
+            "author": "Charles T. Vorhies and Walter P. Taylor",
+            "title": "Life History of the Kangaroo Rat",
+            "year": 1922,
+            "publication": "U.S. Department of Agriculture",
+            "url": "https://www.gutenberg.org/ebooks/17966",
+            "basis": "us-government-work",
+            "gutenberg": 17966
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-013",
+      "skillId": "rw-cross-text",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-ball-red-spot",
+        "tp-p-jupiter-storm"
+      ],
+      "stem": "Based on the texts, how does Text 2 help with the puzzle presented in Text 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It shows that Ball was wrong to say that the spots move at different speeds."
+        },
+        {
+          "id": "B",
+          "text": "It offers a second example of a planet whose spots do not keep the same time."
+        },
+        {
+          "id": "C",
+          "text": "It suggests a reason: the spot is a storm in moving gas and not a mark on a solid surface."
+        },
+        {
+          "id": "D",
+          "text": "It proves that Jupiter is a solid body with features fixed to its surface."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "Ball reasons that spots on a solid planet would all take the same time to go around, and they do not. Text 2 explains that the Red Spot is a storm among winds that blow in opposite directions.",
+      "rationales": {
+        "A": "Text 2 describes flows in different directions, which fits what Ball reported.",
+        "B": "Both texts are about Jupiter.",
+        "D": "Text 2 describes an “atmospheric storm” and wind currents."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-ball-red-spot",
+          "intro": "Text 1 is from Robert Ball’s 1885 book The Story of the Heavens. Ball is discussing the features that can be seen on the planet Jupiter.",
+          "text": "If Jupiter were a solid, and if these features were engraved upon its surface, then it is perfectly clear that the time of rotation as found by any one spot must coincide precisely with the time yielded by any other spot; but this is not observed to be the case. In fact, it would be nearer the truth to say that each spot gives a special period of its own. Nor are the differences very minute. It has been found that the time in which the red spot (the latitude of which is about 25 deg. south) is carried round is five minutes longer than that required by some peculiar white marks near the equator.",
+          "source": {
+            "author": "Robert S. Ball",
+            "title": "The Story of the Heavens",
+            "year": 1885,
+            "publication": "Cassell",
+            "url": "https://www.gutenberg.org/ebooks/27378",
+            "basis": "us-pre-1931",
+            "gutenberg": 27378
+          }
+        },
+        {
+          "id": "tp-p-jupiter-storm",
+          "intro": "Text 2 is from a 1979 report by the National Aeronautics and Space Administration (NASA).",
+          "text": "The Great Red Spot on Jupiter is a tremendous atmospheric storm, twice the size of Earth, that has been observed for centuries. The Great Red Spot rotates counterclockwise with one revolution every six days. Wind currents on the top flow east to west, and currents on the bottom flow west to east. This Voyager 1 picture shows the complex flow and turbulent patterns that result from the Great Red Spot’s interactions with these flows.",
+          "source": {
+            "author": "National Aeronautics and Space Administration",
+            "title": "Voyager Encounters Jupiter",
+            "year": 1979,
+            "publication": "National Aeronautics and Space Administration",
+            "url": "https://www.gutenberg.org/ebooks/55975",
+            "basis": "us-government-work",
+            "gutenberg": 55975
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-014",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-rainier-resin",
+        "tp-p-glades-pine-fire"
+      ],
+      "stem": "Based on the texts, what is the most important difference between the firs in Text 1 and the pines in Text 2?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The firs grow in lowlands near the sea, and the pines grow high on a mountain."
+        },
+        {
+          "id": "B",
+          "text": "The bark of the firs burns easily, and the bark of the pines protects them."
+        },
+        {
+          "id": "C",
+          "text": "The firs are killed by insects, and the pines are killed by disease."
+        },
+        {
+          "id": "D",
+          "text": "The firs need fire in order to reproduce, and the pines do not."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "In Text 1, resin pockets in the bark “blaze fiercely.” In Text 2, “thick, corky bark insulates” the trunks.",
+      "rationales": {
+        "A": "This turns the two places around.",
+        "C": "Text 1 calls such explanations mistaken, and Text 2 mentions neither one.",
+        "D": "It is the pines that seem to be helped by fire."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-rainier-resin",
+          "intro": "Text 1 is from Grenville F. Allen’s 1916 booklet on the forests of Mount Rainier, in Washington State.",
+          "text": "The bare white trunks of fire-killed amabilis and alpine firs bear witness to numerous fires which occurred from time to time before the regulations governing the park went into effect. The little resin pockets in the bark of these trees blaze fiercely for a short time and the heat separates the bark from the trunk. In this way the tree is killed, although the naked trunk is left untouched by fire. The destruction of the alpine forest in this way is often erroneously attributed to disease or to the depredations of insects.",
+          "source": {
+            "author": "Grenville F. Allen",
+            "title": "The Forests of Mount Rainier National Park",
+            "year": 1916,
+            "publication": "U.S. Department of the Interior",
+            "url": "https://www.gutenberg.org/ebooks/31994",
+            "basis": "us-government-work",
+            "gutenberg": 31994
+          }
+        },
+        {
+          "id": "tp-p-glades-pine-fire",
+          "intro": "Text 2 is from Jean Craighead George’s 1972 handbook on the Everglades of Florida.",
+          "text": "There is another condition essential to the survival of the pine forest in this region—fire. We usually think of fire as the enemy of forest vegetation; but that is not true here. The pines that grow in this part of Florida have a natural resistance to fire. Their thick, corky bark insulates their trunks from the flames. And strangely enough the fire actually seems to help with pine reproduction; it destroys competing vegetation and exposes the mineral soil seedlings need. If there has been a good cone crop, you will find an abundant growth of pine seedlings after a fire in the pinelands.",
+          "source": {
+            "author": "Jean Craighead George",
+            "title": "Everglades Wildguide",
+            "year": 1972,
+            "publication": "National Park Service",
+            "url": "https://www.gutenberg.org/ebooks/54970",
+            "basis": "us-government-work",
+            "gutenberg": 54970
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-015",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Students timed how long four paper towels took to soak up a spoonful of water, and then they weighed each towel to see how much it could hold in all. They found that the fastest towel is not always the one that holds the most: brand K was the fastest, at 4 seconds, but it held less water than brands L and N.",
+      "blank": "brand K was the fastest, at 4 seconds, but it held less water than brands L and N.",
+      "stem": "Which choice most effectively uses data from the table to complete the statement?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "brand K was the fastest, at 4 seconds, but it held less water than brands L and N."
+        },
+        {
+          "id": "B",
+          "text": "brand K was the fastest, at 4 seconds, and brand M was the slowest, at 15."
+        },
+        {
+          "id": "C",
+          "text": "brand N held the most water, 52 grams, and it was also the fastest of the four towels."
+        },
+        {
+          "id": "D",
+          "text": "brand L held 41 grams of water, more than brand M held."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The claim links speed with the amount held. Brand K was the fastest, and yet two others held more than its 30 grams.",
+      "rationales": {
+        "B": "The figures are right, but they compare only speed.",
+        "C": "Brand N took 11 seconds, and brand K took 4.",
+        "D": "This is true, and it says nothing about speed."
+      },
+      "variant": "quantitative",
+      "table": {
+        "title": "Four paper towels",
+        "columns": [
+          "Brand",
+          "Time (seconds)",
+          "Water held (grams)"
+        ],
+        "rows": [
+          [
+            "K",
+            "4",
+            "30"
+          ],
+          [
+            "L",
+            "7",
+            "41"
+          ],
+          [
+            "M",
+            "15",
+            "24"
+          ],
+          [
+            "N",
+            "11",
+            "52"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-016",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "A town made its buses free in 2021 and counted riders before and after. The mayor said that free fares brought in many new riders. A council member doubted this. She claimed that the number of riders had already been rising quickly and that the free fares did not change the trend.",
+      "stem": "Which choice most effectively uses data from the table to support the claim?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "There were more riders in 2023 than in any earlier year shown."
+        },
+        {
+          "id": "B",
+          "text": "The number of riders rose by about 40,000 a year both before and after 2021."
+        },
+        {
+          "id": "C",
+          "text": "The number of riders rose from 300,000 in 2021 to 380,000 in 2023, a gain of 80,000."
+        },
+        {
+          "id": "D",
+          "text": "There were 220,000 riders in 2019, fewer than in 2021."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "She claims that the trend did not change. The rise was 40,000 in each year of the table, both before and after the change.",
+      "rationales": {
+        "A": "This fits the mayor’s view as well as hers.",
+        "C": "This gives only the years with free fares, so it cannot show the earlier trend.",
+        "D": "This shows an earlier rise, but it does not compare it with the later one."
+      },
+      "variant": "quantitative",
+      "table": {
+        "title": "Bus riders",
+        "columns": [
+          "Year",
+          "Riders"
+        ],
+        "rows": [
+          [
+            "2019",
+            "220,000"
+          ],
+          [
+            "2020",
+            "260,000"
+          ],
+          [
+            "2021",
+            "300,000"
+          ],
+          [
+            "2022",
+            "340,000"
+          ],
+          [
+            "2023",
+            "380,000"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-017",
+      "skillId": "rw-boundaries",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The museum’s oldest map was drawn on calfskin in about 1300. It shows three things that no real traveler would have seen: a city with walls of gold, a river that flows uphill, and a race of people with no heads.",
+      "blank": "seen:",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "seen:"
+        },
+        {
+          "id": "B",
+          "text": "seen;"
+        },
+        {
+          "id": "C",
+          "text": "seen"
+        },
+        {
+          "id": "D",
+          "text": "seen,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "The words before the blank are a complete sentence that promises a list. A colon introduces the list.",
+      "rationales": {
+        "B": "What follows is a list and not a complete sentence.",
+        "C": "Something must mark the start of the list.",
+        "D": "With a comma, the city looks like one more item in a list that has already begun."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-018",
+      "skillId": "rw-boundaries",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Beekeepers once believed that a hive was ruled by a king. In the 1670s, the Dutch naturalist Jan Swammerdam looked inside the “king” with a microscope; what he found there, eggs, settled the question.",
+      "blank": "microscope;",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "microscope,"
+        },
+        {
+          "id": "B",
+          "text": "microscope"
+        },
+        {
+          "id": "C",
+          "text": "microscope and,"
+        },
+        {
+          "id": "D",
+          "text": "microscope;"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "“Swammerdam looked inside” and “what he found there settled the question” are both complete sentences. A semicolon can join them.",
+      "rationales": {
+        "A": "With only a comma here, two full sentences about the hive run together.",
+        "B": "Two complete sentences run together here.",
+        "C": "The comma belongs before “and” and not after it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-019",
+      "skillId": "rw-boundaries",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The oldest known pair of trousers dates from about 3,000 years ago and was found in a grave in western China, where dry sand had kept the wool from rotting.",
+      "blank": "trousers",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "trousers;"
+        },
+        {
+          "id": "B",
+          "text": "trousers"
+        },
+        {
+          "id": "C",
+          "text": "trousers,"
+        },
+        {
+          "id": "D",
+          "text": "trousers:"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "“The oldest known pair of trousers” is the subject, and “dates” is its verb. Nothing should separate them.",
+      "rationales": {
+        "A": "The words after the blank are not a complete sentence.",
+        "C": "A comma should not come between a subject and its verb.",
+        "D": "Nothing here is being introduced."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-020",
+      "skillId": "rw-boundaries",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Unlike most frogs, which lay hundreds of eggs in ponds, the mountain chicken frog of the Caribbean lays its eggs in a burrow and feeds the tadpoles there for weeks.",
+      "blank": "frog of the Caribbean",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "frog, of the Caribbean,"
+        },
+        {
+          "id": "B",
+          "text": "frog of the Caribbean,"
+        },
+        {
+          "id": "C",
+          "text": "frog: of the Caribbean"
+        },
+        {
+          "id": "D",
+          "text": "frog of the Caribbean"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "“The mountain chicken frog of the Caribbean” is one subject, and the verb “lays” follows directly.",
+      "rationales": {
+        "A": "Its name does not need commas here, since the words tell which frog is meant.",
+        "B": "This comma separates the subject from its verb, “lays.”",
+        "C": "A colon cannot break up a noun and the words that describe it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-021",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The collection of letters that the two sisters wrote to each other during the war is now kept in a library in Lisbon, where anyone may read it.",
+      "blank": "is now kept",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "is now kept"
+        },
+        {
+          "id": "B",
+          "text": "are now kept"
+        },
+        {
+          "id": "C",
+          "text": "were now kept"
+        },
+        {
+          "id": "D",
+          "text": "have now been kept"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The subject is “the collection,” which is singular. “Now” calls for the present tense.",
+      "rationales": {
+        "B": "The subject is “collection,” and not “letters” or “sisters.”",
+        "C": "The subject is singular, and “now” calls for the present.",
+        "D": "This is plural, and the subject is singular."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-022",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Neither the violinist nor the two dancers were told that the concert had been moved to a smaller hall, and all three of them arrived late.",
+      "blank": "were",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "was"
+        },
+        {
+          "id": "B",
+          "text": "were"
+        },
+        {
+          "id": "C",
+          "text": "is being"
+        },
+        {
+          "id": "D",
+          "text": "has been"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "With “neither . . . nor,” the verb agrees with the subject that is closer to it. “Dancers” is plural.",
+      "rationales": {
+        "A": "The nearer subject, “dancers,” is plural.",
+        "C": "The nearer subject is plural, and the news is in the past.",
+        "D": "The nearer subject, “dancers,” needs a plural verb."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-023",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "When a chameleon changes color, it is usually not trying to hide. Its skin often becomes brighter when another male comes near, as a kind of warning.",
+      "blank": "Its",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It’s"
+        },
+        {
+          "id": "B",
+          "text": "Their"
+        },
+        {
+          "id": "C",
+          "text": "Its"
+        },
+        {
+          "id": "D",
+          "text": "Its’"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "The skin belongs to one chameleon. “Its,” with no apostrophe, shows this.",
+      "rationales": {
+        "A": "This is short for “it is.”",
+        "B": "The text speaks of one chameleon.",
+        "D": "There is no such word."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-024",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Most lakes lose water through a river that runs out of them. The Caspian Sea has no such outlet. As a result, the only way for its water to leave is to evaporate, and its salt stays behind.",
+      "blank": "As a result,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "As a result,"
+        },
+        {
+          "id": "B",
+          "text": "In contrast,"
+        },
+        {
+          "id": "C",
+          "text": "For instance,"
+        },
+        {
+          "id": "D",
+          "text": "Even so,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "Because there is no outlet, evaporation is the only way out. The second idea follows from the first.",
+      "rationales": {
+        "B": "The contrast with other lakes has already been made in the second sentence.",
+        "C": "What follows is not an example of having no outlet.",
+        "D": "What follows does not go against the sentence before it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-025",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "A sundial works only when the sun is shining. A water clock, on the other hand, can tell the time at night and on cloudy days, which made it useful to guards.",
+      "blank": "on the other hand,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "likewise,"
+        },
+        {
+          "id": "B",
+          "text": "therefore,"
+        },
+        {
+          "id": "C",
+          "text": "for example,"
+        },
+        {
+          "id": "D",
+          "text": "on the other hand,"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "The first clock has a limit that the second one does not have, so the transition must show contrast.",
+      "rationales": {
+        "A": "The two clocks are being set against each other.",
+        "B": "The sundial’s limit is not the cause of what the water clock can do.",
+        "C": "A water clock is not an example of a sundial."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-026",
+      "skillId": "rw-transitions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Critics complained that the novelist’s dialogue was too plain to be art. The plainness was hard won. Indeed, her notebooks show that she rewrote one short conversation at least nineteen times.",
+      "blank": "Indeed,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nevertheless,"
+        },
+        {
+          "id": "B",
+          "text": "Similarly,"
+        },
+        {
+          "id": "C",
+          "text": "Indeed,"
+        },
+        {
+          "id": "D",
+          "text": "Later,"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "The notebooks are proof that the plain style took hard work. “Indeed” adds a stronger or more exact point in support.",
+      "rationales": {
+        "A": "The notebooks support the sentence before and do not go against it.",
+        "B": "The notebooks are not a second case beside the first.",
+        "D": "The sentence gives proof and not a new event."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-027",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The city’s new trees were planted for shade. They have done more than that. In particular, they have cut the flooding on Elm Street by half, because their roots soak up rainwater.",
+      "blank": "In particular,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Instead,"
+        },
+        {
+          "id": "B",
+          "text": "In particular,"
+        },
+        {
+          "id": "C",
+          "text": "In the meantime,"
+        },
+        {
+          "id": "D",
+          "text": "Otherwise,"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "The second sentence makes a general claim, that the trees do more. The third gives one specific case of it.",
+      "rationales": {
+        "A": "The trees still give shade, so one use has not replaced the other.",
+        "C": "The sentences are not about two things happening while someone waits.",
+        "D": "This would describe what happens if the trees were not there."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-028",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• The Vasa was a Swedish warship.\n• It sank in Stockholm harbor in 1628, minutes into its first voyage.\n• Two decks of heavy bronze guns put too much of its weight above the water.\n• Shipbuilders of the time had no way to calculate how stable a ship would be.\n• The ship was raised in 1961 and is now in a museum.",
+      "stem": "The student wants to explain why the Vasa sank to an audience that has never heard of the ship. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The Vasa, a Swedish warship, sank in 1628 because its heavy guns put too much weight high above the water."
+        },
+        {
+          "id": "B",
+          "text": "The Vasa sank in Stockholm harbor in 1628, only minutes into its first voyage."
+        },
+        {
+          "id": "C",
+          "text": "Because of its two gun decks, the Vasa had the problem that is well known today."
+        },
+        {
+          "id": "D",
+          "text": "The Vasa, a Swedish warship that sank in 1628 on its first voyage, was raised in 1961 and can be seen in a museum."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The sentence has to do two jobs. It says what the Vasa was, for people who do not know, and it gives the cause, which was the weight of the guns.",
+      "rationales": {
+        "B": "This says when and where it sank but not why.",
+        "C": "A reader who has never heard of the ship would not know what the problem was.",
+        "D": "This introduces the ship but gives no reason for its loss."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-029",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• The leaves of the creosote bush are covered with a waxy layer.\n• The palo verde tree drops its leaves in dry months.\n• The ocotillo grows leaves after rain and loses them within weeks.\n• The spines of a cactus are leaves that no longer lose water.\n• All four plants live in the deserts of North America.",
+      "stem": "The student wants to make a generalization about how the plants in the notes save water. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The palo verde tree and the ocotillo both lose their leaves when it is dry."
+        },
+        {
+          "id": "B",
+          "text": "Many desert plants save water by limiting what is lost through their leaves."
+        },
+        {
+          "id": "C",
+          "text": "The creosote bush, the palo verde, the ocotillo, and the cactus all live in the deserts of North America."
+        },
+        {
+          "id": "D",
+          "text": "The creosote bush keeps its leaves all year, and a cactus has spines in place of leaves."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "A generalization states what the examples have in common. Wax, dropped leaves, and spines all reduce the water lost through leaves.",
+      "rationales": {
+        "A": "This is about two of the four plants.",
+        "C": "This is about where they live and not about saving water.",
+        "D": "These are two separate facts and not a generalization."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-030",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• A pendulum clock is driven by a falling weight and timed by a swinging rod.\n• A pendulum clock of the 1700s might be wrong by ten seconds a day.\n• A quartz clock is timed by a crystal that vibrates when electricity passes through it.\n• An ordinary quartz clock is wrong by less than one second a day.\n• The first quartz clock was built in 1927.",
+      "stem": "The student wants to contrast the two kinds of clocks. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The first quartz clock was built in 1927, long after the first pendulum clocks."
+        },
+        {
+          "id": "B",
+          "text": "A quartz clock is timed by a crystal that vibrates when electricity passes through it."
+        },
+        {
+          "id": "C",
+          "text": "A pendulum clock might be wrong by ten seconds a day, while a quartz clock is wrong by less than one."
+        },
+        {
+          "id": "D",
+          "text": "Both pendulum clocks and quartz clocks need something that moves in a steady way."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The words “while” and the two figures set one kind against the other.",
+      "rationales": {
+        "A": "The notes do not say when the first pendulum clocks were built.",
+        "B": "This describes only one kind.",
+        "D": "This is a likeness and not a contrast."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s16-031",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• A team of biologists studied crows in a park.\n• They put on rubber masks while they caught and tagged seven birds.\n• Later they walked through the park, some with the same mask and some with other masks.\n• The crows scolded and dove at people who wore the first mask.\n• The crows ignored people who wore other masks.",
+      "stem": "The student wants to present the study’s method and its main finding. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Biologists who studied crows in a park found that the birds scolded some people and ignored others."
+        },
+        {
+          "id": "B",
+          "text": "After catching crows while wearing one mask, biologists walked by in that mask and others, and the birds attacked only the first."
+        },
+        {
+          "id": "C",
+          "text": "Biologists put on rubber masks, caught seven crows, tagged them, and later returned to the same park."
+        },
+        {
+          "id": "D",
+          "text": "Crows are able to tell people apart, and they may remember a person who has harmed them."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The goal has two parts. The answer says what the biologists did with the masks and how the crows acted.",
+      "rationales": {
+        "A": "The finding is here, but nothing says how the masks were used.",
+        "C": "This gives the method and leaves out what was found.",
+        "D": "This states an idea about crows with no method."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-wic-001",
       "skillId": "rw-words-in-context",
       "difficulty": "medium",
@@ -12884,7 +14605,7 @@
       "rationales": {
         "A": "“Pronounced” can describe a spoken word, but a wallpaper pattern is seen, not spoken.",
         "B": "Nothing in the text involves an official announcement about the pattern.",
-        "D": "The narrator says the curves “commit suicide” and end in “contradictions,” so the pattern does not seem carefully planned."
+        "D": "The narrator says that the pattern will “confuse the eye,” so it does not seem carefully planned."
       },
       "tests": [
         "psat89",
@@ -12898,7 +14619,7 @@
       "passage": {
         "id": "tp-p-gilman-yw-pronounced",
         "intro": "The following text is from Charlotte Perkins Gilman's 1892 short story “The Yellow Wallpaper.” The narrator describes the pattern of the wallpaper in her room.",
-        "text": "It is dull enough to confuse the eye in following, pronounced enough to constantly irritate and provoke study, and when you follow the lame uncertain curves for a little distance they suddenly commit suicide—plunge off at outrageous angles, destroy themselves in unheard of contradictions.",
+        "text": "One of those sprawling flamboyant patterns committing every artistic sin. It is dull enough to confuse the eye in following, pronounced enough to constantly irritate, and provoke study . . .",
         "source": {
           "author": "Charlotte Perkins Gilman",
           "title": "The Yellow Wallpaper",
@@ -13715,7 +15436,7 @@
       "passage": {
         "id": "tp-p-austen-truth",
         "intro": "The following text is from the opening of Jane Austen's 1813 novel Pride and Prejudice.",
-        "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.\n\nHowever little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered the rightful property of some one or other of their daughters.",
+        "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.\n\nHowever little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.",
         "source": {
           "author": "Jane Austen",
           "title": "Pride and Prejudice",
@@ -16269,7 +17990,7 @@
       "passage": {
         "id": "tp-p-gilman-yw-room",
         "intro": "The following text is from Charlotte Perkins Gilman's 1892 short story “The Yellow Wallpaper.”",
-        "text": "It is a big, airy room, the whole floor nearly, with windows that look all ways, and air and sunshine galore. It was nursery first and then playroom and gymnasium, I should judge; for the windows are barred for little children, and there are rings and things in the walls.",
+        "text": "It is a big, airy room, the whole floor nearly, with windows that look all ways, and air and sunshine galore. It was nursery first and then playground and gymnasium, I should judge; for the windows are barred for little children, and there are rings and things in the walls.",
         "source": {
           "author": "Charlotte Perkins Gilman",
           "title": "The Yellow Wallpaper",

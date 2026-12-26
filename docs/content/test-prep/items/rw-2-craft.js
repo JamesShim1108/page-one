@@ -36,7 +36,7 @@ export const items = [
     rationales: {
       A: "“Pronounced” can describe a spoken word, but a wallpaper pattern is seen, not spoken.",
       B: "Nothing in the text involves an official announcement about the pattern.",
-      D: "The narrator says the curves “commit suicide” and end in “contradictions,” so the pattern does not seem carefully planned.",
+      D: "The narrator says that the pattern will “confuse the eye,” so it does not seem carefully planned.",
     },
   },
   {

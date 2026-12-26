@@ -458,6 +458,49 @@ const twainInnocents = source(
 );
 const dickinson = source("Emily Dickinson", "Poems", 1890, "Roberts Brothers", 2678);
 
+const vorhies = government(
+  "Charles T. Vorhies and Walter P. Taylor",
+  "Life History of the Kangaroo Rat",
+  1922,
+  "U.S. Department of Agriculture",
+  17966,
+);
+const mech = government(
+  "L. David Mech and others",
+  "Ecological Studies of the Timber Wolf in Northeastern Minnesota",
+  1971,
+  "U.S. Forest Service",
+  37595,
+);
+const voyager = government(
+  "National Aeronautics and Space Administration",
+  "Voyager Encounters Jupiter",
+  1979,
+  "National Aeronautics and Space Administration",
+  55975,
+);
+const kisieleski = government(
+  "Walter E. Kisieleski and Renato Baserga",
+  "Radioisotopes and Life Processes",
+  1967,
+  "U.S. Atomic Energy Commission",
+  49334,
+);
+const george = government(
+  "Jean Craighead George",
+  "Everglades Wildguide",
+  1972,
+  "National Park Service",
+  54970,
+);
+const allen = government(
+  "Grenville F. Allen",
+  "The Forests of Mount Rainier National Park",
+  1916,
+  "U.S. Department of the Interior",
+  31994,
+);
+
 export const passages = [
   {
     id: "tp-p-muir-hitched",
@@ -588,7 +631,7 @@ export const passages = [
     id: "tp-p-austen-truth",
     intro:
       "The following text is from the opening of Jane Austen's 1813 novel Pride and Prejudice.",
-    text: "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.\n\nHowever little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered the rightful property of some one or other of their daughters.",
+    text: "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.\n\nHowever little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.",
     source: austen,
   },
   {
@@ -734,7 +777,7 @@ export const passages = [
     id: "tp-p-gilman-yw-fancy",
     intro:
       "The following text is from Charlotte Perkins Gilman's 1892 short story “The Yellow Wallpaper.”",
-    text: "Out of another I get a lovely view of the bay and a little private wharf belonging to the estate. There is a beautiful shaded lane that runs down there from the house. I always fancy I see people walking in these numerous paths and arbors, but John has cautioned me not to give way to fancy in the least. He says that with my imaginative power and habit of story-making, a nervous weakness like mine is sure to lead to all manner of excited fancies, and that I ought to use my will and good sense to check the tendency. So I try.",
+    text: "Out of another I get a lovely view of the bay and a little private wharf belonging to the estate. There is a beautiful shaded lane that runs down there from the house. I always fancy I see people walking in these numerous paths and arbors, but John has cautioned me not to give way to fancy in the least. He says that with my imaginative power and habit of story-making a nervous weakness like mine is sure to lead to all manner of excited fancies, and that I ought to use my will and good sense to check the tendency. So I try.",
     source: yellowWallpaper,
   },
   {
@@ -768,7 +811,7 @@ export const passages = [
     id: "tp-p-gilman-yw-pronounced",
     intro:
       "The following text is from Charlotte Perkins Gilman's 1892 short story “The Yellow Wallpaper.” The narrator describes the pattern of the wallpaper in her room.",
-    text: "It is dull enough to confuse the eye in following, pronounced enough to constantly irritate and provoke study, and when you follow the lame uncertain curves for a little distance they suddenly commit suicide—plunge off at outrageous angles, destroy themselves in unheard of contradictions.",
+    text: "One of those sprawling flamboyant patterns committing every artistic sin. It is dull enough to confuse the eye in following, pronounced enough to constantly irritate, and provoke study . . .",
     source: yellowWallpaper,
   },
   {
@@ -980,7 +1023,7 @@ export const passages = [
     id: "tp-p-gilman-yw-room",
     intro:
       "The following text is from Charlotte Perkins Gilman's 1892 short story “The Yellow Wallpaper.”",
-    text: "It is a big, airy room, the whole floor nearly, with windows that look all ways, and air and sunshine galore. It was nursery first and then playroom and gymnasium, I should judge; for the windows are barred for little children, and there are rings and things in the walls.",
+    text: "It is a big, airy room, the whole floor nearly, with windows that look all ways, and air and sunshine galore. It was nursery first and then playground and gymnasium, I should judge; for the windows are barred for little children, and there are rings and things in the walls.",
     source: yellowWallpaper,
   },
   {
@@ -2216,5 +2259,131 @@ export const passages = [
     id: "tp-p-nps-candles",
     text: "The candle, made of either tallow or bayberry wax, was the standard lighting device at Jamestown. Pine torches were often used out of doors, and rushlights and candlewood were undoubtedly used in the humbler dwellings during the very early years of the settlement. Candlesticks unearthed at Jamestown include a large brass pricket holder, one made of English sgraffito-ware, several incomplete earthenware holders, and parts of delftware candlesticks. Many fragments of brass and iron candlesticks, as well as a few candle snuffers, have also been recovered.",
     source: cotter,
+  },
+  {
+    id: "tp-p-krat-census",
+    intro:
+      "The following text is from Charles T. Vorhies and Walter P. Taylor’s 1922 government bulletin on the banner-tailed kangaroo rat, a desert animal that digs its den in a mound of earth.",
+    text: "One’s first impression of a well-occupied spectabilis area is that a large family must inhabit each den, but, as previously mentioned, we have gradually been compelled to shift from this conception to the idea of but a single animal to a mound, except when the young are present. Therefore a census of the adult kangaroo rat population can readily be made, simply by counting the mounds.",
+    source: vorhies,
+  },
+  {
+    id: "tp-p-krat-soil",
+    intro:
+      "Text 2 is from Charles T. Vorhies and Walter P. Taylor’s 1922 government bulletin on the kangaroo rat, a desert animal whose tunnels often fall in.",
+    text: "Since collapses are rather frequent during rainy seasons . . . the kangaroo rats, where abundant, as on the Range Reserve, may well be a factor in increasing soil porosity and fertility; for in the course of time they probably have succeeded in plowing and cultivating the whole surface layer of the soil.",
+    source: vorhies,
+  },
+  {
+    id: "tp-p-krat-drought",
+    intro:
+      "The following text is from Charles T. Vorhies and Walter P. Taylor’s 1922 government bulletin on the kangaroo rat, a small animal that eats and stores grass.",
+    text: "On the United States Range Reserve the food material appropriated by the kangaroo rat during good years is inappreciable. There is such an excess of forage grass produced that all the rodents together make very little difference. But with the periodic recurrence of lean years, when drought conditions are such that little or no grass grows, the effects of rodent damage not only become apparent, but may be a critical factor determining whether a given number of domestic animals can be grazed on the area.",
+    source: vorhies,
+  },
+  {
+    id: "tp-p-wolf-sharing",
+    intro:
+      "The following text is from L. David Mech and others’ 1971 study of wolves in Minnesota. A wolf’s “kill rate” is the number of deer killed in a period divided by the number of wolves.",
+    text: "It is significant that the pack of five wolves had a lower kill rate per wolf than did single wolves and pairs. This is explainable because the ability of wolves to kill deer during early 1969 was much greater than usual. Thus single wolves probably could kill deer just as easily as could packs, but they did not need to share them.",
+    source: mech,
+  },
+  {
+    id: "tp-p-wolf-surplus",
+    intro:
+      "The following text is from L. David Mech and others’ 1971 study of wolves in Minnesota. The authors are explaining why some wolves traveled farther each day after heavy snow fell.",
+    text: "For one thing, the wolves apparently did not need to spend so much time hunting as before. Because of the deep snow, the ability of wolves to capture deer increased, and the animals had a surplus of food. Perhaps under such conditions wolves may use more of their energy for traveling than for hunting.",
+    source: mech,
+  },
+  {
+    id: "tp-p-wolf-density",
+    intro:
+      "The following text is from L. David Mech and others’ 1971 study of wolves in Minnesota. The authors are comparing an earlier study, from 1948 to 1953, with their own.",
+    text: "The average “pack” size in the earlier years was 2.8, compared with 4.2 at present; thus pack sizes are significantly larger at present (95 percent level). This indicates that the population density from 1967 to 1969 may have been higher than from 1948 to 1953. This apparent change may be attributable to a reduction in snaring, trapping, and aerial hunting that took place between the two periods as a result of changes in State game regulations.",
+    source: mech,
+  },
+  {
+    id: "tp-p-io-volcanoes",
+    intro:
+      "The following text is from a 1979 report by the National Aeronautics and Space Administration (NASA). Two spacecraft, Voyager 1 and Voyager 2, had flown past Jupiter’s moon Io four months apart. Of the seven volcanoes that Voyager 2 could see, six were still active.",
+    text: "The giant volcano observed by Voyager 1 over the “hoofprint” region had become inactive. Scientists, therefore, believe that the satellite is undergoing continuous volcanic activity, making Io’s surface the most active in the solar system.",
+    source: voyager,
+  },
+  {
+    id: "tp-p-europa-crust",
+    intro:
+      "The following text is from a 1979 report by the National Aeronautics and Space Administration (NASA) on the moons of Jupiter.",
+    text: "Europa, approximately the same size and density as our Moon, is the brightest Galilean satellite. The surface displays a complex array of streaks, indicating that the crust has been fractured. In contrast to its icy neighbors Ganymede and Callisto, Europa has very few impact craters. The relative absence of features and low topography indicate that the crust is young and probably warm a few kilometers below the surface.",
+    source: voyager,
+  },
+  {
+    id: "tp-p-jupiter-storm",
+    intro:
+      "Text 2 is from a 1979 report by the National Aeronautics and Space Administration (NASA).",
+    text: "The Great Red Spot on Jupiter is a tremendous atmospheric storm, twice the size of Earth, that has been observed for centuries. The Great Red Spot rotates counterclockwise with one revolution every six days. Wind currents on the top flow east to west, and currents on the bottom flow west to east. This Voyager 1 picture shows the complex flow and turbulent patterns that result from the Great Red Spot’s interactions with these flows.",
+    source: voyager,
+  },
+  {
+    id: "tp-p-ball-red-spot",
+    intro:
+      "Text 1 is from Robert Ball’s 1885 book The Story of the Heavens. Ball is discussing the features that can be seen on the planet Jupiter.",
+    text: "If Jupiter were a solid, and if these features were engraved upon its surface, then it is perfectly clear that the time of rotation as found by any one spot must coincide precisely with the time yielded by any other spot; but this is not observed to be the case. In fact, it would be nearer the truth to say that each spot gives a special period of its own. Nor are the differences very minute. It has been found that the time in which the red spot (the latitude of which is about 25 deg. south) is carried round is five minutes longer than that required by some peculiar white marks near the equator.",
+    source: ballHeavens,
+  },
+  {
+    id: "tp-p-dna-marking",
+    intro:
+      "The following text is from Walter E. Kisieleski and Renato Baserga’s 1967 booklet on the study of cells.",
+    text: "Once we realize that a cell that is making new DNA (as most cells do) must divide to keep the amount of DNA per cell constant, it follows that a cell that is making DNA is one that is soon destined to divide. If we can now mark newly made DNA with a radioactive isotope, we can actually mark and thus identify cells that are preparing to divide.",
+    source: kisieleski,
+  },
+  {
+    id: "tp-p-glades-pine-fire",
+    intro:
+      "Text 2 is from Jean Craighead George’s 1972 handbook on the Everglades of Florida.",
+    text: "There is another condition essential to the survival of the pine forest in this region—fire. We usually think of fire as the enemy of forest vegetation; but that is not true here. The pines that grow in this part of Florida have a natural resistance to fire. Their thick, corky bark insulates their trunks from the flames. And strangely enough the fire actually seems to help with pine reproduction; it destroys competing vegetation and exposes the mineral soil seedlings need. If there has been a good cone crop, you will find an abundant growth of pine seedlings after a fire in the pinelands.",
+    source: george,
+  },
+  {
+    id: "tp-p-glades-hardwoods",
+    intro:
+      "Text 2 is from Jean Craighead George’s 1972 handbook on the Everglades of Florida.",
+    text: "What would happen if the pinelands were protected from fire? Examine a pine forest where there have been no recent fires. You will note that there are many small hardwood (broadleaved) trees growing in the shade of the pines. These hardwoods would eventually shade out the light-demanding pine seedlings, and take over as the old pines died off. But under normal conditions, lightning-caused fires sweep at fairly frequent intervals through the pineland. Since the hardwoods have little resistance to fire, they are pruned back.",
+    source: george,
+  },
+  {
+    id: "tp-p-glades-roads",
+    intro:
+      "The following text is from Jean Craighead George’s 1972 handbook on the Everglades of Florida. Fires had once swept often through the pine forests there.",
+    text: "With the opening up of south Florida for farming and industry, man’s works—particularly roads and canals—soon crisscrossed the region, forming barriers to the spread of the fires. Suppression of fire by farmers, lumbermen, and park managers also lessened their effect. Thus the hardwoods, which previously had been held back by fire, tended to replace the pines.",
+    source: george,
+  },
+  {
+    id: "tp-p-rainier-resin",
+    intro:
+      "Text 1 is from Grenville F. Allen’s 1916 booklet on the forests of Mount Rainier, in Washington State.",
+    text: "The bare white trunks of fire-killed amabilis and alpine firs bear witness to numerous fires which occurred from time to time before the regulations governing the park went into effect. The little resin pockets in the bark of these trees blaze fiercely for a short time and the heat separates the bark from the trunk. In this way the tree is killed, although the naked trunk is left untouched by fire. The destruction of the alpine forest in this way is often erroneously attributed to disease or to the depredations of insects.",
+    source: allen,
+  },
+  {
+    id: "tp-p-rainier-burning",
+    intro:
+      "Text 1 is from Grenville F. Allen’s 1916 booklet on the forests of Mount Rainier. The author is describing the Klickitat people, who came to the mountain each summer to hunt and to pick berries.",
+    text: "It was also their custom to systematically set out fires as they returned. Burning made the country better for the Indians. The fires kept down the brush and made it more accessible. Deer could be more easily seen and tracked and the huckleberry patches spread more widely over the hills.",
+    source: allen,
+  },
+  {
+    id: "tp-p-rainier-lightning",
+    intro:
+      "The following text is from Grenville F. Allen’s 1916 booklet on the forests of Mount Rainier.",
+    text: "No considerable part of the lower forests of the park has been burned. The principal danger is from lightning. However, few of the trees struck are ignited and these fires are usually extinguished by the rain. On account of the coolness of the air and its greater humidity the fire danger in the forests on the lower slopes of Mount Rainier seems much less than it is in corresponding situations in the main range of the Cascades.",
+    source: allen,
+  },
+  {
+    id: "tp-p-darwin-gardener",
+    intro:
+      "Text 1 is from Charles Darwin’s 1881 book on earthworms. “Mould” here means soil.",
+    text: "They periodically expose the mould to the air, and sift it so that no stones larger than the particles which they can swallow are left in it. They mingle the whole intimately together, like a gardener who prepares fine soil for his choicest plants.",
+    source: darwin,
   },
 ];
