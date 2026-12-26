@@ -1,4 +1,5 @@
-// Title and weighting follow the CED. Topics are added as they are written.
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
 
 export const unit = {
   schemaVersion: 1,
@@ -7,5 +8,44 @@ export const unit = {
   number: 5,
   title: "Land and Water Use",
   period: "AP Exam weighting 10–15%",
-  status: "soon",
+  status: "ready",
+  description:
+    "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+  quizzes: [
+    {
+      id: "apes-5-practice",
+      courseId: "apes",
+      unitId: "apes-5",
+      title: "Unit 5 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("5.1", [6]),
+        mix("5.2", [6]),
+        mix("5.3", [6]),
+        mix("5.4", [6]),
+        mix("5.5", [6]),
+        mix("5.6", [6]),
+        mix("5.7", [6]),
+        mix("5.8", [6]),
+        mix("5.9", [6]),
+        mix("5.10", [6]),
+        mix("5.11", [6]),
+        mix("5.12", [6]),
+        mix("5.13", [6]),
+        mix("5.14", [6]),
+        mix("5.15", [6]),
+        mix("5.16", [6]),
+        mix("5.17", [6]),
+        mix("5.1", [4]),
+        mix("5.3", [4]),
+        mix("5.5", [4]),
+        mix("5.7", [4]),
+        mix("5.9", [4]),
+        mix("5.11", [4]),
+        mix("5.13", [4]),
+        mix("5.15", [4]),
+        mix("5.17", [4]),
+      ],
+    },
+  ],
 };
