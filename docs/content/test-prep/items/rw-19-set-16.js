@@ -483,15 +483,15 @@ export const items = [
   boundary(
     "019",
     "easy",
-    "The oldest known pair of [_] dates from about 3,000 years ago and was found in a grave in western China, where dry sand had kept the wool from rotting.",
+    "One of the oldest known pairs of snow [_] was carved from walrus ivory by a hunter in Alaska, who wore it to protect the eyes from light reflected by the snow.",
     "C",
     [
-      ["trousers;", "The words after the blank are not a complete sentence."],
-      ["trousers", null],
-      ["trousers,", "A comma should not come between a subject and its verb."],
-      ["trousers:", "Nothing here is being introduced."],
+      ["goggles;", "The words after the blank are not a complete sentence."],
+      ["goggles", null],
+      ["goggles,", "A comma should not come between a subject and its verb."],
+      ["goggles:", "Nothing here is being introduced."],
     ],
-    "“The oldest known pair of trousers” is the subject, and “dates” is its verb. Nothing should separate them.",
+    "“One of the oldest known pairs of snow goggles” is the subject, and “was carved” is its verb. Nothing should separate them.",
   ),
   boundary(
     "020",
