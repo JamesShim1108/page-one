@@ -19371,6 +19371,1552 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-math-s19-001",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "If 4(2x − 3) − 3(x + 5) = 18, what is the value of 5x?",
+      "acceptedAnswers": [
+        "45"
+      ],
+      "explanation": "The left side is 8x − 12 − 3x − 15 = 5x − 27. So 5x = 18 + 27 = 45. There is no need to find x.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-002",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "−16"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "−4"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This is the value of a.",
+        "C": "The left side has −4a, so b has to be negative.",
+        "D": "This uses the −4 without multiplying it by a."
+      },
+      "stem": "In the equation a(3x − 4) = 12x + b, a and b are constants. The equation has infinitely many solutions. What is the value of b?",
+      "explanation": "Both sides have to be the same expression. From 3a = 12, a = 4. Then b = −4a = −16.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-003",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "Line p passes through the points (−3, 11) and (5, −5). Line q is perpendicular to line p. What is the slope of line q?",
+      "acceptedAnswers": [
+        "1/2",
+        ".5",
+        "0.5",
+        "0.50",
+        ".50",
+        "0.500",
+        ".500",
+        ".5000"
+      ],
+      "explanation": "The slope of p is (−5 − 11)/(5 − (−3)) = −16/8 = −2. The slope of a perpendicular line is the negative reciprocal, 1/2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-004",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(6, 0)"
+        },
+        {
+          "id": "B",
+          "text": "(10, 0)"
+        },
+        {
+          "id": "C",
+          "text": "(22/5, 0)"
+        },
+        {
+          "id": "D",
+          "text": "(38/5, 0)"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This is the x-intercept of line k.",
+        "B": "This moves the line 4 units to the right.",
+        "D": "This moves the line down 4 units and not up."
+      },
+      "stem": "In the xy-plane, line k has the equation 5x − 2y = 30. Line m is line k moved up 4 units. What is the x-intercept of line m?",
+      "explanation": "Line k is y = (5/2)x − 15. Moved up 4 units, it is y = (5/2)x − 11. When y = 0, x = 11(2/5) = 22/5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-005",
+      "skillId": "math-linear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "h(t) = 21 − 2t"
+        },
+        {
+          "id": "B",
+          "text": "h(t) = 25 − 2t"
+        },
+        {
+          "id": "C",
+          "text": "h(t) = 25 − 6t"
+        },
+        {
+          "id": "D",
+          "text": "h(t) = 27 − 3t"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "21 centimeters is its height two hours after it was lit.",
+        "C": "It lost 6 centimeters in three hours and not in one.",
+        "D": "This fits the first height and not the second."
+      },
+      "stem": "A candle is lit at noon. At 2 p.m., it is 21 centimeters tall, and at 5 p.m., it is 15 centimeters tall. If the candle burns at a constant rate, which function gives its height h(t), in centimeters, t hours after noon?",
+      "explanation": "The rate is (15 − 21)/3 = −2 centimeters each hour. Two hours before 2 p.m., the candle was 21 + 4 = 25 centimeters tall.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-006",
+      "skillId": "math-linear-functions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "For the linear function f, f(4) = 9 and f(9) − f(6) = 12. What is the value of f(1)?",
+      "acceptedAnswers": [
+        "-3"
+      ],
+      "explanation": "From x = 6 to x = 9, f goes up by 12, so the slope is 12/3 = 4. From x = 4 back to x = 1, f goes down by 3(4) = 12, so f(1) = 9 − 12 = −3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-007",
+      "skillId": "math-linear-systems",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "205"
+        },
+        {
+          "id": "B",
+          "text": "170"
+        },
+        {
+          "id": "C",
+          "text": "282"
+        },
+        {
+          "id": "D",
+          "text": "135"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the number of adult tickets.",
+        "B": "This assumes that half of the tickets were for students.",
+        "C": "This divides $3,950 by $14 and ignores the student price."
+      },
+      "stem": "A theater sold 340 tickets for a play. Adult tickets cost $14, and student tickets cost $8. The theater took in $3,950. How many student tickets were sold?",
+      "explanation": "If all 340 tickets were for adults, sales would be $4,760. That is $810 too much. Each student ticket lowers the total by $6, and 810/6 = 135.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-008",
+      "skillId": "math-linear-systems",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The system of equations 6x − 9y = 14 and kx + 15y = 7 has no solution, where k is a constant. What is the value of k?",
+      "acceptedAnswers": [
+        "-10"
+      ],
+      "explanation": "The lines have to be parallel, so k/6 = 15/(−9). This gives k = −10. The constants are not in the same ratio, so the lines do not coincide.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-009",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "m < 187.5"
+        },
+        {
+          "id": "B",
+          "text": "m > 187.5"
+        },
+        {
+          "id": "C",
+          "text": "m < 500"
+        },
+        {
+          "id": "D",
+          "text": "m < 312.5"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "With more minutes, the first plan costs more.",
+        "C": "This divides 40 by 0.08 and forgets the $25.",
+        "D": "This divides 25 by 0.08."
+      },
+      "stem": "A phone plan costs $25 a month plus $0.08 for each minute of calls. Another plan costs $40 a month with no charge for calls. For how many minutes of calls, m, does the first plan cost less than the second?",
+      "explanation": "25 + 0.08m < 40 gives 0.08m < 15, so m < 187.5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-010",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The point (4, b) is a solution to both y ≥ 3x − 7 and 2x + y ≤ 21, where b is an integer. How many possible values of b are there?",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "When x = 4, the first inequality gives b ≥ 5, and the second gives b ≤ 13. The integers from 5 to 13 number 13 − 5 + 1 = 9.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-011",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3xy(2x − 3y)²"
+        },
+        {
+          "id": "B",
+          "text": "3xy(4x − 9y)"
+        },
+        {
+          "id": "C",
+          "text": "3xy(2x + 3y)(2x − 3y)"
+        },
+        {
+          "id": "D",
+          "text": "(6xy − 9y)(2x² + 3y²)"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "Squaring would give a middle term, −36x²y².",
+        "B": "This leaves out one x and one y in the parentheses.",
+        "D": "Multiplied out, this gives four terms."
+      },
+      "stem": "Which expression is equivalent to 12x³y − 27xy³?",
+      "explanation": "Take out 3xy to get 3xy(4x² − 9y²). The part in parentheses is a difference of squares, (2x + 3y)(2x − 3y).",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-012",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x^(5/2)"
+        },
+        {
+          "id": "B",
+          "text": "x^(19/6)"
+        },
+        {
+          "id": "C",
+          "text": "x^(8/5)"
+        },
+        {
+          "id": "D",
+          "text": "x^(21/10)"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This multiplies the exponents 5/3 and 3/2.",
+        "C": "This adds the tops and adds the bottoms.",
+        "D": "This turns each fraction upside down before adding."
+      },
+      "stem": "For x > 0, which expression is equivalent to ∛(x⁵) · √(x³)?",
+      "explanation": "∛(x⁵) = x^(5/3), and √(x³) = x^(3/2). To multiply, add the exponents: 5/3 + 3/2 = 10/6 + 9/6 = 19/6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-013",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "What is the positive solution to (x − 5)² = 2x + 25?",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "explanation": "x² − 10x + 25 = 2x + 25, so x² − 12x = 0 and x(x − 12) = 0. The solutions are 0 and 12.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-014",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In the equation 2x² − 12x + c = 0, c is a constant. One solution is 4 more than the other. What is the value of c?",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "The solutions add up to 12/2 = 6. Two numbers that add up to 6 and differ by 4 are 1 and 5. Their product is c/2 = 5, so c = 10.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-015",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the least value of x² − 4x + 9.",
+        "B": "This is where the parabola meets the y-axis.",
+        "C": "This adds 9 and 9 where it should subtract."
+      },
+      "stem": "The graphs of y = x² − 4x + 9 and y = 2x + k meet at exactly one point, where k is a constant. What is the value of k?",
+      "explanation": "Set them equal: x² − 6x + (9 − k) = 0. For one solution, the discriminant is 0: 36 − 4(9 − k) = 0, so 9 − k = 9 and k = 0.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-016",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The time, in seconds, that the ball is in the air"
+        },
+        {
+          "id": "B",
+          "text": "The greatest height, in feet, of the ball"
+        },
+        {
+          "id": "C",
+          "text": "The height, in feet, from which the ball is thrown"
+        },
+        {
+          "id": "D",
+          "text": "The speed, in feet per second, at which the ball is thrown"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This would be a value of t when h is 0.",
+        "B": "The greatest height is h(2) = 69 feet.",
+        "D": "This is 64, the number that multiplies t."
+      },
+      "stem": "The function h(t) = −16t² + 64t + 5 gives the height, in feet, of a ball t seconds after it is thrown. What does the 5 represent?",
+      "explanation": "When t = 0, h(0) = 5. So the ball leaves the hand at a height of 5 feet.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-017",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The function g is defined by g(x) = a · bˣ, where a and b are positive constants. If g(2) = 12 and g(5) = 324, what is the value of g(3)?",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "explanation": "From x = 2 to x = 5, g is multiplied by b³ = 324/12 = 27, so b = 3. Then g(3) = 12(3) = 36.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-018",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "−4"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "The graph is centered on x = 2 and not on x = −2.",
+        "B": "This is the distance between the two points.",
+        "C": "This is the average of the two x-coordinates."
+      },
+      "stem": "The function f(x) = 3(x − 2)² − 48 is graphed in the xy-plane. What is the sum of the x-coordinates of the points where the graph crosses the x-axis?",
+      "explanation": "3(x − 2)² = 48 gives (x − 2)² = 16, so x = 6 or x = −2. Their sum is 4, which is twice 2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-019",
+      "skillId": "math-ratios-rates",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "144"
+        },
+        {
+          "id": "B",
+          "text": "384"
+        },
+        {
+          "id": "C",
+          "text": "432"
+        },
+        {
+          "id": "D",
+          "text": "80"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This multiplies the area on the map by 8/3 only once.",
+        "C": "This multiplies the area on the map by 8.",
+        "D": "This is the perimeter of the park, in kilometers."
+      },
+      "stem": "A map has a scale on which 3 centimeters represent 8 kilometers. A park on the map is a rectangle that is 6 centimeters by 9 centimeters. What is the area of the real park, in square kilometers?",
+      "explanation": "6 centimeters represent 16 kilometers, and 9 centimeters represent 24 kilometers. The area is 16 × 24 = 384 square kilometers.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-020",
+      "skillId": "math-ratios-rates",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A pump fills a tank at 18 liters per minute. How many cubic meters of water does it move in 2.5 hours? (1 cubic meter = 1,000 liters)",
+      "acceptedAnswers": [
+        "2.7",
+        "27/10"
+      ],
+      "explanation": "2.5 hours is 150 minutes, and 18(150) = 2,700 liters. Divide by 1,000 to get 2.7 cubic meters.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-021",
+      "skillId": "math-percentages",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "$87.98"
+        },
+        {
+          "id": "B",
+          "text": "$91.50"
+        },
+        {
+          "id": "C",
+          "text": "$90.00"
+        },
+        {
+          "id": "D",
+          "text": "$65.03"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This adds 15% of the sale price.",
+        "B": "This adds $15.",
+        "D": "This takes off another 15%."
+      },
+      "stem": "After a 15% discount, a jacket costs $76.50. What was the price before the discount?",
+      "explanation": "The sale price is 85% of the first price, so the first price is 76.50/0.85 = $90.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-022",
+      "skillId": "math-percentages",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The number of members in a club rose by 25% in one year and then fell by 40% the next year. At the end of the second year, it had 90 members. How many members did it have at the start?",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "explanation": "The start is multiplied by 1.25 and then by 0.60, which is 0.75 in all. So the start is 90/0.75 = 120.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-023",
+      "skillId": "math-one-variable-data",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "2.4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "rationales": {
+        "B": "This is the average of 0, 1, 2, 3, and 6.",
+        "C": "This is the middle of the second column.",
+        "D": "This is one of the two most common values and not the middle one."
+      },
+      "stem": "The table shows the number of books read by 15 students last month. What is the median number of books?",
+      "table": {
+        "title": "Books read by 15 students",
+        "data": "illustrative",
+        "columns": [
+          "Books",
+          "Number of students"
+        ],
+        "rows": [
+          [
+            "0",
+            "2"
+          ],
+          [
+            "1",
+            "4"
+          ],
+          [
+            "2",
+            "3"
+          ],
+          [
+            "3",
+            "4"
+          ],
+          [
+            "6",
+            "2"
+          ]
+        ]
+      },
+      "explanation": "With 15 students, the median is the 8th value in order. The first 6 students read 0 or 1 book, and the 7th, 8th, and 9th read 2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-024",
+      "skillId": "math-one-variable-data",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A class of 12 students has a mean score of 78, and a class of 18 students has a mean score of 83. What is the mean score of all 30 students?",
+      "acceptedAnswers": [
+        "81"
+      ],
+      "explanation": "The first class has 12(78) = 936 points, and the second has 18(83) = 1,494. The mean is 2,430/30 = 81. It is closer to 83 because that class is larger.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-025",
+      "skillId": "math-two-variable-data",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It is 1 centimeter less than predicted."
+        },
+        {
+          "id": "B",
+          "text": "It is 1 centimeter greater than predicted."
+        },
+        {
+          "id": "C",
+          "text": "It is 18 centimeters greater than predicted."
+        },
+        {
+          "id": "D",
+          "text": "It is 13 centimeters greater than predicted."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "29 is the prediction, and 30 is greater than 29.",
+        "C": "This subtracts only the 12.",
+        "D": "This subtracts only 3.4(5) = 17."
+      },
+      "stem": "The line of best fit for a scatterplot is y = 3.4x + 12, where x is the number of weeks since a seedling was planted and y is its height in centimeters. One seedling was 30 centimeters tall after 5 weeks. How does its height compare with the height that the line predicts?",
+      "explanation": "The line predicts 3.4(5) + 12 = 29 centimeters. The seedling was 30 − 29 = 1 centimeter taller.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-026",
+      "skillId": "math-two-variable-data",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Linear, because the value falls every year"
+        },
+        {
+          "id": "B",
+          "text": "Linear, because the value falls by $8,000 each year"
+        },
+        {
+          "id": "C",
+          "text": "Exponential, because the value falls by $6,400 each year"
+        },
+        {
+          "id": "D",
+          "text": "Exponential, because the value falls by 20% each year"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "A value can fall every year without falling by the same amount.",
+        "B": "It falls by $8,000 only in the first year.",
+        "C": "This is the drop in the second year only, and a constant drop would be linear."
+      },
+      "stem": "The table shows the value of a machine at the end of each year. Which kind of model fits the data best, and why?",
+      "table": {
+        "title": "Value of a machine",
+        "data": "illustrative",
+        "columns": [
+          "Year",
+          "Value"
+        ],
+        "rows": [
+          [
+            "0",
+            "$40,000"
+          ],
+          [
+            "1",
+            "$32,000"
+          ],
+          [
+            "2",
+            "$25,600"
+          ],
+          [
+            "3",
+            "$20,480"
+          ]
+        ]
+      },
+      "explanation": "32,000/40,000 = 0.8, and 25,600/32,000 = 0.8, and 20,480/25,600 = 0.8. Each value is 80% of the last one, so the model is exponential.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-027",
+      "skillId": "math-probability",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A box has 9 red pens, 6 blue pens, and some black pens. The probability of choosing a red pen at random is 3/8. How many black pens are in the box?",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "If 9 pens are 3/8 of the total, the total is 24. So there are 24 − 9 − 6 = 9 black pens.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-028",
+      "skillId": "math-probability",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "48/180"
+        },
+        {
+          "id": "B",
+          "text": "48/120"
+        },
+        {
+          "id": "C",
+          "text": "48/72"
+        },
+        {
+          "id": "D",
+          "text": "24/72"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This divides by all of the people and not only by those with a dog.",
+        "B": "This divides by the people with no cat.",
+        "D": "This is the probability that the person has a cat."
+      },
+      "stem": "The table shows the results of a survey of 180 people about pets. If a person who has a dog is chosen at random, what is the probability that the person does not have a cat?",
+      "table": {
+        "title": "Pets of 180 people",
+        "data": "illustrative",
+        "columns": [
+          "Group",
+          "Has a dog",
+          "No dog",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Has a cat",
+            "24",
+            "36",
+            "60"
+          ],
+          [
+            "No cat",
+            "48",
+            "72",
+            "120"
+          ],
+          [
+            "Total",
+            "72",
+            "108",
+            "180"
+          ]
+        ]
+      },
+      "explanation": "Only the 72 people with a dog count. Of these, 48 have no cat, so the probability is 48/72.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-029",
+      "skillId": "math-inference",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A biologist caught 60 fish at random in a lake, and 9 of them were trout. The lake has about 3,400 fish. Based on the sample, about how many trout are in the lake?",
+      "acceptedAnswers": [
+        "510"
+      ],
+      "explanation": "9/60 = 0.15 of the sample were trout. 15% of 3,400 is 510.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-030",
+      "skillId": "math-inference",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Group 2’s sample had a longer mean commute."
+        },
+        {
+          "id": "B",
+          "text": "Group 2’s sample was larger."
+        },
+        {
+          "id": "C",
+          "text": "Group 2’s sample was not chosen at random."
+        },
+        {
+          "id": "D",
+          "text": "Group 2’s sample came from a larger city."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The size of the mean does not set the margin of error.",
+        "C": "Both samples were random, and a poor method would not make an estimate more precise.",
+        "D": "Both samples came from the same city."
+      },
+      "stem": "Two groups each took a random sample from the same city to estimate the mean commute. Group 1 found a mean of 27 minutes with a margin of error of 5 minutes. Group 2 found a mean of 29 minutes with a margin of error of 2 minutes. Which is the most likely reason for the smaller margin of error?",
+      "explanation": "Other things being equal, a larger random sample gives a smaller margin of error.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-031",
+      "skillId": "math-statistical-claims",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The first 100 workers who answer an email"
+        },
+        {
+          "id": "B",
+          "text": "All of the workers in the largest office"
+        },
+        {
+          "id": "C",
+          "text": "100 workers chosen by the managers"
+        },
+        {
+          "id": "D",
+          "text": "100 workers chosen at random from a list of all workers"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "People with strong opinions are more likely to answer quickly.",
+        "B": "Workers in the other three offices may feel differently.",
+        "C": "Managers might choose people who agree with them."
+      },
+      "stem": "A company wants to know whether its workers like a new schedule. It has 2,000 workers in four offices. Which sample would best represent all of the workers?",
+      "explanation": "With a random choice from the whole list, every worker has the same chance of being asked.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-032",
+      "skillId": "math-statistical-claims",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The medicine caused longer sleep in people like the volunteers."
+        },
+        {
+          "id": "B",
+          "text": "The medicine will cause longer sleep in all adults."
+        },
+        {
+          "id": "C",
+          "text": "The medicine is linked to longer sleep, but nothing can be said about cause."
+        },
+        {
+          "id": "D",
+          "text": "Everyone who took the medicine slept longer than everyone who did not."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "The volunteers were not a random sample of all adults.",
+        "C": "People were assigned at random, so a claim about cause is reasonable.",
+        "D": "The result is about averages."
+      },
+      "stem": "Researchers asked for volunteers at one hospital and assigned 200 of them at random to take a new medicine or a pill with no medicine. After a month, those who took the medicine slept longer, on average, and the difference was too large to be explained by chance. Which conclusion is best supported?",
+      "explanation": "Random assignment supports a claim about cause. Because the people were volunteers at one hospital, the claim holds only for people like them.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-033",
+      "skillId": "math-area-volume",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A rectangular box has a volume of 540 cubic inches. Its length is 15 inches, and its width is 9 inches. What is the total surface area of the box, in square inches?",
+      "acceptedAnswers": [
+        "462"
+      ],
+      "explanation": "The height is 540/(15 × 9) = 4 inches. The surface area is 2(135 + 60 + 36) = 462 square inches.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-034",
+      "skillId": "math-area-volume",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It is the same."
+        },
+        {
+          "id": "B",
+          "text": "It is half as large."
+        },
+        {
+          "id": "C",
+          "text": "It is twice as large."
+        },
+        {
+          "id": "D",
+          "text": "It is four times as large."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The radius is squared, so doubling it does more than the smaller height undoes.",
+        "B": "This counts the change in the height but not the change in the radius.",
+        "D": "This counts the change in the radius but not the change in the height."
+      },
+      "stem": "A cylinder has a radius of r and a height of h. If the radius is doubled and the height is cut in half, how does the volume of the new cylinder compare with the volume of the first one?",
+      "explanation": "The new volume is π(2r)²(h/2) = π(4r²)(h/2) = 2πr²h, which is twice the first one.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-035",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The equation of a circle in the xy-plane is x² + y² − 10x + 6y = 15. What is the radius of the circle?",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "Complete the squares: (x − 5)² + (y + 3)² = 15 + 25 + 9 = 49. The radius is √49 = 7.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-036",
+      "skillId": "math-circles",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "28.8π"
+        },
+        {
+          "id": "B",
+          "text": "207.36π"
+        },
+        {
+          "id": "C",
+          "text": "829.44π"
+        },
+        {
+          "id": "D",
+          "text": "43.2π"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This is the circumference and not the area.",
+        "C": "This squares the diameter and not the radius.",
+        "D": "This is the area of the sector and not of the whole circle."
+      },
+      "stem": "In a circle with center O, minor arc AB has a length of 6π, and the measure of angle AOB is 75°. What is the area of the circle?",
+      "explanation": "The arc is 75/360 of the circumference, so the circumference is 6π(360/75) = 28.8π. The radius is 14.4, and the area is π(14.4)² = 207.36π.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-037",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The measures of the angles of a triangle are in the ratio 2 : 3 : 7. What is the difference, in degrees, between the largest angle and the smallest angle?",
+      "acceptedAnswers": [
+        "75"
+      ],
+      "explanation": "The parts add up to 12, so one part is 180/12 = 15°. The difference is 7 − 2 = 5 parts, or 75°.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-038",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "70"
+        },
+        {
+          "id": "B",
+          "text": "63"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "175"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This multiplies the area by the scale, 5/2, and does not square it.",
+        "B": "This uses 12/8 as the scale, but DB is not a side of triangle ABC.",
+        "C": "This multiplies by 12/8 only once."
+      },
+      "stem": "In triangle ABC, point D is on side AB, and point E is on side AC, so that DE is parallel to BC. AD = 8, DB = 12, and the area of triangle ADE is 28. What is the area of triangle ABC?",
+      "explanation": "Triangle ADE is similar to triangle ABC, with a scale of AB/AD = 20/8 = 5/2. Areas grow by the square of the scale: 28(25/4) = 175.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-039",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A ladder that is 25 feet long leans against a wall. Its foot is 7 feet from the wall. How high up the wall, in feet, does the ladder reach?",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "explanation": "The ladder is the hypotenuse, so the height is √(25² − 7²) = √576 = 24 feet.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-040",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "27"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is the length of side XZ, next to angle X.",
+        "B": "This is 51 − 24.",
+        "D": "This is the matching side of a triangle with a hypotenuse of 17."
+      },
+      "stem": "In right triangle XYZ, angle Z is the right angle, and cos X = 8/17. The length of side XY is 51. What is the length of side YZ?",
+      "explanation": "XZ = 51(8/17) = 24. Then YZ = √(51² − 24²) = √2,025 = 45. This is an 8-15-17 triangle made 3 times as large.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-041",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A(m) = 2,000(1.06)^(12m)"
+        },
+        {
+          "id": "B",
+          "text": "A(m) = 2,000(1.06)^(m/12)"
+        },
+        {
+          "id": "C",
+          "text": "A(m) = 2,000(1.005)^(m/12)"
+        },
+        {
+          "id": "D",
+          "text": "A(m) = 2,000 + 120(m/12)"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This would add interest 12 times each month.",
+        "C": "This uses the rate for one month but the number of years.",
+        "D": "This adds $120 each year and does not pay interest on interest."
+      },
+      "stem": "A bank account earns 6% interest a year, added once a year. An amount of $2,000 is placed in the account, and nothing else is added or taken out. Which function gives the amount A(m), in dollars, after m months, where m is a multiple of 12?",
+      "explanation": "There are m/12 years in m months. Each year multiplies the amount by 1.06.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-042",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The expression (3x − 5)(x + a) can be written as 3x² + 7x − b, where a and b are constants. What is the value of b?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "explanation": "The x terms give 3a − 5 = 7, so a = 4. The constant term is −5(4) = −20, so b = 20.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-043",
+      "skillId": "math-statistical-claims",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In a random sample of 800 adults in a state, 44% said that they exercise each day. The margin of error is 3.5 percentage points. The state has 5,000,000 adults. Based on the result, what is the smallest number of adults in the state, in thousands, that is likely to exercise each day?",
+      "acceptedAnswers": [
+        "2025"
+      ],
+      "explanation": "The likely range is from 40.5% to 47.5%. 40.5% of 5,000,000 is 2,025,000, or 2,025 thousand.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s19-044",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(x − 2)² + (y − 2)² = 100"
+        },
+        {
+          "id": "B",
+          "text": "(x + 2)² + (y + 2)² = 25"
+        },
+        {
+          "id": "C",
+          "text": "(x − 4)² + (y − 4)² = 25"
+        },
+        {
+          "id": "D",
+          "text": "(x − 2)² + (y − 2)² = 25"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "10 is the length of the diameter, and the radius is 5.",
+        "B": "The center is (2, 2), so the signs should be minus.",
+        "C": "This adds the coordinates and does not divide by 2."
+      },
+      "stem": "Points (−2, 5) and (6, −1) are the ends of a diameter of a circle in the xy-plane. What is the equation of the circle?",
+      "explanation": "The center is the midpoint, (2, 2). The distance from (2, 2) to (6, −1) is √(16 + 9) = 5, so r² = 25.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-math-s2-001",
       "skillId": "math-linear-functions",
       "difficulty": "medium",

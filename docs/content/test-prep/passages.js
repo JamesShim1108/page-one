@@ -537,6 +537,56 @@ const lincolnPapers = source(
   2658,
 );
 
+const pinchot = source(
+  "Gifford Pinchot",
+  "The Fight for Conservation",
+  1910,
+  "Doubleday, Page & Co.",
+  11238,
+);
+const keller = source(
+  "Helen Keller",
+  "The Story of My Life",
+  1903,
+  "Doubleday, Page & Co.",
+  2397,
+);
+const chestertonTrifles = source(
+  "G. K. Chesterton",
+  "Tremendous Trifles",
+  1909,
+  "Methuen",
+  8092,
+);
+const catherLark = source(
+  "Willa Cather",
+  "The Song of the Lark",
+  1915,
+  "Houghton Mifflin",
+  44,
+);
+const roosevelt = source(
+  "Theodore Roosevelt",
+  "A Book-Lover’s Holidays in the Open",
+  1916,
+  "Charles Scribner’s Sons",
+  34135,
+);
+const muirParks = source(
+  "John Muir",
+  "Our National Parks",
+  1901,
+  "Houghton Mifflin",
+  60929,
+);
+const grahame = source(
+  "Kenneth Grahame",
+  "The Wind in the Willows",
+  1908,
+  "Methuen",
+  289,
+);
+
 export const passages = [
   {
     id: "tp-p-muir-hitched",
@@ -2540,5 +2590,170 @@ export const passages = [
       "The following text is from Henry David Thoreau's 1854 book Walden. Rodgers was a well-known maker of knives.",
     text: "How could youths better learn to live than by at once trying the experiment of living? Methinks this would exercise their minds as much as mathematics. . . . Which would have advanced the most at the end of a month—the boy who had made his own jackknife from the ore which he had dug and smelted, reading as much as would be necessary for this—or the boy who had attended the lectures on metallurgy at the Institute in the meanwhile, and had received a Rodgers' penknife from his father?",
     source: thoreau,
+  },
+  {
+    id: "tp-p-pinchot-simple",
+    intro:
+      "The following text is from Gifford Pinchot’s 1910 book The Fight for Conservation. Pinchot was the first head of the United States Forest Service.",
+    text: "The principles which the word Conservation has come to embody are not many, and they are exceedingly simple. I have had occasion to say a good many times that no other great movement, has ever achieved such progress in so short a time, or made itself felt in so many directions with such vigor and effectiveness, as the movement for the conservation of natural resources.",
+    source: pinchot,
+  },
+  {
+    id: "tp-p-pinchot-oil",
+    intro:
+      "The following text is from Gifford Pinchot’s 1910 book The Fight for Conservation. Pinchot was the first head of the United States Forest Service.",
+    text: "Many oil and gas fields, as in Pennsylvania, West Virginia, and the Mississippi Valley, have already failed, yet vast amounts of gas continue to be poured into the air and great quantities of oil into the streams. Cases are known in which great volumes of oil were systematically burned in order to get rid of it.",
+    source: pinchot,
+  },
+  {
+    id: "tp-p-pinchot-plan",
+    intro:
+      "The following text is from Gifford Pinchot’s 1910 book The Fight for Conservation. Pinchot was the first head of the United States Forest Service.",
+    text: "A progressive plan for the development of our waterways is essential. Pending the completion of that plan, which should neither be weakened by excessive haste nor drowned in excessive deliberation, work should proceed at once on some of the greater projects which we know already will be essential under any plan that may be devised. First and foremost of these by unanimous consent is the improvement of the Mississippi River.",
+    source: pinchot,
+  },
+  {
+    id: "tp-p-pinchot-water",
+    intro:
+      "The following text is from Gifford Pinchot’s 1910 book The Fight for Conservation. Pinchot argues that companies should not own the power of public rivers.",
+    text: "There is no reason why the water-power interests should be given the people’s property freely and forever except that they would like to have it that way. I suspect that the mere wishes of the special interests, although they have been the mainspring of much public action for many years, have begun to lose their compelling power. A good way to begin to regulate corporations would be to stop them from regulating us.",
+    source: pinchot,
+  },
+  {
+    id: "tp-p-pinchot-many",
+    intro:
+      "The following text is from Gifford Pinchot’s 1910 book The Fight for Conservation. Pinchot was the first head of the United States Forest Service.",
+    text: "In addition to the principles of development and preservation of our resources there is a third principle. It is this: The natural resources must be developed and preserved for the benefit of the many, and not merely for the profit of a few.",
+    source: pinchot,
+  },
+  {
+    id: "tp-p-pinchot-timber",
+    intro:
+      "The following text is from Gifford Pinchot’s 1910 book The Fight for Conservation. Pinchot has said that the National Forests hold about twenty percent of the country’s timber land.",
+    text: "But it needs no argument to prove that this comparatively small area will be insufficient to meet the demand which is now exhausting an area four times as great, or to prevent the suffering I have described. Measures of greater vigor are imperatively required.",
+    source: pinchot,
+  },
+  {
+    id: "tp-p-keller-drawbacks",
+    intro:
+      "The following text is from Helen Keller’s 1903 autobiography The Story of My Life. Keller, who could neither see nor hear, is describing her first year at a school for girls. Miss Sullivan was her teacher and companion.",
+    text: "In spite, however, of these advantages, there were serious drawbacks to my progress. Miss Sullivan could not spell out in my hand all that the books required, and it was very difficult to have textbooks embossed in time to be of use to me, although my friends in London and Philadelphia were willing to hasten the work. For a while, indeed, I had to copy my Latin in braille, so that I could recite with the other girls. My instructors soon became sufficiently familiar with my imperfect speech to answer my questions readily and correct mistakes.",
+    source: keller,
+  },
+  {
+    id: "tp-p-keller-silence",
+    intro:
+      "The following text is from Helen Keller’s 1903 autobiography The Story of My Life. An illness has just left Keller, who was not yet two years old, unable to see or hear.",
+    text: "But I was too young to realize what had happened. When I awoke and found that all was dark and still, I suppose I thought it was night, and I must have wondered why day was so long coming. Gradually, however, I got used to the silence and darkness that surrounded me, and forgot that it had ever been day.",
+    source: keller,
+  },
+  {
+    id: "tp-p-keller-newspapers",
+    intro:
+      "The following text is from Helen Keller’s 1903 autobiography The Story of My Life. Keller became blind and deaf before she was two years old.",
+    text: "My earliest distinct recollection of my father is making my way through great drifts of newspapers to his side and finding him alone, holding a sheet of paper before his face. I was greatly puzzled to know what he was doing. I imitated this action, even wearing his spectacles, thinking they might help solve the mystery. But I did not find out the secret for several years. Then I learned what those papers were, and that my father edited one of them.",
+    source: keller,
+  },
+  {
+    id: "tp-p-chesterton-toy",
+    intro:
+      "The following text is from G. K. Chesterton’s 1909 book Tremendous Trifles. Chesterton, a well-known writer, has been building a toy theater out of cardboard.",
+    text: "But though I have worked much harder at the toy theatre than I ever worked at any tale or article, I cannot finish it; the work seems too heavy for me. I have to break off and betake myself to lighter employments; such as the biographies of great men.",
+    source: chestertonTrifles,
+  },
+  {
+    id: "tp-p-chesterton-jury",
+    intro:
+      "The following text is from G. K. Chesterton’s 1909 book Tremendous Trifles. Chesterton is writing about judges, lawyers, and police officers, who see trials every day.",
+    text: "Strictly they do not see the prisoner in the dock; all they see is the usual man in the usual place. They do not see the awful court of judgment; they only see their own workshop. Therefore, the instinct of Christian civilisation has most wisely declared that into their judgments there shall upon every occasion be infused fresh blood and fresh thoughts from the streets.",
+    source: chestertonTrifles,
+  },
+  {
+    id: "tp-p-lark-gesture",
+    intro:
+      "The following text is from Willa Cather’s 1915 novel The Song of the Lark. Dr. Archie is a physician in a small town in Colorado.",
+    text: "One July night, when the moon was full, Dr. Archie was coming up from the depot, restless and discontented, wishing there were something to do. He carried his straw hat in his hand, and kept brushing his hair back from his forehead with a purposeless, unsatisfied gesture.",
+    source: catherLark,
+  },
+  {
+    id: "tp-p-lark-jewelry",
+    intro:
+      "The following text is from Willa Cather’s 1915 novel The Song of the Lark. Thea is a girl in a small town in Colorado.",
+    text: "Thea had a curious passion for jewelry. She wanted every shining stone she saw, and in summer she was always going off into the sand hills to hunt for crystals and agates and bits of pink chalcedony. She had two cigar boxes full of stones that she had found or traded for, and she imagined that they were of enormous value. She was always planning how she would have them set.",
+    source: catherLark,
+  },
+  {
+    id: "tp-p-roosevelt-ending",
+    intro:
+      "The following text is from Theodore Roosevelt’s 1916 book A Book-Lover’s Holidays in the Open. Critics, he has said, look down on readers who want a happy ending.",
+    text: "Now, in really great books—in an epic like Milton’s, in dramas like those of AEschylus and Sophocles—I am entirely willing to accept and even demand tragedy, and also in some poetry that cannot be called great, but not in good, readable novels, of sufficient length to enable me to get interested in the hero and heroine!",
+    source: roosevelt,
+  },
+  {
+    id: "tp-p-roosevelt-reserves",
+    intro:
+      "The following text is from Theodore Roosevelt’s 1916 book A Book-Lover’s Holidays in the Open.",
+    text: "The preservation of game and of wild life generally—aside from the noxious species—on these reserves is of incalculable benefit to the people as a whole. As the game increases in these national refuges and nurseries it overflows into the surrounding country. Very wealthy men can have private game-preserves of their own. But the average man of small or moderate means can enjoy the vigorous pastime of the chase, and indeed can enjoy wild nature, only if there are good general laws, properly enforced, for the preservation of the game and wild life, and if, furthermore, there are big parks or reserves provided for the use of all our people, like those of the Yellowstone, the Yosemite, and the Colorado.",
+    source: roosevelt,
+  },
+  {
+    id: "tp-p-roosevelt-lake",
+    intro:
+      "The following text is from Theodore Roosevelt’s 1916 book A Book-Lover’s Holidays in the Open. Roosevelt is traveling through the mountains between Chile and Argentina.",
+    text: "At Nahuel Huapi we were met by a little lake steamer, on which we spent the next four hours. The lake is of bold and irregular outline, with many deep bays, and with mountain walls standing as promontories between the bays. For a couple of hours the scenery was as beautiful as it had been during any part of the two days, especially when we looked back at the mass of snow-shrouded peaks.",
+    source: roosevelt,
+  },
+  {
+    id: "tp-p-muir-words",
+    intro:
+      "The following text is from John Muir’s 1901 book Our National Parks. Muir has been describing Yosemite National Park.",
+    text: "But to get all this into words is a hopeless task. The leanest sketch of each feature would need a whole chapter. Nor would any amount of space, however industriously scribbled, be of much avail. To defrauded town toilers, parks in magazine articles are like pictures of bread to the hungry. I can write only hints to incite good wanderers to come to the feast.",
+    source: muirParks,
+  },
+  {
+    id: "tp-p-muir-fool",
+    intro: "The following text is from John Muir’s 1901 book Our National Parks.",
+    text: "Any fool can destroy trees. They cannot run away; and if they could, they would still be destroyed,—chased and hunted down as long as fun or a dollar could be got out of their bark hides, branching horns, or magnificent bole backbones. Few that fell trees plant them; nor would planting avail much towards getting back anything like the noble primeval forests.",
+    source: muirParks,
+  },
+  {
+    id: "tp-p-willows-boat",
+    intro:
+      "The following text is from Kenneth Grahame’s 1908 novel The Wind in the Willows. The Mole has never seen a river before today.",
+    text: "The Rat said nothing, but stooped and unfastened a rope and hauled on it; then lightly stepped into a little boat which the Mole had not observed. It was painted blue outside and white within, and was just the size for two animals; and the Mole’s whole heart went out to it at once, even though he did not yet fully understand its uses.",
+    source: grahame,
+  },
+  {
+    id: "tp-p-willows-winter",
+    intro:
+      "The following text is from Kenneth Grahame’s 1908 novel The Wind in the Willows.",
+    text: "In the winter time the Rat slept a great deal, retiring early and rising late. During his short day he sometimes scribbled poetry or did other small domestic jobs about the house; and, of course, there were always animals dropping in for a chat, and consequently there was a good deal of story-telling and comparing notes on the past summer and all its doings.",
+    source: grahame,
+  },
+  {
+    id: "tp-p-keller-father",
+    intro:
+      "The following text is from Helen Keller’s 1903 autobiography The Story of My Life. Keller became blind and deaf before she was two years old.",
+    text: "My father was most loving and indulgent, devoted to his home, seldom leaving us, except in the hunting season. He was a great hunter, I have been told, and a celebrated shot. Next to his family he loved his dogs and gun. His hospitality was great, almost to a fault, and he seldom came home without bringing a guest. His special pride was the big garden where, it was said, he raised the finest watermelons and strawberries in the county; and to me he brought the first ripe grapes and the choicest berries. I remember his caressing touch as he led me from tree to tree, from vine to vine, and his eager delight in whatever pleased me.",
+    source: keller,
+  },
+  {
+    id: "tp-p-keller-snow",
+    intro:
+      "The following text is from Helen Keller’s 1903 autobiography The Story of My Life. Keller, who was blind and deaf, is visiting a village in New England.",
+    text: "Then came a day when the chill air portended a snowstorm. We rushed out-of-doors to feel the first few tiny flakes descending. Hour by hour the flakes dropped silently, softly from their airy height to the earth, and the country became more and more level. A snowy night closed upon the world, and in the morning one could scarcely recognize a feature of the landscape. All the roads were hidden, not a single landmark was visible, only a waste of snow with trees rising out of it.",
+    source: keller,
+  },
+  {
+    id: "tp-p-chesterton-train",
+    intro: "The following text is from G. K. Chesterton’s 1909 book Tremendous Trifles.",
+    text: "I remember seeing a crowd of factory girls getting into an empty train at a wayside country station. There were about twenty of them; they all got into one carriage; and they left all the rest of the train entirely empty. That is the real love of humanity. That is the definite pleasure in the immediate proximity of one’s own kind. Only this coarse, rank, real love of men seems to be entirely lacking in those who propose the love of humanity as a substitute for all other love; honourable, rationalistic idealists.",
+    source: chestertonTrifles,
+  },
+  {
+    id: "tp-p-muir-bear",
+    intro: "The following text is from John Muir’s 1901 book Our National Parks.",
+    text: "The Sierra bear, brown or gray, the sequoia of the animals, tramps over all the park, though few travelers have the pleasure of seeing him. On he fares through the majestic forests and cañons, facing all sorts of weather, rejoicing in his strength, everywhere at home, harmonizing with the trees and rocks and shaggy chaparral. Happy fellow! his lines have fallen in pleasant places,—lily gardens in silver-fir forests, miles of bushes in endless variety and exuberance of bloom over hill-waves and valleys and along the banks of streams, cañons full of music and waterfalls, parks fair as Eden,—places in which one might expect to meet angels rather than bears.",
+    source: muirParks,
   },
 ];
