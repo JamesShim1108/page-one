@@ -95,6 +95,25 @@ const kit = courseKit({
     6.9: "Integrating Using Substitution",
     "6.10": "Integrating Functions Using Long Division and Completing the Square",
     6.14: "Selecting Techniques for Antidifferentiation",
+    7.1: "Modeling Situations with Differential Equations",
+    7.2: "Verifying Solutions for Differential Equations",
+    7.3: "Sketching Slope Fields",
+    7.4: "Reasoning Using Slope Fields",
+    7.6: "Finding General Solutions Using Separation of Variables",
+    7.7: "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+    7.8: "Exponential Models with Differential Equations",
+    8.1: "Finding the Average Value of a Function on an Interval",
+    8.2: "Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
+    8.3: "Using Accumulation Functions and Definite Integrals in Applied Contexts",
+    8.4: "Finding the Area Between Curves Expressed as Functions of x",
+    8.5: "Finding the Area Between Curves Expressed as Functions of y",
+    8.6: "Finding the Area Between Curves That Intersect at More Than Two Points",
+    8.7: "Volumes with Cross Sections: Squares and Rectangles",
+    8.8: "Volumes with Cross Sections: Triangles and Semicircles",
+    8.9: "Volume with Disc Method: Revolving Around the x- or y-Axis",
+    "8.10": "Volume with Disc Method: Revolving Around Other Axes",
+    8.11: "Volume with Washer Method: Revolving Around the x- or y-Axis",
+    8.12: "Volume with Washer Method: Revolving Around Other Axes",
   },
   frqStyle,
   skills,
@@ -108,4 +127,41 @@ export const graph = (caption, alt, x, y, drawing) => ({
   alt,
   window: { x, y },
   ...drawing,
+});
+
+// A slope field. slope(x, y) gives the slope at each point of the grid, and every segment
+// is drawn with the same length on the page. Undefined slopes are left out, and a
+// vertical slope can be given as Infinity.
+export const slopeField = (caption, alt, slope, x, y, drawing = {}) => {
+  const { step = 1, ...rest } = drawing;
+  const width = 392 / (x[1] - x[0]);
+  const height = ((rest.height || 300) - 40) / (y[1] - y[0]);
+  const half = 0.36 * step * Math.min(width, height);
+  const round = (value) => Math.round(value * 1000) / 1000;
+  const segments = [];
+  for (let a = Math.ceil(x[0] / step) * step; a <= x[1]; a += step)
+    for (let b = Math.ceil(y[0] / step) * step; b <= y[1]; b += step) {
+      const rise = slope(a, b);
+      if (Number.isNaN(rise)) continue;
+      const angle = Math.atan2(rise * height, width);
+      const dx = (half * Math.cos(angle)) / width;
+      const dy = (half * Math.sin(angle)) / height;
+      segments.push({
+        from: [round(a - dx), round(b - dy)],
+        to: [round(a + dx), round(b + dy)],
+      });
+    }
+  return graph(caption, alt, x, y, {
+    interactive: false,
+    ...rest,
+    segments: [...segments, ...(rest.segments || [])],
+  });
+};
+
+export const image = (assetId, alt, caption, look) => ({
+  type: "image",
+  assetId: `calcab-${assetId}`,
+  alt,
+  caption,
+  ...(look ? { look: { ask: look[0], answer: look[1] } } : {}),
 });

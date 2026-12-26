@@ -1,0 +1,535 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-8",
+    "courseId": "calcab",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "quizzes": [
+      {
+        "id": "calcab-8-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-5",
+            "questionIds": [
+              "calcab-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-6",
+            "questionIds": [
+              "calcab-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-8",
+            "questionIds": [
+              "calcab-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-10",
+            "questionIds": [
+              "calcab-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcab-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcab-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcab-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcab-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcab-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcab-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcab-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcab-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcab-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-8-1",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-8-2",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 2,
+    "code": "8.2",
+    "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Walk ten steps forward and ten steps back. Your displacement is zero, and your feet know better."
+  },
+  "framework": null,
+  "contentRevision": "ead6120b02118611",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-8-2",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 2,
+    "code": "8.2",
+    "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-8-2-displacement",
+        "topicId": "calcab-8-2",
+        "term": "Displacement",
+        "definition": "The change in position: final position minus starting position."
+      },
+      {
+        "id": "calcab-8-2-total-distance",
+        "topicId": "calcab-8-2",
+        "term": "Total distance",
+        "definition": "The length of the whole path, found by integrating the speed."
+      },
+      {
+        "id": "calcab-8-2-speed",
+        "topicId": "calcab-8-2",
+        "term": "Speed",
+        "definition": "The absolute value of the velocity."
+      }
+    ],
+    "sections": [
+      {
+        "id": "displacement",
+        "title": "Displacement",
+        "conceptTitle": "Displacement",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The integral of velocity from a to b is the change in position. Motion to the right counts as positive, and motion to the left as negative, so they can cancel."
+          },
+          {
+            "type": "table",
+            "caption": "Going down and going up",
+            "columns": [
+              "From",
+              "To",
+              "How"
+            ],
+            "rows": [
+              [
+                "position x(t)",
+                "velocity v(t)",
+                "differentiate"
+              ],
+              [
+                "velocity v(t)",
+                "acceleration a(t)",
+                "differentiate"
+              ],
+              [
+                "acceleration a(t)",
+                "change in velocity",
+                "integrate"
+              ],
+              [
+                "velocity v(t)",
+                "change in position",
+                "integrate"
+              ],
+              [
+                "speed |v(t)|",
+                "total distance",
+                "integrate"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "∫ v dt is the change in position."
+      },
+      {
+        "id": "distance",
+        "title": "Distance",
+        "conceptTitle": "Distance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For distance, nothing may cancel. Integrate |v(t)|, the speed."
+          },
+          {
+            "type": "graph",
+            "caption": "v(t) = 2t − 6 for 0 ≤ t ≤ 5",
+            "alt": "A line that rises from (0, −6) to (5, 4) and crosses the t-axis at t = 3. The triangle below the axis, from 0 to 3, is shaded in one color, and the triangle above the axis, from 3 to 5, in another.",
+            "window": {
+              "x": [
+                -0.4,
+                5.6
+              ],
+              "y": [
+                -7,
+                5
+              ]
+            },
+            "height": 270,
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "axisLabels": {
+              "x": "t",
+              "y": "v"
+            },
+            "interactive": false,
+            "regions": [
+              {
+                "expr": "2x - 6",
+                "from": 0,
+                "to": 3,
+                "color": 3
+              },
+              {
+                "expr": "2x - 6",
+                "from": 3,
+                "to": 5
+              }
+            ],
+            "functions": [
+              {
+                "expr": "2x - 6",
+                "domain": [
+                  0,
+                  5
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  3,
+                  0
+                ],
+                "label": "turns around",
+                "position": "se"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The lower triangle has an area of 9 and the upper one of 4. The displacement is −9 + 4 = −5. The distance is 9 + 4 = 13."
+          },
+          {
+            "type": "order",
+            "title": "Find the total distance by hand",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Solve v(t) = 0.",
+              "Split the interval at those times.",
+              "Integrate v on each piece.",
+              "Make every result positive, and add them."
+            ],
+            "why": "On the calculator part of the exam, you can integrate |v(t)| directly."
+          }
+        ],
+        "takeaway": "Split where v = 0, and add the sizes."
+      },
+      {
+        "id": "position",
+        "title": "Where is it?",
+        "conceptTitle": "Where is it?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Position is the starting position plus the change: x(b) = x(a) + ∫[a, b] v(t) dt. Velocity works in the same way: v(b) = v(a) + ∫[a, b] a(t) dt."
+          },
+          {
+            "type": "paragraph",
+            "text": "To find the time when a particle is farthest to the right, look for where v changes from positive to negative. Then compare those positions with the two ends of the interval, as in the Candidates Test."
+          },
+          {
+            "type": "callout",
+            "title": "The starting value",
+            "text": "Leaving it out is the most common mistake in this topic. Look for “x(0) =” in the question before you begin."
+          }
+        ],
+        "takeaway": "Start plus change."
+      },
+      {
+        "id": "speed",
+        "title": "Speeding up",
+        "conceptTitle": "Speeding up",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A particle speeds up when its velocity and its acceleration have the same sign, and slows down when they have opposite signs. A negative acceleration alone does not mean that it is slowing down."
+          },
+          {
+            "type": "sort",
+            "title": "Speeding up or slowing down?",
+            "prompt": "Compare the signs.",
+            "bins": [
+              "Speeding up",
+              "Slowing down"
+            ],
+            "items": [
+              {
+                "text": "v = 4, a = 2",
+                "bin": 0,
+                "why": "Both are positive."
+              },
+              {
+                "text": "v = −3, a = −1",
+                "bin": 0,
+                "why": "Both are negative."
+              },
+              {
+                "text": "v = −3, a = 2",
+                "bin": 1,
+                "why": "The signs are opposite."
+              },
+              {
+                "text": "v = 5, a = −1",
+                "bin": 1,
+                "why": "The signs are opposite."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Same sign: faster. Opposite signs: slower."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "What to write for a justification",
+        "body": "A question asks whether the particle is moving away from the origin at t = 4, where x(4) = −2 and v(4) = −3.",
+        "transferQuestion": "What is the answer, with a reason?",
+        "feedback": "It is moving away. x(4) < 0 means that it is to the left of the origin, and v(4) < 0 means that it is moving left. As with speed, compare two signs: here, position and velocity."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "Walk ten steps forward and ten steps back. Your displacement is zero, and your feet know better.",
+    "minutes": 10,
+    "learningGoals": [
+      "CHA-4.C Determine values for positions and rates of change using definite integrals in problems involving rectilinear motion."
+    ],
+    "bigIdea": "Integrate velocity to get displacement. Integrate speed to get distance.",
+    "context": "In Unit 4, you went from position to velocity to acceleration by taking derivatives. Now you can go back."
+  },
+  "bankPath": "calcab/banks/calcab-8-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

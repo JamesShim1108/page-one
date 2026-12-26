@@ -1,0 +1,479 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-8",
+    "courseId": "calcbc",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "quizzes": [
+      {
+        "id": "calcbc-8-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-5",
+            "questionIds": [
+              "calcbc-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-6",
+            "questionIds": [
+              "calcbc-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-8",
+            "questionIds": [
+              "calcbc-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-10",
+            "questionIds": [
+              "calcbc-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcbc-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcbc-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcbc-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcbc-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcbc-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcbc-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-13-quiz",
+        "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "calcbc-8-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-3",
+        "title": "A curve, a horn, and a line",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-8-7",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 7,
+    "code": "8.7",
+    "title": "Volumes with Cross Sections: Squares and Rectangles",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "A loaf of bread is a pile of slices. If you know the area of every slice, you know the volume of the loaf."
+  },
+  "framework": null,
+  "contentRevision": "21c56f805e8630e8",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-8-7",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 7,
+    "code": "8.7",
+    "title": "Volumes with Cross Sections: Squares and Rectangles",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-8-7-cross-section",
+        "topicId": "calcbc-8-7",
+        "term": "Cross section",
+        "definition": "The flat shape that you see when you slice through a solid."
+      },
+      {
+        "id": "calcbc-8-7-base-of-a-solid",
+        "topicId": "calcbc-8-7",
+        "term": "Base of a solid",
+        "definition": "The region that the solid stands on, from which each cross section rises."
+      }
+    ],
+    "sections": [
+      {
+        "id": "slice",
+        "title": "Add up the slices",
+        "conceptTitle": "Add up the slices",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "calcbc-solid-squares",
+            "alt": "A region under the curve y = the square root of x lies flat, like a floor. Five upright squares stand on it, at right angles to the x-axis. Each one is as wide as the region is at that place, and they grow larger from left to right. The last one is at x = 4.",
+            "caption": "The base is the region under y = √x, and every slice is a square. Original drawing by Page One.",
+            "look": {
+              "ask": "How long is the side of the square that stands at x = 4?",
+              "answer": "√4 = 2. Its area is 4. At any x, the side is √x, and the area is x."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The volume is ∫[a, b] A(x) dx, where A(x) is the area of the slice at x. The integral itself is easy. The work is in finding A(x)."
+          },
+          {
+            "type": "order",
+            "title": "Find a volume by slicing",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Sketch the base, and draw one strip across it.",
+              "Find the length s of the strip, in terms of x.",
+              "Write the area of the slice, in terms of s.",
+              "Put in s, and integrate."
+            ],
+            "why": "For squares, A = s². Everything else is the same for the next lesson."
+          }
+        ],
+        "takeaway": "Area of a slice first. Then the integral."
+      },
+      {
+        "id": "squares",
+        "title": "Squares",
+        "conceptTitle": "Squares",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "With y = √x, s = √x, so A(x) = x. From 0 to 4, the volume is ∫[0, 4] x dx = 8."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the base lies between two curves, s is the top minus the bottom. For y = 2x and y = x², s = 2x − x², and the volume is ∫[0, 2] (2x − x²)² dx."
+          },
+          {
+            "type": "callout",
+            "title": "Square the whole side",
+            "text": "(2x − x²)² is not (2x)² − (x²)². The second one belongs to washers, in 8.11."
+          }
+        ],
+        "takeaway": "s = top − bottom, and A = s²."
+      },
+      {
+        "id": "rectangles",
+        "title": "Rectangles",
+        "conceptTitle": "Rectangles",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a rectangle, read how tall it is. If its height is 3, then A = 3s. If its height is half of its side in the base, then A = s · (s/2) = s²/2. If its height is given by a function h(x), then A = s · h(x)."
+          },
+          {
+            "type": "sort",
+            "title": "What is A?",
+            "prompt": "The side in the base is s. Match each slice with its area.",
+            "bins": [
+              "s²",
+              "3s",
+              "s²/2",
+              "2s²"
+            ],
+            "items": [
+              {
+                "text": "A square",
+                "bin": 0,
+                "why": "Side times side."
+              },
+              {
+                "text": "A rectangle with a height of 3",
+                "bin": 1,
+                "why": "Only one side depends on s."
+              },
+              {
+                "text": "A rectangle whose height is half of s",
+                "bin": 2,
+                "why": "s times s/2."
+              },
+              {
+                "text": "A rectangle whose height is twice s",
+                "bin": 3,
+                "why": "s times 2s."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If the slices are perpendicular to the y-axis, the strip lies flat. Write s in terms of y, and integrate with dy."
+          }
+        ],
+        "takeaway": "Base times height, with both in terms of x."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Where the points are",
+        "body": "A question asks you to find a volume with square slices, on the calculator section.",
+        "transferQuestion": "What must you write, if the calculator does the integral?",
+        "feedback": "The integral itself, with its limits and dx: “Volume = ∫[0, 2] (2x − x²)² dx = 1.067.” The integrand usually earns one or two points, and the answer one. A number with no setup earns very little."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "A loaf of bread is a pile of slices. If you know the area of every slice, you know the volume of the loaf.",
+    "minutes": 9,
+    "learningGoals": [
+      "CHA-5.B Calculate volumes of solids with known cross sections using definite integrals."
+    ],
+    "bigIdea": "Volume = ∫ (area of a cross section) dx.",
+    "context": "You added up strips to get an area. Now add up slices to get a volume."
+  },
+  "bankPath": "calcbc/banks/calcbc-8-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "calcbc-solid-squares": {
+      "id": "calcbc-solid-squares",
+      "title": "Square slices on the region under a square root",
+      "file": "content/ap-calculus-ab/assets/solid-squares-1000.webp",
+      "width": 1000,
+      "height": 560,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-calculus-ab/assets/solid-squares-640.webp",
+          "width": 640,
+          "height": 358
+        }
+      ]
+    }
+  }
+}

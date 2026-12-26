@@ -597,3 +597,249 @@ test("AP Calculus Unit 6 has 11 topics in AB and 14 in BC, in CED order", async 
     all.filter((code) => !["6.11", "6.12", "6.13"].includes(code)),
   );
 });
+
+// Unit 7. Each solution key is compared with a numerical solution (fourth-order
+// Runge-Kutta) that starts at the initial condition.
+function solve(slope, x0, y0, x1, steps = 4000) {
+  const h = (x1 - x0) / steps;
+  let x = x0;
+  let y = y0;
+  for (let step = 0; step < steps; step += 1) {
+    const a = slope(x, y);
+    const b = slope(x + h / 2, y + (h / 2) * a);
+    const c = slope(x + h / 2, y + (h / 2) * b);
+    const d = slope(x + h, y + h * c);
+    y += (h / 6) * (a + 2 * b + 2 * c + d);
+    x += h;
+  }
+  return y;
+}
+const euler = (slope, x0, y0, h, steps) => {
+  let [x, y] = [x0, y0];
+  for (let step = 0; step < steps; step += 1) {
+    y += h * slope(x, y);
+    x += h;
+  }
+  return y;
+};
+const SOLUTIONS = [
+  ["7-2-q01", "y = 5e^(3x)", (x) => 5 * exp(3 * x), (x, y) => 3 * y, 0],
+  ["7-2-q06", "y = 2x²", (x) => 2 * x * x, (x, y) => (2 * y) / x, 3],
+  ["7-7-q01", "y = 2x³ + 3", (x) => 2 * x ** 3 + 3, (x) => 6 * x * x, 1],
+  ["7-7-q03", "y = 4e^(x²/2)", (x) => 4 * exp((x * x) / 2), (x, y) => x * y, 0],
+  ["7-7-q04", "y = −√(x² + 9)", (x) => -sqrt(x * x + 9), (x, y) => x / y, 0],
+  ["7-7-q08", "y = 5 − 4e^(−2x)", (x) => 5 - 4 * exp(-2 * x), (x, y) => -2 * (y - 5), 0],
+  ["7-8-q01", "y = 200e^(0.05t)", (t) => 200 * exp(0.05 * t), (t, y) => 0.05 * y, 0],
+];
+
+test("AP Calculus Unit 7 solutions satisfy their equations", async () => {
+  for (const [id, text, exact, slope, start] of SOLUTIONS) {
+    assert.equal(await keyIn("calcab", id), text);
+    const end = start + 0.8;
+    const measured = solve(slope, start, exact(start), end);
+    assert.ok(abs(measured - exact(end)) < 1e-6 * abs(exact(end)) + 1e-9, id);
+  }
+});
+
+test("AP Calculus Unit 7 numbers match a numerical solution", async () => {
+  // y' = 2xy² back from (1, 1) to x = 0.
+  assert.equal(await keyIn("calcab", "7-7-q06"), "1/2");
+  assert.ok(abs(solve((x, y) => 2 * x * y * y, 1, 1, 0) - 0.5) < 1e-6);
+  assert.equal(await keyIn("calcab", "7-8-q07"), "37.5°C");
+  const k = Math.log(2) / 10;
+  assert.ok(abs(solve((t, h) => -k * (h - 20), 0, 90, 20) - 37.5) < 1e-6);
+  assert.equal(await keyIn("calcab", "7-8-q08"), "30");
+  assert.ok(abs(solve((t, a) => 12 - 0.4 * a, 0, 0, 80) - 30) < 1e-6);
+  assert.equal(await keyIn("calcbc", "7-5-q01"), "1.5");
+  assert.equal(
+    euler((x, y) => x + y, 0, 1, 0.5, 1),
+    1.5,
+  );
+  assert.equal(await keyIn("calcbc", "7-5-q03"), "5.5");
+  assert.equal(
+    euler((x) => 2 * x, 1, 3, 0.5, 2),
+    5.5,
+  );
+  assert.equal(await keyIn("calcbc", "7-5-q04"), "7");
+  assert.equal(
+    euler((x, y) => y - x, 0, 2, 1, 2),
+    7,
+  );
+  assert.equal(await keyIn("calcbc", "7-9-q04"), "8");
+  assert.ok(abs(solve((t, p) => (p * (8 - p)) / 10, 0, 12, 60) - 8) < 1e-6);
+  assert.equal(await keyIn("calcbc", "7-9-q05"), "300");
+  assert.ok(abs(solve((t, p) => 3 * p - 0.01 * p * p, 0, 40, 30) - 300) < 1e-6);
+});
+
+test("AP Calculus Unit 7 free-response keys match numerical solutions", () => {
+  const f = (x) => 3 - 2 * exp(-x * x);
+  assert.ok(abs(solve((x, y) => 2 * x * (3 - y), 0, 1, 1.2) - f(1.2)) < 1e-8);
+  const tea = (t) => 20 + 70 * exp(-t / 10);
+  assert.ok(abs(solve((t, h) => -(h - 20) / 10, 0, 90, 5) - tea(5)) < 1e-8);
+  assert.ok(tea(5) > 55);
+  const spread = (t, p) => (p * (10 - p)) / 20;
+  assert.ok(abs(euler(spread, 0, 2, 0.5, 2) - 2.856) < 1e-9);
+  assert.ok(solve(spread, 0, 2, 1) > 2.856);
+  const q = (t) => 2 * exp(t / 4 - (t * t) / 48);
+  assert.ok(abs(solve((t, y) => (y / 4) * (1 - t / 6), 0, 2, 3) - q(3)) < 1e-8);
+});
+
+test("AP Calculus Unit 7 has 7 topics in AB and 9 in BC, in CED order", async () => {
+  const codes = async (course) =>
+    (await generated(`${course}/units/${course}-7.json`)).topics.map(
+      (topic) => topic.code,
+    );
+  const all = Array.from({ length: 9 }, (_, index) => `7.${index + 1}`);
+  assert.deepEqual(await codes("calcbc"), all);
+  assert.deepEqual(
+    await codes("calcab"),
+    all.filter((code) => !["7.5", "7.9"].includes(code)),
+  );
+});
+
+// Unit 8. Each entry: course, question ID, the key's text, its value, and the same
+// quantity measured with Simpson's rule.
+const pow2 = (value) => value * value;
+const third = (value) => cbrt(value);
+const APPLICATIONS = [
+  ["calcab", "8-1-q01", "4", 4, () => simpson((x) => 3 * x * x, 0, 2) / 2],
+  ["calcab", "8-1-q04", "2/π", 2 / PI, () => simpson(sin, 0, PI) / PI],
+  ["calcab", "8-1-q05", "6", 7, () => simpson((x) => 2 * x + 1, 0, 6) / 6],
+  ["calcab", "8-1-q08", "1", 1, () => simpson((t) => 3 * t * t - 12 * t + 9, 0, 4) / 4],
+  ["calcab", "8-2-q03", "13", 13, () => 4 + simpson((t) => 2 * t, 0, 3)],
+  ["calcab", "8-2-q04", "13", 13, () => simpson((t) => abs(2 * t - 6), 0, 5, 5e4)],
+  ["calcab", "8-2-q05", "−5", -5, () => simpson((t) => 2 * t - 6, 0, 5)],
+  ["calcab", "8-2-q06", "14", 14, () => 5 + simpson((t) => 6 * t, 1, 2)],
+  ["calcab", "8-3-q05", "400", 400, () => simpson((t) => 200 - 50 * t, 0, 4)],
+  [
+    "calcab",
+    "8-3-q07",
+    "270 degrees",
+    270,
+    () => 70 + simpson((t) => 40 * exp(-t / 5), 0, 90, 2e4),
+  ],
+  ["calcab", "8-4-q03", "4/3", 4 / 3, () => simpson((x) => 2 * x - x * x, 0, 2)],
+  ["calcab", "8-4-q04", "32/3", 32 / 3, () => simpson((x) => 4 - x * x, -2, 2)],
+  ["calcab", "8-4-q05", "e² − 3", E * E - 3, () => simpson((x) => exp(x) - 1, 0, 2)],
+  ["calcab", "8-4-q06", "9/2", 4.5, () => simpson((x) => x + 2 - x * x, -1, 2)],
+  ["calcab", "8-4-q08", "6", 36, () => simpson((x) => 6 * x - x * x, 0, 6)],
+  ["calcab", "8-5-q03", "32/3", 32 / 3, () => simpson((y) => 4 - y * y, -2, 2)],
+  ["calcab", "8-5-q05", "9/2", 4.5, () => simpson((y) => y + 2 - y * y, -1, 2)],
+  ["calcab", "8-5-q06", "e − 1", E - 1, () => simpson(exp, 0, 1)],
+  ["calcab", "8-6-q04", "1/2", 0.5, () => simpson((x) => abs(x ** 3 - x), -1, 1)],
+  [
+    "calcab",
+    "8-6-q06",
+    "√2 − 1",
+    sqrt(2) - 1,
+    () => simpson((x) => cos(x) - sin(x), 0, PI / 4),
+  ],
+  ["calcab", "8-6-q07", "8", 8, () => simpson((x) => abs(x ** 3 - 4 * x), -2, 2)],
+  ["calcab", "8-7-q04", "8", 8, () => simpson((x) => pow2(sqrt(x)), 0, 4)],
+  ["calcab", "8-7-q07", "8", 8, () => simpson((y) => pow2(sqrt(y)), 0, 4)],
+  [
+    "calcab",
+    "8-7-q08",
+    "144",
+    144,
+    () => simpson((x) => pow2(2 * sqrt(max0(9 - x * x))), -3, 3),
+  ],
+  [
+    "calcab",
+    "8-8-q04",
+    "π",
+    PI,
+    () => simpson((x) => (PI / 2) * pow2(sqrt(x) / 2), 0, 4),
+  ],
+  ["calcab", "8-8-q05", "32/3", 32 / 3, () => simpson((x) => pow2(4 - x) / 2, 0, 4)],
+  ["calcab", "8-9-q02", "9π", 9 * PI, () => PI * simpson(pow2, 0, 3)],
+  [
+    "calcab",
+    "8-9-q04",
+    "15π/2",
+    7.5 * PI,
+    () => PI * simpson((x) => pow2(sqrt(x)), 1, 4),
+  ],
+  ["calcab", "8-9-q05", "8π", 8 * PI, () => PI * simpson((y) => pow2(sqrt(y)), 0, 4)],
+  [
+    "calcab",
+    "8-9-q06",
+    "π(e² − 1)/2",
+    (PI * (E * E - 1)) / 2,
+    () => PI * simpson((x) => pow2(exp(x)), 0, 1),
+  ],
+  ["calcab", "8-9-q08", "3", 18 * PI, () => PI * simpson((x) => pow2(3 * sqrt(x)), 0, 2)],
+  ["calcab", "8-10-q04", "32π/5", 6.4 * PI, () => PI * simpson((x) => pow2(x * x), 0, 2)],
+  [
+    "calcab",
+    "8-10-q08",
+    "π/6",
+    PI / 6,
+    () => PI * simpson((y) => pow2(1 - sqrt(y)), 0, 1, 2e5),
+  ],
+  [
+    "calcab",
+    "8-11-q04",
+    "2π/15",
+    (2 * PI) / 15,
+    () => PI * simpson((x) => x * x - x ** 4, 0, 1),
+  ],
+  [
+    "calcab",
+    "8-11-q06",
+    "8π/3",
+    (8 * PI) / 3,
+    () => PI * simpson((y) => y - (y * y) / 4, 0, 4),
+  ],
+  ["calcab", "8-11-q08", "192π", 192 * PI, () => PI * simpson(() => 25 - 9, 0, 12)],
+  [
+    "calcab",
+    "8-12-q05",
+    "56π/3",
+    (56 * PI) / 3,
+    () => PI * simpson((x) => pow2(sqrt(x) + 1) - 1, 0, 4, 2e5),
+  ],
+  ["calcbc", "8-13-q03", "3√5", 3 * sqrt(5), () => simpson(() => sqrt(1 + 4), 0, 3)],
+  ["calcbc", "8-13-q04", "14/3", 14 / 3, () => simpson((x) => sqrt(1 + x), 0, 3)],
+  [
+    "calcbc",
+    "8-13-q07",
+    "(e − 1/e)/2",
+    (E - 1 / E) / 2,
+    () => simpson((x) => sqrt(1 + pow2((exp(x) - exp(-x)) / 2)), 0, 1),
+  ],
+];
+
+test("AP Calculus Unit 8 numbers match Simpson's rule", async () => {
+  for (const [course, id, text, exact, measure] of APPLICATIONS) {
+    assert.equal(await keyIn(course, id), text);
+    const measured = measure();
+    assert.ok(abs(exact - measured) < 2e-3, `${id}: ${exact} and ${measured}`);
+  }
+  // The two integrals in 8.5, question 8, agree.
+  const both = [simpson((x) => 8 - x ** 3, 0, 2), simpson(third, 0, 8, 2e5)];
+  assert.ok(abs(both[0] - 12) < 1e-9 && abs(both[1] - 12) < 1e-3);
+});
+
+test("AP Calculus Unit 8 free-response keys match numerical integrals", () => {
+  const height = (x) => sqrt(x) - x / 2;
+  assert.ok(abs(simpson(height, 0, 4, 2e5) - 4 / 3) < 1e-4);
+  assert.ok(abs(simpson((x) => pow2(height(x)), 0, 4) - 8 / 15) < 1e-4);
+  const v = (t) => t * t - 4 * t + 3;
+  assert.ok(abs(simpson((t) => abs(v(t)), 0, 4) - 4) < 1e-4);
+  assert.ok(abs(2 + simpson(v, 0, 4) - 10 / 3) < 1e-9);
+  const f = (x) => (x * x + 2) ** 1.5 / 3;
+  assert.ok(abs(simpson((x) => sqrt(1 + near(f, x) ** 2), 0, 3) - 12) < 1e-4);
+  // 1/(x + 1)² from 0 to infinity, with u = 1/(x + 1).
+  assert.ok(abs(PI * simpson(() => 1, 0, 1) - PI) < 1e-9);
+});
+
+test("AP Calculus Unit 8 has 12 topics in AB and 13 in BC, in CED order", async () => {
+  const codes = async (course) =>
+    (await generated(`${course}/units/${course}-8.json`)).topics.map(
+      (topic) => topic.code,
+    );
+  const all = Array.from({ length: 13 }, (_, index) => `8.${index + 1}`);
+  assert.deepEqual(await codes("calcbc"), all);
+  assert.deepEqual(await codes("calcab"), all.slice(0, 12));
+});

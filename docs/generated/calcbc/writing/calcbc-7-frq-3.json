@@ -1,0 +1,435 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcbc-7-frq-3",
+    "version": 1,
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "exerciseType": "frq",
+    "promptTitle": "Euler’s method and logistic growth, BC only, 9 points",
+    "instructions": "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
+    "note": "Original practice question in the AP Calculus free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Set up",
+        "text": "Write the equation, limit, or derivative that you need before you put in numbers."
+      },
+      {
+        "label": "Check conditions",
+        "text": "Before you use a theorem, say why it applies."
+      },
+      {
+        "label": "Finish the sentence",
+        "text": "Give units when there is a context, and a reason when the part asks you to justify."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Use Euler’s method, starting at t = 0 with two steps of equal size, to approximate P(1). Show the work that leads to your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-7-5",
+            "sectionId": "table",
+            "label": "Keep a table"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Find the limit of P(t) as t approaches infinity. For what value of P is the rumor spreading the fastest?",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-7-9",
+            "sectionId": "read",
+            "label": "Two factors"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Show that d²P/dt² > 0 when P = 2. What does this suggest about the approximation in part (a)?",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-7-5",
+            "sectionId": "error",
+            "label": "Too large or too small?"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Another model for the rumor is Q, where dQ/dt = (Q/4)(1 − t/6) and Q(0) = 2. Find Q(t).",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-7-7",
+            "sectionId": "solve",
+            "label": "The whole routine"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) First step",
+        "points": 1,
+        "guidance": "Earn the point for P(0.5) ≈ 2 + 0.5(0.8) = 2.4."
+      },
+      {
+        "id": "a-p2",
+        "field": "a",
+        "label": "(a) Second step",
+        "points": 1,
+        "guidance": "Earn the point for P(1) ≈ 2.4 + 0.5(0.912) = 2.856."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Limit",
+        "points": 1,
+        "guidance": "Earn the point for 10."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Fastest",
+        "points": 1,
+        "guidance": "Earn the point for P = 5."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Second derivative",
+        "points": 1,
+        "guidance": "Earn the point for (1/20)(10 − 2P)(dP/dt), and for a positive value at P = 2, which is 0.24."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Meaning",
+        "points": 1,
+        "guidance": "Earn the point for saying that the graph is concave up while P < 5, so the approximation is an underestimate."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Separation",
+        "points": 1,
+        "guidance": "Earn the point for (1/Q) dQ = (1/4)(1 − t/6) dt."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Antiderivatives and constant",
+        "points": 1,
+        "guidance": "Earn the point for ln|Q| = t/4 − t²/48 + C and for using Q(0) = 2."
+      },
+      {
+        "id": "d-p3",
+        "field": "d",
+        "label": "(d) Answer",
+        "points": 1,
+        "guidance": "Earn the point for Q = 2e^(t/4 − t²/48)."
+      }
+    ],
+    "modelResponse": "(a) At P = 2, dP/dt = 2(8)/20 = 0.8, so P(0.5) ≈ 2 + 0.5(0.8) = 2.4. At P = 2.4, dP/dt = 2.4(7.6)/20 = 0.912, so P(1) ≈ 2.4 + 0.5(0.912) = 2.856.\n\n(b) The limit is 10, the carrying capacity. The rate P(10 − P)/20 is a parabola in P with zeros at 0 and 10, so it is greatest at P = 5.\n\n(c) d²P/dt² = (1/20)(10 − 2P)(dP/dt). At P = 2, this is (6/20)(0.8) = 0.24 > 0. The graph of P is concave up while P is between 0 and 5, so the tangent lines are below it, and the approximation is too small.\n\n(d) (1/Q) dQ = (1/4 − t/24) dt, so ln|Q| = t/4 − t²/48 + C. At t = 0, ln 2 = C. So Q = 2e^(t/4 − t²/48).",
+    "alternateModel": "In (c), you can expand first: dP/dt = P/2 − P²/20, so d²P/dt² = (1/2 − P/10)(dP/dt).",
+    "commonErrors": [
+      "Using the slope at t = 0 for both steps in part (a).",
+      "Giving 5 as the limit and 10 as the point of fastest growth.",
+      "Forgetting the factor dP/dt in the second derivative.",
+      "Treating the second model as logistic. Its rate depends on t."
+    ],
+    "title": "Two models for one rumor",
+    "headline": "Use Euler’s method, read a logistic equation, and solve a second model.",
+    "prompt": "The number of students, in hundreds, who have heard a rumor after t days is modeled by the function P, where dP/dt = P(10 − P)/20 and P(0) = 2. (The situation is made up for practice.)"
+  }
+}

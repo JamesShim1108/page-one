@@ -1,0 +1,456 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-8",
+    "courseId": "calcab",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "quizzes": [
+      {
+        "id": "calcab-8-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-5",
+            "questionIds": [
+              "calcab-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-6",
+            "questionIds": [
+              "calcab-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-8",
+            "questionIds": [
+              "calcab-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-10",
+            "questionIds": [
+              "calcab-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcab-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcab-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcab-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcab-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcab-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcab-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcab-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcab-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcab-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-8-1",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-8-8",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 8,
+    "code": "8.8",
+    "title": "Volumes with Cross Sections: Triangles and Semicircles",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "The same loaf, cut into new shapes. You need three area formulas."
+  },
+  "framework": null,
+  "contentRevision": "0a78bc67046cf1aa",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-8-8",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 8,
+    "code": "8.8",
+    "title": "Volumes with Cross Sections: Triangles and Semicircles",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-8-8-diameter",
+        "topicId": "calcab-8-8",
+        "term": "Diameter",
+        "definition": "The distance across a circle through its center, which is twice the radius."
+      },
+      {
+        "id": "calcab-8-8-equilateral-triangle",
+        "topicId": "calcab-8-8",
+        "term": "Equilateral triangle",
+        "definition": "A triangle with three equal sides. Its area is (√3/4)s²."
+      }
+    ],
+    "sections": [
+      {
+        "id": "triangles",
+        "title": "Triangles",
+        "conceptTitle": "Triangles",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Areas when s lies in the base",
+            "columns": [
+              "Slice",
+              "Area",
+              "Constant"
+            ],
+            "rows": [
+              [
+                "Square",
+                "s²",
+                "1"
+              ],
+              [
+                "Isosceles right triangle, with a leg in the base",
+                "s²/2",
+                "0.5"
+              ],
+              [
+                "Equilateral triangle",
+                "(√3/4)s²",
+                "about 0.43"
+              ],
+              [
+                "Semicircle, with its diameter in the base",
+                "πs²/8",
+                "about 0.39"
+              ],
+              [
+                "Isosceles right triangle, with its hypotenuse in the base",
+                "s²/4",
+                "0.25"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The equilateral triangle comes from (1/2) · base · height. The height is (√3/2)s, so the area is (1/2)(s)(√3/2)s = (√3/4)s²."
+          }
+        ],
+        "takeaway": "√3/4 for equilateral, and 1/2 for a right triangle on its leg."
+      },
+      {
+        "id": "semicircles",
+        "title": "Semicircles",
+        "conceptTitle": "Semicircles",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "This is where most of the mistakes are. The strip in the base is the diameter and not the radius. So r = s/2, and the area is (1/2)π(s/2)² = πs²/8."
+          },
+          {
+            "type": "order",
+            "title": "Find A(x) for a semicircle",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find the diameter: s = top − bottom.",
+              "Halve it to get the radius.",
+              "Square the radius, and multiply by π.",
+              "Take half, because it is half of a circle."
+            ],
+            "why": "2 · 2 · 2 = 8. That is where the 8 comes from."
+          },
+          {
+            "type": "paragraph",
+            "text": "For the base under y = √x from 0 to 4, A(x) = πx/8, and the volume is (π/8)(8) = π."
+          }
+        ],
+        "takeaway": "Diameter, not radius: πs²/8."
+      },
+      {
+        "id": "base",
+        "title": "Reading the base",
+        "conceptTitle": "Reading the base",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the base is a circle of radius 2 centered at the origin, then at x the strip goes from the bottom of the circle to the top: s = 2√(4 − x²). Then s² = 4(4 − x²). Do not lose the 4."
+          },
+          {
+            "type": "paragraph",
+            "text": "Watch which axis the slices are perpendicular to. For the region between y = x² and y = 1 with slices perpendicular to the y-axis, the strip at height y goes from −√y to √y, so s = 2√y."
+          },
+          {
+            "type": "sort",
+            "title": "How long is the strip?",
+            "prompt": "Find s for each base.",
+            "bins": [
+              "2√(9 − x²)",
+              "√y",
+              "4 − x²"
+            ],
+            "items": [
+              {
+                "text": "A circle of radius 3, slices perpendicular to the x-axis",
+                "bin": 0,
+                "why": "From the bottom to the top of the circle."
+              },
+              {
+                "text": "Between y = 4 − x² and the x-axis, slices perpendicular to the x-axis",
+                "bin": 2,
+                "why": "From the axis up to the curve."
+              },
+              {
+                "text": "Between y = x² and the y-axis (x ≥ 0), slices perpendicular to the y-axis",
+                "bin": 1,
+                "why": "From x = 0 to x = √y."
+              },
+              {
+                "text": "Between y = 4 and y = x², slices perpendicular to the x-axis",
+                "bin": 2,
+                "why": "Top minus bottom."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Draw the strip before you write s."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Study skill",
+        "title": "Do it once, use it five times",
+        "body": "You find that ∫ s² dx = 12 for some base.",
+        "transferQuestion": "What are the volumes with squares, with semicircles, and with equilateral triangles?",
+        "feedback": "12, 12π/8 = 1.5π, and 12(√3/4) = 3√3. Since every area is a constant times s², the volumes are the same constants times 12."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "The same loaf, cut into new shapes. You need three area formulas.",
+    "minutes": 7,
+    "learningGoals": [
+      "CHA-5.B Calculate volumes of solids with known cross sections using definite integrals."
+    ],
+    "bigIdea": "Every one of these areas is a constant times s². Find the constant, and the rest is the last lesson.",
+    "context": "Nothing about the integral is new. Only A changes."
+  },
+  "bankPath": "calcab/banks/calcab-8-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

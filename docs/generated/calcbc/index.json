@@ -11,8 +11,8 @@
     "subject": "Math",
     "order": 6,
     "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks.",
-    "readyTopicCount": 65,
-    "questionCount": 522,
+    "readyTopicCount": 87,
+    "questionCount": 698,
     "unitStates": [
       1,
       1,
@@ -20,8 +20,8 @@
       1,
       1,
       1,
-      0,
-      0,
+      1,
+      1,
       0,
       0
     ],
@@ -1347,19 +1347,252 @@
       "number": 7,
       "title": "Differential Equations",
       "period": "AP Exam weighting 5–10%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+      "quizzes": [
+        {
+          "id": "calcbc-7-practice",
+          "courseId": "calcbc",
+          "unitId": "calcbc-7",
+          "title": "Unit 7 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "calcbc-7-1",
+              "questionIds": [
+                "calcbc-7-1-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-2",
+              "questionIds": [
+                "calcbc-7-2-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-3",
+              "questionIds": [
+                "calcbc-7-3-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-4",
+              "questionIds": [
+                "calcbc-7-4-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-6",
+              "questionIds": [
+                "calcbc-7-6-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-7",
+              "questionIds": [
+                "calcbc-7-7-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-8",
+              "questionIds": [
+                "calcbc-7-8-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-1",
+              "questionIds": [
+                "calcbc-7-1-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-2",
+              "questionIds": [
+                "calcbc-7-2-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-3",
+              "questionIds": [
+                "calcbc-7-3-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-4",
+              "questionIds": [
+                "calcbc-7-4-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-6",
+              "questionIds": [
+                "calcbc-7-6-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-7",
+              "questionIds": [
+                "calcbc-7-7-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-8",
+              "questionIds": [
+                "calcbc-7-8-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-1",
+              "questionIds": [
+                "calcbc-7-1-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-2",
+              "questionIds": [
+                "calcbc-7-2-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-3",
+              "questionIds": [
+                "calcbc-7-3-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-4",
+              "questionIds": [
+                "calcbc-7-4-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-6",
+              "questionIds": [
+                "calcbc-7-6-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-7",
+              "questionIds": [
+                "calcbc-7-7-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-8",
+              "questionIds": [
+                "calcbc-7-8-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-5",
+              "questionIds": [
+                "calcbc-7-5-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-9",
+              "questionIds": [
+                "calcbc-7-9-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-5",
+              "questionIds": [
+                "calcbc-7-5-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-7-9",
+              "questionIds": [
+                "calcbc-7-9-q06"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "calcbc-7-1-quiz",
+          "title": "Modeling Situations with Differential Equations topic quiz"
+        },
+        {
+          "id": "calcbc-7-2-quiz",
+          "title": "Verifying Solutions for Differential Equations topic quiz"
+        },
+        {
+          "id": "calcbc-7-3-quiz",
+          "title": "Sketching Slope Fields topic quiz"
+        },
+        {
+          "id": "calcbc-7-4-quiz",
+          "title": "Reasoning Using Slope Fields topic quiz"
+        },
+        {
+          "id": "calcbc-7-5-quiz",
+          "title": "Approximating Solutions Using Euler’s Method topic quiz"
+        },
+        {
+          "id": "calcbc-7-6-quiz",
+          "title": "Finding General Solutions Using Separation of Variables topic quiz"
+        },
+        {
+          "id": "calcbc-7-7-quiz",
+          "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+        },
+        {
+          "id": "calcbc-7-8-quiz",
+          "title": "Exponential Models with Differential Equations topic quiz"
+        },
+        {
+          "id": "calcbc-7-9-quiz",
+          "title": "Logistic Models with Differential Equations topic quiz"
+        }
+      ],
+      "topicCount": 9,
+      "firstTopic": {
+        "id": "calcbc-7-1",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "order": 1,
+        "code": "7.1",
+        "title": "Modeling Situations with Differential Equations",
+        "period": "Unit 7",
+        "status": "ready",
+        "summary": "An equation that does not tell you where something is, but only how it is changing."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "calcbc-7-frq-1",
+          "title": "Slopes, then the curve",
+          "partCount": 3,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "calcbc-7-frq-2",
+          "title": "A cup of tea",
+          "partCount": 4,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "calcbc-7-frq-3",
+          "title": "Two models for one rumor",
+          "partCount": 4,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,
@@ -1368,19 +1601,250 @@
       "number": 8,
       "title": "Applications of Integration",
       "period": "AP Exam weighting 5–10%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+      "quizzes": [
+        {
+          "id": "calcbc-8-practice",
+          "courseId": "calcbc",
+          "unitId": "calcbc-8",
+          "title": "Unit 8 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "calcbc-8-1",
+              "questionIds": [
+                "calcbc-8-1-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-4",
+              "questionIds": [
+                "calcbc-8-4-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-2",
+              "questionIds": [
+                "calcbc-8-2-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-7",
+              "questionIds": [
+                "calcbc-8-7-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-3",
+              "questionIds": [
+                "calcbc-8-3-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-9",
+              "questionIds": [
+                "calcbc-8-9-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-5",
+              "questionIds": [
+                "calcbc-8-5-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-11",
+              "questionIds": [
+                "calcbc-8-11-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-6",
+              "questionIds": [
+                "calcbc-8-6-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-8",
+              "questionIds": [
+                "calcbc-8-8-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-10",
+              "questionIds": [
+                "calcbc-8-10-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-12",
+              "questionIds": [
+                "calcbc-8-12-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-2",
+              "questionIds": [
+                "calcbc-8-2-q08"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-4",
+              "questionIds": [
+                "calcbc-8-4-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-9",
+              "questionIds": [
+                "calcbc-8-9-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-11",
+              "questionIds": [
+                "calcbc-8-11-q06"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-3",
+              "questionIds": [
+                "calcbc-8-3-q05"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-7",
+              "questionIds": [
+                "calcbc-8-7-q07"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-12",
+              "questionIds": [
+                "calcbc-8-12-q07"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-1",
+              "questionIds": [
+                "calcbc-8-1-q07"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-13",
+              "questionIds": [
+                "calcbc-8-13-q04"
+              ]
+            },
+            {
+              "topicId": "calcbc-8-13",
+              "questionIds": [
+                "calcbc-8-13-q06"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "calcbc-8-1-quiz",
+          "title": "Finding the Average Value of a Function on an Interval topic quiz"
+        },
+        {
+          "id": "calcbc-8-2-quiz",
+          "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+        },
+        {
+          "id": "calcbc-8-3-quiz",
+          "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+        },
+        {
+          "id": "calcbc-8-4-quiz",
+          "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+        },
+        {
+          "id": "calcbc-8-5-quiz",
+          "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+        },
+        {
+          "id": "calcbc-8-6-quiz",
+          "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+        },
+        {
+          "id": "calcbc-8-7-quiz",
+          "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+        },
+        {
+          "id": "calcbc-8-8-quiz",
+          "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+        },
+        {
+          "id": "calcbc-8-9-quiz",
+          "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+        },
+        {
+          "id": "calcbc-8-10-quiz",
+          "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+        },
+        {
+          "id": "calcbc-8-11-quiz",
+          "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+        },
+        {
+          "id": "calcbc-8-12-quiz",
+          "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+        },
+        {
+          "id": "calcbc-8-13-quiz",
+          "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled topic quiz"
+        }
+      ],
+      "topicCount": 13,
+      "firstTopic": {
+        "id": "calcbc-8-1",
+        "courseId": "calcbc",
+        "unitId": "calcbc-8",
+        "order": 1,
+        "code": "8.1",
+        "title": "Finding the Average Value of a Function on an Interval",
+        "period": "Unit 8",
+        "status": "ready",
+        "summary": "How do you average infinitely many numbers? Level out the area."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "calcbc-8-frq-1",
+          "title": "One region, three questions",
+          "partCount": 3,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "calcbc-8-frq-2",
+          "title": "Back and forth",
+          "partCount": 5,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "calcbc-8-frq-3",
+          "title": "A curve, a horn, and a line",
+          "partCount": 3,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

@@ -1,0 +1,549 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-8",
+    "courseId": "calcab",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "quizzes": [
+      {
+        "id": "calcab-8-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-5",
+            "questionIds": [
+              "calcab-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-6",
+            "questionIds": [
+              "calcab-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-8",
+            "questionIds": [
+              "calcab-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-10",
+            "questionIds": [
+              "calcab-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcab-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcab-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcab-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcab-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcab-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcab-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcab-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcab-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcab-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-8-1",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-8-11",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 11,
+    "code": "8.11",
+    "title": "Volume with Washer Method: Revolving Around the x- or y-Axis",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "When there is a gap between the region and the axis, every slice has a hole in it."
+  },
+  "framework": null,
+  "contentRevision": "72b36e247946e1f2",
+  "questions": [
+    {
+      "id": "calcab-8-11-q01",
+      "topicId": "calcab-8-11",
+      "concept": "ring",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "A washer has an outer radius R and an inner radius r. What is the area of its face?",
+      "choices": [
+        "π(R − r)²",
+        "π(R² − r²)",
+        "π(R² + r²)",
+        "2π(R − r)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The area of the large circle minus that of the hole is πR² − πr².",
+      "choiceExplanations": [
+        "This squares the difference. Take one circle away from another.",
+        "The area of the large circle minus that of the hole is πR² − πr².",
+        "The hole is taken away and not added.",
+        "This is a difference of distances around circles."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Large circle minus small circle.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-11-q02",
+      "topicId": "calcab-8-11",
+      "concept": "order",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "The region between y = f(x) on top and y = g(x) below, with g(x) > 0, is revolved around the x-axis. Which integral gives the volume?",
+      "choices": [
+        "π ∫[a, b] (f(x) − g(x))² dx",
+        "π ∫[a, b] ((g(x))² − (f(x))²) dx",
+        "∫[a, b] ((f(x))² − (g(x))²) dx",
+        "π ∫[a, b] ((f(x))² − (g(x))²) dx"
+      ],
+      "correctAnswer": 3,
+      "explanation": "f is farther from the axis, so it gives the outer radius.",
+      "choiceExplanations": [
+        "This squares the difference of the radii.",
+        "This is inner minus outer, which is negative.",
+        "Without π, the slices would be squares with square holes.",
+        "f is farther from the axis, so it gives the outer radius."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which curve is farther from the x-axis?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-8-11-q03",
+      "topicId": "calcab-8-11",
+      "concept": "ring",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "When do you need washers and not discs?",
+      "choices": [
+        "When there is a gap between the region and the axis",
+        "When the axis is the y-axis",
+        "When the curve is not a line",
+        "When the region touches the axis all along"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The gap makes a hole in every slice.",
+      "choiceExplanations": [
+        "The gap makes a hole in every slice.",
+        "Discs work there too, if there is no gap.",
+        "The shape of the curve does not decide this.",
+        "Then there is no hole."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What makes the hole in the ring?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-8-11-q04",
+      "topicId": "calcab-8-11",
+      "concept": "order",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The region between y = x and y = x² is revolved around the x-axis. What is the volume?",
+      "choices": [
+        "π/30",
+        "π/6",
+        "2π/15",
+        "8π/15"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The outer radius is x, and the inner is x². The integral of π(x² − x⁴) from 0 to 1 is π(1/3 − 1/5) = 2π/15.",
+      "choiceExplanations": [
+        "This squares the difference, x − x².",
+        "This does not square the radii.",
+        "The outer radius is x, and the inner is x². The integral of π(x² − x⁴) from 0 to 1 is π(1/3 − 1/5) = 2π/15.",
+        "Subtract: 1/3 − 1/5 and not 1/3 + 1/5."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "On (0, 1), which is larger, x or x²?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-11-q05",
+      "topicId": "calcab-8-11",
+      "concept": "y-axis",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The region between y = x² and y = 2x is revolved around the y-axis. Which are the outer and inner radii at height y?",
+      "choices": [
+        "Outer 2x, inner x²",
+        "Outer y/2, inner √y",
+        "Outer y², inner 2y",
+        "Outer √y, inner y/2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The parabola is x = √y, and the line is x = y/2. At y = 1, these are 1 and 1/2, so the parabola is farther from the axis.",
+      "choiceExplanations": [
+        "These are heights and not distances from the y-axis.",
+        "For 0 < y < 4, √y is larger.",
+        "Solve each equation for x.",
+        "The parabola is x = √y, and the line is x = y/2. At y = 1, these are 1 and 1/2, so the parabola is farther from the axis."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Solve both for x, and compare them at y = 1.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-8-11-q06",
+      "topicId": "calcab-8-11",
+      "concept": "y-axis",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For the region between y = x² and y = 2x revolved around the y-axis, what is the volume?",
+      "choices": [
+        "64π/15",
+        "8π/3",
+        "40π/3",
+        "16π/3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The integral of π(y − y²/4) from 0 to 4 is π(8 − 16/3) = 8π/3.",
+      "choiceExplanations": [
+        "This revolves the region around the x-axis.",
+        "The integral of π(y − y²/4) from 0 to 4 is π(8 − 16/3) = 8π/3.",
+        "Subtract the inner part. Do not add it.",
+        "This is only the integral of y²/4."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Square √y and y/2, and subtract.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-11-q07",
+      "topicId": "calcab-8-11",
+      "concept": "order",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "The region bounded by y = 1 and y = 1/x from x = 1 to x = 3 is revolved around the x-axis. Which integral gives the volume?",
+      "choices": [
+        "π ∫[1, 3] (1/x² − 1) dx",
+        "π ∫[1, 3] (1 − 1/x)² dx",
+        "π ∫[1, 3] (1 − 1/x²) dx",
+        "π ∫[1, 3] (1 − 1/x) dx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The line gives the outer radius, 1, and the curve gives the inner radius, 1/x.",
+      "choiceExplanations": [
+        "y = 1 is above 1/x for x > 1, so this is negative.",
+        "The two radii are squared one at a time.",
+        "The line gives the outer radius, 1, and the curve gives the inner radius, 1/x.",
+        "Both radii have to be squared."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "At x = 2, which is farther from the axis?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-8-11-q08",
+      "topicId": "calcab-8-11",
+      "concept": "ring",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "A cylinder of radius 5 and height 12 has a hole of radius 3 drilled through its center from top to bottom. What is the volume that is left?",
+      "choices": [
+        "192π",
+        "24π",
+        "300π",
+        "48π"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each slice is a washer with an area of π(25 − 9) = 16π. 16π · 12 = 192π.",
+      "choiceExplanations": [
+        "Each slice is a washer with an area of π(25 − 9) = 16π. 16π · 12 = 192π.",
+        "This does not square the radii.",
+        "This is the whole cylinder.",
+        "This squares the difference of the radii."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the area of the ring first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-8-11-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "topicId": "calcab-8-11",
+      "title": "Topic 8.11 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-8-11-q01",
+        "calcab-8-11-q02",
+        "calcab-8-11-q03"
+      ]
+    },
+    {
+      "id": "calcab-8-11-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "topicId": "calcab-8-11",
+      "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-8-11-q04",
+        "calcab-8-11-q05",
+        "calcab-8-11-q06",
+        "calcab-8-11-q07",
+        "calcab-8-11-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "ring": {
+      "id": "ring",
+      "title": "A ring",
+      "section": "ring",
+      "topicId": "calcab-8-11"
+    },
+    "order": {
+      "id": "order",
+      "title": "Which is which?",
+      "section": "order",
+      "topicId": "calcab-8-11"
+    },
+    "y-axis": {
+      "id": "y-axis",
+      "title": "Around the y-axis",
+      "section": "y-axis",
+      "topicId": "calcab-8-11"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,576 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-7-5",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 5,
+    "code": "7.5",
+    "title": "Approximating Solutions Using Euler’s Method",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Walk along the slope field with your eyes closed, and open them every few steps to check the direction."
+  },
+  "framework": null,
+  "contentRevision": "a0fa3dca4db7e09e",
+  "questions": [
+    {
+      "id": "calcbc-7-5-q01",
+      "topicId": "calcbc-7-5",
+      "concept": "step",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "With Euler’s method, dy/dx = x + y, y(0) = 1, and a step of 0.5, what is the estimate of y(0.5)?",
+      "choices": [
+        "1.25",
+        "1.5",
+        "1",
+        "2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The slope at (0, 1) is 1. The new y is 1 + 0.5(1) = 1.5.",
+      "choiceExplanations": [
+        "The slope at (0, 1) is 1 and not 0.5.",
+        "The slope at (0, 1) is 1. The new y is 1 + 0.5(1) = 1.5.",
+        "This is the starting value.",
+        "This uses a step of 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "New y = old y + step × slope at the old point.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-7-5-q02",
+      "topicId": "calcbc-7-5",
+      "concept": "step",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What does each step of Euler’s method follow?",
+      "choices": [
+        "The solution curve itself",
+        "A secant line through two known points",
+        "A parabola that fits the curve",
+        "A line with the slope at the current point"
+      ],
+      "correctAnswer": 3,
+      "explanation": "At each point, the method finds the slope from the differential equation and goes along that line for one step.",
+      "choiceExplanations": [
+        "If you had the curve, you would not need the method.",
+        "Only one point is known at each step.",
+        "The method uses only straight pieces.",
+        "At each point, the method finds the slope from the differential equation and goes along that line for one step."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does a differential equation tell you at a point?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-7-5-q03",
+      "topicId": "calcbc-7-5",
+      "concept": "step",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Use Euler’s method with two steps of equal size, starting at x = 1, to estimate f(2), where dy/dx = 2x and f(1) = 3. What is the estimate?",
+      "choices": [
+        "5.5",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The first step gives 3 + 0.5(2) = 4 at x = 1.5. The slope there is 3, so the second gives 4 + 0.5(3) = 5.5.",
+      "choiceExplanations": [
+        "The first step gives 3 + 0.5(2) = 4 at x = 1.5. The slope there is 3, so the second gives 4 + 0.5(3) = 5.5.",
+        "This is the exact value, since f(x) = x² + 2.",
+        "This is the value after the first step.",
+        "This uses one step of size 1."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Each step has size 0.5. Find a new slope before the second one.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-7-5-q04",
+      "topicId": "calcbc-7-5",
+      "concept": "table",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For dy/dx = y − x and f(0) = 2, two steps of size 1 are used. What is the estimate of f(2)?",
+      "choices": [
+        "6",
+        "8",
+        "7",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At (0, 2), the slope is 2, so f(1) ≈ 4. At (1, 4), the slope is 3, so f(2) ≈ 7.",
+      "choiceExplanations": [
+        "The slope at (1, 4) is 3 and not 2.",
+        "The second slope is 4 − 1 and not 4.",
+        "At (0, 2), the slope is 2, so f(1) ≈ 4. At (1, 4), the slope is 3, so f(2) ≈ 7.",
+        "This is the estimate of f(1)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Keep a table with x, y, and the slope.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-7-5-q05",
+      "topicId": "calcbc-7-5",
+      "concept": "error",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A solution curve is concave up on the interval of interest. How does an Euler’s method estimate compare with the true value?",
+      "choices": [
+        "It is exact.",
+        "It is too large.",
+        "It may be either one, whatever the concavity.",
+        "It is too small."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A tangent line lies below a curve that is concave up, so each step falls short.",
+      "choiceExplanations": [
+        "It would be exact if the curve were a line.",
+        "This happens when the curve is concave down.",
+        "When the curve is concave up all along, the lines stay below.",
+        "A tangent line lies below a curve that is concave up, so each step falls short."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Where is the tangent line, above or below the curve?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-5-q06",
+      "topicId": "calcbc-7-5",
+      "concept": "error",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "How can you usually make an Euler’s method estimate more accurate?",
+      "choices": [
+        "Start from a different initial condition.",
+        "Use more and smaller steps.",
+        "Use larger steps.",
+        "Use the slope at the end of the interval for every step."
+      ],
+      "correctAnswer": 1,
+      "explanation": "With a smaller step, the slope is corrected more often, and the path stays closer to the curve.",
+      "choiceExplanations": [
+        "This would give another solution.",
+        "With a smaller step, the slope is corrected more often, and the path stays closer to the curve.",
+        "A larger step goes farther along the wrong slope.",
+        "The slope has to be found at each new point."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How often should you check the direction?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-7-5-q07",
+      "topicId": "calcbc-7-5",
+      "concept": "table",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Let dy/dx = 3 + ky, where k is a constant, and y(0) = 1. One step of Euler’s method with size 0.2 gives y(0.2) ≈ 2. What is k?",
+      "choices": [
+        "5",
+        "1",
+        "2",
+        "0.2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "2 = 1 + 0.2(3 + k), so 3 + k = 5 and k = 2.",
+      "choiceExplanations": [
+        "This is the slope, 3 + k, and not k.",
+        "Then the slope would be 4, and the estimate would be 1.8.",
+        "2 = 1 + 0.2(3 + k), so 3 + k = 5 and k = 2.",
+        "This is the size of the step."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Write the equation for one step, and solve it for k.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-7-5-q08",
+      "topicId": "calcbc-7-5",
+      "concept": "error",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "Let y = f(x) be the solution to dy/dx = x − y with f(0) = 0. One step of size 1 is used to estimate f(1). Is the estimate too large or too small, and why?",
+      "choices": [
+        "Too small, because the curve is concave up",
+        "Neither, because the slope at the start is 0",
+        "Too large, because the slope is negative after x = 0",
+        "Too large, because the curve is concave down at x = 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The estimate is 0 + 1(0) = 0. y″ = 1 − dy/dx, which is positive while the slope is less than 1, so the curve bends up from its tangent line.",
+      "choiceExplanations": [
+        "The estimate is 0 + 1(0) = 0. y″ = 1 − dy/dx, which is positive while the slope is less than 1, so the curve bends up from its tangent line.",
+        "The slope does not stay 0.",
+        "The curve rises as x grows.",
+        "y″ = 1 − dy/dx = 1 at x = 0, so it is concave up."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find y″ by differentiating the equation.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-7-5-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-5",
+      "title": "Topic 7.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-7-5-q01",
+        "calcbc-7-5-q02",
+        "calcbc-7-5-q03"
+      ]
+    },
+    {
+      "id": "calcbc-7-5-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-5",
+      "title": "Approximating Solutions Using Euler’s Method topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-7-5-q04",
+        "calcbc-7-5-q05",
+        "calcbc-7-5-q06",
+        "calcbc-7-5-q07",
+        "calcbc-7-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "step": {
+      "id": "step",
+      "title": "One step",
+      "section": "step",
+      "topicId": "calcbc-7-5"
+    },
+    "table": {
+      "id": "table",
+      "title": "Keep a table",
+      "section": "table",
+      "topicId": "calcbc-7-5"
+    },
+    "error": {
+      "id": "error",
+      "title": "Too large or too small?",
+      "section": "error",
+      "topicId": "calcbc-7-5"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,457 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-7",
+    "courseId": "calcab",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "quizzes": [
+      {
+        "id": "calcab-7-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-7-1",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-7-2",
+    "courseId": "calcab",
+    "unitId": "calcab-7",
+    "order": 2,
+    "code": "7.2",
+    "title": "Verifying Solutions for Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "You do not have to solve an equation to know whether an answer is right. Take a derivative, and see whether the two sides agree."
+  },
+  "framework": null,
+  "contentRevision": "0d078266ce874c78",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-7-2",
+    "courseId": "calcab",
+    "unitId": "calcab-7",
+    "order": 2,
+    "code": "7.2",
+    "title": "Verifying Solutions for Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-7-2-solution",
+        "topicId": "calcab-7-2",
+        "term": "Solution",
+        "definition": "A function that makes a differential equation true for every x in an interval."
+      },
+      {
+        "id": "calcab-7-2-general-solution",
+        "topicId": "calcab-7-2",
+        "term": "General solution",
+        "definition": "The family of all solutions, written with a constant such as C."
+      },
+      {
+        "id": "calcab-7-2-particular-solution",
+        "topicId": "calcab-7-2",
+        "term": "Particular solution",
+        "definition": "The one solution that passes through a given point."
+      }
+    ],
+    "sections": [
+      {
+        "id": "verify",
+        "title": "Put it in, and compare",
+        "conceptTitle": "Put it in, and compare",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Is y = x² + 4 a solution to x(dy/dx) = 2y − 8? The derivative is dy/dx = 2x. The left side is x(2x) = 2x². The right side is 2(x² + 4) − 8 = 2x². They agree for every x, so it is."
+          },
+          {
+            "type": "order",
+            "title": "Verify y = sin(3x) for y″ + 9y = 0",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find y′ = 3 cos(3x).",
+              "Find y″ = −9 sin(3x).",
+              "Put both into the left side: −9 sin(3x) + 9 sin(3x).",
+              "See that this is 0, as the equation says."
+            ],
+            "why": "Work on each side separately. Do not start by assuming that they are equal."
+          },
+          {
+            "type": "callout",
+            "title": "For every x",
+            "text": "It is not enough for the two sides to agree at one point. They have to be the same function."
+          }
+        ],
+        "takeaway": "Differentiate, substitute, and compare."
+      },
+      {
+        "id": "many",
+        "title": "One equation, many answers",
+        "conceptTitle": "One equation, many answers",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "What function has the derivative 2x? y = x² does. So do y = x² + 1 and y = x² − 7. All of them have the form y = x² + C. This is the general solution. It is a whole family of functions."
+          },
+          {
+            "type": "graph",
+            "caption": "Five solutions to dy/dx = 2x",
+            "alt": "Five parabolas with the same shape, y = x² + C for C = −2, −1, 0, 1, and 2, one above another.",
+            "window": {
+              "x": [
+                -2.6,
+                2.6
+              ],
+              "y": [
+                -3,
+                6
+              ]
+            },
+            "height": 260,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "functions": [
+              {
+                "expr": "x^2 - 2"
+              },
+              {
+                "expr": "x^2 - 1",
+                "color": 2
+              },
+              {
+                "expr": "x^2",
+                "color": 3
+              },
+              {
+                "expr": "x^2 + 1",
+                "color": 2
+              },
+              {
+                "expr": "x^2 + 2"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The constant is not always added at the end. For dy/dx = 3y, the general solution is y = Ce^(3x). There, C is a factor."
+          }
+        ],
+        "takeaway": "A general solution has a C in it."
+      },
+      {
+        "id": "find",
+        "title": "Which one is yours?",
+        "conceptTitle": "Which one is yours?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A single point picks out one member of the family. y = Cx² is the general solution to x(dy/dx) = 2y. If the graph passes through (3, 18), then 18 = 9C, and C = 2. The particular solution is y = 2x²."
+          },
+          {
+            "type": "sort",
+            "title": "Solution or not?",
+            "prompt": "Is the function a solution to dy/dx = y?",
+            "bins": [
+              "Solution",
+              "Not a solution"
+            ],
+            "items": [
+              {
+                "text": "y = 7eˣ",
+                "bin": 0,
+                "why": "Its derivative is 7eˣ, the same function."
+              },
+              {
+                "text": "y = eˣ + 7",
+                "bin": 1,
+                "why": "Its derivative is eˣ, and y is eˣ + 7."
+              },
+              {
+                "text": "y = 0",
+                "bin": 0,
+                "why": "Its derivative is 0 too."
+              },
+              {
+                "text": "y = e^(7x)",
+                "bin": 1,
+                "why": "Its derivative is 7e^(7x)."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "You can also find a second derivative without solving anything. If dy/dx = x − y, then y″ = 1 − dy/dx. At the point (1, 4), dy/dx = −3, so y″ = 1 − (−3) = 4."
+          }
+        ],
+        "takeaway": "Put in the point, and solve for C."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "The second derivative of an unknown function",
+        "body": "A free-response question gives dy/dx = xy and asks for d²y/dx² in terms of x and y.",
+        "transferQuestion": "What is it, and what is the usual mistake?",
+        "feedback": "Use the product rule: y″ = y + x(dy/dx). Then replace dy/dx with xy: y″ = y + x²y. The usual mistake is to treat y as a constant and write y″ = y."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-7",
+      "albert-7"
+    ],
+    "summary": "You do not have to solve an equation to know whether an answer is right. Take a derivative, and see whether the two sides agree.",
+    "minutes": 7,
+    "learningGoals": [
+      "FUN-7.B Verify solutions to differential equations."
+    ],
+    "bigIdea": "A function is a solution if both sides of the equation come out the same when you put it in.",
+    "context": "Checking comes before solving. It needs nothing but the derivative rules from Units 2 and 3."
+  },
+  "bankPath": "calcab/banks/calcab-7-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-7",
+      "label": "Fiveable: AP Calculus Unit 7 overview",
+      "url": "https://fiveable.me/ap-calc/unit-7",
+      "note": "Checked for common mistakes, such as adding the constant after solving for y."
+    },
+    {
+      "id": "albert-7",
+      "label": "Albert: AP Calculus AB Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the seven AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

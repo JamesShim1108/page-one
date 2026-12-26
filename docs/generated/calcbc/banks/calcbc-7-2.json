@@ -1,0 +1,576 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-7-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 2,
+    "code": "7.2",
+    "title": "Verifying Solutions for Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "You do not have to solve an equation to know whether an answer is right. Take a derivative, and see whether the two sides agree."
+  },
+  "framework": null,
+  "contentRevision": "9930378dc1ebca0c",
+  "questions": [
+    {
+      "id": "calcbc-7-2-q01",
+      "topicId": "calcbc-7-2",
+      "concept": "verify",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "Which function is a solution to dy/dx = 3y?",
+      "choices": [
+        "y = x³",
+        "y = 5e^(3x)",
+        "y = 3eˣ",
+        "y = e^(x³)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The derivative of 5e^(3x) is 15e^(3x), and this is 3 times 5e^(3x).",
+      "choiceExplanations": [
+        "Its derivative is 3x², and 3y is 3x³.",
+        "The derivative of 5e^(3x) is 15e^(3x), and this is 3 times 5e^(3x).",
+        "Its derivative is 3eˣ, and 3y is 9eˣ.",
+        "Its derivative is 3x²e^(x³)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Take the derivative of each one, and compare it with 3y.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-2-q02",
+      "topicId": "calcbc-7-2",
+      "concept": "verify",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "To verify that y = x² + 4 is a solution to x(dy/dx) = 2y − 8, what should you do first?",
+      "choices": [
+        "Solve the equation for x.",
+        "Integrate x² + 4.",
+        "Put y = 0 into the equation.",
+        "Find dy/dx from y = x² + 4."
+      ],
+      "correctAnswer": 3,
+      "explanation": "dy/dx = 2x. Then x(2x) = 2x², and 2(x² + 4) − 8 = 2x². The two sides match.",
+      "choiceExplanations": [
+        "You have a function to test, so nothing has to be solved.",
+        "The equation has a derivative in it and no integral.",
+        "One value of y would not test the function.",
+        "dy/dx = 2x. Then x(2x) = 2x², and 2(x² + 4) − 8 = 2x². The two sides match."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does the equation need that you do not have yet?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-2-q03",
+      "topicId": "calcbc-7-2",
+      "concept": "many",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "How many solutions does dy/dx = 2x have?",
+      "choices": [
+        "Infinitely many",
+        "Exactly one, y = x²",
+        "Exactly two, y = x² and y = −x²",
+        "None"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Every function of the form y = x² + C has the derivative 2x.",
+      "choiceExplanations": [
+        "Every function of the form y = x² + C has the derivative 2x.",
+        "y = x² + 1 also works.",
+        "The derivative of −x² is −2x.",
+        "y = x² is one."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What can be added to x² without changing its derivative?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-2-q04",
+      "topicId": "calcbc-7-2",
+      "concept": "verify",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Which function is a solution to y″ + 9y = 0?",
+      "choices": [
+        "y = e^(3x)",
+        "y = 9 sin x",
+        "y = sin(3x)",
+        "y = cos(9x)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "y′ = 3 cos(3x) and y″ = −9 sin(3x). Adding 9 sin(3x) gives 0.",
+      "choiceExplanations": [
+        "Its second derivative is 9e^(3x), so the sum is 18e^(3x).",
+        "Its second derivative is −9 sin x, and 9y is 81 sin x.",
+        "y′ = 3 cos(3x) and y″ = −9 sin(3x). Adding 9 sin(3x) gives 0.",
+        "Its second derivative is −81 cos(9x)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The second derivative has to be −9 times the function.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-2-q05",
+      "topicId": "calcbc-7-2",
+      "concept": "many",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For which value of k is y = e^(kx) a solution to dy/dx = 7y?",
+      "choices": [
+        "1/7",
+        "−7",
+        "e⁷",
+        "7"
+      ],
+      "correctAnswer": 3,
+      "explanation": "dy/dx = ke^(kx) = ky. This equals 7y when k = 7.",
+      "choiceExplanations": [
+        "Then dy/dx would be y/7.",
+        "Then dy/dx would be −7y.",
+        "k is the exponent’s coefficient and has to be a plain 7.",
+        "dy/dx = ke^(kx) = ky. This equals 7y when k = 7."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Write the derivative in terms of y.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-2-q06",
+      "topicId": "calcbc-7-2",
+      "concept": "find",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "y = Cx² is the general solution to x(dy/dx) = 2y. Which solution passes through (3, 18)?",
+      "choices": [
+        "y = 6x²",
+        "y = 2x²",
+        "y = x² + 9",
+        "y = 18x²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "18 = C(3²) = 9C, so C = 2.",
+      "choiceExplanations": [
+        "At x = 3, this gives 54.",
+        "18 = C(3²) = 9C, so C = 2.",
+        "This passes through the point but does not have the form Cx².",
+        "C is not the y-coordinate of the point."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Put the point into the general solution, and solve for C.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-2-q07",
+      "topicId": "calcbc-7-2",
+      "concept": "verify",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "For which value of A is y = Ax + 5 a solution to dy/dx + y = 3x + 8 for all x?",
+      "choices": [
+        "8",
+        "5",
+        "3",
+        "There is none."
+      ],
+      "correctAnswer": 2,
+      "explanation": "dy/dx = A, so the left side is A + Ax + 5. The coefficients of x match when A = 3, and then 3 + 5 = 8 as well.",
+      "choiceExplanations": [
+        "This matches the constant on the right and not the coefficient of x.",
+        "Then the left side would be 5 + 5x + 5.",
+        "dy/dx = A, so the left side is A + Ax + 5. The coefficients of x match when A = 3, and then 3 + 5 = 8 as well.",
+        "Check A = 3: 3 + 3x + 5 = 3x + 8."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Match the coefficients of x first, and then check the constants.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-2-q08",
+      "topicId": "calcbc-7-2",
+      "concept": "find",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "Let y = f(x) be a solution to dy/dx = x − y with f(1) = 4. What is the value of the second derivative of f at x = 1?",
+      "choices": [
+        "4",
+        "−2",
+        "1",
+        "−3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "dy/dx = 1 − 4 = −3. Differentiate the equation: y″ = 1 − dy/dx = 1 − (−3) = 4.",
+      "choiceExplanations": [
+        "dy/dx = 1 − 4 = −3. Differentiate the equation: y″ = 1 − dy/dx = 1 − (−3) = 4.",
+        "The derivative of −y is −dy/dx, and dy/dx is −3.",
+        "This leaves out the term −dy/dx.",
+        "This is the first derivative at x = 1."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Differentiate both sides, and remember that y depends on x.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-7-2-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-2",
+      "title": "Topic 7.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-7-2-q01",
+        "calcbc-7-2-q02",
+        "calcbc-7-2-q03"
+      ]
+    },
+    {
+      "id": "calcbc-7-2-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-2",
+      "title": "Verifying Solutions for Differential Equations topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-7-2-q04",
+        "calcbc-7-2-q05",
+        "calcbc-7-2-q06",
+        "calcbc-7-2-q07",
+        "calcbc-7-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "verify": {
+      "id": "verify",
+      "title": "Put it in, and compare",
+      "section": "verify",
+      "topicId": "calcbc-7-2"
+    },
+    "many": {
+      "id": "many",
+      "title": "One equation, many answers",
+      "section": "many",
+      "topicId": "calcbc-7-2"
+    },
+    "find": {
+      "id": "find",
+      "title": "Which one is yours?",
+      "section": "find",
+      "topicId": "calcbc-7-2"
+    }
+  },
+  "assets": {}
+}

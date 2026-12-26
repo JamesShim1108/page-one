@@ -1,0 +1,574 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-8",
+    "courseId": "calcbc",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "quizzes": [
+      {
+        "id": "calcbc-8-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-5",
+            "questionIds": [
+              "calcbc-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-6",
+            "questionIds": [
+              "calcbc-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-8",
+            "questionIds": [
+              "calcbc-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-10",
+            "questionIds": [
+              "calcbc-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcbc-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcbc-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcbc-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcbc-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcbc-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcbc-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-13-quiz",
+        "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "calcbc-8-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-3",
+        "title": "A curve, a horn, and a line",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-8-12",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 12,
+    "code": "8.12",
+    "title": "Volume with Washer Method: Revolving Around Other Axes",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Two curves, one line, two distances. This is the last and longest setup in AB, and there is nothing new in it."
+  },
+  "framework": null,
+  "contentRevision": "abb20b25658d0227",
+  "questions": [
+    {
+      "id": "calcbc-8-12-q01",
+      "topicId": "calcbc-8-12",
+      "concept": "distance",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The region between y = f(x) and y = g(x), with f(x) > g(x) > 0, is revolved around y = −1. What is the outer radius?",
+      "choices": [
+        "f(x) − 1",
+        "f(x) + 1",
+        "g(x) + 1",
+        "f(x) − g(x)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The curve that is farther from y = −1 is f, and the distance is f(x) − (−1) = f(x) + 1.",
+      "choiceExplanations": [
+        "The axis is below the x-axis, so the distance is larger than f(x).",
+        "The curve that is farther from y = −1 is f, and the distance is f(x) − (−1) = f(x) + 1.",
+        "This is the inner radius.",
+        "This is the height of the region."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which curve is farther from the axis, and how far?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-8-12-q02",
+      "topicId": "calcbc-8-12",
+      "concept": "above",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The region between y = x and y = x² on [0, 1] is revolved around y = 2. Which curve gives the outer radius?",
+      "choices": [
+        "y = x, because it is above",
+        "Neither, because the region is below the axis",
+        "y = x, because x is larger than x²",
+        "y = x², because it is farther from y = 2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The axis is above the region, so the lower curve is farther from it.",
+      "choiceExplanations": [
+        "It is above, so it is closer to y = 2.",
+        "One of the two curves is always farther.",
+        "A larger y is closer to the line y = 2.",
+        "The axis is above the region, so the lower curve is farther from it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which curve is farther from a line that is above both?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-8-12-q03",
+      "topicId": "calcbc-8-12",
+      "concept": "above",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "For the region between y = x and y = x² on [0, 1] revolved around y = 2, which integral gives the volume?",
+      "choices": [
+        "π ∫[0, 1] ((2 − x²)² − (2 − x)²) dx",
+        "π ∫[0, 1] (x² − x⁴) dx",
+        "π ∫[0, 1] (x − x²)² dx",
+        "π ∫[0, 1] ((2 − x)² − (2 − x²)²) dx"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The outer radius is 2 − x², and the inner is 2 − x.",
+      "choiceExplanations": [
+        "The outer radius is 2 − x², and the inner is 2 − x.",
+        "This revolves around the x-axis.",
+        "This squares the height of the region.",
+        "This is inner minus outer."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Measure each curve’s distance from y = 2, and put the larger first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-8-12-q04",
+      "topicId": "calcbc-8-12",
+      "concept": "distance",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The region under y = √x, above the x-axis, from x = 0 to x = 4, is revolved around y = −1. Which integral gives the volume?",
+      "choices": [
+        "π ∫[0, 4] (√x + 1)² dx",
+        "π ∫[0, 4] x dx",
+        "π ∫[0, 4] ((√x + 1)² − 1) dx",
+        "π ∫[0, 4] (√x + 1 − 1)² dx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The outer radius is √x + 1. The inner radius is the distance from the x-axis to y = −1, which is 1.",
+      "choiceExplanations": [
+        "This leaves in the hole between the x-axis and y = −1.",
+        "This is the volume when the axis is the x-axis.",
+        "The outer radius is √x + 1. The inner radius is the distance from the x-axis to y = −1, which is 1.",
+        "The two radii are squared one at a time."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How far is the bottom of the region from the axis?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-8-12-q05",
+      "topicId": "calcbc-8-12",
+      "concept": "distance",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the value of π ∫[0, 4] ((√x + 1)² − 1) dx?",
+      "choices": [
+        "8π",
+        "68π/3",
+        "32π/3",
+        "56π/3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(√x + 1)² − 1 = x + 2√x. Its integral from 0 to 4 is 8 + 32/3 = 56/3.",
+      "choiceExplanations": [
+        "This is the integral of πx alone.",
+        "This leaves in the hole, which has a volume of 4π.",
+        "This is the integral of 2π√x alone.",
+        "(√x + 1)² − 1 = x + 2√x. Its integral from 0 to 4 is 8 + 32/3 = 56/3."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Expand first. The 1 cancels.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-8-12-q06",
+      "topicId": "calcbc-8-12",
+      "concept": "vertical",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The region between x = y² and x = y on 0 ≤ y ≤ 1 is revolved around x = 3. What are the outer and inner radii?",
+      "choices": [
+        "Outer 3 − y, inner 3 − y²",
+        "Outer 3 − y², inner 3 − y",
+        "Outer 3 + y, inner 3 + y²",
+        "Outer y, inner y²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "On (0, 1), y² < y, so the curve x = y² is farther to the left and farther from x = 3.",
+      "choiceExplanations": [
+        "y² is smaller than y, so it is farther from x = 3.",
+        "On (0, 1), y² < y, so the curve x = y² is farther to the left and farther from x = 3.",
+        "The axis is to the right of the region, so subtract.",
+        "These are distances from the y-axis."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which curve is farther from a line on the right?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-8-12-q07",
+      "topicId": "calcbc-8-12",
+      "concept": "vertical",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "The region between y = x² and y = 1, for x ≥ 0, is revolved around x = −1. Which integral gives the volume?",
+      "choices": [
+        "π ∫[0, 1] (√y + 1)² dy",
+        "π ∫[0, 1] ((√y − 1)² − 1) dy",
+        "π ∫[0, 1] ((√y + 1)² − 1) dy",
+        "π ∫[0, 1] ((x² + 1)² − 1) dx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At height y, the region goes from x = 0 to x = √y. The distances to x = −1 are 1 and √y + 1.",
+      "choiceExplanations": [
+        "This leaves in the hole between the y-axis and x = −1.",
+        "The axis is to the left of the y-axis, so add 1.",
+        "At height y, the region goes from x = 0 to x = √y. The distances to x = −1 are 1 and √y + 1.",
+        "The axis is vertical, so the slices are at heights y."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The region starts at the y-axis. How far is that from x = −1?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-8-12-q08",
+      "topicId": "calcbc-8-12",
+      "concept": "above",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "A region R lies between y = 0 and y = 5. It is revolved around y = 0, around y = 5, and around y = 8. Which statement must be true?",
+      "choices": [
+        "The volume around y = 8 is greater than the volume around y = 5.",
+        "The volume does not depend on the axis, because the region is the same.",
+        "The volume around y = 0 is the greatest.",
+        "The volume around y = 8 is the same as the volume around y = 0."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each point of R is 3 units farther from y = 8 than from y = 5. So each strip sweeps out a larger ring.",
+      "choiceExplanations": [
+        "Each point of R is 3 units farther from y = 8 than from y = 5. So each strip sweeps out a larger ring.",
+        "A region that is farther from the axis sweeps out more.",
+        "This depends on where the region lies. It is not true of a region close to y = 0.",
+        "The distances from the axis are different."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What happens to a ring when the same strip is moved farther from the axis?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-8-12-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-12",
+      "title": "Topic 8.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-8-12-q01",
+        "calcbc-8-12-q02",
+        "calcbc-8-12-q03"
+      ]
+    },
+    {
+      "id": "calcbc-8-12-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-12",
+      "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-8-12-q04",
+        "calcbc-8-12-q05",
+        "calcbc-8-12-q06",
+        "calcbc-8-12-q07",
+        "calcbc-8-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "distance": {
+      "id": "distance",
+      "title": "An axis below the region",
+      "section": "distance",
+      "topicId": "calcbc-8-12"
+    },
+    "above": {
+      "id": "above",
+      "title": "An axis above the region",
+      "section": "above",
+      "topicId": "calcbc-8-12"
+    },
+    "vertical": {
+      "id": "vertical",
+      "title": "Around a vertical line",
+      "section": "vertical",
+      "topicId": "calcbc-8-12"
+    }
+  },
+  "assets": {}
+}

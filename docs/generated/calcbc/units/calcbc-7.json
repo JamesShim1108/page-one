@@ -19,19 +19,352 @@
     "number": 7,
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    {
+      "id": "calcbc-7-2",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 2,
+      "code": "7.2",
+      "title": "Verifying Solutions for Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "You do not have to solve an equation to know whether an answer is right. Take a derivative, and see whether the two sides agree."
+    },
+    {
+      "id": "calcbc-7-3",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 3,
+      "code": "7.3",
+      "title": "Sketching Slope Fields",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "At each point, draw a short line with the slope that the equation gives. Then step back and look."
+    },
+    {
+      "id": "calcbc-7-4",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 4,
+      "code": "7.4",
+      "title": "Reasoning Using Slope Fields",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Drop a cork in a river and watch where it goes. A slope field is the river."
+    },
+    {
+      "id": "calcbc-7-5",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 5,
+      "code": "7.5",
+      "title": "Approximating Solutions Using Euler’s Method",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Walk along the slope field with your eyes closed, and open them every few steps to check the direction."
+    },
+    {
+      "id": "calcbc-7-6",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 6,
+      "code": "7.6",
+      "title": "Finding General Solutions Using Separation of Variables",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Put every y on one side and every x on the other. Then do what Unit 6 taught you, twice."
+    },
+    {
+      "id": "calcbc-7-7",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 7,
+      "code": "7.7",
+      "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "One point turns a family of curves into one curve. It also chooses the sign, and the place where the curve ends."
+    },
+    {
+      "id": "calcbc-7-8",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 8,
+      "code": "7.8",
+      "title": "Exponential Models with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "“The more there is, the faster it grows.” One sentence, one equation, and one function."
+    },
+    {
+      "id": "calcbc-7-9",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 9,
+      "code": "7.9",
+      "title": "Logistic Models with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Growth that starts out like an explosion and ends like a ceiling. You can read nearly everything about it without solving it."
+    }
+  ]
 }

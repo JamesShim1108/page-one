@@ -1,0 +1,509 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-8",
+    "courseId": "calcbc",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "quizzes": [
+      {
+        "id": "calcbc-8-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-5",
+            "questionIds": [
+              "calcbc-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-6",
+            "questionIds": [
+              "calcbc-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-8",
+            "questionIds": [
+              "calcbc-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-10",
+            "questionIds": [
+              "calcbc-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcbc-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcbc-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcbc-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcbc-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcbc-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcbc-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-13-quiz",
+        "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "calcbc-8-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-3",
+        "title": "A curve, a horn, and a line",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-8-4",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 4,
+    "code": "8.4",
+    "title": "Finding the Area Between Curves Expressed as Functions of x",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Slice the region into thin strips. Each strip is as tall as the top curve minus the bottom one."
+  },
+  "framework": null,
+  "contentRevision": "e0fe3c446bd3b05a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-8-4",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 4,
+    "code": "8.4",
+    "title": "Finding the Area Between Curves Expressed as Functions of x",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-8-4-representative-strip",
+        "topicId": "calcbc-8-4",
+        "term": "Representative strip",
+        "definition": "One thin slice of a region, drawn to show its height and width."
+      },
+      {
+        "id": "calcbc-8-4-point-of-intersection",
+        "topicId": "calcbc-8-4",
+        "term": "Point of intersection",
+        "definition": "A point where two graphs meet."
+      }
+    ],
+    "sections": [
+      {
+        "id": "top-bottom",
+        "title": "Top minus bottom",
+        "conceptTitle": "Top minus bottom",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "The region between y = 2x and y = x²",
+            "alt": "The line y = 2x and the parabola y = x squared meet at (0, 0) and (2, 4). The region between them is shaded, and one vertical strip at x = 1 runs from the parabola up to the line.",
+            "window": {
+              "x": [
+                -0.8,
+                3
+              ],
+              "y": [
+                -0.8,
+                5
+              ]
+            },
+            "height": 270,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "regions": [
+              {
+                "expr": "2x",
+                "base": "x^2",
+                "from": 0,
+                "to": 2
+              }
+            ],
+            "functions": [
+              {
+                "expr": "2x",
+                "domain": [
+                  -0.4,
+                  2.4
+                ]
+              },
+              {
+                "expr": "x^2",
+                "domain": [
+                  -0.8,
+                  2.2
+                ],
+                "color": 2
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  1,
+                  1
+                ],
+                "to": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  2,
+                  4
+                ],
+                "label": "(2, 4)",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "At x, a strip goes from x² up to 2x. Its height is 2x − x², and its width is dx. Add up the strips: ∫[0, 2] (2x − x²) dx = 4 − 8/3 = 4/3."
+          }
+        ],
+        "takeaway": "The height of a strip is a difference."
+      },
+      {
+        "id": "limits",
+        "title": "Where does it begin and end?",
+        "conceptTitle": "Where does it begin and end?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the question does not give you the limits, the curves do. Set them equal. For y = x² and y = x + 2: x² − x − 2 = 0, so x = −1 or x = 2."
+          },
+          {
+            "type": "order",
+            "title": "Find the area between two curves",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Set the curves equal to find the limits.",
+              "Test a value between the limits to see which one is on top.",
+              "Write the integral of top minus bottom.",
+              "Evaluate it."
+            ],
+            "why": "If your answer is negative, you have the top and the bottom the wrong way around."
+          },
+          {
+            "type": "callout",
+            "title": "Do not divide by x",
+            "text": "For x² = 2x, dividing by x loses the solution x = 0. Move everything to one side, and factor."
+          }
+        ],
+        "takeaway": "Set them equal, and test a point."
+      },
+      {
+        "id": "below",
+        "title": "Below the axis",
+        "conceptTitle": "Below the axis",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "What if both curves are below the x-axis? Nothing changes. The strip still goes from the bottom curve to the top one, and its height is still top minus bottom. Slide both graphs up by 100, and the region between them keeps its shape."
+          },
+          {
+            "type": "sort",
+            "title": "Which one is on top?",
+            "prompt": "Between the places where they meet, which curve is on top?",
+            "bins": [
+              "The first",
+              "The second"
+            ],
+            "items": [
+              {
+                "text": "y = x and y = x², on (0, 1)",
+                "bin": 0,
+                "why": "At 0.5: 0.5 and 0.25."
+              },
+              {
+                "text": "y = x² − 4 and y = 0, on (−2, 2)",
+                "bin": 1,
+                "why": "At 0: −4 and 0."
+              },
+              {
+                "text": "y = −x² and y = −4, on (−2, 2)",
+                "bin": 0,
+                "why": "At 0: 0 and −4."
+              },
+              {
+                "text": "y = x³ and y = x, on (0, 1)",
+                "bin": 1,
+                "why": "At 0.5: 0.125 and 0.5."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Top minus bottom, wherever the axis is."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Let the calculator do its part",
+        "body": "On the calculator section, the curves meet where eˣ = 4 − x², and there is no way to solve it by hand.",
+        "transferQuestion": "What should you do with the decimals?",
+        "feedback": "Find the intersections with the calculator, store them as A and B, and write the integral with A and B as limits. Do not round until the end. An answer has to be right to three decimal places, and rounding early can cost you the point."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "Slice the region into thin strips. Each strip is as tall as the top curve minus the bottom one.",
+    "minutes": 8,
+    "learningGoals": [
+      "CHA-5.A Calculate areas in the plane using the definite integral."
+    ],
+    "bigIdea": "Area = ∫ (top − bottom) dx, between the places where the curves meet.",
+    "context": "In Unit 6, the bottom of the region was always the x-axis. Now it can be anything."
+  },
+  "bankPath": "calcbc/banks/calcbc-8-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

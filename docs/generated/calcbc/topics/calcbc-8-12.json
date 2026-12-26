@@ -1,0 +1,543 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-8",
+    "courseId": "calcbc",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "quizzes": [
+      {
+        "id": "calcbc-8-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-5",
+            "questionIds": [
+              "calcbc-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-6",
+            "questionIds": [
+              "calcbc-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-8",
+            "questionIds": [
+              "calcbc-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-10",
+            "questionIds": [
+              "calcbc-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcbc-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcbc-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcbc-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcbc-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcbc-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcbc-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-13-quiz",
+        "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "calcbc-8-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-3",
+        "title": "A curve, a horn, and a line",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-8-12",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 12,
+    "code": "8.12",
+    "title": "Volume with Washer Method: Revolving Around Other Axes",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Two curves, one line, two distances. This is the last and longest setup in AB, and there is nothing new in it."
+  },
+  "framework": null,
+  "contentRevision": "abb20b25658d0227",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-8-12",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 12,
+    "code": "8.12",
+    "title": "Volume with Washer Method: Revolving Around Other Axes",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-8-12-gap",
+        "topicId": "calcbc-8-12",
+        "term": "Gap",
+        "definition": "The space between a region and the axis of revolution, which makes a hole in the solid."
+      },
+      {
+        "id": "calcbc-8-12-integral-expression",
+        "topicId": "calcbc-8-12",
+        "term": "Integral expression",
+        "definition": "The setup for an answer, with its limits and integrand, before it is evaluated."
+      }
+    ],
+    "sections": [
+      {
+        "id": "distance",
+        "title": "An axis below the region",
+        "conceptTitle": "An axis below the region",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Spin the region between f (on top) and g around y = −1. The distances are f(x) + 1 and g(x) + 1. f is farther, so R = f(x) + 1 and r = g(x) + 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "Watch out for a region that sits on the x-axis. Under y = √x, spun around y = −1, the bottom of the region is the x-axis, which is 1 away from the line. So r = 1, and the volume is π ∫[0, 4] ((√x + 1)² − 1²) dx = 56π/3."
+          },
+          {
+            "type": "callout",
+            "title": "The hidden hole",
+            "text": "The x-axis is a curve too. If the region ends there and the line is somewhere else, there is a gap, and a hole."
+          }
+        ],
+        "takeaway": "Add 1 to both, and then square each one."
+      },
+      {
+        "id": "above",
+        "title": "An axis above the region",
+        "conceptTitle": "An axis above the region",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "The region between y = x and y = x², with the axis y = 2",
+            "alt": "The line y = x and the parabola y = x squared on the interval from 0 to 1, with the region between them shaded and a dashed line at y = 2. At x = 0.6, two vertical segments go down from the dashed line: a shorter one to the line, and a longer one to the parabola.",
+            "window": {
+              "x": [
+                -0.4,
+                1.9
+              ],
+              "y": [
+                -0.4,
+                2.5
+              ]
+            },
+            "height": 290,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "regions": [
+              {
+                "expr": "x",
+                "base": "x^2",
+                "from": 0,
+                "to": 1
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x",
+                "domain": [
+                  0,
+                  1.15
+                ]
+              },
+              {
+                "expr": "x^2",
+                "domain": [
+                  0,
+                  1.1
+                ],
+                "color": 2
+              },
+              {
+                "expr": "2",
+                "domain": [
+                  -0.4,
+                  1.9
+                ],
+                "dashed": true,
+                "color": 3
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  0.57,
+                  2
+                ],
+                "to": [
+                  0.57,
+                  0.57
+                ]
+              },
+              {
+                "from": [
+                  0.66,
+                  2
+                ],
+                "to": [
+                  0.66,
+                  0.436
+                ]
+              }
+            ],
+            "points": [
+              {
+                "mark": false,
+                "at": [
+                  0.55,
+                  1.4
+                ],
+                "label": "r = 2 − x",
+                "position": "w"
+              },
+              {
+                "mark": false,
+                "at": [
+                  0.68,
+                  1.4
+                ],
+                "label": "R = 2 − x²",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Now the lower curve is the one that is farther away. R = 2 − x² and r = 2 − x. The volume is π ∫[0, 1] ((2 − x²)² − (2 − x)²) dx = 8π/15."
+          },
+          {
+            "type": "sort",
+            "title": "Which curve gives R?",
+            "prompt": "f is above g. Which curve is farther from the axis?",
+            "bins": [
+              "f",
+              "g"
+            ],
+            "items": [
+              {
+                "text": "Axis below both curves",
+                "bin": 0,
+                "why": "The upper curve is farther."
+              },
+              {
+                "text": "Axis above both curves",
+                "bin": 1,
+                "why": "The lower curve is farther."
+              },
+              {
+                "text": "Axis y = 10, with f and g between 0 and 4",
+                "bin": 1,
+                "why": "The line is above both."
+              },
+              {
+                "text": "Axis y = −3, with f and g between 0 and 4",
+                "bin": 0,
+                "why": "The line is below both."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Axis above: the lower curve makes the outer edge."
+      },
+      {
+        "id": "vertical",
+        "title": "Around a vertical line",
+        "conceptTitle": "Around a vertical line",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Do the same thing with x and y traded. For the region between x = y² and x = y on [0, 1], spun around x = 3, both curves are to the left of the line. y² is smaller, so it is farther left: R = 3 − y² and r = 3 − y."
+          },
+          {
+            "type": "order",
+            "title": "Set up any washer",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Draw the axis, and see whether it is horizontal or vertical.",
+              "Write both curves in terms of x for a horizontal axis, or y for a vertical one.",
+              "Find the distance from the axis to each curve.",
+              "Call the larger one R and the smaller one r.",
+              "Write π ∫ (R² − r²), with the limits."
+            ],
+            "why": "This works for every problem in 8.9 to 8.12. If r is 0, you have a disc."
+          }
+        ],
+        "takeaway": "Two distances, larger first."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Write, but do not evaluate",
+        "body": "Many questions say, “Write, but do not evaluate, an integral expression for the volume.”",
+        "transferQuestion": "What should you do with the time that you save?",
+        "feedback": "Check the setup. Is there a π? Are both radii squared, one at a time? Is the larger one first? Are the limits values of the right variable? Then stop. Evaluating it earns nothing, and an arithmetic mistake can only distract you."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "Two curves, one line, two distances. This is the last and longest setup in AB, and there is nothing new in it.",
+    "minutes": 8,
+    "learningGoals": [
+      "CHA-5.C Calculate volumes of solids of revolution using definite integrals."
+    ],
+    "bigIdea": "Find both distances from the axis. The larger one is R, even if it belongs to the lower curve.",
+    "context": "Put together 8.10, where the axis moved, and 8.11, where there was a hole."
+  },
+  "bankPath": "calcbc/banks/calcbc-8-12.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

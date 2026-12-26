@@ -1,0 +1,589 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-7-5",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 5,
+    "code": "7.5",
+    "title": "Approximating Solutions Using Euler’s Method",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Walk along the slope field with your eyes closed, and open them every few steps to check the direction."
+  },
+  "framework": null,
+  "contentRevision": "a0fa3dca4db7e09e",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-7-5",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 5,
+    "code": "7.5",
+    "title": "Approximating Solutions Using Euler’s Method",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-7-5-euler-s-method",
+        "topicId": "calcbc-7-5",
+        "term": "Euler’s method",
+        "definition": "A way to estimate a solution by following short tangent lines, one after another."
+      },
+      {
+        "id": "calcbc-7-5-step-size",
+        "topicId": "calcbc-7-5",
+        "term": "Step size",
+        "definition": "The change in x at each step, often written h or Δx."
+      }
+    ],
+    "sections": [
+      {
+        "id": "step",
+        "title": "One step",
+        "conceptTitle": "One step",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You know a point, and the differential equation gives the slope there. Go along that line for a short distance, h. Then stop, find the new slope, and go again."
+          },
+          {
+            "type": "graph",
+            "caption": "Two steps for dy/dx = y with y(0) = 1 and h = 1",
+            "alt": "The curve y = e to the x from x = 0 to x = 2, with two joined line segments below it. The first goes from (0, 1) to (1, 2), and the second from (1, 2) to (2, 4).",
+            "window": {
+              "x": [
+                -0.4,
+                2.6
+              ],
+              "y": [
+                -0.6,
+                8
+              ]
+            },
+            "height": 290,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "functions": [
+              {
+                "expr": "e^x",
+                "domain": [
+                  0,
+                  2.05
+                ],
+                "color": 2,
+                "label": "y = eˣ",
+                "labelAt": 1.5
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  0,
+                  1
+                ],
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "from": [
+                  1,
+                  2
+                ],
+                "to": [
+                  2,
+                  4
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "label": "(0, 1)",
+                "position": "se"
+              },
+              {
+                "at": [
+                  1,
+                  2
+                ],
+                "label": "(1, 2)",
+                "position": "se"
+              },
+              {
+                "at": [
+                  2,
+                  4
+                ],
+                "label": "(2, 4)",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The slope at (0, 1) is 1, so one step of size 1 leads to (1, 2). The slope there is 2, so the next step leads to (2, 4). The true value of e² is about 7.39. Two large steps are not enough."
+          }
+        ],
+        "takeaway": "y + h · (slope)"
+      },
+      {
+        "id": "table",
+        "title": "Keep a table",
+        "conceptTitle": "Keep a table",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "dy/dx = y − x, y(0) = 2, h = 1",
+            "columns": [
+              "x",
+              "y",
+              "slope y − x",
+              "change h · slope"
+            ],
+            "rows": [
+              [
+                "0",
+                "2",
+                "2",
+                "2"
+              ],
+              [
+                "1",
+                "4",
+                "3",
+                "3"
+              ],
+              [
+                "2",
+                "7",
+                "—",
+                "—"
+              ]
+            ]
+          },
+          {
+            "type": "order",
+            "title": "One row of the table",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Write x and y.",
+              "Find the slope from the differential equation.",
+              "Multiply the slope by the step.",
+              "Add this to y, and add the step to x, to start the next row."
+            ],
+            "why": "Use the slope at the start of the step, not at the end."
+          },
+          {
+            "type": "paragraph",
+            "text": "A question may work backward. If dy/dx = 3 + ky, y(0) = 1, and one step of size 0.2 gives 2, then 2 = 1 + 0.2(3 + k), so k = 2."
+          }
+        ],
+        "takeaway": "x, y, slope, change."
+      },
+      {
+        "id": "error",
+        "title": "Too large or too small?",
+        "conceptTitle": "Too large or too small?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Each step follows a tangent line. If the solution is concave up, its tangent lines are below it, and the estimate is too small. If it is concave down, the estimate is too large. Smaller steps bring it closer."
+          },
+          {
+            "type": "table",
+            "caption": "Estimates of e² with Euler’s method",
+            "columns": [
+              "Steps",
+              "h",
+              "Estimate"
+            ],
+            "rows": [
+              [
+                "1",
+                "2",
+                "3"
+              ],
+              [
+                "2",
+                "1",
+                "4"
+              ],
+              [
+                "4",
+                "0.5",
+                "5.06"
+              ],
+              [
+                "20",
+                "0.1",
+                "6.73"
+              ],
+              [
+                "exact",
+                "—",
+                "7.39"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Over or under?",
+            "prompt": "What does Euler’s method give for each solution?",
+            "bins": [
+              "Too small",
+              "Too large"
+            ],
+            "items": [
+              {
+                "text": "A solution with y″ > 0 all along the way",
+                "bin": 0,
+                "why": "The tangent lines are below the curve."
+              },
+              {
+                "text": "A solution with y″ < 0 all along the way",
+                "bin": 1,
+                "why": "The tangent lines are above the curve."
+              },
+              {
+                "text": "y = eˣ, going right from x = 0",
+                "bin": 0,
+                "why": "It is concave up."
+              },
+              {
+                "text": "y = √x, going right from x = 1",
+                "bin": 1,
+                "why": "It is concave down."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Concave up: too small. Concave down: too large."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Where the points are",
+        "body": "A free-response part asks for an estimate of f(1.4) with two steps of equal size, starting at x = 1.",
+        "transferQuestion": "What has to be on the page?",
+        "feedback": "The step size, 0.2, and both steps, with the slope at each one: f(1.2) ≈ f(1) + 0.2 · (slope at x = 1), and then f(1.4) ≈ (that value) + 0.2 · (slope at x = 1.2). A correct number with no steps shown may earn only part of the credit."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-7",
+      "albert-7"
+    ],
+    "summary": "Walk along the slope field with your eyes closed, and open them every few steps to check the direction.",
+    "minutes": 9,
+    "learningGoals": [
+      "FUN-7.C Estimate solutions to differential equations (Euler’s method)."
+    ],
+    "bigIdea": "Each step goes along a tangent line. New y = old y + step × slope.",
+    "context": "In 7.4, you used one tangent line to make one estimate. Euler’s method is the same idea, over and over."
+  },
+  "bankPath": "calcbc/banks/calcbc-7-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-7",
+      "label": "Fiveable: AP Calculus Unit 7 overview",
+      "url": "https://fiveable.me/ap-calc/unit-7",
+      "note": "Checked for common mistakes, such as adding the constant after solving for y."
+    },
+    {
+      "id": "albert-7",
+      "label": "Albert: AP Calculus AB Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the seven AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

@@ -384,7 +384,8 @@
 .recall {
   margin: 1.4rem 0 1.2rem;
 }
-.recall summary {
+.recall summary,
+.transfer-check > summary {
   display: grid;
   grid-template-columns: 1.55rem auto 1fr;
   align-items: center;
@@ -395,14 +396,33 @@
   font-weight: 600;
   cursor: pointer;
 }
-.recall summary::before {
+.transfer-check {
+  margin: 0.6rem 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.transfer-check > summary {
+  grid-template-columns: 1.55rem 1fr;
+}
+.transfer-check > p {
+  margin: 0;
+  padding: 0 0 0.6rem 1.55rem;
+}
+.connection:last-child {
+  border-bottom: 0;
+}
+.recall summary::before,
+.transfer-check > summary::before {
   content: "+";
   font: 500 1.35rem/1 var(--sans);
 }
-.recall[open] summary::before {
+.recall[open] summary::before,
+.transfer-check[open] > summary::before {
   content: "–";
 }
-.recall summary::-webkit-details-marker {
+.recall summary::-webkit-details-marker,
+.transfer-check > summary::-webkit-details-marker {
   display: none;
 }
 .recall summary span {

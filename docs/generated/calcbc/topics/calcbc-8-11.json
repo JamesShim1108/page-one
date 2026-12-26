@@ -1,0 +1,480 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-8",
+    "courseId": "calcbc",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "quizzes": [
+      {
+        "id": "calcbc-8-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-5",
+            "questionIds": [
+              "calcbc-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-6",
+            "questionIds": [
+              "calcbc-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-8",
+            "questionIds": [
+              "calcbc-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-10",
+            "questionIds": [
+              "calcbc-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcbc-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcbc-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcbc-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcbc-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcbc-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcbc-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-13-quiz",
+        "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "calcbc-8-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-3",
+        "title": "A curve, a horn, and a line",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-8-11",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 11,
+    "code": "8.11",
+    "title": "Volume with Washer Method: Revolving Around the x- or y-Axis",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "When there is a gap between the region and the axis, every slice has a hole in it."
+  },
+  "framework": null,
+  "contentRevision": "4d0de2bf061278d1",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-8-11",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 11,
+    "code": "8.11",
+    "title": "Volume with Washer Method: Revolving Around the x- or y-Axis",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-8-11-washer-method",
+        "topicId": "calcbc-8-11",
+        "term": "Washer method",
+        "definition": "Finding the volume of a solid of revolution whose slices are rings."
+      },
+      {
+        "id": "calcbc-8-11-outer-radius",
+        "topicId": "calcbc-8-11",
+        "term": "Outer radius",
+        "definition": "The distance from the axis to the farther curve."
+      },
+      {
+        "id": "calcbc-8-11-inner-radius",
+        "topicId": "calcbc-8-11",
+        "term": "Inner radius",
+        "definition": "The distance from the axis to the nearer curve."
+      }
+    ],
+    "sections": [
+      {
+        "id": "ring",
+        "title": "A ring",
+        "conceptTitle": "A ring",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "calcbc-washer-radii",
+            "alt": "Two pictures. On the left, a ring with outer radius R and inner radius r, labeled area = pi R squared − pi r squared. On the right, the region between the line y = x and the curve y = x squared. The distance from the x-axis to the line is marked R = x, and to the curve, r = x squared.",
+            "caption": "A washer, and where its two radii come from. Original drawing by Page One.",
+            "look": {
+              "ask": "Why are there two radii here?",
+              "answer": "The region does not touch the x-axis. The line is farther away and makes the outer edge. The curve is closer and makes the edge of the hole."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The area of the ring is πR² − πr². So the volume is π ∫[a, b] (R² − r²) dx."
+          },
+          {
+            "type": "callout",
+            "title": "Square each one, and then subtract",
+            "text": "R² − r² is not (R − r)². With R = 5 and r = 3, the first is 16 and the second is 4."
+          }
+        ],
+        "takeaway": "Big circle minus hole."
+      },
+      {
+        "id": "order",
+        "title": "Which is which?",
+        "conceptTitle": "Which is which?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The outer radius goes to the curve that is farther from the axis. For y = x and y = x² on [0, 1], spun around the x-axis, R = x and r = x². The volume is π ∫[0, 1] (x² − x⁴) dx = π(1/3 − 1/5) = 2π/15."
+          },
+          {
+            "type": "order",
+            "title": "Find a volume with washers",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Sketch the region and the axis.",
+              "Draw the outer radius, from the axis to the farther curve.",
+              "Draw the inner radius, from the axis to the nearer curve.",
+              "Square each one, and subtract.",
+              "Integrate, and multiply by π."
+            ],
+            "why": "Both radii start at the axis. The thickness of the region is not a radius."
+          },
+          {
+            "type": "sort",
+            "title": "Disc or washer?",
+            "prompt": "The region is spun around the x-axis. What do the slices look like?",
+            "bins": [
+              "Discs",
+              "Washers"
+            ],
+            "items": [
+              {
+                "text": "The region under y = eˣ, down to the x-axis",
+                "bin": 0,
+                "why": "It touches the axis."
+              },
+              {
+                "text": "The region between y = 3 and y = 1",
+                "bin": 1,
+                "why": "There is a gap of 1."
+              },
+              {
+                "text": "The region between y = √x and y = x",
+                "bin": 1,
+                "why": "The lower curve is above the axis."
+              },
+              {
+                "text": "The region between y = 4 − x² and the x-axis",
+                "bin": 0,
+                "why": "It touches the axis."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Farther curve: R. Nearer curve: r."
+      },
+      {
+        "id": "y-axis",
+        "title": "Around the y-axis",
+        "conceptTitle": "Around the y-axis",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Write both curves as x in terms of y. For y = x² and y = 2x, these are x = √y and x = y/2. Which one is farther from the y-axis? At y = 1, they are 1 and 1/2, so the parabola is."
+          },
+          {
+            "type": "paragraph",
+            "text": "The volume is π ∫[0, 4] (y − y²/4) dy = π(8 − 16/3) = 8π/3. The same region spun around the x-axis gives 64π/15. A different axis makes a different solid."
+          }
+        ],
+        "takeaway": "Solve for x, and test one value of y."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Study skill",
+        "title": "Check it with something simple",
+        "body": "The region between y = 5 and y = 3 from x = 0 to x = 12 is spun around the x-axis.",
+        "transferQuestion": "What solid is it, and does the washer formula agree with geometry?",
+        "feedback": "It is a pipe: a cylinder of radius 5 with a hole of radius 3. Geometry gives π(25)(12) − π(9)(12) = 192π. The integral gives π ∫[0, 12] (25 − 9) dx = 192π. If you use (5 − 3)², you get 48π, which is clearly too small."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "When there is a gap between the region and the axis, every slice has a hole in it.",
+    "minutes": 8,
+    "learningGoals": [
+      "CHA-5.C Calculate volumes of solids of revolution using definite integrals."
+    ],
+    "bigIdea": "Volume = π ∫ (R² − r²) dx: the big circle minus the hole.",
+    "context": "A washer is a disc with a smaller disc taken out of its middle."
+  },
+  "bankPath": "calcbc/banks/calcbc-8-11.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "calcbc-washer-radii": {
+      "id": "calcbc-washer-radii",
+      "title": "The two radii of a washer",
+      "file": "content/ap-calculus-ab/assets/washer-radii-1000.webp",
+      "width": 1000,
+      "height": 520,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-calculus-ab/assets/washer-radii-640.webp",
+          "width": 640,
+          "height": 333
+        }
+      ]
+    }
+  }
+}

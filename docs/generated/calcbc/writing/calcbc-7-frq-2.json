@@ -1,0 +1,435 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcbc-7-frq-2",
+    "version": 1,
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "exerciseType": "frq",
+    "promptTitle": "Differential equation in context, no calculator, 9 points",
+    "instructions": "No calculator. Allow about 15 minutes. Show the setup for every answer, because points go to the work as well as the result. You can work on paper and type only the key lines.",
+    "note": "Original practice question in the AP Calculus free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Set up",
+        "text": "Write the equation, limit, or derivative that you need before you put in numbers."
+      },
+      {
+        "label": "Check conditions",
+        "text": "Before you use a theorem, say why it applies."
+      },
+      {
+        "label": "Finish the sentence",
+        "text": "Give units when there is a context, and a reason when the part asks you to justify."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Use the line tangent to the graph of H at t = 0 to approximate the temperature of the tea at t = 5.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-7-4",
+            "sectionId": "concavity",
+            "label": "How it bends"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write d²H/dt² in terms of H. Use it to determine whether the approximation in part (a) is an underestimate or an overestimate. Give a reason.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-7-4",
+            "sectionId": "concavity",
+            "label": "How it bends"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Use separation of variables to find H(t).",
+        "required": true,
+        "rows": 10,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-7-8",
+            "sectionId": "cooling",
+            "label": "When it settles somewhere else"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Find the limit of H(t) as t approaches infinity, and interpret it in the context of the problem.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Write the setup, and then the answer.",
+        "review": [
+          {
+            "topicId": "calcbc-7-8",
+            "sectionId": "cooling",
+            "label": "When it settles somewhere else"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Slope",
+        "points": 1,
+        "guidance": "Earn the point for dH/dt = −7 at t = 0."
+      },
+      {
+        "id": "a-p2",
+        "field": "a",
+        "label": "(a) Approximation",
+        "points": 1,
+        "guidance": "Earn the point for 90 − 7(5) = 55."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Second derivative",
+        "points": 1,
+        "guidance": "Earn the point for −(1/10)(dH/dt) = (1/100)(H − 20)."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Conclusion with a reason",
+        "points": 1,
+        "guidance": "Earn the point for an underestimate, because d²H/dt² > 0 for H > 20, so the graph is concave up and lies above its tangent line."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Separation",
+        "points": 1,
+        "guidance": "Earn the point for dH/(H − 20) = −(1/10) dt."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Antiderivatives",
+        "points": 1,
+        "guidance": "Earn the point for ln|H − 20| = −t/10."
+      },
+      {
+        "id": "c-p3",
+        "field": "c",
+        "label": "(c) Constant and initial condition",
+        "points": 1,
+        "guidance": "Earn the point for adding C and using H(0) = 90, as in ln 70 = C."
+      },
+      {
+        "id": "c-p4",
+        "field": "c",
+        "label": "(c) Answer",
+        "points": 1,
+        "guidance": "Earn the point for H = 20 + 70e^(−t/10)."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Limit and meaning",
+        "points": 1,
+        "guidance": "Earn the point for 20 and for saying that the temperature of the tea approaches 20 degrees Celsius, the temperature of the room."
+      }
+    ],
+    "modelResponse": "(a) At t = 0, dH/dt = −(1/10)(90 − 20) = −7. So H(5) ≈ 90 + (−7)(5) = 55 degrees Celsius.\n\n(b) d²H/dt² = −(1/10)(dH/dt) = (1/100)(H − 20). For H > 20 this is positive, so the graph of H is concave up and lies above the tangent line. The approximation is an underestimate.\n\n(c) dH/(H − 20) = −(1/10) dt, so ln|H − 20| = −t/10 + C. At t = 0, ln 70 = C. So |H − 20| = 70e^(−t/10). The tea starts warmer than 20 degrees, so H − 20 is positive, and H = 20 + 70e^(−t/10).\n\n(d) e^(−t/10) approaches 0, so the limit is 20. Over time, the temperature of the tea approaches 20 degrees Celsius, which is the temperature of the room.",
+    "alternateModel": "In (b), you can also say that dH/dt is negative and increasing toward 0, so the tea cools more slowly than the tangent line does.",
+    "commonErrors": [
+      "Writing H = 90e^(−t/10). That tea would cool to 0 degrees.",
+      "Saying “underestimate, because it is concave up” without showing the second derivative.",
+      "Leaving the units and the room out of part (d).",
+      "Putting −1/10 with the wrong side, as in −10 dH/(H − 20) = dt, and then losing the minus sign."
+    ],
+    "title": "A cup of tea",
+    "headline": "Estimate a temperature, say whether the estimate is too low, and then find it exactly.",
+    "prompt": "A cup of tea is cooling in a room. Its temperature H, in degrees Celsius, satisfies dH/dt = −(1/10)(H − 20), where t is the time in minutes. At t = 0, the temperature of the tea is 90 degrees Celsius. (The situation is made up for practice.)"
+  }
+}

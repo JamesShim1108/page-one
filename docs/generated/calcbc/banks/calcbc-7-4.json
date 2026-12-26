@@ -1,0 +1,1096 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-7-4",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 4,
+    "code": "7.4",
+    "title": "Reasoning Using Slope Fields",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Drop a cork in a river and watch where it goes. A slope field is the river."
+  },
+  "framework": null,
+  "contentRevision": "a1a961a5ab9af3e4",
+  "questions": [
+    {
+      "id": "calcbc-7-4-q01",
+      "topicId": "calcbc-7-4",
+      "concept": "sketch",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "A solution curve in a slope field passes through a point where the segment has slope −2. What is true of the curve there?",
+      "choices": [
+        "It crosses the segment at a right angle.",
+        "Its tangent line has slope −2.",
+        "It has a minimum or a maximum.",
+        "It ends, and does not go any farther."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each segment is a small piece of the tangent line to the solution curve through that point.",
+      "choiceExplanations": [
+        "The curve follows the segment.",
+        "Each segment is a small piece of the tangent line to the solution curve through that point.",
+        "At a minimum of a smooth curve, the slope is zero.",
+        "A solution goes on in both directions as long as it is defined."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A segment shows the direction of the curve.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-7-4-q02",
+      "topicId": "calcbc-7-4",
+      "concept": "sketch",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "On the slope field shown, which best describes the solution curve through (0, 1)?",
+      "choices": [
+        "A line with slope 1",
+        "A curve that falls toward the x-axis as x increases",
+        "A horizontal line at y = 1",
+        "A curve that rises faster and faster as x increases"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The slope at (0, 1) is 1. As the curve rises, it enters rows with steeper segments.",
+      "choiceExplanations": [
+        "The slopes become steeper as y grows.",
+        "The slopes above the x-axis are positive.",
+        "The slope at height 1 is not zero.",
+        "The slope at (0, 1) is 1. As the curve rises, it enters rows with steeper segments."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Start at (0, 1), and follow the segments to the right.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "A slope field",
+          "alt": "A slope field for x and y from −3 to 3. All of the segments in a row have the same slope. On the x-axis they are flat. Above it they rise, and they are steeper farther up. Below it they fall, and they are steeper farther down.",
+          "window": {
+            "x": [
+              -3.5,
+              3.5
+            ],
+            "y": [
+              -3.5,
+              3.5
+            ]
+          },
+          "interactive": false,
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "segments": [
+            {
+              "from": [
+                -3.107,
+                -2.678
+              ],
+              "to": [
+                -2.893,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                -3.144,
+                -1.713
+              ],
+              "to": [
+                -2.856,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                -3.199,
+                -0.801
+              ],
+              "to": [
+                -2.801,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                -3.239,
+                0
+              ],
+              "to": [
+                -2.761,
+                0
+              ]
+            },
+            {
+              "from": [
+                -3.199,
+                0.801
+              ],
+              "to": [
+                -2.801,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                -3.144,
+                1.713
+              ],
+              "to": [
+                -2.856,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                -3.107,
+                2.678
+              ],
+              "to": [
+                -2.893,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                -2.107,
+                -2.678
+              ],
+              "to": [
+                -1.893,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                -2.144,
+                -1.713
+              ],
+              "to": [
+                -1.856,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                -2.199,
+                -0.801
+              ],
+              "to": [
+                -1.801,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                -2.239,
+                0
+              ],
+              "to": [
+                -1.761,
+                0
+              ]
+            },
+            {
+              "from": [
+                -2.199,
+                0.801
+              ],
+              "to": [
+                -1.801,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                -2.144,
+                1.713
+              ],
+              "to": [
+                -1.856,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                -2.107,
+                2.678
+              ],
+              "to": [
+                -1.893,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                -1.107,
+                -2.678
+              ],
+              "to": [
+                -0.893,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                -1.144,
+                -1.713
+              ],
+              "to": [
+                -0.856,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                -1.199,
+                -0.801
+              ],
+              "to": [
+                -0.801,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                -1.239,
+                0
+              ],
+              "to": [
+                -0.761,
+                0
+              ]
+            },
+            {
+              "from": [
+                -1.199,
+                0.801
+              ],
+              "to": [
+                -0.801,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                -1.144,
+                1.713
+              ],
+              "to": [
+                -0.856,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                -1.107,
+                2.678
+              ],
+              "to": [
+                -0.893,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                -0.107,
+                -2.678
+              ],
+              "to": [
+                0.107,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                -0.144,
+                -1.713
+              ],
+              "to": [
+                0.144,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                -0.199,
+                -0.801
+              ],
+              "to": [
+                0.199,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                -0.239,
+                0
+              ],
+              "to": [
+                0.239,
+                0
+              ]
+            },
+            {
+              "from": [
+                -0.199,
+                0.801
+              ],
+              "to": [
+                0.199,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                -0.144,
+                1.713
+              ],
+              "to": [
+                0.144,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                -0.107,
+                2.678
+              ],
+              "to": [
+                0.107,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                0.893,
+                -2.678
+              ],
+              "to": [
+                1.107,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                0.856,
+                -1.713
+              ],
+              "to": [
+                1.144,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                0.801,
+                -0.801
+              ],
+              "to": [
+                1.199,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                0.761,
+                0
+              ],
+              "to": [
+                1.239,
+                0
+              ]
+            },
+            {
+              "from": [
+                0.801,
+                0.801
+              ],
+              "to": [
+                1.199,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                0.856,
+                1.713
+              ],
+              "to": [
+                1.144,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                0.893,
+                2.678
+              ],
+              "to": [
+                1.107,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                1.893,
+                -2.678
+              ],
+              "to": [
+                2.107,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                1.856,
+                -1.713
+              ],
+              "to": [
+                2.144,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                1.801,
+                -0.801
+              ],
+              "to": [
+                2.199,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                1.761,
+                0
+              ],
+              "to": [
+                2.239,
+                0
+              ]
+            },
+            {
+              "from": [
+                1.801,
+                0.801
+              ],
+              "to": [
+                2.199,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                1.856,
+                1.713
+              ],
+              "to": [
+                2.144,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                1.893,
+                2.678
+              ],
+              "to": [
+                2.107,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                2.893,
+                -2.678
+              ],
+              "to": [
+                3.107,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                2.856,
+                -1.713
+              ],
+              "to": [
+                3.144,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                2.801,
+                -0.801
+              ],
+              "to": [
+                3.199,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                2.761,
+                0
+              ],
+              "to": [
+                3.239,
+                0
+              ]
+            },
+            {
+              "from": [
+                2.801,
+                0.801
+              ],
+              "to": [
+                3.199,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                2.856,
+                1.713
+              ],
+              "to": [
+                3.144,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                2.893,
+                2.678
+              ],
+              "to": [
+                3.107,
+                3.322
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-7-4-q03",
+      "topicId": "calcbc-7-4",
+      "concept": "equilibria",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "What is the equilibrium solution of dy/dx = 4 − 2y?",
+      "choices": [
+        "y = 2",
+        "y = 4",
+        "y = 0",
+        "y = −2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "An equilibrium solution is constant, so its slope is zero: 4 − 2y = 0, and y = 2.",
+      "choiceExplanations": [
+        "An equilibrium solution is constant, so its slope is zero: 4 − 2y = 0, and y = 2.",
+        "The slope would be −4.",
+        "The slope would be 4.",
+        "The slope would be 8."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "For which constant y is the slope always zero?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-4-q04",
+      "topicId": "calcbc-7-4",
+      "concept": "equilibria",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For dy/dt = y(5 − y), what happens to the solution with y(0) = 1 as t increases?",
+      "choices": [
+        "It falls toward 0.",
+        "It grows without bound.",
+        "It rises toward 5.",
+        "It stays at 1."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Between 0 and 5, y(5 − y) is positive, so the solution rises. It cannot cross the equilibrium at y = 5.",
+      "choiceExplanations": [
+        "At y = 1, the slope is 4, which is positive.",
+        "When y reaches 5, the slope is 0.",
+        "Between 0 and 5, y(5 − y) is positive, so the solution rises. It cannot cross the equilibrium at y = 5.",
+        "The slope at y = 1 is not zero."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the constant solutions first. Then look at the sign of the slope between them.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-4-q05",
+      "topicId": "calcbc-7-4",
+      "concept": "family",
+      "difficulty": "medium",
+      "skill": "notation",
+      "prompt": "The solutions of dy/dx = −x/y with y > 0 are the upper halves of circles centered at the origin. Which one passes through (3, 4)?",
+      "choices": [
+        "y = √(7 − x²)",
+        "y = −√(25 − x²)",
+        "y = 25 − x²",
+        "y = √(25 − x²)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The distance from the origin to (3, 4) is 5. So the circle is x² + y² = 25, and y > 0 gives the upper half.",
+      "choiceExplanations": [
+        "At x = 3, this is not even defined.",
+        "This is a lower half, and it passes through (3, −4).",
+        "At x = 3, this gives 16.",
+        "The distance from the origin to (3, 4) is 5. So the circle is x² + y² = 25, and y > 0 gives the upper half."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What is the radius of the circle through (3, 4)?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-7-4-q06",
+      "topicId": "calcbc-7-4",
+      "concept": "concavity",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Let y = f(x) be the solution to dy/dx = 2x + 1 that passes through (0, 3). What is true of its graph?",
+      "choices": [
+        "It is concave down everywhere.",
+        "It is concave up everywhere.",
+        "It is a line.",
+        "It has a point of inflection at x = 0."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The second derivative is the derivative of 2x + 1, which is 2. It is always positive.",
+      "choiceExplanations": [
+        "The second derivative is 2.",
+        "The second derivative is the derivative of 2x + 1, which is 2. It is always positive.",
+        "The slope changes as x changes.",
+        "The second derivative never changes sign."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Differentiate dy/dx.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-4-q07",
+      "topicId": "calcbc-7-4",
+      "concept": "family",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "On a slope field, two different solution curves of dy/dx = x + y seem to cross at a point. Why is this not possible?",
+      "choices": [
+        "Solution curves never have the same slope.",
+        "The curves would both have to be straight lines.",
+        "Each point has only one slope and only one solution through it.",
+        "The slope is not defined where the curves cross."
+      ],
+      "correctAnswer": 2,
+      "explanation": "For an equation such as this one, there is exactly one solution through each point. Two curves that met would be the same curve.",
+      "choiceExplanations": [
+        "They can have the same slope at different points.",
+        "Most solutions of this equation are not lines.",
+        "For an equation such as this one, there is exactly one solution through each point. Two curves that met would be the same curve.",
+        "x + y is defined everywhere."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many solutions go through one point?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-7-4-q08",
+      "topicId": "calcbc-7-4",
+      "concept": "concavity",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "Let y = f(x) be the solution to dy/dx = xy with f(1) = 2. The tangent line at x = 1 is used to estimate f(1.1). What is the estimate, and is it too large or too small?",
+      "choices": [
+        "2.2, and it is too small",
+        "2.02, and it is too small",
+        "4.2, and it is too large",
+        "2.2, and it is too large"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The slope is 1 · 2 = 2, so the estimate is 2 + 2(0.1) = 2.2. y″ = y + x(dy/dx) = 2 + 2 = 4 > 0, so the curve is above its tangent line.",
+      "choiceExplanations": [
+        "The slope is 1 · 2 = 2, so the estimate is 2 + 2(0.1) = 2.2. y″ = y + x(dy/dx) = 2 + 2 = 4 > 0, so the curve is above its tangent line.",
+        "The slope at (1, 2) is 2 and not 0.2.",
+        "Multiply the slope by the change in x, which is 0.1.",
+        "The curve is concave up near x = 1, so the tangent line is below it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the slope for the estimate, and then the sign of the second derivative.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-7-4-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-4",
+      "title": "Topic 7.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-7-4-q01",
+        "calcbc-7-4-q02",
+        "calcbc-7-4-q03"
+      ]
+    },
+    {
+      "id": "calcbc-7-4-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-4",
+      "title": "Reasoning Using Slope Fields topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-7-4-q04",
+        "calcbc-7-4-q05",
+        "calcbc-7-4-q06",
+        "calcbc-7-4-q07",
+        "calcbc-7-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "sketch": {
+      "id": "sketch",
+      "title": "Follow the segments",
+      "section": "sketch",
+      "topicId": "calcbc-7-4"
+    },
+    "equilibria": {
+      "id": "equilibria",
+      "title": "Where nothing changes",
+      "section": "equilibria",
+      "topicId": "calcbc-7-4"
+    },
+    "concavity": {
+      "id": "concavity",
+      "title": "How it bends",
+      "section": "concavity",
+      "topicId": "calcbc-7-4"
+    },
+    "family": {
+      "id": "family",
+      "title": "A family of curves",
+      "section": "family",
+      "topicId": "calcbc-7-4"
+    }
+  },
+  "assets": {}
+}

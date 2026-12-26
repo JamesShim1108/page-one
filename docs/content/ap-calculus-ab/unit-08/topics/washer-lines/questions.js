@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("8.12", [
+  question(
+    "distance",
+    2,
+    "easy",
+    "The region between y = f(x) and y = g(x), with f(x) > g(x) > 0, is revolved around y = −1. What is the outer radius?",
+    [
+      ["f(x) − 1", "The axis is below the x-axis, so the distance is larger than f(x)."],
+      ["f(x) + 1", null],
+      ["g(x) + 1", "This is the inner radius."],
+      ["f(x) − g(x)", "This is the height of the region."],
+    ],
+    "A",
+    "The curve that is farther from y = −1 is f, and the distance is f(x) − (−1) = f(x) + 1.",
+    "Which curve is farther from the axis, and how far?",
+  ),
+  question(
+    "above",
+    2,
+    "easy",
+    "The region between y = x and y = x² on [0, 1] is revolved around y = 2. Which curve gives the outer radius?",
+    [
+      ["y = x, because it is above", "It is above, so it is closer to y = 2."],
+      [
+        "Neither, because the region is below the axis",
+        "One of the two curves is always farther.",
+      ],
+      ["y = x, because x is larger than x²", "A larger y is closer to the line y = 2."],
+      ["y = x², because it is farther from y = 2", null],
+    ],
+    "C",
+    "The axis is above the region, so the lower curve is farther from it.",
+    "Which curve is farther from a line that is above both?",
+  ),
+  question(
+    "above",
+    4,
+    "easy",
+    "For the region between y = x and y = x² on [0, 1] revolved around y = 2, which integral gives the volume?",
+    [
+      ["π ∫[0, 1] ((2 − x²)² − (2 − x)²) dx", null],
+      ["π ∫[0, 1] (x² − x⁴) dx", "This revolves around the x-axis."],
+      ["π ∫[0, 1] (x − x²)² dx", "This squares the height of the region."],
+      ["π ∫[0, 1] ((2 − x)² − (2 − x²)²) dx", "This is inner minus outer."],
+    ],
+    "B",
+    "The outer radius is 2 − x², and the inner is 2 − x.",
+    "Measure each curve’s distance from y = 2, and put the larger first.",
+  ),
+  question(
+    "distance",
+    1,
+    "medium",
+    "The region under y = √x, above the x-axis, from x = 0 to x = 4, is revolved around y = −1. Which integral gives the volume?",
+    [
+      [
+        "π ∫[0, 4] (√x + 1)² dx",
+        "This leaves in the hole between the x-axis and y = −1.",
+      ],
+      ["π ∫[0, 4] x dx", "This is the volume when the axis is the x-axis."],
+      ["π ∫[0, 4] ((√x + 1)² − 1) dx", null],
+      ["π ∫[0, 4] (√x + 1 − 1)² dx", "The two radii are squared one at a time."],
+    ],
+    "A",
+    "The outer radius is √x + 1. The inner radius is the distance from the x-axis to y = −1, which is 1.",
+    "How far is the bottom of the region from the axis?",
+  ),
+  question(
+    "distance",
+    1,
+    "medium",
+    "What is the value of π ∫[0, 4] ((√x + 1)² − 1) dx?",
+    [
+      ["8π", "This is the integral of πx alone."],
+      ["68π/3", "This leaves in the hole, which has a volume of 4π."],
+      ["32π/3", "This is the integral of 2π√x alone."],
+      ["56π/3", null],
+    ],
+    "B",
+    "(√x + 1)² − 1 = x + 2√x. Its integral from 0 to 4 is 8 + 32/3 = 56/3.",
+    "Expand first. The 1 cancels.",
+  ),
+  question(
+    "vertical",
+    2,
+    "medium",
+    "The region between x = y² and x = y on 0 ≤ y ≤ 1 is revolved around x = 3. What are the outer and inner radii?",
+    [
+      ["Outer 3 − y, inner 3 − y²", "y² is smaller than y, so it is farther from x = 3."],
+      ["Outer 3 − y², inner 3 − y", null],
+      [
+        "Outer 3 + y, inner 3 + y²",
+        "The axis is to the right of the region, so subtract.",
+      ],
+      ["Outer y, inner y²", "These are distances from the y-axis."],
+    ],
+    "C",
+    "On (0, 1), y² < y, so the curve x = y² is farther to the left and farther from x = 3.",
+    "Which curve is farther from a line on the right?",
+  ),
+  question(
+    "vertical",
+    1,
+    "hard",
+    "The region between y = x² and y = 1, for x ≥ 0, is revolved around x = −1. Which integral gives the volume?",
+    [
+      [
+        "π ∫[0, 1] (√y + 1)² dy",
+        "This leaves in the hole between the y-axis and x = −1.",
+      ],
+      [
+        "π ∫[0, 1] ((√y − 1)² − 1) dy",
+        "The axis is to the left of the y-axis, so add 1.",
+      ],
+      ["π ∫[0, 1] ((√y + 1)² − 1) dy", null],
+      [
+        "π ∫[0, 1] ((x² + 1)² − 1) dx",
+        "The axis is vertical, so the slices are at heights y.",
+      ],
+    ],
+    "A",
+    "At height y, the region goes from x = 0 to x = √y. The distances to x = −1 are 1 and √y + 1.",
+    "The region starts at the y-axis. How far is that from x = −1?",
+  ),
+  question(
+    "above",
+    3,
+    "hard",
+    "A region R lies between y = 0 and y = 5. It is revolved around y = 0, around y = 5, and around y = 8. Which statement must be true?",
+    [
+      ["The volume around y = 8 is greater than the volume around y = 5.", null],
+      [
+        "The volume does not depend on the axis, because the region is the same.",
+        "A region that is farther from the axis sweeps out more.",
+      ],
+      [
+        "The volume around y = 0 is the greatest.",
+        "This depends on where the region lies. It is not true of a region close to y = 0.",
+      ],
+      [
+        "The volume around y = 8 is the same as the volume around y = 0.",
+        "The distances from the axis are different.",
+      ],
+    ],
+    "C",
+    "Each point of R is 3 units farther from y = 8 than from y = 5. So each strip sweeps out a larger ring.",
+    "What happens to a ring when the same strip is moved farther from the axis?",
+  ),
+]);

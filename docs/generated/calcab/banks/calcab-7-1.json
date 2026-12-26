@@ -1,0 +1,535 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-7",
+    "courseId": "calcab",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "quizzes": [
+      {
+        "id": "calcab-7-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-7-1",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-7-1",
+    "courseId": "calcab",
+    "unitId": "calcab-7",
+    "order": 1,
+    "code": "7.1",
+    "title": "Modeling Situations with Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "An equation that does not tell you where something is, but only how it is changing."
+  },
+  "framework": null,
+  "contentRevision": "e58ee31f1d35db26",
+  "questions": [
+    {
+      "id": "calcab-7-1-q01",
+      "topicId": "calcab-7-1",
+      "concept": "words",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "“The rate of change of P with respect to t is proportional to P.” Which equation says this?",
+      "choices": [
+        "P = kt",
+        "dP/dt = kP",
+        "dP/dt = kt",
+        "dP/dt = P + k"
+      ],
+      "correctAnswer": 1,
+      "explanation": "“The rate of change of P with respect to t” is dP/dt. “Proportional to P” means a constant times P.",
+      "choiceExplanations": [
+        "This says that P itself is proportional to t.",
+        "“The rate of change of P with respect to t” is dP/dt. “Proportional to P” means a constant times P.",
+        "This makes the rate proportional to t and not to P.",
+        "“Proportional to” means multiplied by a constant."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Translate the sentence one phrase at a time. “Is” becomes an equal sign.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-1-q02",
+      "topicId": "calcab-7-1",
+      "concept": "words",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The rate at which a balloon’s volume V decreases is proportional to the square of its surface area S. If k is a positive constant, which equation models this?",
+      "choices": [
+        "dV/dt = kS²",
+        "V = −kS²",
+        "dV/dt = −k/S²",
+        "dV/dt = −kS²"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A decreasing quantity has a negative rate. “Proportional to the square of S” means k times S².",
+      "choiceExplanations": [
+        "V decreases, so its rate must be negative.",
+        "This describes the volume and not its rate.",
+        "This would be inversely proportional.",
+        "A decreasing quantity has a negative rate. “Proportional to the square of S” means k times S²."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What sign does the rate of a decreasing quantity have?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-1-q03",
+      "topicId": "calcab-7-1",
+      "concept": "parts",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Which of these is a differential equation?",
+      "choices": [
+        "dy/dx = 3xy",
+        "x² + y² = 25",
+        "∫ y dx = 5",
+        "y = 3x² + 1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A differential equation has at least one derivative of an unknown function in it.",
+      "choiceExplanations": [
+        "A differential equation has at least one derivative of an unknown function in it.",
+        "This relates x and y with no derivative.",
+        "This has an integral and no derivative.",
+        "There is no derivative in it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for a derivative.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-1-q04",
+      "topicId": "calcab-7-1",
+      "concept": "words",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The temperature H of soup in a room at 70°F falls at a rate proportional to the difference between H and 70. With k > 0, which equation models this?",
+      "choices": [
+        "dH/dt = −kH",
+        "dH/dt = k(H − 70)",
+        "dH/dt = −k(H − 70)",
+        "dH/dt = −k(70 − H)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "H − 70 is positive while the soup is warmer than the room, so −k(H − 70) is negative, and the soup cools.",
+      "choiceExplanations": [
+        "The rate depends on the difference from 70 and not on H alone.",
+        "H is above 70, so this rate would be positive.",
+        "H − 70 is positive while the soup is warmer than the room, so −k(H − 70) is negative, and the soup cools.",
+        "70 − H is negative, so this rate would be positive."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check the sign with H = 100.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-1-q05",
+      "topicId": "calcab-7-1",
+      "concept": "parts",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A tank holds W gallons of water. Water runs in at 5 gallons per minute and leaks out at a rate equal to 2% of W per minute. Which equation models W?",
+      "choices": [
+        "dW/dt = 5W − 0.02",
+        "dW/dt = 5 + 0.02W",
+        "W = 5t − 0.02W",
+        "dW/dt = 5 − 0.02W"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The rate of change is the rate in minus the rate out: 5 − 0.02W.",
+      "choiceExplanations": [
+        "The 5 does not depend on W, and the leak does.",
+        "Water that leaks out makes W smaller.",
+        "This gives an amount and not a rate.",
+        "The rate of change is the rate in minus the rate out: 5 − 0.02W."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Rate in, minus rate out.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-7-1-q06",
+      "topicId": "calcab-7-1",
+      "concept": "checking",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "A rumor spreads through a school of 800 students. The rate at which the number N who have heard it grows is proportional to the product of N and the number who have not heard it. Which equation models this?",
+      "choices": [
+        "dN/dt = kN",
+        "dN/dt = kN(800 − N)",
+        "dN/dt = 800kN",
+        "dN/dt = k(800 − N)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The number who have not heard it is 800 − N. A product of N and this number is N(800 − N).",
+      "choiceExplanations": [
+        "This leaves out the students who have not heard it.",
+        "The number who have not heard it is 800 − N. A product of N and this number is N(800 − N).",
+        "The number who have not heard it is 800 − N.",
+        "This leaves out the students who spread it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How many have not heard it, if N have?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-1-q07",
+      "topicId": "calcab-7-1",
+      "concept": "checking",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "For dP/dt = 0.3P − 60, for which values of P is the population decreasing?",
+      "choices": [
+        "P > 200",
+        "P < 60",
+        "P < 200",
+        "P < 0.3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The rate is zero when 0.3P = 60, so P = 200. For smaller P, the rate is negative.",
+      "choiceExplanations": [
+        "Try P = 300: 90 − 60 is positive.",
+        "The rate is also negative for values such as P = 100.",
+        "The rate is zero when 0.3P = 60, so P = 200. For smaller P, the rate is negative.",
+        "This uses the constant and not the point where the rate is zero."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find where the rate is zero, and then test a value on each side.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-7-1-q08",
+      "topicId": "calcab-7-1",
+      "concept": "parts",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "In dy/dt = ky, t is measured in days and y in grams. What are the units of k?",
+      "choices": [
+        "1/day",
+        "grams per day",
+        "days",
+        "grams"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The left side is in grams per day, and y is in grams. So k is in 1/day.",
+      "choiceExplanations": [
+        "The left side is in grams per day, and y is in grams. So k is in 1/day.",
+        "These are the units of dy/dt.",
+        "k has to be per day and not days.",
+        "k times grams has to give grams per day."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Units have to match on both sides. What times grams gives grams per day?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-7-1-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "topicId": "calcab-7-1",
+      "title": "Topic 7.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-7-1-q01",
+        "calcab-7-1-q02",
+        "calcab-7-1-q03"
+      ]
+    },
+    {
+      "id": "calcab-7-1-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "topicId": "calcab-7-1",
+      "title": "Modeling Situations with Differential Equations topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-7-1-q04",
+        "calcab-7-1-q05",
+        "calcab-7-1-q06",
+        "calcab-7-1-q07",
+        "calcab-7-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "parts": {
+      "id": "parts",
+      "title": "What a differential equation is",
+      "section": "parts",
+      "topicId": "calcab-7-1"
+    },
+    "words": {
+      "id": "words",
+      "title": "From words to symbols",
+      "section": "words",
+      "topicId": "calcab-7-1"
+    },
+    "checking": {
+      "id": "checking",
+      "title": "Check the sign with a number",
+      "section": "checking",
+      "topicId": "calcab-7-1"
+    }
+  },
+  "assets": {}
+}

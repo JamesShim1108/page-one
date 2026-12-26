@@ -122,4 +122,28 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-calculus-bc-unit-6-cheat-sheet/",
     note: "Checked for integration by parts, partial fractions, and improper integrals.",
   },
+  {
+    id: "fiveable-7",
+    label: "Fiveable: AP Calculus Unit 7 overview",
+    url: "https://fiveable.me/ap-calc/unit-7",
+    note: "Checked for common mistakes, such as adding the constant after solving for y.",
+  },
+  {
+    id: "albert-7",
+    label: "Albert: AP Calculus AB Unit 7 cheat sheet",
+    url: "https://www.albert.io/blog/ap-calculus-ab-unit-7-cheat-sheet/",
+    note: "Checked for coverage of the seven AB topics and for exam tips.",
+  },
+  {
+    id: "fiveable-8",
+    label: "Fiveable: AP Calculus Unit 8 overview",
+    url: "https://fiveable.me/ap-calc/unit-8",
+    note: "Checked for common mistakes, such as treating displacement as total distance.",
+  },
+  {
+    id: "albert-8",
+    label: "Albert: AP Calculus AB Unit 8 cheat sheet",
+    url: "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+    note: "Checked for coverage of the twelve AB topics and for exam tips.",
+  },
 ];

@@ -1,0 +1,467 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcbc-7-practice",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "title": "Unit 7 mixed practice",
+    "quizType": "unit",
+    "selections": [
+      {
+        "topicId": "calcbc-7-1",
+        "questionIds": [
+          "calcbc-7-1-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-2",
+        "questionIds": [
+          "calcbc-7-2-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-3",
+        "questionIds": [
+          "calcbc-7-3-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-4",
+        "questionIds": [
+          "calcbc-7-4-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-6",
+        "questionIds": [
+          "calcbc-7-6-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-7",
+        "questionIds": [
+          "calcbc-7-7-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-8",
+        "questionIds": [
+          "calcbc-7-8-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-1",
+        "questionIds": [
+          "calcbc-7-1-q06"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-2",
+        "questionIds": [
+          "calcbc-7-2-q06"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-3",
+        "questionIds": [
+          "calcbc-7-3-q06"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-4",
+        "questionIds": [
+          "calcbc-7-4-q06"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-6",
+        "questionIds": [
+          "calcbc-7-6-q06"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-7",
+        "questionIds": [
+          "calcbc-7-7-q06"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-8",
+        "questionIds": [
+          "calcbc-7-8-q06"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-1",
+        "questionIds": [
+          "calcbc-7-1-q08"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-2",
+        "questionIds": [
+          "calcbc-7-2-q08"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-3",
+        "questionIds": [
+          "calcbc-7-3-q08"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-4",
+        "questionIds": [
+          "calcbc-7-4-q08"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-6",
+        "questionIds": [
+          "calcbc-7-6-q08"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-7",
+        "questionIds": [
+          "calcbc-7-7-q08"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-8",
+        "questionIds": [
+          "calcbc-7-8-q08"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-5",
+        "questionIds": [
+          "calcbc-7-5-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-9",
+        "questionIds": [
+          "calcbc-7-9-q04"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-5",
+        "questionIds": [
+          "calcbc-7-5-q06"
+        ]
+      },
+      {
+        "topicId": "calcbc-7-9",
+        "questionIds": [
+          "calcbc-7-9-q06"
+        ]
+      }
+    ],
+    "questionIds": [
+      "calcbc-7-1-q04",
+      "calcbc-7-2-q04",
+      "calcbc-7-3-q04",
+      "calcbc-7-4-q04",
+      "calcbc-7-6-q04",
+      "calcbc-7-7-q04",
+      "calcbc-7-8-q04",
+      "calcbc-7-1-q06",
+      "calcbc-7-2-q06",
+      "calcbc-7-3-q06",
+      "calcbc-7-4-q06",
+      "calcbc-7-6-q06",
+      "calcbc-7-7-q06",
+      "calcbc-7-8-q06",
+      "calcbc-7-1-q08",
+      "calcbc-7-2-q08",
+      "calcbc-7-3-q08",
+      "calcbc-7-4-q08",
+      "calcbc-7-6-q08",
+      "calcbc-7-7-q08",
+      "calcbc-7-8-q08",
+      "calcbc-7-5-q04",
+      "calcbc-7-9-q04",
+      "calcbc-7-5-q06",
+      "calcbc-7-9-q06"
+    ]
+  },
+  "bankPaths": [
+    "calcbc/banks/calcbc-7-1.json",
+    "calcbc/banks/calcbc-7-2.json",
+    "calcbc/banks/calcbc-7-3.json",
+    "calcbc/banks/calcbc-7-4.json",
+    "calcbc/banks/calcbc-7-6.json",
+    "calcbc/banks/calcbc-7-7.json",
+    "calcbc/banks/calcbc-7-8.json",
+    "calcbc/banks/calcbc-7-5.json",
+    "calcbc/banks/calcbc-7-9.json"
+  ]
+}

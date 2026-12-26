@@ -1,0 +1,526 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-7-8",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 8,
+    "code": "7.8",
+    "title": "Exponential Models with Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "“The more there is, the faster it grows.” One sentence, one equation, and one function."
+  },
+  "framework": null,
+  "contentRevision": "9c0867665a53fb41",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-7-8",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 8,
+    "code": "7.8",
+    "title": "Exponential Models with Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-7-8-exponential-growth-and-decay",
+        "topicId": "calcbc-7-8",
+        "term": "Exponential growth and decay",
+        "definition": "Change in which the rate is proportional to the amount: dy/dt = ky."
+      },
+      {
+        "id": "calcbc-7-8-half-life",
+        "topicId": "calcbc-7-8",
+        "term": "Half-life",
+        "definition": "The time that it takes for a decaying quantity to fall to half."
+      }
+    ],
+    "sections": [
+      {
+        "id": "model",
+        "title": "dy/dt = ky",
+        "conceptTitle": "dy/dt = ky",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Separate and integrate dy/dt = ky, and you get y = Ce^(kt). At t = 0, y = C, so C is the starting amount: y = y₀e^(kt)."
+          },
+          {
+            "type": "graph",
+            "caption": "y = 3e^(kt)",
+            "alt": "An exponential curve that starts at (0, 3). A slider changes k from −1 to 1. When k is positive the curve rises, when it is zero the curve is flat, and when it is negative the curve falls toward zero.",
+            "window": {
+              "x": [
+                -0.4,
+                5
+              ],
+              "y": [
+                -0.6,
+                9
+              ]
+            },
+            "height": 280,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "axisLabels": {
+              "x": "t",
+              "y": "y"
+            },
+            "functions": [
+              {
+                "expr": "3*e^(k*x)",
+                "domain": [
+                  0,
+                  5
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  3
+                ],
+                "label": "(0, 3)",
+                "position": "ne"
+              }
+            ],
+            "sliders": [
+              {
+                "name": "k",
+                "min": -1,
+                "max": 1,
+                "step": 0.1,
+                "value": 0.3,
+                "label": "Rate k"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In equal times, the amount is multiplied by equal factors. If a culture goes from 100 to 300 cells in 4 hours, it goes from 300 to 900 in the next 4. You do not need k to answer that."
+          }
+        ],
+        "takeaway": "Starting amount in front, k in the exponent."
+      },
+      {
+        "id": "half-life",
+        "title": "Doubling and halving",
+        "conceptTitle": "Doubling and halving",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "How long does it take for y to double? Set 2y₀ = y₀e^(kt). The starting amount cancels: 2 = e^(kt), so t = (ln 2)/k. For decay, the half-life is (ln 2)/|k|. Neither one depends on how much there was at the start."
+          },
+          {
+            "type": "table",
+            "caption": "Find k, or find the time",
+            "columns": [
+              "You know",
+              "You get"
+            ],
+            "rows": [
+              [
+                "It doubles every 6 years.",
+                "k = (ln 2)/6"
+              ],
+              [
+                "Its half-life is 30 years.",
+                "k = −(ln 2)/30"
+              ],
+              [
+                "dy/dt = −0.02y",
+                "a half-life of (ln 2)/0.02 ≈ 34.7"
+              ],
+              [
+                "It triples in 4 hours.",
+                "k = (ln 3)/4"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Is it exponential?",
+            "prompt": "Does the quantity satisfy dy/dt = ky?",
+            "bins": [
+              "Yes",
+              "No"
+            ],
+            "items": [
+              {
+                "text": "Money that earns 4% per year, added continuously",
+                "bin": 0,
+                "why": "The rate is 4% of what is there."
+              },
+              {
+                "text": "A candle that burns down 2 centimeters each hour",
+                "bin": 1,
+                "why": "The rate is constant, so its height is linear."
+              },
+              {
+                "text": "A radioactive element",
+                "bin": 0,
+                "why": "The more there is, the faster it decays."
+              },
+              {
+                "text": "The distance that a dropped stone falls",
+                "bin": 1,
+                "why": "Its speed grows with time and not with distance."
+              }
+            ]
+          }
+        ],
+        "takeaway": "(ln 2) over the rate."
+      },
+      {
+        "id": "cooling",
+        "title": "When it settles somewhere else",
+        "conceptTitle": "When it settles somewhere else",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Tea does not cool to zero. It cools to the temperature of the room. In dH/dt = −k(H − 20), the quantity that decays is H − 20, the difference. So H − 20 = 70e^(−kt) if the tea starts at 90, and H = 20 + 70e^(−kt)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Think about the difference. If the tea goes from 90 to 55 degrees in 10 minutes, the difference goes from 70 to 35. It has halved. In the next 10 minutes, it halves again, to 17.5. The tea is then at 37.5 degrees."
+          },
+          {
+            "type": "order",
+            "title": "Find a temperature after 20 minutes",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Subtract the room’s temperature to get the difference.",
+              "Find the factor by which the difference changes in 10 minutes.",
+              "Use the factor again for the next 10 minutes.",
+              "Add the room’s temperature back."
+            ],
+            "why": "Work with the difference. The tea’s own temperature does not halve."
+          }
+        ],
+        "takeaway": "The difference decays exponentially."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Real world",
+        "title": "Dating old wood",
+        "body": "Carbon-14 has a half-life of about 5,730 years. A piece of wood has 30% of the carbon-14 that living wood has.",
+        "transferQuestion": "Write an expression for its age, and say roughly how old it is.",
+        "feedback": "0.30 = e^(−(ln 2)t/5,730), so t = 5,730 · ln(1/0.30)/ln 2, or about 9,950 years. Check: one half-life leaves 50% and two leave 25%, so the answer must be a little less than 11,460."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-7",
+      "albert-7"
+    ],
+    "summary": "“The more there is, the faster it grows.” One sentence, one equation, and one function.",
+    "minutes": 9,
+    "learningGoals": [
+      "FUN-7.F Interpret the meaning of a differential equation and its variables in context.",
+      "FUN-7.G Determine general and particular solutions for problems involving differential equations in context."
+    ],
+    "bigIdea": "If the rate of change is proportional to the amount, the amount is y₀e^(kt).",
+    "context": "You have solved this equation already. It comes up so often that it is worth knowing by heart."
+  },
+  "bankPath": "calcbc/banks/calcbc-7-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-7",
+      "label": "Fiveable: AP Calculus Unit 7 overview",
+      "url": "https://fiveable.me/ap-calc/unit-7",
+      "note": "Checked for common mistakes, such as adding the constant after solving for y."
+    },
+    {
+      "id": "albert-7",
+      "label": "Albert: AP Calculus AB Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the seven AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

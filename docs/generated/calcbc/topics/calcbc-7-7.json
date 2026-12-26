@@ -1,0 +1,509 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-7-7",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 7,
+    "code": "7.7",
+    "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "One point turns a family of curves into one curve. It also chooses the sign, and the place where the curve ends."
+  },
+  "framework": null,
+  "contentRevision": "a6363e0f23ab2d4b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-7-7",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 7,
+    "code": "7.7",
+    "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-7-7-particular-solution",
+        "topicId": "calcbc-7-7",
+        "term": "Particular solution",
+        "definition": "The one solution that satisfies an initial condition."
+      },
+      {
+        "id": "calcbc-7-7-domain-of-a-solution",
+        "topicId": "calcbc-7-7",
+        "term": "Domain of a solution",
+        "definition": "The largest interval that contains the starting point and on which the solution is defined."
+      }
+    ],
+    "sections": [
+      {
+        "id": "solve",
+        "title": "The whole routine",
+        "conceptTitle": "The whole routine",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "Solve dy/dx = xy with y(0) = 4",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Separate: (1/y) dy = x dx.",
+              "Integrate, with a constant: ln|y| = x²/2 + C.",
+              "Use the point: ln 4 = 0 + C.",
+              "Put C back: ln|y| = x²/2 + ln 4.",
+              "Solve for y: y = 4e^(x²/2)."
+            ],
+            "why": "Use the point as soon as you have a C. The numbers stay simpler."
+          },
+          {
+            "type": "paragraph",
+            "text": "Each of these lines can earn a point: separating, the two antiderivatives, the constant together with the initial condition, and the answer. If there is no constant, you cannot earn the points that come after it."
+          }
+        ],
+        "takeaway": "Separate, integrate, C, point, y."
+      },
+      {
+        "id": "sign",
+        "title": "Which root? Which sign?",
+        "conceptTitle": "Which root? Which sign?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Take dy/dx = x/y with y(0) = −3. Then y² = x² + C, and 9 = C. So y² = x² + 9. There are two square roots, and only one of them is a solution through (0, −3): y = −√(x² + 9)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Absolute values work in the same way. ln|y − 5| = −2x + ln 4 gives |y − 5| = 4e^(−2x). If y(0) = 1, then y − 5 is negative, so |y − 5| = 5 − y, and y = 5 − 4e^(−2x)."
+          },
+          {
+            "type": "sort",
+            "title": "Plus or minus?",
+            "prompt": "Which sign does the initial condition choose?",
+            "bins": [
+              "Positive root",
+              "Negative root"
+            ],
+            "items": [
+              {
+                "text": "y² = x + 4, with y(0) = 2",
+                "bin": 0,
+                "why": "y is positive at the start."
+              },
+              {
+                "text": "y² = x + 4, with y(0) = −2",
+                "bin": 1,
+                "why": "y is negative at the start."
+              },
+              {
+                "text": "y² = 25 − x², with y(3) = 4",
+                "bin": 0,
+                "why": "This is the upper half of the circle."
+              },
+              {
+                "text": "y² = 2x² + 1, with y(0) = −1",
+                "bin": 1,
+                "why": "y is negative at the start."
+              }
+            ]
+          }
+        ],
+        "takeaway": "The starting point decides."
+      },
+      {
+        "id": "accumulation",
+        "title": "When you cannot integrate",
+        "conceptTitle": "When you cannot integrate",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "What is the solution to dy/dx = sin(x²) with y(2) = 7? Nobody can write an ordinary formula for the integral of sin(x²). You can still write the answer: y = 7 + ∫[2, x] sin(t²) dt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Check it. At x = 2, the integral is 0, so y = 7. By the Fundamental Theorem, the derivative is sin(x²). The starting value goes in front, and the starting x goes at the bottom of the integral."
+          }
+        ],
+        "takeaway": "y = (starting value) + ∫[starting x, x] (the rate)."
+      },
+      {
+        "id": "domain",
+        "title": "Where the solution lives",
+        "conceptTitle": "Where the solution lives",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "The solution to dy/dx = y² with y(0) = 1",
+            "alt": "The curve y = 1/(1 − x) for x less than 1. It passes through (0, 1), is close to the x-axis on the left, and shoots up toward a dashed vertical line at x = 1.",
+            "window": {
+              "x": [
+                -4,
+                2.5
+              ],
+              "y": [
+                -1,
+                6
+              ]
+            },
+            "height": 260,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "functions": [
+              {
+                "expr": "1/(1 - x)",
+                "domain": [
+                  -4,
+                  0.83
+                ]
+              }
+            ],
+            "asymptotes": [
+              {
+                "x": 1
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "label": "(0, 1)",
+                "position": "se"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The formula y = 1/(1 − x) makes sense for x > 1 too. But the solution cannot jump over the asymptote. A solution is one unbroken curve through the starting point, so its domain is x < 1."
+          },
+          {
+            "type": "callout",
+            "title": "Two checks for the domain",
+            "text": "The function has to be defined, and the interval has to contain the starting x."
+          }
+        ],
+        "takeaway": "One interval, with the starting point in it."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Points for a wrong answer",
+        "body": "A student separates correctly, makes a small error in one antiderivative, adds C, and uses the point.",
+        "transferQuestion": "Is the rest of the work worthless?",
+        "feedback": "No. The student earns the point for separating, the point for the antiderivative that is right, and usually the point for the constant and the initial condition. A student who leaves out the C earns fewer points, even with perfect antiderivatives."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-7",
+      "albert-7"
+    ],
+    "summary": "One point turns a family of curves into one curve. It also chooses the sign, and the place where the curve ends.",
+    "minutes": 10,
+    "learningGoals": [
+      "FUN-7.E Determine particular solutions to differential equations."
+    ],
+    "bigIdea": "Separate, integrate, add C, use the point, and solve for y, in that order.",
+    "context": "This is the whole free-response part in one lesson. It is usually worth about five points."
+  },
+  "bankPath": "calcbc/banks/calcbc-7-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-7",
+      "label": "Fiveable: AP Calculus Unit 7 overview",
+      "url": "https://fiveable.me/ap-calc/unit-7",
+      "note": "Checked for common mistakes, such as adding the constant after solving for y."
+    },
+    {
+      "id": "albert-7",
+      "label": "Albert: AP Calculus AB Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the seven AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

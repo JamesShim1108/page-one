@@ -1,0 +1,489 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-8",
+    "courseId": "calcab",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "quizzes": [
+      {
+        "id": "calcab-8-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-5",
+            "questionIds": [
+              "calcab-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-6",
+            "questionIds": [
+              "calcab-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-8",
+            "questionIds": [
+              "calcab-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-10",
+            "questionIds": [
+              "calcab-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcab-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcab-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcab-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcab-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcab-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcab-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcab-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcab-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcab-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-8-1",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-8-3",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 3,
+    "code": "8.3",
+    "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "People come in, people go out, and you want to know how many are in the room."
+  },
+  "framework": null,
+  "contentRevision": "b5e96328a1414d1c",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-8-3",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 3,
+    "code": "8.3",
+    "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-8-3-net-change",
+        "topicId": "calcab-8-3",
+        "term": "Net change",
+        "definition": "The integral of a rate of change over an interval."
+      },
+      {
+        "id": "calcab-8-3-net-rate",
+        "topicId": "calcab-8-3",
+        "term": "Net rate",
+        "definition": "The rate in minus the rate out."
+      }
+    ],
+    "sections": [
+      {
+        "id": "meaning",
+        "title": "What the integral says",
+        "conceptTitle": "What the integral says",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If W′(t) is in pounds per week, then ∫[0, 8] W′(t) dt is in pounds. It is the weight gained in the first 8 weeks, and not the weight."
+          },
+          {
+            "type": "paragraph",
+            "text": "When you interpret an integral, give three things: what it is an amount of, the units, and the interval of time."
+          }
+        ],
+        "takeaway": "Amount, units, and interval."
+      },
+      {
+        "id": "start",
+        "title": "Do not forget the start",
+        "conceptTitle": "Do not forget the start",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A tank holds 50 liters, and water enters at R(t) liters per hour. After 6 hours, it holds 50 + ∫[0, 6] R(t) dt."
+          },
+          {
+            "type": "paragraph",
+            "text": "You can also go backward. If a reservoir holds 800 at t = 3, then at t = 1 it held 800 − ∫[1, 3] V′(t) dt. You take away the change that had not happened yet."
+          }
+        ],
+        "takeaway": "Then plus change is now."
+      },
+      {
+        "id": "in-out",
+        "title": "In and out",
+        "conceptTitle": "In and out",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "People enter a museum at a rate of E(t) = 200 − 20t and leave at a rate of L(t) = 30t, in people per hour. It is empty at the start."
+          },
+          {
+            "type": "graph",
+            "caption": "E(t) = 200 − 20t and L(t) = 30t",
+            "alt": "Two lines. E falls from (0, 200), and L rises from (0, 0). They cross at (4, 120). The region between them from 0 to 4 is shaded.",
+            "window": {
+              "x": [
+                -0.5,
+                8.6
+              ],
+              "y": [
+                -20,
+                250
+              ]
+            },
+            "height": 270,
+            "ticks": {
+              "x": 1,
+              "y": 50
+            },
+            "axisLabels": {
+              "x": "t",
+              "y": "rate"
+            },
+            "interactive": false,
+            "regions": [
+              {
+                "expr": "200 - 20x",
+                "base": "30x",
+                "from": 0,
+                "to": 4
+              }
+            ],
+            "functions": [
+              {
+                "expr": "200 - 20x",
+                "domain": [
+                  0,
+                  8
+                ],
+                "label": "E",
+                "labelAt": 6.6
+              },
+              {
+                "expr": "30x",
+                "domain": [
+                  0,
+                  7.6
+                ],
+                "color": 2,
+                "label": "L",
+                "labelAt": 6.6
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  4,
+                  120
+                ],
+                "label": "(4, 120)",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "While E is above L, the number inside rises. At t = 4 the two rates are equal, and after that the number falls. So the greatest number is at t = 4: ∫[0, 4] (200 − 50t) dt = 400 people."
+          },
+          {
+            "type": "order",
+            "title": "Find the greatest number inside",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Set the rate in equal to the rate out.",
+              "Find the time.",
+              "Integrate the difference to find the number at that time.",
+              "Compare it with the number at each end of the interval."
+            ],
+            "why": "This is the Candidates Test, with an integral in place of a formula."
+          },
+          {
+            "type": "sort",
+            "title": "Which one answers the question?",
+            "prompt": "Match each question to an expression.",
+            "bins": [
+              "E(t) − L(t) at one time",
+              "∫ E(t) dt",
+              "∫ (E(t) − L(t)) dt"
+            ],
+            "items": [
+              {
+                "text": "How many people have come in by t = 3?",
+                "bin": 1,
+                "why": "Count only the ones who entered."
+              },
+              {
+                "text": "How many people are inside at t = 3?",
+                "bin": 2,
+                "why": "Those who entered, less those who left."
+              },
+              {
+                "text": "Is the number of people rising at t = 3?",
+                "bin": 0,
+                "why": "Look at the sign of the rate."
+              },
+              {
+                "text": "How many tickets were sold in the first hour, one to each person who came in?",
+                "bin": 1,
+                "why": "Each person who came in bought one."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Net rate = in − out."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "“Is the amount increasing?”",
+        "body": "A question asks whether the amount of water in a tank is increasing at t = 5.",
+        "transferQuestion": "What do you compare, and what do you write?",
+        "feedback": "Compare the two rates at t = 5. “E(5) = 100 and L(5) = 150. Since E(5) < L(5), the number of people is decreasing at t = 5.” Give both numbers. You do not need an integral, because the question is about a rate and not an amount."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "People come in, people go out, and you want to know how many are in the room.",
+    "minutes": 8,
+    "learningGoals": [
+      "CHA-4.D Interpret the meaning of a definite integral in accumulation problems.",
+      "CHA-4.E Determine net change using definite integrals in applied contexts."
+    ],
+    "bigIdea": "Amount now = amount at the start + ∫ (rate in − rate out).",
+    "context": "The first free-response question on many exams is one of these. The story changes from year to year, and the calculus does not."
+  },
+  "bankPath": "calcab/banks/calcab-8-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

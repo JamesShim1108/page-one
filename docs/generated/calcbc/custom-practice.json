@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "courseId": "calcbc",
-  "revision": "e5b76d18ebc13441",
+  "revision": "80abd31fe84bcb4a",
   "pools": [
     {
       "id": "calcbc-1-1:calcbc-1-1-quiz",
@@ -1004,6 +1004,333 @@
         "calcbc-6-14-q08",
         "calcbc-6-14-q09",
         "calcbc-6-14-q10"
+      ]
+    },
+    {
+      "id": "calcbc-7-1:calcbc-7-1-quiz",
+      "quizId": "calcbc-7-1-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-1",
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "bankPath": "calcbc/banks/calcbc-7-1.json",
+      "questionIds": [
+        "calcbc-7-1-q05",
+        "calcbc-7-1-q07"
+      ]
+    },
+    {
+      "id": "calcbc-7-2:calcbc-7-2-quiz",
+      "quizId": "calcbc-7-2-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-2",
+      "code": "7.2",
+      "title": "Verifying Solutions for Differential Equations",
+      "bankPath": "calcbc/banks/calcbc-7-2.json",
+      "questionIds": [
+        "calcbc-7-2-q05",
+        "calcbc-7-2-q07"
+      ]
+    },
+    {
+      "id": "calcbc-7-3:calcbc-7-3-quiz",
+      "quizId": "calcbc-7-3-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-3",
+      "code": "7.3",
+      "title": "Sketching Slope Fields",
+      "bankPath": "calcbc/banks/calcbc-7-3.json",
+      "questionIds": [
+        "calcbc-7-3-q05",
+        "calcbc-7-3-q07"
+      ]
+    },
+    {
+      "id": "calcbc-7-4:calcbc-7-4-quiz",
+      "quizId": "calcbc-7-4-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-4",
+      "code": "7.4",
+      "title": "Reasoning Using Slope Fields",
+      "bankPath": "calcbc/banks/calcbc-7-4.json",
+      "questionIds": [
+        "calcbc-7-4-q05",
+        "calcbc-7-4-q07"
+      ]
+    },
+    {
+      "id": "calcbc-7-5:calcbc-7-5-quiz",
+      "quizId": "calcbc-7-5-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-5",
+      "code": "7.5",
+      "title": "Approximating Solutions Using Euler’s Method",
+      "bankPath": "calcbc/banks/calcbc-7-5.json",
+      "questionIds": [
+        "calcbc-7-5-q05",
+        "calcbc-7-5-q07",
+        "calcbc-7-5-q08"
+      ]
+    },
+    {
+      "id": "calcbc-7-6:calcbc-7-6-quiz",
+      "quizId": "calcbc-7-6-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-6",
+      "code": "7.6",
+      "title": "Finding General Solutions Using Separation of Variables",
+      "bankPath": "calcbc/banks/calcbc-7-6.json",
+      "questionIds": [
+        "calcbc-7-6-q05",
+        "calcbc-7-6-q07"
+      ]
+    },
+    {
+      "id": "calcbc-7-7:calcbc-7-7-quiz",
+      "quizId": "calcbc-7-7-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-7",
+      "code": "7.7",
+      "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+      "bankPath": "calcbc/banks/calcbc-7-7.json",
+      "questionIds": [
+        "calcbc-7-7-q05",
+        "calcbc-7-7-q07"
+      ]
+    },
+    {
+      "id": "calcbc-7-8:calcbc-7-8-quiz",
+      "quizId": "calcbc-7-8-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-8",
+      "code": "7.8",
+      "title": "Exponential Models with Differential Equations",
+      "bankPath": "calcbc/banks/calcbc-7-8.json",
+      "questionIds": [
+        "calcbc-7-8-q05",
+        "calcbc-7-8-q07"
+      ]
+    },
+    {
+      "id": "calcbc-7-9:calcbc-7-9-quiz",
+      "quizId": "calcbc-7-9-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "topicId": "calcbc-7-9",
+      "code": "7.9",
+      "title": "Logistic Models with Differential Equations",
+      "bankPath": "calcbc/banks/calcbc-7-9.json",
+      "questionIds": [
+        "calcbc-7-9-q05",
+        "calcbc-7-9-q07",
+        "calcbc-7-9-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-1:calcbc-8-1-quiz",
+      "quizId": "calcbc-8-1-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-1",
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "bankPath": "calcbc/banks/calcbc-8-1.json",
+      "questionIds": [
+        "calcbc-8-1-q05",
+        "calcbc-8-1-q06",
+        "calcbc-8-1-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-2:calcbc-8-2-quiz",
+      "quizId": "calcbc-8-2-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-2",
+      "code": "8.2",
+      "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
+      "bankPath": "calcbc/banks/calcbc-8-2.json",
+      "questionIds": [
+        "calcbc-8-2-q05",
+        "calcbc-8-2-q06",
+        "calcbc-8-2-q07"
+      ]
+    },
+    {
+      "id": "calcbc-8-3:calcbc-8-3-quiz",
+      "quizId": "calcbc-8-3-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-3",
+      "code": "8.3",
+      "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
+      "bankPath": "calcbc/banks/calcbc-8-3.json",
+      "questionIds": [
+        "calcbc-8-3-q06",
+        "calcbc-8-3-q07",
+        "calcbc-8-3-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-4:calcbc-8-4-quiz",
+      "quizId": "calcbc-8-4-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-4",
+      "code": "8.4",
+      "title": "Finding the Area Between Curves Expressed as Functions of x",
+      "bankPath": "calcbc/banks/calcbc-8-4.json",
+      "questionIds": [
+        "calcbc-8-4-q05",
+        "calcbc-8-4-q07",
+        "calcbc-8-4-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-5:calcbc-8-5-quiz",
+      "quizId": "calcbc-8-5-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-5",
+      "code": "8.5",
+      "title": "Finding the Area Between Curves Expressed as Functions of y",
+      "bankPath": "calcbc/banks/calcbc-8-5.json",
+      "questionIds": [
+        "calcbc-8-5-q05",
+        "calcbc-8-5-q06",
+        "calcbc-8-5-q07",
+        "calcbc-8-5-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-6:calcbc-8-6-quiz",
+      "quizId": "calcbc-8-6-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-6",
+      "code": "8.6",
+      "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
+      "bankPath": "calcbc/banks/calcbc-8-6.json",
+      "questionIds": [
+        "calcbc-8-6-q05",
+        "calcbc-8-6-q06",
+        "calcbc-8-6-q07",
+        "calcbc-8-6-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-7:calcbc-8-7-quiz",
+      "quizId": "calcbc-8-7-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-7",
+      "code": "8.7",
+      "title": "Volumes with Cross Sections: Squares and Rectangles",
+      "bankPath": "calcbc/banks/calcbc-8-7.json",
+      "questionIds": [
+        "calcbc-8-7-q05",
+        "calcbc-8-7-q06",
+        "calcbc-8-7-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-8:calcbc-8-8-quiz",
+      "quizId": "calcbc-8-8-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-8",
+      "code": "8.8",
+      "title": "Volumes with Cross Sections: Triangles and Semicircles",
+      "bankPath": "calcbc/banks/calcbc-8-8.json",
+      "questionIds": [
+        "calcbc-8-8-q05",
+        "calcbc-8-8-q06",
+        "calcbc-8-8-q07",
+        "calcbc-8-8-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-9:calcbc-8-9-quiz",
+      "quizId": "calcbc-8-9-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-9",
+      "code": "8.9",
+      "title": "Volume with Disc Method: Revolving Around the x- or y-Axis",
+      "bankPath": "calcbc/banks/calcbc-8-9.json",
+      "questionIds": [
+        "calcbc-8-9-q05",
+        "calcbc-8-9-q07",
+        "calcbc-8-9-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-10:calcbc-8-10-quiz",
+      "quizId": "calcbc-8-10-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-10",
+      "code": "8.10",
+      "title": "Volume with Disc Method: Revolving Around Other Axes",
+      "bankPath": "calcbc/banks/calcbc-8-10.json",
+      "questionIds": [
+        "calcbc-8-10-q05",
+        "calcbc-8-10-q06",
+        "calcbc-8-10-q07",
+        "calcbc-8-10-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-11:calcbc-8-11-quiz",
+      "quizId": "calcbc-8-11-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-11",
+      "code": "8.11",
+      "title": "Volume with Washer Method: Revolving Around the x- or y-Axis",
+      "bankPath": "calcbc/banks/calcbc-8-11.json",
+      "questionIds": [
+        "calcbc-8-11-q05",
+        "calcbc-8-11-q07",
+        "calcbc-8-11-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-12:calcbc-8-12-quiz",
+      "quizId": "calcbc-8-12-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-12",
+      "code": "8.12",
+      "title": "Volume with Washer Method: Revolving Around Other Axes",
+      "bankPath": "calcbc/banks/calcbc-8-12.json",
+      "questionIds": [
+        "calcbc-8-12-q05",
+        "calcbc-8-12-q06",
+        "calcbc-8-12-q08"
+      ]
+    },
+    {
+      "id": "calcbc-8-13:calcbc-8-13-quiz",
+      "quizId": "calcbc-8-13-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "topicId": "calcbc-8-13",
+      "code": "8.13",
+      "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled",
+      "bankPath": "calcbc/banks/calcbc-8-13.json",
+      "questionIds": [
+        "calcbc-8-13-q05",
+        "calcbc-8-13-q07",
+        "calcbc-8-13-q08"
       ]
     }
   ]

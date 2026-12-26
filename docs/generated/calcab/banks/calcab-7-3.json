@@ -1,0 +1,1493 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-7",
+    "courseId": "calcab",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "quizzes": [
+      {
+        "id": "calcab-7-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-7-1",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-7-3",
+    "courseId": "calcab",
+    "unitId": "calcab-7",
+    "order": 3,
+    "code": "7.3",
+    "title": "Sketching Slope Fields",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "At each point, draw a short line with the slope that the equation gives. Then step back and look."
+  },
+  "framework": null,
+  "contentRevision": "278fb98c663bd82e",
+  "questions": [
+    {
+      "id": "calcab-7-3-q01",
+      "topicId": "calcab-7-3",
+      "concept": "draw",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "In a slope field for dy/dx = x + y, what is the slope of the segment at (1, 2)?",
+      "choices": [
+        "2",
+        "3",
+        "1/2",
+        "−1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Put the point into the equation: 1 + 2 = 3.",
+      "choiceExplanations": [
+        "This is only the y-coordinate.",
+        "Put the point into the equation: 1 + 2 = 3.",
+        "This divides the two coordinates.",
+        "This subtracts them."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The equation tells you the slope at every point.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-3-q02",
+      "topicId": "calcab-7-3",
+      "concept": "draw",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "At which point does the slope field for dy/dx = x²y have a horizontal segment?",
+      "choices": [
+        "(1, 1)",
+        "(2, −1)",
+        "(−1, 3)",
+        "(0, 5)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The slope is 0² · 5 = 0.",
+      "choiceExplanations": [
+        "The slope is 1.",
+        "The slope is −4.",
+        "The slope is 3.",
+        "The slope is 0² · 5 = 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Where is the product equal to zero?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-3-q03",
+      "topicId": "calcab-7-3",
+      "concept": "match",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Which differential equation has the slope field shown?",
+      "choices": [
+        "dy/dx = y",
+        "dy/dx = x + y",
+        "dy/dx = −y",
+        "dy/dx = x"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The slopes are the same all along each row, so they depend only on y. They are positive above the axis and negative below.",
+      "choiceExplanations": [
+        "The slopes are the same all along each row, so they depend only on y. They are positive above the axis and negative below.",
+        "The slopes would change along each row.",
+        "The slopes above the x-axis would be negative.",
+        "The slopes would be the same up and down each column."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Do the slopes change when you move across, or when you move up?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "A slope field",
+          "alt": "A slope field for x and y from −3 to 3. All of the segments in a row have the same slope. On the x-axis they are flat. Above it they rise, and they are steeper farther up. Below it they fall, and they are steeper farther down.",
+          "window": {
+            "x": [
+              -3.5,
+              3.5
+            ],
+            "y": [
+              -3.5,
+              3.5
+            ]
+          },
+          "interactive": false,
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "segments": [
+            {
+              "from": [
+                -3.107,
+                -2.678
+              ],
+              "to": [
+                -2.893,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                -3.144,
+                -1.713
+              ],
+              "to": [
+                -2.856,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                -3.199,
+                -0.801
+              ],
+              "to": [
+                -2.801,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                -3.239,
+                0
+              ],
+              "to": [
+                -2.761,
+                0
+              ]
+            },
+            {
+              "from": [
+                -3.199,
+                0.801
+              ],
+              "to": [
+                -2.801,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                -3.144,
+                1.713
+              ],
+              "to": [
+                -2.856,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                -3.107,
+                2.678
+              ],
+              "to": [
+                -2.893,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                -2.107,
+                -2.678
+              ],
+              "to": [
+                -1.893,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                -2.144,
+                -1.713
+              ],
+              "to": [
+                -1.856,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                -2.199,
+                -0.801
+              ],
+              "to": [
+                -1.801,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                -2.239,
+                0
+              ],
+              "to": [
+                -1.761,
+                0
+              ]
+            },
+            {
+              "from": [
+                -2.199,
+                0.801
+              ],
+              "to": [
+                -1.801,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                -2.144,
+                1.713
+              ],
+              "to": [
+                -1.856,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                -2.107,
+                2.678
+              ],
+              "to": [
+                -1.893,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                -1.107,
+                -2.678
+              ],
+              "to": [
+                -0.893,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                -1.144,
+                -1.713
+              ],
+              "to": [
+                -0.856,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                -1.199,
+                -0.801
+              ],
+              "to": [
+                -0.801,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                -1.239,
+                0
+              ],
+              "to": [
+                -0.761,
+                0
+              ]
+            },
+            {
+              "from": [
+                -1.199,
+                0.801
+              ],
+              "to": [
+                -0.801,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                -1.144,
+                1.713
+              ],
+              "to": [
+                -0.856,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                -1.107,
+                2.678
+              ],
+              "to": [
+                -0.893,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                -0.107,
+                -2.678
+              ],
+              "to": [
+                0.107,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                -0.144,
+                -1.713
+              ],
+              "to": [
+                0.144,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                -0.199,
+                -0.801
+              ],
+              "to": [
+                0.199,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                -0.239,
+                0
+              ],
+              "to": [
+                0.239,
+                0
+              ]
+            },
+            {
+              "from": [
+                -0.199,
+                0.801
+              ],
+              "to": [
+                0.199,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                -0.144,
+                1.713
+              ],
+              "to": [
+                0.144,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                -0.107,
+                2.678
+              ],
+              "to": [
+                0.107,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                0.893,
+                -2.678
+              ],
+              "to": [
+                1.107,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                0.856,
+                -1.713
+              ],
+              "to": [
+                1.144,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                0.801,
+                -0.801
+              ],
+              "to": [
+                1.199,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                0.761,
+                0
+              ],
+              "to": [
+                1.239,
+                0
+              ]
+            },
+            {
+              "from": [
+                0.801,
+                0.801
+              ],
+              "to": [
+                1.199,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                0.856,
+                1.713
+              ],
+              "to": [
+                1.144,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                0.893,
+                2.678
+              ],
+              "to": [
+                1.107,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                1.893,
+                -2.678
+              ],
+              "to": [
+                2.107,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                1.856,
+                -1.713
+              ],
+              "to": [
+                2.144,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                1.801,
+                -0.801
+              ],
+              "to": [
+                2.199,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                1.761,
+                0
+              ],
+              "to": [
+                2.239,
+                0
+              ]
+            },
+            {
+              "from": [
+                1.801,
+                0.801
+              ],
+              "to": [
+                2.199,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                1.856,
+                1.713
+              ],
+              "to": [
+                2.144,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                1.893,
+                2.678
+              ],
+              "to": [
+                2.107,
+                3.322
+              ]
+            },
+            {
+              "from": [
+                2.893,
+                -2.678
+              ],
+              "to": [
+                3.107,
+                -3.322
+              ]
+            },
+            {
+              "from": [
+                2.856,
+                -1.713
+              ],
+              "to": [
+                3.144,
+                -2.287
+              ]
+            },
+            {
+              "from": [
+                2.801,
+                -0.801
+              ],
+              "to": [
+                3.199,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                2.761,
+                0
+              ],
+              "to": [
+                3.239,
+                0
+              ]
+            },
+            {
+              "from": [
+                2.801,
+                0.801
+              ],
+              "to": [
+                3.199,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                2.856,
+                1.713
+              ],
+              "to": [
+                3.144,
+                2.287
+              ]
+            },
+            {
+              "from": [
+                2.893,
+                2.678
+              ],
+              "to": [
+                3.107,
+                3.322
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-3-q04",
+      "topicId": "calcab-7-3",
+      "concept": "match",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Which differential equation has the slope field shown?",
+      "choices": [
+        "dy/dx = x/y",
+        "dy/dx = −y/x",
+        "dy/dx = −x/y",
+        "dy/dx = x + y"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The segments are flat along the y-axis, where x = 0, and at (1, 1) the slope is −1. This fits −x/y, and the segments seem to go around in circles.",
+      "choiceExplanations": [
+        "At (1, 1), the slope would be 1, and the field shows −1.",
+        "Along the y-axis, the slopes would not be zero.",
+        "The segments are flat along the y-axis, where x = 0, and at (1, 1) the slope is −1. This fits −x/y, and the segments seem to go around in circles.",
+        "At (1, 1), the slope would be 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at two easy places: the points where x = 0, and the point (1, 1).",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "A slope field",
+          "alt": "A slope field for x and y from −3 to 3, with no segments on the x-axis. On the y-axis the segments are flat. At (1, 1) the slope is −1, and at (−1, 1) it is 1. The segments seem to follow circles around the origin.",
+          "window": {
+            "x": [
+              -3.5,
+              3.5
+            ],
+            "y": [
+              -3.5,
+              3.5
+            ]
+          },
+          "interactive": false,
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "segments": [
+            {
+              "from": [
+                -3.199,
+                -2.801
+              ],
+              "to": [
+                -2.801,
+                -3.199
+              ]
+            },
+            {
+              "from": [
+                -3.169,
+                -1.746
+              ],
+              "to": [
+                -2.831,
+                -2.254
+              ]
+            },
+            {
+              "from": [
+                -3.107,
+                -0.678
+              ],
+              "to": [
+                -2.893,
+                -1.322
+              ]
+            },
+            {
+              "from": [
+                -3.107,
+                0.678
+              ],
+              "to": [
+                -2.893,
+                1.322
+              ]
+            },
+            {
+              "from": [
+                -3.169,
+                1.746
+              ],
+              "to": [
+                -2.831,
+                2.254
+              ]
+            },
+            {
+              "from": [
+                -3.199,
+                2.801
+              ],
+              "to": [
+                -2.801,
+                3.199
+              ]
+            },
+            {
+              "from": [
+                -2.218,
+                -2.854
+              ],
+              "to": [
+                -1.782,
+                -3.146
+              ]
+            },
+            {
+              "from": [
+                -2.199,
+                -1.801
+              ],
+              "to": [
+                -1.801,
+                -2.199
+              ]
+            },
+            {
+              "from": [
+                -2.144,
+                -0.713
+              ],
+              "to": [
+                -1.856,
+                -1.287
+              ]
+            },
+            {
+              "from": [
+                -2.144,
+                0.713
+              ],
+              "to": [
+                -1.856,
+                1.287
+              ]
+            },
+            {
+              "from": [
+                -2.199,
+                1.801
+              ],
+              "to": [
+                -1.801,
+                2.199
+              ]
+            },
+            {
+              "from": [
+                -2.218,
+                2.854
+              ],
+              "to": [
+                -1.782,
+                3.146
+              ]
+            },
+            {
+              "from": [
+                -1.233,
+                -2.922
+              ],
+              "to": [
+                -0.767,
+                -3.078
+              ]
+            },
+            {
+              "from": [
+                -1.227,
+                -1.887
+              ],
+              "to": [
+                -0.773,
+                -2.113
+              ]
+            },
+            {
+              "from": [
+                -1.199,
+                -0.801
+              ],
+              "to": [
+                -0.801,
+                -1.199
+              ]
+            },
+            {
+              "from": [
+                -1.199,
+                0.801
+              ],
+              "to": [
+                -0.801,
+                1.199
+              ]
+            },
+            {
+              "from": [
+                -1.227,
+                1.887
+              ],
+              "to": [
+                -0.773,
+                2.113
+              ]
+            },
+            {
+              "from": [
+                -1.233,
+                2.922
+              ],
+              "to": [
+                -0.767,
+                3.078
+              ]
+            },
+            {
+              "from": [
+                -0.239,
+                -3
+              ],
+              "to": [
+                0.239,
+                -3
+              ]
+            },
+            {
+              "from": [
+                -0.239,
+                -2
+              ],
+              "to": [
+                0.239,
+                -2
+              ]
+            },
+            {
+              "from": [
+                -0.239,
+                -1
+              ],
+              "to": [
+                0.239,
+                -1
+              ]
+            },
+            {
+              "from": [
+                -0.239,
+                1
+              ],
+              "to": [
+                0.239,
+                1
+              ]
+            },
+            {
+              "from": [
+                -0.239,
+                2
+              ],
+              "to": [
+                0.239,
+                2
+              ]
+            },
+            {
+              "from": [
+                -0.239,
+                3
+              ],
+              "to": [
+                0.239,
+                3
+              ]
+            },
+            {
+              "from": [
+                0.767,
+                -3.078
+              ],
+              "to": [
+                1.233,
+                -2.922
+              ]
+            },
+            {
+              "from": [
+                0.773,
+                -2.113
+              ],
+              "to": [
+                1.227,
+                -1.887
+              ]
+            },
+            {
+              "from": [
+                0.801,
+                -1.199
+              ],
+              "to": [
+                1.199,
+                -0.801
+              ]
+            },
+            {
+              "from": [
+                0.801,
+                1.199
+              ],
+              "to": [
+                1.199,
+                0.801
+              ]
+            },
+            {
+              "from": [
+                0.773,
+                2.113
+              ],
+              "to": [
+                1.227,
+                1.887
+              ]
+            },
+            {
+              "from": [
+                0.767,
+                3.078
+              ],
+              "to": [
+                1.233,
+                2.922
+              ]
+            },
+            {
+              "from": [
+                1.782,
+                -3.146
+              ],
+              "to": [
+                2.218,
+                -2.854
+              ]
+            },
+            {
+              "from": [
+                1.801,
+                -2.199
+              ],
+              "to": [
+                2.199,
+                -1.801
+              ]
+            },
+            {
+              "from": [
+                1.856,
+                -1.287
+              ],
+              "to": [
+                2.144,
+                -0.713
+              ]
+            },
+            {
+              "from": [
+                1.856,
+                1.287
+              ],
+              "to": [
+                2.144,
+                0.713
+              ]
+            },
+            {
+              "from": [
+                1.801,
+                2.199
+              ],
+              "to": [
+                2.199,
+                1.801
+              ]
+            },
+            {
+              "from": [
+                1.782,
+                3.146
+              ],
+              "to": [
+                2.218,
+                2.854
+              ]
+            },
+            {
+              "from": [
+                2.801,
+                -3.199
+              ],
+              "to": [
+                3.199,
+                -2.801
+              ]
+            },
+            {
+              "from": [
+                2.831,
+                -2.254
+              ],
+              "to": [
+                3.169,
+                -1.746
+              ]
+            },
+            {
+              "from": [
+                2.893,
+                -1.322
+              ],
+              "to": [
+                3.107,
+                -0.678
+              ]
+            },
+            {
+              "from": [
+                2.893,
+                1.322
+              ],
+              "to": [
+                3.107,
+                0.678
+              ]
+            },
+            {
+              "from": [
+                2.831,
+                2.254
+              ],
+              "to": [
+                3.169,
+                1.746
+              ]
+            },
+            {
+              "from": [
+                2.801,
+                3.199
+              ],
+              "to": [
+                3.199,
+                2.801
+              ]
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-3-q05",
+      "topicId": "calcab-7-3",
+      "concept": "read",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "In a slope field, all of the segments in each vertical column are parallel. What must be true of the differential equation?",
+      "choices": [
+        "dy/dx depends only on y.",
+        "dy/dx is constant.",
+        "dy/dx depends on both x and y.",
+        "dy/dx depends only on x, and not on y at all."
+      ],
+      "correctAnswer": 3,
+      "explanation": "In a column, x stays the same and y changes. If the slope does not change, it does not depend on y.",
+      "choiceExplanations": [
+        "Then the segments in each row would be parallel.",
+        "Then all of the segments would be parallel, in every column.",
+        "Then the slopes would usually change up and down a column.",
+        "In a column, x stays the same and y changes. If the slope does not change, it does not depend on y."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which coordinate changes as you go up a column?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-3-q06",
+      "topicId": "calcab-7-3",
+      "concept": "draw",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "At which of these points is the slope of dy/dx = (y − 1)/x negative?",
+      "choices": [
+        "(2, 3)",
+        "(−2, 5)",
+        "(4, 1)",
+        "(−1, 0)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The slope is (5 − 1)/(−2) = −2.",
+      "choiceExplanations": [
+        "The slope is 2/2 = 1.",
+        "The slope is (5 − 1)/(−2) = −2.",
+        "The slope is 0.",
+        "The slope is −1/−1 = 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A quotient is negative when its top and bottom have different signs.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-3-q07",
+      "topicId": "calcab-7-3",
+      "concept": "read",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "For dy/dx = x − y, along which line are all of the segments horizontal?",
+      "choices": [
+        "y = −x",
+        "x = 0",
+        "y = x",
+        "y = 0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The slope is zero when x − y = 0, which is the line y = x.",
+      "choiceExplanations": [
+        "At (1, −1), the slope is 2.",
+        "At (0, 1), the slope is −1.",
+        "The slope is zero when x − y = 0, which is the line y = x.",
+        "At (1, 0), the slope is 1."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Set the slope equal to zero.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcab-7-3-q08",
+      "topicId": "calcab-7-3",
+      "concept": "match",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "A slope field has slopes that are positive everywhere except along the x-axis, where they are zero. Which equation fits?",
+      "choices": [
+        "dy/dx = y²",
+        "dy/dx = y",
+        "dy/dx = x² + y²",
+        "dy/dx = x²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "y² is zero when y = 0, and it is positive for every other y.",
+      "choiceExplanations": [
+        "y² is zero when y = 0, and it is positive for every other y.",
+        "The slopes are negative below the x-axis.",
+        "The slope is zero only at the origin.",
+        "The slopes are zero along the y-axis."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The slope has to be zero on y = 0 and never negative.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-7-3-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "topicId": "calcab-7-3",
+      "title": "Topic 7.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-7-3-q01",
+        "calcab-7-3-q02",
+        "calcab-7-3-q03"
+      ]
+    },
+    {
+      "id": "calcab-7-3-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "topicId": "calcab-7-3",
+      "title": "Sketching Slope Fields topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-7-3-q04",
+        "calcab-7-3-q05",
+        "calcab-7-3-q06",
+        "calcab-7-3-q07",
+        "calcab-7-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "draw": {
+      "id": "draw",
+      "title": "One point at a time",
+      "section": "draw",
+      "topicId": "calcab-7-3"
+    },
+    "read": {
+      "id": "read",
+      "title": "What repeats?",
+      "section": "read",
+      "topicId": "calcab-7-3"
+    },
+    "match": {
+      "id": "match",
+      "title": "Match a field to an equation",
+      "section": "match",
+      "topicId": "calcab-7-3"
+    }
+  },
+  "assets": {}
+}

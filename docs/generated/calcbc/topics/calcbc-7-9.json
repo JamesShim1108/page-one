@@ -1,0 +1,1652 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-7-9",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 9,
+    "code": "7.9",
+    "title": "Logistic Models with Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Growth that starts out like an explosion and ends like a ceiling. You can read nearly everything about it without solving it."
+  },
+  "framework": null,
+  "contentRevision": "8e8f82df88b7a8df",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-7-9",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 9,
+    "code": "7.9",
+    "title": "Logistic Models with Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-7-9-logistic-growth",
+        "topicId": "calcbc-7-9",
+        "term": "Logistic growth",
+        "definition": "Growth modeled by dP/dt = kP(a − P), which slows as P nears a."
+      },
+      {
+        "id": "calcbc-7-9-carrying-capacity",
+        "topicId": "calcbc-7-9",
+        "term": "Carrying capacity",
+        "definition": "The limiting value, a, of a logistic model."
+      }
+    ],
+    "sections": [
+      {
+        "id": "read",
+        "title": "Two factors",
+        "conceptTitle": "Two factors",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In dP/dt = kP(a − P), the factor P says that a larger population grows faster. The factor a − P is the room that is left. When P is small, there is plenty of room, and growth is nearly exponential. When P is near a, there is almost none."
+          },
+          {
+            "type": "graph",
+            "caption": "dP/dt = 0.1P(10 − P), with P(0) = 1",
+            "alt": "A slope field with flat rows at P = 0 and P = 10. An S-shaped curve starts at (0, 1), is steepest at height 5, and levels off at 10. A dashed line marks P = 10, and a dot marks the point at P = 5.",
+            "window": {
+              "x": [
+                -0.5,
+                7.5
+              ],
+              "y": [
+                -1,
+                12
+              ]
+            },
+            "interactive": false,
+            "height": 300,
+            "ticks": {
+              "x": 1,
+              "y": 5
+            },
+            "axisLabels": {
+              "x": "t",
+              "y": "P"
+            },
+            "functions": [
+              {
+                "expr": "10/(1 + 9*e^(-x))",
+                "domain": [
+                  0,
+                  7.4
+                ],
+                "color": 3
+              },
+              {
+                "expr": "10",
+                "domain": [
+                  0,
+                  7.4
+                ],
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  2.197,
+                  5
+                ]
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  -0.134,
+                  -0.853
+                ],
+                "to": [
+                  0.134,
+                  -1.147
+                ]
+              },
+              {
+                "from": [
+                  -0.147,
+                  0
+                ],
+                "to": [
+                  0.147,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  -0.138,
+                  0.876
+                ],
+                "to": [
+                  0.138,
+                  1.124
+                ]
+              },
+              {
+                "from": [
+                  -0.123,
+                  1.803
+                ],
+                "to": [
+                  0.123,
+                  2.197
+                ]
+              },
+              {
+                "from": [
+                  -0.112,
+                  2.766
+                ],
+                "to": [
+                  0.112,
+                  3.234
+                ]
+              },
+              {
+                "from": [
+                  -0.105,
+                  3.748
+                ],
+                "to": [
+                  0.105,
+                  4.252
+                ]
+              },
+              {
+                "from": [
+                  -0.103,
+                  4.743
+                ],
+                "to": [
+                  0.103,
+                  5.257
+                ]
+              },
+              {
+                "from": [
+                  -0.105,
+                  5.748
+                ],
+                "to": [
+                  0.105,
+                  6.252
+                ]
+              },
+              {
+                "from": [
+                  -0.112,
+                  6.766
+                ],
+                "to": [
+                  0.112,
+                  7.234
+                ]
+              },
+              {
+                "from": [
+                  -0.123,
+                  7.803
+                ],
+                "to": [
+                  0.123,
+                  8.197
+                ]
+              },
+              {
+                "from": [
+                  -0.138,
+                  8.876
+                ],
+                "to": [
+                  0.138,
+                  9.124
+                ]
+              },
+              {
+                "from": [
+                  -0.147,
+                  10
+                ],
+                "to": [
+                  0.147,
+                  10
+                ]
+              },
+              {
+                "from": [
+                  -0.134,
+                  11.147
+                ],
+                "to": [
+                  0.134,
+                  10.853
+                ]
+              },
+              {
+                "from": [
+                  -0.105,
+                  12.252
+                ],
+                "to": [
+                  0.105,
+                  11.748
+                ]
+              },
+              {
+                "from": [
+                  0.866,
+                  -0.853
+                ],
+                "to": [
+                  1.134,
+                  -1.147
+                ]
+              },
+              {
+                "from": [
+                  0.853,
+                  0
+                ],
+                "to": [
+                  1.147,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  0.862,
+                  0.876
+                ],
+                "to": [
+                  1.138,
+                  1.124
+                ]
+              },
+              {
+                "from": [
+                  0.877,
+                  1.803
+                ],
+                "to": [
+                  1.123,
+                  2.197
+                ]
+              },
+              {
+                "from": [
+                  0.888,
+                  2.766
+                ],
+                "to": [
+                  1.112,
+                  3.234
+                ]
+              },
+              {
+                "from": [
+                  0.895,
+                  3.748
+                ],
+                "to": [
+                  1.105,
+                  4.252
+                ]
+              },
+              {
+                "from": [
+                  0.897,
+                  4.743
+                ],
+                "to": [
+                  1.103,
+                  5.257
+                ]
+              },
+              {
+                "from": [
+                  0.895,
+                  5.748
+                ],
+                "to": [
+                  1.105,
+                  6.252
+                ]
+              },
+              {
+                "from": [
+                  0.888,
+                  6.766
+                ],
+                "to": [
+                  1.112,
+                  7.234
+                ]
+              },
+              {
+                "from": [
+                  0.877,
+                  7.803
+                ],
+                "to": [
+                  1.123,
+                  8.197
+                ]
+              },
+              {
+                "from": [
+                  0.862,
+                  8.876
+                ],
+                "to": [
+                  1.138,
+                  9.124
+                ]
+              },
+              {
+                "from": [
+                  0.853,
+                  10
+                ],
+                "to": [
+                  1.147,
+                  10
+                ]
+              },
+              {
+                "from": [
+                  0.866,
+                  11.147
+                ],
+                "to": [
+                  1.134,
+                  10.853
+                ]
+              },
+              {
+                "from": [
+                  0.895,
+                  12.252
+                ],
+                "to": [
+                  1.105,
+                  11.748
+                ]
+              },
+              {
+                "from": [
+                  1.866,
+                  -0.853
+                ],
+                "to": [
+                  2.134,
+                  -1.147
+                ]
+              },
+              {
+                "from": [
+                  1.853,
+                  0
+                ],
+                "to": [
+                  2.147,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  1.862,
+                  0.876
+                ],
+                "to": [
+                  2.138,
+                  1.124
+                ]
+              },
+              {
+                "from": [
+                  1.877,
+                  1.803
+                ],
+                "to": [
+                  2.123,
+                  2.197
+                ]
+              },
+              {
+                "from": [
+                  1.888,
+                  2.766
+                ],
+                "to": [
+                  2.112,
+                  3.234
+                ]
+              },
+              {
+                "from": [
+                  1.895,
+                  3.748
+                ],
+                "to": [
+                  2.105,
+                  4.252
+                ]
+              },
+              {
+                "from": [
+                  1.897,
+                  4.743
+                ],
+                "to": [
+                  2.103,
+                  5.257
+                ]
+              },
+              {
+                "from": [
+                  1.895,
+                  5.748
+                ],
+                "to": [
+                  2.105,
+                  6.252
+                ]
+              },
+              {
+                "from": [
+                  1.888,
+                  6.766
+                ],
+                "to": [
+                  2.112,
+                  7.234
+                ]
+              },
+              {
+                "from": [
+                  1.877,
+                  7.803
+                ],
+                "to": [
+                  2.123,
+                  8.197
+                ]
+              },
+              {
+                "from": [
+                  1.862,
+                  8.876
+                ],
+                "to": [
+                  2.138,
+                  9.124
+                ]
+              },
+              {
+                "from": [
+                  1.853,
+                  10
+                ],
+                "to": [
+                  2.147,
+                  10
+                ]
+              },
+              {
+                "from": [
+                  1.866,
+                  11.147
+                ],
+                "to": [
+                  2.134,
+                  10.853
+                ]
+              },
+              {
+                "from": [
+                  1.895,
+                  12.252
+                ],
+                "to": [
+                  2.105,
+                  11.748
+                ]
+              },
+              {
+                "from": [
+                  2.866,
+                  -0.853
+                ],
+                "to": [
+                  3.134,
+                  -1.147
+                ]
+              },
+              {
+                "from": [
+                  2.853,
+                  0
+                ],
+                "to": [
+                  3.147,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  2.862,
+                  0.876
+                ],
+                "to": [
+                  3.138,
+                  1.124
+                ]
+              },
+              {
+                "from": [
+                  2.877,
+                  1.803
+                ],
+                "to": [
+                  3.123,
+                  2.197
+                ]
+              },
+              {
+                "from": [
+                  2.888,
+                  2.766
+                ],
+                "to": [
+                  3.112,
+                  3.234
+                ]
+              },
+              {
+                "from": [
+                  2.895,
+                  3.748
+                ],
+                "to": [
+                  3.105,
+                  4.252
+                ]
+              },
+              {
+                "from": [
+                  2.897,
+                  4.743
+                ],
+                "to": [
+                  3.103,
+                  5.257
+                ]
+              },
+              {
+                "from": [
+                  2.895,
+                  5.748
+                ],
+                "to": [
+                  3.105,
+                  6.252
+                ]
+              },
+              {
+                "from": [
+                  2.888,
+                  6.766
+                ],
+                "to": [
+                  3.112,
+                  7.234
+                ]
+              },
+              {
+                "from": [
+                  2.877,
+                  7.803
+                ],
+                "to": [
+                  3.123,
+                  8.197
+                ]
+              },
+              {
+                "from": [
+                  2.862,
+                  8.876
+                ],
+                "to": [
+                  3.138,
+                  9.124
+                ]
+              },
+              {
+                "from": [
+                  2.853,
+                  10
+                ],
+                "to": [
+                  3.147,
+                  10
+                ]
+              },
+              {
+                "from": [
+                  2.866,
+                  11.147
+                ],
+                "to": [
+                  3.134,
+                  10.853
+                ]
+              },
+              {
+                "from": [
+                  2.895,
+                  12.252
+                ],
+                "to": [
+                  3.105,
+                  11.748
+                ]
+              },
+              {
+                "from": [
+                  3.866,
+                  -0.853
+                ],
+                "to": [
+                  4.134,
+                  -1.147
+                ]
+              },
+              {
+                "from": [
+                  3.853,
+                  0
+                ],
+                "to": [
+                  4.147,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  3.862,
+                  0.876
+                ],
+                "to": [
+                  4.138,
+                  1.124
+                ]
+              },
+              {
+                "from": [
+                  3.877,
+                  1.803
+                ],
+                "to": [
+                  4.123,
+                  2.197
+                ]
+              },
+              {
+                "from": [
+                  3.888,
+                  2.766
+                ],
+                "to": [
+                  4.112,
+                  3.234
+                ]
+              },
+              {
+                "from": [
+                  3.895,
+                  3.748
+                ],
+                "to": [
+                  4.105,
+                  4.252
+                ]
+              },
+              {
+                "from": [
+                  3.897,
+                  4.743
+                ],
+                "to": [
+                  4.103,
+                  5.257
+                ]
+              },
+              {
+                "from": [
+                  3.895,
+                  5.748
+                ],
+                "to": [
+                  4.105,
+                  6.252
+                ]
+              },
+              {
+                "from": [
+                  3.888,
+                  6.766
+                ],
+                "to": [
+                  4.112,
+                  7.234
+                ]
+              },
+              {
+                "from": [
+                  3.877,
+                  7.803
+                ],
+                "to": [
+                  4.123,
+                  8.197
+                ]
+              },
+              {
+                "from": [
+                  3.862,
+                  8.876
+                ],
+                "to": [
+                  4.138,
+                  9.124
+                ]
+              },
+              {
+                "from": [
+                  3.853,
+                  10
+                ],
+                "to": [
+                  4.147,
+                  10
+                ]
+              },
+              {
+                "from": [
+                  3.866,
+                  11.147
+                ],
+                "to": [
+                  4.134,
+                  10.853
+                ]
+              },
+              {
+                "from": [
+                  3.895,
+                  12.252
+                ],
+                "to": [
+                  4.105,
+                  11.748
+                ]
+              },
+              {
+                "from": [
+                  4.866,
+                  -0.853
+                ],
+                "to": [
+                  5.134,
+                  -1.147
+                ]
+              },
+              {
+                "from": [
+                  4.853,
+                  0
+                ],
+                "to": [
+                  5.147,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  4.862,
+                  0.876
+                ],
+                "to": [
+                  5.138,
+                  1.124
+                ]
+              },
+              {
+                "from": [
+                  4.877,
+                  1.803
+                ],
+                "to": [
+                  5.123,
+                  2.197
+                ]
+              },
+              {
+                "from": [
+                  4.888,
+                  2.766
+                ],
+                "to": [
+                  5.112,
+                  3.234
+                ]
+              },
+              {
+                "from": [
+                  4.895,
+                  3.748
+                ],
+                "to": [
+                  5.105,
+                  4.252
+                ]
+              },
+              {
+                "from": [
+                  4.897,
+                  4.743
+                ],
+                "to": [
+                  5.103,
+                  5.257
+                ]
+              },
+              {
+                "from": [
+                  4.895,
+                  5.748
+                ],
+                "to": [
+                  5.105,
+                  6.252
+                ]
+              },
+              {
+                "from": [
+                  4.888,
+                  6.766
+                ],
+                "to": [
+                  5.112,
+                  7.234
+                ]
+              },
+              {
+                "from": [
+                  4.877,
+                  7.803
+                ],
+                "to": [
+                  5.123,
+                  8.197
+                ]
+              },
+              {
+                "from": [
+                  4.862,
+                  8.876
+                ],
+                "to": [
+                  5.138,
+                  9.124
+                ]
+              },
+              {
+                "from": [
+                  4.853,
+                  10
+                ],
+                "to": [
+                  5.147,
+                  10
+                ]
+              },
+              {
+                "from": [
+                  4.866,
+                  11.147
+                ],
+                "to": [
+                  5.134,
+                  10.853
+                ]
+              },
+              {
+                "from": [
+                  4.895,
+                  12.252
+                ],
+                "to": [
+                  5.105,
+                  11.748
+                ]
+              },
+              {
+                "from": [
+                  5.866,
+                  -0.853
+                ],
+                "to": [
+                  6.134,
+                  -1.147
+                ]
+              },
+              {
+                "from": [
+                  5.853,
+                  0
+                ],
+                "to": [
+                  6.147,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  5.862,
+                  0.876
+                ],
+                "to": [
+                  6.138,
+                  1.124
+                ]
+              },
+              {
+                "from": [
+                  5.877,
+                  1.803
+                ],
+                "to": [
+                  6.123,
+                  2.197
+                ]
+              },
+              {
+                "from": [
+                  5.888,
+                  2.766
+                ],
+                "to": [
+                  6.112,
+                  3.234
+                ]
+              },
+              {
+                "from": [
+                  5.895,
+                  3.748
+                ],
+                "to": [
+                  6.105,
+                  4.252
+                ]
+              },
+              {
+                "from": [
+                  5.897,
+                  4.743
+                ],
+                "to": [
+                  6.103,
+                  5.257
+                ]
+              },
+              {
+                "from": [
+                  5.895,
+                  5.748
+                ],
+                "to": [
+                  6.105,
+                  6.252
+                ]
+              },
+              {
+                "from": [
+                  5.888,
+                  6.766
+                ],
+                "to": [
+                  6.112,
+                  7.234
+                ]
+              },
+              {
+                "from": [
+                  5.877,
+                  7.803
+                ],
+                "to": [
+                  6.123,
+                  8.197
+                ]
+              },
+              {
+                "from": [
+                  5.862,
+                  8.876
+                ],
+                "to": [
+                  6.138,
+                  9.124
+                ]
+              },
+              {
+                "from": [
+                  5.853,
+                  10
+                ],
+                "to": [
+                  6.147,
+                  10
+                ]
+              },
+              {
+                "from": [
+                  5.866,
+                  11.147
+                ],
+                "to": [
+                  6.134,
+                  10.853
+                ]
+              },
+              {
+                "from": [
+                  5.895,
+                  12.252
+                ],
+                "to": [
+                  6.105,
+                  11.748
+                ]
+              },
+              {
+                "from": [
+                  6.866,
+                  -0.853
+                ],
+                "to": [
+                  7.134,
+                  -1.147
+                ]
+              },
+              {
+                "from": [
+                  6.853,
+                  0
+                ],
+                "to": [
+                  7.147,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  6.862,
+                  0.876
+                ],
+                "to": [
+                  7.138,
+                  1.124
+                ]
+              },
+              {
+                "from": [
+                  6.877,
+                  1.803
+                ],
+                "to": [
+                  7.123,
+                  2.197
+                ]
+              },
+              {
+                "from": [
+                  6.888,
+                  2.766
+                ],
+                "to": [
+                  7.112,
+                  3.234
+                ]
+              },
+              {
+                "from": [
+                  6.895,
+                  3.748
+                ],
+                "to": [
+                  7.105,
+                  4.252
+                ]
+              },
+              {
+                "from": [
+                  6.897,
+                  4.743
+                ],
+                "to": [
+                  7.103,
+                  5.257
+                ]
+              },
+              {
+                "from": [
+                  6.895,
+                  5.748
+                ],
+                "to": [
+                  7.105,
+                  6.252
+                ]
+              },
+              {
+                "from": [
+                  6.888,
+                  6.766
+                ],
+                "to": [
+                  7.112,
+                  7.234
+                ]
+              },
+              {
+                "from": [
+                  6.877,
+                  7.803
+                ],
+                "to": [
+                  7.123,
+                  8.197
+                ]
+              },
+              {
+                "from": [
+                  6.862,
+                  8.876
+                ],
+                "to": [
+                  7.138,
+                  9.124
+                ]
+              },
+              {
+                "from": [
+                  6.853,
+                  10
+                ],
+                "to": [
+                  7.147,
+                  10
+                ]
+              },
+              {
+                "from": [
+                  6.866,
+                  11.147
+                ],
+                "to": [
+                  7.134,
+                  10.853
+                ]
+              },
+              {
+                "from": [
+                  6.895,
+                  12.252
+                ],
+                "to": [
+                  7.105,
+                  11.748
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "As a function of P, the rate kP(a − P) is a parabola that opens downward, with zeros at 0 and a. So it is largest halfway between them, at P = a/2. On the graph of P, this is the point of inflection, marked with a dot."
+          }
+        ],
+        "takeaway": "Ceiling at a. Fastest at a/2."
+      },
+      {
+        "id": "limit",
+        "title": "Where it ends up",
+        "conceptTitle": "Where it ends up",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The limit as t goes to infinity is the carrying capacity, a, for any starting value above zero. If P starts below a, it rises. If it starts above a, the rate is negative, and it falls."
+          },
+          {
+            "type": "sort",
+            "title": "What does P do?",
+            "prompt": "For dP/dt = 0.01P(200 − P), what happens from each starting value?",
+            "bins": [
+              "Rises, fastest later",
+              "Rises, more and more slowly",
+              "Falls",
+              "Stays the same"
+            ],
+            "items": [
+              {
+                "text": "P(0) = 20",
+                "bin": 0,
+                "why": "It has not yet reached 100, where growth is fastest."
+              },
+              {
+                "text": "P(0) = 150",
+                "bin": 1,
+                "why": "It is already past 100."
+              },
+              {
+                "text": "P(0) = 260",
+                "bin": 2,
+                "why": "It is above the carrying capacity."
+              },
+              {
+                "text": "P(0) = 200",
+                "bin": 3,
+                "why": "The rate is zero."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Read the question twice",
+            "text": "“What is the limit of P?” asks for a. “When is it growing fastest?” asks for a/2. “What is the greatest rate?” asks you to put a/2 back into the equation. The limit of dP/dt is 0."
+          }
+        ],
+        "takeaway": "Any positive start leads to a."
+      },
+      {
+        "id": "form",
+        "title": "Get it into the right form",
+        "conceptTitle": "Get it into the right form",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The equation may come in disguise. Factor until it looks like kP(a − P)."
+          },
+          {
+            "type": "table",
+            "caption": "Three disguises",
+            "columns": [
+              "Given",
+              "Factored",
+              "a"
+            ],
+            "rows": [
+              [
+                "dP/dt = 3P − 0.01P²",
+                "0.01P(300 − P)",
+                "300"
+              ],
+              [
+                "dP/dt = 0.6P(1 − P/300)",
+                "0.002P(300 − P)",
+                "300"
+              ],
+              [
+                "dP/dt = P(8 − P)/10",
+                "0.1P(8 − P)",
+                "8"
+              ]
+            ]
+          },
+          {
+            "type": "order",
+            "title": "Find the greatest rate of growth for dP/dt = 3P − 0.01P²",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Factor: 0.01P(300 − P).",
+              "Read the carrying capacity: 300.",
+              "Take half of it: 150.",
+              "Put 150 into the equation: 0.01(150)(150) = 225."
+            ],
+            "why": "The answer to “how fast” is 225. The answer to “at what size” is 150."
+          },
+          {
+            "type": "paragraph",
+            "text": "You do not need to memorize the solution, though you can find it with the partial fractions from 6.12: P = a/(1 + Be^(−akt))."
+          }
+        ],
+        "takeaway": "Set the rate to zero, and the nonzero answer is a."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "No formula needed",
+        "body": "A question gives dP/dt = P(12 − P)/6 with P(0) = 4 and asks for the limit of P, and for the value of P at which it is growing fastest.",
+        "transferQuestion": "Answer both, with reasons.",
+        "feedback": "The limit is 12, because the rate is zero there and positive between 0 and 12. Growth is fastest at P = 6, because the rate is a parabola in P with zeros at 0 and 12. You did not need the solution, and solving for it would have cost you ten minutes."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-7",
+      "albert-7"
+    ],
+    "summary": "Growth that starts out like an explosion and ends like a ceiling. You can read nearly everything about it without solving it.",
+    "minutes": 9,
+    "learningGoals": [
+      "FUN-7.H Interpret the meaning of the logistic growth model in context."
+    ],
+    "bigIdea": "In dP/dt = kP(a − P), the ceiling is a, and the fastest growth is at a/2.",
+    "context": "Exponential growth cannot go on forever. A second factor slows it down as space runs out."
+  },
+  "bankPath": "calcbc/banks/calcbc-7-9.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-7",
+      "label": "Fiveable: AP Calculus Unit 7 overview",
+      "url": "https://fiveable.me/ap-calc/unit-7",
+      "note": "Checked for common mistakes, such as adding the constant after solving for y."
+    },
+    {
+      "id": "albert-7",
+      "label": "Albert: AP Calculus AB Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the seven AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

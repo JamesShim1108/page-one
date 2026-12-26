@@ -1,0 +1,153 @@
+import { bank as build, question, stimulus, slopeField } from "../../../kit.js";
+
+const fieldY = stimulus(
+  slopeField(
+    "A slope field",
+    "A slope field for x and y from −3 to 3. All of the segments in a row have the same slope. On the x-axis they are flat. Above it they rise, and they are steeper farther up. Below it they fall, and they are steeper farther down.",
+    (x, y) => y,
+    [-3.5, 3.5],
+    [-3.5, 3.5],
+    { ticks: { x: 1, y: 1 } },
+  ),
+);
+const fieldXY = stimulus(
+  slopeField(
+    "A slope field",
+    "A slope field for x and y from −3 to 3, with no segments on the x-axis. On the y-axis the segments are flat. At (1, 1) the slope is −1, and at (−1, 1) it is 1. The segments seem to follow circles around the origin.",
+    (x, y) => (y === 0 ? NaN : -x / y),
+    [-3.5, 3.5],
+    [-3.5, 3.5],
+    { ticks: { x: 1, y: 1 } },
+  ),
+);
+
+export const bank = build("7.3", [
+  question(
+    "draw",
+    2,
+    "easy",
+    "In a slope field for dy/dx = x + y, what is the slope of the segment at (1, 2)?",
+    [
+      ["2", "This is only the y-coordinate."],
+      ["3", null],
+      ["1/2", "This divides the two coordinates."],
+      ["−1", "This subtracts them."],
+    ],
+    "A",
+    "Put the point into the equation: 1 + 2 = 3.",
+    "The equation tells you the slope at every point.",
+  ),
+  question(
+    "draw",
+    2,
+    "easy",
+    "At which point does the slope field for dy/dx = x²y have a horizontal segment?",
+    [
+      ["(1, 1)", "The slope is 1."],
+      ["(2, −1)", "The slope is −4."],
+      ["(−1, 3)", "The slope is 3."],
+      ["(0, 5)", null],
+    ],
+    "B",
+    "The slope is 0² · 5 = 0.",
+    "Where is the product equal to zero?",
+  ),
+  question(
+    "match",
+    2,
+    "easy",
+    "Which differential equation has the slope field shown?",
+    [
+      ["dy/dx = y", null],
+      ["dy/dx = x + y", "The slopes would change along each row."],
+      ["dy/dx = −y", "The slopes above the x-axis would be negative."],
+      ["dy/dx = x", "The slopes would be the same up and down each column."],
+    ],
+    "C",
+    "The slopes are the same all along each row, so they depend only on y. They are positive above the axis and negative below.",
+    "Do the slopes change when you move across, or when you move up?",
+    fieldY,
+  ),
+  question(
+    "match",
+    2,
+    "medium",
+    "Which differential equation has the slope field shown?",
+    [
+      ["dy/dx = x/y", "At (1, 1), the slope would be 1, and the field shows −1."],
+      ["dy/dx = −y/x", "Along the y-axis, the slopes would not be zero."],
+      ["dy/dx = −x/y", null],
+      ["dy/dx = x + y", "At (1, 1), the slope would be 2."],
+    ],
+    "A",
+    "The segments are flat along the y-axis, where x = 0, and at (1, 1) the slope is −1. This fits −x/y, and the segments seem to go around in circles.",
+    "Look at two easy places: the points where x = 0, and the point (1, 1).",
+    fieldXY,
+  ),
+  question(
+    "read",
+    2,
+    "medium",
+    "In a slope field, all of the segments in each vertical column are parallel. What must be true of the differential equation?",
+    [
+      ["dy/dx depends only on y.", "Then the segments in each row would be parallel."],
+      [
+        "dy/dx is constant.",
+        "Then all of the segments would be parallel, in every column.",
+      ],
+      [
+        "dy/dx depends on both x and y.",
+        "Then the slopes would usually change up and down a column.",
+      ],
+      ["dy/dx depends only on x, and not on y at all.", null],
+    ],
+    "C",
+    "In a column, x stays the same and y changes. If the slope does not change, it does not depend on y.",
+    "Which coordinate changes as you go up a column?",
+  ),
+  question(
+    "draw",
+    2,
+    "medium",
+    "At which of these points is the slope of dy/dx = (y − 1)/x negative?",
+    [
+      ["(2, 3)", "The slope is 2/2 = 1."],
+      ["(−2, 5)", null],
+      ["(4, 1)", "The slope is 0."],
+      ["(−1, 0)", "The slope is −1/−1 = 1."],
+    ],
+    "A",
+    "The slope is (5 − 1)/(−2) = −2.",
+    "A quotient is negative when its top and bottom have different signs.",
+  ),
+  question(
+    "read",
+    2,
+    "hard",
+    "For dy/dx = x − y, along which line are all of the segments horizontal?",
+    [
+      ["y = −x", "At (1, −1), the slope is 2."],
+      ["x = 0", "At (0, 1), the slope is −1."],
+      ["y = x", null],
+      ["y = 0", "At (1, 0), the slope is 1."],
+    ],
+    "B",
+    "The slope is zero when x − y = 0, which is the line y = x.",
+    "Set the slope equal to zero.",
+  ),
+  question(
+    "match",
+    2,
+    "hard",
+    "A slope field has slopes that are positive everywhere except along the x-axis, where they are zero. Which equation fits?",
+    [
+      ["dy/dx = y²", null],
+      ["dy/dx = y", "The slopes are negative below the x-axis."],
+      ["dy/dx = x² + y²", "The slope is zero only at the origin."],
+      ["dy/dx = x²", "The slopes are zero along the y-axis."],
+    ],
+    "C",
+    "y² is zero when y = 0, and it is positive for every other y.",
+    "The slope has to be zero on y = 0 and never negative.",
+  ),
+]);

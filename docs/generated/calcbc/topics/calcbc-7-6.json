@@ -1,0 +1,543 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-7-6",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 6,
+    "code": "7.6",
+    "title": "Finding General Solutions Using Separation of Variables",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Put every y on one side and every x on the other. Then do what Unit 6 taught you, twice."
+  },
+  "framework": null,
+  "contentRevision": "c8eeef5ba2de3d16",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-7-6",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 6,
+    "code": "7.6",
+    "title": "Finding General Solutions Using Separation of Variables",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-7-6-separation-of-variables",
+        "topicId": "calcbc-7-6",
+        "term": "Separation of variables",
+        "definition": "A method that puts each variable on its own side of a differential equation, so that each side can be integrated."
+      },
+      {
+        "id": "calcbc-7-6-separable",
+        "topicId": "calcbc-7-6",
+        "term": "Separable",
+        "definition": "Able to be written as a function of x times a function of y."
+      }
+    ],
+    "sections": [
+      {
+        "id": "separate",
+        "title": "First, sort them out",
+        "conceptTitle": "First, sort them out",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Take dy/dx = x²y. Divide both sides by y, and multiply both by dx: (1/y) dy = x² dx. Every y is with dy, and every x is with dx."
+          },
+          {
+            "type": "paragraph",
+            "text": "You may only multiply and divide. dy/dx = x + y cannot be separated, because no amount of multiplying will take the sum apart."
+          },
+          {
+            "type": "sort",
+            "title": "Can it be separated?",
+            "prompt": "Decide whether each equation is a function of x times a function of y.",
+            "bins": [
+              "Separable",
+              "Not separable"
+            ],
+            "items": [
+              {
+                "text": "dy/dx = x²y³",
+                "bin": 0,
+                "why": "y⁻³ dy = x² dx."
+              },
+              {
+                "text": "dy/dx = x + y",
+                "bin": 1,
+                "why": "A sum does not come apart into factors."
+              },
+              {
+                "text": "dy/dx = e^(x − y)",
+                "bin": 0,
+                "why": "This is eˣ/eʸ, so eʸ dy = eˣ dx."
+              },
+              {
+                "text": "dy/dx = xy + x",
+                "bin": 0,
+                "why": "Factor first: x(y + 1)."
+              },
+              {
+                "text": "dy/dx = xy + 1",
+                "bin": 1,
+                "why": "There is no common factor."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "This step is the gate",
+            "text": "On a free-response question, if the variables are not separated correctly, the rest of the part earns nothing. Write the separated line even if you can do it in your head."
+          }
+        ],
+        "takeaway": "Factors can move. Terms cannot."
+      },
+      {
+        "id": "integrate",
+        "title": "Then integrate each side",
+        "conceptTitle": "Then integrate each side",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "Solve dy/dx = 2x/(3y²)",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Separate: 3y² dy = 2x dx.",
+              "Integrate both sides: ∫ 3y² dy = ∫ 2x dx.",
+              "Add one constant: y³ = x² + C.",
+              "Solve for y, if you are asked to: y = ∛(x² + C)."
+            ],
+            "why": "You need only one constant. Two of them, one on each side, would combine into one."
+          },
+          {
+            "type": "table",
+            "caption": "Integrals that come up again and again",
+            "columns": [
+              "Left side",
+              "Result"
+            ],
+            "rows": [
+              [
+                "(1/y) dy",
+                "ln|y|"
+              ],
+              [
+                "(1/y²) dy",
+                "−1/y"
+              ],
+              [
+                "y dy",
+                "y²/2"
+              ],
+              [
+                "(1/(y − 5)) dy",
+                "ln|y − 5|"
+              ],
+              [
+                "(1/(1 + y²)) dy",
+                "arctan y"
+              ],
+              [
+                "e^(−y) dy",
+                "−e^(−y)"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Two integrals, one constant."
+      },
+      {
+        "id": "constant",
+        "title": "Where the constant goes",
+        "conceptTitle": "Where the constant goes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Take dy/dx = 4y. Separating and integrating gives ln|y| = 4x + C₁. Now raise e to both sides: |y| = e^(4x + C₁) = e^(C₁) · e^(4x). The number e^(C₁) is just another constant, so y = Ce^(4x)."
+          },
+          {
+            "type": "paragraph",
+            "text": "See what happened to the constant. It was added on the line with the logarithm, and it became a factor. If you forget it there and write + C at the end, you get y = e^(4x) + C, which is wrong: its derivative is 4e^(4x), and 4y is 4e^(4x) + 4C."
+          },
+          {
+            "type": "graph",
+            "caption": "Solutions to dy/dx = y: y = Ceˣ",
+            "alt": "Five exponential curves for C = −2, −1, 0, 1, and 2. Those with positive C are above the x-axis, and those with negative C are below it. C = 0 gives the axis itself.",
+            "window": {
+              "x": [
+                -3,
+                2.2
+              ],
+              "y": [
+                -5,
+                5
+              ]
+            },
+            "height": 260,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "functions": [
+              {
+                "expr": "2*e^x",
+                "domain": [
+                  -3,
+                  0.9
+                ]
+              },
+              {
+                "expr": "e^x",
+                "domain": [
+                  -3,
+                  1.6
+                ],
+                "color": 2
+              },
+              {
+                "expr": "0*x",
+                "color": 3
+              },
+              {
+                "expr": "-1*e^x",
+                "domain": [
+                  -3,
+                  1.6
+                ],
+                "color": 2
+              },
+              {
+                "expr": "-2*e^x",
+                "domain": [
+                  -3,
+                  0.9
+                ]
+              }
+            ]
+          }
+        ],
+        "takeaway": "Add C on the line where you integrate."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Study skill",
+        "title": "Check it, every time",
+        "body": "You solve dy/dx = y² cos x and get y = −1/(sin x + C).",
+        "transferQuestion": "How can you check this in one line?",
+        "feedback": "Differentiate it: y = −(sin x + C)⁻¹, so dy/dx = (sin x + C)⁻² cos x. And y² = (sin x + C)⁻², so y² cos x is the same thing. A check is quicker than doing the problem twice."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-7",
+      "albert-7"
+    ],
+    "summary": "Put every y on one side and every x on the other. Then do what Unit 6 taught you, twice.",
+    "minutes": 10,
+    "learningGoals": [
+      "FUN-7.D Determine general solutions to differential equations."
+    ],
+    "bigIdea": "If you can write dy/dx as a function of x times a function of y, you can separate the variables and integrate each side.",
+    "context": "This is the one method for solving a differential equation that the exam expects of you. It is in the free-response section nearly every year."
+  },
+  "bankPath": "calcbc/banks/calcbc-7-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-7",
+      "label": "Fiveable: AP Calculus Unit 7 overview",
+      "url": "https://fiveable.me/ap-calc/unit-7",
+      "note": "Checked for common mistakes, such as adding the constant after solving for y."
+    },
+    {
+      "id": "albert-7",
+      "label": "Albert: AP Calculus AB Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the seven AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

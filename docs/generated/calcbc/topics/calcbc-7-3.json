@@ -1,0 +1,1701 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-7",
+    "courseId": "calcbc",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "quizzes": [
+      {
+        "id": "calcbc-7-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-1",
+            "questionIds": [
+              "calcbc-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-2",
+            "questionIds": [
+              "calcbc-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-3",
+            "questionIds": [
+              "calcbc-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-4",
+            "questionIds": [
+              "calcbc-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-6",
+            "questionIds": [
+              "calcbc-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-7",
+            "questionIds": [
+              "calcbc-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-8",
+            "questionIds": [
+              "calcbc-7-8-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-5",
+            "questionIds": [
+              "calcbc-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-7-9",
+            "questionIds": [
+              "calcbc-7-9-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcbc-7-5-quiz",
+        "title": "Approximating Solutions Using Euler’s Method topic quiz"
+      },
+      {
+        "id": "calcbc-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcbc-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcbc-7-9-quiz",
+        "title": "Logistic Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-7-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-7-frq-3",
+        "title": "Two models for one rumor",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-7-3",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 3,
+    "code": "7.3",
+    "title": "Sketching Slope Fields",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "At each point, draw a short line with the slope that the equation gives. Then step back and look."
+  },
+  "framework": null,
+  "contentRevision": "236207d6fce0c41f",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-7-3",
+    "courseId": "calcbc",
+    "unitId": "calcbc-7",
+    "order": 3,
+    "code": "7.3",
+    "title": "Sketching Slope Fields",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-7-3-slope-field",
+        "topicId": "calcbc-7-3",
+        "term": "Slope field",
+        "definition": "A grid of short segments, each with the slope that a differential equation gives at that point."
+      },
+      {
+        "id": "calcbc-7-3-first-order-differential-equation",
+        "topicId": "calcbc-7-3",
+        "term": "First-order differential equation",
+        "definition": "A differential equation whose highest derivative is the first, such as dy/dx = x + y."
+      }
+    ],
+    "sections": [
+      {
+        "id": "draw",
+        "title": "One point at a time",
+        "conceptTitle": "One point at a time",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Take dy/dx = x + y. At (1, 2), the slope is 1 + 2 = 3, so draw a short segment with slope 3 there. At (0, 0), the slope is 0, so draw a flat one. At (−1, 1), it is flat again. Do this at each point of a grid, and you have a slope field."
+          },
+          {
+            "type": "graph",
+            "caption": "The slope field for dy/dx = x + y",
+            "alt": "A slope field for x and y from −3 to 3. The segments are flat along the line y = −x. Above and to the right of it they rise, and they are steeper farther away. Below and to the left they fall.",
+            "window": {
+              "x": [
+                -3.5,
+                3.5
+              ],
+              "y": [
+                -3.5,
+                3.5
+              ]
+            },
+            "interactive": false,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "segments": [
+              {
+                "from": [
+                  -3.058,
+                  -2.651
+                ],
+                "to": [
+                  -2.942,
+                  -3.349
+                ]
+              },
+              {
+                "from": [
+                  -3.069,
+                  -1.655
+                ],
+                "to": [
+                  -2.931,
+                  -2.345
+                ]
+              },
+              {
+                "from": [
+                  -3.084,
+                  -0.663
+                ],
+                "to": [
+                  -2.916,
+                  -1.337
+                ]
+              },
+              {
+                "from": [
+                  -3.107,
+                  0.322
+                ],
+                "to": [
+                  -2.893,
+                  -0.322
+                ]
+              },
+              {
+                "from": [
+                  -3.144,
+                  1.287
+                ],
+                "to": [
+                  -2.856,
+                  0.713
+                ]
+              },
+              {
+                "from": [
+                  -3.199,
+                  2.199
+                ],
+                "to": [
+                  -2.801,
+                  1.801
+                ]
+              },
+              {
+                "from": [
+                  -3.239,
+                  3
+                ],
+                "to": [
+                  -2.761,
+                  3
+                ]
+              },
+              {
+                "from": [
+                  -2.069,
+                  -2.655
+                ],
+                "to": [
+                  -1.931,
+                  -3.345
+                ]
+              },
+              {
+                "from": [
+                  -2.084,
+                  -1.663
+                ],
+                "to": [
+                  -1.916,
+                  -2.337
+                ]
+              },
+              {
+                "from": [
+                  -2.107,
+                  -0.678
+                ],
+                "to": [
+                  -1.893,
+                  -1.322
+                ]
+              },
+              {
+                "from": [
+                  -2.144,
+                  0.287
+                ],
+                "to": [
+                  -1.856,
+                  -0.287
+                ]
+              },
+              {
+                "from": [
+                  -2.199,
+                  1.199
+                ],
+                "to": [
+                  -1.801,
+                  0.801
+                ]
+              },
+              {
+                "from": [
+                  -2.239,
+                  2
+                ],
+                "to": [
+                  -1.761,
+                  2
+                ]
+              },
+              {
+                "from": [
+                  -2.199,
+                  2.801
+                ],
+                "to": [
+                  -1.801,
+                  3.199
+                ]
+              },
+              {
+                "from": [
+                  -1.084,
+                  -2.663
+                ],
+                "to": [
+                  -0.916,
+                  -3.337
+                ]
+              },
+              {
+                "from": [
+                  -1.107,
+                  -1.678
+                ],
+                "to": [
+                  -0.893,
+                  -2.322
+                ]
+              },
+              {
+                "from": [
+                  -1.144,
+                  -0.713
+                ],
+                "to": [
+                  -0.856,
+                  -1.287
+                ]
+              },
+              {
+                "from": [
+                  -1.199,
+                  0.199
+                ],
+                "to": [
+                  -0.801,
+                  -0.199
+                ]
+              },
+              {
+                "from": [
+                  -1.239,
+                  1
+                ],
+                "to": [
+                  -0.761,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  -1.199,
+                  1.801
+                ],
+                "to": [
+                  -0.801,
+                  2.199
+                ]
+              },
+              {
+                "from": [
+                  -1.144,
+                  2.713
+                ],
+                "to": [
+                  -0.856,
+                  3.287
+                ]
+              },
+              {
+                "from": [
+                  -0.107,
+                  -2.678
+                ],
+                "to": [
+                  0.107,
+                  -3.322
+                ]
+              },
+              {
+                "from": [
+                  -0.144,
+                  -1.713
+                ],
+                "to": [
+                  0.144,
+                  -2.287
+                ]
+              },
+              {
+                "from": [
+                  -0.199,
+                  -0.801
+                ],
+                "to": [
+                  0.199,
+                  -1.199
+                ]
+              },
+              {
+                "from": [
+                  -0.239,
+                  0
+                ],
+                "to": [
+                  0.239,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  -0.199,
+                  0.801
+                ],
+                "to": [
+                  0.199,
+                  1.199
+                ]
+              },
+              {
+                "from": [
+                  -0.144,
+                  1.713
+                ],
+                "to": [
+                  0.144,
+                  2.287
+                ]
+              },
+              {
+                "from": [
+                  -0.107,
+                  2.678
+                ],
+                "to": [
+                  0.107,
+                  3.322
+                ]
+              },
+              {
+                "from": [
+                  0.856,
+                  -2.713
+                ],
+                "to": [
+                  1.144,
+                  -3.287
+                ]
+              },
+              {
+                "from": [
+                  0.801,
+                  -1.801
+                ],
+                "to": [
+                  1.199,
+                  -2.199
+                ]
+              },
+              {
+                "from": [
+                  0.761,
+                  -1
+                ],
+                "to": [
+                  1.239,
+                  -1
+                ]
+              },
+              {
+                "from": [
+                  0.801,
+                  -0.199
+                ],
+                "to": [
+                  1.199,
+                  0.199
+                ]
+              },
+              {
+                "from": [
+                  0.856,
+                  0.713
+                ],
+                "to": [
+                  1.144,
+                  1.287
+                ]
+              },
+              {
+                "from": [
+                  0.893,
+                  1.678
+                ],
+                "to": [
+                  1.107,
+                  2.322
+                ]
+              },
+              {
+                "from": [
+                  0.916,
+                  2.663
+                ],
+                "to": [
+                  1.084,
+                  3.337
+                ]
+              },
+              {
+                "from": [
+                  1.801,
+                  -2.801
+                ],
+                "to": [
+                  2.199,
+                  -3.199
+                ]
+              },
+              {
+                "from": [
+                  1.761,
+                  -2
+                ],
+                "to": [
+                  2.239,
+                  -2
+                ]
+              },
+              {
+                "from": [
+                  1.801,
+                  -1.199
+                ],
+                "to": [
+                  2.199,
+                  -0.801
+                ]
+              },
+              {
+                "from": [
+                  1.856,
+                  -0.287
+                ],
+                "to": [
+                  2.144,
+                  0.287
+                ]
+              },
+              {
+                "from": [
+                  1.893,
+                  0.678
+                ],
+                "to": [
+                  2.107,
+                  1.322
+                ]
+              },
+              {
+                "from": [
+                  1.916,
+                  1.663
+                ],
+                "to": [
+                  2.084,
+                  2.337
+                ]
+              },
+              {
+                "from": [
+                  1.931,
+                  2.655
+                ],
+                "to": [
+                  2.069,
+                  3.345
+                ]
+              },
+              {
+                "from": [
+                  2.761,
+                  -3
+                ],
+                "to": [
+                  3.239,
+                  -3
+                ]
+              },
+              {
+                "from": [
+                  2.801,
+                  -2.199
+                ],
+                "to": [
+                  3.199,
+                  -1.801
+                ]
+              },
+              {
+                "from": [
+                  2.856,
+                  -1.287
+                ],
+                "to": [
+                  3.144,
+                  -0.713
+                ]
+              },
+              {
+                "from": [
+                  2.893,
+                  -0.322
+                ],
+                "to": [
+                  3.107,
+                  0.322
+                ]
+              },
+              {
+                "from": [
+                  2.916,
+                  0.663
+                ],
+                "to": [
+                  3.084,
+                  1.337
+                ]
+              },
+              {
+                "from": [
+                  2.931,
+                  1.655
+                ],
+                "to": [
+                  3.069,
+                  2.345
+                ]
+              },
+              {
+                "from": [
+                  2.942,
+                  2.651
+                ],
+                "to": [
+                  3.058,
+                  3.349
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "On the exam, you may be asked to draw one at six or nine points. Zero slopes must look flat, slopes of 1 must look like 45 degrees, and a slope of 2 must be steeper than a slope of 1. Nobody measures more than that."
+          }
+        ],
+        "takeaway": "Point in, slope out, short line."
+      },
+      {
+        "id": "read",
+        "title": "What repeats?",
+        "conceptTitle": "What repeats?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Look along the rows and down the columns. If all of the segments in each column are parallel, then moving up does not change the slope, so dy/dx depends only on x. If all of the segments in each row are parallel, dy/dx depends only on y."
+          },
+          {
+            "type": "graph",
+            "caption": "Depends only on x: dy/dx = x",
+            "alt": "A slope field in which every column has parallel segments. They are flat at x = 0, rise to the right of it, and fall to the left.",
+            "window": {
+              "x": [
+                -3.5,
+                3.5
+              ],
+              "y": [
+                -2.5,
+                2.5
+              ]
+            },
+            "interactive": false,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "height": 240,
+            "segments": [
+              {
+                "from": [
+                  -3.109,
+                  -1.674
+                ],
+                "to": [
+                  -2.891,
+                  -2.326
+                ]
+              },
+              {
+                "from": [
+                  -3.109,
+                  -0.674
+                ],
+                "to": [
+                  -2.891,
+                  -1.326
+                ]
+              },
+              {
+                "from": [
+                  -3.109,
+                  0.326
+                ],
+                "to": [
+                  -2.891,
+                  -0.326
+                ]
+              },
+              {
+                "from": [
+                  -3.109,
+                  1.326
+                ],
+                "to": [
+                  -2.891,
+                  0.674
+                ]
+              },
+              {
+                "from": [
+                  -3.109,
+                  2.326
+                ],
+                "to": [
+                  -2.891,
+                  1.674
+                ]
+              },
+              {
+                "from": [
+                  -2.147,
+                  -1.705
+                ],
+                "to": [
+                  -1.853,
+                  -2.295
+                ]
+              },
+              {
+                "from": [
+                  -2.147,
+                  -0.705
+                ],
+                "to": [
+                  -1.853,
+                  -1.295
+                ]
+              },
+              {
+                "from": [
+                  -2.147,
+                  0.295
+                ],
+                "to": [
+                  -1.853,
+                  -0.295
+                ]
+              },
+              {
+                "from": [
+                  -2.147,
+                  1.295
+                ],
+                "to": [
+                  -1.853,
+                  0.705
+                ]
+              },
+              {
+                "from": [
+                  -2.147,
+                  2.295
+                ],
+                "to": [
+                  -1.853,
+                  1.705
+                ]
+              },
+              {
+                "from": [
+                  -1.209,
+                  -1.791
+                ],
+                "to": [
+                  -0.791,
+                  -2.209
+                ]
+              },
+              {
+                "from": [
+                  -1.209,
+                  -0.791
+                ],
+                "to": [
+                  -0.791,
+                  -1.209
+                ]
+              },
+              {
+                "from": [
+                  -1.209,
+                  0.209
+                ],
+                "to": [
+                  -0.791,
+                  -0.209
+                ]
+              },
+              {
+                "from": [
+                  -1.209,
+                  1.209
+                ],
+                "to": [
+                  -0.791,
+                  0.791
+                ]
+              },
+              {
+                "from": [
+                  -1.209,
+                  2.209
+                ],
+                "to": [
+                  -0.791,
+                  1.791
+                ]
+              },
+              {
+                "from": [
+                  -0.257,
+                  -2
+                ],
+                "to": [
+                  0.257,
+                  -2
+                ]
+              },
+              {
+                "from": [
+                  -0.257,
+                  -1
+                ],
+                "to": [
+                  0.257,
+                  -1
+                ]
+              },
+              {
+                "from": [
+                  -0.257,
+                  0
+                ],
+                "to": [
+                  0.257,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  -0.257,
+                  1
+                ],
+                "to": [
+                  0.257,
+                  1
+                ]
+              },
+              {
+                "from": [
+                  -0.257,
+                  2
+                ],
+                "to": [
+                  0.257,
+                  2
+                ]
+              },
+              {
+                "from": [
+                  0.791,
+                  -2.209
+                ],
+                "to": [
+                  1.209,
+                  -1.791
+                ]
+              },
+              {
+                "from": [
+                  0.791,
+                  -1.209
+                ],
+                "to": [
+                  1.209,
+                  -0.791
+                ]
+              },
+              {
+                "from": [
+                  0.791,
+                  -0.209
+                ],
+                "to": [
+                  1.209,
+                  0.209
+                ]
+              },
+              {
+                "from": [
+                  0.791,
+                  0.791
+                ],
+                "to": [
+                  1.209,
+                  1.209
+                ]
+              },
+              {
+                "from": [
+                  0.791,
+                  1.791
+                ],
+                "to": [
+                  1.209,
+                  2.209
+                ]
+              },
+              {
+                "from": [
+                  1.853,
+                  -2.295
+                ],
+                "to": [
+                  2.147,
+                  -1.705
+                ]
+              },
+              {
+                "from": [
+                  1.853,
+                  -1.295
+                ],
+                "to": [
+                  2.147,
+                  -0.705
+                ]
+              },
+              {
+                "from": [
+                  1.853,
+                  -0.295
+                ],
+                "to": [
+                  2.147,
+                  0.295
+                ]
+              },
+              {
+                "from": [
+                  1.853,
+                  0.705
+                ],
+                "to": [
+                  2.147,
+                  1.295
+                ]
+              },
+              {
+                "from": [
+                  1.853,
+                  1.705
+                ],
+                "to": [
+                  2.147,
+                  2.295
+                ]
+              },
+              {
+                "from": [
+                  2.891,
+                  -2.326
+                ],
+                "to": [
+                  3.109,
+                  -1.674
+                ]
+              },
+              {
+                "from": [
+                  2.891,
+                  -1.326
+                ],
+                "to": [
+                  3.109,
+                  -0.674
+                ]
+              },
+              {
+                "from": [
+                  2.891,
+                  -0.326
+                ],
+                "to": [
+                  3.109,
+                  0.326
+                ]
+              },
+              {
+                "from": [
+                  2.891,
+                  0.674
+                ],
+                "to": [
+                  3.109,
+                  1.326
+                ]
+              },
+              {
+                "from": [
+                  2.891,
+                  1.674
+                ],
+                "to": [
+                  3.109,
+                  2.326
+                ]
+              }
+            ]
+          },
+          {
+            "type": "graph",
+            "caption": "Depends only on y: dy/dx = y",
+            "alt": "A slope field in which every row has parallel segments. They are flat at y = 0, rise above it, and fall below it.",
+            "window": {
+              "x": [
+                -3.5,
+                3.5
+              ],
+              "y": [
+                -2.5,
+                2.5
+              ]
+            },
+            "interactive": false,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "height": 240,
+            "segments": [
+              {
+                "from": [
+                  -3.147,
+                  -1.705
+                ],
+                "to": [
+                  -2.853,
+                  -2.295
+                ]
+              },
+              {
+                "from": [
+                  -3.209,
+                  -0.791
+                ],
+                "to": [
+                  -2.791,
+                  -1.209
+                ]
+              },
+              {
+                "from": [
+                  -3.257,
+                  0
+                ],
+                "to": [
+                  -2.743,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  -3.209,
+                  0.791
+                ],
+                "to": [
+                  -2.791,
+                  1.209
+                ]
+              },
+              {
+                "from": [
+                  -3.147,
+                  1.705
+                ],
+                "to": [
+                  -2.853,
+                  2.295
+                ]
+              },
+              {
+                "from": [
+                  -2.147,
+                  -1.705
+                ],
+                "to": [
+                  -1.853,
+                  -2.295
+                ]
+              },
+              {
+                "from": [
+                  -2.209,
+                  -0.791
+                ],
+                "to": [
+                  -1.791,
+                  -1.209
+                ]
+              },
+              {
+                "from": [
+                  -2.257,
+                  0
+                ],
+                "to": [
+                  -1.743,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  -2.209,
+                  0.791
+                ],
+                "to": [
+                  -1.791,
+                  1.209
+                ]
+              },
+              {
+                "from": [
+                  -2.147,
+                  1.705
+                ],
+                "to": [
+                  -1.853,
+                  2.295
+                ]
+              },
+              {
+                "from": [
+                  -1.147,
+                  -1.705
+                ],
+                "to": [
+                  -0.853,
+                  -2.295
+                ]
+              },
+              {
+                "from": [
+                  -1.209,
+                  -0.791
+                ],
+                "to": [
+                  -0.791,
+                  -1.209
+                ]
+              },
+              {
+                "from": [
+                  -1.257,
+                  0
+                ],
+                "to": [
+                  -0.743,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  -1.209,
+                  0.791
+                ],
+                "to": [
+                  -0.791,
+                  1.209
+                ]
+              },
+              {
+                "from": [
+                  -1.147,
+                  1.705
+                ],
+                "to": [
+                  -0.853,
+                  2.295
+                ]
+              },
+              {
+                "from": [
+                  -0.147,
+                  -1.705
+                ],
+                "to": [
+                  0.147,
+                  -2.295
+                ]
+              },
+              {
+                "from": [
+                  -0.209,
+                  -0.791
+                ],
+                "to": [
+                  0.209,
+                  -1.209
+                ]
+              },
+              {
+                "from": [
+                  -0.257,
+                  0
+                ],
+                "to": [
+                  0.257,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  -0.209,
+                  0.791
+                ],
+                "to": [
+                  0.209,
+                  1.209
+                ]
+              },
+              {
+                "from": [
+                  -0.147,
+                  1.705
+                ],
+                "to": [
+                  0.147,
+                  2.295
+                ]
+              },
+              {
+                "from": [
+                  0.853,
+                  -1.705
+                ],
+                "to": [
+                  1.147,
+                  -2.295
+                ]
+              },
+              {
+                "from": [
+                  0.791,
+                  -0.791
+                ],
+                "to": [
+                  1.209,
+                  -1.209
+                ]
+              },
+              {
+                "from": [
+                  0.743,
+                  0
+                ],
+                "to": [
+                  1.257,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  0.791,
+                  0.791
+                ],
+                "to": [
+                  1.209,
+                  1.209
+                ]
+              },
+              {
+                "from": [
+                  0.853,
+                  1.705
+                ],
+                "to": [
+                  1.147,
+                  2.295
+                ]
+              },
+              {
+                "from": [
+                  1.853,
+                  -1.705
+                ],
+                "to": [
+                  2.147,
+                  -2.295
+                ]
+              },
+              {
+                "from": [
+                  1.791,
+                  -0.791
+                ],
+                "to": [
+                  2.209,
+                  -1.209
+                ]
+              },
+              {
+                "from": [
+                  1.743,
+                  0
+                ],
+                "to": [
+                  2.257,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  1.791,
+                  0.791
+                ],
+                "to": [
+                  2.209,
+                  1.209
+                ]
+              },
+              {
+                "from": [
+                  1.853,
+                  1.705
+                ],
+                "to": [
+                  2.147,
+                  2.295
+                ]
+              },
+              {
+                "from": [
+                  2.853,
+                  -1.705
+                ],
+                "to": [
+                  3.147,
+                  -2.295
+                ]
+              },
+              {
+                "from": [
+                  2.791,
+                  -0.791
+                ],
+                "to": [
+                  3.209,
+                  -1.209
+                ]
+              },
+              {
+                "from": [
+                  2.743,
+                  0
+                ],
+                "to": [
+                  3.257,
+                  0
+                ]
+              },
+              {
+                "from": [
+                  2.791,
+                  0.791
+                ],
+                "to": [
+                  3.209,
+                  1.209
+                ]
+              },
+              {
+                "from": [
+                  2.853,
+                  1.705
+                ],
+                "to": [
+                  3.147,
+                  2.295
+                ]
+              }
+            ]
+          }
+        ],
+        "takeaway": "Same down the columns: only x. Same across the rows: only y."
+      },
+      {
+        "id": "match",
+        "title": "Match a field to an equation",
+        "conceptTitle": "Match a field to an equation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Do not test every point. Look for places where the slope is easy: where it is zero, where it is positive or negative, and one point such as (1, 1)."
+          },
+          {
+            "type": "order",
+            "title": "Match a slope field",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find where the segments are flat.",
+              "Cross out the equations that are not zero there.",
+              "Check the sign in one region.",
+              "If two are left, compare the slope at (1, 1)."
+            ],
+            "why": "Two or three looks are usually enough."
+          },
+          {
+            "type": "sort",
+            "title": "Where is it flat?",
+            "prompt": "Where does each equation have horizontal segments?",
+            "bins": [
+              "On the x-axis (y = 0)",
+              "On the y-axis (x = 0)",
+              "On the line y = x"
+            ],
+            "items": [
+              {
+                "text": "dy/dx = y²",
+                "bin": 0,
+                "why": "It is zero when y = 0."
+              },
+              {
+                "text": "dy/dx = −x/y",
+                "bin": 1,
+                "why": "It is zero when x = 0, for y ≠ 0."
+              },
+              {
+                "text": "dy/dx = x − y",
+                "bin": 2,
+                "why": "It is zero when x = y."
+              },
+              {
+                "text": "dy/dx = 3x",
+                "bin": 1,
+                "why": "It is zero when x = 0."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Flat places first, then signs, and then one point."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Signs in the four quadrants",
+        "body": "You have to choose between dy/dx = xy and dy/dx = x + y, and the field in front of you is flat along both axes.",
+        "transferQuestion": "Which is it?",
+        "feedback": "dy/dx = xy. It is zero when x = 0 or y = 0. x + y is zero only on the line y = −x. You could also look at the second quadrant, where xy is always negative."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-7",
+      "albert-7"
+    ],
+    "summary": "At each point, draw a short line with the slope that the equation gives. Then step back and look.",
+    "minutes": 8,
+    "learningGoals": [
+      "FUN-7.C Estimate solutions to differential equations."
+    ],
+    "bigIdea": "A slope field is a picture of a differential equation. You can draw it without solving anything.",
+    "context": "Many differential equations have no solution that anyone can write down. You can still see what the solutions do."
+  },
+  "bankPath": "calcbc/banks/calcbc-7-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-7",
+      "label": "Fiveable: AP Calculus Unit 7 overview",
+      "url": "https://fiveable.me/ap-calc/unit-7",
+      "note": "Checked for common mistakes, such as adding the constant after solving for y."
+    },
+    {
+      "id": "albert-7",
+      "label": "Albert: AP Calculus AB Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the seven AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

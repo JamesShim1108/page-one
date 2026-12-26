@@ -1,0 +1,519 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-8",
+    "courseId": "calcab",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "quizzes": [
+      {
+        "id": "calcab-8-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-5",
+            "questionIds": [
+              "calcab-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-6",
+            "questionIds": [
+              "calcab-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-8",
+            "questionIds": [
+              "calcab-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-10",
+            "questionIds": [
+              "calcab-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcab-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcab-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcab-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcab-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcab-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcab-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcab-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcab-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcab-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-8-1",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-8-10",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 10,
+    "code": "8.10",
+    "title": "Volume with Disc Method: Revolving Around Other Axes",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Move the axis, and only one thing changes: how far away the curve is."
+  },
+  "framework": null,
+  "contentRevision": "605defa0d0b06474",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-8-10",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 10,
+    "code": "8.10",
+    "title": "Volume with Disc Method: Revolving Around Other Axes",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-8-10-radius-of-a-disc",
+        "topicId": "calcab-8-10",
+        "term": "Radius of a disc",
+        "definition": "The distance from the axis of revolution to the curve."
+      },
+      {
+        "id": "calcab-8-10-horizontal-axis",
+        "topicId": "calcab-8-10",
+        "term": "Horizontal axis",
+        "definition": "An axis such as y = 3. Its discs are lined up along x, so the integral uses dx."
+      }
+    ],
+    "sections": [
+      {
+        "id": "radius",
+        "title": "How far is the curve?",
+        "conceptTitle": "How far is the curve?",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "The region between y = x² + 1 and y = 1, spun around y = 1",
+            "alt": "The curve y = x squared + 1 from x = 0 to x = 2, and a dashed line at y = 1. The region between them is shaded. A vertical segment at x = 1.5 goes from the line up to the curve and is labeled radius x squared.",
+            "window": {
+              "x": [
+                -0.5,
+                3
+              ],
+              "y": [
+                -0.6,
+                5.6
+              ]
+            },
+            "height": 270,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "regions": [
+              {
+                "expr": "x^2 + 1",
+                "base": "1",
+                "from": 0,
+                "to": 2
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x^2 + 1",
+                "domain": [
+                  0,
+                  2.1
+                ]
+              },
+              {
+                "expr": "1",
+                "domain": [
+                  -0.5,
+                  3
+                ],
+                "dashed": true,
+                "color": 3
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  1.5,
+                  1
+                ],
+                "to": [
+                  1.5,
+                  3.25
+                ]
+              }
+            ],
+            "points": [
+              {
+                "mark": false,
+                "at": [
+                  1.55,
+                  2
+                ],
+                "label": "radius = x²",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The curve is at height x² + 1, and the axis is at height 1. The distance is x² + 1 − 1 = x². So the volume is π ∫[0, 2] (x²)² dx = 32π/5."
+          },
+          {
+            "type": "table",
+            "caption": "The radius for some other axes",
+            "columns": [
+              "Axis",
+              "Where the curve is",
+              "Radius"
+            ],
+            "rows": [
+              [
+                "y = 3",
+                "above it",
+                "f(x) − 3"
+              ],
+              [
+                "y = 3",
+                "below it",
+                "3 − f(x)"
+              ],
+              [
+                "y = −2",
+                "above it",
+                "f(x) + 2"
+              ],
+              [
+                "x = 4",
+                "to its left",
+                "4 − g(y)"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Larger minus smaller."
+      },
+      {
+        "id": "setup",
+        "title": "Then square the whole thing",
+        "conceptTitle": "Then square the whole thing",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose that the region between y = √x and y = 2 is spun around y = 2. The radius is 2 − √x, and its square is (2 − √x)² = 4 − 4√x + x."
+          },
+          {
+            "type": "callout",
+            "title": "The usual mistake",
+            "text": "(2 − √x)² is not 4 − x. If you see a difference inside a square, expand it with its middle term, or leave it as it is and let the calculator do it."
+          },
+          {
+            "type": "order",
+            "title": "Set up a disc around another line",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Draw the line and the region.",
+              "Check that the region touches the line all the way along.",
+              "Subtract to find the distance from the line to the curve.",
+              "Square the whole distance.",
+              "Integrate, and multiply by π."
+            ],
+            "why": "If there is a gap in step 2, you need the washers of the next lesson."
+          }
+        ],
+        "takeaway": "The difference goes inside the square."
+      },
+      {
+        "id": "vertical",
+        "title": "Around a vertical line",
+        "conceptTitle": "Around a vertical line",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For the region between x = y² and x = 4, spun around x = 4, the radius at height y is 4 − y². The curve meets the line at y = −2 and y = 2, so the volume is π ∫[−2, 2] (4 − y²)² dy."
+          },
+          {
+            "type": "sort",
+            "title": "Find the radius",
+            "prompt": "Which is the radius?",
+            "bins": [
+              "5 − f(x)",
+              "f(x) + 5",
+              "f(x) − 5"
+            ],
+            "items": [
+              {
+                "text": "Around y = 5, with the curve below the line",
+                "bin": 0,
+                "why": "The line is the larger one."
+              },
+              {
+                "text": "Around y = −5, with the curve above the x-axis",
+                "bin": 1,
+                "why": "f(x) − (−5)."
+              },
+              {
+                "text": "Around y = 5, with the curve above the line",
+                "bin": 2,
+                "why": "The curve is the larger one."
+              },
+              {
+                "text": "Around y = 5, where f(x) goes from 1 to 4",
+                "bin": 0,
+                "why": "The curve is below the line."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Vertical line: radius in terms of y."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Does the order matter?",
+        "body": "A student uses f(x) − 3 for a curve that is below the line y = 3. The true distance is 3 − f(x).",
+        "transferQuestion": "Does this change the answer?",
+        "feedback": "Not here. The square of a number and of its opposite are the same, so (f(x) − 3)² = (3 − f(x))². But get into the habit of writing the distance as positive. It helps you to see which radius is larger when you come to washers, and there the order does matter."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "Move the axis, and only one thing changes: how far away the curve is.",
+    "minutes": 7,
+    "learningGoals": [
+      "CHA-5.C Calculate volumes of solids of revolution using definite integrals."
+    ],
+    "bigIdea": "The radius is a distance. Subtract the smaller number from the larger one.",
+    "context": "Discs work when the region touches the axis all the way along, whatever line the axis is."
+  },
+  "bankPath": "calcab/banks/calcab-8-10.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

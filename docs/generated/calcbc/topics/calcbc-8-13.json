@@ -1,0 +1,552 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-8",
+    "courseId": "calcbc",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "quizzes": [
+      {
+        "id": "calcbc-8-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-5",
+            "questionIds": [
+              "calcbc-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-6",
+            "questionIds": [
+              "calcbc-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-8",
+            "questionIds": [
+              "calcbc-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-10",
+            "questionIds": [
+              "calcbc-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-2",
+            "questionIds": [
+              "calcbc-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-4",
+            "questionIds": [
+              "calcbc-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-9",
+            "questionIds": [
+              "calcbc-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-11",
+            "questionIds": [
+              "calcbc-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-3",
+            "questionIds": [
+              "calcbc-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-7",
+            "questionIds": [
+              "calcbc-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-12",
+            "questionIds": [
+              "calcbc-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-1",
+            "questionIds": [
+              "calcbc-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-8-13",
+            "questionIds": [
+              "calcbc-8-13-q06"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcbc-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcbc-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcbc-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcbc-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcbc-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcbc-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcbc-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcbc-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcbc-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcbc-8-13-quiz",
+        "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "calcbc-8-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-8-frq-3",
+        "title": "A curve, a horn, and a line",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-8-13",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 13,
+    "code": "8.13",
+    "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "How long is a curve? Cut it into pieces so short that each one is nearly a line, and use the Pythagorean theorem."
+  },
+  "framework": null,
+  "contentRevision": "068ea574979f99d0",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-8-13",
+    "courseId": "calcbc",
+    "unitId": "calcbc-8",
+    "order": 13,
+    "code": "8.13",
+    "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-8-13-arc-length",
+        "topicId": "calcbc-8-13",
+        "term": "Arc length",
+        "definition": "The length of a curve, found by integrating √(1 + (dy/dx)²)."
+      },
+      {
+        "id": "calcbc-8-13-smooth-curve",
+        "topicId": "calcbc-8-13",
+        "term": "Smooth curve",
+        "definition": "A curve whose derivative is continuous, so that it has no corners."
+      }
+    ],
+    "sections": [
+      {
+        "id": "formula",
+        "title": "Pythagoras, many times",
+        "conceptTitle": "Pythagoras, many times",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "A curve and four short lines that follow it",
+            "alt": "The curve y = x squared over 2 from x = 0 to x = 2, with four joined line segments whose ends are on the curve. The segments are very close to the curve.",
+            "window": {
+              "x": [
+                -0.3,
+                2.6
+              ],
+              "y": [
+                -0.4,
+                2.5
+              ]
+            },
+            "height": 270,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "functions": [
+              {
+                "expr": "x^2/2",
+                "domain": [
+                  0,
+                  2.15
+                ],
+                "color": 2
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  0.5,
+                  0.125
+                ]
+              },
+              {
+                "from": [
+                  0.5,
+                  0.125
+                ],
+                "to": [
+                  1,
+                  0.5
+                ]
+              },
+              {
+                "from": [
+                  1,
+                  0.5
+                ],
+                "to": [
+                  1.5,
+                  1.125
+                ]
+              },
+              {
+                "from": [
+                  1.5,
+                  1.125
+                ],
+                "to": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "at": [
+                  0.5,
+                  0.125
+                ]
+              },
+              {
+                "at": [
+                  1,
+                  0.5
+                ]
+              },
+              {
+                "at": [
+                  1.5,
+                  1.125
+                ]
+              },
+              {
+                "at": [
+                  2,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A tiny piece of the curve goes dx to the right and dy up. Its length is √(dx² + dy²). Take dx² out of the root, and you get √(1 + (dy/dx)²) dx. Add up the pieces with an integral."
+          },
+          {
+            "type": "paragraph",
+            "text": "A length is always positive, and it is never less than the distance between the ends. If your answer is smaller than that, something is wrong."
+          }
+        ],
+        "takeaway": "√(1 + slope²), added up."
+      },
+      {
+        "id": "setup",
+        "title": "Differentiate, square, add 1, take the root",
+        "conceptTitle": "Differentiate, square, add 1, take the root",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "Set up the length of y = x³ from 0 to 2",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Differentiate: dy/dx = 3x².",
+              "Square it: 9x⁴.",
+              "Add 1: 1 + 9x⁴.",
+              "Write the integral: ∫[0, 2] √(1 + 9x⁴) dx."
+            ],
+            "why": "Most of these integrals cannot be done by hand. The question will say “set up,” or you will have a calculator."
+          },
+          {
+            "type": "sort",
+            "title": "What goes under the root?",
+            "prompt": "Match each function with 1 + (dy/dx)².",
+            "bins": [
+              "1 + 4x²",
+              "1 + 1/x²",
+              "1 + x",
+              "1 + cos² x"
+            ],
+            "items": [
+              {
+                "text": "y = x²",
+                "bin": 0,
+                "why": "dy/dx = 2x."
+              },
+              {
+                "text": "y = ln x",
+                "bin": 1,
+                "why": "dy/dx = 1/x."
+              },
+              {
+                "text": "y = (2/3)x^(3/2)",
+                "bin": 2,
+                "why": "dy/dx = √x."
+              },
+              {
+                "text": "y = sin x",
+                "bin": 3,
+                "why": "dy/dx = cos x."
+              }
+            ]
+          }
+        ],
+        "takeaway": "The derivative goes in, and not the function."
+      },
+      {
+        "id": "compute",
+        "title": "The ones that you can do by hand",
+        "conceptTitle": "The ones that you can do by hand",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A few functions are chosen so that the root comes out. For y = (2/3)x^(3/2), dy/dx = √x, and the integrand is √(1 + x). From 0 to 3, the length is (2/3)(8 − 1) = 14/3."
+          },
+          {
+            "type": "paragraph",
+            "text": "For y = (eˣ + e^(−x))/2, 1 + (dy/dx)² is a perfect square, ((eˣ + e^(−x))/2)². So the root disappears. When a question gives you a strange function, expand 1 + (dy/dx)² and look for a square."
+          },
+          {
+            "type": "callout",
+            "title": "Later in the course",
+            "text": "In Unit 9, the same idea gives the length of a path described by x(t) and y(t): the integral of √((dx/dt)² + (dy/dt)²). It is also the distance that a particle travels."
+          }
+        ],
+        "takeaway": "Look for a root that comes out."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Do not mix up the three",
+        "body": "∫ f(x) dx, π ∫ (f(x))² dx, and ∫ √(1 + (f′(x))²) dx all begin with the same function.",
+        "transferQuestion": "What does each one measure? How can you tell them apart quickly?",
+        "feedback": "The area under the curve, the volume when the region is spun around the x-axis, and the length of the curve. Look for the signs: a plain f is an area, a π with a square is a volume, and a root with f′ is a length."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "How long is a curve? Cut it into pieces so short that each one is nearly a line, and use the Pythagorean theorem.",
+    "minutes": 7,
+    "learningGoals": [
+      "CHA-6.A Determine the length of a curve in the plane defined by a function, using a definite integral."
+    ],
+    "bigIdea": "Length = ∫ √(1 + (dy/dx)²) dx.",
+    "context": "You have measured areas and volumes. The last thing to measure in this unit is the edge itself."
+  },
+  "bankPath": "calcbc/banks/calcbc-8-13.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

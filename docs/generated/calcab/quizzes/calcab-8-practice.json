@@ -1,0 +1,408 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-8",
+    "courseId": "calcab",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "quizzes": [
+      {
+        "id": "calcab-8-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-5",
+            "questionIds": [
+              "calcab-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-6",
+            "questionIds": [
+              "calcab-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-8",
+            "questionIds": [
+              "calcab-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-10",
+            "questionIds": [
+              "calcab-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcab-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcab-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcab-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcab-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcab-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcab-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcab-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcab-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcab-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-8-1",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcab-8-practice",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "title": "Unit 8 mixed practice",
+    "quizType": "unit",
+    "selections": [
+      {
+        "topicId": "calcab-8-1",
+        "questionIds": [
+          "calcab-8-1-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-4",
+        "questionIds": [
+          "calcab-8-4-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-2",
+        "questionIds": [
+          "calcab-8-2-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-7",
+        "questionIds": [
+          "calcab-8-7-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-3",
+        "questionIds": [
+          "calcab-8-3-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-9",
+        "questionIds": [
+          "calcab-8-9-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-5",
+        "questionIds": [
+          "calcab-8-5-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-11",
+        "questionIds": [
+          "calcab-8-11-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-6",
+        "questionIds": [
+          "calcab-8-6-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-8",
+        "questionIds": [
+          "calcab-8-8-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-10",
+        "questionIds": [
+          "calcab-8-10-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-12",
+        "questionIds": [
+          "calcab-8-12-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-8-2",
+        "questionIds": [
+          "calcab-8-2-q08"
+        ]
+      },
+      {
+        "topicId": "calcab-8-4",
+        "questionIds": [
+          "calcab-8-4-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-8-9",
+        "questionIds": [
+          "calcab-8-9-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-8-11",
+        "questionIds": [
+          "calcab-8-11-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-8-3",
+        "questionIds": [
+          "calcab-8-3-q05"
+        ]
+      },
+      {
+        "topicId": "calcab-8-7",
+        "questionIds": [
+          "calcab-8-7-q07"
+        ]
+      },
+      {
+        "topicId": "calcab-8-12",
+        "questionIds": [
+          "calcab-8-12-q07"
+        ]
+      },
+      {
+        "topicId": "calcab-8-1",
+        "questionIds": [
+          "calcab-8-1-q07"
+        ]
+      }
+    ],
+    "questionIds": [
+      "calcab-8-1-q04",
+      "calcab-8-4-q04",
+      "calcab-8-2-q04",
+      "calcab-8-7-q04",
+      "calcab-8-3-q04",
+      "calcab-8-9-q04",
+      "calcab-8-5-q04",
+      "calcab-8-11-q04",
+      "calcab-8-6-q04",
+      "calcab-8-8-q04",
+      "calcab-8-10-q04",
+      "calcab-8-12-q04",
+      "calcab-8-2-q08",
+      "calcab-8-4-q06",
+      "calcab-8-9-q06",
+      "calcab-8-11-q06",
+      "calcab-8-3-q05",
+      "calcab-8-7-q07",
+      "calcab-8-12-q07",
+      "calcab-8-1-q07"
+    ]
+  },
+  "bankPaths": [
+    "calcab/banks/calcab-8-1.json",
+    "calcab/banks/calcab-8-4.json",
+    "calcab/banks/calcab-8-2.json",
+    "calcab/banks/calcab-8-7.json",
+    "calcab/banks/calcab-8-3.json",
+    "calcab/banks/calcab-8-9.json",
+    "calcab/banks/calcab-8-5.json",
+    "calcab/banks/calcab-8-11.json",
+    "calcab/banks/calcab-8-6.json",
+    "calcab/banks/calcab-8-8.json",
+    "calcab/banks/calcab-8-10.json",
+    "calcab/banks/calcab-8-12.json"
+  ]
+}

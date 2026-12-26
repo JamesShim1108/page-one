@@ -1,0 +1,541 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-7",
+    "courseId": "calcab",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "quizzes": [
+      {
+        "id": "calcab-7-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-7-1",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-7-7",
+    "courseId": "calcab",
+    "unitId": "calcab-7",
+    "order": 7,
+    "code": "7.7",
+    "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "One point turns a family of curves into one curve. It also chooses the sign, and the place where the curve ends."
+  },
+  "framework": null,
+  "contentRevision": "605cbcd6a2c34f93",
+  "questions": [
+    {
+      "id": "calcab-7-7-q01",
+      "topicId": "calcab-7-7",
+      "concept": "solve",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If dy/dx = 6x² and y = 5 when x = 1, what is y?",
+      "choices": [
+        "y = 2x³ + 5",
+        "y = 2x³ + 3",
+        "y = 12x − 7",
+        "y = 6x³ − 1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "y = 2x³ + C. 5 = 2 + C, so C = 3.",
+      "choiceExplanations": [
+        "At x = 1, this gives 7.",
+        "y = 2x³ + C. 5 = 2 + C, so C = 3.",
+        "This takes a derivative and does not integrate.",
+        "The integral of 6x² is 2x³."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Integrate first, and then use the point to find C.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-7-q02",
+      "topicId": "calcab-7-7",
+      "concept": "solve",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "The general solution to a differential equation is y² = x² + C. Which value of C gives the solution through (4, 5)?",
+      "choices": [
+        "41",
+        "1",
+        "3",
+        "9"
+      ],
+      "correctAnswer": 3,
+      "explanation": "25 = 16 + C, so C = 9.",
+      "choiceExplanations": [
+        "Subtract x². Do not add it.",
+        "Square both numbers before you subtract.",
+        "Square both numbers: 25 = 16 + C.",
+        "25 = 16 + C, so C = 9."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Put in both coordinates, squared.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-7-q03",
+      "topicId": "calcab-7-7",
+      "concept": "solve",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the solution to dy/dx = xy with y(0) = 4?",
+      "choices": [
+        "y = 4e^(x²/2)",
+        "y = 4eˣ",
+        "y = x²/2 + 4",
+        "y = e^(x²/2) + 3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ln|y| = x²/2 + C₁, so y = Ce^(x²/2). At x = 0, 4 = C.",
+      "choiceExplanations": [
+        "ln|y| = x²/2 + C₁, so y = Ce^(x²/2). At x = 0, 4 = C.",
+        "The integral of x is x²/2.",
+        "This leaves out the y.",
+        "The constant is a factor and not a term."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Separate the variables. Then find the constant with x = 0.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-7-q04",
+      "topicId": "calcab-7-7",
+      "concept": "sign",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the solution to dy/dx = x/y with y(0) = −3?",
+      "choices": [
+        "y = √(x² + 9)",
+        "y = −√(x² − 9)",
+        "y = −√(x² + 9)",
+        "y = ±√(x² + 9)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "y² = x² + C, and 9 = C. Since y(0) is negative, take the negative root.",
+      "choiceExplanations": [
+        "At x = 0, this gives 3 and not −3.",
+        "This is not defined at x = 0.",
+        "y² = x² + C, and 9 = C. Since y(0) is negative, take the negative root.",
+        "A solution is one function, and the initial condition chooses the sign."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which root gives −3 at x = 0?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-7-q05",
+      "topicId": "calcab-7-7",
+      "concept": "accumulation",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Which function satisfies dy/dx = sin(x²) and y(2) = 7?",
+      "choices": [
+        "y = 7 + ∫[0, x] sin(t²) dt",
+        "y = ∫[2, x] sin(t²) dt",
+        "y = 7 − cos(x²)",
+        "y = 7 + ∫[2, x] sin(t²) dt"
+      ],
+      "correctAnswer": 3,
+      "explanation": "At x = 2, the integral is 0, so y = 7. By the Fundamental Theorem, its derivative is sin(x²).",
+      "choiceExplanations": [
+        "At x = 2, this is 7 plus an integral that is not zero.",
+        "At x = 2, this gives 0.",
+        "The derivative of −cos(x²) is 2x sin(x²).",
+        "At x = 2, the integral is 0, so y = 7. By the Fundamental Theorem, its derivative is sin(x²)."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Where should the integral begin so that it is zero at x = 2?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-7-7-q06",
+      "topicId": "calcab-7-7",
+      "concept": "solve",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If dy/dx = 2y²x and y(1) = 1, what is y(0)?",
+      "choices": [
+        "2",
+        "1/2",
+        "−1/2",
+        "0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "−1/y = x² + C. At (1, 1), −1 = 1 + C, so C = −2. At x = 0, −1/y = −2, and y = 1/2.",
+      "choiceExplanations": [
+        "This is 1/y at x = 0 and not y.",
+        "−1/y = x² + C. At (1, 1), −1 = 1 + C, so C = −2. At x = 0, −1/y = −2, and y = 1/2.",
+        "The sign is lost when you take the reciprocal.",
+        "y = 0 is a solution of its own and does not pass through (1, 1)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Integrate y⁻² on the left, and then use the point.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-7-q07",
+      "topicId": "calcab-7-7",
+      "concept": "domain",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "The solution to dy/dx = y² with y(0) = 1 is y = 1/(1 − x). On which interval is it the solution?",
+      "choices": [
+        "All real numbers except x = 1",
+        "x > 1, the piece on the right",
+        "x < 1, the piece that contains x = 0",
+        "x > 0, the positive numbers"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The function has a vertical asymptote at x = 1. A solution lives on one interval, and it must contain the starting point, x = 0.",
+      "choiceExplanations": [
+        "The solution has to be one unbroken piece that contains x = 0.",
+        "This piece does not contain x = 0.",
+        "The function has a vertical asymptote at x = 1. A solution lives on one interval, and it must contain the starting point, x = 0.",
+        "The function is not defined at x = 1."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Where is the function not defined? On which side is the starting point?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-7-7-q08",
+      "topicId": "calcab-7-7",
+      "concept": "sign",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Which is the solution to dy/dx = −2(y − 5) with y(0) = 1?",
+      "choices": [
+        "y = 5 − 4e^(−2x)",
+        "y = e^(−2x)",
+        "y = 1 + 5e^(−2x)",
+        "y = 5 + 4e^(−2x)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ln|y − 5| = −2x + C₁, so y − 5 = Ce^(−2x). At x = 0, 1 − 5 = C = −4.",
+      "choiceExplanations": [
+        "ln|y − 5| = −2x + C₁, so y − 5 = Ce^(−2x). At x = 0, 1 − 5 = C = −4.",
+        "This ignores the 5.",
+        "At x = 0, this gives 6.",
+        "At x = 0, this gives 9."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Solve for y − 5 first. What is y − 5 at x = 0?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-7-7-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "topicId": "calcab-7-7",
+      "title": "Topic 7.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-7-7-q01",
+        "calcab-7-7-q02",
+        "calcab-7-7-q03"
+      ]
+    },
+    {
+      "id": "calcab-7-7-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "topicId": "calcab-7-7",
+      "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-7-7-q04",
+        "calcab-7-7-q05",
+        "calcab-7-7-q06",
+        "calcab-7-7-q07",
+        "calcab-7-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "solve": {
+      "id": "solve",
+      "title": "The whole routine",
+      "section": "solve",
+      "topicId": "calcab-7-7"
+    },
+    "sign": {
+      "id": "sign",
+      "title": "Which root? Which sign?",
+      "section": "sign",
+      "topicId": "calcab-7-7"
+    },
+    "accumulation": {
+      "id": "accumulation",
+      "title": "When you cannot integrate",
+      "section": "accumulation",
+      "topicId": "calcab-7-7"
+    },
+    "domain": {
+      "id": "domain",
+      "title": "Where the solution lives",
+      "section": "domain",
+      "topicId": "calcab-7-7"
+    }
+  },
+  "assets": {}
+}

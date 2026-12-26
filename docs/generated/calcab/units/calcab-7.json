@@ -18,19 +18,290 @@
     "number": 7,
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "quizzes": [
+      {
+        "id": "calcab-7-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "calcab-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-7-1",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "calcab-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "calcab-7-1",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    {
+      "id": "calcab-7-2",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 2,
+      "code": "7.2",
+      "title": "Verifying Solutions for Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "You do not have to solve an equation to know whether an answer is right. Take a derivative, and see whether the two sides agree."
+    },
+    {
+      "id": "calcab-7-3",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 3,
+      "code": "7.3",
+      "title": "Sketching Slope Fields",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "At each point, draw a short line with the slope that the equation gives. Then step back and look."
+    },
+    {
+      "id": "calcab-7-4",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 4,
+      "code": "7.4",
+      "title": "Reasoning Using Slope Fields",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Drop a cork in a river and watch where it goes. A slope field is the river."
+    },
+    {
+      "id": "calcab-7-6",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 6,
+      "code": "7.6",
+      "title": "Finding General Solutions Using Separation of Variables",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Put every y on one side and every x on the other. Then do what Unit 6 taught you, twice."
+    },
+    {
+      "id": "calcab-7-7",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 7,
+      "code": "7.7",
+      "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "One point turns a family of curves into one curve. It also chooses the sign, and the place where the curve ends."
+    },
+    {
+      "id": "calcab-7-8",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 8,
+      "code": "7.8",
+      "title": "Exponential Models with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "“The more there is, the faster it grows.” One sentence, one equation, and one function."
+    }
+  ]
 }
