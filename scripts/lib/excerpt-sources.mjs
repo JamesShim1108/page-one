@@ -416,6 +416,37 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["plunkitt.txt"],
     label: "Project Gutenberg #2810 (Riordon, Plunkitt of Tammany Hall, 1905)",
   },
+  "anti-imperialist-": {
+    files: ["antiimp-platform.txt"],
+    label:
+      "Internet Modern History Sourcebook (Anti-Imperialist League platform, 1899), as plain text",
+  },
+  "sinclair-": {
+    files: ["sinclair-jungle.txt"],
+    label: "Project Gutenberg #140 (Sinclair, The Jungle, 1906)",
+  },
+  "wilson-war-": {
+    files: ["wilson-war-1917.txt"],
+    label: "The American Presidency Project (Wilson, April 2, 1917), as plain text",
+  },
+  "fdr-one-third-": {
+    files: ["fdr-second-inaugural.txt"],
+    label:
+      "The Avalon Project (Roosevelt, Second Inaugural Address, 1937), as plain text",
+  },
+  "fdr-quarantine-": {
+    files: ["fdr-quarantine.txt"],
+    label: "The American Presidency Project (Roosevelt, October 5, 1937), as plain text",
+  },
+  "korematsu-": {
+    files: ["korematsu.txt"],
+    label:
+      "Legal Information Institute (Korematsu v. United States, 1944), as plain text",
+  },
+  "eo-8802-": {
+    files: ["eo-8802.txt"],
+    label: "National Archives (Executive Order 8802, 1941), as plain text",
+  },
   "bellamy-": {
     files: ["bellamy-backward.txt"],
     label: "Project Gutenberg #624 (Bellamy, Looking Backward)",

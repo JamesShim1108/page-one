@@ -364,9 +364,9 @@ export function unitPage(data, peekAttempt = () => null) {
       available: writing.length > 0,
     },
     {
-      title: "Reading / Learn",
+      title: "Lessons",
       icon: "book",
-      text: "Read the lessons, one topic at a time.",
+      text: "Read and practice, one topic at a time.",
       path: `/unit/${unit.id}?section=learn`,
       available: unit.topicCount > 0,
     },

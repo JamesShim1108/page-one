@@ -178,7 +178,7 @@ export function courseKit({ courseId, topics, skills, learn, frqStyle }) {
       courseId,
       unitId: `${courseId}-${unit}`,
       exerciseType: "frq",
-      promptTitle: `Free response · ${kind} · ${total} points`,
+      promptTitle: `${kind}, ${total} points`,
       instructions: frqStyle.instructions,
       note: `Original practice question in the ${frqStyle.exam} free-response format (${total} points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.`,
       sourceIds: ["ced"],

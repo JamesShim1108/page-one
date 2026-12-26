@@ -82,6 +82,7 @@ export const bank = topicBank("3.2", [
     ],
     why: "Victory brought a large new territory to defend and a large debt, so officials decided that the colonies should share the cost.",
     d: "The punishment choice is close because colonists later felt punished, but the cause was the cost of the war.",
+    near: 1,
   },
   {
     id: "q04",

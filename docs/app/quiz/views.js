@@ -113,6 +113,22 @@ function navigatorView(attempt, engine) {
   </section>`;
 }
 
+// After a miss, say what is wrong with the choice the student made. If it was the
+// near miss, add the note that tells the two choices apart.
+export function missNotes(question, selected) {
+  const why = question.choiceExplanations?.[selected];
+  const apart =
+    selected === question.nearMissIndex && question.distinguisher
+      ? question.distinguisher
+          .replace(/^The .+? (choice|answer|option) is /, "Your choice is ")
+          .replace(/^The near miss /, "Your choice ")
+      : "";
+  return [
+    why ? `<p><strong>Your choice:</strong> ${esc(why)}</p>` : "",
+    apart ? `<p><strong>Tell them apart:</strong> ${esc(apart)}</p>` : "",
+  ].join("");
+}
+
 export function questionView(attempt, engine, assets, quick = false, ui = {}) {
   if (!attempt) return "";
   const id = attempt.currentQuestionId || attempt.ids[attempt.index];
@@ -138,6 +154,7 @@ export function questionView(attempt, engine, assets, quick = false, ui = {}) {
         <h4>${correct ? "✓ Correct" : "✗ Incorrect"}</h4>
         ${correct ? "" : `<p><strong>Correct answer:</strong> ${questionLabel(question.correctAnswer)}. ${esc(choiceText(question.choices[question.correctAnswer]))}</p>`}
         <p><strong>Why:</strong> ${esc(question.explanation)}</p>
+        ${correct ? "" : missNotes(question, selected)}
         ${question.choiceExplanations ? `<details class="choice-explanations"><summary>Why each choice fits or misses</summary><ul>${question.choiceExplanations.map((explanation, index) => `<li><strong>${questionLabel(index)}.</strong> ${esc(explanation)}</li>`).join("")}</ul></details>` : ""}
       </div>`
       : "";

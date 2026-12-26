@@ -144,7 +144,7 @@ export function lessonPage(data, quizController) {
       ${quiz ? `<p class="nav-note">${quiz.questionIds.length} questions, untimed</p>` : ""}
     </aside>
     <article><header class="lesson-head"><p class="unit-kicker">Topic ${esc(lesson.code)}<span>${esc(unit.title)}</span></p>
-      <h1${/\S{15}/.test(lesson.title) ? ' class="has-long-word"' : ""}>${esc(lesson.title)}</h1>${/^Unit \d+$/.test(lesson.period || "") ? "" : `<p class="date-line">${esc(lesson.period)}</p>`}<p class="lede">${esc(lesson.summary)}</p>
+      <h1${/\S{15}/.test(lesson.title) ? ' class="has-long-word"' : ""}>${esc(lesson.title.replace(/War (?=I+\b)/g, "War\u00a0"))}</h1>${/^Unit \d+$/.test(lesson.period || "") ? "" : `<p class="date-line">${esc(lesson.period)}</p>`}<p class="lede">${esc(lesson.summary)}</p>
       <div class="lesson-meta"><span>${lesson.minutes} minutes</span>${hasTerms ? `<span>${lesson.vocabulary.length} key terms</span>` : ""}</div>
       ${conceptHelp(data.glossary, definitionTrigger)}${returnLink || reviewLink || searchLink ? `<div class="actions">${returnLink}${reviewLink}${searchLink}</div>` : ""}
     </header>

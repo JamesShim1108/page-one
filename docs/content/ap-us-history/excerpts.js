@@ -984,4 +984,163 @@ export const excerpts = {
     note: "“Prodigious” means huge.",
     text: ". . . to compare society as it then was to a prodigious coach which the masses of humanity were harnessed to and dragged toilsomely along a very hilly and sandy road. The driver was hunger, and permitted no lagging, though the pace was necessarily very slow.\n\nBy the rule of the coach a man could leave his seat to whom he wished, but on the other hand there were many accidents by which it might at any time be wholly lost.",
   },
+  antiImperialistPlatform: {
+    id: "anti-imperialist-1899",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.2, KC-7.3.I.B: anti-imperialists cited principles of self-determination",
+    ced_review: "pending",
+    attribution:
+      "Platform of the American Anti-Imperialist League, adopted in Chicago, October 1899, during the war in the Philippines",
+    citation:
+      "Platform of the American Anti-Imperialist League (1899). Internet Modern History Sourcebook, Fordham University.",
+    note: "“Subjugation” means bringing people under control by force. “Extinguish” means put out.",
+    text: 'We hold that the policy known as imperialism is hostile to liberty and tends toward militarism, an evil from which it has been our glory to be free. We regret that it has become necessary in the land of Washington and Lincoln to reaffirm that all men, of whatever race or color, are entitled to life, liberty and the pursuit of happiness. We maintain that governments derive their just powers from the consent of the governed. We insist that the subjugation of any people is "criminal aggression" and open disloyalty to the distinctive principles of our Government.\n\nWe earnestly condemn the policy of the present National Administration in the Philippines. It seeks to extinguish the spirit of 1776 in those islands. We deplore the sacrifice of our soldiers and sailors, whose bravery deserves admiration even in an unjust war.',
+  },
+  sinclairJungle: {
+    id: "sinclair-jungle-sausage",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.4, KC-7.1.II.A: Progressive Era journalists attacked what they saw as political corruption, social injustice, and economic inequality",
+    ced_review: "pending",
+    attribution:
+      "Upton Sinclair, The Jungle, a novel about workers in the meatpacking plants of Chicago, 1906",
+    citation:
+      "Upton Sinclair, The Jungle (New York, 1906). Project Gutenberg eBook #140.",
+    note: "“Consumption” is an old name for tuberculosis. “Borax and glycerine” are chemicals that hid the smell and color of bad meat.",
+    text: "There was never the least attention paid to what was cut up for sausage; there would come all the way back from Europe old sausage that had been rejected, and that was moldy and white—it would be dosed with borax and glycerine, and dumped into the hoppers, and made over again for home consumption. There would be meat that had tumbled out on the floor, in the dirt and sawdust, where the workers had tramped and spit uncounted billions of consumption germs. There would be meat stored in great piles in rooms; and the water from leaky roofs would drip over it, and thousands of rats would race about on it. It was too dark in these storage places to see well, but a man could run his hand over these piles of meat and sweep off handfuls of the dried dung of rats. These rats were nuisances, and the packers would put poisoned bread out for them; they would die, and then rats, bread, and meat would go into the hoppers together.",
+  },
+  wilsonWarMessage: {
+    id: "wilson-war-message-1917",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.5, KC-7.3.II.A: the nation entered the conflict in response to Wilson’s call for the defense of humanitarian and democratic principles",
+    ced_review: "pending",
+    attribution:
+      "Woodrow Wilson, asking Congress to declare war on Germany, April 2, 1917",
+    citation:
+      "Woodrow Wilson, Address to a Joint Session of Congress (April 2, 1917). The American Presidency Project, University of California, Santa Barbara.",
+    note: "A “dominion of right” means a world ruled by what is right. A “concert” here is an agreement to act together.",
+    text: "It is a fearful thing to lead this great peaceful people into war, into the most terrible and disastrous of all wars, civilization itself seeming to be in the balance. But the right is more precious than peace, and we shall fight for the things which we have always carried nearest our hearts--for democracy, for the right of those who submit to authority to have a voice in their own Governments, for the rights and liberties of small nations, for a universal dominion of right by such a concert of free peoples as shall bring peace and safety to all nations and make the world itself at last free.",
+  },
+  rooseveltSecondInaugural: {
+    id: "fdr-one-third-1937",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.10, KC-7.1.III.A: the New Deal used government power to provide relief to the poor, stimulate recovery, and reform the American economy",
+    ced_review: "pending",
+    attribution: "Franklin D. Roosevelt, second inaugural address, January 20, 1937",
+    citation:
+      "Franklin D. Roosevelt, Second Inaugural Address (January 20, 1937). The Avalon Project, Yale Law School.",
+    note: "“Meager” means very small.",
+    text: "I see millions of families trying to live on incomes so meager that the pall of family disaster hangs over them day by day. . . .\n\nI see millions denied education, recreation, and the opportunity to better their lot and the lot of their children.\n\nI see millions lacking the means to buy the products of farm and factory and by their poverty denying work and productiveness to many other millions.\n\nI see one-third of a nation ill-housed, ill-clad, ill-nourished.\n\nIt is not in despair that I paint you that picture. I paint it for you in hope--because the Nation, seeing and understanding the injustice in it, proposes to paint it out. . . . The test of our progress is not whether we add more to the abundance of those who have much; it is whether we provide enough for those who have too little.",
+  },
+  quarantineSpeech: {
+    id: "fdr-quarantine-1937",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.11, KC-7.3.II.E: many Americans were concerned about the rise of fascism and totalitarianism, yet most opposed taking military action",
+    ced_review: "pending",
+    attribution: "Franklin D. Roosevelt, speech in Chicago, October 5, 1937",
+    citation:
+      "Franklin D. Roosevelt, Address at Chicago (October 5, 1937). The American Presidency Project, University of California, Santa Barbara.",
+    note: "A “quarantine” keeps sick people apart from others so that a disease does not spread. “Contagion” is the spread of a disease.",
+    text: "It seems to be unfortunately true that the epidemic of world lawlessness is spreading.\n\nWhen an epidemic of physical disease starts to spread, the community approves and joins in a quarantine of the patients in order to protect the health of the community against the spread of the disease.\n\nIt is my determination to pursue a policy of peace. It is my determination to adopt every practicable measure to avoid involvement in war. . . .\n\nWar is a contagion, whether it be declared or undeclared.",
+  },
+  murphyDissent: {
+    id: "korematsu-murphy-1944",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.12, KC-7.3.III.C.i: wartime experiences generated challenges to civil liberties, such as the internment of Japanese Americans",
+    ced_review: "pending",
+    attribution:
+      "Justice Frank Murphy, disagreeing with the Supreme Court’s decision in Korematsu v. United States, 1944",
+    citation:
+      "Korematsu v. United States, 323 U.S. 214 (1944) (Murphy, J., dissenting). Legal Information Institute, Cornell Law School.",
+    note: "“Martial law” is rule by the army in place of the usual courts. “Discretion” is the freedom to decide.",
+    text: "This exclusion of 'all persons of Japanese ancestry, both alien and non-alien,' from the Pacific Coast area on a plea of military necessity in the absence of martial law ought not to be approved. Such exclusion goes over 'the very brink of constitutional power' and falls into the ugly abyss of racism. . . .\n\nAt the same time, however, it is essential that there be definite limits to military discretion, especially where martial law has not been declared. Individuals must not be left impoverished of their constitutional rights on a plea of military necessity that has neither substance nor support.",
+  },
+  executiveOrder8802: {
+    id: "eo-8802-1941",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.12, KC-7.3.III.C.i: mobilization provided opportunities for women and minorities while also leading to debates over racial segregation",
+    ced_review: "pending",
+    attribution: "Franklin D. Roosevelt, Executive Order 8802, June 25, 1941",
+    citation:
+      "Executive Order 8802, Prohibition of Discrimination in the Defense Industry (June 25, 1941). National Archives.",
+    note: "“Detriment” means harm. “Morale” is the spirit of a group. A “creed” is a religious faith.",
+    text: "WHEREAS it is the policy of the United States to encourage full participation in the national defense program by all citizens of the United States, regardless of race, creed, color, or national origin, in the firm belief that the democratic way of life within the Nation can be defended successfully only with the help and support of all groups within its borders; and\n\nWHEREAS there is evidence that available and needed workers have been barred from employment in industries engaged in defense production solely because of considerations of race, creed, color, or national origin, to the detriment of workers' morale and of national unity . . .\n\nI do hereby reaffirm the policy of the United States that there shall be no discrimination in the employment of workers in defense industries or government because of race, creed, color, or national origin . . .",
+  },
+  greatMigrationTable: {
+    id: "great-migration-1910-1930",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 7.6, KC-7.2.II.C: in the Great Migration, African Americans moved to the North and West",
+    ced_review: "pending",
+    attribution: "Census counts of the Black population of three cities",
+    caption: "Black population of three cities, 1910–1930",
+    columns: ["Year", "Chicago", "Detroit", "New York"],
+    rows: [
+      ["1910", "44,103", "5,741", "91,709"],
+      ["1920", "109,458", "40,838", "152,467"],
+      ["1930", "233,903", "120,066", "327,706"],
+    ],
+    citation:
+      "Campbell Gibson and Kay Jung, Historical Census Statistics on Population Totals by Race for Large Cities (U.S. Census Bureau, 2005).",
+  },
+  unemploymentTable: {
+    id: "unemployment-1929-1944",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 7.9, KC-7.1.III: policymakers responded to the mass unemployment of the Great Depression",
+    ced_review: "pending",
+    attribution: "Unemployment, compiled by the U.S. Census Bureau",
+    caption: "Unemployed share of the civilian labor force, 1929–1944",
+    columns: ["Year", "Percent unemployed"],
+    rows: [
+      ["1929", "3.2"],
+      ["1931", "15.9"],
+      ["1933", "24.9"],
+      ["1935", "20.1"],
+      ["1937", "14.3"],
+      ["1938", "19.0"],
+      ["1940", "14.6"],
+      ["1942", "4.7"],
+      ["1944", "1.2"],
+    ],
+    citation:
+      "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series D 86.",
+  },
+  carsRadiosTable: {
+    id: "cars-radios-1920-1929",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 7.7, KC-7.1.I.A: new technologies and manufacturing techniques helped focus the economy on consumer goods",
+    ced_review: "pending",
+    attribution: "Automobiles and radios, compiled by the U.S. Census Bureau",
+    caption: "Cars and radios in the United States, 1922–1929",
+    columns: ["Year", "Registered automobiles", "Households with a radio"],
+    rows: [
+      ["1922", "10,704,000", "60,000"],
+      ["1925", "17,481,000", "2,750,000"],
+      ["1927", "20,193,000", "6,750,000"],
+      ["1929", "23,121,000", "10,250,000"],
+    ],
+    citation:
+      "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series Q 153 and R 104.",
+  },
 };

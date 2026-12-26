@@ -29,6 +29,7 @@ export const bank = topicBank("3.7", [
     ],
     why: "Americans feared executive power, so most states made the legislature the strongest branch, and many continued to limit voting to property owners.",
     d: "The universal-suffrage choice is close because the state constitutions spoke of rights, but they kept property qualifications.",
+    near: 1,
   },
   {
     id: "q02",
@@ -108,6 +109,7 @@ export const bank = topicBank("3.7", [
     ],
     why: "Without the power to tax or regulate commerce, Congress depended on the states and could not solve the nation's financial and trade problems.",
     d: "The amendment choice is close because it concerns a weakness in the Articles, but the requirement was unanimity and not a majority.",
+    near: 2,
   },
   {
     id: "q05",
@@ -214,6 +216,7 @@ export const bank = topicBank("3.7", [
     ],
     why: "Americans were afraid of strong executives, so both the state constitutions and the Articles placed authority in legislatures.",
     d: "The taxation choice is close because both governments needed money, but under the Articles Congress had to ask the states for it.",
+    near: 2,
   },
   {
     id: "t01",

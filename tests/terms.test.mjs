@@ -257,7 +257,7 @@ test("all unit hubs put modes first and never make unavailable practice clickabl
       "Practice Quiz",
       "Terms",
       "Writing Practice",
-      "Reading / Learn",
+      "Lessons",
     ])
       assert.notEqual(html.includes(`<h2>${title}</h2>`), waiting.includes(title), title);
     assert.ok(html.includes(`href="#/terms/world-${number}"`));

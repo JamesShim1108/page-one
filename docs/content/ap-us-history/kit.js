@@ -70,6 +70,8 @@ export function topicLesson(
     learningGoals: goals,
     bigIdea,
     context,
+    // From Unit 6 on, this line is advice for the exam and not a date.
+    ...(unit.number >= 6 ? { labels: { context: "For the exam." } } : {}),
     sections,
     vocabulary: [],
     ...(connections ? { connections } : {}),
@@ -90,6 +92,25 @@ const SKILL_IDS = {
 };
 const EASY = new Set(["1.A", "4.A", "2.A", "3.A", "3.B", "5.A"]);
 
+/** The wrong choice that a distinguisher such as "The tariff choice is close…" names. */
+function nearMissFor(distinguisher, choices, answer) {
+  const fallback = answer === 0 ? 1 : 0;
+  const name = /^The [“"]?(.+?)[”"]? (?:choice|answer|option)/i.exec(distinguisher)?.[1];
+  if (!name) return fallback;
+  const words = name
+    .toLowerCase()
+    .split(/[^\p{L}\d]+/u)
+    .filter((word) => word.length > 2);
+  const score = (index) =>
+    index === answer
+      ? -1
+      : words.filter((word) => choices[index].toLowerCase().includes(word)).length;
+  return choices.reduce(
+    (best, _, index) => (score(index) > score(best) ? index : best),
+    fallback,
+  );
+}
+
 /**
  * One multiple-choice question.
  *   id      "q01" for topic practice, "t01" for the unit Practice Test.
@@ -98,16 +119,18 @@ const EASY = new Set(["1.A", "4.A", "2.A", "3.A", "3.B", "5.A"]);
  *   r       reasoning process, required for Making Connections (5.x).
  *   q       the stem.
  *   right   the correct choice; `at` is the zero-based position it takes.
- *   wrong   three [choice, why it is wrong] pairs; the first is the near miss.
+ *   wrong   three [choice, why it is wrong] pairs.
  *   why     explanation shown for the correct choice.
- *   d       what separates the near miss from the correct choice.
+ *   d       what separates the near miss from the correct choice. Start with
+ *           "The … choice" and words from that choice, so the build can find it.
+ *   near    position of the near miss, when its name does not match its words.
  *   lo      learning objective letter (default: the topic's first).
  *   kc      key concept codes (default: the topic's first).
  *   stim    stimulus source block(s) for a Practice Test item.
  */
 function question(code, input) {
   const { unit, topic } = find(code);
-  const { id, s, sub, r, q, right, at, wrong, why, d, lo, kc, stim, level } = input;
+  const { id, s, sub, r, q, right, at, wrong, why, d, lo, kc, stim, level, near } = input;
   if (!Array.isArray(wrong) || wrong.length !== 3)
     throw new Error(`${code} ${id}: give three wrong choices`);
   const skill = SKILL_IDS[sub?.[0]];
@@ -134,7 +157,7 @@ function question(code, input) {
     explanation: why,
     sourceIds: ["ced"],
     choiceExplanations: explanations,
-    nearMissIndex: at === 0 ? 1 : 0,
+    nearMissIndex: near ?? nearMissFor(d, choices, at),
     distinguisher: d,
     ...(blocks ? { stimulusId: blocks[0].id, stimulusBlocks: blocks } : {}),
   };

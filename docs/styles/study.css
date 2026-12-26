@@ -209,6 +209,19 @@
   line-height: 1.25;
   margin-bottom: 16px;
 }
+.writing-help {
+  margin-top: 14px;
+}
+.writing-help summary {
+  min-height: 44px;
+  display: list-item;
+  align-content: center;
+  font-weight: 600;
+  cursor: pointer;
+}
+.writing-help > p {
+  margin: 4px 0 16px;
+}
 .writing-prompt-disclosure {
   display: none;
   margin: 0 0 20px;

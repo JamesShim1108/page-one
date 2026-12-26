@@ -1,0 +1,933 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apush",
+    "title": "AP U.S. History",
+    "shortTitle": "AP U.S. History",
+    "description": "Trace how Americans have argued over identity, power, work, and their place in the world, from the societies that existed before 1491 to the present.",
+    "status": "ready",
+    "period": "1491–present",
+    "subject": "History",
+    "order": 4,
+    "previewDescription": "Follow the nation's development from early contact and colonization through independence, civil war, industrialization, world wars, and recent decades.",
+    "sourceReview": "ced_review"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apush-7",
+    "courseId": "apush",
+    "number": 7,
+    "title": "Period 7",
+    "period": "1890–1945",
+    "status": "ready",
+    "description": "Empire, reform, two world wars, jazz, and a depression: how the nation became a world power, and what its people asked of it.",
+    "quizzes": [
+      {
+        "id": "apush-7-practice",
+        "courseId": "apush",
+        "unitId": "apush-7",
+        "title": "Unit 7 practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apush-7-4",
+            "questionIds": [
+              "apush-7-4-q01",
+              "apush-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "apush-7-2",
+            "questionIds": [
+              "apush-7-2-q01",
+              "apush-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "apush-7-10",
+            "questionIds": [
+              "apush-7-10-q01",
+              "apush-7-10-q05"
+            ]
+          },
+          {
+            "topicId": "apush-7-6",
+            "questionIds": [
+              "apush-7-6-q02",
+              "apush-7-6-q05"
+            ]
+          },
+          {
+            "topicId": "apush-7-9",
+            "questionIds": [
+              "apush-7-9-q01",
+              "apush-7-9-q03"
+            ]
+          },
+          {
+            "topicId": "apush-7-5",
+            "questionIds": [
+              "apush-7-5-q02",
+              "apush-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "apush-7-12",
+            "questionIds": [
+              "apush-7-12-q03",
+              "apush-7-12-q06"
+            ]
+          },
+          {
+            "topicId": "apush-7-8",
+            "questionIds": [
+              "apush-7-8-q04",
+              "apush-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "apush-7-3",
+            "questionIds": [
+              "apush-7-3-q03",
+              "apush-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "apush-7-13",
+            "questionIds": [
+              "apush-7-13-q04",
+              "apush-7-13-q08"
+            ]
+          },
+          {
+            "topicId": "apush-7-7",
+            "questionIds": [
+              "apush-7-7-q02",
+              "apush-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "apush-7-11",
+            "questionIds": [
+              "apush-7-11-q01",
+              "apush-7-11-q05"
+            ]
+          },
+          {
+            "topicId": "apush-7-14",
+            "questionIds": [
+              "apush-7-14-q01",
+              "apush-7-14-q03"
+            ]
+          },
+          {
+            "topicId": "apush-7-1",
+            "questionIds": [
+              "apush-7-1-q04",
+              "apush-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "apush-7-15",
+            "questionIds": [
+              "apush-7-15-q02",
+              "apush-7-15-q04"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "apush-7-practice-test",
+        "courseId": "apush",
+        "unitId": "apush-7",
+        "title": "Unit 7 Practice Test",
+        "quizType": "unit",
+        "practiceTest": true,
+        "selections": [
+          {
+            "topicId": "apush-7-2",
+            "questionIds": [
+              "apush-7-2-t01",
+              "apush-7-2-t02",
+              "apush-7-2-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-4",
+            "questionIds": [
+              "apush-7-4-t01",
+              "apush-7-4-t02",
+              "apush-7-4-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-5",
+            "questionIds": [
+              "apush-7-5-t01",
+              "apush-7-5-t02",
+              "apush-7-5-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-6",
+            "questionIds": [
+              "apush-7-6-t01",
+              "apush-7-6-t02",
+              "apush-7-6-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-9",
+            "questionIds": [
+              "apush-7-9-t01",
+              "apush-7-9-t02",
+              "apush-7-9-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-10",
+            "questionIds": [
+              "apush-7-10-t01",
+              "apush-7-10-t02",
+              "apush-7-10-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-11",
+            "questionIds": [
+              "apush-7-11-t01",
+              "apush-7-11-t02",
+              "apush-7-11-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-12",
+            "questionIds": [
+              "apush-7-12-t01",
+              "apush-7-12-t02",
+              "apush-7-12-t03"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": {
+      "id": "apush-7-practice-test",
+      "title": "Unit 7 Practice Test",
+      "questionCount": 24
+    },
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apush-7-1-quiz",
+        "title": "Contextualizing Period 7 topic quiz"
+      },
+      {
+        "id": "apush-7-2-quiz",
+        "title": "Imperialism: Debates topic quiz"
+      },
+      {
+        "id": "apush-7-3-quiz",
+        "title": "The Spanish–American War topic quiz"
+      },
+      {
+        "id": "apush-7-4-quiz",
+        "title": "The Progressives topic quiz"
+      },
+      {
+        "id": "apush-7-5-quiz",
+        "title": "World War I: Military and Diplomacy topic quiz"
+      },
+      {
+        "id": "apush-7-6-quiz",
+        "title": "World War I: Home Front topic quiz"
+      },
+      {
+        "id": "apush-7-7-quiz",
+        "title": "1920s: Innovations in Communication and Technology topic quiz"
+      },
+      {
+        "id": "apush-7-8-quiz",
+        "title": "1920s: Cultural and Political Controversies topic quiz"
+      },
+      {
+        "id": "apush-7-9-quiz",
+        "title": "The Great Depression topic quiz"
+      },
+      {
+        "id": "apush-7-10-quiz",
+        "title": "The New Deal topic quiz"
+      },
+      {
+        "id": "apush-7-11-quiz",
+        "title": "Interwar Foreign Policy topic quiz"
+      },
+      {
+        "id": "apush-7-12-quiz",
+        "title": "World War II: Mobilization topic quiz"
+      },
+      {
+        "id": "apush-7-13-quiz",
+        "title": "World War II: Military topic quiz"
+      },
+      {
+        "id": "apush-7-14-quiz",
+        "title": "Postwar Diplomacy topic quiz"
+      },
+      {
+        "id": "apush-7-15-quiz",
+        "title": "Comparison in Period 7 topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "apush-7-1",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Contextualizing Period 7",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "Two world wars, a great depression, and the first national radio shows: fifty-five years in which Americans argued over what government was for, and what their country owed the world."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apush-7-saq-01",
+        "title": "Unit 7 SAQ 01",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-7-saq-02",
+        "title": "Unit 7 SAQ 02",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-7-leq-world-wars",
+        "title": "LEQ: Two wars at home",
+        "partCount": 2,
+        "exerciseType": "leq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apush-7-2",
+    "courseId": "apush",
+    "unitId": "apush-7",
+    "order": 2,
+    "code": "7.2",
+    "title": "Imperialism: Debates",
+    "period": "1890–1945",
+    "status": "ready",
+    "summary": "Should a nation born in a revolt against an empire have an empire of its own? Americans argued about it for years, and both sides quoted the past."
+  },
+  "framework": {
+    "id": "apush-themes",
+    "name": "Course themes",
+    "title": "Use the course themes to choose your evidence",
+    "intro": "The themes connect developments across all nine periods. A piece of evidence can fit more than one theme; choose the one that answers the prompt.",
+    "sourceNote": "Theme names, codes, and descriptions follow the AP U.S. History Course and Exam Description (fall 2026).",
+    "themes": [
+      {
+        "id": "NAT",
+        "shortTitle": "Identity",
+        "title": "American and National Identity",
+        "description": "This theme focuses on how and why definitions of American and national identity and values have developed among the diverse and changing population of North America as well as on related topics, such as citizenship, constitutionalism, foreign policy, assimilation, and American exceptionalism.",
+        "question": "Who counted as American, and what did people believe the nation stood for?",
+        "example": "Debates over ratifying the Constitution turned on what kind of republic Americans wanted."
+      },
+      {
+        "id": "WXT",
+        "shortTitle": "Work and exchange",
+        "title": "Work, Exchange, and Technology",
+        "description": "This theme focuses on the factors behind the development of systems of economic exchange, particularly the role of technology, economic markets, and government.",
+        "question": "How did people earn a living, trade, and use new technology?",
+        "example": "Canals and railroads tied farmers in the West to markets in the East."
+      },
+      {
+        "id": "GEO",
+        "shortTitle": "Geography",
+        "title": "Geography and the Environment",
+        "description": "This theme focuses on the role of geography and both the natural and human-made environments in the social and political developments in what would become the United States.",
+        "question": "How did land, climate, and resources shape choices, and how did people change them?",
+        "example": "The Chesapeake's climate suited tobacco, which shaped its labor system."
+      },
+      {
+        "id": "MIG",
+        "shortTitle": "Migration",
+        "title": "Migration and Settlement",
+        "description": "This theme focuses on why and how the various people who moved to and within the United States both adapted to and transformed their new social and physical environments.",
+        "question": "Why did people move, and how did they change the places they settled?",
+        "example": "The Great Migration brought African Americans from the rural South to northern cities."
+      },
+      {
+        "id": "PCE",
+        "shortTitle": "Politics",
+        "title": "Politics and Power",
+        "description": "This theme focuses on how different social and political groups have influenced society and government in the United States as well as how political beliefs and institutions have changed over time.",
+        "question": "Who held power, how did they use it, and who challenged it?",
+        "example": "The New Deal expanded the federal government's role in the economy."
+      },
+      {
+        "id": "WOR",
+        "shortTitle": "World",
+        "title": "America in the World",
+        "description": "This theme focuses on the interactions between nations that affected North American history in the colonial period and on the influence of the United States on world affairs.",
+        "question": "How did contact, trade, diplomacy, and war connect America to other nations?",
+        "example": "The Seven Years' War left Britain in debt and changed its policies toward the colonies."
+      },
+      {
+        "id": "ARC",
+        "shortTitle": "Culture",
+        "title": "American and Regional Culture",
+        "description": "This theme focuses on the how and why national, regional, and group cultures developed and changed as well as how culture has shaped government policy and the economy.",
+        "question": "How did beliefs, religion, arts, and media develop and shape public life?",
+        "example": "The Second Great Awakening inspired many Americans to join reform movements."
+      },
+      {
+        "id": "SOC",
+        "shortTitle": "Society",
+        "title": "Social Structures",
+        "description": "This theme focuses on how and why systems of social organization develop and change as well as the impact that these systems have on the broader society.",
+        "question": "How were people ranked by race, class, and gender, and how did that change?",
+        "example": "The growth of a middle class in the Gilded Age changed ideas about leisure and family."
+      }
+    ]
+  },
+  "contentRevision": "1fe942b125b0ae3e",
+  "questions": [
+    {
+      "id": "apush-7-2-q01",
+      "topicId": "apush-7-2",
+      "concept": "case-for-empire",
+      "difficulty": "Core",
+      "skill": "developments",
+      "subskill": "1.A",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.A"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "Supporters of American expansion in the 1890s often pointed to",
+      "choices": [
+        "the need to give colonies the vote",
+        "the wish to end all trade with Asia",
+        "the need for overseas markets",
+        "the advice in Washington’s Farewell Address"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Leaders feared that factories would close if they could not sell their goods abroad.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "Few supporters wanted this.",
+        "They hoped to increase that trade.",
+        "Leaders feared that factories would close if they could not sell their goods abroad.",
+        "Opponents used that speech."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The Asia choice is close because Asia was at the center of the debate, but supporters wanted more trade there.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Identify a historical concept, development, or process."
+    },
+    {
+      "id": "apush-7-2-q02",
+      "topicId": "apush-7-2",
+      "concept": "case-for-empire",
+      "difficulty": "Core",
+      "skill": "contextualization",
+      "subskill": "4.A",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.A"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "The census report of 1890 and the work of Frederick Jackson Turner helped the case for expansion by suggesting that",
+      "choices": [
+        "the western frontier had closed",
+        "American cities had stopped growing",
+        "farm prices would soon rise on their own, with no need for new markets",
+        "the navy was already the largest in the world"
+      ],
+      "correctAnswer": 0,
+      "explanation": "If open land at home had shaped the nation, some readers thought, it would now need new frontiers.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "If open land at home had shaped the nation, some readers thought, it would now need new frontiers.",
+        "They were growing fast.",
+        "Prices were low, and the report did not say this.",
+        "The British navy was far larger."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The navy choice is close because naval power was part of the case, but Mahan argued that the navy was too small.",
+      "skillLabel": "Contextualization",
+      "skillCode": "4",
+      "subskillText": "Identify and describe a historical context for a specific historical development or process."
+    },
+    {
+      "id": "apush-7-2-q03",
+      "topicId": "apush-7-2",
+      "concept": "case-for-empire",
+      "difficulty": "Apply",
+      "skill": "developments",
+      "subskill": "1.B",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.A"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "Alfred Thayer Mahan argued that a great nation needed",
+      "choices": [
+        "a large army stationed along its borders",
+        "treaties that would ban warships",
+        "high wages and an eight-hour day for the men who worked in its shipyards",
+        "a strong navy, merchant ships, and bases overseas"
+      ],
+      "correctAnswer": 3,
+      "explanation": "His book of 1890 was read by leaders such as Theodore Roosevelt.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "His subject was sea power.",
+        "He wanted more of them.",
+        "This was not part of his argument.",
+        "His book of 1890 was read by leaders such as Theodore Roosevelt."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The large army choice is close because it is also about military strength, but Mahan wrote about the sea.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Explain a historical concept, development, or process."
+    },
+    {
+      "id": "apush-7-2-q04",
+      "topicId": "apush-7-2",
+      "concept": "case-against",
+      "difficulty": "Core",
+      "skill": "developments",
+      "subskill": "1.A",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.B"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "Anti-imperialists most often argued that taking the Philippines would",
+      "choices": [
+        "raise the price of American wheat overseas",
+        "go against the principle of government by consent",
+        "bring too few new markets to pay for the navy’s growing fleet of steel ships",
+        "give Spain a reason to stay in Cuba"
+      ],
+      "correctAnswer": 1,
+      "explanation": "They pointed out that the United States itself had been born in a revolt against an empire.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "This was not their main argument.",
+        "They pointed out that the United States itself had been born in a revolt against an empire.",
+        "Cost was mentioned, but principle came first.",
+        "Spain had already lost Cuba."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The markets choice is close because some opponents did doubt the profit, but their main argument was about liberty.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Identify a historical concept, development, or process."
+    },
+    {
+      "id": "apush-7-2-q05",
+      "topicId": "apush-7-2",
+      "concept": "case-against",
+      "difficulty": "Core",
+      "skill": "claims-evidence",
+      "subskill": "3.B",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.B"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "Which fact best supports the claim that some anti-imperialists were not friends of racial equality?",
+      "choices": [
+        "Some gave money to the American Anti-Imperialist League",
+        "Some were writers, such as Mark Twain",
+        "Some warned that annexation would let in people they saw as unfit for citizenship",
+        "Some quoted the Declaration of Independence in their speeches"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Racial ideas were used on both sides of the debate, a point that the CED makes directly.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "This shows only that they opposed empire.",
+        "This says nothing about race.",
+        "Racial ideas were used on both sides of the debate, a point that the CED makes directly.",
+        "This would point to a belief in equality."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The quoted the Declaration choice is close because it is a common argument of the group, but it supports the opposite claim.",
+      "skillLabel": "Claims and Evidence in Sources",
+      "skillCode": "3",
+      "subskillText": "Identify the evidence used in a source to support an argument."
+    },
+    {
+      "id": "apush-7-2-q06",
+      "topicId": "apush-7-2",
+      "concept": "compare",
+      "difficulty": "Core",
+      "skill": "connections",
+      "subskill": "5.A",
+      "reasoning": "comparison",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.A",
+        "KC-7.3.I.B"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "Imperialists and anti-imperialists were most alike in that both",
+      "choices": [
+        "sometimes used racial theories to make their case",
+        "wanted the Philippines to become a state",
+        "opposed all trade with other countries",
+        "thought that the United States should follow the advice of Washington and stay out of Asia"
+      ],
+      "correctAnswer": 0,
+      "explanation": "One side spoke of a duty to “civilize” others, and part of the other side feared letting them in.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "One side spoke of a duty to “civilize” others, and part of the other side feared letting them in.",
+        "Few on either side wanted this.",
+        "Both generally favored trade.",
+        "Only the anti-imperialists said this."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The Washington choice is close because it is a real argument from the debate, but it belonged to one side.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Comparison",
+      "subskillText": "Identify patterns among or connections between historical developments and processes."
+    },
+    {
+      "id": "apush-7-2-q07",
+      "topicId": "apush-7-2",
+      "concept": "case-for-empire",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "continuity",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.A"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "The argument for overseas expansion in the 1890s was most like which earlier idea?",
+      "choices": [
+        "Nullification",
+        "Popular sovereignty",
+        "The “forty acres” promised to freed families in 1865",
+        "Manifest Destiny"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both claimed that Americans were meant to spread their culture and institutions.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "This was about the power of the states.",
+        "This was about slavery in the territories.",
+        "This was about land for freedpeople.",
+        "Both claimed that Americans were meant to spread their culture and institutions."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The popular sovereignty choice is close because it also dealt with new territory, but it was about who would decide on slavery there.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Continuity and change",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    },
+    {
+      "id": "apush-7-2-q08",
+      "topicId": "apush-7-2",
+      "concept": "compare",
+      "difficulty": "Apply",
+      "skill": "sourcing",
+      "subskill": "2.B",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.A"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "A senator from a state with large factories gives a speech in favor of keeping the Philippines. Which fact about him most helps to explain his point of view?",
+      "choices": [
+        "He was born before the Civil War",
+        "Companies in his state hoped to sell goods in Asia",
+        "He had once visited the capital of Spain",
+        "Senators at the time were chosen by the legislatures of their states and not by the voters"
+      ],
+      "correctAnswer": 1,
+      "explanation": "His interest in markets gives a reason for his argument.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "Many people on both sides were.",
+        "His interest in markets gives a reason for his argument.",
+        "This does not explain his view on markets.",
+        "This was true of every senator."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The chosen by legislatures choice is close because it is true of him, but it was just as true of the senators who disagreed.",
+      "skillLabel": "Sourcing and Situation",
+      "skillCode": "2",
+      "subskillText": "Explain the point of view, purpose, historical situation, and/or audience of a source."
+    },
+    {
+      "id": "apush-7-2-t01",
+      "topicId": "apush-7-2",
+      "concept": "case-against",
+      "difficulty": "Core",
+      "skill": "claims-evidence",
+      "subskill": "3.A",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.B"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "Which of the following best states the main argument of the excerpt?",
+      "choices": [
+        "Ruling another people against their will betrays American principles",
+        "The war in the Philippines costs more than the islands are worth",
+        "The Philippines should be returned to Spain, which had governed the islands well",
+        "The army should use more soldiers to end the war quickly"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The platform returns again and again to “the consent of the governed.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "The platform returns again and again to “the consent of the governed.”",
+        "The platform speaks of principle and not of cost.",
+        "It wants independence for the islands.",
+        "It wants the war to stop."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The costs choice is close because the authors do regret the deaths of soldiers, but their argument is about liberty.",
+      "stimulusId": "anti-imperialist-1899",
+      "stimulusBlocks": [
+        {
+          "id": "anti-imperialist-1899",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 7.2, KC-7.3.I.B: anti-imperialists cited principles of self-determination",
+          "ced_review": "pending",
+          "attribution": "Platform of the American Anti-Imperialist League, adopted in Chicago, October 1899, during the war in the Philippines",
+          "citation": "Platform of the American Anti-Imperialist League (1899). Internet Modern History Sourcebook, Fordham University.",
+          "note": "“Subjugation” means bringing people under control by force. “Extinguish” means put out.",
+          "text": "We hold that the policy known as imperialism is hostile to liberty and tends toward militarism, an evil from which it has been our glory to be free. We regret that it has become necessary in the land of Washington and Lincoln to reaffirm that all men, of whatever race or color, are entitled to life, liberty and the pursuit of happiness. We maintain that governments derive their just powers from the consent of the governed. We insist that the subjugation of any people is \"criminal aggression\" and open disloyalty to the distinctive principles of our Government.\n\nWe earnestly condemn the policy of the present National Administration in the Philippines. It seeks to extinguish the spirit of 1776 in those islands. We deplore the sacrifice of our soldiers and sailors, whose bravery deserves admiration even in an unjust war."
+        }
+      ],
+      "skillLabel": "Claims and Evidence in Sources",
+      "skillCode": "3",
+      "subskillText": "Identify and describe a claim and/or argument in a text-based or non-text-based source."
+    },
+    {
+      "id": "apush-7-2-t02",
+      "topicId": "apush-7-2",
+      "concept": "case-against",
+      "difficulty": "Core",
+      "skill": "sourcing",
+      "subskill": "2.A",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.B"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "The phrase “the consent of the governed” was used by the authors mainly to",
+      "choices": [
+        "show that the Filipinos had voted to join the United States",
+        "support the right of the president to make war without asking Congress",
+        "remind readers of the Declaration of Independence",
+        "argue that women should be able to vote"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The phrase comes from the nation’s own founding document, which made it hard to answer.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "No such vote had been held.",
+        "They ask for Congress to act.",
+        "The phrase comes from the nation’s own founding document, which made it hard to answer.",
+        "This is not the subject of the platform."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The voted choice is close because consent can mean a vote, but the authors say that the Filipinos were being ruled by force.",
+      "stimulusId": "anti-imperialist-1899",
+      "stimulusBlocks": [
+        {
+          "id": "anti-imperialist-1899",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 7.2, KC-7.3.I.B: anti-imperialists cited principles of self-determination",
+          "ced_review": "pending",
+          "attribution": "Platform of the American Anti-Imperialist League, adopted in Chicago, October 1899, during the war in the Philippines",
+          "citation": "Platform of the American Anti-Imperialist League (1899). Internet Modern History Sourcebook, Fordham University.",
+          "note": "“Subjugation” means bringing people under control by force. “Extinguish” means put out.",
+          "text": "We hold that the policy known as imperialism is hostile to liberty and tends toward militarism, an evil from which it has been our glory to be free. We regret that it has become necessary in the land of Washington and Lincoln to reaffirm that all men, of whatever race or color, are entitled to life, liberty and the pursuit of happiness. We maintain that governments derive their just powers from the consent of the governed. We insist that the subjugation of any people is \"criminal aggression\" and open disloyalty to the distinctive principles of our Government.\n\nWe earnestly condemn the policy of the present National Administration in the Philippines. It seeks to extinguish the spirit of 1776 in those islands. We deplore the sacrifice of our soldiers and sailors, whose bravery deserves admiration even in an unjust war."
+        }
+      ],
+      "skillLabel": "Sourcing and Situation",
+      "skillCode": "2",
+      "subskillText": "Identify a source’s point of view, purpose, historical situation, and/or audience."
+    },
+    {
+      "id": "apush-7-2-t03",
+      "topicId": "apush-7-2",
+      "concept": "compare",
+      "difficulty": "Core",
+      "skill": "connections",
+      "subskill": "5.A",
+      "reasoning": "comparison",
+      "learningObjective": "7.B",
+      "keyConcepts": [
+        "KC-7.3.I.A",
+        "KC-7.3.I.B"
+      ],
+      "themes": [
+        "WOR"
+      ],
+      "prompt": "Which of the following would a supporter of annexation most likely have said in reply to the excerpt?",
+      "choices": [
+        "The Declaration of Independence was a mistake from the start",
+        "The islands are too far away to be of any use to American ships",
+        "The Senate should give up all of the land that was won from Spain",
+        "The Filipinos are not ready to govern themselves, and we have a duty to teach them"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Leaders such as Albert Beveridge argued that self-government was only for peoples who were “capable” of it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "Supporters did not say this.",
+        "Supporters thought that the islands were useful.",
+        "This would agree with the excerpt.",
+        "Leaders such as Albert Beveridge argued that self-government was only for peoples who were “capable” of it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The Senate choice is close because the Senate did debate the treaty, but giving up the land was the other side’s aim.",
+      "stimulusId": "anti-imperialist-1899",
+      "stimulusBlocks": [
+        {
+          "id": "anti-imperialist-1899",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 7.2, KC-7.3.I.B: anti-imperialists cited principles of self-determination",
+          "ced_review": "pending",
+          "attribution": "Platform of the American Anti-Imperialist League, adopted in Chicago, October 1899, during the war in the Philippines",
+          "citation": "Platform of the American Anti-Imperialist League (1899). Internet Modern History Sourcebook, Fordham University.",
+          "note": "“Subjugation” means bringing people under control by force. “Extinguish” means put out.",
+          "text": "We hold that the policy known as imperialism is hostile to liberty and tends toward militarism, an evil from which it has been our glory to be free. We regret that it has become necessary in the land of Washington and Lincoln to reaffirm that all men, of whatever race or color, are entitled to life, liberty and the pursuit of happiness. We maintain that governments derive their just powers from the consent of the governed. We insist that the subjugation of any people is \"criminal aggression\" and open disloyalty to the distinctive principles of our Government.\n\nWe earnestly condemn the policy of the present National Administration in the Philippines. It seeks to extinguish the spirit of 1776 in those islands. We deplore the sacrifice of our soldiers and sailors, whose bravery deserves admiration even in an unjust war."
+        }
+      ],
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Comparison",
+      "subskillText": "Identify patterns among or connections between historical developments and processes."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apush-7-2-quick",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "topicId": "apush-7-2",
+      "title": "Topic 7.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apush-7-2-q01",
+        "apush-7-2-q02",
+        "apush-7-2-q03"
+      ]
+    },
+    {
+      "id": "apush-7-2-quiz",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "topicId": "apush-7-2",
+      "title": "Imperialism: Debates topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apush-7-2-q01",
+        "apush-7-2-q02",
+        "apush-7-2-q03",
+        "apush-7-2-q04",
+        "apush-7-2-q05",
+        "apush-7-2-q06",
+        "apush-7-2-q07",
+        "apush-7-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "case-for-empire": {
+      "id": "case-for-empire",
+      "title": "The case for empire",
+      "section": "case-for-empire",
+      "topicId": "apush-7-2"
+    },
+    "case-against": {
+      "id": "case-against",
+      "title": "The case against",
+      "section": "case-against",
+      "topicId": "apush-7-2"
+    },
+    "compare": {
+      "id": "compare",
+      "title": "Who said it?",
+      "section": "compare",
+      "topicId": "apush-7-2"
+    }
+  },
+  "assets": {}
+}

@@ -19,19 +19,472 @@
     "number": 7,
     "title": "Period 7",
     "period": "1890–1945",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Empire, reform, two world wars, jazz, and a depression: how the nation became a world power, and what its people asked of it.",
+    "quizzes": [
+      {
+        "id": "apush-7-practice",
+        "courseId": "apush",
+        "unitId": "apush-7",
+        "title": "Unit 7 practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apush-7-4",
+            "questionIds": [
+              "apush-7-4-q01",
+              "apush-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "apush-7-2",
+            "questionIds": [
+              "apush-7-2-q01",
+              "apush-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "apush-7-10",
+            "questionIds": [
+              "apush-7-10-q01",
+              "apush-7-10-q05"
+            ]
+          },
+          {
+            "topicId": "apush-7-6",
+            "questionIds": [
+              "apush-7-6-q02",
+              "apush-7-6-q05"
+            ]
+          },
+          {
+            "topicId": "apush-7-9",
+            "questionIds": [
+              "apush-7-9-q01",
+              "apush-7-9-q03"
+            ]
+          },
+          {
+            "topicId": "apush-7-5",
+            "questionIds": [
+              "apush-7-5-q02",
+              "apush-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "apush-7-12",
+            "questionIds": [
+              "apush-7-12-q03",
+              "apush-7-12-q06"
+            ]
+          },
+          {
+            "topicId": "apush-7-8",
+            "questionIds": [
+              "apush-7-8-q04",
+              "apush-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "apush-7-3",
+            "questionIds": [
+              "apush-7-3-q03",
+              "apush-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "apush-7-13",
+            "questionIds": [
+              "apush-7-13-q04",
+              "apush-7-13-q08"
+            ]
+          },
+          {
+            "topicId": "apush-7-7",
+            "questionIds": [
+              "apush-7-7-q02",
+              "apush-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "apush-7-11",
+            "questionIds": [
+              "apush-7-11-q01",
+              "apush-7-11-q05"
+            ]
+          },
+          {
+            "topicId": "apush-7-14",
+            "questionIds": [
+              "apush-7-14-q01",
+              "apush-7-14-q03"
+            ]
+          },
+          {
+            "topicId": "apush-7-1",
+            "questionIds": [
+              "apush-7-1-q04",
+              "apush-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "apush-7-15",
+            "questionIds": [
+              "apush-7-15-q02",
+              "apush-7-15-q04"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "apush-7-practice-test",
+        "courseId": "apush",
+        "unitId": "apush-7",
+        "title": "Unit 7 Practice Test",
+        "quizType": "unit",
+        "practiceTest": true,
+        "selections": [
+          {
+            "topicId": "apush-7-2",
+            "questionIds": [
+              "apush-7-2-t01",
+              "apush-7-2-t02",
+              "apush-7-2-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-4",
+            "questionIds": [
+              "apush-7-4-t01",
+              "apush-7-4-t02",
+              "apush-7-4-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-5",
+            "questionIds": [
+              "apush-7-5-t01",
+              "apush-7-5-t02",
+              "apush-7-5-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-6",
+            "questionIds": [
+              "apush-7-6-t01",
+              "apush-7-6-t02",
+              "apush-7-6-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-9",
+            "questionIds": [
+              "apush-7-9-t01",
+              "apush-7-9-t02",
+              "apush-7-9-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-10",
+            "questionIds": [
+              "apush-7-10-t01",
+              "apush-7-10-t02",
+              "apush-7-10-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-11",
+            "questionIds": [
+              "apush-7-11-t01",
+              "apush-7-11-t02",
+              "apush-7-11-t03"
+            ]
+          },
+          {
+            "topicId": "apush-7-12",
+            "questionIds": [
+              "apush-7-12-t01",
+              "apush-7-12-t02",
+              "apush-7-12-t03"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
-    "practiceTest": null,
+    "practiceTest": {
+      "id": "apush-7-practice-test",
+      "title": "Unit 7 Practice Test",
+      "questionCount": 24
+    },
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "apush-7-1-quiz",
+        "title": "Contextualizing Period 7 topic quiz"
+      },
+      {
+        "id": "apush-7-2-quiz",
+        "title": "Imperialism: Debates topic quiz"
+      },
+      {
+        "id": "apush-7-3-quiz",
+        "title": "The Spanish–American War topic quiz"
+      },
+      {
+        "id": "apush-7-4-quiz",
+        "title": "The Progressives topic quiz"
+      },
+      {
+        "id": "apush-7-5-quiz",
+        "title": "World War I: Military and Diplomacy topic quiz"
+      },
+      {
+        "id": "apush-7-6-quiz",
+        "title": "World War I: Home Front topic quiz"
+      },
+      {
+        "id": "apush-7-7-quiz",
+        "title": "1920s: Innovations in Communication and Technology topic quiz"
+      },
+      {
+        "id": "apush-7-8-quiz",
+        "title": "1920s: Cultural and Political Controversies topic quiz"
+      },
+      {
+        "id": "apush-7-9-quiz",
+        "title": "The Great Depression topic quiz"
+      },
+      {
+        "id": "apush-7-10-quiz",
+        "title": "The New Deal topic quiz"
+      },
+      {
+        "id": "apush-7-11-quiz",
+        "title": "Interwar Foreign Policy topic quiz"
+      },
+      {
+        "id": "apush-7-12-quiz",
+        "title": "World War II: Mobilization topic quiz"
+      },
+      {
+        "id": "apush-7-13-quiz",
+        "title": "World War II: Military topic quiz"
+      },
+      {
+        "id": "apush-7-14-quiz",
+        "title": "Postwar Diplomacy topic quiz"
+      },
+      {
+        "id": "apush-7-15-quiz",
+        "title": "Comparison in Period 7 topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "apush-7-1",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Contextualizing Period 7",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "Two world wars, a great depression, and the first national radio shows: fifty-five years in which Americans argued over what government was for, and what their country owed the world."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "apush-7-saq-01",
+        "title": "Unit 7 SAQ 01",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-7-saq-02",
+        "title": "Unit 7 SAQ 02",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-7-leq-world-wars",
+        "title": "LEQ: Two wars at home",
+        "partCount": 2,
+        "exerciseType": "leq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "apush-7-1",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Contextualizing Period 7",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "Two world wars, a great depression, and the first national radio shows: fifty-five years in which Americans argued over what government was for, and what their country owed the world."
+    },
+    {
+      "id": "apush-7-2",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 2,
+      "code": "7.2",
+      "title": "Imperialism: Debates",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "Should a nation born in a revolt against an empire have an empire of its own? Americans argued about it for years, and both sides quoted the past."
+    },
+    {
+      "id": "apush-7-3",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 3,
+      "code": "7.3",
+      "title": "The Spanish–American War",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "A war of four months over Cuba ended with American rule in the Philippines, on the other side of the world. How did that happen?"
+    },
+    {
+      "id": "apush-7-4",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 4,
+      "code": "7.4",
+      "title": "The Progressives",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "Spoiled meat, city bosses, and child workers: the Progressives thought that facts, experts, and laws could fix almost anything. They did not agree on much else."
+    },
+    {
+      "id": "apush-7-5",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 5,
+      "code": "7.5",
+      "title": "World War I: Military and Diplomacy",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "In 1916, Wilson won an election with the slogan “He kept us out of war.” Five months later, he asked for one. Then the Senate turned down his peace."
+    },
+    {
+      "id": "apush-7-6",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 6,
+      "code": "7.6",
+      "title": "World War I: Home Front",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "At home, the war opened factory gates to Black Southerners, sent critics to prison, and helped to close the door on immigrants."
+    },
+    {
+      "id": "apush-7-7",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 7,
+      "code": "7.7",
+      "title": "1920s: Innovations in Communication and Technology",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "In 1922, about sixty thousand homes had a radio. Seven years later, ten million did. What happens to a country when everyone starts to hear the same thing?"
+    },
+    {
+      "id": "apush-7-8",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 8,
+      "code": "7.8",
+      "title": "1920s: Cultural and Political Controversies",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "Flappers and preachers, jazz clubs and Klan marches: the 1920s were loud because Americans disagreed about what kind of country they lived in."
+    },
+    {
+      "id": "apush-7-9",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 9,
+      "code": "7.9",
+      "title": "The Great Depression",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "In four years, one worker in four lost a job and thousands of banks closed. The crash of 1929 was the spark. What was the fuel?"
+    },
+    {
+      "id": "apush-7-10",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 10,
+      "code": "7.10",
+      "title": "The New Deal",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "Jobs, bank insurance, pensions, and a fight with the Supreme Court. The New Deal did not end the Depression, but it changed what Americans expect from their government."
+    },
+    {
+      "id": "apush-7-11",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 11,
+      "code": "7.11",
+      "title": "Interwar Foreign Policy",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "Between the wars, the United States signed peace treaties, lent money to Europe, and sent Marines to Nicaragua. Was it really isolationist?"
+    },
+    {
+      "id": "apush-7-12",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 12,
+      "code": "7.12",
+      "title": "World War II: Mobilization",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "The war ended the Depression and opened new jobs. It also put 120,000 people behind barbed wire because of where their families had come from."
+    },
+    {
+      "id": "apush-7-13",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 13,
+      "code": "7.13",
+      "title": "World War II: Military",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "Sixteen million Americans served in a war on two sides of the world. How was it won, and why do people still argue about how it ended?"
+    },
+    {
+      "id": "apush-7-14",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 14,
+      "code": "7.14",
+      "title": "Postwar Diplomacy",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "In 1945, Berlin and Tokyo were rubble, London was broke, and Detroit was booming. What would the United States do with its new power?"
+    },
+    {
+      "id": "apush-7-15",
+      "courseId": "apush",
+      "unitId": "apush-7",
+      "order": 15,
+      "code": "7.15",
+      "title": "Comparison in Period 7",
+      "period": "1890–1945",
+      "status": "ready",
+      "summary": "Two world wars, two waves of reform, two debates over America’s role. This period was made for comparison essays."
+    }
+  ]
 }

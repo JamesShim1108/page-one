@@ -223,7 +223,7 @@ export const sources = [
     label:
       "U.S. Census Bureau: Historical Statistics of the United States, Colonial Times to 1970",
     url: "https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html",
-    note: "Railroad mileage (series Q 321), steel production (P 265), and wheat harvests and prices (K 507–508).",
+    note: "Railroad mileage (series Q 321), steel production (P 265), wheat harvests and prices (K 507–508), unemployment (D 86), automobiles (Q 153), and households with radios (R 104).",
   },
   {
     id: "dhs-yearbook",
@@ -331,5 +331,63 @@ export const sources = [
       "William L. Riordon, Plunkitt of Tammany Hall (1905), Project Gutenberg eBook #2810",
     url: "https://www.gutenberg.org/ebooks/2810",
     note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "fiveable-apush-unit-7",
+    label: "Fiveable: AP U.S. History, Unit 7",
+    url: "https://fiveable.me/apush/unit-7",
+    note: "Used to check the order and scope of topics. No text was copied.",
+  },
+  {
+    id: "anti-imperialist-1899",
+    label:
+      "Platform of the American Anti-Imperialist League (1899), Internet Modern History Sourcebook",
+    url: "https://sourcebooks.fordham.edu/mod/1899antiimp.asp",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "sinclair-1906",
+    label: "Upton Sinclair, The Jungle (1906), Project Gutenberg eBook #140",
+    url: "https://www.gutenberg.org/ebooks/140",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "wilson-1917",
+    label:
+      "Woodrow Wilson, Address to a Joint Session of Congress (April 2, 1917), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/address-joint-session-congress-requesting-declaration-war-against-germany",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "fdr-1937-inaugural",
+    label: "Franklin D. Roosevelt, Second Inaugural Address (1937), The Avalon Project",
+    url: "https://avalon.law.yale.edu/20th_century/froos2.asp",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "fdr-1937-chicago",
+    label:
+      "Franklin D. Roosevelt, Address at Chicago (October 5, 1937), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/address-chicago",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "korematsu-1944",
+    label: "Korematsu v. United States, 323 U.S. 214 (1944), Legal Information Institute",
+    url: "https://www.law.cornell.edu/supremecourt/text/323/214",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "eo-8802",
+    label: "Executive Order 8802 (1941), National Archives",
+    url: "https://www.archives.gov/milestone-documents/executive-order-8802",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "census-large-cities",
+    label:
+      "Gibson and Jung, Historical Census Statistics on Population Totals by Race for Large Cities (U.S. Census Bureau, 2005)",
+    url: "https://www.census.gov/library/working-papers/2005/demo/POP-twps0076.html",
+    note: "Black population of Chicago, Detroit, and New York, 1910–1930.",
   },
 ];

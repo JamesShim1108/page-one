@@ -66,7 +66,7 @@ function responseField(field, draft, framework, math = false) {
       ? "Optional planning space. It is not included in the self-assessment total."
       : "");
   return `<section class="writing-part">
-    <div class="writing-part-heading"><span class="part-letter" aria-hidden="true">${esc(field.id.slice(0, 2).toUpperCase())}</span>
+    <div class="writing-part-heading">${/^[a-z]\d?$/i.test(field.id) ? `<span class="part-letter" aria-hidden="true">${esc(field.id.toUpperCase())}</span>` : ""}
       <label for="writing-${esc(field.id)}"><span class="visually-hidden">${esc(field.label)}. </span>${esc(field.prompt)}</label>
     </div>${frameworkBadges(field.lenses, framework)}
     <textarea id="writing-${esc(field.id)}" name="${esc(field.id)}" data-writing-part="${esc(field.id)}" rows="${field.rows || 8}"${math ? " data-math-input" : ""}
@@ -203,11 +203,13 @@ function verifiedDocument(document, index, assets = {}) {
 }
 
 function promptContext(quiz, className = "") {
+  const steps = quiz.scaffold?.length
+    ? `<div class="ape-steps">${quiz.scaffold.map((step) => `<div><b>${esc(step.label)}</b><span>${esc(step.text)}</span></div>`).join("")}</div>`
+    : "";
   return `<div class="writing-context ${className}">
     <div class="writing-prompt"><h2>${esc(quiz.promptTitle)}</h2><p>${esc(quiz.prompt)}</p></div>
-    <p>${esc(quiz.instructions)}</p>
     ${quiz.sourceContext ? `<aside class="note"><strong>${esc(quiz.sourceContext.label)}:</strong> ${esc(quiz.sourceContext.text)}</aside>` : ""}
-    ${quiz.scaffold?.length ? `<div class="ape-steps">${quiz.scaffold.map((step) => `<div><b>${esc(step.label)}</b><span>${esc(step.text)}</span></div>`).join("")}</div>` : ""}
+    <details class="writing-help"><summary>How to answer</summary><p>${esc(quiz.instructions)}</p>${steps}</details>
   </div>`;
 }
 

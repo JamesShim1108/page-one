@@ -147,7 +147,7 @@ export const bank = topicBank("6.4", [
     ],
     "A merchant lent supplies against the next harvest, charged high prices, and wanted a crop that was easy to sell.",
     "The voting choice is close because many of the same farmers lost the vote, but the lien system was about credit.",
-    { r: "causation" },
+    { r: "causation", near: 3 },
   ),
   mc(
     "q07",
