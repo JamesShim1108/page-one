@@ -12058,6 +12058,1940 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-math-s15-001",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "(2x + 1)/3 − x/4 = 2\n\nWhat value of x is the solution to the given equation?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "Multiply every term by 12: 4(2x + 1) − 3x = 24. Then 5x + 4 = 24, so x = 4.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-002",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "a(3x − 4) + 2 = 12x + b\n\nIn the given equation, a and b are constants. The equation has infinitely many solutions. What is the value of a − b?",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "explanation": "The left side is 3ax − 4a + 2. Matching the x-terms gives 3a = 12, so a = 4. Matching the constants gives b = −16 + 2 = −14. So a − b = 4 − (−14) = 18.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-003",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "What is the x-coordinate of the x-intercept of the graph of 4x − 3y = 24 in the xy-plane?",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "On the x-axis, y = 0. Then 4x = 24, and x = 6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-004",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In the xy-plane, the line with equation 3x + 4y = 24 forms a triangle with the x-axis and the y-axis. What is the area of the triangle?",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "explanation": "The line meets the x-axis at (8, 0) and the y-axis at (0, 6). These are the lengths of the two legs, so the area is (1/2)(8)(6) = 24.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-005",
+      "skillId": "math-linear-functions",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The table shows three values of x and two of the corresponding values of f(x), where f is a linear function and k is a constant. What is the value of f(k + 9)?",
+      "table": {
+        "title": "Values of the function f",
+        "columns": [
+          "x",
+          "f(x)"
+        ],
+        "rows": [
+          [
+            "k",
+            "20"
+          ],
+          [
+            "k + 3",
+            "14"
+          ],
+          [
+            "k + 9",
+            "?"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "acceptedAnswers": [
+        "2"
+      ],
+      "explanation": "When x rises by 3, f(x) falls by 6, so the slope is −2. From k to k + 9, f(x) falls by 18, from 20 to 2. The value of k is not needed.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-006",
+      "skillId": "math-linear-functions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The plant’s predicted height, in centimeters, on the day that it is planted"
+        },
+        {
+          "id": "B",
+          "text": "The plant’s predicted height, in centimeters, 10 days after it is planted"
+        },
+        {
+          "id": "C",
+          "text": "The number of centimeters that the plant is predicted to grow each day"
+        },
+        {
+          "id": "D",
+          "text": "The number of days that it takes for the plant to begin to grow"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The function starts at d = 10 and not at d = 0.",
+        "C": "This is 0.6.",
+        "D": "The 15 is a height and not a number of days."
+      },
+      "stem": "The function h(d) = 15 + 0.6(d − 10) gives the predicted height, in centimeters, of a bean plant d days after it is planted, where d ≥ 10. What is the best interpretation of 15 in this context?",
+      "explanation": "When d = 10, the term 0.6(d − 10) equals 0, so h(10) = 15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-007",
+      "skillId": "math-linear-systems",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "x/3 + y/2 = 7\nx/3 − y/2 = 1\n\nThe solution to the given system of equations is (x, y). What is the value of x + y?",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "explanation": "Adding the equations gives 2x/3 = 8, so x = 12. Subtracting them gives y = 6. The sum is 18.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-008",
+      "skillId": "math-linear-systems",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A chemist mixes a solution that is 40% acid by volume with a solution that is 10% acid by volume. The result is 60 milliliters of a solution that is 20% acid by volume. How many milliliters of the 40% solution did the chemist use?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "explanation": "Let s be the volume of the 40% solution. Then 0.4s + 0.1(60 − s) = 0.2(60), so 0.3s = 6 and s = 20.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-009",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A truck can carry at most 2,000 pounds. It will carry boxes that weigh 40 pounds each and crates that weigh 90 pounds each. It must carry at least 30 items in all. What is the greatest number of crates that the truck can carry?",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "explanation": "To leave room for crates, carry exactly 30 items. With c crates and 30 − c boxes, 90c + 40(30 − c) ≤ 2,000. Then 50c ≤ 800, and c ≤ 16.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-010",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "33 ≤ n ≤ 37"
+        },
+        {
+          "id": "B",
+          "text": "18 ≤ n ≤ 22"
+        },
+        {
+          "id": "C",
+          "text": "18 ≤ n ≤ 330"
+        },
+        {
+          "id": "D",
+          "text": "270 ≤ n ≤ 330"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "This adds 15 and does not multiply by it.",
+        "B": "This is for one minute.",
+        "C": "Only the greater number was multiplied by 15."
+      },
+      "stem": "A machine fills at least 18 bottles and at most 22 bottles each minute. Which inequality represents the possible numbers of bottles, n, that it fills in 15 minutes?",
+      "explanation": "Multiply both limits by 15: 18(15) = 270 and 22(15) = 330.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-011",
+      "skillId": "math-ratios-rates",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A rug has an area of 6.5 square yards. What is the area of the rug, in square feet? (1 yard = 3 feet)",
+      "acceptedAnswers": [
+        "58.5",
+        "117/2"
+      ],
+      "explanation": "A square yard is 3 feet by 3 feet, or 9 square feet. So the area is 6.5(9) = 58.5 square feet.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-012",
+      "skillId": "math-ratios-rates",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "On a map, 1 centimeter represents 4 kilometers. A lake covers an area of 6 square centimeters on the map. What is the actual area of the lake, in square kilometers?",
+      "acceptedAnswers": [
+        "96"
+      ],
+      "explanation": "Each square centimeter on the map represents 4(4) = 16 square kilometers. The lake covers 6(16) = 96 square kilometers.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-013",
+      "skillId": "math-percentages",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The price of a stamp rose by p% in May and then by p% again in June. After the two increases, the price was 44% greater than it was before May. What is the value of p?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "explanation": "Each increase multiplies the price by 1 + p/100. The square of this number is 1.44, so the number is 1.2, and p = 20.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-014",
+      "skillId": "math-percentages",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A farmer planted 640 seeds, and 75% of them sprouted. Then 15% of the sprouted plants died. How many of the sprouted plants were still alive?",
+      "acceptedAnswers": [
+        "408"
+      ],
+      "explanation": "Of the 640 seeds, 0.75(640) = 480 sprouted. The share that lived is 85%, and 0.85(480) = 408.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-015",
+      "skillId": "math-one-variable-data",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The means are equal, and the standard deviation of A is greater."
+        },
+        {
+          "id": "B",
+          "text": "The means are equal, and the standard deviation of B is greater."
+        },
+        {
+          "id": "C",
+          "text": "The mean of A is greater, and the standard deviations are equal."
+        },
+        {
+          "id": "D",
+          "text": "The mean of B is greater, and the standard deviation of A is greater."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "The values in B are bunched near 3, so its standard deviation is smaller.",
+        "C": "Both data sets are balanced around 3, so the means are equal.",
+        "D": "Both data sets are balanced around 3, so the means are equal."
+      },
+      "stem": "The table shows the number of times that each value appears in data set A and in data set B. Which statement best compares the two data sets?",
+      "table": {
+        "title": "How often each value appears",
+        "columns": [
+          "Value",
+          "Data set A",
+          "Data set B"
+        ],
+        "rows": [
+          [
+            "1",
+            "6",
+            "1"
+          ],
+          [
+            "2",
+            "2",
+            "3"
+          ],
+          [
+            "3",
+            "1",
+            "9"
+          ],
+          [
+            "4",
+            "2",
+            "3"
+          ],
+          [
+            "5",
+            "6",
+            "1"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "explanation": "Both data sets are symmetric around 3, so each mean is 3. Most values in A are far from 3, and most in B are 3, so A is more spread out.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-016",
+      "skillId": "math-one-variable-data",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A data set of 6 numbers has a mean of 15 and a median of 14. The greatest number in the data set is increased by 12. For the new data set, how much greater is the mean than the median?",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "explanation": "The sum rises by 12, so the mean rises by 12/6 = 2, to 17. The median depends on the two middle numbers, which did not change, so it is still 14. The difference is 3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "One-variable data: distributions and measures of center and spread"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-017",
+      "skillId": "math-two-variable-data",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The scatterplot shows the number of days since a sale began and the number of coats left in a store on each of 6 days, along with a line of best fit. On which of the 6 days shown is the actual number of coats farthest from the number that the line predicts? (Enter the number of days since the sale began.)",
+      "figure": {
+        "type": "plot",
+        "alt": "Scatterplot of coats left against days, with a line of best fit that passes through (0, 60) and (12, 0). The points are (1, 58), (3, 42), (5, 38), (6, 20), (8, 23), and (10, 8).",
+        "x": {
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "Days"
+        },
+        "y": {
+          "min": 0,
+          "max": 70,
+          "step": 10,
+          "label": "Coats left"
+        },
+        "points": [
+          [
+            1,
+            58
+          ],
+          [
+            3,
+            42
+          ],
+          [
+            5,
+            38
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            10,
+            8
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                0,
+                60
+              ],
+              [
+                12,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "Look for the greatest vertical distance from a point to the line. On day 6 the line predicts 30 coats, and there were about 20. Every other point is closer to the line.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-018",
+      "skillId": "math-two-variable-data",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A line of best fit for a set of data passes through the points (2, 19) and (10, 7). For what value of x does the line predict a y-value of 1?",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "explanation": "The slope is (7 − 19)/(10 − 2) = −1.5. From (10, 7), y must fall by 6 more, which takes 6/1.5 = 4 more units of x. So x = 14.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Two-variable data: models and scatterplots"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-019",
+      "skillId": "math-probability",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A jar holds only red marbles and blue marbles. If one marble is selected at random, the probability that it is red is 3/8. After 6 red marbles are added, the probability of selecting a red marble at random is 1/2. How many marbles were in the jar before the 6 were added?",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "explanation": "Let there be 3k red and 5k blue marbles at first. After the change, the numbers are equal: 3k + 6 = 5k, so k = 3. The jar held 8(3) = 24 marbles.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-020",
+      "skillId": "math-probability",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The table shows how 120 students in two grades get to school. If one of the students who do not take the bus is selected at random, what is the probability that the student is in grade 9?",
+      "table": {
+        "title": "How students get to school",
+        "columns": [
+          "Grade",
+          "Bus",
+          "Walk",
+          "Car"
+        ],
+        "rows": [
+          [
+            "9",
+            "30",
+            "18",
+            "12"
+          ],
+          [
+            "10",
+            "42",
+            "10",
+            "8"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "acceptedAnswers": [
+        "5/8",
+        ".625",
+        "0.625"
+      ],
+      "explanation": "The students who do not take the bus are those who walk or come by car: 18 + 12 + 10 + 8 = 48. Of these, 30 are in grade 9, and 30/48 = 5/8.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Probability and conditional probability"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-021",
+      "skillId": "math-inference",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "Researchers caught 48 squirrels in a park, put a tag on each one, and let them go. A week later, they took a random sample of 150 squirrels in the park and found that 30 of them had tags. Based on the sample, what is the best estimate of the total number of squirrels in the park?",
+      "acceptedAnswers": [
+        "240"
+      ],
+      "explanation": "In the sample, 30/150 = 20% of the squirrels had tags. If 48 tagged squirrels are about 20% of the total, the total is about 48/0.2 = 240.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-022",
+      "skillId": "math-inference",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "Based on a random sample, researchers report that the percentage of all adults in a state who own a kayak is plausibly between 6.5% and 11.5%. The lower and upper values were found by subtracting the margin of error from an estimate and adding it to the same estimate. What is the margin of error, in percentage points?",
+      "acceptedAnswers": [
+        "2.5",
+        "5/2"
+      ],
+      "explanation": "The range is 5 percentage points wide, and the margin of error is counted twice, once on each side. Half of 5 is 2.5.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-023",
+      "skillId": "math-inference",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A town has 2,000 households in its north district and 6,000 in its south district. In a random sample of 80 north households, 20 support a new road. In a random sample of 120 south households, 90 support it. Based on the two samples, what is the best estimate of the number of households in the town that support the road?",
+      "acceptedAnswers": [
+        "5000"
+      ],
+      "explanation": "Estimate each district by itself: 20/80 of 2,000 is 500, and 90/120 of 6,000 is 4,500. The total is 5,000. Adding the samples first would be wrong, because the districts were not sampled at the same rate.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Inference from sample statistics and margin of error"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-024",
+      "skillId": "math-statistical-claims",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The 300 people who were selected"
+        },
+        {
+          "id": "B",
+          "text": "All 4,000 people who attended the concert"
+        },
+        {
+          "id": "C",
+          "text": "All people who go to concerts"
+        },
+        {
+          "id": "D",
+          "text": "All people who live in the city where the concert took place"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "The sample was random, so the result can be applied to a larger group.",
+        "C": "People at other concerts had no chance to be selected.",
+        "D": "Most of them did not attend and had no chance to be selected."
+      },
+      "stem": "At a concert attended by 4,000 people, a researcher selected 300 of those attending at random. Of the 300, 62% said that the tickets cost too much. Which is the largest group to which this result can be applied?",
+      "explanation": "The sample was chosen at random from the people at this concert, so the result applies to all of them and to no one else.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-025",
+      "skillId": "math-statistical-claims",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Selecting 1,600 cyclists at random in place of 800"
+        },
+        {
+          "id": "B",
+          "text": "Selecting cyclists at random from several cities"
+        },
+        {
+          "id": "C",
+          "text": "Assigning the cyclists at random to wear bright jackets or not"
+        },
+        {
+          "id": "D",
+          "text": "Asking only cyclists who have had an accident"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "A larger sample is more precise, but cyclists would still choose their own jackets.",
+        "B": "This widens the group that the result applies to, but it does not show a cause.",
+        "D": "This removes the comparison that the study needs."
+      },
+      "stem": "In a random sample of 800 of a city’s cyclists, those who wore bright jackets reported fewer accidents than those who did not. Which change to the study would best allow researchers to determine whether bright jackets cause cyclists to have fewer accidents?",
+      "explanation": "Cyclists who choose bright jackets may also be more careful. Random assignment makes the two groups alike in other ways, so a difference can be linked to the jackets.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Evaluating statistical claims: observational studies and experiments"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-026",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "For x > 0, the expression √x / ∛x is equivalent to ⁿ√x, where n is a constant. What is the value of n?",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "A square root is a power of 1/2, and a cube root is a power of 1/3. To divide, subtract the exponents: 1/2 − 1/3 = 1/6. So the expression is the sixth root of x, and n = 6.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-027",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The expression 2x + 5 is a factor of 6x² + kx − 10, where k is a constant. What is the value of k?",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "explanation": "The other factor must start with 3x and end with −2, because 2x(3x) = 6x² and 5(−2) = −10. The product (2x + 5)(3x − 2) is 6x² + 11x − 10.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-028",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x + 5"
+        },
+        {
+          "id": "B",
+          "text": "2x − 3"
+        },
+        {
+          "id": "C",
+          "text": "x − 3"
+        },
+        {
+          "id": "D",
+          "text": "2x + 3"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "The factor is x − 5.",
+        "B": "The factor is 2x + 3.",
+        "C": "When x = 3, the expression is 18 − 21 − 15, which is not 0."
+      },
+      "stem": "Which of the following is a factor of 2x² − 7x − 15?",
+      "explanation": "The expression factors as (2x + 3)(x − 5): 2x² − 10x + 3x − 15.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-029",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "What is the least value of x that satisfies the equation |3x − 12| + 5 = 26?",
+      "acceptedAnswers": [
+        "-3"
+      ],
+      "explanation": "Subtract 5 first: |3x − 12| = 21. Then 3x − 12 is 21 or −21, so x is 11 or −3. The lesser value is −3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-030",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "x²/(x − 4) = 16/(x − 4)\n\nWhat value of x is the solution to the given equation?",
+      "acceptedAnswers": [
+        "-4"
+      ],
+      "explanation": "Multiplying by x − 4 gives x² = 16, so x is 4 or −4. But x = 4 makes the denominators 0, so the only solution is −4.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-031",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "y = x² + 2\ny = 6x − 6\n\nThe graphs of the equations in the given system intersect at two points in the xy-plane. What is the greater of the y-coordinates of the two points?",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "explanation": "Set the right sides equal: x² − 6x + 8 = 0, so x = 2 or x = 4. The y-coordinates are 6 and 18.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-032",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "The function f is defined by f(x) = 3x² + bx + c, where b and c are constants. If f(−2) = f(8), what is the value of b?",
+      "acceptedAnswers": [
+        "-18"
+      ],
+      "explanation": "Two points of a parabola with the same height are equally far from its axis, so the axis is at x = (−2 + 8)/2 = 3. It is also at x = −b/6. So b = −18.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-033",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The function f is defined by f(x) = 2ˣ. If f(a) = 5, where a is a constant, what is the value of f(a + 3)?",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "explanation": "Adding 3 to the exponent multiplies the value by 2³ = 8. So f(a + 3) = 8 · f(a) = 40.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-034",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "f(x) = 3(1/2)ˣ"
+        },
+        {
+          "id": "B",
+          "text": "f(x) = 3(2)ˣ"
+        },
+        {
+          "id": "C",
+          "text": "f(x) = (1/2)(3)ˣ"
+        },
+        {
+          "id": "D",
+          "text": "f(x) = 6(1/2)ˣ"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "This graph would rise from left to right.",
+        "C": "This graph would cross the y-axis at 1/2 and would rise.",
+        "D": "This graph would cross the y-axis at 6."
+      },
+      "stem": "The graph of the exponential function f is shown. Which equation defines f?",
+      "figure": {
+        "type": "plot",
+        "alt": "An exponential curve that falls from left to right and passes through (−1, 6), (0, 3), and (1, 1.5). The point (0, 3) is marked.",
+        "x": {
+          "min": -2,
+          "max": 6,
+          "step": 1,
+          "label": "x"
+        },
+        "y": {
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "label": "y"
+        },
+        "points": [
+          [
+            0,
+            3
+          ],
+          [
+            -1,
+            6
+          ]
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                -1.4,
+                7.917
+              ],
+              [
+                -1.3383,
+                7.5858
+              ],
+              [
+                -1.2767,
+                7.2684
+              ],
+              [
+                -1.215,
+                6.9642
+              ],
+              [
+                -1.1533,
+                6.6728
+              ],
+              [
+                -1.0917,
+                6.3936
+              ],
+              [
+                -1.03,
+                6.1261
+              ],
+              [
+                -0.9683,
+                5.8697
+              ],
+              [
+                -0.9067,
+                5.6241
+              ],
+              [
+                -0.845,
+                5.3888
+              ],
+              [
+                -0.7833,
+                5.1633
+              ],
+              [
+                -0.7217,
+                4.9473
+              ],
+              [
+                -0.66,
+                4.7402
+              ],
+              [
+                -0.5983,
+                4.5419
+              ],
+              [
+                -0.5367,
+                4.3519
+              ],
+              [
+                -0.475,
+                4.1698
+              ],
+              [
+                -0.4133,
+                3.9953
+              ],
+              [
+                -0.3517,
+                3.8281
+              ],
+              [
+                -0.29,
+                3.6679
+              ],
+              [
+                -0.2283,
+                3.5144
+              ],
+              [
+                -0.1667,
+                3.3674
+              ],
+              [
+                -0.105,
+                3.2265
+              ],
+              [
+                -0.0433,
+                3.0915
+              ],
+              [
+                0.0183,
+                2.9621
+              ],
+              [
+                0.08,
+                2.8382
+              ],
+              [
+                0.1417,
+                2.7194
+              ],
+              [
+                0.2033,
+                2.6056
+              ],
+              [
+                0.265,
+                2.4966
+              ],
+              [
+                0.3267,
+                2.3921
+              ],
+              [
+                0.3883,
+                2.292
+              ],
+              [
+                0.45,
+                2.1961
+              ],
+              [
+                0.5117,
+                2.1042
+              ],
+              [
+                0.5733,
+                2.0162
+              ],
+              [
+                0.635,
+                1.9318
+              ],
+              [
+                0.6967,
+                1.851
+              ],
+              [
+                0.7583,
+                1.7735
+              ],
+              [
+                0.82,
+                1.6993
+              ],
+              [
+                0.8817,
+                1.6282
+              ],
+              [
+                0.9433,
+                1.5601
+              ],
+              [
+                1.005,
+                1.4948
+              ],
+              [
+                1.0667,
+                1.4323
+              ],
+              [
+                1.1283,
+                1.3723
+              ],
+              [
+                1.19,
+                1.3149
+              ],
+              [
+                1.2517,
+                1.2599
+              ],
+              [
+                1.3133,
+                1.2072
+              ],
+              [
+                1.375,
+                1.1567
+              ],
+              [
+                1.4367,
+                1.1083
+              ],
+              [
+                1.4983,
+                1.0619
+              ],
+              [
+                1.56,
+                1.0175
+              ],
+              [
+                1.6217,
+                0.9749
+              ],
+              [
+                1.6833,
+                0.9341
+              ],
+              [
+                1.745,
+                0.895
+              ],
+              [
+                1.8067,
+                0.8576
+              ],
+              [
+                1.8683,
+                0.8217
+              ],
+              [
+                1.93,
+                0.7873
+              ],
+              [
+                1.9917,
+                0.7543
+              ],
+              [
+                2.0533,
+                0.7228
+              ],
+              [
+                2.115,
+                0.6925
+              ],
+              [
+                2.1767,
+                0.6636
+              ],
+              [
+                2.2383,
+                0.6358
+              ],
+              [
+                2.3,
+                0.6092
+              ],
+              [
+                2.3617,
+                0.5837
+              ],
+              [
+                2.4233,
+                0.5593
+              ],
+              [
+                2.485,
+                0.5359
+              ],
+              [
+                2.5467,
+                0.5135
+              ],
+              [
+                2.6083,
+                0.492
+              ],
+              [
+                2.67,
+                0.4714
+              ],
+              [
+                2.7317,
+                0.4517
+              ],
+              [
+                2.7933,
+                0.4328
+              ],
+              [
+                2.855,
+                0.4146
+              ],
+              [
+                2.9167,
+                0.3973
+              ],
+              [
+                2.9783,
+                0.3807
+              ],
+              [
+                3.04,
+                0.3647
+              ],
+              [
+                3.1017,
+                0.3495
+              ],
+              [
+                3.1633,
+                0.3349
+              ],
+              [
+                3.225,
+                0.3208
+              ],
+              [
+                3.2867,
+                0.3074
+              ],
+              [
+                3.3483,
+                0.2946
+              ],
+              [
+                3.41,
+                0.2822
+              ],
+              [
+                3.4717,
+                0.2704
+              ],
+              [
+                3.5333,
+                0.2591
+              ],
+              [
+                3.595,
+                0.2483
+              ],
+              [
+                3.6567,
+                0.2379
+              ],
+              [
+                3.7183,
+                0.2279
+              ],
+              [
+                3.78,
+                0.2184
+              ],
+              [
+                3.8417,
+                0.2092
+              ],
+              [
+                3.9033,
+                0.2005
+              ],
+              [
+                3.965,
+                0.1921
+              ],
+              [
+                4.0267,
+                0.1841
+              ],
+              [
+                4.0883,
+                0.1764
+              ],
+              [
+                4.15,
+                0.169
+              ],
+              [
+                4.2117,
+                0.1619
+              ],
+              [
+                4.2733,
+                0.1551
+              ],
+              [
+                4.335,
+                0.1486
+              ],
+              [
+                4.3967,
+                0.1424
+              ],
+              [
+                4.4583,
+                0.1365
+              ],
+              [
+                4.52,
+                0.1308
+              ],
+              [
+                4.5817,
+                0.1253
+              ],
+              [
+                4.6433,
+                0.12
+              ],
+              [
+                4.705,
+                0.115
+              ],
+              [
+                4.7667,
+                0.1102
+              ],
+              [
+                4.8283,
+                0.1056
+              ],
+              [
+                4.89,
+                0.1012
+              ],
+              [
+                4.9517,
+                0.0969
+              ],
+              [
+                5.0133,
+                0.0929
+              ],
+              [
+                5.075,
+                0.089
+              ],
+              [
+                5.1367,
+                0.0853
+              ],
+              [
+                5.1983,
+                0.0817
+              ],
+              [
+                5.26,
+                0.0783
+              ],
+              [
+                5.3217,
+                0.075
+              ],
+              [
+                5.3833,
+                0.0719
+              ],
+              [
+                5.445,
+                0.0689
+              ],
+              [
+                5.5067,
+                0.066
+              ],
+              [
+                5.5683,
+                0.0632
+              ],
+              [
+                5.63,
+                0.0606
+              ],
+              [
+                5.6917,
+                0.058
+              ],
+              [
+                5.7533,
+                0.0556
+              ],
+              [
+                5.815,
+                0.0533
+              ],
+              [
+                5.8767,
+                0.0511
+              ],
+              [
+                5.9383,
+                0.0489
+              ],
+              [
+                6,
+                0.0469
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "explanation": "The graph crosses the y-axis at 3, so f(0) = 3. From x = −1 to x = 0, the value falls from 6 to 3, so each step to the right multiplies it by 1/2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-035",
+      "skillId": "math-area-volume",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "A rectangle has a perimeter of 46 inches, and each of its diagonals has a length of 17 inches. What is the area of the rectangle, in square inches?",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "explanation": "Let the sides be a and b. Then a + b = 23 and a² + b² = 289. Since (a + b)² = a² + b² + 2ab, 529 = 289 + 2ab, so ab = 120.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-036",
+      "skillId": "math-area-volume",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A sphere and a right circular cylinder have the same volume. Each has a radius of 3 centimeters. What is the height of the cylinder, in centimeters?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "The sphere’s volume is (4/3)π(3)³ = 36π. The cylinder’s is π(3)²h = 9πh. Setting them equal gives h = 4.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Area and volume"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-037",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "In quadrilateral ABCD, side AB is parallel to side DC. The measure of angle A is (5x)°, and the measure of angle D is (4x)°. What is the value of x?",
+      "figure": {
+        "type": "shapes",
+        "alt": "Quadrilateral ABCD with A at the lower left, B at the lower right, C at the upper right, and D at the upper left. Sides AB and DC are parallel. The angle at A is labeled (5x)°, and the angle at D is labeled (4x)°.",
+        "width": 12,
+        "height": 7,
+        "polygons": [
+          {
+            "points": [
+              [
+                2.6,
+                1
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                9.4,
+                6
+              ],
+              [
+                1.7,
+                6
+              ]
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              2.2,
+              0.5
+            ],
+            "text": "A"
+          },
+          {
+            "at": [
+              11.4,
+              0.5
+            ],
+            "text": "B"
+          },
+          {
+            "at": [
+              9.8,
+              6.5
+            ],
+            "text": "C"
+          },
+          {
+            "at": [
+              1.3,
+              6.5
+            ],
+            "text": "D"
+          },
+          {
+            "at": [
+              3.8,
+              1.7
+            ],
+            "text": "(5x)°"
+          },
+          {
+            "at": [
+              3,
+              5.3
+            ],
+            "text": "(4x)°"
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "20"
+      ],
+      "explanation": "Side AD crosses two parallel sides, so angles A and D are same-side interior angles and add to 180°. Then 9x = 180, and x = 20.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-038",
+      "skillId": "math-lines-angles-triangles",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In triangle ABC, point D lies on side AB, and point E lies on side AC. The measure of angle ADE is equal to the measure of angle C. If AD = 6, AE = 8, and AC = 15, what is the length of side AB?",
+      "figure": {
+        "type": "shapes",
+        "alt": "Triangle ABC with A at the top, B at the lower left, and C at the lower right. Point D is on side AB, and point E is on side AC. Segment DE joins them and is not parallel to BC. Angle ADE and angle C have the same mark.",
+        "width": 15,
+        "height": 10,
+        "polygons": [
+          {
+            "points": [
+              [
+                10,
+                9
+              ],
+              [
+                1.06,
+                1
+              ],
+              [
+                14.1,
+                1
+              ]
+            ]
+          }
+        ],
+        "segments": [
+          {
+            "from": [
+              7.32,
+              6.6
+            ],
+            "to": [
+              12.2,
+              4.73
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "at": [
+              10,
+              9.5
+            ],
+            "text": "A"
+          },
+          {
+            "at": [
+              0.6,
+              0.5
+            ],
+            "text": "B"
+          },
+          {
+            "at": [
+              14.5,
+              0.5
+            ],
+            "text": "C"
+          },
+          {
+            "at": [
+              6.8,
+              7
+            ],
+            "text": "D"
+          },
+          {
+            "at": [
+              12.8,
+              5
+            ],
+            "text": "E"
+          },
+          {
+            "at": [
+              8.3,
+              8.2
+            ],
+            "text": "6"
+          },
+          {
+            "at": [
+              11.7,
+              7.2
+            ],
+            "text": "8"
+          }
+        ]
+      },
+      "acceptedAnswers": [
+        "20"
+      ],
+      "explanation": "Triangles ADE and ACB share angle A, and angle ADE equals angle C, so they are similar. Side AD matches AC, and AE matches AB. So 6/15 = 8/AB, and AB = 20.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Lines, angles, and triangles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-039",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In right triangle ABC, angle C is the right angle, the length of AB is 26, and sin A = 5/13. What is the area of triangle ABC?",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "explanation": "The side across from A is BC = 26(5/13) = 10. Then AC = √(26² − 10²) = 24. The area is (1/2)(10)(24) = 120.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-040",
+      "skillId": "math-right-triangles-trig",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3/4"
+        },
+        {
+          "id": "B",
+          "text": "4/5"
+        },
+        {
+          "id": "C",
+          "text": "3/5"
+        },
+        {
+          "id": "D",
+          "text": "5/3"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This is tan P, 6/8.",
+        "B": "This is cos P, 8/10.",
+        "D": "This is upside down, and a sine is never greater than 1."
+      },
+      "stem": "Triangle PQR is shown in the xy-plane. What is the value of sin P?",
+      "figure": {
+        "type": "plot",
+        "alt": "Right triangle PQR in the xy-plane, with P at (1, 2), Q at (9, 2), and R at (9, 8). The right angle is at Q.",
+        "x": {
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "x"
+        },
+        "y": {
+          "min": 0,
+          "max": 9,
+          "step": 1,
+          "label": "y"
+        },
+        "points": [
+          [
+            1,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            9,
+            8
+          ]
+        ],
+        "labels": [
+          {
+            "at": [
+              0.5,
+              1.6
+            ],
+            "text": "P"
+          },
+          {
+            "at": [
+              9.4,
+              1.6
+            ],
+            "text": "Q"
+          },
+          {
+            "at": [
+              9.4,
+              8.3
+            ],
+            "text": "R"
+          }
+        ],
+        "lines": [
+          {
+            "points": [
+              [
+                1,
+                2
+              ],
+              [
+                9,
+                2
+              ],
+              [
+                9,
+                8
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      "explanation": "PQ = 9 − 1 = 8, QR = 8 − 2 = 6, and PR = √(64 + 36) = 10. The side across from P is QR, so sin P = 6/10 = 3/5.",
+      "tests": [
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Right triangles and trigonometry"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-041",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A chord of a circle has a length of 24. The radius of the circle is 13. What is the shortest distance from the center of the circle to the chord?",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "explanation": "The shortest segment from the center meets the chord at a right angle and cuts it in half. This makes a right triangle with a leg of 12 and a hypotenuse of 13, so the other leg is 5.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s15-042",
+      "skillId": "math-circles",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "x² + y² − 12x + 4y + c = 0\n\nIn the given equation, c is a constant. The graph of the equation in the xy-plane is a circle with a radius of 5. What is the value of c?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "Completing the squares gives (x − 6)² + (y + 2)² = 36 + 4 − c. This must equal 25, so c = 40 − 25 = 15.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-math-s2-001",
       "skillId": "math-linear-functions",
       "difficulty": "medium",
