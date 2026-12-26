@@ -56,13 +56,47 @@ const KEYS = {
   "4-6-q04": (40 * 0.1) / 2 / 20,
   "4-6-q05": (20.1 + 19.9 + 20) / 3,
   "4-9-q06": 0.004 * 5,
+  "5-1-q02": 0.04 / 2,
+  "5-1-q04": (1 - 0.6) / 10,
+  "5-1-q06": 0.6 * (3 / 2),
+  "5-2-q04": 0.003 / (0.1 * 0.1 ** 2),
+  "5-3-q02": Math.log(2) / 0.0693,
+  "5-3-q05": 0.6 * Math.exp(-0.05 * 20),
+  "5-3-q07": 0.5 / 0.02,
+  "5-3-q08": Math.log(1 / 0.25) / 60,
+  "5-6-q01": 115 - 30,
+  "5-6-q03": 115 - 55,
+  "5-6-q07": 50 + 120,
+  "5-10-q03": 130 - 45,
+  "5-11-q08": 50 + 30,
+  "6-2-q05": 110 - 40,
+  "6-4-q01": 25 * 4.18 * 12,
+  "6-4-q03": 80 * 4.18 * 5,
+  "6-4-q04": 1080 / (40 * (95 - 25)),
+  "6-4-q08": (50 * 80 + 100 * 20) / 150,
+  "6-5-q03": 3 * 6.01,
+  "6-5-q05": (9 / 18) * 40.7,
+  "6-6-q01": 0.5 * 2220,
+  "6-6-q04": (22 / 44) * 2220,
+  "6-6-q05": (740 / 2220) * 3,
+  "6-6-q07": 0.7 / 0.025,
+  "6-6-q08": (1 / 2) * 852,
+  "6-7-q02": 436 + 193,
+  "6-7-q08": (150 + 240 + 90) / 2,
+  "6-8-q05": 2 * -393.5 + 2 * -285.8 + 1411,
+  "6-8-q08": (5.6 / 28) * (393.5 - 110.5),
 };
 const SUPERSCRIPTS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 
+// The size of the first number in a choice, without its sign: "−2.7 kJ" gives 2.7, and
+// "Ka = 1.8 × 10⁻⁵" gives 0.000018.
 function firstNumber(text) {
-  const plain = text.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, (digit) => SUPERSCRIPTS.indexOf(digit));
-  const power = /^([\d.]+) × 10(\d+)/.exec(plain);
-  return power ? Number(power[1]) * 10 ** Number(power[2]) : Number.parseFloat(plain);
+  const plain = text
+    .replaceAll(",", "")
+    .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, (digit) => SUPERSCRIPTS.indexOf(digit))
+    .replace("⁻", "-");
+  const [, digits, exponent] = /(\d[\d.]*)(?: × 10(-?\d+))?/.exec(plain);
+  return Number.parseFloat(digits) * 10 ** Number(exponent ?? 0);
 }
 
 test("AP Chemistry calculated keys agree with an independent calculation", async () => {

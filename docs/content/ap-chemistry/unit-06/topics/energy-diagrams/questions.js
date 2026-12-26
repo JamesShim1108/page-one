@@ -1,0 +1,152 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const levels = stimulus(
+  table(
+    "Energies of three substances (made up for practice)",
+    ["Substance", "Energy (kJ/mol)"],
+    [
+      ["P", "85"],
+      ["Q", "40"],
+      ["R", "110"],
+    ],
+  ),
+);
+
+export const bank = build("6.2", [
+  question(
+    "levels",
+    3,
+    "easy",
+    "What is the energy change for P → Q?",
+    [
+      ["+45 kJ/mol", "Q is lower, so the change is negative."],
+      ["−45 kJ/mol", null],
+      ["+25 kJ/mol", "This is for P → R."],
+      ["−125 kJ/mol", "This adds the two levels. Take the difference."],
+    ],
+    "A",
+    "40 − 85 = −45 kJ/mol.",
+    "End minus start.",
+    levels,
+  ),
+  question(
+    "levels",
+    3,
+    "easy",
+    "Which change is endothermic?",
+    [
+      ["P → Q", "Q is lower than P."],
+      ["R → P", "P is lower than R."],
+      ["R → Q", "Q is the lowest of the three."],
+      ["Q → P", null],
+    ],
+    "B",
+    "P is 45 kJ/mol higher than Q.",
+    "Which one goes up?",
+    levels,
+  ),
+  question(
+    "signs",
+    1,
+    "easy",
+    "What does a negative energy change mean?",
+    [
+      ["The system has lost energy.", null],
+      ["The surroundings have lost energy.", "They have gained it."],
+      ["The process is slow.", "The sign says nothing about speed."],
+      ["The system has gained energy.", "Then the sign would be positive."],
+    ],
+    "C",
+    "The energy goes to the surroundings.",
+    "The sign belongs to the system.",
+  ),
+  question(
+    "levels",
+    3,
+    "medium",
+    "Which description fits an energy diagram for melting ice?",
+    [
+      [
+        "The liquid is lower than the solid, and the arrow points down.",
+        "This is freezing.",
+      ],
+      ["Both are at the same level, with no arrow.", "Melting takes energy in."],
+      ["The liquid is higher than the solid, and the arrow points up.", null],
+      [
+        "The solid is higher than the liquid, and the arrow points up.",
+        "The arrow has to go from the solid to the liquid.",
+      ],
+    ],
+    "A",
+    "The molecules of the liquid have more potential energy.",
+    "Does ice take energy in or give it out when it melts?",
+  ),
+  question(
+    "signs",
+    5,
+    "medium",
+    "R turns into Q in one step. How much energy do the surroundings gain?",
+    [
+      ["25 kJ/mol", "This is for R → P."],
+      ["45 kJ/mol", "This is for P → Q."],
+      ["0 kJ/mol", "The system loses energy, and it has to go somewhere."],
+      ["70 kJ/mol", null],
+    ],
+    "A",
+    "110 − 40 = 70 kJ/mol leaves the system.",
+    "What the system loses, the surroundings gain.",
+    levels,
+  ),
+  question(
+    "signs",
+    4,
+    "medium",
+    "What can you NOT learn from a diagram that shows only the levels of reactants and products?",
+    [
+      ["Whether energy is released", "Compare the two levels."],
+      ["How fast the reaction goes at first", null],
+      ["Which one has less energy", "It is the lower line."],
+      ["The size of the energy change", "Subtract the two levels."],
+    ],
+    "C",
+    "For speed, you need the activation energy, which is not shown.",
+    "What does the hill in the middle tell you?",
+  ),
+  question(
+    "levels",
+    5,
+    "medium",
+    "What is the total energy change for Q → R → P?",
+    [
+      ["+70 kJ/mol", "This is only the first step."],
+      ["−25 kJ/mol", "This is only the second step."],
+      ["+45 kJ/mol", null],
+      ["+95 kJ/mol", "The second step is negative."],
+    ],
+    "B",
+    "+70 − 25 = +45, the same as going from Q to P directly.",
+    "Only the start and the end matter.",
+    levels,
+  ),
+  question(
+    "signs",
+    3,
+    "hard",
+    "For a reaction, the products are 30 kJ/mol below the reactants. The reverse reaction is run until 2.0 mol has reacted. How much energy is transferred, and in which direction?",
+    [
+      ["60 kJ, from the surroundings to the system", null],
+      [
+        "30 kJ, from the surroundings to the system",
+        "This would be right for half as much reaction.",
+      ],
+      ["15 kJ, from the system to the surroundings", "Multiply by the number of moles."],
+      [
+        "60 kJ, from the system to the surroundings",
+        "The reverse reaction goes up, so it takes energy in.",
+      ],
+    ],
+    "D",
+    "The reverse change is +30 kJ/mol, and 2.0 × 30 = 60 kJ.",
+    "Reverse the arrow, and then multiply.",
+  ),
+]);

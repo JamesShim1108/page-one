@@ -1,0 +1,603 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-5",
+    "courseId": "chem",
+    "number": 5,
+    "title": "Kinetics",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "quizzes": [
+      {
+        "id": "chem-5-practice",
+        "courseId": "chem",
+        "unitId": "chem-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-5-1-quiz",
+        "title": "Reaction Rates topic quiz"
+      },
+      {
+        "id": "chem-5-2-quiz",
+        "title": "Introduction to Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-3-quiz",
+        "title": "Concentration Changes Over Time topic quiz"
+      },
+      {
+        "id": "chem-5-4-quiz",
+        "title": "Elementary Reactions topic quiz"
+      },
+      {
+        "id": "chem-5-5-quiz",
+        "title": "Collision Model topic quiz"
+      },
+      {
+        "id": "chem-5-6-quiz",
+        "title": "Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-7-quiz",
+        "title": "Introduction to Reaction Mechanisms topic quiz"
+      },
+      {
+        "id": "chem-5-8-quiz",
+        "title": "Reaction Mechanism and Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-9-quiz",
+        "title": "Pre-Equilibrium Approximation topic quiz"
+      },
+      {
+        "id": "chem-5-10-quiz",
+        "title": "Multistep Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-11-quiz",
+        "title": "Catalysis topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-5-1",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Reaction Rates",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-5-frq-1",
+        "title": "Bleach and a purple dye",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-5-frq-2",
+        "title": "Ozone in two steps",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-5-9",
+    "courseId": "chem",
+    "unitId": "chem-5",
+    "order": 9,
+    "code": "5.9",
+    "title": "Pre-Equilibrium Approximation",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "When the second step is the slow one, an intermediate gets into your rate law. Here is how to get it out."
+  },
+  "framework": null,
+  "contentRevision": "8f07d8679f8fe855",
+  "questions": [
+    {
+      "id": "chem-5-9-q01",
+      "topicId": "chem-5-9",
+      "concept": "problem",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Why is rate = k[N₂O₂][O₂] not acceptable as the final rate law?",
+      "choices": [
+        "Step 2 is not the slow step.",
+        "N₂O₂ is an intermediate.",
+        "The orders have to add up to 1.",
+        "O₂ is a product."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A rate law uses only substances whose concentrations you can set and measure.",
+      "choiceExplanations": [
+        "It is.",
+        "A rate law uses only substances whose concentrations you can set and measure.",
+        "There is no such rule.",
+        "It is a reactant."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which substance is not in the overall equation?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A mechanism for 2 NO + O₂ → 2 NO₂",
+          "columns": [
+            "Step",
+            "Equation",
+            "Speed"
+          ],
+          "rows": [
+            [
+              "1",
+              "NO + NO ⇌ N₂O₂",
+              "fast, reversible"
+            ],
+            [
+              "2",
+              "N₂O₂ + O₂ → 2 NO₂",
+              "slow"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-5-9-q02",
+      "topicId": "chem-5-9",
+      "concept": "replace",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Which rate law does this mechanism predict?",
+      "choices": [
+        "rate = k[NO][O₂]",
+        "rate = k[NO]²",
+        "rate = k[O₂]",
+        "rate = k[NO]²[O₂]"
+      ],
+      "correctAnswer": 3,
+      "explanation": "[N₂O₂] is proportional to [NO]², and the slow step adds O₂.",
+      "choiceExplanations": [
+        "Two NO molecules make each N₂O₂.",
+        "The slow step also uses O₂.",
+        "The slow step also needs N₂O₂, which comes from NO.",
+        "[N₂O₂] is proportional to [NO]², and the slow step adds O₂."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Replace [N₂O₂] with something that contains [NO].",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A mechanism for 2 NO + O₂ → 2 NO₂",
+          "columns": [
+            "Step",
+            "Equation",
+            "Speed"
+          ],
+          "rows": [
+            [
+              "1",
+              "NO + NO ⇌ N₂O₂",
+              "fast, reversible"
+            ],
+            [
+              "2",
+              "N₂O₂ + O₂ → 2 NO₂",
+              "slow"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-9-q03",
+      "topicId": "chem-5-9",
+      "concept": "replace",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "In the pre-equilibrium approximation, what do you assume about the fast first step?",
+      "choices": [
+        "Its forward and reverse rates are equal.",
+        "It has no activation energy.",
+        "Its products are never used up.",
+        "It happens only once."
+      ],
+      "correctAnswer": 0,
+      "explanation": "This lets you solve for the concentration of the intermediate.",
+      "choiceExplanations": [
+        "This lets you solve for the concentration of the intermediate.",
+        "It has a low one.",
+        "The slow step uses them.",
+        "It goes back and forth all the time."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What is true of the two directions at equilibrium?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-5-9-q04",
+      "topicId": "chem-5-9",
+      "concept": "replace",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "For the fast step A + B ⇌ X, which expression gives [X]?",
+      "choices": [
+        "(k₋₁/k₁)[A][B]",
+        "k₁[A][B]",
+        "(k₁/k₋₁)[A][B]",
+        "k₁k₋₁[A][B]"
+      ],
+      "correctAnswer": 2,
+      "explanation": "k₁[A][B] = k₋₁[X], so [X] = (k₁/k₋₁)[A][B].",
+      "choiceExplanations": [
+        "The ratio is upside down.",
+        "This is the forward rate and not a concentration.",
+        "k₁[A][B] = k₋₁[X], so [X] = (k₁/k₋₁)[A][B].",
+        "Divide by k₋₁."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Set the forward rate equal to the reverse rate.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-9-q05",
+      "topicId": "chem-5-9",
+      "concept": "shortcut",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A mechanism has (1) A + B ⇌ X, fast, and (2) X + B → C, slow. What is the predicted rate law?",
+      "choices": [
+        "rate = k[A][B]",
+        "rate = k[X][B]",
+        "rate = k[A]²[B]",
+        "rate = k[A][B]²"
+      ],
+      "correctAnswer": 3,
+      "explanation": "[X] is proportional to [A][B], and the slow step multiplies this by [B].",
+      "choiceExplanations": [
+        "The slow step uses a second B.",
+        "X is an intermediate.",
+        "The slow step adds B and not A.",
+        "[X] is proportional to [A][B], and the slow step multiplies this by [B]."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count what goes in up to the slow step.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-9-q06",
+      "topicId": "chem-5-9",
+      "concept": "shortcut",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A reaction has the rate law k[A]²[B]. Why is a mechanism with a fast equilibrium more likely than one step?",
+      "choices": [
+        "One step could not give this rate law.",
+        "Three particles hardly ever collide at once.",
+        "A rate law of order 3 has no units.",
+        "A fast equilibrium makes the reaction exothermic."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Two steps, each with two particles, can give the same rate law.",
+      "choiceExplanations": [
+        "It could, but three particles would have to meet.",
+        "Two steps, each with two particles, can give the same rate law.",
+        "k has the units M⁻²s⁻¹.",
+        "Speed and energy are separate."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many particles would meet in one step?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-5-9-q07",
+      "topicId": "chem-5-9",
+      "concept": "problem",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "How can you tell that a mechanism needs the pre-equilibrium approximation?",
+      "choices": [
+        "It has more than two steps in all.",
+        "Its first step is slow.",
+        "Its slow step uses an intermediate.",
+        "It has a catalyst."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The intermediate has to be replaced with reactants.",
+      "choiceExplanations": [
+        "The number of steps does not decide this.",
+        "Then you can use the first step directly.",
+        "The intermediate has to be replaced with reactants.",
+        "This does not matter here."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "When is the rate law of the slow step not enough?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-5-9-q08",
+      "topicId": "chem-5-9",
+      "concept": "replace",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Step 1 is H₂O₂ + I⁻ ⇌ X, fast. Step 2 is X + H⁺ → products, slow. In one trial, [H₂O₂], [I⁻], and [H⁺] are all doubled. What happens to the rate?",
+      "choices": [
+        "It is multiplied by 8.",
+        "It is multiplied by 4.",
+        "It is multiplied by 6.",
+        "It doubles."
+      ],
+      "correctAnswer": 0,
+      "explanation": "rate = k[H₂O₂][I⁻][H⁺], and 2 × 2 × 2 = 8.",
+      "choiceExplanations": [
+        "rate = k[H₂O₂][I⁻][H⁺], and 2 × 2 × 2 = 8.",
+        "There are three factors of 2.",
+        "Multiply the factors. Do not add them.",
+        "All three concentrations appear in the rate law."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Write the rate law without X.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-5-9-quick",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-9",
+      "title": "Topic 5.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-5-9-q01",
+        "chem-5-9-q02",
+        "chem-5-9-q03"
+      ]
+    },
+    {
+      "id": "chem-5-9-quiz",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-9",
+      "title": "Pre-Equilibrium Approximation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-5-9-q04",
+        "chem-5-9-q05",
+        "chem-5-9-q06",
+        "chem-5-9-q07",
+        "chem-5-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "problem": {
+      "id": "problem",
+      "title": "An intermediate in the way",
+      "section": "problem",
+      "topicId": "chem-5-9"
+    },
+    "replace": {
+      "id": "replace",
+      "title": "Let the fast step help",
+      "section": "replace",
+      "topicId": "chem-5-9"
+    },
+    "shortcut": {
+      "id": "shortcut",
+      "title": "What the result means",
+      "section": "shortcut",
+      "topicId": "chem-5-9"
+    }
+  },
+  "assets": {}
+}

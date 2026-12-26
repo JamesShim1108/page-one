@@ -1,0 +1,157 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const range = stimulus(
+  table(
+    "Energies along a reaction path (made up for practice)",
+    ["Point", "Energy (kJ/mol)"],
+    [
+      ["Reactants", "20"],
+      ["First peak", "60"],
+      ["Valley", "45"],
+      ["Second peak", "130"],
+      ["Products", "−10"],
+    ],
+  ),
+);
+
+export const bank = build("5.10", [
+  question(
+    "read",
+    3,
+    "easy",
+    "An energy profile has three peaks. How many steps does the mechanism have?",
+    [
+      ["1", "Each peak is a separate step."],
+      ["3", null],
+      ["6", "Count only the peaks."],
+      ["2", "This is the number of intermediates."],
+    ],
+    "A",
+    "Each step has its own transition state.",
+    "One hill for each step.",
+  ),
+  question(
+    "read",
+    1,
+    "easy",
+    "What does the valley at 45 kJ/mol stand for?",
+    [
+      ["A transition state", "Transition states are at the peaks."],
+      ["The products", "They are at −10 kJ/mol."],
+      ["A catalyst", "A catalyst is not a point on the profile."],
+      ["An intermediate", null],
+    ],
+    "A",
+    "It is made in the first step and used up in the second.",
+    "It lies between two peaks.",
+    range,
+  ),
+  question(
+    "compare",
+    5,
+    "medium",
+    "What is the activation energy of the second step?",
+    [
+      ["85 kJ/mol", null],
+      ["130 kJ/mol", "Subtract the energy of the starting point."],
+      ["70 kJ/mol", "This is the difference between the peaks."],
+      ["110 kJ/mol", "The second step starts in the valley and not at the reactants."],
+    ],
+    "B",
+    "130 − 45 = 85 kJ/mol.",
+    "Where does the second step begin?",
+    range,
+  ),
+  question(
+    "compare",
+    6,
+    "medium",
+    "Which step is rate-determining, and why?",
+    [
+      [
+        "The first, because it comes first",
+        "The order of the steps does not decide this.",
+      ],
+      ["The first, because its peak is lower", "A low climb means a fast step."],
+      ["The second, because its activation energy is larger", null],
+      [
+        "The second, because it releases more energy",
+        "The energy released does not set the speed.",
+      ],
+    ],
+    "D",
+    "The climbs are 40 and 85 kJ/mol.",
+    "Compare the two climbs.",
+    range,
+  ),
+  question(
+    "read",
+    5,
+    "medium",
+    "What is the overall energy change?",
+    [
+      ["+110 kJ/mol", "This goes from the reactants to the highest peak."],
+      ["−55 kJ/mol", "This starts at the valley."],
+      ["+30 kJ/mol", "The products are lower, so the change is negative."],
+      ["−30 kJ/mol", null],
+    ],
+    "A",
+    "−10 − 20 = −30 kJ/mol.",
+    "Only the two ends matter.",
+    range,
+  ),
+  question(
+    "match",
+    3,
+    "medium",
+    "Which profile fits a mechanism with a slow first step and a fast second step?",
+    [
+      [
+        "Two peaks, with a small first climb and a large second climb",
+        "This is a fast first step.",
+      ],
+      ["Two peaks, with a large first climb and a small second climb", null],
+      [
+        "Two peaks of the same height, measured from the reactants, with no valley",
+        "There must be a valley between two steps.",
+      ],
+      ["One tall peak", "This is a single step."],
+    ],
+    "A",
+    "The slow step has the larger activation energy.",
+    "Slow means a big climb.",
+  ),
+  question(
+    "match",
+    5,
+    "medium",
+    "The first step of a mechanism has ΔE = +25 kJ/mol, and the second has ΔE = −70 kJ/mol. What is ΔE for the overall reaction?",
+    [
+      ["−95 kJ/mol", "The first change is positive."],
+      ["+95 kJ/mol", "Keep the signs when you add."],
+      ["−45 kJ/mol", null],
+      ["−70 kJ/mol", "Include the first step."],
+    ],
+    "B",
+    "25 + (−70) = −45 kJ/mol.",
+    "Add the changes of the steps.",
+  ),
+  question(
+    "compare",
+    6,
+    "hard",
+    "On a profile, the second peak is higher than the first, but the first step has the larger activation energy. How is this possible?",
+    [
+      ["The valley between the peaks is high.", null],
+      ["The second step must be endothermic.", "This does not explain it."],
+      [
+        "The products must lie above both peaks.",
+        "Products are always below the last peak.",
+      ],
+      ["It is not possible.", "Each climb is measured from its own starting point."],
+    ],
+    "C",
+    "If the valley is high, the second climb is short, although its peak is higher.",
+    "Where does the second climb start?",
+  ),
+]);

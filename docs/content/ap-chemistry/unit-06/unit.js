@@ -1,4 +1,5 @@
-// Title and weighting follow the CED. Topics are added as they are written.
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
 
 export const unit = {
   schemaVersion: 1,
@@ -7,5 +8,45 @@ export const unit = {
   number: 6,
   title: "Thermochemistry",
   period: "AP Exam weighting 7–9%",
-  status: "soon",
+  status: "ready",
+  description:
+    "Follow energy into and out of a system, measure it in a cup, and calculate it from bonds, tables, and other reactions.",
+  quizzes: [
+    {
+      id: "chem-6-practice",
+      courseId: "chem",
+      unitId: "chem-6",
+      title: "Unit 6 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("6.1", [4]),
+        mix("6.2", [4]),
+        mix("6.3", [4]),
+        mix("6.4", [4]),
+        mix("6.5", [4]),
+        mix("6.6", [4]),
+        mix("6.7", [4]),
+        mix("6.8", [4]),
+        mix("6.9", [4]),
+        mix("6.1", [6]),
+        mix("6.2", [6]),
+        mix("6.3", [6]),
+        mix("6.4", [6]),
+        mix("6.5", [6]),
+        mix("6.6", [6]),
+        mix("6.7", [6]),
+        mix("6.8", [6]),
+        mix("6.9", [6]),
+        mix("6.1", [7]),
+        mix("6.2", [7]),
+        mix("6.3", [7]),
+        mix("6.4", [7]),
+        mix("6.5", [7]),
+        mix("6.6", [7]),
+        mix("6.7", [7]),
+        mix("6.8", [7]),
+        mix("6.9", [7]),
+      ],
+    },
+  ],
 };

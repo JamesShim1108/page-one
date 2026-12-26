@@ -1,0 +1,143 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const fast = stimulus(
+  table(
+    "A mechanism for 2 NO + O₂ → 2 NO₂",
+    ["Step", "Equation", "Speed"],
+    [
+      ["1", "NO + NO ⇌ N₂O₂", "fast, reversible"],
+      ["2", "N₂O₂ + O₂ → 2 NO₂", "slow"],
+    ],
+  ),
+);
+
+export const bank = build("5.9", [
+  question(
+    "problem",
+    1,
+    "easy",
+    "Why is rate = k[N₂O₂][O₂] not acceptable as the final rate law?",
+    [
+      ["Step 2 is not the slow step.", "It is."],
+      ["N₂O₂ is an intermediate.", null],
+      ["The orders have to add up to 1.", "There is no such rule."],
+      ["O₂ is a product.", "It is a reactant."],
+    ],
+    "D",
+    "A rate law uses only substances whose concentrations you can set and measure.",
+    "Which substance is not in the overall equation?",
+    fast,
+  ),
+  question(
+    "replace",
+    5,
+    "medium",
+    "Which rate law does this mechanism predict?",
+    [
+      ["rate = k[NO][O₂]", "Two NO molecules make each N₂O₂."],
+      ["rate = k[NO]²", "The slow step also uses O₂."],
+      ["rate = k[O₂]", "The slow step also needs N₂O₂, which comes from NO."],
+      ["rate = k[NO]²[O₂]", null],
+    ],
+    "A",
+    "[N₂O₂] is proportional to [NO]², and the slow step adds O₂.",
+    "Replace [N₂O₂] with something that contains [NO].",
+    fast,
+  ),
+  question(
+    "replace",
+    1,
+    "easy",
+    "In the pre-equilibrium approximation, what do you assume about the fast first step?",
+    [
+      ["Its forward and reverse rates are equal.", null],
+      ["It has no activation energy.", "It has a low one."],
+      ["Its products are never used up.", "The slow step uses them."],
+      ["It happens only once.", "It goes back and forth all the time."],
+    ],
+    "C",
+    "This lets you solve for the concentration of the intermediate.",
+    "What is true of the two directions at equilibrium?",
+  ),
+  question(
+    "replace",
+    5,
+    "medium",
+    "For the fast step A + B ⇌ X, which expression gives [X]?",
+    [
+      ["(k₋₁/k₁)[A][B]", "The ratio is upside down."],
+      ["k₁[A][B]", "This is the forward rate and not a concentration."],
+      ["(k₁/k₋₁)[A][B]", null],
+      ["k₁k₋₁[A][B]", "Divide by k₋₁."],
+    ],
+    "A",
+    "k₁[A][B] = k₋₁[X], so [X] = (k₁/k₋₁)[A][B].",
+    "Set the forward rate equal to the reverse rate.",
+  ),
+  question(
+    "shortcut",
+    5,
+    "medium",
+    "A mechanism has (1) A + B ⇌ X, fast, and (2) X + B → C, slow. What is the predicted rate law?",
+    [
+      ["rate = k[A][B]", "The slow step uses a second B."],
+      ["rate = k[X][B]", "X is an intermediate."],
+      ["rate = k[A]²[B]", "The slow step adds B and not A."],
+      ["rate = k[A][B]²", null],
+    ],
+    "B",
+    "[X] is proportional to [A][B], and the slow step multiplies this by [B].",
+    "Count what goes in up to the slow step.",
+  ),
+  question(
+    "shortcut",
+    6,
+    "medium",
+    "A reaction has the rate law k[A]²[B]. Why is a mechanism with a fast equilibrium more likely than one step?",
+    [
+      [
+        "One step could not give this rate law.",
+        "It could, but three particles would have to meet.",
+      ],
+      ["Three particles hardly ever collide at once.", null],
+      ["A rate law of order 3 has no units.", "k has the units M⁻²s⁻¹."],
+      [
+        "A fast equilibrium makes the reaction exothermic.",
+        "Speed and energy are separate.",
+      ],
+    ],
+    "A",
+    "Two steps, each with two particles, can give the same rate law.",
+    "How many particles would meet in one step?",
+  ),
+  question(
+    "problem",
+    4,
+    "medium",
+    "How can you tell that a mechanism needs the pre-equilibrium approximation?",
+    [
+      ["It has more than two steps in all.", "The number of steps does not decide this."],
+      ["Its first step is slow.", "Then you can use the first step directly."],
+      ["Its slow step uses an intermediate.", null],
+      ["It has a catalyst.", "This does not matter here."],
+    ],
+    "D",
+    "The intermediate has to be replaced with reactants.",
+    "When is the rate law of the slow step not enough?",
+  ),
+  question(
+    "replace",
+    5,
+    "hard",
+    "Step 1 is H₂O₂ + I⁻ ⇌ X, fast. Step 2 is X + H⁺ → products, slow. In one trial, [H₂O₂], [I⁻], and [H⁺] are all doubled. What happens to the rate?",
+    [
+      ["It is multiplied by 8.", null],
+      ["It is multiplied by 4.", "There are three factors of 2."],
+      ["It is multiplied by 6.", "Multiply the factors. Do not add them."],
+      ["It doubles.", "All three concentrations appear in the rate law."],
+    ],
+    "D",
+    "rate = k[H₂O₂][I⁻][H⁺], and 2 × 2 × 2 = 8.",
+    "Write the rate law without X.",
+  ),
+]);

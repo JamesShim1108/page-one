@@ -1,0 +1,603 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-5",
+    "courseId": "chem",
+    "number": 5,
+    "title": "Kinetics",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "quizzes": [
+      {
+        "id": "chem-5-practice",
+        "courseId": "chem",
+        "unitId": "chem-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-5-1-quiz",
+        "title": "Reaction Rates topic quiz"
+      },
+      {
+        "id": "chem-5-2-quiz",
+        "title": "Introduction to Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-3-quiz",
+        "title": "Concentration Changes Over Time topic quiz"
+      },
+      {
+        "id": "chem-5-4-quiz",
+        "title": "Elementary Reactions topic quiz"
+      },
+      {
+        "id": "chem-5-5-quiz",
+        "title": "Collision Model topic quiz"
+      },
+      {
+        "id": "chem-5-6-quiz",
+        "title": "Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-7-quiz",
+        "title": "Introduction to Reaction Mechanisms topic quiz"
+      },
+      {
+        "id": "chem-5-8-quiz",
+        "title": "Reaction Mechanism and Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-9-quiz",
+        "title": "Pre-Equilibrium Approximation topic quiz"
+      },
+      {
+        "id": "chem-5-10-quiz",
+        "title": "Multistep Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-11-quiz",
+        "title": "Catalysis topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-5-1",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Reaction Rates",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-5-frq-1",
+        "title": "Bleach and a purple dye",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-5-frq-2",
+        "title": "Ozone in two steps",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-5-8",
+    "courseId": "chem",
+    "unitId": "chem-5",
+    "order": 8,
+    "code": "5.8",
+    "title": "Reaction Mechanism and Rate Law",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "A chain of steps can go no faster than its slowest one."
+  },
+  "framework": null,
+  "contentRevision": "483fff282afc03cb",
+  "questions": [
+    {
+      "id": "chem-5-8-q01",
+      "topicId": "chem-5-8",
+      "concept": "bottleneck",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is the rate-determining step of a mechanism?",
+      "choices": [
+        "The first step, whatever its speed",
+        "The slowest step",
+        "The step with the most products",
+        "The fastest step"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The reaction as a whole cannot go faster than its slowest step.",
+      "choiceExplanations": [
+        "The order of the steps does not decide this.",
+        "The reaction as a whole cannot go faster than its slowest step.",
+        "This does not matter.",
+        "The fast steps have to wait."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of a line of workers.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-5-8-q02",
+      "topicId": "chem-5-8",
+      "concept": "predict",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "Which rate law does this mechanism predict?",
+      "choices": [
+        "rate = k[NO₂]²[F₂]",
+        "rate = k[NO₂][F]",
+        "rate = k[NO₂F][F]",
+        "rate = k[NO₂][F₂]"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The slow step is elementary, and it is the first step.",
+      "choiceExplanations": [
+        "These are the coefficients of the overall equation.",
+        "This is the fast step.",
+        "These are products of step 1.",
+        "The slow step is elementary, and it is the first step."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use the reactants of the slow step.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A proposed mechanism for 2 NO₂ + F₂ → 2 NO₂F",
+          "columns": [
+            "Step",
+            "Equation",
+            "Speed"
+          ],
+          "rows": [
+            [
+              "1",
+              "NO₂ + F₂ → NO₂F + F",
+              "slow"
+            ],
+            [
+              "2",
+              "NO₂ + F → NO₂F",
+              "fast"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-8-q03",
+      "topicId": "chem-5-8",
+      "concept": "meaning",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "[F₂] is doubled. What happens to the rate, according to this mechanism?",
+      "choices": [
+        "It doubles.",
+        "It does not change.",
+        "It is cut in half.",
+        "It is multiplied by 4."
+      ],
+      "correctAnswer": 0,
+      "explanation": "rate = k[NO₂][F₂].",
+      "choiceExplanations": [
+        "rate = k[NO₂][F₂].",
+        "F₂ takes part in the slow step.",
+        "More reactant does not slow it down.",
+        "The order in F₂ is 1."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What is the order in F₂?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A proposed mechanism for 2 NO₂ + F₂ → 2 NO₂F",
+          "columns": [
+            "Step",
+            "Equation",
+            "Speed"
+          ],
+          "rows": [
+            [
+              "1",
+              "NO₂ + F₂ → NO₂F + F",
+              "slow"
+            ],
+            [
+              "2",
+              "NO₂ + F → NO₂F",
+              "fast"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-5-8-q04",
+      "topicId": "chem-5-8",
+      "concept": "predict",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "For NO₂ + CO → NO + CO₂, experiment gives rate = k[NO₂]². Which first step, if slow, fits?",
+      "choices": [
+        "NO₂ + CO → NO + CO₂",
+        "CO + CO → CO₂ + C",
+        "NO₂ + NO₂ → NO₃ + NO",
+        "NO₂ → NO + O"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Its rate law is k[NO₂]².",
+      "choiceExplanations": [
+        "This would give k[NO₂][CO].",
+        "This would give k[CO]².",
+        "Its rate law is k[NO₂]².",
+        "This would give k[NO₂]."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The slow step needs two NO₂.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-5-8-q05",
+      "topicId": "chem-5-8",
+      "concept": "meaning",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Experiment shows that a reaction is zeroth order in CO. What does this suggest?",
+      "choices": [
+        "CO is not a reactant.",
+        "CO is a catalyst.",
+        "The slow step uses two CO molecules.",
+        "CO reacts only after the slow step."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Changing [CO] does not change the rate, so CO is not needed for the slow step.",
+      "choiceExplanations": [
+        "It may still be used up in a fast step.",
+        "A catalyst is not used up, and this is not what order 0 means.",
+        "Then the order would be 2.",
+        "Changing [CO] does not change the rate, so CO is not needed for the slow step."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Is CO in the slow step?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-5-8-q06",
+      "topicId": "chem-5-8",
+      "concept": "bottleneck",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "In a mechanism with a slow first step, a chemist doubles the rate constant of the fast second step. What happens to the overall rate?",
+      "choices": [
+        "It doubles.",
+        "It hardly changes.",
+        "It falls by half.",
+        "It is multiplied by 4."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The second step was already waiting for the first one.",
+      "choiceExplanations": [
+        "The second step is not the bottleneck.",
+        "The second step was already waiting for the first one.",
+        "Nothing makes it slower.",
+        "The overall rate does not depend on this step."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Does a faster dryer finish more dishes?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-5-8-q07",
+      "topicId": "chem-5-8",
+      "concept": "meaning",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Experiment: rate = k[A]. Which mechanism is possible?",
+      "choices": [
+        "A + B → C (slow)",
+        "A + A → X (slow), X + B → C (fast)",
+        "A → X (slow), X + B → C (fast)",
+        "B → X (slow), X + A → C (fast)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Only one A takes part in the slow step.",
+      "choiceExplanations": [
+        "This predicts k[A][B].",
+        "This predicts k[A]².",
+        "Only one A takes part in the slow step.",
+        "This predicts k[B]."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The slow step has one A and nothing else.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-5-8-q08",
+      "topicId": "chem-5-8",
+      "concept": "predict",
+      "difficulty": "hard",
+      "skill": "model-analysis",
+      "prompt": "For 2 A + B → D, experiment gives rate = k[A][B]. A student proposes: (1) A + B → C (slow); (2) C + A → D (fast). Is it acceptable?",
+      "choices": [
+        "Yes, because it passes both tests.",
+        "No, because C is not in the overall equation.",
+        "No, because the order in A should be 2.",
+        "No, because the steps do not add up."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The steps add up to the overall equation, and the slow step predicts k[A][B].",
+      "choiceExplanations": [
+        "The steps add up to the overall equation, and the slow step predicts k[A][B].",
+        "C is an intermediate, which is allowed.",
+        "The orders come from the slow step.",
+        "A + B + C + A → C + D gives 2 A + B → D."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check the sum, and then the rate law.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-5-8-quick",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-8",
+      "title": "Topic 5.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-5-8-q01",
+        "chem-5-8-q02",
+        "chem-5-8-q03"
+      ]
+    },
+    {
+      "id": "chem-5-8-quiz",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-8",
+      "title": "Reaction Mechanism and Rate Law topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-5-8-q04",
+        "chem-5-8-q05",
+        "chem-5-8-q06",
+        "chem-5-8-q07",
+        "chem-5-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "bottleneck": {
+      "id": "bottleneck",
+      "title": "The bottleneck",
+      "section": "bottleneck",
+      "topicId": "chem-5-8"
+    },
+    "predict": {
+      "id": "predict",
+      "title": "Write the rate law of the slow step",
+      "section": "predict",
+      "topicId": "chem-5-8"
+    },
+    "meaning": {
+      "id": "meaning",
+      "title": "Read a rate law backward",
+      "section": "meaning",
+      "topicId": "chem-5-8"
+    }
+  },
+  "assets": {}
+}

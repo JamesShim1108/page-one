@@ -18,19 +18,356 @@
     "number": 5,
     "title": "Kinetics",
     "period": "AP Exam weighting 7–9%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "quizzes": [
+      {
+        "id": "chem-5-practice",
+        "courseId": "chem",
+        "unitId": "chem-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "chem-5-1-quiz",
+        "title": "Reaction Rates topic quiz"
+      },
+      {
+        "id": "chem-5-2-quiz",
+        "title": "Introduction to Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-3-quiz",
+        "title": "Concentration Changes Over Time topic quiz"
+      },
+      {
+        "id": "chem-5-4-quiz",
+        "title": "Elementary Reactions topic quiz"
+      },
+      {
+        "id": "chem-5-5-quiz",
+        "title": "Collision Model topic quiz"
+      },
+      {
+        "id": "chem-5-6-quiz",
+        "title": "Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-7-quiz",
+        "title": "Introduction to Reaction Mechanisms topic quiz"
+      },
+      {
+        "id": "chem-5-8-quiz",
+        "title": "Reaction Mechanism and Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-9-quiz",
+        "title": "Pre-Equilibrium Approximation topic quiz"
+      },
+      {
+        "id": "chem-5-10-quiz",
+        "title": "Multistep Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-11-quiz",
+        "title": "Catalysis topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-5-1",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Reaction Rates",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "chem-5-frq-1",
+        "title": "Bleach and a purple dye",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-5-frq-2",
+        "title": "Ozone in two steps",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "chem-5-1",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Reaction Rates",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+    },
+    {
+      "id": "chem-5-2",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 2,
+      "code": "5.2",
+      "title": "Introduction to Rate Law",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Double a concentration, and the rate may double, become four times as large, or not change at all. Only an experiment can tell you."
+    },
+    {
+      "id": "chem-5-3",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 3,
+      "code": "5.3",
+      "title": "Concentration Changes Over Time",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Watch one reaction from start to finish, draw three graphs, and look for the straight one."
+    },
+    {
+      "id": "chem-5-4",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 4,
+      "code": "5.4",
+      "title": "Elementary Reactions",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "For one special kind of reaction, you may take the rate law straight from the equation."
+    },
+    {
+      "id": "chem-5-5",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 5,
+      "code": "5.5",
+      "title": "Collision Model",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Molecules in a gas collide billions of times each second. Almost none of these collisions do anything."
+    },
+    {
+      "id": "chem-5-6",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 6,
+      "code": "5.6",
+      "title": "Reaction Energy Profile",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "A reaction is a hike over a hill. The height of the hill sets the speed, and the drop on the other side sets the energy released."
+    },
+    {
+      "id": "chem-5-7",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 7,
+      "code": "5.7",
+      "title": "Introduction to Reaction Mechanisms",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "The balanced equation is the headline. The mechanism is the story."
+    },
+    {
+      "id": "chem-5-8",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 8,
+      "code": "5.8",
+      "title": "Reaction Mechanism and Rate Law",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "A chain of steps can go no faster than its slowest one."
+    },
+    {
+      "id": "chem-5-9",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 9,
+      "code": "5.9",
+      "title": "Pre-Equilibrium Approximation",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "When the second step is the slow one, an intermediate gets into your rate law. Here is how to get it out."
+    },
+    {
+      "id": "chem-5-10",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 10,
+      "code": "5.10",
+      "title": "Multistep Reaction Energy Profile",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "One hill for each step. The highest climb is the slow one."
+    },
+    {
+      "id": "chem-5-11",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 11,
+      "code": "5.11",
+      "title": "Catalysis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "A catalyst does not push molecules over the hill. It shows them a lower pass."
+    }
+  ]
 }
