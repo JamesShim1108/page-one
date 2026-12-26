@@ -1,0 +1,143 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const stops = stimulus(
+  table(
+    "Three areas of one city (made up for practice)",
+    ["Area", "Buses per hour", "Adults with a job", "Typical income"],
+    [
+      ["North", "12", "78%", "$61,000"],
+      ["Center", "9", "71%", "$48,000"],
+      ["South", "2", "58%", "$29,000"],
+    ],
+  ),
+);
+
+export const bank = build("6.7", [
+  question(
+    "what",
+    1,
+    "easy",
+    "Which of these is a part of a city’s infrastructure?",
+    [
+      ["A popular singer who lives there", "This is a person."],
+      ["The pipes that bring clean water", null],
+      ["The accent that people speak with", "This is culture."],
+      ["The number of children in each family", "This is population data."],
+    ],
+    "A",
+    "Infrastructure is the set of basic systems that a city needs, such as water, power, roads, and transit.",
+    "Which one was built so that the city could work?",
+  ),
+  question(
+    "effects",
+    2,
+    "easy",
+    "What usually happens to land near a new subway station?",
+    [
+      ["It loses most of its value within about a year", "It usually gains value."],
+      ["It is turned back into farmland", "The price is far too high for farming."],
+      ["It becomes illegal to build there", "Cities often encourage building there."],
+      ["Its price rises, and more people build there", null],
+    ],
+    "C",
+    "People will pay more to live or work near good transit.",
+    "Would you pay more for a home near a station?",
+  ),
+  question(
+    "effects",
+    2,
+    "easy",
+    "A new highway is built around a city. What is most likely to follow?",
+    [
+      ["Offices and shops grow up near its exits", null],
+      ["People begin to live closer to their work", "They often move farther out."],
+      ["The number of cars on the road falls", "It usually rises."],
+      ["Shops leave the highway and return to the center", "The reverse is more common."],
+    ],
+    "B",
+    "This is how many edge cities began.",
+    "Where would you put a shop that needs drivers to see it?",
+  ),
+  question(
+    "fair",
+    2,
+    "medium",
+    "In some cities, wealthy areas have running water, and poor areas buy it from trucks at a higher price. What does this show?",
+    [
+      ["Poor families use more water than rich ones do", "They usually use less."],
+      ["Water is not a part of infrastructure", "It is one of the most basic parts."],
+      ["The quality of infrastructure is often unequal", null],
+      ["Trucks are a better way to bring water", "They cost more and are less reliable."],
+    ],
+    "A",
+    "Where pipes, roads, and power lines go is a political choice, and it shapes who can prosper.",
+    "Who gets the better service at the lower price?",
+  ),
+  question(
+    "effects",
+    3,
+    "medium",
+    "What does the table suggest?",
+    [
+      [
+        "Fewer buses in an area lead to higher incomes there",
+        "The table shows the reverse.",
+      ],
+      ["Income is the same in all three areas", "It ranges from $29,000 to $61,000."],
+      ["Bus service has improved in every area", "The table shows only one year."],
+      ["Areas with better bus service have higher employment", null],
+    ],
+    "C",
+    "The two rise together. This does not prove that one causes the other, since both may depend on something else.",
+    "Compare the first column of numbers with the second.",
+    stops,
+  ),
+  question(
+    "fair",
+    1,
+    "medium",
+    "In the 1950s and 1960s, many U.S. highways were built through Black neighborhoods in cities. What was one effect?",
+    [
+      ["Homes near the highway became the most expensive", "They usually lost value."],
+      ["Homes were lost, and streets were cut off", null],
+      ["The neighborhoods became larger and richer", "Many were cut in two."],
+      ["Residents gained the fastest route to downtown", "Many had no car."],
+    ],
+    "D",
+    "Planners often chose areas where people had little political power to stop them.",
+    "What has to be removed to make room for a highway?",
+  ),
+  question(
+    "fair",
+    5,
+    "hard",
+    "A city can afford one new project: a tram in the center or sewers for a settlement at its edge. Why is this a political question?",
+    [
+      ["Only politicians know how to build a tram", "Engineers do this work."],
+      ["Sewers can be built only by private companies", "Cities build them too."],
+      ["Each choice helps some people and leaves others out", null],
+      [
+        "The two projects would cost different amounts",
+        "Cost is only a part of the question.",
+      ],
+    ],
+    "A",
+    "The location of infrastructure affects health, jobs, and the value of land for decades.",
+    "Who gains from each project?",
+  ),
+  question(
+    "what",
+    1,
+    "hard",
+    "Why is it usually cheaper to provide services in a dense city than in a spread-out one?",
+    [
+      ["Each mile of pipe or road serves more homes", null],
+      ["Workers in dense cities are paid much less", "They are often paid more."],
+      ["Dense cities do not need any roads", "They do need them."],
+      ["People in dense cities need less water", "Their needs are about the same."],
+    ],
+    "C",
+    "One pipe under a street of apartments may serve a thousand people.",
+    "Compare one mile of pipe in each place.",
+  ),
+]);

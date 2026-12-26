@@ -74,4 +74,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-human-geography-unit-5-cheat-sheet/",
     note: "Checked for coverage of the unit’s twelve topics and for exam tips.",
   },
+  {
+    id: "fiveable-6",
+    label: "Fiveable: AP Human Geography Unit 6 review",
+    url: "https://fiveable.me/ap-hug/unit-6",
+    note: "Checked for common mistakes, such as confusing site with situation.",
+  },
+  {
+    id: "albert-6",
+    label: "Albert: AP Human Geography Unit 6 cheat sheet",
+    url: "https://www.albert.io/blog/ap-human-geography-unit-6-cheat-sheet/",
+    note: "Checked for coverage of the unit’s eleven topics and for exam tips.",
+  },
 ];
