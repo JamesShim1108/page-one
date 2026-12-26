@@ -11,13 +11,13 @@
     "sourceReview": "ced_review",
     "order": 15,
     "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works.",
-    "readyTopicCount": 16,
-    "questionCount": 144,
+    "readyTopicCount": 21,
+    "questionCount": 194,
     "unitStates": [
       1,
       1,
       1,
-      0,
+      1,
       0,
       0,
       0,
@@ -620,19 +620,198 @@
       "number": 4,
       "title": "Short Fiction II",
       "period": "Multiple-choice weighting 42–49% with Units 1 and 7",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Read Hawthorne, Poe, Maupassant, and Woolf. Find what divides two people, how a place makes a mood, and what a narrator lets slip.",
+      "quizzes": [
+        {
+          "id": "lit-4-practice",
+          "courseId": "lit",
+          "unitId": "lit-4",
+          "title": "Unit 4 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lit-4-1",
+              "questionIds": [
+                "lit-4-1-q04"
+              ]
+            },
+            {
+              "topicId": "lit-4-2",
+              "questionIds": [
+                "lit-4-2-q04"
+              ]
+            },
+            {
+              "topicId": "lit-4-3",
+              "questionIds": [
+                "lit-4-3-q04"
+              ]
+            },
+            {
+              "topicId": "lit-4-4",
+              "questionIds": [
+                "lit-4-4-q04"
+              ]
+            },
+            {
+              "topicId": "lit-4-5",
+              "questionIds": [
+                "lit-4-5-q04"
+              ]
+            },
+            {
+              "topicId": "lit-4-1",
+              "questionIds": [
+                "lit-4-1-q06"
+              ]
+            },
+            {
+              "topicId": "lit-4-2",
+              "questionIds": [
+                "lit-4-2-q06"
+              ]
+            },
+            {
+              "topicId": "lit-4-3",
+              "questionIds": [
+                "lit-4-3-q06"
+              ]
+            },
+            {
+              "topicId": "lit-4-4",
+              "questionIds": [
+                "lit-4-4-q06"
+              ]
+            },
+            {
+              "topicId": "lit-4-5",
+              "questionIds": [
+                "lit-4-5-q06"
+              ]
+            },
+            {
+              "topicId": "lit-4-1",
+              "questionIds": [
+                "lit-4-1-q08"
+              ]
+            },
+            {
+              "topicId": "lit-4-2",
+              "questionIds": [
+                "lit-4-2-q08"
+              ]
+            },
+            {
+              "topicId": "lit-4-3",
+              "questionIds": [
+                "lit-4-3-q08"
+              ]
+            },
+            {
+              "topicId": "lit-4-4",
+              "questionIds": [
+                "lit-4-4-q08"
+              ]
+            },
+            {
+              "topicId": "lit-4-5",
+              "questionIds": [
+                "lit-4-5-q08"
+              ]
+            },
+            {
+              "topicId": "lit-4-1",
+              "questionIds": [
+                "lit-4-1-q10"
+              ]
+            },
+            {
+              "topicId": "lit-4-2",
+              "questionIds": [
+                "lit-4-2-q10"
+              ]
+            },
+            {
+              "topicId": "lit-4-3",
+              "questionIds": [
+                "lit-4-3-q10"
+              ]
+            },
+            {
+              "topicId": "lit-4-4",
+              "questionIds": [
+                "lit-4-4-q10"
+              ]
+            },
+            {
+              "topicId": "lit-4-5",
+              "questionIds": [
+                "lit-4-5-q10"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "lit-4-1-quiz",
+          "title": "Protagonist and Antagonist topic quiz"
+        },
+        {
+          "id": "lit-4-2-quiz",
+          "title": "Mood and Place topic quiz"
+        },
+        {
+          "id": "lit-4-3-quiz",
+          "title": "Patterns and Contrasts topic quiz"
+        },
+        {
+          "id": "lit-4-4-quiz",
+          "title": "How Close Is the Narrator? topic quiz"
+        },
+        {
+          "id": "lit-4-5-quiz",
+          "title": "A Thesis That Leads Somewhere topic quiz"
+        }
+      ],
+      "topicCount": 5,
+      "firstTopic": {
+        "id": "lit-4-1",
+        "courseId": "lit",
+        "unitId": "lit-4",
+        "order": 1,
+        "code": "4.1",
+        "title": "Protagonist and Antagonist",
+        "period": "Unit 4",
+        "status": "ready",
+        "summary": "A man loves his wife and cannot stand a mark on her cheek. Who is the enemy in this story?"
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "lit-4-frq-1",
+          "title": "Ten years of water",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lit-4-frq-2",
+          "title": "The mark on the wall",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

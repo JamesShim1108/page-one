@@ -334,6 +334,26 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["dewey-school.txt"],
     label: "Project Gutenberg #53910 (John Dewey, The School and Society, 1899)",
   },
+  "hawthorne-birthmark-": {
+    files: ["hawthorne-mosses.txt"],
+    label: "Project Gutenberg #512 (Hawthorne, Mosses from an Old Manse)",
+  },
+  "poe-usher-": {
+    files: ["poe-usher.txt"],
+    label: "Project Gutenberg #932 (Poe, The Fall of the House of Usher)",
+  },
+  "poe-tell-tale-": {
+    files: ["poe-works-2.txt"],
+    label: "Project Gutenberg #2148 (The Works of Edgar Allan Poe, Volume 2)",
+  },
+  "maupassant-necklace-": {
+    files: ["maupassant-stories.txt"],
+    label: "Project Gutenberg #3090 (Maupassant, Original Short Stories)",
+  },
+  "woolf-mark-": {
+    files: ["woolf-monday.txt"],
+    label: "Project Gutenberg #29220 (Virginia Woolf, Monday or Tuesday)",
+  },
   "walden-": {
     files: ["thoreau-walden.txt"],
     label:

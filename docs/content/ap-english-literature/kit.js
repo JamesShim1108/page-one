@@ -25,6 +25,11 @@ const kit = courseKit({
     3.3: "Setting as a World",
     3.4: "Events and Conflicts",
     3.5: "Writing About a Whole Work",
+    4.1: "Protagonist and Antagonist",
+    4.2: "Mood and Place",
+    4.3: "Patterns and Contrasts",
+    4.4: "How Close Is the Narrator?",
+    4.5: "A Thesis That Leads Somewhere",
   },
   frqStyle: {
     exam: "AP English Literature",

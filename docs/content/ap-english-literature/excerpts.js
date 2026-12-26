@@ -460,4 +460,101 @@ export const excerpts = {
     text: "Nora (shaking her head). You have never loved me. You have only thought it pleasant to be in love with me.\n\nHelmer. Nora, what do I hear you saying?\n\nNora. It is perfectly true, Torvald. When I was at home with papa, he told me his opinion about everything, and so I had the same opinions; and if I differed from him I concealed the fact, because he would not have liked it. He called me his doll-child, and he played with me just as I used to play with my dolls. . . .\n\nNora. No, only merry. And you have always been so kind to me. But our home has been nothing but a playroom. I have been your doll-wife, just as at home I was papa's doll-child; and here the children have been my dolls. I thought it great fun when you played with me, just as they thought it great fun when I played with them. That is what our marriage has been, Torvald. . . .\n\nHelmer. There is some truth in what you say--exaggerated and strained as your view of it is. But for the future it shall be different. Playtime shall be over, and lesson-time shall begin.\n\nNora. Whose lessons? Mine, or the children's?\n\nHelmer. Both yours and the children's, my darling Nora.\n\nNora. Alas, Torvald, you are not the man to educate me into being a proper wife for you.\n\nHelmer. And you can say that!\n\nNora. And I--how am I fitted to bring up the children?\n\nHelmer. Nora!\n\nNora. Didn't you say so yourself a little while ago--that you dare not trust me to bring them up?\n\nHelmer. In a moment of anger! Why do you pay any heed to that?\n\nNora. Indeed, you were perfectly right. I am not fit for the task. There is another task I must undertake first. I must try and educate myself--you are not the man to help me in that. I must do that for myself. And that is why I am going to leave you now.",
     note: "“Papa” is Nora’s father. “Concealed” means hid.",
   },
+  birthmarkAsk: {
+    id: "hawthorne-birthmark-ask",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 4: Short Fiction II",
+    ced_review: "pending",
+    attribution:
+      "Nathaniel Hawthorne, from “The Birthmark,” 1843. Aylmer, a brilliant scientist, has just married Georgiana. She has a small red mark on her cheek, in the shape of a tiny hand.",
+    citation:
+      "Nathaniel Hawthorne, “The Birthmark” (1843), in Mosses from an Old Manse. Project Gutenberg eBook #512.",
+    text: "One day, very soon after their marriage, Aylmer sat gazing at his wife with a trouble in his countenance that grew stronger until he spoke.\n\n“Georgiana,” said he, “has it never occurred to you that the mark upon your cheek might be removed?”\n\n“No, indeed,” said she, smiling; but perceiving the seriousness of his manner, she blushed deeply. “To tell you the truth it has been so often called a charm that I was simple enough to imagine it might be so.”\n\n“Ah, upon another face perhaps it might,” replied her husband; “but never on yours. No, dearest Georgiana, you came so nearly perfect from the hand of Nature that this slightest possible defect, which we hesitate whether to term a defect or a beauty, shocks me, as being the visible mark of earthly imperfection.”\n\n“Shocks you, my husband!” cried Georgiana, deeply hurt; at first reddening with momentary anger, but then bursting into tears. “Then why did you take me from my mother’s side? You cannot love what shocks you!”",
+    note: "“Countenance” means face. “Simple” here means easily fooled. A “defect” is a fault.",
+  },
+  birthmarkEnd: {
+    id: "hawthorne-birthmark-end",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 4: Short Fiction II",
+    ced_review: "pending",
+    attribution:
+      "Nathaniel Hawthorne, from the end of “The Birthmark,” 1843. Georgiana has drunk a liquid that her husband made in order to remove the mark. It has almost faded.",
+    citation:
+      "Nathaniel Hawthorne, “The Birthmark” (1843), in Mosses from an Old Manse. Project Gutenberg eBook #512.",
+    text: "“My poor Aylmer!” murmured she.\n\n“Poor? Nay, richest, happiest, most favored!” exclaimed he. “My peerless bride, it is successful! You are perfect!”\n\n“My poor Aylmer,” she repeated, with a more than human tenderness, “you have aimed loftily; you have done nobly. Do not repent that with so high and pure a feeling, you have rejected the best the earth could offer. Aylmer, dearest Aylmer, I am dying!”\n\nAlas! it was too true! . . . As the last crimson tint of the birthmark—that sole token of human imperfection—faded from her cheek, the parting breath of the now perfect woman passed into the atmosphere, and her soul, lingering a moment near her husband, took its heavenward flight.",
+    note: "“Peerless” means having no equal. “Loftily” means high. “Repent” means feel sorry. A “token” is a sign.",
+  },
+  usherHouse: {
+    id: "poe-usher-house",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 4: Short Fiction II",
+    ced_review: "pending",
+    attribution:
+      "Edgar Allan Poe, the opening of “The Fall of the House of Usher,” 1839. The narrator is on his way to visit an old friend who has fallen ill.",
+    citation:
+      "Edgar Allan Poe, “The Fall of the House of Usher” (1839). Project Gutenberg eBook #932.",
+    text: "During the whole of a dull, dark, and soundless day in the autumn of the year, when the clouds hung oppressively low in the heavens, I had been passing alone, on horseback, through a singularly dreary tract of country; and at length found myself, as the shades of the evening drew on, within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse of the building, a sense of insufferable gloom pervaded my spirit. I say insufferable; for the feeling was unrelieved by any of that half-pleasureable, because poetic, sentiment, with which the mind usually receives even the sternest natural images of the desolate or terrible. I looked upon the scene before me—upon the mere house, and the simple landscape features of the domain—upon the bleak walls—upon the vacant eye-like windows—upon a few rank sedges—and upon a few white trunks of decayed trees—with an utter depression of soul . . . What was it—I paused to think—what was it that so unnerved me in the contemplation of the House of Usher? It was a mystery all insoluble; nor could I grapple with the shadowy fancies that crowded upon me as I pondered. I was forced to fall back upon the unsatisfactory conclusion, that while, beyond doubt, there are combinations of very simple natural objects which have the power of thus affecting us, still the analysis of this power lies among considerations beyond our depth. It was possible, I reflected, that a mere different arrangement of the particulars of the scene, of the details of the picture, would be sufficient to modify, or perhaps to annihilate its capacity for sorrowful impression",
+    note: "“Insufferable” means too much to bear. “Pervaded” means spread all through. “Rank sedges” are coarse, overgrown marsh plants. “Insoluble” means impossible to solve. “Annihilate” means destroy completely.",
+  },
+  necklaceDinner: {
+    id: "maupassant-necklace-dinner",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story, translated from French",
+    source: "CED Unit 4: Short Fiction II",
+    ced_review: "pending",
+    attribution:
+      "Guy de Maupassant, from the opening of “The Diamond Necklace,” 1884. Mathilde is the wife of a clerk in a government office in Paris.",
+    citation:
+      "Guy de Maupassant, “The Diamond Necklace” (1884), in Original Short Stories, translated by A. M. C. McMaster, A. E. Henderson, and others. Project Gutenberg eBook #3090.",
+    text: "Mathilde suffered ceaselessly, feeling herself born to enjoy all delicacies and all luxuries. She was distressed at the poverty of her dwelling, at the bareness of the walls, at the shabby chairs, the ugliness of the curtains. All those things, of which another woman of her rank would never even have been conscious, tortured her and made her angry. . . .\n\nWhen she sat down to dinner, before the round table covered with a tablecloth in use three days, opposite her husband, who uncovered the soup tureen and declared with a delighted air, “Ah, the good soup! I don't know anything better than that,” she thought of dainty dinners, of shining silverware, of tapestry that peopled the walls with ancient personages and with strange birds flying in the midst of a fairy forest; and she thought of delicious dishes served on marvellous plates and of the whispered gallantries to which you listen with a sphinxlike smile while you are eating the pink meat of a trout or the wings of a quail.\n\nShe had no gowns, no jewels, nothing. And she loved nothing but that. She felt made for that.",
+    note: "A “tureen” is a deep serving bowl. “Gallantries” are flattering remarks. “Sphinxlike” means mysterious.",
+  },
+  necklaceAfter: {
+    id: "maupassant-necklace-after",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story, translated from French",
+    source: "CED Unit 4: Short Fiction II",
+    ced_review: "pending",
+    attribution:
+      "Guy de Maupassant, from “The Diamond Necklace,” 1884. Mathilde borrowed a diamond necklace from a rich friend, wore it to a ball, and lost it. She and her husband borrowed money and secretly replaced it. Now they must pay the money back.",
+    citation:
+      "Guy de Maupassant, “The Diamond Necklace” (1884), in Original Short Stories, translated by A. M. C. McMaster, A. E. Henderson, and others. Project Gutenberg eBook #3090.",
+    text: "She came to know what heavy housework meant and the odious cares of the kitchen. She washed the dishes, using her dainty fingers and rosy nails on greasy pots and pans. She washed the soiled linen, the shirts and the dishcloths, which she dried upon a line; she carried the slops down to the street every morning and carried up the water, stopping for breath at every landing. And dressed like a woman of the people, she went to the fruiterer, the grocer, the butcher, a basket on her arm, bargaining, meeting with impertinence, defending her miserable money, sou by sou. . . .\n\nThis life lasted ten years. . . .\n\nMadame Loisel looked old now. She had become the woman of impoverished households—strong and hard and rough. With frowsy hair, skirts askew and red hands, she talked loud while washing the floor with great swishes of water. But sometimes, when her husband was at the office, she sat down near the window and she thought of that gay evening of long ago, of that ball where she had been so beautiful and so admired.\n\nWhat would have happened if she had not lost that necklace? Who knows? who knows? How strange and changeful is life! How small a thing is needed to make or ruin us!",
+    note: "“Odious” means hateful. “Slops” are dirty water. A “sou” was a coin of small value. “Impertinence” is rude behavior. “Frowsy” means untidy. Madame Loisel is Mathilde.",
+  },
+  tellTale: {
+    id: "poe-tell-tale-opening",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 4: Short Fiction II",
+    ced_review: "pending",
+    attribution:
+      "Edgar Allan Poe, the opening of “The Tell-Tale Heart,” 1843. The narrator is explaining a murder that he has committed.",
+    citation:
+      "Edgar Allan Poe, “The Tell-Tale Heart” (1843), in The Works of Edgar Allan Poe, Volume 2. Project Gutenberg eBook #2148.",
+    text: "True!—nervous—very, very dreadfully nervous I had been and am; but why will you say that I am mad? The disease had sharpened my senses—not destroyed—not dulled them. Above all was the sense of hearing acute. I heard all things in the heaven and in the earth. I heard many things in hell. How, then, am I mad? Hearken! and observe how healthily—how calmly I can tell you the whole story.\n\nIt is impossible to say how first the idea entered my brain; but once conceived, it haunted me day and night. Object there was none. Passion there was none. I loved the old man. He had never wronged me. He had never given me insult. For his gold I had no desire. I think it was his eye! yes, it was this! He had the eye of a vulture—a pale blue eye, with a film over it.",
+    note: "“Mad” here means insane. “Acute” means sharp. “Hearken” means listen. “Object” here means purpose.",
+  },
+  woolfMark: {
+    id: "woolf-mark-opening",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 4: Short Fiction II",
+    ced_review: "pending",
+    attribution: "Virginia Woolf, from the opening of “The Mark on the Wall,” 1917",
+    citation:
+      "Virginia Woolf, “The Mark on the Wall,” in Monday or Tuesday (1921). Project Gutenberg eBook #29220.",
+    text: "Perhaps it was the middle of January in the present year that I first looked up and saw the mark on the wall. . . . I looked up through the smoke of my cigarette and my eye lodged for a moment upon the burning coals, and that old fancy of the crimson flag flapping from the castle tower came into my mind, and I thought of the cavalcade of red knights riding up the side of the black rock. Rather to my relief the sight of the mark interrupted the fancy, for it is an old fancy, an automatic fancy, made as a child perhaps. The mark was a small round mark, black upon the white wall, about six or seven inches above the mantelpiece.\n\nHow readily our thoughts swarm upon a new object, lifting it a little way, as ants carry a blade of straw so feverishly, and then leave it.... If that mark was made by a nail, it can't have been for a picture, it must have been for a miniature . . . But as for that mark, I'm not sure about it; I don't believe it was made by a nail after all; it's too big, too round, for that. I might get up, but if I got up and looked at it, ten to one I shouldn't be able to say for certain; because once a thing's done, no one ever knows how it happened.",
+    note: "A “fancy” is a picture in the mind. A “cavalcade” is a line of riders. A “miniature” is a very small portrait.",
+  },
 };
