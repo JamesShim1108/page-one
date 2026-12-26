@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("3.4", [
+  question(
+    "vertical",
+    1,
+    "easy",
+    "What does the long-run aggregate supply curve show?",
+    [
+      ["That output rises when prices rise", "This describes SRAS."],
+      ["That output does not depend on the price level in the long run", null],
+      [
+        "That unemployment is zero in the long run",
+        "At full employment, the natural rate remains.",
+      ],
+      [
+        "That prices never change in the long run",
+        "Prices can be at any level along the line.",
+      ],
+    ],
+    "D",
+    "When wages and prices have fully adjusted, output is set by resources and technology.",
+    "Look at the shape of the line.",
+  ),
+  question(
+    "vertical",
+    1,
+    "easy",
+    "At which level of output does LRAS stand?",
+    [
+      ["The output of the current year", "Actual output can be above or below LRAS."],
+      [
+        "The highest output ever reached",
+        "An economy can go above its potential for a while.",
+      ],
+      ["The output at which prices are lowest", "LRAS does not depend on prices."],
+      ["The output at full employment", null],
+    ],
+    "A",
+    "LRAS is at potential output, where unemployment is at its natural rate.",
+    "Which rate of unemployment goes with LRAS?",
+  ),
+  question(
+    "ppc",
+    2,
+    "easy",
+    "Which other model shows the same limit as LRAS?",
+    [
+      ["The PPC", null],
+      ["The demand curve for one good", "This shows what buyers want."],
+      ["The consumer price index", "This is a measure of prices."],
+      ["The circular flow diagram", "This shows how spending and income move."],
+    ],
+    "C",
+    "Both show the most that an economy can keep producing with all of its resources.",
+    "Where else have you seen “the most that an economy can make”?",
+  ),
+  question(
+    "ppc",
+    3,
+    "medium",
+    "Which event shifts LRAS to the right?",
+    [
+      ["A rise in consumer spending", "This shifts AD."],
+      ["A fall in the price level", "LRAS does not depend on the price level."],
+      ["A rise in the skills of workers", null],
+      [
+        "A drop in the price of oil that does not last",
+        "A change that does not last shifts SRAS only.",
+      ],
+    ],
+    "A",
+    "Better skills raise what the country can produce with full employment.",
+    "Which one raises the country’s capacity?",
+  ),
+  question(
+    "vertical",
+    2,
+    "medium",
+    "Why do firms not produce more in the long run when the price level doubles?",
+    [
+      ["The government limits their output.", "No such rule is needed."],
+      ["They have run out of buyers.", "The question is about supply."],
+      ["They forget to raise their prices.", "Prices have doubled."],
+      ["Their costs have doubled too.", null],
+    ],
+    "B",
+    "With prices and costs up by the same share, producing more brings no extra gain.",
+    "What has had time to adjust?",
+  ),
+  question(
+    "ppc",
+    4,
+    "medium",
+    "An economy’s PPC shifts outward. What happens on its AD–AS graph?",
+    [
+      ["AD shifts right, and LRAS stays.", "The PPC shows capacity and not spending."],
+      ["LRAS shifts to the right.", null],
+      ["SRAS shifts left, and LRAS stays.", "More capacity does not raise costs."],
+      ["LRAS becomes flatter.", "It stays vertical."],
+    ],
+    "A",
+    "An outward shift of the PPC is growth in capacity, and LRAS shows capacity.",
+    "Which curve shows what the economy is able to make?",
+  ),
+  question(
+    "ppc",
+    3,
+    "medium",
+    "A long war destroys many of a country’s factories and roads. What happens?",
+    [
+      ["Only AD shifts left.", "The country has lost capital, so its capacity is lower."],
+      [
+        "LRAS shifts right as the country rebuilds.",
+        "Rebuilding may do this later, but the war itself takes capital away.",
+      ],
+      ["LRAS shifts left, because there is less capital.", null],
+      [
+        "Nothing shifts, and output falls along LRAS.",
+        "LRAS is vertical, so output cannot fall along it.",
+      ],
+    ],
+    "D",
+    "With less capital, full-employment output is lower.",
+    "What happened to the country’s resources?",
+  ),
+  question(
+    "vertical",
+    2,
+    "hard",
+    "Output is above full employment this year. Does this mean that LRAS was drawn in the wrong place?",
+    [
+      ["No, because people can work overtime for a while.", null],
+      [
+        "Yes, because LRAS moves to wherever output is.",
+        "LRAS moves only when capacity changes.",
+      ],
+      [
+        "No, because LRAS shows the lowest output possible.",
+        "Output can also fall below it.",
+      ],
+      ["Yes, because output can never be to the right of LRAS.", "It can, for a time."],
+    ],
+    "D",
+    "LRAS is what an economy can keep up. Long hours and skipped repairs can push output past it, but not for good.",
+    "Is LRAS a wall, or a level that can be kept up?",
+  ),
+]);

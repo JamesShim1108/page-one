@@ -1,0 +1,659 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "macro",
+    "title": "AP Macroeconomics",
+    "shortTitle": "AP Macroeconomics",
+    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "status": "ready",
+    "period": "Markets, money, and policy",
+    "subject": "Social sciences",
+    "order": 16,
+    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "macro-1",
+    "courseId": "macro",
+    "number": 1,
+    "title": "Basic Economic Concepts",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Scarcity, trade, and the market graph that every later unit redraws with new labels.",
+    "quizzes": [
+      {
+        "id": "macro-1-practice",
+        "courseId": "macro",
+        "unitId": "macro-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "macro-1-1-quiz",
+        "title": "Scarcity topic quiz"
+      },
+      {
+        "id": "macro-1-2-quiz",
+        "title": "Opportunity Cost and the Production Possibilities Curve (PPC) topic quiz"
+      },
+      {
+        "id": "macro-1-3-quiz",
+        "title": "Comparative Advantage and Gains from Trade topic quiz"
+      },
+      {
+        "id": "macro-1-4-quiz",
+        "title": "Demand topic quiz"
+      },
+      {
+        "id": "macro-1-5-quiz",
+        "title": "Supply topic quiz"
+      },
+      {
+        "id": "macro-1-6-quiz",
+        "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "macro-1-1",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scarcity",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "You can have almost anything. You cannot have everything. Economics starts there."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "macro-1-frq-1",
+        "title": "An island with two goods",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "macro-1-frq-2",
+        "title": "Two neighbors trade",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "macro-1-4",
+    "courseId": "macro",
+    "unitId": "macro-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Demand",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "When the price falls, people buy more. When anything else changes, the whole curve moves."
+  },
+  "framework": null,
+  "contentRevision": "b37cf49c14bf1cf7",
+  "questions": [
+    {
+      "id": "macro-1-4-q01",
+      "topicId": "macro-1-4",
+      "concept": "law",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "What does the law of demand say?",
+      "choices": [
+        "When income rises, people buy more.",
+        "When the price rises, people buy less.",
+        "When demand rises, the price rises.",
+        "When the price rises, sellers offer more."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Other things being equal, price and quantity demanded move in opposite directions.",
+      "choiceExplanations": [
+        "This is about income, and it is not true of every good.",
+        "Other things being equal, price and quantity demanded move in opposite directions.",
+        "This describes a change in equilibrium.",
+        "This is the law of supply."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which two things does a demand curve relate?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "macro-1-4-q02",
+      "topicId": "macro-1-4",
+      "concept": "determinants",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "Peanut butter and jelly are often eaten together. What are they?",
+      "choices": [
+        "Substitutes",
+        "Inferior goods",
+        "Inputs",
+        "Complements"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Complements are used together, so when one costs more, people want less of the other.",
+      "choiceExplanations": [
+        "You would use a substitute in place of the other good.",
+        "This word is about how demand responds to income.",
+        "An input is used to make another good for sale.",
+        "Complements are used together, so when one costs more, people want less of the other."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Do people buy one in place of the other, or with it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "macro-1-4-q03",
+      "topicId": "macro-1-4",
+      "concept": "shift",
+      "difficulty": "easy",
+      "skill": "graphing-and-visuals",
+      "prompt": "The price of oranges falls. What happens in the market for oranges?",
+      "choices": [
+        "Quantity demanded rises along the same curve.",
+        "The demand curve shifts to the left.",
+        "Quantity demanded falls.",
+        "The demand curve shifts to the right."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A change in the good’s own price is a move along the demand curve.",
+      "choiceExplanations": [
+        "A change in the good’s own price is a move along the demand curve.",
+        "Nothing except price has changed.",
+        "At a lower price, people want more.",
+        "The good’s own price does not shift its curve."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Is price one of the determinants of demand?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Graphing and visuals",
+      "skillCode": "4"
+    },
+    {
+      "id": "macro-1-4-q04",
+      "topicId": "macro-1-4",
+      "concept": "shift",
+      "difficulty": "medium",
+      "skill": "graphing-and-visuals",
+      "prompt": "Which event could cause the move from A to C?",
+      "choices": [
+        "A lower price for bicycles",
+        "A higher price for bicycles",
+        "A higher price for gasoline",
+        "A new factory that makes bicycles more cheaply"
+      ],
+      "correctAnswer": 2,
+      "explanation": "C is on a new curve to the right. Bicycles can take the place of driving, so expensive gasoline raises the demand for them.",
+      "choiceExplanations": [
+        "This would move people from A to B.",
+        "This would move them up along D₁.",
+        "C is on a new curve to the right. Bicycles can take the place of driving, so expensive gasoline raises the demand for them.",
+        "This shifts supply."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The price of bicycles is the same at A and at C.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The market for bicycles",
+          "alt": "Two downward-sloping demand curves. D₂ is to the right of D₁. Points A and B are both on D₁, with B lower and farther right. Point C is on D₂ at the same price as A.",
+          "window": {
+            "x": [
+              0,
+              10
+            ],
+            "y": [
+              0,
+              10
+            ]
+          },
+          "ticks": {
+            "x": [
+              {
+                "at": 10,
+                "label": ""
+              }
+            ],
+            "y": [
+              {
+                "at": 10,
+                "label": ""
+              }
+            ]
+          },
+          "grid": false,
+          "axisLabels": {
+            "x": "Bicycles",
+            "y": "Price"
+          },
+          "height": 300,
+          "functions": [
+            {
+              "expr": "8 - x",
+              "domain": [
+                0.8,
+                6.3
+              ],
+              "label": "D₁",
+              "labelAt": 6.3,
+              "labelPosition": "ne"
+            },
+            {
+              "expr": "11 - x",
+              "domain": [
+                2,
+                8.8
+              ],
+              "label": "D₂",
+              "labelAt": 8.8,
+              "labelPosition": "ne",
+              "color": 2
+            },
+            {
+              "expr": "5.5 + 0x",
+              "domain": [
+                0,
+                9
+              ],
+              "label": "pa",
+              "labelAt": 9,
+              "labelPosition": "n",
+              "color": 4
+            },
+            {
+              "expr": "3 + 0x",
+              "domain": [
+                0,
+                9
+              ],
+              "label": "pb",
+              "labelAt": 9,
+              "labelPosition": "n",
+              "color": 4
+            }
+          ],
+          "segments": [],
+          "points": [
+            {
+              "at": [
+                2.5,
+                5.5
+              ],
+              "label": "A",
+              "position": "sw"
+            },
+            {
+              "at": [
+                5,
+                3
+              ],
+              "label": "B",
+              "position": "sw"
+            },
+            {
+              "at": [
+                5.5,
+                5.5
+              ],
+              "label": "C",
+              "position": "e"
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Graphing and visuals",
+      "skillCode": "4"
+    },
+    {
+      "id": "macro-1-4-q05",
+      "topicId": "macro-1-4",
+      "concept": "determinants",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "Incomes fall during a recession, and stores sell more instant noodles at the same price. What does this show?",
+      "choices": [
+        "Instant noodles are a normal good.",
+        "The law of demand does not hold for noodles.",
+        "Noodles and income are complements.",
+        "Instant noodles are an inferior good."
+      ],
+      "correctAnswer": 3,
+      "explanation": "When income falls, the demand for an inferior good shifts to the right.",
+      "choiceExplanations": [
+        "People buy less of a normal good when they earn less.",
+        "The price has not changed.",
+        "Income is not a good.",
+        "When income falls, the demand for an inferior good shifts to the right."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Income went down, and demand went up.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "macro-1-4-q06",
+      "topicId": "macro-1-4",
+      "concept": "determinants",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "People expect the price of phones to drop a lot next month. What happens to the demand for phones today?",
+      "choices": [
+        "It shifts right, because phones will be a bargain.",
+        "It shifts left, because some people decide to wait.",
+        "Quantity demanded rises along the same curve.",
+        "It does not change until the price changes."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Expecting a lower price later makes people want less at today’s price.",
+      "choiceExplanations": [
+        "The bargain is next month, so people wait.",
+        "Expecting a lower price later makes people want less at today’s price.",
+        "Today’s price has not moved.",
+        "Expectations shift demand now."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Would you buy a phone today?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "macro-1-4-q07",
+      "topicId": "macro-1-4",
+      "concept": "shift",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "Which sentence uses the terms correctly?",
+      "choices": [
+        "“The price fell, so demand rose.”",
+        "“Incomes rose, so quantity demanded shifted.”",
+        "“Incomes rose, so demand rose.”",
+        "“Demand fell because the price rose.”"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Income is a determinant of demand, so it shifts the whole curve. A change in price changes only the quantity demanded.",
+      "choiceExplanations": [
+        "A fall in price changes the quantity demanded.",
+        "Quantity demanded is a point, and a point does not shift the curve.",
+        "Income is a determinant of demand, so it shifts the whole curve. A change in price changes only the quantity demanded.",
+        "The price moves people along the curve."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Demand” is the curve, and “quantity demanded” is a point on it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "macro-1-4-q08",
+      "topicId": "macro-1-4",
+      "concept": "law",
+      "difficulty": "hard",
+      "skill": "interpretation",
+      "prompt": "The price of beef rises, and nothing else changes. Why do people buy less beef because of the income effect?",
+      "choices": [
+        "The same pay now buys less than it did.",
+        "People expect beef to cost even more.",
+        "Their employers pay them less.",
+        "Chicken now looks cheap beside beef."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A higher price cuts what an income can buy. People feel poorer and buy less, beef included.",
+      "choiceExplanations": [
+        "A higher price cuts what an income can buy. People feel poorer and buy less, beef included.",
+        "This is a change in expectations.",
+        "Wages have not changed.",
+        "This is the substitution effect."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which reason is about what your paycheck can buy?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "macro-1-4-quick",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "topicId": "macro-1-4",
+      "title": "Topic 1.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "macro-1-4-q01",
+        "macro-1-4-q02",
+        "macro-1-4-q03"
+      ]
+    },
+    {
+      "id": "macro-1-4-quiz",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "topicId": "macro-1-4",
+      "title": "Demand topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "macro-1-4-q04",
+        "macro-1-4-q05",
+        "macro-1-4-q06",
+        "macro-1-4-q07",
+        "macro-1-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "law": {
+      "id": "law",
+      "title": "The law of demand",
+      "section": "law",
+      "topicId": "macro-1-4"
+    },
+    "shift": {
+      "id": "shift",
+      "title": "Slide or shift?",
+      "section": "shift",
+      "topicId": "macro-1-4"
+    },
+    "determinants": {
+      "id": "determinants",
+      "title": "What shifts demand",
+      "section": "determinants",
+      "topicId": "macro-1-4"
+    }
+  },
+  "assets": {}
+}

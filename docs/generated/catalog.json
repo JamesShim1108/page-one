@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "e210e7fb5955bcbf",
+  "revision": "17a55bfa133c9b0c",
   "courses": [
     {
       "schemaVersion": 1,
@@ -1043,6 +1043,77 @@
       "indexPath": "lit/index.json",
       "routesPath": "lit/routes.json",
       "customPracticePath": "lit/custom-practice.json"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "macro",
+      "title": "AP Macroeconomics",
+      "shortTitle": "AP Macroeconomics",
+      "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+      "status": "ready",
+      "period": "Markets, money, and policy",
+      "subject": "Social sciences",
+      "order": 16,
+      "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act.",
+      "readyTopicCount": 42,
+      "questionCount": 336,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "previewTopics": [
+        {
+          "id": "macro-1-1",
+          "courseId": "macro",
+          "unitId": "macro-1",
+          "order": 1,
+          "code": "1.1",
+          "title": "Scarcity",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "You can have almost anything. You cannot have everything. Economics starts there."
+        },
+        {
+          "id": "macro-1-2",
+          "courseId": "macro",
+          "unitId": "macro-1",
+          "order": 2,
+          "code": "1.2",
+          "title": "Opportunity Cost and the Production Possibilities Curve (PPC)",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "One curve shows what an economy can do, what it is wasting, and what each choice costs."
+        },
+        {
+          "id": "macro-1-3",
+          "courseId": "macro",
+          "unitId": "macro-1",
+          "order": 3,
+          "code": "1.3",
+          "title": "Comparative Advantage and Gains from Trade",
+          "period": "Unit 1",
+          "status": "ready",
+          "summary": "One country can be better at making everything and still gain from trade."
+        }
+      ],
+      "firstTopic": {
+        "id": "macro-1-1",
+        "courseId": "macro",
+        "unitId": "macro-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Scarcity",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "You can have almost anything. You cannot have everything. Economics starts there."
+      },
+      "indexPath": "macro/index.json",
+      "routesPath": "macro/routes.json",
+      "customPracticePath": "macro/custom-practice.json"
     }
   ]
 }

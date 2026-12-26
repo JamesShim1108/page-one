@@ -1,0 +1,161 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const parts = stimulus(
+  table(
+    "One year in Dellia (billions of dollars, made up for practice)",
+    ["Item", "Amount"],
+    [
+      ["Consumption", "500"],
+      ["Purchases of new machines and buildings", "80"],
+      ["New homes", "30"],
+      ["Change in inventories", "10"],
+      ["Government purchases", "150"],
+      ["Social security payments", "60"],
+      ["Exports", "70"],
+      ["Imports", "90"],
+    ],
+  ),
+);
+
+export const bank = build("2.1", [
+  question(
+    "definition",
+    1,
+    "easy",
+    "What does GDP measure?",
+    [
+      [
+        "The money that a country’s government spends in a year",
+        "This is only one part of the spending in GDP.",
+      ],
+      ["The value of the final goods and services made within a country in a year", null],
+      [
+        "The wealth that a country’s people own",
+        "Wealth is what has been built up over many years.",
+      ],
+      [
+        "The value of everything sold in a country in a year",
+        "Used goods and intermediate goods are sold, and they are not counted.",
+      ],
+    ],
+    "D",
+    "GDP counts goods and services for their last user, made within the country during the period.",
+    "Which kind of good is counted, so that nothing is counted twice?",
+  ),
+  question(
+    "definition",
+    3,
+    "easy",
+    "Which of these is included in this year’s U.S. GDP?",
+    [
+      ["A family buys a ten-year-old house.", "The house was counted when it was built."],
+      [
+        "An investor buys $5,000 of stock.",
+        "Nothing is produced when stock changes hands.",
+      ],
+      [
+        "A bakery buys flour to make bread for sale.",
+        "Flour is an intermediate good here.",
+      ],
+      ["A dentist in Ohio cleans a patient’s teeth.", null],
+    ],
+    "A",
+    "It is a final service, produced this year, inside the country.",
+    "Which one is new, final, and made here?",
+  ),
+  question(
+    "flow",
+    1,
+    "easy",
+    "In the circular flow model, what do households sell to firms?",
+    [
+      ["Labor and capital", null],
+      ["Revenue", "Firms receive revenue when they sell."],
+      ["Tax payments to the state", "Taxes go to the government."],
+      ["Goods and services", "Firms sell these to households."],
+    ],
+    "C",
+    "Households supply the factors of production and receive wages, rent, interest, and profit.",
+    "What do you give an employer?",
+  ),
+  question(
+    "spending",
+    3,
+    "medium",
+    "What was Dellia’s GDP?",
+    [
+      ["$810 billion", "This adds the social security payments, which are transfers."],
+      ["$770 billion", "This adds imports and subtracts exports."],
+      ["$750 billion", null],
+      ["$740 billion", "This leaves out the change in inventories."],
+    ],
+    "A",
+    "C + I + G + Xn = 500 + (80 + 30 + 10) + 150 + (70 − 90) = 750.",
+    "Which item in the list is not a purchase of anything?",
+    parts,
+  ),
+  question(
+    "spending",
+    1,
+    "medium",
+    "What was investment in Dellia?",
+    [
+      ["$80 billion", "New homes and inventories are part of investment too."],
+      ["$110 billion", "The change in inventories is missing."],
+      ["$90 billion", "New homes are missing."],
+      ["$120 billion", null],
+    ],
+    "A",
+    "New capital, new homes, and the change in inventories: 80 + 30 + 10 = 120.",
+    "Three of the items belong to I.",
+    parts,
+  ),
+  question(
+    "value",
+    3,
+    "medium",
+    "A logger sells wood to a mill for $30. The mill sells boards to a carpenter for $70. The carpenter sells a table for $200. How much do these sales add to GDP?",
+    [
+      ["$300", "This adds all three prices and counts the wood three times."],
+      ["$200", null],
+      ["$230", "The wood is already in the price of the table."],
+      ["$130", "This is only what the carpenter adds."],
+    ],
+    "D",
+    "The values added are 30 + 40 + 130 = $200, the price of the final good.",
+    "Which sale is to the last user?",
+  ),
+  question(
+    "spending",
+    2,
+    "medium",
+    "Why are imports subtracted when GDP is calculated?",
+    [
+      ["They make a country poorer.", "GDP is a count, and not a judgment about trade."],
+      ["They are paid for in another currency.", "The currency is not the reason."],
+      ["They are in C, I, and G already.", null],
+      ["They are never used by consumers.", "Many of them are."],
+    ],
+    "D",
+    "Spending on imports is counted in the other parts, although they were not made in the country, so it has to be taken out to leave only domestic production.",
+    "In which part of GDP does a French cheese first appear?",
+  ),
+  question(
+    "definition",
+    3,
+    "hard",
+    "A car company makes $10 million worth of cars in December 2025 and sells them in January 2026. How do they enter GDP?",
+    [
+      ["They count in 2025 as investment in inventories.", null],
+      ["They count in both years, half in each.", "Nothing is split between years."],
+      ["They count in 2025 as consumption.", "No household bought them in 2025."],
+      [
+        "They count in 2026, because this is when they were sold.",
+        "GDP counts production, so what matters is when they were made.",
+      ],
+    ],
+    "D",
+    "Unsold goods are added to inventories in the year in which they are made. When they are sold in 2026, consumption rises and inventories fall, and the two cancel.",
+    "When were they produced?",
+  ),
+]);

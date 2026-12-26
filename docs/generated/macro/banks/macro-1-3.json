@@ -1,0 +1,664 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "macro",
+    "title": "AP Macroeconomics",
+    "shortTitle": "AP Macroeconomics",
+    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "status": "ready",
+    "period": "Markets, money, and policy",
+    "subject": "Social sciences",
+    "order": 16,
+    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "macro-1",
+    "courseId": "macro",
+    "number": 1,
+    "title": "Basic Economic Concepts",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Scarcity, trade, and the market graph that every later unit redraws with new labels.",
+    "quizzes": [
+      {
+        "id": "macro-1-practice",
+        "courseId": "macro",
+        "unitId": "macro-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "macro-1-1-quiz",
+        "title": "Scarcity topic quiz"
+      },
+      {
+        "id": "macro-1-2-quiz",
+        "title": "Opportunity Cost and the Production Possibilities Curve (PPC) topic quiz"
+      },
+      {
+        "id": "macro-1-3-quiz",
+        "title": "Comparative Advantage and Gains from Trade topic quiz"
+      },
+      {
+        "id": "macro-1-4-quiz",
+        "title": "Demand topic quiz"
+      },
+      {
+        "id": "macro-1-5-quiz",
+        "title": "Supply topic quiz"
+      },
+      {
+        "id": "macro-1-6-quiz",
+        "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "macro-1-1",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scarcity",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "You can have almost anything. You cannot have everything. Economics starts there."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "macro-1-frq-1",
+        "title": "An island with two goods",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "macro-1-frq-2",
+        "title": "Two neighbors trade",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "macro-1-3",
+    "courseId": "macro",
+    "unitId": "macro-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Comparative Advantage and Gains from Trade",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "One country can be better at making everything and still gain from trade."
+  },
+  "framework": null,
+  "contentRevision": "dee03058062aed9d",
+  "questions": [
+    {
+      "id": "macro-1-3-q01",
+      "topicId": "macro-1-3",
+      "concept": "advantage",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "What does it mean to have a comparative advantage in a good?",
+      "choices": [
+        "To make it at a higher quality",
+        "To make it at a lower opportunity cost",
+        "To sell it at a higher price than anyone else",
+        "To make more of it with the same resources"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A producer with a comparative advantage gives up less of other goods to make this one.",
+      "choiceExplanations": [
+        "Quality does not come into the definition.",
+        "A producer with a comparative advantage gives up less of other goods to make this one.",
+        "A comparative advantage is about cost.",
+        "This is an absolute advantage."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which word goes with “comparative”: more, or cheaper?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "macro-1-3-q02",
+      "topicId": "macro-1-3",
+      "concept": "advantage",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "Which country has the absolute advantage in wheat, and which in cloth?",
+      "choices": [
+        "Nor in wheat, and Sul in cloth",
+        "Sul in wheat, and Nor in cloth",
+        "Sul in both",
+        "Nor in both"
+      ],
+      "correctAnswer": 3,
+      "explanation": "With all of its resources, Nor makes more wheat (40 against 30) and more cloth (20 against 10).",
+      "choiceExplanations": [
+        "Compare 20 rolls with 10.",
+        "Compare 40 tons with 30.",
+        "Sul makes less of each good.",
+        "With all of its resources, Nor makes more wheat (40 against 30) and more cloth (20 against 10)."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the numbers in each column.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "What each country can make in a day with all of its resources",
+          "columns": [
+            "Country",
+            "Wheat (tons)",
+            "Cloth (rolls)"
+          ],
+          "rows": [
+            [
+              "Nor",
+              "40",
+              "20"
+            ],
+            [
+              "Sul",
+              "30",
+              "10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "macro-1-3-q03",
+      "topicId": "macro-1-3",
+      "concept": "gains",
+      "difficulty": "easy",
+      "skill": "interpretation",
+      "prompt": "Two countries specialize and trade. What does trade make possible for each of them?",
+      "choices": [
+        "To consume at a point outside its own PPC",
+        "To shift its PPC outward right away",
+        "To make both goods at no opportunity cost",
+        "To produce at a point outside its own PPC"
+      ],
+      "correctAnswer": 0,
+      "explanation": "By trading for what it makes at a high cost, a country can have more than it could make alone.",
+      "choiceExplanations": [
+        "By trading for what it makes at a high cost, a country can have more than it could make alone.",
+        "The curve depends on resources and technology.",
+        "Every choice still has a cost.",
+        "Trade does not change what a country can produce."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Produce or consume?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "macro-1-3-q04",
+      "topicId": "macro-1-3",
+      "concept": "calculate",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "What is Nor’s opportunity cost of one roll of cloth?",
+      "choices": [
+        "1/2 ton of wheat",
+        "20 tons of wheat",
+        "2 tons of wheat",
+        "3 tons of wheat"
+      ],
+      "correctAnswer": 2,
+      "explanation": "40 tons ÷ 20 rolls = 2 tons of wheat for each roll of cloth.",
+      "choiceExplanations": [
+        "This is the cost in cloth of one ton of wheat. Turn it over.",
+        "This subtracts. Divide.",
+        "40 tons ÷ 20 rolls = 2 tons of wheat for each roll of cloth.",
+        "This is Sul’s cost."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Wheat ÷ cloth.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "What each country can make in a day with all of its resources",
+          "columns": [
+            "Country",
+            "Wheat (tons)",
+            "Cloth (rolls)"
+          ],
+          "rows": [
+            [
+              "Nor",
+              "40",
+              "20"
+            ],
+            [
+              "Sul",
+              "30",
+              "10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "macro-1-3-q05",
+      "topicId": "macro-1-3",
+      "concept": "calculate",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "Which country should specialize in wheat, and why?",
+      "choices": [
+        "Nor, because it can grow more wheat",
+        "Nor, because one ton costs it 1/2 roll of cloth",
+        "Neither, because Nor is better at both",
+        "Sul, because one ton costs it 1/3 roll of cloth"
+      ],
+      "correctAnswer": 3,
+      "explanation": "One ton of wheat costs Nor 20/40 = 1/2 roll and Sul 10/30 = 1/3 roll. Sul gives up less.",
+      "choiceExplanations": [
+        "This is an absolute advantage, which does not decide trade.",
+        "Sul gives up only 1/3 of a roll.",
+        "Both can gain when their opportunity costs differ.",
+        "One ton of wheat costs Nor 20/40 = 1/2 roll and Sul 10/30 = 1/3 roll. Sul gives up less."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the cost of one ton of wheat in each country.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "What each country can make in a day with all of its resources",
+          "columns": [
+            "Country",
+            "Wheat (tons)",
+            "Cloth (rolls)"
+          ],
+          "rows": [
+            [
+              "Nor",
+              "40",
+              "20"
+            ],
+            [
+              "Sul",
+              "30",
+              "10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "macro-1-3-q06",
+      "topicId": "macro-1-3",
+      "concept": "gains",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "Which terms of trade would help both countries?",
+      "choices": [
+        "1 roll of cloth for 1.5 tons of wheat",
+        "1 roll of cloth for 2.5 tons of wheat",
+        "1 roll of cloth for 1 ton of wheat",
+        "1 roll of cloth for 4 tons of wheat"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A roll costs Nor 2 tons and costs Sul 3 tons, so any price between 2 and 3 tons helps both.",
+      "choiceExplanations": [
+        "Nor could get 2 tons by giving up a roll at home.",
+        "A roll costs Nor 2 tons and costs Sul 3 tons, so any price between 2 and 3 tons helps both.",
+        "This is below what Nor can get at home.",
+        "Sul could make its own roll for 3 tons."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The price must be between the two opportunity costs.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "What each country can make in a day with all of its resources",
+          "columns": [
+            "Country",
+            "Wheat (tons)",
+            "Cloth (rolls)"
+          ],
+          "rows": [
+            [
+              "Nor",
+              "40",
+              "20"
+            ],
+            [
+              "Sul",
+              "30",
+              "10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "macro-1-3-q07",
+      "topicId": "macro-1-3",
+      "concept": "calculate",
+      "difficulty": "hard",
+      "skill": "manipulation",
+      "prompt": "Who has the comparative advantage in chairs?",
+      "choices": [
+        "Ben, because he needs more hours for a chair",
+        "Ben, because he is slower at both",
+        "Ana, because a chair costs her 2 lamps and costs Ben 3",
+        "Ana, because she needs only 2 hours for a lamp"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In 4 hours, Ana could make 2 lamps. In 9 hours, Ben could make 3. Ana gives up fewer lamps for a chair.",
+      "choiceExplanations": [
+        "More hours mean fewer chairs.",
+        "Someone who is slower at both still has one comparative advantage, but it is not in chairs.",
+        "In 4 hours, Ana could make 2 lamps. In 9 hours, Ben could make 3. Ana gives up fewer lamps for a chair.",
+        "This is about lamps."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many lamps could each one make in the time for one chair?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Hours of work to make one unit",
+          "columns": [
+            "Worker",
+            "One chair",
+            "One lamp"
+          ],
+          "rows": [
+            [
+              "Ana",
+              "4",
+              "2"
+            ],
+            [
+              "Ben",
+              "9",
+              "3"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "macro-1-3-q08",
+      "topicId": "macro-1-3",
+      "concept": "gains",
+      "difficulty": "hard",
+      "skill": "interpretation",
+      "prompt": "Two countries have the same opportunity cost for each good. One of them can make twice as much of both. What does this mean for trade between them?",
+      "choices": [
+        "There is no gain from specializing, because the costs are equal.",
+        "Each one should specialize in the good that it likes best.",
+        "The smaller one gains, and the larger one loses.",
+        "The larger one should make both goods and sell them."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Gains from trade come from differences in opportunity cost. With equal costs, no price helps both.",
+      "choiceExplanations": [
+        "Gains from trade come from differences in opportunity cost. With equal costs, no price helps both.",
+        "Tastes do not create a gain from specializing.",
+        "Trade between willing partners does not work this way.",
+        "Being larger does not give it a lower opportunity cost."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What would the terms of trade have to be between?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "macro-1-3-quick",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "topicId": "macro-1-3",
+      "title": "Topic 1.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "macro-1-3-q01",
+        "macro-1-3-q02",
+        "macro-1-3-q03"
+      ]
+    },
+    {
+      "id": "macro-1-3-quiz",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "topicId": "macro-1-3",
+      "title": "Comparative Advantage and Gains from Trade topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "macro-1-3-q04",
+        "macro-1-3-q05",
+        "macro-1-3-q06",
+        "macro-1-3-q07",
+        "macro-1-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "advantage": {
+      "id": "advantage",
+      "title": "Two kinds of advantage",
+      "section": "advantage",
+      "topicId": "macro-1-3"
+    },
+    "calculate": {
+      "id": "calculate",
+      "title": "Find the comparative advantage",
+      "section": "calculate",
+      "topicId": "macro-1-3"
+    },
+    "gains": {
+      "id": "gains",
+      "title": "A price that helps both",
+      "section": "gains",
+      "topicId": "macro-1-3"
+    }
+  },
+  "assets": {}
+}

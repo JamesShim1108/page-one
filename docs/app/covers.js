@@ -299,6 +299,30 @@ function centralPlaces() {
   );
 }
 
+// Families of supply and demand lines. Each crossing is an equilibrium, and the marked
+// path follows the price as demand grows and then supply catches up.
+function markets() {
+  const gap = 33;
+  const at = (demand, supply) => [
+    120 + ((demand + supply) * gap) / 2,
+    206 - ((demand - supply) * gap) / 2,
+  ];
+  let lines = "";
+  let dots = "";
+  for (let k = -3; k <= 3; k += 1) {
+    lines += path([at(k, -3.6), at(k, 3.6)]);
+    lines += path([at(-3.6, k), at(3.6, k)]);
+    for (let j = -3; j <= 3; j += 1) dots += dot(...at(k, j), 2.4);
+  }
+  const route = [at(-2, -1), at(1, -1), at(1, 2)];
+  return (
+    line(lines, 1.1, 'opacity=".7"') +
+    dots +
+    accent(path(route), 3) +
+    route.map(([x, y]) => dot(x, y, 6, "var(--cover-accent)")).join("")
+  );
+}
+
 // A sentence diagram of "We hold these truths."
 function sentence() {
   const word = (x, y, text, turn = 0) =>
@@ -360,6 +384,7 @@ const COVERS = {
   bio: ["science", helix, "DNA, with ten base pairs to a turn"],
   gov: ["society", chamber, "The 435 voting seats of the House of Representatives"],
   hug: ["society", centralPlaces, "Market areas in central place theory"],
+  macro: ["society", markets, "Supply and demand: every crossing is an equilibrium"],
   lang: ["english", sentence, "“We hold these truths,” diagrammed"],
   lit: ["english", sonnet, "The beat of a sonnet: 14 lines of five iambs"],
 };

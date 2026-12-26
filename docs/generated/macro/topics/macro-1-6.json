@@ -1,0 +1,738 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "macro",
+    "title": "AP Macroeconomics",
+    "shortTitle": "AP Macroeconomics",
+    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "status": "ready",
+    "period": "Markets, money, and policy",
+    "subject": "Social sciences",
+    "order": 16,
+    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "macro-1",
+    "courseId": "macro",
+    "number": 1,
+    "title": "Basic Economic Concepts",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Scarcity, trade, and the market graph that every later unit redraws with new labels.",
+    "quizzes": [
+      {
+        "id": "macro-1-practice",
+        "courseId": "macro",
+        "unitId": "macro-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "macro-1-1-quiz",
+        "title": "Scarcity topic quiz"
+      },
+      {
+        "id": "macro-1-2-quiz",
+        "title": "Opportunity Cost and the Production Possibilities Curve (PPC) topic quiz"
+      },
+      {
+        "id": "macro-1-3-quiz",
+        "title": "Comparative Advantage and Gains from Trade topic quiz"
+      },
+      {
+        "id": "macro-1-4-quiz",
+        "title": "Demand topic quiz"
+      },
+      {
+        "id": "macro-1-5-quiz",
+        "title": "Supply topic quiz"
+      },
+      {
+        "id": "macro-1-6-quiz",
+        "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "macro-1-1",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scarcity",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "You can have almost anything. You cannot have everything. Economics starts there."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "macro-1-frq-1",
+        "title": "An island with two goods",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "macro-1-frq-2",
+        "title": "Two neighbors trade",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "macro-1-6",
+    "courseId": "macro",
+    "unitId": "macro-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Put the two curves together, and the market finds its own price."
+  },
+  "framework": null,
+  "contentRevision": "20393b58882c9bf4",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "macro-1-6",
+    "courseId": "macro",
+    "unitId": "macro-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the economics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "macro-1-6-equilibrium",
+        "topicId": "macro-1-6",
+        "term": "Equilibrium",
+        "definition": "The price and quantity at which quantity demanded equals quantity supplied."
+      },
+      {
+        "id": "macro-1-6-surplus",
+        "topicId": "macro-1-6",
+        "term": "Surplus",
+        "definition": "The amount by which quantity supplied is greater than quantity demanded, when the price is above equilibrium."
+      },
+      {
+        "id": "macro-1-6-shortage",
+        "topicId": "macro-1-6",
+        "term": "Shortage",
+        "definition": "The amount by which quantity demanded is greater than quantity supplied, when the price is below equilibrium."
+      },
+      {
+        "id": "macro-1-6-indeterminate",
+        "topicId": "macro-1-6",
+        "term": "Indeterminate",
+        "definition": "Not possible to know from the information given, as when two shifts push a price in opposite directions."
+      }
+    ],
+    "sections": [
+      {
+        "id": "balance",
+        "title": "Where the curves cross",
+        "conceptTitle": "Where the curves cross",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "The market for movie tickets. Move each curve, and watch the equilibrium.",
+            "alt": "A downward-sloping demand line and an upward-sloping supply line that cross at 70 tickets and a price of $9.",
+            "window": {
+              "x": [
+                0,
+                140
+              ],
+              "y": [
+                0,
+                18
+              ]
+            },
+            "ticks": {
+              "x": 20,
+              "y": 2
+            },
+            "axisLabels": {
+              "x": "Tickets each day",
+              "y": "Price ($)"
+            },
+            "height": 330,
+            "sliders": [
+              {
+                "name": "a",
+                "label": "Shift demand (tickets)",
+                "min": -30,
+                "max": 30,
+                "step": 10,
+                "value": 0
+              },
+              {
+                "name": "b",
+                "label": "Shift supply (tickets)",
+                "min": -30,
+                "max": 30,
+                "step": 10,
+                "value": 0
+              }
+            ],
+            "functions": [
+              {
+                "expr": "16 - 0.1(x - a)",
+                "domain": [
+                  5,
+                  135
+                ],
+                "label": "D",
+                "labelAt": 128,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "2 + 0.1(x - b)",
+                "domain": [
+                  5,
+                  135
+                ],
+                "label": "S",
+                "labelAt": 128,
+                "labelPosition": "nw",
+                "color": 2
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "70 + (a + b)/2",
+                  "9 + (a - b)/20"
+                ],
+                "label": "${9 + (a - b)/20}, {70 + (a + b)/2}",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "At $9, buyers want 70 tickets, and sellers offer 70. This is equilibrium. No one has a reason to change the price."
+          }
+        ],
+        "takeaway": "Quantity demanded = quantity supplied."
+      },
+      {
+        "id": "gaps",
+        "title": "Surplus and shortage",
+        "conceptTitle": "Surplus and shortage",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "The same market at three prices",
+            "columns": [
+              "Price",
+              "Quantity demanded",
+              "Quantity supplied",
+              "Result"
+            ],
+            "rows": [
+              [
+                "$12",
+                "40",
+                "100",
+                "Surplus of 60"
+              ],
+              [
+                "$9",
+                "70",
+                "70",
+                "Equilibrium"
+              ],
+              [
+                "$6",
+                "100",
+                "40",
+                "Shortage of 60"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "At $12, there is a surplus. Seats are empty, so theaters cut their prices. As the price falls, people buy more tickets, and theaters offer fewer, until the surplus is gone."
+          },
+          {
+            "type": "paragraph",
+            "text": "At $6, there is a shortage. The line goes around the block, and theaters see that they can charge more. The price rises until the shortage is gone."
+          },
+          {
+            "type": "order",
+            "title": "How does a surplus go away?",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "The price is above equilibrium.",
+              "Sellers offer more than buyers want.",
+              "Unsold goods pile up.",
+              "Sellers cut the price.",
+              "Quantity demanded rises, and quantity supplied falls.",
+              "The two are equal again."
+            ],
+            "why": "Notice that no curve shifted. The price moved along both curves."
+          }
+        ],
+        "takeaway": "Surplus: price falls. Shortage: price rises."
+      },
+      {
+        "id": "one",
+        "title": "When one curve shifts",
+        "conceptTitle": "When one curve shifts",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Four shifts to know by heart",
+            "columns": [
+              "Shift",
+              "Price",
+              "Quantity"
+            ],
+            "rows": [
+              [
+                "Demand right",
+                "Up",
+                "Up"
+              ],
+              [
+                "Demand left",
+                "Down",
+                "Down"
+              ],
+              [
+                "Supply right",
+                "Down",
+                "Up"
+              ],
+              [
+                "Supply left",
+                "Up",
+                "Down"
+              ]
+            ]
+          },
+          {
+            "type": "graph",
+            "caption": "Demand increases: price and quantity both rise",
+            "alt": "Supply slopes up. Demand shifts right from D₁ to D₂. The equilibrium moves up along the supply curve, from P₁ and Q₁ to P₂ and Q₂.",
+            "window": {
+              "x": [
+                0,
+                10
+              ],
+              "y": [
+                0,
+                10
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 3.5,
+                  "label": "Q₁"
+                },
+                {
+                  "at": 5.5,
+                  "label": "Q₂"
+                }
+              ],
+              "y": [
+                {
+                  "at": 3.5,
+                  "label": "P₁"
+                },
+                {
+                  "at": 5.5,
+                  "label": "P₂"
+                }
+              ]
+            },
+            "grid": false,
+            "axisLabels": {
+              "x": "Quantity",
+              "y": "Price"
+            },
+            "height": 300,
+            "functions": [
+              {
+                "expr": "0 + x",
+                "domain": [
+                  0.8,
+                  8.8
+                ],
+                "label": "S",
+                "labelAt": 8.8,
+                "labelPosition": "n"
+              },
+              {
+                "expr": "7 - x",
+                "domain": [
+                  0.8,
+                  5.3
+                ],
+                "label": "D₁",
+                "labelAt": 5.3,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "11 - x",
+                "domain": [
+                  2,
+                  8.8
+                ],
+                "label": "D₂",
+                "labelAt": 8.8,
+                "labelPosition": "ne",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  3.5,
+                  0
+                ],
+                "to": [
+                  3.5,
+                  3.5
+                ],
+                "dashed": true,
+                "color": 4
+              },
+              {
+                "from": [
+                  0,
+                  3.5
+                ],
+                "to": [
+                  3.5,
+                  3.5
+                ],
+                "dashed": true,
+                "color": 4
+              },
+              {
+                "from": [
+                  5.5,
+                  0
+                ],
+                "to": [
+                  5.5,
+                  5.5
+                ],
+                "dashed": true,
+                "color": 4
+              },
+              {
+                "from": [
+                  0,
+                  5.5
+                ],
+                "to": [
+                  5.5,
+                  5.5
+                ],
+                "dashed": true,
+                "color": 4
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  3.5,
+                  3.5
+                ],
+                "label": "",
+                "position": "e"
+              },
+              {
+                "at": [
+                  5.5,
+                  5.5
+                ],
+                "label": "",
+                "position": "e"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "After demand shifts, sellers respond to the higher price by moving along their own curve. Supply does not shift. Only one curve moves for each event."
+          },
+          {
+            "type": "sort",
+            "title": "Does the price go up or down?",
+            "prompt": "One curve shifts in the market for strawberries.",
+            "bins": [
+              "Price up, quantity up",
+              "Price down, quantity down",
+              "Price down, quantity up",
+              "Price up, quantity down"
+            ],
+            "items": [
+              {
+                "text": "A frost kills half of the plants.",
+                "bin": 3,
+                "why": "Supply shifts left."
+              },
+              {
+                "text": "A popular show makes strawberry cake the dessert of the year.",
+                "bin": 0,
+                "why": "Demand shifts right."
+              },
+              {
+                "text": "A new machine picks strawberries for half the cost.",
+                "bin": 2,
+                "why": "Supply shifts right."
+              },
+              {
+                "text": "News of a health problem scares buyers away.",
+                "bin": 1,
+                "why": "Demand shifts left."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Ask who changed: the buyers or the sellers?"
+      },
+      {
+        "id": "two",
+        "title": "When both curves shift",
+        "conceptTitle": "When both curves shift",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If demand and supply both shift right, the quantity surely rises. But demand pushes the price up, and supply pushes it down. Unless you know which shift is larger, you cannot tell what happens to the price. It is indeterminate, and that is the right answer."
+          },
+          {
+            "type": "paragraph",
+            "text": "Try it on the first graph. Move both sliders to 20, and the price does not change. Move demand to 30 and supply to 10, and it rises."
+          }
+        ],
+        "takeaway": "Two shifts: one answer is certain, and one is not."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Look ahead",
+        "title": "Same picture, new names",
+        "body": "In Unit 4, the vertical axis will be an interest rate, and the horizontal axis will be money.",
+        "transferQuestion": "If people suddenly want to hold more money and the amount of money is fixed, what do you expect to happen to its price, the interest rate?",
+        "feedback": "It rises. Demand has shifted right, just as it did for movie tickets. The logic of this lesson carries over to every market in the course."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "princeton",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "Put the two curves together, and the market finds its own price.",
+    "minutes": 11,
+    "learningGoals": [
+      "MKT-2.E Define market equilibrium.",
+      "MKT-2.F Define surplus and shortage, calculate them, and explain how prices remove them.",
+      "MKT-2.G Explain how changes in demand and supply change the equilibrium price and quantity."
+    ],
+    "bigIdea": "The market settles where quantity demanded equals quantity supplied, and it moves when a curve shifts.",
+    "context": "This graph has two curves, one equilibrium, and a shift. You will draw it again for output, money, loans, and currencies."
+  },
+  "bankPath": "macro/banks/macro-1-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Macroeconomics Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-macroeconomics-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, exam format, and content that is not assessed."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: AP Macroeconomics Exam guide",
+      "url": "https://princetonreview.com/college-advice/ap-macroecon-exam",
+      "note": "Checked for the list of units, the exam format, and the place of graphs on the exam."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Macroeconomics Unit 1 review",
+      "url": "https://fiveable.me/ap-macro/unit-1",
+      "note": "Checked for common mistakes, such as using absolute advantage to decide who specializes."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Macroeconomics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-macroeconomics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s six topics and for common mistakes, such as shifting the curve for a recession."
+    }
+  ],
+  "assets": {}
+}

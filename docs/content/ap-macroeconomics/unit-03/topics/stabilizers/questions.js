@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("3.9", [
+  question(
+    "how",
+    1,
+    "easy",
+    "What is an automatic stabilizer?",
+    [
+      ["A law that Congress passes during a recession", "This is discretionary policy."],
+      ["A tax or benefit that changes by itself as GDP changes", null],
+      [
+        "A rule that keeps the budget in balance",
+        "Such a rule would work against stabilizers.",
+      ],
+      ["A machine that replaces workers in a slump", "This has nothing to do with it."],
+    ],
+    "D",
+    "No one has to decide anything. The rules are already there.",
+    "What does “automatic” rule out?",
+  ),
+  question(
+    "tell",
+    1,
+    "easy",
+    "Which of these is an automatic stabilizer?",
+    [
+      ["A new highway program", "This needs a new law."],
+      ["A cut in tax rates by Congress", "This is a new decision."],
+      ["A higher budget for the army", "This is a new decision too."],
+      ["Unemployment benefits", null],
+    ],
+    "A",
+    "When people lose their jobs, payments rise under rules that already exist.",
+    "Which one needs no vote during the recession?",
+  ),
+  question(
+    "how",
+    2,
+    "easy",
+    "What happens to income tax revenue in a recession if no law changes?",
+    [
+      ["It falls, because people earn less.", null],
+      [
+        "It stays the same, because the rates are the same.",
+        "The rates apply to smaller incomes.",
+      ],
+      ["It falls to zero, because no one works.", "Most people still work."],
+      ["It rises, because the government needs money.", "Need does not raise revenue."],
+    ],
+    "D",
+    "Taxes on income shrink when incomes shrink, and this leaves people with more to spend than they would have had.",
+    "What is the tax a share of?",
+  ),
+  question(
+    "how",
+    2,
+    "medium",
+    "How do automatic stabilizers affect the swings of the business cycle?",
+    [
+      [
+        "They make recessions deeper and booms stronger.",
+        "They work against each swing.",
+      ],
+      ["They remove the business cycle.", "They only make it smaller."],
+      ["They make both recessions and booms smaller.", null],
+      [
+        "They work in recessions but not in booms.",
+        "In a boom, tax revenue rises and benefits fall.",
+      ],
+    ],
+    "A",
+    "They hold AD up when it falls and hold it back when it rises.",
+    "Think of both seasons.",
+  ),
+  question(
+    "limits",
+    3,
+    "medium",
+    "A country’s budget deficit grows during a recession, although no law on taxes or spending has changed. Why?",
+    [
+      ["The government has chosen expansionary policy.", "No law has changed."],
+      ["Interest rates have fallen.", "This would make the debt cheaper."],
+      ["The price level has risen.", "In most recessions, it falls or rises slowly."],
+      ["Tax revenue has fallen, and benefit payments have risen.", null],
+    ],
+    "B",
+    "Automatic stabilizers move the budget toward a deficit in a recession.",
+    "Which parts of the budget depend on GDP?",
+  ),
+  question(
+    "tell",
+    3,
+    "medium",
+    "In a recession, Congress votes to send a check to every household. How should this be classified?",
+    [
+      [
+        "Automatic, because it helps in a recession",
+        "Its purpose does not make it automatic.",
+      ],
+      ["Discretionary, because it needed a new law", null],
+      ["Neither, because it is a transfer", "Transfers are a tool of fiscal policy."],
+      ["Monetary, because it is money", "Monetary policy is made by a central bank."],
+    ],
+    "A",
+    "A decision was made for this recession. The payment does not follow from rules already in place.",
+    "Did someone have to vote?",
+  ),
+  question(
+    "how",
+    2,
+    "medium",
+    "Why is a progressive income tax a stronger stabilizer than a flat fee of $2,000 a year for each person?",
+    [
+      ["It raises more money in every year.", "The total raised is not what matters."],
+      ["It is easier to collect in a recession.", "This is not the reason."],
+      ["It falls when income falls, and the fee does not.", null],
+      ["It is paid only by people without jobs.", "They pay little or none of it."],
+    ],
+    "D",
+    "A tax that shrinks with income leaves people more to spend in a recession. A fixed fee takes the same amount in good and bad years.",
+    "What happens to each one when a worker’s pay is cut?",
+  ),
+  question(
+    "limits",
+    2,
+    "hard",
+    "A law forces a government to balance its budget every year. A recession begins. What would the law do?",
+    [
+      ["Make the recession deeper, because it lowers AD", null],
+      [
+        "Have no effect, because stabilizers are automatic",
+        "The law would force the government to undo them.",
+      ],
+      [
+        "Raise AD, because taxes would be cut",
+        "To balance the budget, taxes would have to rise.",
+      ],
+      [
+        "Make the recession milder, because debt is lower",
+        "The steps that it requires lower AD.",
+      ],
+    ],
+    "D",
+    "Revenue falls in a recession, so the government would have to raise taxes or cut spending, which shifts AD left.",
+    "Revenue has just fallen. What must the government do?",
+  ),
+]);

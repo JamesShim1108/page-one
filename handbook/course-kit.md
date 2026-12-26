@@ -1,22 +1,23 @@
 # The shared course kit
 
-AP Psychology, Calculus AB, Calculus BC, Chemistry, Biology, Environmental Science, U.S. Government, Statistics, Human Geography, English Language, and English Literature share one set of builders, `docs/content/course-kit.js`. Each topic lists only what is unique to it, and the kit adds identity, ownership, and quiz wiring. World History, U.S. History, and Precalculus were written before the kit and use plain objects.
+AP Psychology, Calculus AB, Calculus BC, Chemistry, Macroeconomics, Biology, Environmental Science, U.S. Government, Statistics, Human Geography, English Language, and English Literature share one set of builders, `docs/content/course-kit.js`. Each topic lists only what is unique to it, and the kit adds identity, ownership, and quiz wiring. World History, U.S. History, and Precalculus were written before the kit and use plain objects.
 
 ## Courses
 
-| Course                | ID       | Folder                     | Ready units | Notes                                                                                                                                            |
-| --------------------- | -------- | -------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Psychology            | `psych`  | `ap-psychology`            | All 5       | See [AP Psychology](psychology.md).                                                                                                              |
-| Calculus AB           | `calcab` | `ap-calculus-ab`           | 1 to 6      | `kit.js` also exports `graph(caption, alt, x, y, drawing)`.                                                                                      |
-| Calculus BC           | `calcbc` | `ap-calculus-bc`           | 1 to 6      | Reuses AB topics (below).                                                                                                                        |
-| Chemistry             | `chem`   | `ap-chemistry`             | 1 to 4      | `kit.js` adds `massSpectrum` and `pes` graphs and `well` for energy curves.                                                                      |
-| Biology               | `bio`    | `ap-biology`               | 1 to 4      | Drawings are made with one shared look; see `assets.js`.                                                                                         |
-| U.S. Government       | `gov`    | `ap-us-government`         | 1 to 5      | `quote(text, attribution)` in `kit.js` shows a source above a question. Keep both sides of a debate fair.                                        |
-| Statistics            | `stats`  | `ap-statistics`            | 1 to 3      | `kit.js` adds `histogram`, `dotplot`, and `boxplots`. Follows the revised course for the May 2027 exam.                                          |
-| Human Geography       | `hug`    | `ap-human-geography`       | 1 to 3      | Each FRQ is worth 7 points.                                                                                                                      |
-| English Language      | `lang`   | `ap-english-language`      | 1 to 4      | Passages are in `excerpts.js`. Essays use the 6-point rubric rows in `kit.js`. Unit and topic titles are Page One's, because the CED gives none. |
-| English Literature    | `lit`    | `ap-english-literature`    | 1 to 3      | Passages are in `excerpts.js`. Topic titles are Page One's.                                                                                      |
-| Environmental Science | `apes`   | `ap-environmental-science` | 1 to 4      | Data in graphs is checked against the agency that cites it.                                                                                      |
+| Course                | ID       | Folder                     | Ready units | Notes                                                                                                                                                             |
+| --------------------- | -------- | -------------------------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Psychology            | `psych`  | `ap-psychology`            | All 5       | See [AP Psychology](psychology.md).                                                                                                                               |
+| Calculus AB           | `calcab` | `ap-calculus-ab`           | 1 to 6      | `kit.js` also exports `graph(caption, alt, x, y, drawing)`.                                                                                                       |
+| Calculus BC           | `calcbc` | `ap-calculus-bc`           | 1 to 6      | Reuses AB topics (below).                                                                                                                                         |
+| Chemistry             | `chem`   | `ap-chemistry`             | 1 to 4      | `kit.js` adds `massSpectrum` and `pes` graphs and `well` for energy curves.                                                                                       |
+| Biology               | `bio`    | `ap-biology`               | 1 to 4      | Drawings are made with one shared look; see `assets.js`.                                                                                                          |
+| U.S. Government       | `gov`    | `ap-us-government`         | 1 to 5      | `quote(text, attribution)` in `kit.js` shows a source above a question. Keep both sides of a debate fair.                                                         |
+| Statistics            | `stats`  | `ap-statistics`            | 1 to 3      | `kit.js` adds `histogram`, `dotplot`, and `boxplots`. Follows the revised course for the May 2027 exam.                                                           |
+| Human Geography       | `hug`    | `ap-human-geography`       | 1 to 3      | Each FRQ is worth 7 points.                                                                                                                                       |
+| English Language      | `lang`   | `ap-english-language`      | 1 to 4      | Passages are in `excerpts.js`. Essays use the 6-point rubric rows in `kit.js`. Unit and topic titles are Page One's, because the CED gives none.                  |
+| English Literature    | `lit`    | `ap-english-literature`    | 1 to 3      | Passages are in `excerpts.js`. Topic titles are Page One's.                                                                                                       |
+| Macroeconomics        | `macro`  | `ap-macroeconomics`        | All 6       | `sketch(caption, alt, axes, curves, marks)` in `kit.js` draws a labeled graph with no scale, such as AD–AS. Long questions are worth 10 points, and short ones 5. |
+| Environmental Science | `apes`   | `ap-environmental-science` | 1 to 4      | Data in graphs is checked against the agency that cites it.                                                                                                       |
 
 ## A topic
 
@@ -63,7 +64,7 @@ Check scope and exclusions in the Course and Exam Description first, and then co
 
 A `source` block with `verse: true` is a poem. Each line of `text` stays on its own line, blank lines separate stanzas, a line that starts with spaces is indented, and every fifth line is numbered. The poems are in the `excerpts.js` of AP English Literature.
 
-`frq(unit, number, { title, headline, kind, prompt, blocks, parts, alternate, errors })` builds one question for a unit's `writing.js`. Each entry in a part's `points` is worth one point, and the build checks the total against the real exam: 9 for Calculus, 10 or 4 for Chemistry, 9 or 4 for Biology, 3, 4, or 6 for U.S. Government, 10 for Statistics, 7 for Human Geography, 6 for both English courses, 10 for Environmental Science, and 7 for Psychology (`FRQ_POINTS` in `scripts/lib/validate.mjs`).
+`frq(unit, number, { title, headline, kind, prompt, blocks, parts, alternate, errors })` builds one question for a unit's `writing.js`. Each entry in a part's `points` is worth one point, and the build checks the total against the real exam: 9 for Calculus, 10 or 4 for Chemistry, 9 or 4 for Biology, 3, 4, or 6 for U.S. Government, 10 for Statistics, 7 for Human Geography, 6 for both English courses, 10 for Environmental Science, 10 or 5 for Macroeconomics, and 7 for Psychology (`FRQ_POINTS` in `scripts/lib/validate.mjs`).
 
 - Part IDs are `a`, `b`, or `a1`, `a2` for (a) (i) and (a) (ii). Do not change them later, because saved drafts use them.
 - `points` is `[[label, what earns it], ...]`. Say exactly what an answer must contain.
