@@ -19,6 +19,28 @@ const listed = (courses) =>
     .filter((course) => course.status === "ready" || course.emptyShell === true)
     .toSorted((a, b) => Number(isReady(b)) - Number(isReady(a)));
 
+// The home shelf shows the most-taken courses first (AP exam totals, May 2026).
+const BY_ENROLLMENT = [
+  "lang",
+  "apush",
+  "world",
+  "lit",
+  "gov",
+  "psych",
+  "bio",
+  "precalculus",
+  "hug",
+  "calcab",
+  "stats",
+  "apes",
+  "chem",
+  "calcbc",
+];
+const enrollmentRank = (course) => {
+  const rank = BY_ENROLLMENT.indexOf(course.id);
+  return rank < 0 ? BY_ENROLLMENT.length : rank;
+};
+
 // One block per unit: filled when the unit has lessons.
 function unitBlocks(course) {
   const states = course.unitStates || [];
@@ -33,6 +55,7 @@ function unitBlocks(course) {
 
 function shelf(courses) {
   return `<ul class="shelf">${listed(courses)
+    .toSorted((a, b) => enrollmentRank(a) - enrollmentRank(b))
     .map(
       (course) =>
         `<li><a href="#/course/${esc(course.id)}">${cover(course, esc(course.title))}<span class="shelf-note">${isReady(course) ? `${course.readyTopicCount} topics` : "Coming soon"}</span></a></li>`,
