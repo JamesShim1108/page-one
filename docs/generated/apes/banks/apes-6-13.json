@@ -1,0 +1,599 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-13",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 13,
+    "code": "6.13",
+    "title": "Energy Conservation",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "The cheapest power plant is the one that nobody has to build."
+  },
+  "framework": null,
+  "contentRevision": "0e3620581c236376",
+  "questions": [
+    {
+      "id": "apes-6-13-q01",
+      "topicId": "apes-6-13",
+      "concept": "ways",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which action conserves energy at home?",
+      "choices": [
+        "Setting the air conditioner to a lower temperature in summer",
+        "Setting the thermostat lower in winter",
+        "Leaving chargers plugged in all day",
+        "Taking longer hot showers"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The furnace runs less when the house does not have to be as warm.",
+      "choiceExplanations": [
+        "This uses more energy.",
+        "The furnace runs less when the house does not have to be as warm.",
+        "Many draw power even when they are not charging.",
+        "Heating the water takes energy."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which choice makes a machine work less?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-13-q02",
+      "topicId": "apes-6-13",
+      "concept": "ways",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which is a method for conserving energy on a large scale?",
+      "choices": [
+        "Turning off the lights in one bedroom",
+        "Fixing a dripping tap in a kitchen",
+        "Wearing a sweater indoors in winter",
+        "Building a new train line in a city"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Public transport moves many people with less fuel for each of them.",
+      "choiceExplanations": [
+        "This is a home method.",
+        "This is a home method too.",
+        "One person can do this.",
+        "Public transport moves many people with less fuel for each of them."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which one would a government do?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-13-q03",
+      "topicId": "apes-6-13",
+      "concept": "ways",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A family plants a tree beside the sunny wall of their house. Why should they choose one that loses its leaves in the fall?",
+      "choices": [
+        "It gives shade in summer and lets sunlight in during winter.",
+        "It will need no water in summer.",
+        "It will block the winter sun.",
+        "It will release more heat than an evergreen."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The leaves keep the house cool in summer. In winter, bare branches let the sun warm the wall and windows.",
+      "choiceExplanations": [
+        "The leaves keep the house cool in summer. In winter, bare branches let the sun warm the wall and windows.",
+        "Trees need water in summer.",
+        "Blocking the winter sun would raise the cost of heating.",
+        "Trees do not heat houses in this way."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When do you want the sun on the house, and when do you not?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-13-q04",
+      "topicId": "apes-6-13",
+      "concept": "ways",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What is phantom power?",
+      "choices": [
+        "Electricity that is made at night",
+        "Electricity that comes from the wind",
+        "Electricity that devices use while they are turned off",
+        "Electricity that is lost in long wires"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Televisions, game consoles, and chargers can draw a little power all day. A power strip with a switch can stop it.",
+      "choiceExplanations": [
+        "The word does not refer to the time of day.",
+        "This is wind power.",
+        "Televisions, game consoles, and chargers can draw a little power all day. A power strip with a switch can stop it.",
+        "This loss is real, but it has another cause."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Something is being used though it seems to be off.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-13-q05",
+      "topicId": "apes-6-13",
+      "concept": "math",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "How much energy does the LED use in 1,000 hours?",
+      "choices": [
+        "111 kWh",
+        "60 kWh",
+        "9,000 kWh",
+        "9 kWh"
+      ],
+      "correctAnswer": 3,
+      "explanation": "9 W ÷ 1,000 = 0.009 kW. 0.009 kW × 1,000 h = 9 kWh.",
+      "choiceExplanations": [
+        "This divides 1,000 by 9.",
+        "This is what the incandescent bulb uses.",
+        "Divide by 1,000 to change watts to kilowatts.",
+        "9 W ÷ 1,000 = 0.009 kW. 0.009 kW × 1,000 h = 9 kWh."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Change watts to kilowatts first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Two light bulbs that give the same light",
+          "columns": [
+            "Bulb",
+            "Power (W)",
+            "Price",
+            "Life (hours)"
+          ],
+          "rows": [
+            [
+              "Incandescent",
+              "60",
+              "$1",
+              "1,000"
+            ],
+            [
+              "LED",
+              "9",
+              "$3",
+              "15,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-13-q06",
+      "topicId": "apes-6-13",
+      "concept": "math",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Electricity costs $0.20 per kWh. How much would one LED save on electricity, compared with the incandescent bulb, in 1,000 hours of use?",
+      "choices": [
+        "$1.80",
+        "$10.20",
+        "$51.00",
+        "$12.00"
+      ],
+      "correctAnswer": 1,
+      "explanation": "60 − 9 = 51 kWh saved. 51 × $0.20 = $10.20.",
+      "choiceExplanations": [
+        "This is the cost of running the LED.",
+        "60 − 9 = 51 kWh saved. 51 × $0.20 = $10.20.",
+        "51 is the difference in kWh. Multiply it by the price.",
+        "This is the cost of running the incandescent bulb."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the kWh that are saved, and multiply by the price.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Two light bulbs that give the same light",
+          "columns": [
+            "Bulb",
+            "Power (W)",
+            "Price",
+            "Life (hours)"
+          ],
+          "rows": [
+            [
+              "Incandescent",
+              "60",
+              "$1",
+              "1,000"
+            ],
+            [
+              "LED",
+              "9",
+              "$3",
+              "15,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-13-q07",
+      "topicId": "apes-6-13",
+      "concept": "math",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 1,500 W heater runs for 4 hours a day. How many kilowatt-hours does it use in 30 days?",
+      "choices": [
+        "6 kWh",
+        "45 kWh",
+        "180 kWh",
+        "180,000 kWh"
+      ],
+      "correctAnswer": 2,
+      "explanation": "1.5 kW × 4 h × 30 days = 180 kWh.",
+      "choiceExplanations": [
+        "This is the use for one day.",
+        "This leaves out the 4 hours.",
+        "1.5 kW × 4 h × 30 days = 180 kWh.",
+        "Change watts to kilowatts by dividing by 1,000."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use kilowatts, hours, and days.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-13-q08",
+      "topicId": "apes-6-13",
+      "concept": "math",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A car that goes 10 km on each liter of gasoline is replaced by one that goes 20 km. Each year, the driver travels 16,000 km. How much gasoline is saved?",
+      "choices": [
+        "800 L",
+        "1,600 L",
+        "160,000 L",
+        "320,000 L"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Old car: 16,000 ÷ 10 = 1,600 L. New car: 16,000 ÷ 20 = 800 L. 1,600 − 800 = 800 L.",
+      "choiceExplanations": [
+        "Old car: 16,000 ÷ 10 = 1,600 L. New car: 16,000 ÷ 20 = 800 L. 1,600 − 800 = 800 L.",
+        "This is what the old car uses.",
+        "This multiplies the distance by 10. Divide it.",
+        "Divide the distance by the kilometers per liter."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the liters for each car, and then subtract.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-13-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-13",
+      "title": "Topic 6.13 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-13-q01",
+        "apes-6-13-q02",
+        "apes-6-13-q03"
+      ]
+    },
+    {
+      "id": "apes-6-13-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-13",
+      "title": "Energy Conservation topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-13-q04",
+        "apes-6-13-q05",
+        "apes-6-13-q06",
+        "apes-6-13-q07",
+        "apes-6-13-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "ways": {
+      "id": "ways",
+      "title": "At home and across a country",
+      "section": "ways",
+      "topicId": "apes-6-13"
+    },
+    "math": {
+      "id": "math",
+      "title": "Watts and dollars",
+      "section": "math",
+      "topicId": "apes-6-13"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,637 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-11",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 11,
+    "code": "6.11",
+    "title": "Hydrogen Fuel Cell",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "The only thing that comes out of the exhaust pipe is water. So why isn’t every car a hydrogen car?"
+  },
+  "framework": null,
+  "contentRevision": "f5f5ed3b1ff890d9",
+  "questions": [
+    {
+      "id": "apes-6-11-q01",
+      "topicId": "apes-6-11",
+      "concept": "cell",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What comes out of a hydrogen fuel cell as it makes electricity?",
+      "choices": [
+        "Carbon dioxide",
+        "Water",
+        "Sulfur dioxide",
+        "Methane"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Hydrogen joins with oxygen from the air to form water.",
+      "choiceExplanations": [
+        "No carbon goes into the cell.",
+        "Hydrogen joins with oxygen from the air to form water.",
+        "This comes from burning coal and oil.",
+        "This is a fuel and not a product of the cell."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What do H₂ and O₂ make?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-11-q02",
+      "topicId": "apes-6-11",
+      "concept": "cell",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which two substances react in a hydrogen fuel cell?",
+      "choices": [
+        "Hydrogen and carbon",
+        "Hydrogen and nitrogen",
+        "Oxygen and methane",
+        "Hydrogen and oxygen"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The hydrogen is the fuel, and the oxygen comes from the air.",
+      "choiceExplanations": [
+        "There is no carbon in the cell.",
+        "Nitrogen passes through without reacting.",
+        "This is the burning of natural gas.",
+        "The hydrogen is the fuel, and the oxygen comes from the air."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Water is H₂O.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-11-q03",
+      "topicId": "apes-6-11",
+      "concept": "source",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why is hydrogen called an energy carrier and not an energy source?",
+      "choices": [
+        "Energy is needed to make it.",
+        "It cannot release energy in a car.",
+        "It is too heavy to be moved.",
+        "It is found in large wells near the surface."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The hydrogen gives back energy that someone put in to separate it from water or methane.",
+      "choiceExplanations": [
+        "The hydrogen gives back energy that someone put in to separate it from water or methane.",
+        "It releases energy in a fuel cell.",
+        "It is the lightest gas.",
+        "Hydrogen on Earth is mostly locked up in compounds."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What has to happen before you have hydrogen gas?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-11-q04",
+      "topicId": "apes-6-11",
+      "concept": "source",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "When is the use of hydrogen fuel cells nearly free of carbon dioxide?",
+      "choices": [
+        "When the hydrogen is made from natural gas",
+        "When the hydrogen is made with electricity from coal",
+        "When the hydrogen is made from water with clean electricity",
+        "Whenever the car is driven slowly"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Splitting water gives hydrogen and oxygen. If the electricity is clean, no step releases much carbon dioxide.",
+      "choiceExplanations": [
+        "Making it this way releases carbon dioxide.",
+        "The coal plant releases carbon dioxide.",
+        "Splitting water gives hydrogen and oxygen. If the electricity is clean, no step releases much carbon dioxide.",
+        "Speed does not change where the hydrogen came from."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow the energy back to its source.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-11-q05",
+      "topicId": "apes-6-11",
+      "concept": "judge",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What is one reason that hydrogen cars are not common?",
+      "choices": [
+        "They release more smoke than diesel cars.",
+        "They can be driven only in the rain.",
+        "Hydrogen cannot be made from water.",
+        "Few stations sell hydrogen."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The technology costs a great deal, and hydrogen is hard to store and move.",
+      "choiceExplanations": [
+        "They release only water.",
+        "Weather is not the issue.",
+        "It can, with electricity.",
+        "The technology costs a great deal, and hydrogen is hard to store and move."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think about cost and about where you would fill the tank.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-11-q06",
+      "topicId": "apes-6-11",
+      "concept": "source",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What do the data show about hydrogen from natural gas?",
+      "choices": [
+        "The bus releases more from its exhaust than a diesel bus does.",
+        "The exhaust is clean, but making the fuel is not.",
+        "It is as clean as hydrogen made with wind power.",
+        "Making the fuel releases no CO₂."
+      ],
+      "correctAnswer": 1,
+      "explanation": "0 g leaves the exhaust, but 900 g is released earlier, when the hydrogen is made.",
+      "choiceExplanations": [
+        "It releases none from its exhaust.",
+        "0 g leaves the exhaust, but 900 g is released earlier, when the hydrogen is made.",
+        "It releases 900 g for each kilometer, compared with 40 g.",
+        "It releases 900 g for each kilometer."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at both columns.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Carbon dioxide for each kilometer that a bus travels (made up for practice)",
+          "columns": [
+            "Bus",
+            "From the exhaust (g)",
+            "From making the fuel (g)"
+          ],
+          "rows": [
+            [
+              "Diesel",
+              "1,100",
+              "250"
+            ],
+            [
+              "Hydrogen from natural gas",
+              "0",
+              "900"
+            ],
+            [
+              "Hydrogen from water, with wind power",
+              "0",
+              "40"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-6-11-q07",
+      "topicId": "apes-6-11",
+      "concept": "source",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "How much less CO₂ in all does the bus with hydrogen from wind power release than the diesel bus, for each kilometer?",
+      "choices": [
+        "1,100 g",
+        "210 g",
+        "1,310 g",
+        "1,350 g"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Diesel: 1,100 + 250 = 1,350 g. Hydrogen from wind: 0 + 40 = 40 g. 1,350 − 40 = 1,310 g.",
+      "choiceExplanations": [
+        "This compares only the exhaust.",
+        "This compares only the making of the fuel.",
+        "Diesel: 1,100 + 250 = 1,350 g. Hydrogen from wind: 0 + 40 = 40 g. 1,350 − 40 = 1,310 g.",
+        "This is the total for the diesel bus."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Add both columns for each bus.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Carbon dioxide for each kilometer that a bus travels (made up for practice)",
+          "columns": [
+            "Bus",
+            "From the exhaust (g)",
+            "From making the fuel (g)"
+          ],
+          "rows": [
+            [
+              "Diesel",
+              "1,100",
+              "250"
+            ],
+            [
+              "Hydrogen from natural gas",
+              "0",
+              "900"
+            ],
+            [
+              "Hydrogen from water, with wind power",
+              "0",
+              "40"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-11-q08",
+      "topicId": "apes-6-11",
+      "concept": "source",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "A mayor says, “We should buy hydrogen buses, because they are pollution-free.” Which response is most accurate?",
+      "choices": [
+        "It depends on how the hydrogen is made.",
+        "The mayor is wrong, because all hydrogen comes from coal.",
+        "The mayor is right only if the buses are small.",
+        "The mayor is right, because nothing leaves the exhaust."
+      ],
+      "correctAnswer": 0,
+      "explanation": "With hydrogen from natural gas, the total is 900 g/km. With wind power, it is 40 g/km.",
+      "choiceExplanations": [
+        "With hydrogen from natural gas, the total is 900 g/km. With wind power, it is 40 g/km.",
+        "Hydrogen can be made in several ways.",
+        "The size of the bus is not the point.",
+        "Water leaves the exhaust, and making the fuel also counts."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the two hydrogen rows.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Carbon dioxide for each kilometer that a bus travels (made up for practice)",
+          "columns": [
+            "Bus",
+            "From the exhaust (g)",
+            "From making the fuel (g)"
+          ],
+          "rows": [
+            [
+              "Diesel",
+              "1,100",
+              "250"
+            ],
+            [
+              "Hydrogen from natural gas",
+              "0",
+              "900"
+            ],
+            [
+              "Hydrogen from water, with wind power",
+              "0",
+              "40"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-11-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-11",
+      "title": "Topic 6.11 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-11-q01",
+        "apes-6-11-q02",
+        "apes-6-11-q03"
+      ]
+    },
+    {
+      "id": "apes-6-11-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-11",
+      "title": "Hydrogen Fuel Cell topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-11-q04",
+        "apes-6-11-q05",
+        "apes-6-11-q06",
+        "apes-6-11-q07",
+        "apes-6-11-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "cell": {
+      "id": "cell",
+      "title": "How a fuel cell works",
+      "section": "cell",
+      "topicId": "apes-6-11"
+    },
+    "source": {
+      "id": "source",
+      "title": "Where the hydrogen comes from",
+      "section": "source",
+      "topicId": "apes-6-11"
+    },
+    "judge": {
+      "id": "judge",
+      "title": "Why it is not everywhere",
+      "section": "judge",
+      "topicId": "apes-6-11"
+    }
+  },
+  "assets": {}
+}

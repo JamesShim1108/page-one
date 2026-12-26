@@ -1,0 +1,603 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-10",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 10,
+    "code": "6.10",
+    "title": "Geothermal Energy",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Dig deep enough anywhere, and the rock is hot. In a few lucky places, you do not have to dig very far."
+  },
+  "framework": null,
+  "contentRevision": "aa1668b6921e526e",
+  "questions": [
+    {
+      "id": "apes-6-10-q01",
+      "topicId": "apes-6-10",
+      "concept": "how",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Where does geothermal energy come from?",
+      "choices": [
+        "Sunlight that warms the oceans",
+        "Heat inside the Earth",
+        "Burning coal deep underground",
+        "The pull of the moon on the sea"
+      ],
+      "correctAnswer": 1,
+      "explanation": "“Geo” means earth, and “thermal” means heat.",
+      "choiceExplanations": [
+        "This is solar energy.",
+        "“Geo” means earth, and “thermal” means heat.",
+        "Nothing is burned.",
+        "This causes tides."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What do “geo” and “thermal” mean?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-10-q02",
+      "topicId": "apes-6-10",
+      "concept": "how",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "In a geothermal plant, what turns the generator?",
+      "choices": [
+        "A river that falls through pipes in a dam",
+        "Neutrons from uranium",
+        "Light that strikes a panel",
+        "A turbine that is spun by steam"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Hot rock heats water, and the steam spins a turbine, as in a coal plant.",
+      "choiceExplanations": [
+        "This is hydroelectric power.",
+        "These are part of a nuclear reactor.",
+        "This is photovoltaic power.",
+        "Hot rock heats water, and the steam spins a turbine, as in a coal plant."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "It is the same chain as in other steam plants.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-10-q03",
+      "topicId": "apes-6-10",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why is geothermal power not used everywhere?",
+      "choices": [
+        "In most places, the hot rock is very deep.",
+        "It releases more carbon dioxide than coal does.",
+        "It works only under the ocean.",
+        "The Earth’s heat runs out each night."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Drilling costs rise quickly with depth. Near plate boundaries, hot rock is closer to the surface.",
+      "choiceExplanations": [
+        "Drilling costs rise quickly with depth. Near plate boundaries, hot rock is closer to the surface.",
+        "It releases far less.",
+        "Most plants are on land.",
+        "It does not depend on the time of day."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How deep would you have to dig?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-10-q04",
+      "topicId": "apes-6-10",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Which gas can escape from geothermal wells and smells of rotten eggs?",
+      "choices": [
+        "Methane",
+        "Oxygen",
+        "Hydrogen sulfide",
+        "Ozone"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Hydrogen sulfide is toxic at high levels. Plants can trap it before it reaches the air.",
+      "choiceExplanations": [
+        "It has no smell of its own.",
+        "It has no smell and is not harmful.",
+        "Hydrogen sulfide is toxic at high levels. Plants can trap it before it reaches the air.",
+        "It forms in the air and does not come from wells."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The smell comes from sulfur.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-10-q05",
+      "topicId": "apes-6-10",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What is an advantage of geothermal power over wind power?",
+      "choices": [
+        "It releases no gas of any kind.",
+        "It can be built in any country.",
+        "It costs nothing to drill the wells.",
+        "It is available all day and all year."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The Earth’s heat is steady, but the wind comes and goes.",
+      "choiceExplanations": [
+        "It can release hydrogen sulfide.",
+        "It needs hot rock near the surface.",
+        "Drilling is expensive.",
+        "The Earth’s heat is steady, but the wind comes and goes."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When does a wind turbine stop?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-10-q06",
+      "topicId": "apes-6-10",
+      "concept": "how",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "Which site is best for a geothermal plant?",
+      "choices": [
+        "Site Y, because it is farthest from a plate boundary",
+        "Site X, because it has the hottest rock at 2 km",
+        "Site Z, because it is of average temperature",
+        "All of them, because the Earth is hot inside"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The rock at X is 240°C at 2 km, so water becomes steam without a deeper well.",
+      "choiceExplanations": [
+        "Distance from a boundary usually means cooler rock.",
+        "The rock at X is 240°C at 2 km, so water becomes steam without a deeper well.",
+        "Hotter rock would make more steam.",
+        "Depth matters, and the rock at Y is too cool at 2 km."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which site would make steam most easily?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Three sites for a geothermal plant (made up for practice)",
+          "columns": [
+            "Site",
+            "Temperature at 2 km (°C)",
+            "Distance to a plate boundary (km)"
+          ],
+          "rows": [
+            [
+              "X",
+              "240",
+              "15"
+            ],
+            [
+              "Y",
+              "70",
+              "1,800"
+            ],
+            [
+              "Z",
+              "160",
+              "120"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "apes-6-10-q07",
+      "topicId": "apes-6-10",
+      "concept": "how",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What pattern do the three sites show?",
+      "choices": [
+        "Rock is hotter farther from plate boundaries.",
+        "Rock is equally hot at every site.",
+        "Rock is hotter closer to plate boundaries.",
+        "Temperature does not change with location."
+      ],
+      "correctAnswer": 2,
+      "explanation": "At 15 km, it is 240°C. At 120 km, it is 160°C. At 1,800 km, it is 70°C.",
+      "choiceExplanations": [
+        "The site at 1,800 km is the coolest.",
+        "It goes from 70 to 240°C.",
+        "At 15 km, it is 240°C. At 120 km, it is 160°C. At 1,800 km, it is 70°C.",
+        "It changes a great deal."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the two columns of numbers.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Three sites for a geothermal plant (made up for practice)",
+          "columns": [
+            "Site",
+            "Temperature at 2 km (°C)",
+            "Distance to a plate boundary (km)"
+          ],
+          "rows": [
+            [
+              "X",
+              "240",
+              "15"
+            ],
+            [
+              "Y",
+              "70",
+              "1,800"
+            ],
+            [
+              "Z",
+              "160",
+              "120"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-6-10-q08",
+      "topicId": "apes-6-10",
+      "concept": "limits",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "A school far from any plate boundary wants to use heat from the ground. Which plan would work best?",
+      "choices": [
+        "Install a ground-source heat pump",
+        "Drill 8 km down and build a power plant",
+        "Wait for a volcano to form nearby",
+        "Move the school to a plate boundary"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A few meters down, the ground stays at a steady, mild temperature almost everywhere. A heat pump can use this to heat and cool a building.",
+      "choiceExplanations": [
+        "A few meters down, the ground stays at a steady, mild temperature almost everywhere. A heat pump can use this to heat and cool a building.",
+        "This would cost far more than a school could pay.",
+        "This is not a plan.",
+        "This costs more and brings the risk of earthquakes."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is the ground like a few meters down?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-10-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-10",
+      "title": "Topic 6.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-10-q01",
+        "apes-6-10-q02",
+        "apes-6-10-q03"
+      ]
+    },
+    {
+      "id": "apes-6-10-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-10",
+      "title": "Geothermal Energy topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-10-q04",
+        "apes-6-10-q05",
+        "apes-6-10-q06",
+        "apes-6-10-q07",
+        "apes-6-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "how": {
+      "id": "how",
+      "title": "Steam without a fire",
+      "section": "how",
+      "topicId": "apes-6-10"
+    },
+    "limits": {
+      "id": "limits",
+      "title": "Good and bad",
+      "section": "limits",
+      "topicId": "apes-6-10"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,617 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-3",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 3,
+    "code": "6.3",
+    "title": "Fuel Types and Uses",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Wood, peat, and three kinds of coal are steps on one path. Heat, pressure, and time move a fuel along it."
+  },
+  "framework": null,
+  "contentRevision": "92041546196d73f3",
+  "questions": [
+    {
+      "id": "apes-6-3-q01",
+      "topicId": "apes-6-3",
+      "concept": "solid",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which kind of coal has the most carbon and energy?",
+      "choices": [
+        "Lignite",
+        "Anthracite",
+        "Bituminous",
+        "Peat"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Anthracite has been pressed and heated the most, so it holds the most carbon.",
+      "choiceExplanations": [
+        "It has the least of the three.",
+        "Anthracite has been pressed and heated the most, so it holds the most carbon.",
+        "It is in the middle and is used the most.",
+        "Peat is a stage before coal and has less carbon."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which one has been buried the deepest?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-3-q02",
+      "topicId": "apes-6-3",
+      "concept": "solid",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is peat?",
+      "choices": [
+        "A hard, black coal",
+        "A gas that is mostly methane",
+        "A mix of sand and bitumen",
+        "Partly decomposed plant material"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Peat forms in bogs. It can be dried and burned, and with time and pressure, it can become coal.",
+      "choiceExplanations": [
+        "This is anthracite.",
+        "This is natural gas.",
+        "This is found in tar sands.",
+        "Peat forms in bogs. It can be dried and burned, and with time and pressure, it can become coal."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "It is the first stage on the path to coal.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-3-q03",
+      "topicId": "apes-6-3",
+      "concept": "liquid",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is natural gas mostly made of?",
+      "choices": [
+        "Methane",
+        "Hydrogen sulfide",
+        "Carbon dioxide",
+        "Oxygen"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Methane is CH₄, one carbon with four hydrogens.",
+      "choiceExplanations": [
+        "Methane is CH₄, one carbon with four hydrogens.",
+        "This can be present in small amounts.",
+        "This forms when gas burns.",
+        "Oxygen reacts with the gas when it burns."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Its formula is CH₄.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-3-q04",
+      "topicId": "apes-6-3",
+      "concept": "liquid",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why does it take a great deal of energy to get oil from tar sands?",
+      "choices": [
+        "The oil is far out at sea.",
+        "The sand must first be turned into coal.",
+        "The thick bitumen must be separated from sand, clay, and water.",
+        "The oil escapes into the air as a gas."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Workers often heat the bitumen with steam so that it will flow.",
+      "choiceExplanations": [
+        "Tar sands are on land.",
+        "Sand cannot become coal.",
+        "Workers often heat the bitumen with steam so that it will flow.",
+        "Bitumen is very thick and does not do this."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is the oil mixed with?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-3-q05",
+      "topicId": "apes-6-3",
+      "concept": "cogen",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What is cogeneration?",
+      "choices": [
+        "The burning of two fuels in the same furnace",
+        "The use of coal to make natural gas",
+        "The sharing of one power plant by two countries",
+        "The making of electricity and useful heat from one fuel"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Heat that would be wasted warms buildings or is used in a factory, so less fuel is needed in all.",
+      "choiceExplanations": [
+        "The word refers to two products and not two fuels.",
+        "No fuel is changed into another.",
+        "The word is not about owners.",
+        "Heat that would be wasted warms buildings or is used in a factory, so less fuel is needed in all."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Co-” means together. What two things are made together?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-3-q06",
+      "topicId": "apes-6-3",
+      "concept": "solid",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which sample is most likely lignite?",
+      "choices": [
+        "Sample 2",
+        "Sample 1",
+        "Sample 3",
+        "None of the three"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lignite is soft, young coal. It has a great deal of water and little carbon and energy.",
+      "choiceExplanations": [
+        "Its values fit bituminous coal.",
+        "Lignite is soft, young coal. It has a great deal of water and little carbon and energy.",
+        "With 92% carbon, it fits anthracite.",
+        "One of them has the low energy and high water of lignite."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the least carbon and the most water.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Three samples of coal (typical values, rounded)",
+          "columns": [
+            "Sample",
+            "Carbon",
+            "Energy (MJ/kg)",
+            "Water"
+          ],
+          "rows": [
+            [
+              "1",
+              "30%",
+              "15",
+              "40%"
+            ],
+            [
+              "2",
+              "70%",
+              "27",
+              "8%"
+            ],
+            [
+              "3",
+              "92%",
+              "32",
+              "3%"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-6-3-q07",
+      "topicId": "apes-6-3",
+      "concept": "solid",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A stove needs 540 MJ of heat. How much more of sample 1 than of sample 2 would it burn?",
+      "choices": [
+        "20 kg",
+        "36 kg",
+        "16 kg",
+        "12 kg"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Sample 1: 540 ÷ 15 = 36 kg. Sample 2: 540 ÷ 27 = 20 kg. 36 − 20 = 16 kg.",
+      "choiceExplanations": [
+        "This is the mass of sample 2 that is needed.",
+        "This is the mass of sample 1 that is needed.",
+        "Sample 1: 540 ÷ 15 = 36 kg. Sample 2: 540 ÷ 27 = 20 kg. 36 − 20 = 16 kg.",
+        "This is the difference in energy per kilogram, 27 − 15."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the mass of each sample, and then subtract.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Three samples of coal (typical values, rounded)",
+          "columns": [
+            "Sample",
+            "Carbon",
+            "Energy (MJ/kg)",
+            "Water"
+          ],
+          "rows": [
+            [
+              "1",
+              "30%",
+              "15",
+              "40%"
+            ],
+            [
+              "2",
+              "70%",
+              "27",
+              "8%"
+            ],
+            [
+              "3",
+              "92%",
+              "32",
+              "3%"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-3-q08",
+      "topicId": "apes-6-3",
+      "concept": "cogen",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A plant burns fuel with 900 MJ of energy. It makes 300 MJ of electricity and sends 390 MJ of heat to nearby homes. What share of the energy is used?",
+      "choices": [
+        "77%",
+        "43%",
+        "23%",
+        "33%"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(300 + 390) ÷ 900 ≈ 0.77, or 77%.",
+      "choiceExplanations": [
+        "(300 + 390) ÷ 900 ≈ 0.77, or 77%.",
+        "This counts only the heat.",
+        "This is the share that is wasted.",
+        "This counts only the electricity."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Add both useful outputs.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-3-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-3",
+      "title": "Topic 6.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-3-q01",
+        "apes-6-3-q02",
+        "apes-6-3-q03"
+      ]
+    },
+    {
+      "id": "apes-6-3-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-3",
+      "title": "Fuel Types and Uses topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-3-q04",
+        "apes-6-3-q05",
+        "apes-6-3-q06",
+        "apes-6-3-q07",
+        "apes-6-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "solid": {
+      "id": "solid",
+      "title": "From swamp to coal",
+      "section": "solid",
+      "topicId": "apes-6-3"
+    },
+    "liquid": {
+      "id": "liquid",
+      "title": "Oil and gas",
+      "section": "liquid",
+      "topicId": "apes-6-3"
+    },
+    "cogen": {
+      "id": "cogen",
+      "title": "Two uses from one fire",
+      "section": "cogen",
+      "topicId": "apes-6-3"
+    }
+  },
+  "assets": {}
+}

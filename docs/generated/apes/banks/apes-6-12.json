@@ -1,0 +1,646 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-12",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 12,
+    "code": "6.12",
+    "title": "Wind Energy",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Wind is moving air, and moving air can push a blade."
+  },
+  "framework": null,
+  "contentRevision": "19cdf842213f3f7c",
+  "questions": [
+    {
+      "id": "apes-6-12-q01",
+      "topicId": "apes-6-12",
+      "concept": "how",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "How does a wind turbine make electricity?",
+      "choices": [
+        "Moving air cools steam in a pipe.",
+        "Moving air turns the blades.",
+        "Moving air charges a panel on the blades.",
+        "Moving air burns a small amount of fuel."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The kinetic energy of the air becomes motion of the blades and then electricity.",
+      "choiceExplanations": [
+        "No steam is used.",
+        "The kinetic energy of the air becomes motion of the blades and then electricity.",
+        "Blades have no panels.",
+        "No fuel is used."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow the motion from the air to the generator.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-12-q02",
+      "topicId": "apes-6-12",
+      "concept": "judge",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which animals are most often harmed by the blades of wind turbines?",
+      "choices": [
+        "Salmon and trout",
+        "Desert tortoises",
+        "Whales and dolphins",
+        "Birds and bats"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They can be killed if they fly into the spinning blades.",
+      "choiceExplanations": [
+        "Dams harm these.",
+        "Large solar farms can harm these.",
+        "They are not harmed by the blades.",
+        "They can be killed if they fly into the spinning blades."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which animals fly?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-12-q03",
+      "topicId": "apes-6-12",
+      "concept": "how",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "How is wind energy a form of solar energy?",
+      "choices": [
+        "Heat from the sun moves the air.",
+        "Wind blows only during the daylight hours.",
+        "The blades are painted to take in light.",
+        "Turbines need sunlight to turn."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Warm air rises, and cooler air moves in to take its place.",
+      "choiceExplanations": [
+        "Warm air rises, and cooler air moves in to take its place.",
+        "It blows at any hour.",
+        "Paint has no part in it.",
+        "They work at night too."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What makes air move?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-12-q04",
+      "topicId": "apes-6-12",
+      "concept": "judge",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What is meant by the statement that wind is intermittent?",
+      "choices": [
+        "It releases carbon dioxide at times.",
+        "It is found only near the sea.",
+        "It does not blow all of the time.",
+        "It can be used only once."
+      ],
+      "correctAnswer": 2,
+      "explanation": "When the air is still, turbines make no electricity, so another source or a battery is needed.",
+      "choiceExplanations": [
+        "Turbines release none as they run.",
+        "Many inland places are windy.",
+        "When the air is still, turbines make no electricity, so another source or a battery is needed.",
+        "Wind is renewable."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What happens on a still day?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-12-q05",
+      "topicId": "apes-6-12",
+      "concept": "judge",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which statement do the data support?",
+      "choices": [
+        "The ridge has stronger wind.",
+        "Offshore turbines are cheaper to build.",
+        "Offshore turbines kill more bats.",
+        "Offshore turbines make more electricity."
+      ],
+      "correctAnswer": 3,
+      "explanation": "12,600 MWh a year is 80% more than 7,000.",
+      "choiceExplanations": [
+        "The wind there is 7.0 m/s, compared with 9.5.",
+        "They cost more than twice as much.",
+        "They kill 1 a year, compared with 12.",
+        "12,600 MWh a year is 80% more than 7,000."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check each claim against its row.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Two wind farms with the same turbines (made up for practice)",
+          "columns": [
+            "Measure",
+            "Ridge",
+            "Offshore"
+          ],
+          "rows": [
+            [
+              "Mean wind speed (m/s)",
+              "7.0",
+              "9.5"
+            ],
+            [
+              "Electricity (MWh per turbine per year)",
+              "7,000",
+              "12,600"
+            ],
+            [
+              "Cost to build (millions of dollars per turbine)",
+              "4",
+              "9"
+            ],
+            [
+              "Bats killed per turbine per year",
+              "12",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-6-12-q06",
+      "topicId": "apes-6-12",
+      "concept": "judge",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Each site has 20 turbines. How much more electricity does the offshore farm make in a year?",
+      "choices": [
+        "5,600 MWh",
+        "112,000 MWh",
+        "252,000 MWh",
+        "140,000 MWh"
+      ],
+      "correctAnswer": 1,
+      "explanation": "12,600 − 7,000 = 5,600 MWh for each turbine. 5,600 × 20 = 112,000 MWh.",
+      "choiceExplanations": [
+        "This is the difference for one turbine.",
+        "12,600 − 7,000 = 5,600 MWh for each turbine. 5,600 × 20 = 112,000 MWh.",
+        "This is the total for the offshore farm.",
+        "This is the total for the ridge."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the difference for one turbine first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Two wind farms with the same turbines (made up for practice)",
+          "columns": [
+            "Measure",
+            "Ridge",
+            "Offshore"
+          ],
+          "rows": [
+            [
+              "Mean wind speed (m/s)",
+              "7.0",
+              "9.5"
+            ],
+            [
+              "Electricity (MWh per turbine per year)",
+              "7,000",
+              "12,600"
+            ],
+            [
+              "Cost to build (millions of dollars per turbine)",
+              "4",
+              "9"
+            ],
+            [
+              "Bats killed per turbine per year",
+              "12",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-12-q07",
+      "topicId": "apes-6-12",
+      "concept": "judge",
+      "difficulty": "medium",
+      "skill": "environmental-solutions",
+      "prompt": "Which step would most directly reduce the number of bats that turbines kill?",
+      "choices": [
+        "Paint the towers green",
+        "Build the turbines closer together",
+        "Stop the blades on nights when bats migrate",
+        "Use the electricity to heat homes"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Bats are at risk only when the blades turn. Stopping them for a few nights costs little electricity.",
+      "choiceExplanations": [
+        "This has little effect on bats in the dark.",
+        "This would not help the bats.",
+        "Bats are at risk only when the blades turn. Stopping them for a few nights costs little electricity.",
+        "The use of the power does not matter to bats."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When and where are bats and moving blades in the same place?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    },
+    {
+      "id": "apes-6-12-q08",
+      "topicId": "apes-6-12",
+      "concept": "judge",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "A planner has $36 million and wants the most electricity per year. Which choice do the data support?",
+      "choices": [
+        "9 ridge turbines, because they would make 63,000 MWh",
+        "9 offshore turbines, because they kill fewer bats",
+        "4 offshore turbines, because the wind is stronger there",
+        "Neither, because the two choices make the same amount"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Ridge: 36 ÷ 4 = 9 turbines, and 9 × 7,000 = 63,000 MWh. Offshore: 36 ÷ 9 = 4 turbines, and 4 × 12,600 = 50,400 MWh.",
+      "choiceExplanations": [
+        "Ridge: 36 ÷ 4 = 9 turbines, and 9 × 7,000 = 63,000 MWh. Offshore: 36 ÷ 9 = 4 turbines, and 4 × 12,600 = 50,400 MWh.",
+        "Nine would cost $81 million.",
+        "They would make 4 × 12,600 = 50,400 MWh, which is less than the ridge would.",
+        "They would make 63,000 and 50,400 MWh."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How many turbines of each kind can the planner buy?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Two wind farms with the same turbines (made up for practice)",
+          "columns": [
+            "Measure",
+            "Ridge",
+            "Offshore"
+          ],
+          "rows": [
+            [
+              "Mean wind speed (m/s)",
+              "7.0",
+              "9.5"
+            ],
+            [
+              "Electricity (MWh per turbine per year)",
+              "7,000",
+              "12,600"
+            ],
+            [
+              "Cost to build (millions of dollars per turbine)",
+              "4",
+              "9"
+            ],
+            [
+              "Bats killed per turbine per year",
+              "12",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-12-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-12",
+      "title": "Topic 6.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-12-q01",
+        "apes-6-12-q02",
+        "apes-6-12-q03"
+      ]
+    },
+    {
+      "id": "apes-6-12-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-12",
+      "title": "Wind Energy topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-12-q04",
+        "apes-6-12-q05",
+        "apes-6-12-q06",
+        "apes-6-12-q07",
+        "apes-6-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "how": {
+      "id": "how",
+      "title": "From breeze to battery",
+      "section": "how",
+      "topicId": "apes-6-12"
+    },
+    "judge": {
+      "id": "judge",
+      "title": "Good and bad",
+      "section": "judge",
+      "topicId": "apes-6-12"
+    }
+  },
+  "assets": {}
+}

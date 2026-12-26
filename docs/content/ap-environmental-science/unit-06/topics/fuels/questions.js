@@ -1,0 +1,147 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const coals = stimulus(
+  table(
+    "Three samples of coal (typical values, rounded)",
+    ["Sample", "Carbon", "Energy (MJ/kg)", "Water"],
+    [
+      ["1", "30%", "15", "40%"],
+      ["2", "70%", "27", "8%"],
+      ["3", "92%", "32", "3%"],
+    ],
+  ),
+);
+
+export const bank = build("6.3", [
+  question(
+    "solid",
+    1,
+    "easy",
+    "Which kind of coal has the most carbon and energy?",
+    [
+      ["Lignite", "It has the least of the three."],
+      ["Anthracite", null],
+      ["Bituminous", "It is in the middle and is used the most."],
+      ["Peat", "Peat is a stage before coal and has less carbon."],
+    ],
+    "A",
+    "Anthracite has been pressed and heated the most, so it holds the most carbon.",
+    "Which one has been buried the deepest?",
+  ),
+  question(
+    "solid",
+    1,
+    "easy",
+    "What is peat?",
+    [
+      ["A hard, black coal", "This is anthracite."],
+      ["A gas that is mostly methane", "This is natural gas."],
+      ["A mix of sand and bitumen", "This is found in tar sands."],
+      ["Partly decomposed plant material", null],
+    ],
+    "C",
+    "Peat forms in bogs. It can be dried and burned, and with time and pressure, it can become coal.",
+    "It is the first stage on the path to coal.",
+  ),
+  question(
+    "liquid",
+    1,
+    "easy",
+    "What is natural gas mostly made of?",
+    [
+      ["Methane", null],
+      ["Hydrogen sulfide", "This can be present in small amounts."],
+      ["Carbon dioxide", "This forms when gas burns."],
+      ["Oxygen", "Oxygen reacts with the gas when it burns."],
+    ],
+    "B",
+    "Methane is CH₄, one carbon with four hydrogens.",
+    "Its formula is CH₄.",
+  ),
+  question(
+    "liquid",
+    1,
+    "medium",
+    "Why does it take a great deal of energy to get oil from tar sands?",
+    [
+      ["The oil is far out at sea.", "Tar sands are on land."],
+      ["The sand must first be turned into coal.", "Sand cannot become coal."],
+      ["The thick bitumen must be separated from sand, clay, and water.", null],
+      [
+        "The oil escapes into the air as a gas.",
+        "Bitumen is very thick and does not do this.",
+      ],
+    ],
+    "D",
+    "Workers often heat the bitumen with steam so that it will flow.",
+    "What is the oil mixed with?",
+  ),
+  question(
+    "cogen",
+    1,
+    "medium",
+    "What is cogeneration?",
+    [
+      [
+        "The burning of two fuels in the same furnace",
+        "The word refers to two products and not two fuels.",
+      ],
+      ["The use of coal to make natural gas", "No fuel is changed into another."],
+      [
+        "The sharing of one power plant by two countries",
+        "The word is not about owners.",
+      ],
+      ["The making of electricity and useful heat from one fuel", null],
+    ],
+    "A",
+    "Heat that would be wasted warms buildings or is used in a factory, so less fuel is needed in all.",
+    "“Co-” means together. What two things are made together?",
+  ),
+  question(
+    "solid",
+    5,
+    "medium",
+    "Which sample is most likely lignite?",
+    [
+      ["Sample 2", "Its values fit bituminous coal."],
+      ["Sample 1", null],
+      ["Sample 3", "With 92% carbon, it fits anthracite."],
+      ["None of the three", "One of them has the low energy and high water of lignite."],
+    ],
+    "A",
+    "Lignite is soft, young coal. It has a great deal of water and little carbon and energy.",
+    "Look for the least carbon and the most water.",
+    coals,
+  ),
+  question(
+    "solid",
+    6,
+    "medium",
+    "A stove needs 540 MJ of heat. How much more of sample 1 than of sample 2 would it burn?",
+    [
+      ["20 kg", "This is the mass of sample 2 that is needed."],
+      ["36 kg", "This is the mass of sample 1 that is needed."],
+      ["16 kg", null],
+      ["12 kg", "This is the difference in energy per kilogram, 27 − 15."],
+    ],
+    "A",
+    "Sample 1: 540 ÷ 15 = 36 kg. Sample 2: 540 ÷ 27 = 20 kg. 36 − 20 = 16 kg.",
+    "Find the mass of each sample, and then subtract.",
+    coals,
+  ),
+  question(
+    "cogen",
+    6,
+    "hard",
+    "A plant burns fuel with 900 MJ of energy. It makes 300 MJ of electricity and sends 390 MJ of heat to nearby homes. What share of the energy is used?",
+    [
+      ["77%", null],
+      ["43%", "This counts only the heat."],
+      ["23%", "This is the share that is wasted."],
+      ["33%", "This counts only the electricity."],
+    ],
+    "D",
+    "(300 + 390) ÷ 900 ≈ 0.77, or 77%.",
+    "Add both useful outputs.",
+  ),
+]);

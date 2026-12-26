@@ -1,0 +1,646 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-8",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 8,
+    "code": "6.8",
+    "title": "Solar Energy",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "The sun can warm a floor, heat a tank, or push electrons through a wire. These are three different systems."
+  },
+  "framework": null,
+  "contentRevision": "1d502d9512ffe418",
+  "questions": [
+    {
+      "id": "apes-6-8-q01",
+      "topicId": "apes-6-8",
+      "concept": "three",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What does a photovoltaic cell do?",
+      "choices": [
+        "It heats water to make steam.",
+        "It turns light directly into electricity.",
+        "It stores heat in a stone floor.",
+        "It burns fuel when the sun is out."
+      ],
+      "correctAnswer": 1,
+      "explanation": "“Photo” means light, and “voltaic” refers to electricity.",
+      "choiceExplanations": [
+        "No water or steam is used.",
+        "“Photo” means light, and “voltaic” refers to electricity.",
+        "This is passive solar design.",
+        "It uses no fuel."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Take the word apart.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-8-q02",
+      "topicId": "apes-6-8",
+      "concept": "three",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which is an example of passive solar energy?",
+      "choices": [
+        "A pump that moves warm water from the roof to a tank",
+        "Panels that charge the battery of a car",
+        "A fan that blows warm air from a collector",
+        "Large windows that let the sun warm a room"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Passive systems use the design of the building and no equipment.",
+      "choiceExplanations": [
+        "A pump makes the system active.",
+        "These are photovoltaic cells.",
+        "A fan is mechanical equipment.",
+        "Passive systems use the design of the building and no equipment."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the one with nothing mechanical.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-8-q03",
+      "topicId": "apes-6-8",
+      "concept": "three",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "How does an active solar system differ from a passive one?",
+      "choices": [
+        "It uses pumps or fans.",
+        "It works only at night and in winter.",
+        "It makes electricity from light.",
+        "It uses no equipment of any kind."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Pumps or fans move a heated liquid or air to a place where the heat can be kept for later.",
+      "choiceExplanations": [
+        "Pumps or fans move a heated liquid or air to a place where the heat can be kept for later.",
+        "It needs sunlight to collect heat.",
+        "Photovoltaic cells do this.",
+        "This describes a passive system."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "“Active” suggests that something moves.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-8-q04",
+      "topicId": "apes-6-8",
+      "concept": "effects",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What limits the use of photovoltaic cells?",
+      "choices": [
+        "The supply of uranium",
+        "The height of a river",
+        "The availability of sunlight",
+        "The amount of hydrogen sulfide"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Night, clouds, and short winter days all reduce the electricity that cells make.",
+      "choiceExplanations": [
+        "This limits nuclear power.",
+        "This matters for hydroelectric power.",
+        "Night, clouds, and short winter days all reduce the electricity that cells make.",
+        "This is a concern with geothermal wells."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What do the cells need in order to work?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-8-q05",
+      "topicId": "apes-6-8",
+      "concept": "effects",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Which is an environmental drawback of a very large solar farm in a desert?",
+      "choices": [
+        "It releases sulfur dioxide.",
+        "It cools the whole planet too much.",
+        "It fills rivers with sediment.",
+        "It can destroy desert habitat."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Clearing and fencing the land removes plants and burrows that desert animals need.",
+      "choiceExplanations": [
+        "It burns no fuel.",
+        "It does not have this effect.",
+        "This is not the main concern with solar farms.",
+        "Clearing and fencing the land removes plants and burrows that desert animals need."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What was on the land before the panels?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-8-q06",
+      "topicId": "apes-6-8",
+      "concept": "effects",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "How much electricity would the roof make in June, which has 30 days?",
+      "choices": [
+        "195 kWh",
+        "780 kWh",
+        "540 kWh",
+        "26 kWh"
+      ],
+      "correctAnswer": 1,
+      "explanation": "26 kWh/day × 30 days = 780 kWh.",
+      "choiceExplanations": [
+        "This multiplies the hours of sun by 30.",
+        "26 kWh/day × 30 days = 780 kWh.",
+        "This uses the figure for March.",
+        "This is the amount for one day."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply the daily amount by the number of days.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Electricity from one roof of solar panels (made up for practice)",
+          "columns": [
+            "Month",
+            "Hours of full sun per day",
+            "Electricity (kWh/day)"
+          ],
+          "rows": [
+            [
+              "December",
+              "2.5",
+              "10"
+            ],
+            [
+              "March",
+              "4.5",
+              "18"
+            ],
+            [
+              "June",
+              "6.5",
+              "26"
+            ],
+            [
+              "September",
+              "5.0",
+              "20"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-8-q07",
+      "topicId": "apes-6-8",
+      "concept": "effects",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What do the data show about the panels?",
+      "choices": [
+        "They make the most in December.",
+        "They make the same amount all year.",
+        "They make 4 kWh per hour of sun.",
+        "They work better when there is less sun."
+      ],
+      "correctAnswer": 2,
+      "explanation": "10 ÷ 2.5 = 4, 18 ÷ 4.5 = 4, 26 ÷ 6.5 = 4, and 20 ÷ 5.0 = 4.",
+      "choiceExplanations": [
+        "December has the least.",
+        "The amount goes from 10 to 26 kWh a day.",
+        "10 ÷ 2.5 = 4, 18 ÷ 4.5 = 4, 26 ÷ 6.5 = 4, and 20 ÷ 5.0 = 4.",
+        "More sun gives more electricity."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Divide the electricity by the hours of sun in each row.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Electricity from one roof of solar panels (made up for practice)",
+          "columns": [
+            "Month",
+            "Hours of full sun per day",
+            "Electricity (kWh/day)"
+          ],
+          "rows": [
+            [
+              "December",
+              "2.5",
+              "10"
+            ],
+            [
+              "March",
+              "4.5",
+              "18"
+            ],
+            [
+              "June",
+              "6.5",
+              "26"
+            ],
+            [
+              "September",
+              "5.0",
+              "20"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-6-8-q08",
+      "topicId": "apes-6-8",
+      "concept": "effects",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "The family uses 18 kWh every day of the year and has no battery. Which plan would best solve the problem that the data show?",
+      "choices": [
+        "Trade power with the grid",
+        "Remove half of the panels in winter",
+        "Use more electricity in December",
+        "Turn the panels to face north all year"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The roof makes 8 kWh more than they need in June and 8 kWh less in December. A connection to the grid covers the difference.",
+      "choiceExplanations": [
+        "The roof makes 8 kWh more than they need in June and 8 kWh less in December. A connection to the grid covers the difference.",
+        "This would make the shortage worse.",
+        "The roof makes the least in that month.",
+        "In the Northern Hemisphere, this would reduce the output."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "When does the roof make too much, and when too little?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Electricity from one roof of solar panels (made up for practice)",
+          "columns": [
+            "Month",
+            "Hours of full sun per day",
+            "Electricity (kWh/day)"
+          ],
+          "rows": [
+            [
+              "December",
+              "2.5",
+              "10"
+            ],
+            [
+              "March",
+              "4.5",
+              "18"
+            ],
+            [
+              "June",
+              "6.5",
+              "26"
+            ],
+            [
+              "September",
+              "5.0",
+              "20"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-8-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-8",
+      "title": "Topic 6.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-8-q01",
+        "apes-6-8-q02",
+        "apes-6-8-q03"
+      ]
+    },
+    {
+      "id": "apes-6-8-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-8",
+      "title": "Solar Energy topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-8-q04",
+        "apes-6-8-q05",
+        "apes-6-8-q06",
+        "apes-6-8-q07",
+        "apes-6-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "three": {
+      "id": "three",
+      "title": "Three systems",
+      "section": "three",
+      "topicId": "apes-6-8"
+    },
+    "effects": {
+      "id": "effects",
+      "title": "Clean, with limits",
+      "section": "effects",
+      "topicId": "apes-6-8"
+    }
+  },
+  "assets": {}
+}

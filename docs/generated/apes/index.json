@@ -10,15 +10,15 @@
     "subject": "Science",
     "order": 9,
     "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for.",
-    "readyTopicCount": 53,
-    "questionCount": 424,
+    "readyTopicCount": 66,
+    "questionCount": 528,
     "unitStates": [
       1,
       1,
       1,
       1,
       1,
-      0,
+      1,
       0,
       0,
       0
@@ -1125,19 +1125,230 @@
       "number": 6,
       "title": "Energy Resources and Consumption",
       "period": "AP Exam weighting 10–15%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+      "quizzes": [
+        {
+          "id": "apes-6-practice",
+          "courseId": "apes",
+          "unitId": "apes-6",
+          "title": "Unit 6 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-6-1",
+              "questionIds": [
+                "apes-6-1-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-2",
+              "questionIds": [
+                "apes-6-2-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-3",
+              "questionIds": [
+                "apes-6-3-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-4",
+              "questionIds": [
+                "apes-6-4-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-5",
+              "questionIds": [
+                "apes-6-5-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-6",
+              "questionIds": [
+                "apes-6-6-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-7",
+              "questionIds": [
+                "apes-6-7-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-8",
+              "questionIds": [
+                "apes-6-8-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-9",
+              "questionIds": [
+                "apes-6-9-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-10",
+              "questionIds": [
+                "apes-6-10-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-11",
+              "questionIds": [
+                "apes-6-11-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-12",
+              "questionIds": [
+                "apes-6-12-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-13",
+              "questionIds": [
+                "apes-6-13-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-1",
+              "questionIds": [
+                "apes-6-1-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-3",
+              "questionIds": [
+                "apes-6-3-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-5",
+              "questionIds": [
+                "apes-6-5-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-7",
+              "questionIds": [
+                "apes-6-7-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-9",
+              "questionIds": [
+                "apes-6-9-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-11",
+              "questionIds": [
+                "apes-6-11-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-13",
+              "questionIds": [
+                "apes-6-13-q04"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "apes-6-1-quiz",
+          "title": "Renewable and Nonrenewable Resources topic quiz"
+        },
+        {
+          "id": "apes-6-2-quiz",
+          "title": "Global Energy Consumption topic quiz"
+        },
+        {
+          "id": "apes-6-3-quiz",
+          "title": "Fuel Types and Uses topic quiz"
+        },
+        {
+          "id": "apes-6-4-quiz",
+          "title": "Distribution of Natural Energy Resources topic quiz"
+        },
+        {
+          "id": "apes-6-5-quiz",
+          "title": "Fossil Fuels topic quiz"
+        },
+        {
+          "id": "apes-6-6-quiz",
+          "title": "Nuclear Power topic quiz"
+        },
+        {
+          "id": "apes-6-7-quiz",
+          "title": "Energy from Biomass topic quiz"
+        },
+        {
+          "id": "apes-6-8-quiz",
+          "title": "Solar Energy topic quiz"
+        },
+        {
+          "id": "apes-6-9-quiz",
+          "title": "Hydroelectric Power topic quiz"
+        },
+        {
+          "id": "apes-6-10-quiz",
+          "title": "Geothermal Energy topic quiz"
+        },
+        {
+          "id": "apes-6-11-quiz",
+          "title": "Hydrogen Fuel Cell topic quiz"
+        },
+        {
+          "id": "apes-6-12-quiz",
+          "title": "Wind Energy topic quiz"
+        },
+        {
+          "id": "apes-6-13-quiz",
+          "title": "Energy Conservation topic quiz"
+        }
+      ],
+      "topicCount": 13,
+      "firstTopic": {
+        "id": "apes-6-1",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "order": 1,
+        "code": "6.1",
+        "title": "Renewable and Nonrenewable Resources",
+        "period": "Unit 6",
+        "status": "ready",
+        "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "apes-6-frq-1",
+          "title": "Heating a town",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "apes-6-frq-2",
+          "title": "A nuclear plant and its river",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

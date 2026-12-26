@@ -1,4 +1,5 @@
-// Title and weighting follow the CED. Topics are added as they are written.
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
 
 export const unit = {
   schemaVersion: 1,
@@ -7,5 +8,38 @@ export const unit = {
   number: 6,
   title: "Energy Resources and Consumption",
   period: "AP Exam weighting 10–15%",
-  status: "soon",
+  status: "ready",
+  description:
+    "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+  quizzes: [
+    {
+      id: "apes-6-practice",
+      courseId: "apes",
+      unitId: "apes-6",
+      title: "Unit 6 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("6.1", [6]),
+        mix("6.2", [6]),
+        mix("6.3", [6]),
+        mix("6.4", [6]),
+        mix("6.5", [6]),
+        mix("6.6", [6]),
+        mix("6.7", [6]),
+        mix("6.8", [6]),
+        mix("6.9", [6]),
+        mix("6.10", [6]),
+        mix("6.11", [6]),
+        mix("6.12", [6]),
+        mix("6.13", [6]),
+        mix("6.1", [4]),
+        mix("6.3", [4]),
+        mix("6.5", [4]),
+        mix("6.7", [4]),
+        mix("6.9", [4]),
+        mix("6.11", [4]),
+        mix("6.13", [4]),
+      ],
+    },
+  ],
 };

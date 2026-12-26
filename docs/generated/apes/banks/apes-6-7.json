@@ -1,0 +1,576 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-7",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 7,
+    "code": "6.7",
+    "title": "Energy from Biomass",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "The oldest fuel is still the main one for billions of people who cook over a fire."
+  },
+  "framework": null,
+  "contentRevision": "5f2e0e169ca11637",
+  "questions": [
+    {
+      "id": "apes-6-7-q01",
+      "topicId": "apes-6-7",
+      "concept": "what",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which is a biomass fuel?",
+      "choices": [
+        "Coal",
+        "Charcoal",
+        "Uranium",
+        "Natural gas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Charcoal is made from wood, so its energy came from plants that lived not long ago.",
+      "choiceExplanations": [
+        "It is a fossil fuel.",
+        "Charcoal is made from wood, so its energy came from plants that lived not long ago.",
+        "It is a metal that is mined.",
+        "It is a fossil fuel too."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which one comes from trees?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-7-q02",
+      "topicId": "apes-6-7",
+      "concept": "what",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Why do many people in developing countries cook with wood?",
+      "choices": [
+        "It makes no smoke.",
+        "It is required by law.",
+        "It gives more energy per kilogram than any other fuel.",
+        "It is easy to find and costs little."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Families can gather it themselves, even where there is no gas or electricity.",
+      "choiceExplanations": [
+        "It makes a great deal.",
+        "This is not the usual reason.",
+        "Coal, oil, and gas all give more.",
+        "Families can gather it themselves, even where there is no gas or electricity."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think about price and access.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-7-q03",
+      "topicId": "apes-6-7",
+      "concept": "what",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why is burning wood indoors harmful to health?",
+      "choices": [
+        "It releases harmful smoke.",
+        "It releases dangerous radiation.",
+        "It dries out drinking water.",
+        "It raises the level of oxygen in the room."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Particulates damage the lungs, and carbon monoxide keeps blood from carrying oxygen.",
+      "choiceExplanations": [
+        "Particulates damage the lungs, and carbon monoxide keeps blood from carrying oxygen.",
+        "Wood smoke is not a source of dangerous radiation.",
+        "This is not the main harm.",
+        "Burning uses oxygen."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What is in smoke?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-7-q04",
+      "topicId": "apes-6-7",
+      "concept": "neutral",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why is burning wood sometimes called carbon neutral?",
+      "choices": [
+        "Wood contains no carbon at all.",
+        "Wood smoke contains no carbon dioxide.",
+        "The tree took in that carbon while it grew.",
+        "The carbon turns into ash and stays on the ground."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The carbon was in the air not long ago. If new trees grow, they take it in again.",
+      "choiceExplanations": [
+        "About half of dry wood is carbon.",
+        "It contains a great deal.",
+        "The carbon was in the air not long ago. If new trees grow, they take it in again.",
+        "Most of it goes into the air."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where did the tree get its carbon?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-7-q05",
+      "topicId": "apes-6-7",
+      "concept": "ethanol",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What is a drawback of ethanol made from corn?",
+      "choices": [
+        "It cannot be burned in the engine of a car.",
+        "It adds more ancient carbon than gasoline does.",
+        "It is made from a nonrenewable crop.",
+        "It takes nearly as much energy to make as it gives."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Tractors, fertilizer, and distilling all take energy, so the return on the investment is low.",
+      "choiceExplanations": [
+        "Many cars can burn a mix of ethanol and gasoline.",
+        "Its carbon came from the air not long ago.",
+        "Corn is planted again each year.",
+        "Tractors, fertilizer, and distilling all take energy, so the return on the investment is low."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How much energy does it take to grow corn and distill the alcohol?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-7-q06",
+      "topicId": "apes-6-7",
+      "concept": "what",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "How much wood would a family save in a year of 365 days with the closed stove?",
+      "choices": [
+        "3.5 kg",
+        "1,277.5 kg",
+        "1,642.5 kg",
+        "2,920 kg"
+      ],
+      "correctAnswer": 1,
+      "explanation": "8.0 − 4.5 = 3.5 kg a day. 3.5 × 365 = 1,277.5 kg.",
+      "choiceExplanations": [
+        "This is the saving for one day.",
+        "8.0 − 4.5 = 3.5 kg a day. 3.5 × 365 = 1,277.5 kg.",
+        "This is what the closed stove uses in a year.",
+        "This is what the open fire uses in a year."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the saving for one day first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Two ways to cook for one family (made up for practice)",
+          "columns": [
+            "Measure",
+            "Open fire",
+            "Closed stove with a chimney"
+          ],
+          "rows": [
+            [
+              "Wood used (kg/day)",
+              "8.0",
+              "4.5"
+            ],
+            [
+              "Particulates in the kitchen (µg/m³)",
+              "900",
+              "120"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-7-q07",
+      "topicId": "apes-6-7",
+      "concept": "ethanol",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "It takes 50 MJ of energy to make fuel A, which holds 65 MJ, and 10 MJ to make fuel B, which holds 40 MJ. Which statement is correct?",
+      "choices": [
+        "Fuel A has the better ratio, because it holds more energy.",
+        "The two fuels have the same ratio.",
+        "Fuel B has the better ratio, 4.0 compared with 1.3.",
+        "Fuel B has the better ratio, 30 compared with 15."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Energy return on energy investment is energy out ÷ energy in. A: 65 ÷ 50 = 1.3. B: 40 ÷ 10 = 4.0.",
+      "choiceExplanations": [
+        "Compare the energy out with the energy in.",
+        "65 ÷ 50 = 1.3 and 40 ÷ 10 = 4.0.",
+        "Energy return on energy investment is energy out ÷ energy in. A: 65 ÷ 50 = 1.3. B: 40 ÷ 10 = 4.0.",
+        "These are differences and not ratios."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Divide the energy out by the energy in.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-7-q08",
+      "topicId": "apes-6-7",
+      "concept": "neutral",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "A company says, “Our power plant burns wood, so it is carbon neutral.” Which fact would weaken this claim most?",
+      "choices": [
+        "The forests that supply it are not replanted.",
+        "The wood was once part of living trees.",
+        "The plant’s chimney is 60 meters tall.",
+        "The plant makes electricity day and night."
+      ],
+      "correctAnswer": 0,
+      "explanation": "If no trees grow back, the carbon stays in the air. The claim depends on regrowth.",
+      "choiceExplanations": [
+        "If no trees grow back, the carbon stays in the air. The claim depends on regrowth.",
+        "This is why people make the claim at all.",
+        "Its height does not change the carbon.",
+        "This does not concern carbon."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What must happen after the trees are burned for the claim to be true?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-7-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-7",
+      "title": "Topic 6.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-7-q01",
+        "apes-6-7-q02",
+        "apes-6-7-q03"
+      ]
+    },
+    {
+      "id": "apes-6-7-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-7",
+      "title": "Energy from Biomass topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-7-q04",
+        "apes-6-7-q05",
+        "apes-6-7-q06",
+        "apes-6-7-q07",
+        "apes-6-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "what": {
+      "id": "what",
+      "title": "What counts as biomass",
+      "section": "what",
+      "topicId": "apes-6-7"
+    },
+    "neutral": {
+      "id": "neutral",
+      "title": "Is it carbon neutral?",
+      "section": "neutral",
+      "topicId": "apes-6-7"
+    },
+    "ethanol": {
+      "id": "ethanol",
+      "title": "Fuel from a field",
+      "section": "ethanol",
+      "topicId": "apes-6-7"
+    }
+  },
+  "assets": {}
+}

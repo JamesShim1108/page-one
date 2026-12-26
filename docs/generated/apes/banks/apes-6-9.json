@@ -1,0 +1,603 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-9",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 9,
+    "code": "6.9",
+    "title": "Hydroelectric Power",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "A dam makes electricity without smoke. It also turns a river into a lake."
+  },
+  "framework": null,
+  "contentRevision": "4a70f71d2165475d",
+  "questions": [
+    {
+      "id": "apes-6-9-q01",
+      "topicId": "apes-6-9",
+      "concept": "ways",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "In a hydroelectric dam, what spins the turbine?",
+      "choices": [
+        "Steam from boiling water",
+        "Falling water",
+        "Wind over the reservoir",
+        "Burning gas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Water that is held behind the dam falls through pipes and pushes the blades.",
+      "choiceExplanations": [
+        "No heat is used.",
+        "Water that is held behind the dam falls through pipes and pushes the blades.",
+        "Wind turbines use wind.",
+        "No fuel is burned."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "“Hydro” means water.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-9-q02",
+      "topicId": "apes-6-9",
+      "concept": "ways",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is tidal power?",
+      "choices": [
+        "Electricity from hot rock near the coast",
+        "Electricity from sunlight on the sea",
+        "Electricity from wind at a beach",
+        "Electricity from water that moves with the tides"
+      ],
+      "correctAnswer": 3,
+      "explanation": "As the tide comes in and goes out, moving water turns a turbine.",
+      "choiceExplanations": [
+        "This is geothermal power.",
+        "This is solar power.",
+        "This is wind power.",
+        "As the tide comes in and goes out, moving water turns a turbine."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What moves water in and out along a coast twice a day?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-9-q03",
+      "topicId": "apes-6-9",
+      "concept": "river",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why does a dam lead to less sediment in the river below it?",
+      "choices": [
+        "Sediment settles in the slow water.",
+        "Fish eat the sediment.",
+        "The turbine grinds the sediment into gas.",
+        "The water below the dam becomes too salty."
+      ],
+      "correctAnswer": 0,
+      "explanation": "When water slows down, it can no longer carry mud and sand, so they sink behind the dam.",
+      "choiceExplanations": [
+        "When water slows down, it can no longer carry mud and sand, so they sink behind the dam.",
+        "They do not remove it.",
+        "Turbines do not do this.",
+        "This is not what happens."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What happens to mud when moving water becomes still?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-9-q04",
+      "topicId": "apes-6-9",
+      "concept": "river",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "How can a dam harm salmon?",
+      "choices": [
+        "It makes the ocean too warm for them.",
+        "It gives them too much space.",
+        "It blocks their way up the river.",
+        "It fills the river with radiation."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Adult salmon swim up rivers to breed. Without a way past the dam, they cannot reach those places.",
+      "choiceExplanations": [
+        "A dam does not change the whole ocean.",
+        "Space is not the problem.",
+        "Adult salmon swim up rivers to breed. Without a way past the dam, they cannot reach those places.",
+        "A dam has nothing to do with radiation."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which way do salmon swim to breed?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-9-q05",
+      "topicId": "apes-6-9",
+      "concept": "ways",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What is an advantage of hydroelectric power over solar power?",
+      "choices": [
+        "It can be built in a desert with no river.",
+        "It costs nothing to build.",
+        "It never affects wildlife.",
+        "It can make electricity at night."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Water can be stored behind the dam and released at any hour.",
+      "choiceExplanations": [
+        "It needs moving water.",
+        "Dams are very expensive.",
+        "Dams block fish and flood land.",
+        "Water can be stored behind the dam and released at any hour."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "When do solar panels stop working?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-9-q06",
+      "topicId": "apes-6-9",
+      "concept": "river",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "By what percent did sediment below the dam fall?",
+      "choices": [
+        "12.5%",
+        "87.5%",
+        "10.5%",
+        "700%"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(12 − 1.5) ÷ 12 × 100 = 87.5%.",
+      "choiceExplanations": [
+        "This is 1.5 ÷ 12, the share that is left.",
+        "(12 − 1.5) ÷ 12 × 100 = 87.5%.",
+        "This is the change in millions of tons and not a percent.",
+        "This divides by the later value."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Divide the change by the value before the dam.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A river before and after a dam (made up for practice)",
+          "columns": [
+            "Measure below the dam",
+            "Before",
+            "After"
+          ],
+          "rows": [
+            [
+              "Sediment (million tons/yr)",
+              "12",
+              "1.5"
+            ],
+            [
+              "Salmon that return each year",
+              "40,000",
+              "3,000"
+            ],
+            [
+              "Floods of the valley per decade",
+              "7",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-9-q07",
+      "topicId": "apes-6-9",
+      "concept": "river",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Farmers in the valley below the dam have to buy more fertilizer than before. Which data help to explain this?",
+      "choices": [
+        "The number of salmon fell to 3,000.",
+        "The river still carries water.",
+        "Floods and sediment both fell.",
+        "The dam makes electricity for the city."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Floods used to spread mud that was rich in nutrients over the fields. Now the mud stays behind the dam.",
+      "choiceExplanations": [
+        "Salmon have little to do with the farmers’ fertilizer.",
+        "This is not in the table and explains nothing.",
+        "Floods used to spread mud that was rich in nutrients over the fields. Now the mud stays behind the dam.",
+        "This does not affect the soil."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What did the floods leave on the fields?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A river before and after a dam (made up for practice)",
+          "columns": [
+            "Measure below the dam",
+            "Before",
+            "After"
+          ],
+          "rows": [
+            [
+              "Sediment (million tons/yr)",
+              "12",
+              "1.5"
+            ],
+            [
+              "Salmon that return each year",
+              "40,000",
+              "3,000"
+            ],
+            [
+              "Floods of the valley per decade",
+              "7",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-6-9-q08",
+      "topicId": "apes-6-9",
+      "concept": "river",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "An old dam makes little electricity and blocks salmon. Which argument for removing it is supported best by environmental science?",
+      "choices": [
+        "Salmon and sediment could move along the river again.",
+        "Removing the dam would make the river renewable.",
+        "Dams release more sulfur dioxide than coal plants do.",
+        "Without the dam, the river would stop flowing."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The benefit of the dam is small, and removing it restores habitat for fish and sediment for the banks.",
+      "choiceExplanations": [
+        "The benefit of the dam is small, and removing it restores habitat for fish and sediment for the banks.",
+        "The river is already a renewable resource.",
+        "They release none as they run.",
+        "It would flow freely."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which two things does a dam block?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-9-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-9",
+      "title": "Topic 6.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-9-q01",
+        "apes-6-9-q02",
+        "apes-6-9-q03"
+      ]
+    },
+    {
+      "id": "apes-6-9-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-9",
+      "title": "Hydroelectric Power topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-9-q04",
+        "apes-6-9-q05",
+        "apes-6-9-q06",
+        "apes-6-9-q07",
+        "apes-6-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "ways": {
+      "id": "ways",
+      "title": "Three ways to use moving water",
+      "section": "ways",
+      "topicId": "apes-6-9"
+    },
+    "river": {
+      "id": "river",
+      "title": "What a dam does to a river",
+      "section": "river",
+      "topicId": "apes-6-9"
+    }
+  },
+  "assets": {}
+}

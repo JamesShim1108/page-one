@@ -128,4 +128,46 @@ export const sources = [
     url: "https://images.nasa.gov/details/iss015e29867",
     note: "The photograph in Topic 5.9 and the size of the mine.",
   },
+  {
+    id: "nasa-aral",
+    label: "NASA Earth Observatory: Shrinking Aral Sea",
+    url: "https://images.nasa.gov/details/GSFC_20171208_Archive_e000965",
+    note: "The satellite images in Topic 5.5 and the history of the diversion.",
+  },
+  {
+    id: "fiveable-6",
+    label: "Fiveable: AP Environmental Science Unit 6 review",
+    url: "https://fiveable.me/apes/unit-6",
+    note: "Checked for common mistakes and for the topics that students miss most, such as hydrogen fuel cells and fuel types.",
+  },
+  {
+    id: "albert-6",
+    label: "Albert: AP Environmental Science Unit 6 cheat sheet",
+    url: "https://www.albert.io/blog/ap-environmental-science-unit-6-cheat-sheet/",
+    note: "Checked for coverage of the unit’s 13 topics, for shares of world energy use, and for energy calculations.",
+  },
+  {
+    id: "princeton-8",
+    label: "The Princeton Review: AP Environmental Science, energy drill",
+    url: "https://content.randomhouse.com/assets/9780525568629/pdfs/Chapter_8_Drill.pdf",
+    note: "Checked for the terms and skills that its practice questions test. No questions are reproduced.",
+  },
+  {
+    id: "nasa-nile",
+    label: "NASA Earth Observatory: City lights illuminate the Nile",
+    url: "https://images.nasa.gov/details/GSFC_20171208_Archive_e001586",
+    note: "The satellite image in Topic 6.2.",
+  },
+  {
+    id: "nasa-solar",
+    label: "NASA: California solar farms",
+    url: "https://images.nasa.gov/details/PIA19268",
+    note: "The satellite image in Topic 6.8 and the area of the farm.",
+  },
+  {
+    id: "nasa-dam",
+    label: "NASA: Three Gorges Dam (Expedition 19)",
+    url: "https://images.nasa.gov/details/iss019e007720",
+    note: "The photograph in Topic 6.9.",
+  },
 ];

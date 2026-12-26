@@ -1,0 +1,152 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const farms = stimulus(
+  table(
+    "Two wind farms with the same turbines (made up for practice)",
+    ["Measure", "Ridge", "Offshore"],
+    [
+      ["Mean wind speed (m/s)", "7.0", "9.5"],
+      ["Electricity (MWh per turbine per year)", "7,000", "12,600"],
+      ["Cost to build (millions of dollars per turbine)", "4", "9"],
+      ["Bats killed per turbine per year", "12", "1"],
+    ],
+  ),
+);
+
+export const bank = build("6.12", [
+  question(
+    "how",
+    1,
+    "easy",
+    "How does a wind turbine make electricity?",
+    [
+      ["Moving air cools steam in a pipe.", "No steam is used."],
+      ["Moving air turns the blades.", null],
+      ["Moving air charges a panel on the blades.", "Blades have no panels."],
+      ["Moving air burns a small amount of fuel.", "No fuel is used."],
+    ],
+    "A",
+    "The kinetic energy of the air becomes motion of the blades and then electricity.",
+    "Follow the motion from the air to the generator.",
+  ),
+  question(
+    "judge",
+    1,
+    "easy",
+    "Which animals are most often harmed by the blades of wind turbines?",
+    [
+      ["Salmon and trout", "Dams harm these."],
+      ["Desert tortoises", "Large solar farms can harm these."],
+      ["Whales and dolphins", "They are not harmed by the blades."],
+      ["Birds and bats", null],
+    ],
+    "A",
+    "They can be killed if they fly into the spinning blades.",
+    "Which animals fly?",
+  ),
+  question(
+    "how",
+    1,
+    "medium",
+    "How is wind energy a form of solar energy?",
+    [
+      ["Heat from the sun moves the air.", null],
+      ["Wind blows only during the daylight hours.", "It blows at any hour."],
+      ["The blades are painted to take in light.", "Paint has no part in it."],
+      ["Turbines need sunlight to turn.", "They work at night too."],
+    ],
+    "B",
+    "Warm air rises, and cooler air moves in to take its place.",
+    "What makes air move?",
+  ),
+  question(
+    "judge",
+    1,
+    "medium",
+    "What is meant by the statement that wind is intermittent?",
+    [
+      ["It releases carbon dioxide at times.", "Turbines release none as they run."],
+      ["It is found only near the sea.", "Many inland places are windy."],
+      ["It does not blow all of the time.", null],
+      ["It can be used only once.", "Wind is renewable."],
+    ],
+    "D",
+    "When the air is still, turbines make no electricity, so another source or a battery is needed.",
+    "What happens on a still day?",
+  ),
+  question(
+    "judge",
+    5,
+    "medium",
+    "Which statement do the data support?",
+    [
+      ["The ridge has stronger wind.", "The wind there is 7.0 m/s, compared with 9.5."],
+      ["Offshore turbines are cheaper to build.", "They cost more than twice as much."],
+      ["Offshore turbines kill more bats.", "They kill 1 a year, compared with 12."],
+      ["Offshore turbines make more electricity.", null],
+    ],
+    "A",
+    "12,600 MWh a year is 80% more than 7,000.",
+    "Check each claim against its row.",
+    farms,
+  ),
+  question(
+    "judge",
+    6,
+    "medium",
+    "Each site has 20 turbines. How much more electricity does the offshore farm make in a year?",
+    [
+      ["5,600 MWh", "This is the difference for one turbine."],
+      ["112,000 MWh", null],
+      ["252,000 MWh", "This is the total for the offshore farm."],
+      ["140,000 MWh", "This is the total for the ridge."],
+    ],
+    "A",
+    "12,600 − 7,000 = 5,600 MWh for each turbine. 5,600 × 20 = 112,000 MWh.",
+    "Find the difference for one turbine first.",
+    farms,
+  ),
+  question(
+    "judge",
+    7,
+    "medium",
+    "Which step would most directly reduce the number of bats that turbines kill?",
+    [
+      ["Paint the towers green", "This has little effect on bats in the dark."],
+      ["Build the turbines closer together", "This would not help the bats."],
+      ["Stop the blades on nights when bats migrate", null],
+      [
+        "Use the electricity to heat homes",
+        "The use of the power does not matter to bats.",
+      ],
+    ],
+    "B",
+    "Bats are at risk only when the blades turn. Stopping them for a few nights costs little electricity.",
+    "When and where are bats and moving blades in the same place?",
+  ),
+  question(
+    "judge",
+    7,
+    "hard",
+    "A planner has $36 million and wants the most electricity per year. Which choice do the data support?",
+    [
+      ["9 ridge turbines, because they would make 63,000 MWh", null],
+      [
+        "9 offshore turbines, because they kill fewer bats",
+        "Nine would cost $81 million.",
+      ],
+      [
+        "4 offshore turbines, because the wind is stronger there",
+        "They would make 4 × 12,600 = 50,400 MWh, which is less than the ridge would.",
+      ],
+      [
+        "Neither, because the two choices make the same amount",
+        "They would make 63,000 and 50,400 MWh.",
+      ],
+    ],
+    "D",
+    "Ridge: 36 ÷ 4 = 9 turbines, and 9 × 7,000 = 63,000 MWh. Offshore: 36 ÷ 9 = 4 turbines, and 4 × 12,600 = 50,400 MWh.",
+    "How many turbines of each kind can the planner buy?",
+    farms,
+  ),
+]);

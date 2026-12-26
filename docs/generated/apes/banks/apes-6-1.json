@@ -1,0 +1,619 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-1",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 1,
+    "code": "6.1",
+    "title": "Renewable and Nonrenewable Resources",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+  },
+  "framework": null,
+  "contentRevision": "65f6f5d6594bf59d",
+  "questions": [
+    {
+      "id": "apes-6-1-q01",
+      "topicId": "apes-6-1",
+      "concept": "two",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What makes an energy source nonrenewable?",
+      "choices": [
+        "It releases smoke when people burn it.",
+        "It exists in a fixed amount.",
+        "It costs more than other sources.",
+        "It can be used only during the day."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Coal, oil, gas, and uranium do not refill on a human time scale.",
+      "choiceExplanations": [
+        "Wood does this too, and it is renewable.",
+        "Coal, oil, gas, and uranium do not refill on a human time scale.",
+        "Price does not decide this.",
+        "This describes solar energy, which is renewable."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think about supply and not about pollution.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-1-q02",
+      "topicId": "apes-6-1",
+      "concept": "two",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which list has only renewable sources?",
+      "choices": [
+        "Wind, uranium, and solar",
+        "Coal, oil, and natural gas",
+        "Natural gas, wood, and tides",
+        "Wind, solar, and geothermal"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Wind, sunlight, and heat from the Earth are refilled naturally.",
+      "choiceExplanations": [
+        "Uranium is mined from a fixed supply.",
+        "All three are fossil fuels.",
+        "Natural gas is a fossil fuel.",
+        "Wind, sunlight, and heat from the Earth are refilled naturally."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a source in each list that is mined or pumped.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-1-q03",
+      "topicId": "apes-6-1",
+      "concept": "care",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why is nuclear power nonrenewable, although it releases little carbon dioxide?",
+      "choices": [
+        "Its supply of uranium is limited.",
+        "It makes electricity from steam.",
+        "It is used in only a few countries.",
+        "Its power plants wear out after some years."
+      ],
+      "correctAnswer": 0,
+      "explanation": "“Renewable” is about the supply of the source and not about its emissions.",
+      "choiceExplanations": [
+        "“Renewable” is about the supply of the source and not about its emissions.",
+        "Geothermal plants do too, and they are renewable.",
+        "This has nothing to do with being renewable.",
+        "All power plants do."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What does a nuclear plant use as fuel?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-1-q04",
+      "topicId": "apes-6-1",
+      "concept": "care",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "When is wood used in a way that is not renewable?",
+      "choices": [
+        "When it is burned in a stove and not in a fireplace",
+        "When it is dried before it is burned",
+        "When it is cut faster than the forest grows",
+        "When it is used to heat a school"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Wood is refilled only if the harvest is no larger than the growth.",
+      "choiceExplanations": [
+        "The kind of fire does not matter.",
+        "Drying wood helps it to burn well.",
+        "Wood is refilled only if the harvest is no larger than the growth.",
+        "The user does not matter."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the harvest with the growth.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-1-q05",
+      "topicId": "apes-6-1",
+      "concept": "two",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What share of this state’s electricity comes from renewable sources?",
+      "choices": [
+        "21%",
+        "72%",
+        "50%",
+        "28%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Wind 17% + hydroelectric 7% + solar 4% = 28%.",
+      "choiceExplanations": [
+        "This leaves out hydroelectric power.",
+        "This is the nonrenewable share.",
+        "This counts nuclear power, which is nonrenewable.",
+        "Wind 17% + hydroelectric 7% + solar 4% = 28%."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Add only the sources that are refilled.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Sources of electricity in one state (made up for practice)",
+          "columns": [
+            "Source",
+            "Share"
+          ],
+          "rows": [
+            [
+              "Natural gas",
+              "38%"
+            ],
+            [
+              "Nuclear",
+              "22%"
+            ],
+            [
+              "Wind",
+              "17%"
+            ],
+            [
+              "Coal",
+              "12%"
+            ],
+            [
+              "Hydroelectric",
+              "7%"
+            ],
+            [
+              "Solar",
+              "4%"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-1-q06",
+      "topicId": "apes-6-1",
+      "concept": "two",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which statement about the table is correct?",
+      "choices": [
+        "Most of the electricity comes from coal.",
+        "Half of the electricity comes from fossil fuels.",
+        "No fossil fuels are used.",
+        "Wind supplies more than nuclear power does."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Natural gas 38% + coal 12% = 50%.",
+      "choiceExplanations": [
+        "Coal supplies 12%.",
+        "Natural gas 38% + coal 12% = 50%.",
+        "Natural gas and coal are fossil fuels.",
+        "Wind supplies 17%, and nuclear supplies 22%."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which two sources are fossil fuels?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Sources of electricity in one state (made up for practice)",
+          "columns": [
+            "Source",
+            "Share"
+          ],
+          "rows": [
+            [
+              "Natural gas",
+              "38%"
+            ],
+            [
+              "Nuclear",
+              "22%"
+            ],
+            [
+              "Wind",
+              "17%"
+            ],
+            [
+              "Coal",
+              "12%"
+            ],
+            [
+              "Hydroelectric",
+              "7%"
+            ],
+            [
+              "Solar",
+              "4%"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-6-1-q07",
+      "topicId": "apes-6-1",
+      "concept": "care",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "How do solar energy and wood differ as renewable sources?",
+      "choices": [
+        "Solar energy is a fossil fuel, and wood is not.",
+        "Wood can be used only at night.",
+        "Wood can be used up, but the sun’s supply does not shrink with use.",
+        "Solar energy can be used up, but wood cannot."
+      ],
+      "correctAnswer": 2,
+      "explanation": "However many panels we build, the same sunlight arrives. A forest shrinks if it is cut too fast.",
+      "choiceExplanations": [
+        "Neither one is a fossil fuel.",
+        "It can be used at any time.",
+        "However many panels we build, the same sunlight arrives. A forest shrinks if it is cut too fast.",
+        "This is reversed."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which supply gets smaller when people use more?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-1-q08",
+      "topicId": "apes-6-1",
+      "concept": "care",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "A country plans to replace all of its coal plants with nuclear plants. Which claim about the plan is accurate?",
+      "choices": [
+        "It would cut carbon emissions.",
+        "It would end thermal pollution in rivers.",
+        "It would make the country’s electricity renewable.",
+        "It would use no fuel from mines."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Nuclear power is low in carbon and nonrenewable. Both halves matter.",
+      "choiceExplanations": [
+        "Nuclear power is low in carbon and nonrenewable. Both halves matter.",
+        "Nuclear plants also release warm water.",
+        "Uranium is not renewable.",
+        "Uranium has to be mined."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check each claim against what you know about uranium.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-1-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-1",
+      "title": "Topic 6.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-1-q01",
+        "apes-6-1-q02",
+        "apes-6-1-q03"
+      ]
+    },
+    {
+      "id": "apes-6-1-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-1",
+      "title": "Renewable and Nonrenewable Resources topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-1-q04",
+        "apes-6-1-q05",
+        "apes-6-1-q06",
+        "apes-6-1-q07",
+        "apes-6-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two": {
+      "id": "two",
+      "title": "Fixed or refilled",
+      "section": "two",
+      "topicId": "apes-6-1"
+    },
+    "care": {
+      "id": "care",
+      "title": "Two traps",
+      "section": "care",
+      "topicId": "apes-6-1"
+    }
+  },
+  "assets": {}
+}
