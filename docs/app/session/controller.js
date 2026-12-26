@@ -1,5 +1,6 @@
 import { createQuizController } from "../quiz/controller.js";
-import { sessionPage } from "./views.js";
+import { sessionPage, sessionSummary, unitCount } from "./views.js";
+import { sharePanel } from "../share/views.js";
 import { allocateSession } from "./selection.js";
 import {
   normalizeSessionConfig,
@@ -178,15 +179,18 @@ export async function createSessionController({
 
   let notice = "";
   let starting = false;
-  let preview = allocateSession({
-    pools,
-    topicIds: config.topicIds,
-    count: config.count,
-    exposedIds: exposureIds(attemptStore.list({ courseId: config.courseId })),
-    preferUnseen: config.preferUnseen,
-  });
-  preview.hasExposure =
-    exposureIds(attemptStore.list({ courseId: config.courseId })).length > 0;
+  const allocate = () => {
+    const exposedIds = exposureIds(attemptStore.list({ courseId: config.courseId }));
+    const result = allocateSession({
+      pools,
+      topicIds: config.topicIds,
+      count: config.count,
+      exposedIds,
+      preferUnseen: config.preferUnseen,
+    });
+    return { ...result, hasExposure: exposedIds.length > 0 };
+  };
+  let preview = allocate();
   let quizController = null;
 
   if (validStoredAttempt) {
@@ -221,7 +225,7 @@ export async function createSessionController({
     if (currentPreview.questionIds.length !== preview.questionIds.length) {
       preview = currentPreview;
       notice =
-        "Availability changed while this page was open. Review the updated preview before starting.";
+        "The questions changed while this page was open. Check the new number, and then start.";
       starting = false;
       repaint();
       return false;
@@ -247,7 +251,7 @@ export async function createSessionController({
         shortage: true,
       };
       notice =
-        "Some current questions were unavailable. Review the updated preview before starting.";
+        "Some of the questions could not load. Check the new number, and then start.";
       starting = false;
       repaint();
       return false;
@@ -283,43 +287,73 @@ export async function createSessionController({
     return true;
   }
 
+  const failed = () => {
+    starting = false;
+    notice = "This session could not start. Check your connection, and try again.";
+    repaint();
+  };
+
   function submit(event) {
     event.preventDefault();
     const form = event.target.closest("[data-session-builder]");
     if (!form) return false;
-    const countValue = form.elements.count.value;
-    const count = countValue === "custom" ? form.elements.customCount.value : countValue;
-    const next = normalizeSessionConfig({
-      courseId: form.elements.course.value,
-      topicIds: [...form.querySelectorAll('input[name="topics"]:checked')].map(
-        (input) => input.value,
-      ),
-      count,
-      mode: form.elements.mode.value,
-      preferUnseen: form.elements.preferUnseen.checked,
-    });
-    navigate(sessionPath(next));
+    form.querySelector("[data-session-submit]").disabled = true;
+    start().catch(failed);
     return true;
   }
 
-  function click(event) {
-    const control = event?.target?.closest?.("[data-action]");
-    if (!control) return false;
-    if (control.dataset.action === "session-start") {
-      control.disabled = true;
-      start().catch(() => {
-        starting = false;
-        notice =
-          "This session could not start. Review the available topics and try again.";
-        repaint();
-      });
+  const readForm = (form) =>
+    normalizeSessionConfig({
+      courseId: config.courseId,
+      topicIds: [...form.querySelectorAll('input[name="topics"]:checked')].map(
+        (input) => input.value,
+      ),
+      count: form.elements.count.value,
+      mode: form.elements.mode.value,
+      preferUnseen: form.elements.preferUnseen?.checked === true,
+    });
+
+  // Every change takes effect at once, so the start button always starts what the page
+  // shows. The page is not drawn again, which keeps the scroll position and the focus.
+  function change(event) {
+    const form = event.target.closest?.("[data-session-builder]");
+    if (!form) return false;
+    if (event.target.name === "course") {
+      navigate(`/session?course=${encodeURIComponent(event.target.value)}`);
       return true;
     }
-    return false;
-  }
-
-  function change(event) {
-    return Boolean(event.target.closest?.("[data-session-builder]"));
+    const group = event.target.closest("[data-session-unit-group]");
+    if (group && event.target.matches("[data-session-unit]"))
+      for (const box of group.querySelectorAll('input[name="topics"]'))
+        box.checked = event.target.checked;
+    if (group) {
+      const boxes = [...group.querySelectorAll('input[name="topics"]')];
+      const chosen = boxes.filter((box) => box.checked).length;
+      const whole = group.querySelector("[data-session-unit]");
+      whole.checked = chosen === boxes.length;
+      whole.indeterminate = chosen > 0 && chosen < boxes.length;
+      group.querySelector("[data-session-unit-count]").textContent = unitCount(
+        chosen,
+        boxes.length,
+      );
+    }
+    config = readForm(form);
+    preview = allocate();
+    const summary = sessionSummary(preview);
+    const [title, detail] = form.querySelector("[data-session-summary]").children;
+    title.textContent = summary.title;
+    detail.textContent = summary.detail;
+    form.querySelector("[data-session-submit]").disabled = !preview.questionIds.length;
+    const share = sessionShare(config);
+    document.querySelector("[data-session-share]").innerHTML =
+      share.withinLimit && config.topicIds.length
+        ? sharePanel({
+            path: share.path,
+            title: "Short practice session",
+            label: "Send these topics to a friend. Your answers are not included.",
+          })
+        : "";
+    return true;
   }
 
   const page = () => {
@@ -333,6 +367,7 @@ export async function createSessionController({
     return sessionPage({
       courses: base.courses,
       course: base.course,
+      units: base.units,
       pools,
       config,
       preview,
@@ -345,7 +380,7 @@ export async function createSessionController({
   return {
     page,
     submit,
-    click,
+    click: () => false,
     change,
     quiz: quizController,
     get ready() {

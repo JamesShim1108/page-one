@@ -824,6 +824,23 @@ export async function compileContent(root = projectRoot) {
             concepts,
             assets: bankAssets,
           });
+        // A short session draws on the topic quiz first and then on the quick check.
+        // Questions that a unit quiz uses stay out of it, unless a topic would have
+        // fewer than five without them.
+        const sessionQuestions = (quiz, quizzes) => {
+          const ids = [
+            ...new Set([
+              ...quiz.questionIds,
+              ...quizzes
+                .filter((other) => other.quizType === "quick")
+                .flatMap((other) => other.questionIds),
+            ]),
+          ];
+          const open = ids.filter((id) => !reservedQuestionIds.has(id));
+          return open.length >= 5
+            ? open
+            : [...open, ...ids.filter((id) => !open.includes(id))].slice(0, 5);
+        };
         for (const quiz of (practice || bank).quizzes.filter(
           (candidate) =>
             candidate.quizType === "topic" && candidate.customPractice === true,
@@ -837,7 +854,7 @@ export async function compileContent(root = projectRoot) {
             code: lesson.code,
             title: lesson.title,
             bankPath,
-            questionIds: quiz.questionIds.filter((id) => !reservedQuestionIds.has(id)),
+            questionIds: sessionQuestions(quiz, (practice || bank).quizzes),
           });
         }
         for (const quiz of (practice || bank).quizzes) route("quiz", quiz.id, bankPath);

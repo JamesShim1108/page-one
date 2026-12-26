@@ -59,7 +59,7 @@ const escapeXml = (value) =>
 // F_net and v_y put the letters after the underscore below the line.
 const lowered = (text) =>
   escapeXml(text).replace(
-    /([A-Za-zα-ωΑ-Ω])_([A-Za-z]{1,4})(?![\w])/gu,
+    /([A-Za-zα-ωΑ-Ω])_([a-z]{1,9}(?![a-z\d_])|[A-Z](?![A-Za-z\d_]))/gu,
     '$1<tspan class="graph-index" dy="4">$2</tspan><tspan dy="-4">\u200b</tspan>',
   );
 

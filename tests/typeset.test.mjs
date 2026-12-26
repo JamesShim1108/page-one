@@ -33,6 +33,12 @@ test("letters after an underscore are set below the line", () => {
   assert.deepEqual(kinds("ΔU_g + K_i = F_net"), ["index", "index", "index"]);
   assert.deepEqual(kinds("tan θ = v_y/v_x"), ["fraction"]);
   assert.deepEqual(kinds("a = F_net/m"), ["fraction"]);
+  assert.deepEqual(kinds("F_f = μ_kF_N and I_cmω²"), [
+    "index",
+    "index",
+    "index",
+    "index",
+  ]);
   assert.deepEqual(kinds("a snake_case name"), []);
   for (const line of ["v_x² + v_y²", "μ_s F_N ≥ F_f", "τ_net/I"])
     assert.equal(mathSource(parseMath(line)), line);

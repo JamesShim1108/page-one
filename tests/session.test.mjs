@@ -11,6 +11,8 @@ import {
   sessionShare,
 } from "../docs/app/session/config.js";
 import { allocateSession } from "../docs/app/session/selection.js";
+import { quizOpening } from "../docs/app/quiz/views.js";
+import { sessionSummary, unitCount } from "../docs/app/session/views.js";
 
 // Ready World History topics, one custom-practice pool each. Update when a unit is added.
 const READY_TOPICS = 71;
@@ -65,6 +67,46 @@ test("unseen preference uses repeats only when the unseen pool is insufficient",
   assert.deepEqual(result.questionIds, ["q3", "q1", "q2"]);
   assert.equal(result.newCount, 1);
   assert.equal(result.repeatedCount, 2);
+});
+
+test("the line beside the start button says what will start", () => {
+  const pools = [
+    { topicId: "a", questionIds: ["a1", "a2"] },
+    { topicId: "b", questionIds: ["b1", "b2"] },
+  ];
+  const summary = (options) => sessionSummary(allocateSession({ pools, ...options }));
+  assert.equal(
+    summary({ topicIds: ["a", "b"], count: 3 }).title,
+    "3 questions from 2 topics",
+  );
+  assert.equal(summary({ topicIds: ["a"], count: 1 }).title, "1 question from 1 topic");
+  assert.match(
+    summary({ topicIds: ["a"], count: 5 }).detail,
+    /all that these topics have/,
+  );
+  assert.equal(summary({ topicIds: [], count: 5 }).title, "No topics chosen");
+  assert.equal(unitCount(0, 9), "9 topics");
+  assert.equal(unitCount(2, 9), "2 of 9 chosen");
+});
+
+test("a quiz opens with its topic as the title", () => {
+  assert.deepEqual(quizOpening("Representing Motion topic quiz"), {
+    name: "Representing Motion",
+    kind: "Topic quiz",
+  });
+  assert.deepEqual(quizOpening("Unit 2 mixed practice"), {
+    name: "Unit 2",
+    kind: "Mixed practice",
+  });
+  assert.equal(quizOpening("Quick check").name, "Quick check");
+});
+
+test("every topic has enough questions for a short session of five", async () => {
+  for (const course of ["phys1", "macro", "chem", "stats", "calcab", "psych"]) {
+    const { pools } = await generated(`${course}/custom-practice.json`);
+    for (const pool of pools)
+      assert.ok(pool.questionIds.length >= 5, `${pool.id}: ${pool.questionIds.length}`);
+  }
 });
 
 test("session URLs carry only public scope configuration and enforce the sharing budget", () => {

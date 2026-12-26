@@ -78,7 +78,6 @@ function choiceText(choice) {
 function navigatorView(attempt, engine) {
   const states = engine.navigatorState(attempt);
   const testMode = attempt.feedbackMode === "test";
-  const word = answerWord(attempt, engine);
   // Offer a jump only when there is somewhere to go.
   const skipped = states.slice(0, attempt.index).some((state) => !state.answered);
   const flagged = states.some((state) => state.flagged && !state.current);
@@ -94,8 +93,7 @@ function navigatorView(attempt, engine) {
         })
       : "",
   ].join("");
-  return `<section class="question-navigator" aria-labelledby="question-navigator-title">
-    <div class="question-navigator-heading"><h2 id="question-navigator-title">Questions</h2><span>${states.filter((state) => state.answered).length} ${word} · ${states.filter((state) => state.flagged).length} flagged</span></div>
+  return `<nav class="question-navigator" aria-label="Questions">
     <div class="question-navigator-grid" role="list">
       ${states
         .map((state) => {
@@ -120,9 +118,8 @@ function navigatorView(attempt, engine) {
         })
         .join("")}
     </div>
-    <p class="question-navigator-legend"><span>Unanswered</span><span>${word === "answered" ? "Answered" : "Selected"}</span>${testMode ? "" : "<span>Checked</span>"}<span>⚑ Review later</span></p>
     ${jumps ? `<div class="question-navigator-actions">${jumps}</div>` : ""}
-  </section>`;
+  </nav>`;
 }
 
 // After a miss, say what is wrong with the choice the student made. A hint helps after
@@ -193,15 +190,15 @@ export function questionView(attempt, engine, assets, quick = false, ui = {}) {
   const instruction = free
     ? isPractice
       ? checked
-        ? "Read the solution before continuing."
+        ? ""
         : tries > 0
           ? "Fix the parts marked ✗, then check again."
           : "Type your answer in each box, then check it."
       : "Your entries save as you type. Correctness stays hidden until you finish."
     : isPractice
       ? checked
-        ? "Read the explanation before continuing."
-        : "Choose an answer, then check it."
+        ? ""
+        : "Choose an answer."
       : selected === null
         ? "Choose an answer. You can change it before finishing."
         : "Your choice is saved. Correctness stays hidden until you finish.";
@@ -223,7 +220,7 @@ export function questionView(attempt, engine, assets, quick = false, ui = {}) {
       : ""
     : checked && isPractice
       ? ""
-      : quizButton(!answeredNow ? "Skip this question" : "Next", "next", attempt.quizId, {
+      : quizButton(!answeredNow ? "Skip" : "Next", "next", attempt.quizId, {
           secondary: true,
           questionId: id,
         });
@@ -237,10 +234,17 @@ export function questionView(attempt, engine, assets, quick = false, ui = {}) {
     typeof ui.reportContext === "function"
       ? ui.reportContext(question, id)
       : ui.reportContext;
-  return `${notice}<div class="quiz-progress"><span>Question ${attempt.index + 1} of ${attempt.ids.length}</span>${quick ? "" : `<span>${progress.selected} ${word}</span>`}</div>
-    <div class="progress-track" role="progressbar" aria-label="Questions ${word}" aria-valuenow="${progress.selected}" aria-valuemin="0" aria-valuemax="${attempt.ids.length}">
+  const place = `Question ${attempt.index + 1} of ${attempt.ids.length}`;
+  const flags = Object.values(attempt.flags || {}).filter((flag) => flag === true).length;
+  // The numbers show how far a full quiz has come, so only a quick check has a bar.
+  return `${notice}<div class="quiz-progress"><span>${place}</span>${flags ? `<span>${flags} to review later</span>` : ""}</div>
+    ${
+      quick
+        ? `<div class="progress-track" role="progressbar" aria-label="Questions ${word}" aria-valuenow="${progress.selected}" aria-valuemin="0" aria-valuemax="${attempt.ids.length}">
       <div class="progress-fill" style="width:${(progress.selected / attempt.ids.length) * 100}%"></div>
-    </div>
+    </div>`
+        : ""
+    }
     ${quick ? "" : navigatorView(attempt, engine)}
     <form class="question-card" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}">
       <p class="question-meta">${esc(concept?.title || question.concept || "Practice")} · ${esc(skillMeta(question))}</p>
@@ -255,11 +259,11 @@ export function questionView(attempt, engine, assets, quick = false, ui = {}) {
       }
       ${checked || attempt.index > 0 ? "" : `<p class="elimination-hint">Choose <s>A</s> beside an answer to cross it out.</p>`}${eliminationIds.length ? `<button type="button" class="text-link elimination-reset" data-action="reset-eliminations" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}">Clear eliminated choices</button>` : ""}
       <div class="question-self-report">${quick ? "" : `<button type="button" class="btn secondary question-flag" data-action="toggle-flag" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}" aria-pressed="${attempt.flags?.[id] ? "true" : "false"}">${flagLabel}</button>`}
-        <label><input type="checkbox" data-question-confidence="unsure" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}" ${confidence ? "checked" : ""} ${checked ? "disabled" : ""}> I guessed / Not sure</label>
+        <label><input type="checkbox" data-question-confidence="unsure" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}" ${confidence ? "checked" : ""} ${checked ? "disabled" : ""}> I am not sure</label>
         ${reportContext ? reportButton(reportContext) : ""}
       </div>
       ${feedback}
-      <div class="question-actions"><p>${instruction}</p><div class="question-action-buttons">${attempt.index > 0 ? quizButton("Previous", "previous", attempt.quizId, { secondary: true, questionId: id }) : ""}${primaryAction}${secondaryAction}</div></div>
+      <div class="question-actions"><p${isPractice && !free ? ' class="question-prompt"' : ""}>${instruction}</p><div class="question-action-buttons">${attempt.index > 0 ? quizButton("Previous", "previous", attempt.quizId, { secondary: true, questionId: id }) : ""}${primaryAction}${secondaryAction}</div></div>
     </form>`;
 }
 
@@ -292,6 +296,15 @@ function finishPreviewView(attempt, engine) {
   </section>`;
 }
 
+// "Representing Motion topic quiz" opens as "Topic quiz" over "Representing Motion".
+export function quizOpening(title) {
+  const [, name, kind] =
+    /^(.*?),? (topic quiz|mixed practice|practice test|unit quiz)$/i.exec(title) || [];
+  return name
+    ? { name, kind: kind[0].toUpperCase() + kind.slice(1).toLowerCase() }
+    : { name: title, kind: "Quiz" };
+}
+
 export function quizPage(data, attempt, engine, storageState, conflict = null, ui = {}) {
   const { quiz, unit, topic } = data;
   const routes = ui.routes || data.routes || {};
@@ -320,17 +333,17 @@ export function quizPage(data, attempt, engine, storageState, conflict = null, u
       <div class="actions"><button type="button" class="btn" data-action="continue" data-quiz="${esc(quiz.id)}">Continue attempt ${arrow}</button>${quizButton("Start new attempt", "start-practice", quiz.id, { secondary: true })}</div>
       ${link(routeFor(routes, "history", `/history?course=${encodeURIComponent(attempt.courseId || quiz.courseId || "")}&quiz=${encodeURIComponent(quiz.id)}`, attempt.courseId || quiz.courseId || "", quiz.id), "Other attempts", "text-link")}
     </div></div>`;
+  const opening = quizOpening(quiz.title || label);
   if (!attempt)
-    return `<div class="quiz-page">${pageCrumbs(data, "Quiz")}<div class="empty-state">
-    <h1>${esc(quiz.title || label)}</h1>
-    <p>${quiz.questionIds.length} questions, one at a time. Choose when you want feedback.</p>
-    <div class="quiz-mode-grid" aria-label="Choose quiz mode">
-      <div class="quiz-mode-card"><h2>Practice</h2><p>See why after each answer.</p>${quizButton(`Start Practice ${arrow}`, "start-practice", quiz.id)}</div>
-      <div class="quiz-mode-card"><h2>Test</h2><p>Change your answers until you finish, and then see your results.</p>${quizButton(`Start Test ${arrow}`, "start-test", quiz.id, { secondary: true })}</div>
+    return `<div class="quiz-page">${pageCrumbs(data, "Quiz")}
+    <header class="quiz-opening"><p>${esc(opening.kind)}, ${quiz.questionIds.length} questions</p><h1>${esc(opening.name)}</h1></header>
+    <div class="quiz-ways">
+      <div class="quiz-way"><h2>Practice</h2><p>See the reason after each answer.</p>${quizButton("Start practice", "start-practice", quiz.id)}</div>
+      <div class="quiz-way"><h2>Test</h2><p>Change your answers until you finish. Then see the results.</p>${quizButton("Start test", "start-test", quiz.id, { secondary: true })}</div>
     </div>
-    ${quiz.quizType === "unit" ? "<p>These questions also appear in the topic quizzes.</p>" : ""}
+    ${quiz.quizType === "unit" ? '<p class="muted">These questions also appear in the topic quizzes.</p>' : ""}
     <details class="lesson-tools quiz-tools"><summary>Print or share</summary>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}${printLink}</details>
-  </div></div>`;
+  </div>`;
   const storageNote =
     storageState === "conflict"
       ? `<aside id="quiz-storage-note" class="storage-conflict note" role="alert"><strong>This attempt changed in another tab.</strong><p>Your current answers were not merged with the saved attempt. Choose a version before saving again.</p><div class="actions">${conflict?.remoteRecord ? `<button type="button" class="btn secondary" data-action="resolve-conflict" data-quiz="${esc(quiz.id)}">Use saved attempt</button>` : ""}<button type="button" class="btn secondary" data-action="keep-conflict" data-quiz="${esc(quiz.id)}">Keep this attempt separate</button></div></aside>`
@@ -343,7 +356,7 @@ export function quizPage(data, attempt, engine, storageState, conflict = null, u
         : storageState === "failed"
           ? "Quiz progress could not be saved. Keep this page open and copy important work."
           : "Your answers will save in this browser as you work.";
-  const modeLabel = attempt.feedbackMode === "test" ? "Test mode" : "Practice mode";
+  const modeLabel = attempt.feedbackMode === "test" ? "test" : "practice";
   const backPath = routeFor(
     routes,
     "back",
@@ -357,10 +370,11 @@ export function quizPage(data, attempt, engine, storageState, conflict = null, u
     quiz.id,
   );
   return `<div class="quiz-page">${pageCrumbs(data, attempt.selectionKind === "review" ? "Targeted practice" : "Quiz")}
-    <div class="quiz-context"><p>${esc(modeLabel)} · ${attempt.selectionKind === "review" ? "Review session" : esc(quiz.title)}<br>No timer. Focus on the reasoning.</p>
-      <span>${link(backPath, quiz.section === "mcq" ? "Back to multiple choice" : topic ? "Back to lesson" : "Back to session")} · ${link(historyPath, "Other attempts")}</span>
-    </div>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz. This opens the activity without answers." })}${printLink}${storageNote}<div id="quiz-shell">${questionView(attempt, engine, data.bank.assets, false, { ...ui, reportContext: questionReportContext })}</div>${ui.finishOpen ? finishPreviewView(attempt, engine) : ""}
+    <div class="quiz-context"><p>${attempt.selectionKind === "review" ? "Review session" : esc(opening.name)}, ${esc(modeLabel)}</p>
+      ${link(backPath, quiz.section === "mcq" ? "Back to multiple choice" : topic ? "Back to lesson" : "Back to session")}
+    </div>${storageNote}<div id="quiz-shell">${questionView(attempt, engine, data.bank.assets, false, { ...ui, reportContext: questionReportContext })}</div>${ui.finishOpen ? finishPreviewView(attempt, engine) : ""}
     <p class="question-footnote">${saveNote}</p>
+    <details class="lesson-tools quiz-tools"><summary>Print, share, or see other attempts</summary>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}<p class="quiz-tool-links">${printLink} ${link(historyPath, "Other attempts", "text-link")}</p></details>
   </div>`;
 }
 

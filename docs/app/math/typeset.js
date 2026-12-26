@@ -27,6 +27,8 @@ const CALLED = new RegExp(
 );
 const WIDEST = 44;
 
+// In μ_kF_N, the k ends where the capital F begins.
+const INDEX = /^_([a-z]{1,9}(?![a-z\d_])|[A-Z](?![A-Za-z\d_]))/;
 // One letter, as in v_y, or a letter after others that touch it, as in mv_y and ΔU_g.
 const isSymbol = (item) =>
   item?.type === "atom" &&
@@ -62,12 +64,8 @@ function scan(text) {
     ) {
       items.push({ type: "base", inside: text[at + 1] });
       at += 2;
-    } else if (
-      mark === "_" &&
-      isSymbol(items.at(-1)) &&
-      /^_[A-Za-z]{1,4}(?![\w])/.test(text.slice(at))
-    ) {
-      const [, inside] = /^_([A-Za-z]{1,4})/.exec(text.slice(at));
+    } else if (mark === "_" && isSymbol(items.at(-1)) && INDEX.test(text.slice(at))) {
+      const [, inside] = INDEX.exec(text.slice(at));
       items.push({ type: "index", inside });
       at += 1 + inside.length;
     } else if (

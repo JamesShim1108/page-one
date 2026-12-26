@@ -797,4 +797,14 @@ h3) {
     justify-self: start;
     margin-top: 0.6rem;
   }
+  /* A short button fits beside the title. */
+  .unit-hub .writing-tool {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .unit-hub .writing-tool > :is(a, button) {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    align-self: center;
+    margin-top: 0;
+  }
 }

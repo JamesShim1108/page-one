@@ -174,23 +174,19 @@
 
   /* Quiz navigator: one scrolling row of numbers, compact helper buttons. */
   .question-navigator {
-    padding: 0.75rem;
     margin-bottom: 1rem;
   }
   .question-navigator-grid {
     flex-wrap: nowrap;
     overflow-x: auto;
     padding: 4px 4px 6px;
-    margin: 0.6rem -4px;
+    margin: 0 -4px;
     scrollbar-width: thin;
   }
   .question-nav-item {
     flex: 0 0 auto;
     min-width: 40px;
     min-height: 40px;
-  }
-  .question-navigator-legend {
-    display: none;
   }
   .question-navigator-actions {
     gap: 0.4rem 1rem;
@@ -238,6 +234,9 @@
   }
   .question-actions p {
     max-width: none;
+  }
+  .question-prompt {
+    display: none;
   }
   .question-action-buttons {
     display: flex;
@@ -457,24 +456,12 @@
     min-width: 0;
   }
 
-  /* Session builder: topic checkboxes are 13x13 inside 26px-tall inline
-     labels, and long titles wrap under the checkbox. */
-  .session-topic-row {
-    padding-top: 0.2rem;
-    padding-bottom: 0.45rem;
-  }
-  .session-topic-row label {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    align-self: stretch;
+  /* Session builder: rows tall enough for a thumb. */
+  .session-unit label,
+  .session-mode label,
+  .session-preference {
     min-height: 44px;
-  }
-  .session-topic-row input {
-    flex: none;
-    width: 18px;
-    height: 18px;
-    margin: 0;
+    padding: 0.55rem 0;
   }
 
   /* Search: the query box and course select inherit 13.76px text, so iOS
@@ -504,22 +491,12 @@
   .quiz-context p {
     font-size: var(--text-md);
   }
-  .quiz-context > span {
-    justify-content: flex-start;
-    align-items: center;
-    gap: 0 0.5rem;
-  }
+  /* The way back is at the top of the page. */
   .quiz-context a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    font-size: var(--text-md);
+    display: none;
   }
   .quiz-page > .text-link {
     min-height: 44px;
-  }
-  .question-navigator-heading span {
-    font-size: var(--text-sm);
   }
 }
 

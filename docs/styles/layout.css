@@ -123,6 +123,19 @@ main:focus,
   color: var(--muted);
   margin-bottom: 2rem;
 }
+/* Under a page title, an empty list is a short note at the left margin. */
+.empty-state:has(> h2:first-child) {
+  margin: 2rem 0 0;
+  padding: 1.5rem 0 3rem;
+  text-align: left;
+}
+.empty-state > h2:first-child {
+  margin: 0;
+  font-size: 1.35rem;
+}
+.empty-state > h2:first-child + p {
+  margin: 0.4rem 0 1.5rem;
+}
 .site-footer {
   margin: auto;
   border-top: 1px solid var(--line);
