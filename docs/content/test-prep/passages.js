@@ -633,6 +633,28 @@ const eliotSilas = source(
   550,
 );
 
+const darwinWorms = source(
+  "Charles Darwin",
+  "The Formation of Vegetable Mould Through the Action of Worms",
+  1881,
+  "John Murray",
+  2355,
+);
+const quakes = government(
+  "Kaye M. Shedlock and Louis C. Pakiser",
+  "Earthquakes",
+  1996,
+  "U.S. Geological Survey",
+  47340,
+);
+const drugRoots = source(
+  "Alice Henkel",
+  "American Root Drugs",
+  1907,
+  "U.S. Department of Agriculture",
+  78958,
+);
+
 export const passages = [
   {
     id: "tp-p-muir-hitched",
@@ -3048,5 +3070,122 @@ export const passages = [
       "The following text is from George Eliot’s 1861 novel Silas Marner. Eppie and her father, Silas, are coming home, and a donkey has followed them.",
     text: "But the sound of a sharp bark inside, as Eppie put the key in the door, modified the donkey’s views, and he limped away again without bidding. The sharp bark was the sign of an excited welcome that was awaiting them from a knowing brown terrier, who, after dancing at their legs in a hysterical manner, rushed with a worrying noise at a tortoise-shell kitten under the loom, and then rushed back with a sharp bark again, as much as to say, “I have done my duty by this feeble creature, you perceive”; while the lady-mother of the kitten sat sunning her white bosom in the window, and looked round with a sleepy air of expecting caresses, though she was not going to take any trouble for them.",
     source: eliotSilas,
+  },
+  {
+    id: "tp-p-dickens-day",
+    intro:
+      "The following text is from Charles Dickens’s 1861 novel Great Expectations. The narrator, Pip, has just described his first visit to a rich lady’s house.",
+    text: "That was a memorable day to me, for it made great changes in me. But it is the same with any life. Imagine one selected day struck out of it, and think how different its course would have been. Pause you who read this, and think for a moment of the long chain of iron or gold, of thorns or flowers, that would never have bound you, but for the formation of the first link on one memorable day.",
+    source: dickens,
+  },
+  {
+    id: "tp-p-worms-fish",
+    intro:
+      "The following text is from Charles Darwin’s 1881 book The Formation of Vegetable Mould Through the Action of Worms. Vegetable mould is the dark layer of soil at the surface.",
+    text: "In the year 1869, Mr. Fish rejected my conclusions with respect to the part which worms have played in the formation of vegetable mould, merely on account of their assumed incapacity to do so much work. He remarks that “considering their weakness and their size, the work they are represented to have accomplished is stupendous.” Here we have an instance of that inability to sum up the effects of a continually recurrent cause, which has often retarded the progress of science, as formerly in the case of geology, and more recently in that of the principle of evolution.",
+    source: darwinWorms,
+  },
+  {
+    id: "tp-p-ball-stone",
+    intro:
+      "The following text is from Robert S. Ball’s 1885 book The Story of the Heavens.",
+    text: "What is more familiar than the fact that when a stone is dropped it will fall to the ground? No one at first thinks the matter even worthy of remark. People are often surprised at seeing a piece of iron drawn to a magnet. Yet the fall of a stone to the ground is the manifestation of a force quite as interesting as the force of magnetism. It is the earth which draws the stone, just as the magnet draws the iron. In each case the force is one of attraction; but while the magnetic attraction is confined to a few substances, and is of comparatively limited importance, the attraction of gravitation is significant throughout the universe.",
+    source: ballHeavens,
+  },
+  {
+    id: "tp-p-ball-milky",
+    intro: "The following text is from Robert S. Ball’s 1895 book Great Astronomers.",
+    text: "Galileo’s celestial discoveries now succeeded each other rapidly. That beautiful Milky Way, which has for ages been the object of admiration to all lovers of nature, never disclosed its true nature to the eye of man till the astronomer of Padua turned on it his magic tube. The splendid zone of silvery light was then displayed as star-dust scattered over the black background of the sky. It was observed that though the individual stars were too small to be seen severally without optical aid, yet such was their incredible number that the celestial radiance produced that luminosity with which every stargazer was so familiar.",
+    source: ballAstronomers,
+  },
+  {
+    id: "tp-p-pinchot-first",
+    intro:
+      "The following text is from Gifford Pinchot’s 1910 book The Fight for Conservation.",
+    text: "The first great fact about conservation is that it stands for development. There has been a fundamental misconception that conservation means nothing but the husbanding of resources for future generations. There could be no more serious mistake. Conservation does mean provision for the future, but it means also and first of all the recognition of the right of the present generation to the fullest necessary use of all the resources with which this country is so abundantly blessed. Conservation demands the welfare of this generation first, and afterward the welfare of the generations to follow.",
+    source: pinchot,
+  },
+  {
+    id: "tp-p-pinchot-coal",
+    intro:
+      "The following text is from Gifford Pinchot’s 1910 book The Fight for Conservation. Prodigal means wasteful.",
+    text: "The prodigal squandering of our mineral fuels proceeds unchecked in the face of the fact that such resources as these, once used or wasted, can never be replaced. If waste like this were not chiefly thoughtless, it might well be characterized as the deliberate destruction of the Nation’s future.",
+    source: pinchot,
+  },
+  {
+    id: "tp-p-quakes-plates",
+    intro:
+      "The following text is from Kaye M. Shedlock and Louis C. Pakiser’s 1996 booklet Earthquakes, published by the U.S. Geological Survey. Earth’s surface is made of large moving plates.",
+    text: "Earthquakes can also occur within plates, although plate-boundary earthquakes are much more common. Less than 10 percent of all earthquakes occur within plate interiors. As plates continue to move and plate boundaries change over geologic time, weakened boundary regions become part of the interiors of the plates. These zones of weakness within the continents can cause earthquakes in response to stresses that originate at the edges of the plate or in the deeper crust. The New Madrid earthquakes of 1811-12 and the 1886 Charleston earthquake occurred within the North American plate.",
+    source: quakes,
+  },
+  {
+    id: "tp-p-muir-don",
+    intro:
+      "The following text is from John Muir’s 1911 book My First Summer in the Sierra. In July 1869, Muir is traveling through the mountains with a flock of sheep that belongs to a man called the Don.",
+    text: "The Don has gone ahead on one of the pack animals to spy out the land to the north of Yosemite in search of the best point for a central camp. Much higher than this we cannot now go, for the upper pastures, said to be better than any hereabouts, are still buried in heavy winter snow. Glad I am that camp is to be fixed in the Yosemite region, for many a glorious ramble I’ll have along the top of the walls, and then what landscapes I shall find with their new mountains and cañons, forests and gardens, lakes and streams and falls.",
+    source: muir,
+  },
+  {
+    id: "tp-p-eliot-casket",
+    intro:
+      "The following text is from George Eliot’s 1871 novel Middlemarch. Dorothea and Celia are sisters. They are looking at jewels that belonged to their mother.",
+    text: "The casket was soon open before them, and the various jewels spread out, making a bright parterre on the table. It was no great collection, but a few of the ornaments were really of remarkable beauty, the finest that was obvious at first being a necklace of purple amethysts set in exquisite gold work, and a pearl cross with five brilliants in it. Dorothea immediately took up the necklace and fastened it round her sister’s neck, where it fitted almost as closely as a bracelet; but the circle suited the Henrietta-Maria style of Celia’s head and neck, and she could see that it did, in the pier-glass opposite.",
+    source: eliot,
+  },
+  {
+    id: "tp-p-wharton-days",
+    intro: "The following text is from Edith Wharton’s 1920 novel The Age of Innocence.",
+    text: "The next two or three days dragged by heavily. The taste of the usual was like cinders in his mouth, and there were moments when he felt as if he were being buried alive under his future. He heard nothing of the Countess Olenska, or of the perfect little house, and though he met Beaufort at the club they merely nodded at each other across the whist-tables. It was not till the fourth evening that he found a note awaiting him on his return home. “Come late tomorrow: I must explain to you. Ellen.” These were the only words it contained.",
+    source: wharton,
+  },
+  {
+    id: "tp-p-roots-collector",
+    intro:
+      "The following text is from Alice Henkel’s 1907 bulletin American Root Drugs. It gives advice to people who dig up wild roots and sell them for use in medicine.",
+    text: "Another important matter that the collector sometimes overlooks is the proper cleaning and drying of the roots. To insure a good market for his crude drugs the collector should be certain not only that he has the right plant, but that it is collected at the proper season of the year, and that he has a clean and thoroughly dried article.",
+    source: drugRoots,
+  },
+  {
+    id: "tp-p-jerome-hardup",
+    intro:
+      "The following text is from Jerome K. Jerome’s 1886 book The Idle Thoughts of an Idle Fellow. To be hard up is to be short of money. A fiver is a five-pound note.",
+    text: "There are degrees in being hard up. We are all hard up, more or less—most of us more. Some are hard up for a thousand pounds; some for a shilling. Just at this moment I am hard up myself for a fiver. I only want it for a day or two. I should be certain of paying it back within a week at the outside, and if any lady or gentleman among my readers would kindly lend it me, I should be very much obliged indeed. They could send it to me under cover to Messrs. Field & Tuer, only, in such case, please let the envelope be carefully sealed. I would give you my I.O.U. as security.",
+    source: jerome,
+  },
+  {
+    id: "tp-p-faraday-shadow",
+    intro:
+      "The following text is from Michael Faraday’s 1861 book The Chemical History of a Candle. In a lecture, Faraday is showing the shadow that a candle and its flame cast on a screen.",
+    text: "You observe the shadow of the candle and of the wick; then there is a darkish part, as represented in the diagram, and then a part which is more distinct. Curiously enough, however, what we see in the shadow as the darkest part of the flame is, in reality, the brightest part; and here you see streaming upwards the ascending current of hot air, as shewn by Hooke, which draws out the flame, supplies it with air, and cools the sides of the cup of melted fuel.",
+    source: faraday,
+  },
+  {
+    id: "tp-p-london-dave",
+    intro:
+      "The following text is from Jack London’s 1903 novel The Call of the Wild. Dave is a sled dog who has fallen ill. The drivers have taken him out of his place in the team and put him behind the sleds.",
+    text: "With the last remnant of his strength he managed to stagger along behind till the train made another stop, when he floundered past the sleds to his own, where he stood alongside Sol-leks. His driver lingered a moment to get a light for his pipe from the man behind. Then he returned and started his dogs. They swung out on the trail with remarkable lack of exertion, turned their heads uneasily, and stopped in surprise. The driver was surprised, too; the sled had not moved. He called his comrades to witness the sight. Dave had bitten through both of Sol-leks’s traces, and was standing directly in front of the sled in his proper place.",
+    source: london,
+  },
+  {
+    id: "tp-p-london-lead",
+    intro:
+      "The following text is from Jack London’s 1903 novel The Call of the Wild. Buck and Sol-leks are sled dogs. Spitz, the lead dog of the team, has just died.",
+    text: "While Perrault packed the camp outfit and loaded the sled, the dog-driver proceeded to harness the dogs. Buck trotted up to the place Spitz would have occupied as leader; but François, not noticing him, brought Sol-leks to the coveted position. In his judgment, Sol-leks was the best lead-dog left. Buck sprang upon Sol-leks in a fury, driving him back and standing in his place.",
+    source: london,
+  },
+  {
+    id: "tp-p-cather-grandfather",
+    intro:
+      "The following text is from Willa Cather’s 1918 novel My Ántonia. The narrator, a boy, has just met his grandfather for the first time.",
+    text: "Grandfather’s eyes were not at all like those of an old man; they were bright blue, and had a fresh, frosty sparkle. His teeth were white and regular—so sound that he had never been to a dentist in his life. He had a delicate skin, easily roughened by sun and wind. When he was a young man his hair and beard were red; his eyebrows were still coppery.",
+    source: cather,
+  },
+  {
+    id: "tp-p-mansfield-swim",
+    intro:
+      "The following text is from Katherine Mansfield’s 1922 story “At the Bay”. Early in the morning, Stanley has met a neighbor in the sea and has told him that he has no time to talk.",
+    text: "Jonathan was gone before Stanley had finished. “Pass, friend!” said the bass voice gently, and he slid away through the water with scarcely a ripple... But curse the fellow! He’d ruined Stanley’s bathe. What an unpractical idiot the man was! Stanley struck out to sea again, and then as quickly swam in again, and away he rushed up the beach. He felt cheated.",
+    source: mansfield,
   },
 ];

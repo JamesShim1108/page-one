@@ -30,6 +30,7 @@ function normalize(text) {
     text
       .replace(/\r/g, "")
       .replace(/(?<=\w)\*(?=\s)/g, "") // Footnote marks
+      .replace(/\s\{\d+[a-z]?\}/g, "") // Footnote numbers such as {5}
       .replace(/_/g, "")
       // Pointers to figures and plates that a practice passage does not show.
       .replace(/\s?\((?:figs?\.|pl\.|p\.|table|see)\s[^)]*\)/gi, "")

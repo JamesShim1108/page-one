@@ -373,6 +373,12 @@
   margin: 0 0.15rem;
   line-height: 1;
 }
+.tp-blank-end {
+  white-space: nowrap;
+}
+.tp-blank-end .tp-blank {
+  margin-right: 0;
+}
 .tp-passage-label {
   margin: 0 0 0.4rem;
   font-family: var(--sans);

@@ -384,7 +384,7 @@ function howItWorks() {
 
 const itemDomId = (item) => `tp-item-${item.id}`;
 const BLANK =
-  '<span class="tp-blank"><span class="visually-hidden">blank</span><span aria-hidden="true">______</span></span>';
+  '<span class="tp-blank"><span class="visually-hidden">blank</span><span aria-hidden="true">&nbsp;</span></span>';
 
 function citation(source) {
   return `${esc(source.author)}, <cite>${esc(source.title)}</cite> (${esc(source.publication)}, ${esc(source.year)})`;
@@ -395,7 +395,12 @@ function markLine(line, marks) {
   for (const { text, html } of marks) {
     if (!text || !line.includes(text)) continue;
     const [before, after] = line.split(text);
-    return `${markLine(before, marks)}${html(text)}${markLine(after, marks)}`;
+    // A mark after the blank stays on its line.
+    const tail = html(text) === BLANK ? after.match(/^[.,;:!?”’)]+/)?.[0] || "" : "";
+    const marked = tail
+      ? `<span class="tp-blank-end">${html(text)}${esc(tail)}</span>`
+      : html(text);
+    return `${markLine(before, marks)}${marked}${markLine(after.slice(tail.length), marks)}`;
   }
   return esc(line);
 }
