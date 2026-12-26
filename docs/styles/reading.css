@@ -157,6 +157,15 @@
   white-space: nowrap;
 }
 
+.reading-section-action--icon {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+}
+
 .reading-section-action:hover,
 .reading-block-action:hover {
   background: var(--soft);
@@ -297,6 +306,11 @@
   .reading-section-action,
   .reading-subsection-heading .reading-section-action {
     margin-left: auto;
+  }
+
+  /* The share button at the end of the page does this job on a phone. */
+  .reading-heading-actions > .reading-section-action.reading-section-action--icon {
+    display: none;
   }
 
   .reading-guide-nav {

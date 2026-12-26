@@ -1,5 +1,6 @@
 import { recallView, spotCheckFor, spotCheckView } from "./spot-check.js";
 import { escapeHtml as esc, link, breadcrumbs, contextCrumbs, quizEntry } from "../ui.js";
+import { icon } from "../icons.js";
 import { renderBlocks } from "../blocks.js";
 import { createConceptText, conceptHelp } from "../concepts/text.js";
 import { readingSettingsPanel } from "../reading/preferences.js";
@@ -10,7 +11,6 @@ import {
   sourceList,
   writingInvite,
 } from "./framework.js";
-import { readingPath } from "../share/links.js";
 import { reportButton, sharePanel } from "../share/views.js";
 
 function readingPrompt(prompt, index, reading) {
@@ -21,44 +21,20 @@ function readingPrompt(prompt, index, reading) {
     </details></li>`;
 }
 
-function copySectionAction(route, sectionId, label = "section", reportContext = null) {
-  const printLink =
-    route.startsWith("/topic/") && reportContext?.courseId
-      ? link(
-          `/print?course=${encodeURIComponent(reportContext.courseId)}&kind=section&topic=${encodeURIComponent(route.split("/").at(-1))}&section=${encodeURIComponent(sectionId)}`,
-          "Print",
-          "reading-section-action",
-        )
-      : "";
-  return `<button type="button" class="reading-section-action" data-reading-action="copy-section" data-reading-route="${esc(route)}" data-reading-section="${esc(sectionId)}" aria-label="Copy link to this ${esc(label)}">Copy link</button>${printLink}${
-    reportContext
-      ? reportButton({
-          ...reportContext,
-          type: "reading-section",
-          itemId: sectionId,
-          title: label,
-          path: readingPath(route, sectionId),
-        })
-      : ""
-  }`;
+// One quiet link icon beside each heading. Printing and reporting sit once, at the end.
+function copySectionAction(route, sectionId, label = "section") {
+  return `<button type="button" class="reading-section-action reading-section-action--icon" data-reading-action="copy-section" data-reading-route="${esc(route)}" data-reading-section="${esc(sectionId)}" aria-label="Copy link to this ${esc(label)}" title="Copy link">${icon("link")}</button>`;
 }
 
-function sectionHeading(
-  route,
-  sectionId,
-  content,
-  label = "section",
-  excerpt = "",
-  reportContext = null,
-) {
-  return `<div class="reading-section-heading"><h2>${content}</h2><div class="reading-heading-actions">${copySectionAction(route, sectionId, label, reportContext)}${readingMarkControls({ targetType: "section", targetId: sectionId, sectionId, excerpt, label: `this ${label}` })}</div></div>`;
+function sectionHeading(route, sectionId, content, label = "section", excerpt = "") {
+  return `<div class="reading-section-heading"><h2>${content}</h2><div class="reading-heading-actions">${copySectionAction(route, sectionId, label)}${readingMarkControls({ targetType: "section", targetId: sectionId, sectionId, excerpt, label: `this ${label}` })}</div></div>`;
 }
 
-function readingGuide(lesson, framework, reading, route, reportContext) {
+function readingGuide(lesson, framework, reading, route) {
   const guide = lesson.readingGuide;
   if (!guide) return "";
   return `<section class="lesson-section reading-guide reading-copy" id="reading-guide" data-reading-section="reading-guide">
-    ${sectionHeading(route, "reading-guide", "Reading guide", "section", guide.readingLabel, reportContext)}
+    ${sectionHeading(route, "reading-guide", "Reading guide", "section", guide.readingLabel)}
     <p class="muted">Companion prompts for ${esc(guide.readingLabel)}. Use your own reading copy alongside these original notes.</p>
     ${frameworkBadges(guide.lenses, framework)}
     <ol>${guide.prompts.map((prompt, index) => readingPrompt(prompt, index, reading)).join("")}</ol>${frameworkGuide(framework)}
@@ -153,31 +129,32 @@ export function lessonPage(data, quizController) {
       <ul>${lesson.learningGoals.map((goal) => `<li>${esc(goal)}</li>`).join("")}</ul>
       ${lesson.readingGuide?.objectives ? `<small>Unit ${unit.number} learning objectives ${esc(lesson.readingGuide.objectives)}</small>` : ""}
     </details>
-    <section class="lesson-section reading-copy" id="learn" data-reading-section="learn">${sectionHeading(route, "learn", "Lesson", "section", lesson.bigIdea, reportContext)}
+    <section class="lesson-section reading-copy" id="learn" data-reading-section="learn"><h2 class="visually-hidden">Lesson</h2>
       <p class="note"><strong>${esc(lesson.labels?.context || "Place it in time.")}</strong> ${reading(lesson.context)}</p>
       ${lesson.sections.map((section) => lessonSection(section, framework, assets, reading, sources, route, reportContext, bank)).join("")}
     </section>
-    ${readingGuide(lesson, framework, reading, route, reportContext)}
+    ${readingGuide(lesson, framework, reading, route)}
     ${
       hasTerms
-        ? `<section class="lesson-section reading-copy" id="terms" data-reading-section="terms">${sectionHeading(route, "terms", "Key terms", "section", lesson.vocabulary.map((term) => term.term).join(", "), reportContext)}
+        ? `<section class="lesson-section reading-copy" id="terms" data-reading-section="terms">${sectionHeading(route, "terms", "Key terms", "section", lesson.vocabulary.map((term) => term.term).join(", "))}
       <label class="terms-cover"><input type="checkbox" data-terms-cover> Quiz yourself: cover the definitions</label>
       <dl class="terms">${lesson.vocabulary.map((term) => `<div class="term-row"><dt>${esc(term.term)}</dt><dd tabindex="-1">${esc(term.definition)}${term.source ? ` <cite class="term-source">${esc(term.source)}</cite>` : ""}</dd></div>`).join("")}</dl>
     </section>`
         : ""
     }
-    <section class="lesson-section reading-copy" id="connections" data-reading-section="connections">${sectionHeading(route, "connections", "Connections", "section", lesson.connections.map((connection) => connection.title).join(", "), reportContext)}
+    <section class="lesson-section reading-copy" id="connections" data-reading-section="connections">${sectionHeading(route, "connections", "Connections", "section", lesson.connections.map((connection) => connection.title).join(", "))}
       <div class="connection-list">${lesson.connections.map((connection) => `<div class="connection"><p class="eyebrow">${esc(connection.type)}</p><h3>${esc(connection.title)}</h3><p>${reading(connection.body)}</p>${connection.transferQuestion ? `<details class="transfer-check"><summary>${esc(connection.transferQuestion)}</summary><p>${esc(connection.feedback || "Use a specific example and explain the mechanism.")}</p></details>` : ""}${connection.links?.length ? `<p class="connection-links">${connection.links.map((item) => link(`/topic/${item.topicId}?section=${item.sectionId}`, item.label, "text-link")).join(" ")}</p>` : ""}</div>`).join("")}</div>
     </section>
-    <section class="lesson-section" id="practice" data-reading-section="practice">${sectionHeading(route, "practice", "Quick practice", "section", "Quick practice", reportContext)}
+    <section class="lesson-section" id="practice" data-reading-section="practice">${sectionHeading(route, "practice", "Quick practice", "section", "Quick practice")}
       ${quick && quizController ? `<p class="muted">${quick.questionIds.length} short questions before the topic quiz.</p><div class="quick-shell" id="quick-shell">${quizController.quickView(quick)}</div>` : offlineReading ? '<div class="practice-unavailable" role="status"><p>Quick practice is available online when you reconnect.</p></div>' : '<div class="practice-unavailable" role="status"><p>Practice could not load while this lesson was opening.</p><button type="button" class="btn secondary" data-action="retry-load">Try again</button></div>'}
     </section>
     <section class="quiz-invite"><h2>Topic quiz</h2>
       ${quiz ? `<p>${quiz.questionIds.length} questions, with the reason after each answer.</p>` : ""}${entry()}
     </section>
     ${writingInvite(unit, { offlineReading })}
-    <details class="lesson-tools"><summary>Print or share</summary><div>${link(`/print?course=${encodeURIComponent(lesson.courseId)}&kind=lesson&topic=${encodeURIComponent(lesson.id)}`, "Print lesson", "btn secondary")}
-      ${sharePanel({ path: route, title: lesson.title, label: "Share this lesson. It opens the lesson without private work." })}</div></details>
+    <details class="lesson-tools"><summary>Print, share, or report a mistake</summary><div>${link(`/print?course=${encodeURIComponent(lesson.courseId)}&kind=lesson&topic=${encodeURIComponent(lesson.id)}`, "Print lesson", "btn secondary")}
+      ${sharePanel({ path: route, title: lesson.title, label: "Share this lesson. It opens the lesson without private work." })}
+      ${reportButton({ ...reportContext, type: "lesson", itemId: lesson.id, title: lesson.title, path: route, label: "Report a mistake in this lesson" })}</div></details>
     <details class="sources" id="reading-disclosure-sources" data-reading-disclosure="sources"><summary>About this lesson &amp; references</summary>
       <p>Original study notes and questions, informed by course readings.</p><ul>${sourceList(sources)}</ul>
       <p>The questions are original. Study scenarios are written for practice; they are not historical quotations.</p>

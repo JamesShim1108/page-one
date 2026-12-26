@@ -30,9 +30,9 @@ export const bank = build("5.1", [
     "In a body paragraph, which kind of sentence usually explains how the evidence supports the claim?",
     [
       ["The title", "A title names the essay."],
-      ["The commentary", null],
-      ["The quotation", "This is the evidence itself."],
       ["The first sentence of the next paragraph", "That one begins a new job."],
+      ["The quotation", "This is the evidence itself."],
+      ["The commentary", null],
     ],
     "C",
     "Evidence shows something. Commentary says what it shows and why it matters.",
@@ -100,12 +100,12 @@ export const bank = build("5.1", [
         "A warning that a riot is about to take place",
         "The battles are children’s games.",
       ],
-      ["A touch of humor that also shows children playing with refuse", null],
-      ["An example of how the police used the boxes", "No police appear."],
       [
         "A comparison between the ward and the army that she had once served in",
         "She did not serve in an army.",
       ],
+      ["An example of how the police used the boxes", "No police appear."],
+      ["A touch of humor that also shows children playing with refuse", null],
     ],
     "A",
     "The military words are comic, but the missiles are rotten food. The reader smiles and then thinks again.",
@@ -122,15 +122,15 @@ export const bank = build("5.1", [
         "It changes the subject from children to the price of removal.",
         "Price is not mentioned.",
       ],
-      ["It takes back her complaint about the boxes.", "It explains the complaint."],
-      [
-        "It begins a list of the city officials who had refused to help the residents of Hull-House.",
-        "No officials are named here.",
-      ],
       [
         "It explains why the residents cared so much about something that others might find small.",
         null,
       ],
+      [
+        "It begins a list of the city officials who had refused to help the residents of Hull-House.",
+        "No officials are named here.",
+      ],
+      ["It takes back her complaint about the boxes.", "It explains the complaint."],
     ],
     "C",
     "She lists what the boxes meant to children, and then says that you must keep this in mind “before” you can understand the residents’ enthusiasm.",
@@ -160,13 +160,13 @@ export const bank = build("5.1", [
     "The writer wants to add a sentence that ties the paragraph to a thesis about giving students more control over their day. Which would do this best?",
     [
       [
-        "Recess has been part of the school day for more than a hundred years.",
-        "This is history and not a link.",
+        "A break that students can use as they choose teaches them to manage their own attention.",
+        null,
       ],
       ["Many teachers enjoy recess as well.", "This is about teachers."],
       [
-        "A break that students can use as they choose teaches them to manage their own attention.",
-        null,
+        "Recess has been part of the school day for more than a hundred years.",
+        "This is history and not a link.",
       ],
       [
         "For all of these reasons, recess is very important and should always be given.",
@@ -189,12 +189,12 @@ export const bank = build("5.1", [
         "She calls it a “menace” in the same chapter.",
       ],
       [
-        "She expected her readers to look up the numbers for themselves before they went on to the next page.",
-        "She does not send them anywhere.",
-      ],
-      [
         "She wants readers to know the ward through its children first, so that later facts will matter to them.",
         null,
+      ],
+      [
+        "She expected her readers to look up the numbers for themselves before they went on to the next page.",
+        "She does not send them anywhere.",
       ],
       [
         "She was not allowed to print any facts or numbers about the city of Chicago while she was still living there.",
@@ -215,12 +215,12 @@ export const bank = build("5.1", [
       ["It is shorter than the other sentences.", "Length is not the problem."],
       ["It uses a word that is too hard for the reader.", "The words are plain."],
       [
-        "It starts a new subject, lunch, that does not help the claim about rest and attention.",
-        null,
-      ],
-      [
         "It gives evidence from the same school that shows that the claim about rest is false.",
         "It does not touch the claim.",
+      ],
+      [
+        "It starts a new subject, lunch, that does not help the claim about rest and attention.",
+        null,
       ],
     ],
     "B",

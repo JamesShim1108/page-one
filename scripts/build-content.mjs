@@ -711,6 +711,10 @@ export async function compileContent(root = projectRoot) {
         writingQuizzes: (unit.status === "ready" ? practiceWriting : []).map((quiz) => ({
           id: quiz.id,
           title: quiz.title,
+          // "The Monroe Doctrine" tells a student more than "Unit 4 SAQ 01".
+          ...(quiz.exerciseType !== "frq" && quiz.headline
+            ? { topic: quiz.headline }
+            : {}),
           partCount: quiz.parts?.length || quiz.responseFields?.length || 0,
           ...(quiz.exerciseType === "frq"
             ? { points: quiz.rubric.reduce((sum, row) => sum + row.points, 0) }

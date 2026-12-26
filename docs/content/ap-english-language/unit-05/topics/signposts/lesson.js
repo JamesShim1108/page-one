@@ -83,6 +83,8 @@ export const lesson = build("5.3", {
   terms: {
     Transition:
       "A word, phrase, sentence, or paragraph that shows how ideas are related.",
+    "Lead-in":
+      "The words that introduce a quotation or a fact and say where it comes from.",
   },
   connections: [
     {

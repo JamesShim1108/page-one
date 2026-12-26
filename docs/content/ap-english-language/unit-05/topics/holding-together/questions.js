@@ -11,9 +11,9 @@ export const bank = build("5.2", [
     "Which word does Lincoln use again and again in the first sentence of the passage, to hold its two halves together?",
     [
       ["“Bible”", "This comes later."],
-      ["“nation”", "It appears once."],
-      ["“triumph”", "This comes later too."],
       ["“war”", null],
+      ["“triumph”", "This comes later too."],
+      ["“nation”", "It appears once."],
     ],
     "A",
     "“Both parties deprecated war, but one of them would make war . . . and the other would accept war . . . and the war came.”",
@@ -27,9 +27,9 @@ export const bank = build("5.2", [
     "In “Both read the same Bible and pray to the same God,” what does “Both” refer to?",
     [
       ["The two armies’ generals", "No generals are mentioned."],
-      ["The North and the South", null],
-      ["The president and Congress", "They are not the two sides here."],
       ["The past and the future", "These are not people who can read."],
+      ["The president and Congress", "They are not the two sides here."],
+      ["The North and the South", null],
     ],
     "A",
     "“Both” and “each” keep the two sides in view through the whole passage.",
@@ -42,8 +42,8 @@ export const bank = build("5.2", [
     "easy",
     "Which of these is most likely to make a paragraph feel broken?",
     [
-      ["Repeating an important word", "This can hold a paragraph together."],
       ["A new idea that has no link to the sentence before it", null],
+      ["Repeating an important word", "This can hold a paragraph together."],
       [
         "Using “she” or “he” for a person who has just been named",
         "This is a normal link.",
@@ -53,7 +53,7 @@ export const bank = build("5.2", [
         "This can show that ideas belong together.",
       ],
     ],
-    "A",
+    "B",
     "Coherence means that each sentence gives the reader a reason to go on to the next.",
     "Three of the choices are ways to connect. One is a gap.",
   ),
@@ -92,12 +92,12 @@ export const bank = build("5.2", [
     "What is the effect of ending the first sentence with “and the war came”?",
     [
       ["It blames the war on the weather.", "Nothing in the passage does so."],
-      ["It makes the war seem larger than the plans of either side.", null],
+      ["It announces that the war is now over.", "He looks back on how it began."],
       [
         "It proves that nobody on either side had tried to avoid it.",
         "He says that both sides dreaded it.",
       ],
-      ["It announces that the war is now over.", "He looks back on how it began."],
+      ["It makes the war seem larger than the plans of either side.", null],
     ],
     "A",
     "After long clauses about what each side would do, the war itself becomes the subject, and it simply “came.”",
@@ -115,12 +115,12 @@ export const bank = build("5.2", [
         "Both say that people were wrong about the war.",
       ],
       [
-        "The first gives a cause, the size of the war, and the second gives its effect, the end of slavery.",
-        "Neither leads to the other.",
-      ],
-      [
         "They make the same kind of point twice, about the size of the war and then about slavery.",
         null,
+      ],
+      [
+        "The first gives a cause, the size of the war, and the second gives its effect, the end of slavery.",
+        "Neither leads to the other.",
       ],
       ["They describe two different wars.", "There is only one war here."],
     ],
@@ -154,13 +154,13 @@ export const bank = build("5.2", [
     "medium",
     "In sentence 3, “it” is not clear. Which revision fixes the problem?",
     [
-      ["They would save the town $9,000 a year.", "“They” is no clearer."],
+      ["The new lamps would save the town $9,000 a year.", null],
       [
         "This would save the town $9,000 a year.",
         "“This” could also mean several things.",
       ],
       ["It would save it $9,000 a year.", "Now there are two unclear words."],
-      ["The new lamps would save the town $9,000 a year.", null],
+      ["They would save the town $9,000 a year.", "“They” is no clearer."],
     ],
     "C",
     "“It” could mean the town, the company, or the old lamps. Naming the lamps settles the question.",
@@ -197,11 +197,11 @@ export const bank = build("5.2", [
         "This repeats a word and adds nothing.",
       ],
       ["There are also many problems with the sidewalks.", "This opens a new subject."],
-      ["For $9,000 less a year, Mrs. Ortiz could walk home without a flashlight.", null],
       [
         "Every town in the country should think carefully about all of its many costs.",
         "This is too wide for the paragraph.",
       ],
+      ["For $9,000 less a year, Mrs. Ortiz could walk home without a flashlight.", null],
     ],
     "A",
     "It brings back the person from the draft and the number from the evidence, and so the ends of the paragraph meet.",

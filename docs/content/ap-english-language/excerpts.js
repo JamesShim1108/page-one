@@ -529,4 +529,141 @@ export const excerpts = {
       "A draft of a paragraph from a student’s essay on a storm. The town is made up for practice.",
     text: "(1) The storm last March was very bad. (2) The crew from the electric company did a good job. (3) Neighbors carried soup from house to house. (4) Now the mayor has a scheme to put the power lines under the ground. (5) It would cost four million dollars.",
   },
+  lincolnHooker: {
+    id: "lincoln-hooker-letter",
+    type: "source",
+    sourceType: "primary",
+    kind: "Letter",
+    source: "CED Unit 6, skill 7.A: tone, and shifts in tone",
+    ced_review: "pending",
+    attribution:
+      "Abraham Lincoln to General Joseph Hooker, January 26, 1863. Lincoln had just given Hooker command of the main Union army in the East. The army had recently lost badly under its last commander, Ambrose Burnside, and Hooker had been speaking against Burnside.",
+    citation:
+      "Abraham Lincoln, letter to Joseph Hooker (January 26, 1863), in The Papers and Writings of Abraham Lincoln, Volume 6. Project Gutenberg eBook #2658.",
+    text: "I have placed you at the head of the Army of the Potomac. Of course I have done this upon what appear to me to be sufficient reasons, and yet I think it best for you to know that there are some things in regard to which I am not quite satisfied with you. I believe you to be a brave and skillful soldier, which of course I like. . . . You are ambitious, which within reasonable bounds does good rather than harm; but I think that during General Burnside's command of the army you have taken counsel of your ambition and thwarted him as much as you could, in which you did a great wrong to the country and to a most meritorious and honorable brother officer.\n\nI have heard, in such a way as to believe it, of your recently saying that both the army and the government needed a dictator. Of course it was not for this, but in spite of it, that I have given you the command. Only those generals who gain successes can set up dictators. What I now ask of you is military success, and I will risk the dictatorship. . . .\n\nI much fear that the spirit that you have aided to infuse into the army, of criticizing their commander and withholding confidence from him, will now turn upon you. I shall assist you as far as I can to put it down. . . .\n\nAnd now beware of rashness. Beware of rashness, but with energy and sleepless vigilance go forward and give us victories.",
+    note: "“Thwarted” means blocked. “Meritorious” means deserving praise. “Infuse” means put into. “Vigilance” is careful watching.",
+  },
+  johnsonLetter: {
+    id: "johnson-letter-chesterfield",
+    type: "source",
+    sourceType: "primary",
+    kind: "Letter",
+    source: "CED Unit 6, skill 7.A: how word choice conveys tone",
+    ced_review: "pending",
+    attribution:
+      "Samuel Johnson to Lord Chesterfield, February 1755. Seven years earlier, Johnson had asked this rich nobleman to support his work on an English dictionary, and had received almost nothing. When the dictionary was nearly finished, Chesterfield praised it in a newspaper.",
+    citation:
+      "Samuel Johnson, letter to the Earl of Chesterfield (1755), in James Boswell, Life of Johnson, Volume 1. Project Gutenberg eBook #1564.",
+    text: "Seven years, my Lord, have now past, since I waited in your outward rooms, or was repulsed from your door; during which time I have been pushing on my work through difficulties, of which it is useless to complain, and have brought it, at last, to the verge of publication, without one act of assistance, one word of encouragement, or one smile of favour. Such treatment I did not expect, for I never had a Patron before. . . .\n\nIs not a Patron, my Lord, one who looks with unconcern on a man struggling for life in the water, and, when he has reached ground, encumbers him with help? The notice which you have been pleased to take of my labours, had it been early, had been kind; but it has been delayed till I am indifferent, and cannot enjoy it; till I am solitary, and cannot impart it; till I am known, and do not want it.",
+    note: "A “patron” was a rich person who paid artists and writers so that they could work. “Repulsed” means sent away. “Encumbers” means weighs down. Johnson’s wife had died in 1752, and this is why he calls himself “solitary.”",
+  },
+  voicesBell: {
+    id: "original-voices-bell",
+    type: "source",
+    sourceType: "original",
+    kind: "Three speakers · Written by Page One",
+    source: "CED Unit 6, skill 3.A: position, perspective, and bias",
+    ced_review: "pending",
+    attribution:
+      "Three people speak to a school board about starting the school day an hour later. The speakers and the study are made up for practice.",
+    text: "A bus driver: “A later start would help students to sleep. It would also put our buses in the heaviest traffic of the day, and we would need nine more drivers.”\n\nA doctor: “A later start would help students to sleep. In our study, we followed 400 students for two years after such a change, and on school nights they slept forty minutes more. The study did not look at students who have jobs after school.”\n\nA coach: “Everyone knows that this plan is an attack on sports. No serious person supports it.”",
+  },
+  draftLibraryThesis: {
+    id: "original-draft-library-thesis",
+    type: "source",
+    sourceType: "original",
+    kind: "Student notes · Written by Page One",
+    source:
+      "CED Unit 6, skills 3.B and 4.B: revise a thesis in the light of new evidence",
+    ced_review: "pending",
+    attribution:
+      "A student’s notes for an essay on a town library. The town and the numbers are made up for practice.",
+    text: "Working thesis: Our town should close its small library, because almost nobody borrows books there any more.\n\nEvidence so far: Ten years ago, people borrowed 40,000 books a year. Last year, they borrowed 22,000.\n\nNew evidence: (1) In the same ten years, the number of visits rose from 61,000 to 88,000. (2) In a survey, four in ten visitors said that they had come to use a computer or to meet a group.",
+  },
+  schoolWashington: {
+    id: "up-from-slavery-french-grammar",
+    type: "source",
+    sourceType: "primary",
+    kind: "Source A · Autobiography",
+    source: "CED Unit 6, skills 3.A and 4.A: synthesize sources",
+    ced_review: "pending",
+    attribution:
+      "Booker T. Washington, Up from Slavery, 1901. Washington founded a school in Alabama that taught trades and farming to Black students. He is remembering his first weeks there, in 1881.",
+    citation:
+      "Booker T. Washington, Up from Slavery: An Autobiography (1901). Project Gutenberg eBook #2376.",
+    text: "In fact, one of the saddest things I saw during the month of travel which I have described was a young man, who had attended some high school, sitting down in a one-room cabin, with grease on his clothing, filth all around him, and weeds in the yard and garden, engaged in studying a French grammar.\n\nThe students who came first seemed to be fond of memorizing long and complicated “rules” in grammar and mathematics, but had little thought or knowledge of applying these rules to their everyday affairs of their life.",
+    note: "A “grammar” here is a textbook.",
+  },
+  schoolDuBois: {
+    id: "dubois-true-college",
+    type: "source",
+    sourceType: "primary",
+    kind: "Source B · Essay",
+    source: "CED Unit 6, skills 3.A and 4.A: synthesize sources",
+    ced_review: "pending",
+    attribution:
+      "W. E. B. Du Bois, The Souls of Black Folk, 1903. Du Bois taught at Atlanta University. He is describing the course of study there.",
+    citation:
+      "W. E. B. Du Bois, The Souls of Black Folk (1903). Project Gutenberg eBook #408.",
+    text: "The riddle of existence is the college curriculum that was laid before the Pharaohs, that was taught in the groves by Plato . . . and is to-day laid before the freedmen’s sons by Atlanta University. And this course of study will not change; its methods will grow more deft and effectual, its content richer by toil of scholar and sight of seer; but the true college will ever have one goal,—not to earn meat, but to know the end and aim of that life which meat nourishes.",
+    note: "“Freedmen” were people who had been freed from slavery. “Deft” means skillful. “End and aim” means purpose.",
+  },
+  schoolHuxley: {
+    id: "huxley-education-chess",
+    type: "source",
+    sourceType: "primary",
+    kind: "Source C · Speech",
+    source: "CED Unit 6, skills 3.A and 4.A: synthesize sources",
+    ced_review: "pending",
+    attribution:
+      "Thomas Henry Huxley, “A Liberal Education; and Where to Find It,” 1868. Huxley was a scientist. He was speaking at the opening of a college for working men in London.",
+    citation:
+      "Thomas H. Huxley, Science & Education: Essays (1893). Project Gutenberg eBook #7150.",
+    text: "Yet it is a very plain and elementary truth, that the life, the fortune, and the happiness of every one of us, and, more or less, of those who are connected with us, do depend upon our knowing something of the rules of a game infinitely more difficult and complicated than chess. . . . The chess-board is the world, the pieces are the phenomena of the universe, the rules of the game are what we call the laws of Nature. The player on the other side is hidden from us. We know that his play is always fair, just and patient. But also we know, to our cost, that he never overlooks a mistake, or makes the smallest allowance for ignorance.",
+    note: "“Phenomena” are things that happen and can be observed.",
+  },
+  schoolDewey: {
+    id: "dewey-school-desks",
+    type: "source",
+    sourceType: "primary",
+    kind: "Source D · Lecture",
+    source: "CED Unit 6, skills 3.A and 4.A: synthesize sources",
+    ced_review: "pending",
+    attribution:
+      "John Dewey, The School and Society, 1899. Dewey ran an experimental school at the University of Chicago. He had been trying to buy furniture for it.",
+    citation:
+      "John Dewey, The School and Society (1899). Project Gutenberg eBook #53910.",
+    text: "We had a good deal of difficulty in finding what we needed, and finally one dealer, more intelligent than the rest, made this remark: “I am afraid we have not what you want. You want something at which the children may work; these are all for listening.” That tells the story of the traditional education. . . .\n\nIt is all made “for listening”—for simply studying lessons out of a book is only another kind of listening; it marks the dependency of one mind upon another.",
+    note: "A “dependency” is a need to lean on someone else.",
+  },
+  schoolPay: {
+    id: "bls-weekly-pay-graph",
+    type: "source",
+    sourceType: "primary",
+    medium: "image",
+    kind: "Source E · Graph",
+    source: "CED Unit 6, skills 3.A and 4.A: synthesize sources",
+    ced_review: "pending",
+    attribution:
+      "Median weekly earnings of full-time workers in the United States, age 25 and over, by the highest level of education completed, 2025",
+    citation:
+      "Data: U.S. Bureau of Labor Statistics, “Unemployment rates and earnings by educational attainment, 2025,” bls.gov. Graph drawn by Page One.",
+    assetId: "lang-weekly-pay",
+    alt: "Bar graph of median weekly pay: 770 dollars with no diploma, 966 with a high school diploma, 1,135 with a two-year degree, 1,578 with a four-year degree, and 1,876 with a master’s degree.",
+    description:
+      "Each bar is longer than the one above it. A median is the middle value, so half of the workers in each group earn more and half earn less.",
+  },
+  schoolThoreau: {
+    id: "walden-experiment-living",
+    type: "source",
+    sourceType: "primary",
+    kind: "Source F · Book",
+    source: "CED Unit 6, skills 3.A and 4.A: synthesize sources",
+    ced_review: "pending",
+    attribution:
+      "Henry David Thoreau, Walden, 1854. Thoreau went to Harvard, taught school for a short time, and then lived for two years in a small house that he had built himself.",
+    citation: "Henry David Thoreau, Walden; or, Life in the Woods (1854).",
+    text: "How could youths better learn to live than by at once trying the experiment of living? Methinks this would exercise their minds as much as mathematics. . . .\n\nWhich would have advanced the most at the end of a month—the boy who had made his own jackknife from the ore which he had dug and smelted, reading as much as would be necessary for this—or the boy who had attended the lectures on metallurgy at the Institute in the meanwhile, and had received a Rodgers' penknife from his father?",
+    note: "“Methinks” means I think. “Metallurgy” is the science of metals. Rodgers was a famous maker of knives.",
+  },
 };

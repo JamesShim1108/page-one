@@ -326,6 +326,14 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["paine-common-sense-147.txt"],
     label: "Project Gutenberg #147 (Thomas Paine, Common Sense, 1776)",
   },
+  "huxley-education-": {
+    files: ["huxley-education.txt"],
+    label: "Project Gutenberg #7150 (T. H. Huxley, Science & Education, 1893)",
+  },
+  "dewey-school-": {
+    files: ["dewey-school.txt"],
+    label: "Project Gutenberg #53910 (John Dewey, The School and Society, 1899)",
+  },
   "walden-": {
     files: ["thoreau-walden.txt"],
     label:

@@ -79,6 +79,21 @@ function navigatorView(attempt, engine) {
   const states = engine.navigatorState(attempt);
   const testMode = attempt.feedbackMode === "test";
   const word = answerWord(attempt, engine);
+  // Offer a jump only when there is somewhere to go.
+  const skipped = states.slice(0, attempt.index).some((state) => !state.answered);
+  const flagged = states.some((state) => state.flagged && !state.current);
+  const jumps = [
+    skipped
+      ? quizButton("Go to first unanswered", "first-unanswered", attempt.quizId, {
+          secondary: true,
+        })
+      : "",
+    flagged
+      ? quizButton("Go to next flagged", "next-flagged", attempt.quizId, {
+          secondary: true,
+        })
+      : "",
+  ].join("");
   return `<section class="question-navigator" aria-labelledby="question-navigator-title">
     <div class="question-navigator-heading"><h2 id="question-navigator-title">Questions</h2><span>${states.filter((state) => state.answered).length} ${word} · ${states.filter((state) => state.flagged).length} flagged</span></div>
     <div class="question-navigator-grid" role="list">
@@ -106,10 +121,7 @@ function navigatorView(attempt, engine) {
         .join("")}
     </div>
     <p class="question-navigator-legend"><span>Unanswered</span><span>${word === "answered" ? "Answered" : "Selected"}</span>${testMode ? "" : "<span>Checked</span>"}<span>⚑ Review later</span></p>
-    <div class="question-navigator-actions">
-      ${quizButton("Go to first unanswered", "first-unanswered", attempt.quizId, { secondary: true })}
-      ${quizButton("Go to next flagged", "next-flagged", attempt.quizId, { secondary: true })}
-    </div>
+    ${jumps ? `<div class="question-navigator-actions">${jumps}</div>` : ""}
   </section>`;
 }
 
@@ -225,11 +237,11 @@ export function questionView(attempt, engine, assets, quick = false, ui = {}) {
     typeof ui.reportContext === "function"
       ? ui.reportContext(question, id)
       : ui.reportContext;
-  return `${notice}<div class="quiz-progress"><span>${quick ? "Quick check" : "Question"} ${attempt.index + 1} of ${attempt.ids.length}</span><span>${progress.selected} ${word} · ${progress.unanswered} unanswered</span></div>
+  return `${notice}<div class="quiz-progress"><span>Question ${attempt.index + 1} of ${attempt.ids.length}</span>${quick ? "" : `<span>${progress.selected} ${word}</span>`}</div>
     <div class="progress-track" role="progressbar" aria-label="Questions ${word}" aria-valuenow="${progress.selected}" aria-valuemin="0" aria-valuemax="${attempt.ids.length}">
       <div class="progress-fill" style="width:${(progress.selected / attempt.ids.length) * 100}%"></div>
     </div>
-    ${navigatorView(attempt, engine)}
+    ${quick ? "" : navigatorView(attempt, engine)}
     <form class="question-card" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}">
       <p class="question-meta">${esc(concept?.title || question.concept || "Practice")} · ${esc(skillMeta(question))}</p>
       ${stimulus}${stimulusBlocks}
@@ -241,8 +253,8 @@ export function questionView(attempt, engine, assets, quick = false, ui = {}) {
         ${choiceMarkup}
       </fieldset>`
       }
-      ${checked ? "" : `<p class="elimination-hint">Tap <s>A</s> beside a choice to cross it out.</p>`}${eliminationIds.length ? `<button type="button" class="text-link elimination-reset" data-action="reset-eliminations" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}">Clear eliminated choices</button>` : ""}
-      <div class="question-self-report"><button type="button" class="btn secondary question-flag" data-action="toggle-flag" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}" aria-pressed="${attempt.flags?.[id] ? "true" : "false"}">${flagLabel}</button>
+      ${checked || attempt.index > 0 ? "" : `<p class="elimination-hint">Tap <s>A</s> beside a choice to cross it out.</p>`}${eliminationIds.length ? `<button type="button" class="text-link elimination-reset" data-action="reset-eliminations" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}">Clear eliminated choices</button>` : ""}
+      <div class="question-self-report">${quick ? "" : `<button type="button" class="btn secondary question-flag" data-action="toggle-flag" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}" aria-pressed="${attempt.flags?.[id] ? "true" : "false"}">${flagLabel}</button>`}
         <label><input type="checkbox" data-question-confidence="unsure" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}" ${confidence ? "checked" : ""} ${checked ? "disabled" : ""}> I guessed / Not sure</label>
         ${reportContext ? reportButton(reportContext) : ""}
       </div>

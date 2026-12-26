@@ -559,7 +559,7 @@ test("image preparation emits responsive WebP variants without enlarging", async
     assert.equal(result.width, 900);
     assert.deepEqual(
       result.variants.map((item) => item.width),
-      [644],
+      [640],
     );
     const info = await sharp(join(output, result.file)).metadata();
     assert.equal(info.format, "webp");

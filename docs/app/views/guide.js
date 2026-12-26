@@ -152,7 +152,9 @@ export function studyGuidePage(data) {
     ? '<p class="practice-unavailable" role="status">Quizzes and writing practice are available online when you reconnect.</p>'
     : `${unit.quizzes.map((quiz) => link(`/quiz/${quiz.id}`, esc(quiz.title), "btn")).join(" ")} ${unit.writingQuizzes
         .slice(0, 3)
-        .map((quiz) => link(`/writing/${quiz.id}`, esc(quiz.title), "btn secondary"))
+        .map((quiz) =>
+          link(`/writing/${quiz.id}`, esc(quiz.topic || quiz.title), "btn secondary"),
+        )
         .join(" ")}`;
   return `<div class="container study-guide reading-surface" data-reading-route="${esc(route)}" data-reading-revision="${esc(data.contentRevision || "")}">${breadcrumbs(contextCrumbs(data, "Study guide"))}
     <nav class="reading-guide-nav" aria-label="Study guide sections"><details class="reading-nav-disclosure" open><summary>On this page</summary><div class="reading-nav-links">${navItems.map(([id, label]) => navLink(id, label)).join("")}</div></details><details class="reading-settings-disclosure"><summary>Reading settings</summary>${readingSettingsPanel(data.readingPreferences, { compact: true })}</details><p id="reading-position-status" class="muted" role="status" aria-live="polite"></p></nav>

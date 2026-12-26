@@ -11,15 +11,15 @@
     "sourceReview": "ced_review",
     "order": 14,
     "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does.",
-    "readyTopicCount": 18,
-    "questionCount": 180,
+    "readyTopicCount": 21,
+    "questionCount": 210,
     "unitStates": [
       1,
       1,
       1,
       1,
       1,
-      0,
+      1,
       0,
       0,
       0
@@ -886,19 +886,160 @@
       "number": 6,
       "title": "Many Sources, One Position",
       "period": "Skills 3.A, 3.B, 4.A, 4.B, 7.A, and 8.A",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Weigh what your sources can and cannot see, let new evidence improve your thesis, and hear how Lincoln’s tone turns in a single letter.",
+      "quizzes": [
+        {
+          "id": "lang-6-practice",
+          "courseId": "lang",
+          "unitId": "lang-6",
+          "title": "Unit 6 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-6-1",
+              "questionIds": [
+                "lang-6-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-6-2",
+              "questionIds": [
+                "lang-6-2-q04"
+              ]
+            },
+            {
+              "topicId": "lang-6-3",
+              "questionIds": [
+                "lang-6-3-q04"
+              ]
+            },
+            {
+              "topicId": "lang-6-1",
+              "questionIds": [
+                "lang-6-1-q05"
+              ]
+            },
+            {
+              "topicId": "lang-6-2",
+              "questionIds": [
+                "lang-6-2-q05"
+              ]
+            },
+            {
+              "topicId": "lang-6-3",
+              "questionIds": [
+                "lang-6-3-q05"
+              ]
+            },
+            {
+              "topicId": "lang-6-1",
+              "questionIds": [
+                "lang-6-1-q06"
+              ]
+            },
+            {
+              "topicId": "lang-6-2",
+              "questionIds": [
+                "lang-6-2-q06"
+              ]
+            },
+            {
+              "topicId": "lang-6-3",
+              "questionIds": [
+                "lang-6-3-q06"
+              ]
+            },
+            {
+              "topicId": "lang-6-1",
+              "questionIds": [
+                "lang-6-1-q08"
+              ]
+            },
+            {
+              "topicId": "lang-6-2",
+              "questionIds": [
+                "lang-6-2-q08"
+              ]
+            },
+            {
+              "topicId": "lang-6-3",
+              "questionIds": [
+                "lang-6-3-q08"
+              ]
+            },
+            {
+              "topicId": "lang-6-1",
+              "questionIds": [
+                "lang-6-1-q10"
+              ]
+            },
+            {
+              "topicId": "lang-6-2",
+              "questionIds": [
+                "lang-6-2-q10"
+              ]
+            },
+            {
+              "topicId": "lang-6-3",
+              "questionIds": [
+                "lang-6-3-q10"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "lang-6-1-quiz",
+          "title": "Position, Perspective, and Bias topic quiz"
+        },
+        {
+          "id": "lang-6-2-quiz",
+          "title": "Putting Sources to Work topic quiz"
+        },
+        {
+          "id": "lang-6-3-quiz",
+          "title": "Tone, and When It Turns topic quiz"
+        }
+      ],
+      "topicCount": 3,
+      "firstTopic": {
+        "id": "lang-6-1",
+        "courseId": "lang",
+        "unitId": "lang-6",
+        "order": 1,
+        "code": "6.1",
+        "title": "Position, Perspective, and Bias",
+        "period": "Unit 6",
+        "status": "ready",
+        "summary": "What someone thinks, where they are standing when they think it, and how much they leave out."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "lang-6-frq-1",
+          "title": "What is school for?",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-6-frq-2",
+          "title": "Help that comes too late",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

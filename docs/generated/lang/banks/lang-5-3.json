@@ -196,7 +196,7 @@
     "summary": "Transitions are promises about what comes next. Here is how to make true ones."
   },
   "framework": null,
-  "contentRevision": "53ec965f008aeaac",
+  "contentRevision": "6c717d78f648912f",
   "questions": [
     {
       "id": "lang-5-3-q01",
@@ -207,16 +207,16 @@
       "prompt": "Which transition shows that the next idea is a result?",
       "choices": [
         "“in the same way”",
-        "“however”",
         "“consequently”",
+        "“however”",
         "“for instance”"
       ],
-      "correctAnswer": 2,
+      "correctAnswer": 1,
       "explanation": "“Consequently” means “as a result.”",
       "choiceExplanations": [
         "This shows a likeness.",
-        "This shows a contrast.",
         "“Consequently” means “as a result.”",
+        "This shows a contrast.",
         "This introduces an example."
       ],
       "nearMissIndex": 0,
@@ -237,17 +237,17 @@
       "prompt": "A writer gives a reason to build a park and then gives a second, stronger reason. Which transition fits best before the second one?",
       "choices": [
         "“nevertheless”",
-        "“more important”",
+        "“in other words”",
         "“in the same way”",
-        "“in other words”"
+        "“more important”"
       ],
-      "correctAnswer": 1,
+      "correctAnswer": 3,
       "explanation": "It tells the reader two things: that another reason is coming, and that it matters more.",
       "choiceExplanations": [
         "This would set the reasons against each other.",
-        "It tells the reader two things: that another reason is coming, and that it matters more.",
+        "This would mean that the second only repeats the first.",
         "This would say that the reasons are alike.",
-        "This would mean that the second only repeats the first."
+        "It tells the reader two things: that another reason is coming, and that it matters more."
       ],
       "nearMissIndex": 0,
       "distinguisher": "The transition has to say both “another” and “stronger.”",
@@ -266,20 +266,20 @@
       "skill": "reasoning-writing",
       "prompt": "What can a transition such as “according to a 2019 survey of nurses” do?",
       "choices": [
-        "Prove that the survey is right",
+        "Introduce a piece of evidence and say where it comes from",
         "Take the place of commentary",
         "Show that the writer disagrees with what the nurses said",
-        "Introduce a piece of evidence and say where it comes from"
+        "Prove that the survey is right"
       ],
-      "correctAnswer": 3,
+      "correctAnswer": 0,
       "explanation": "Transitions do not only join ideas. They can also bring in evidence and tell the reader how to take it.",
       "choiceExplanations": [
-        "A phrase cannot prove this.",
+        "Transitions do not only join ideas. They can also bring in evidence and tell the reader how to take it.",
         "The writer still has to explain the evidence.",
         "It gives no opinion.",
-        "Transitions do not only join ideas. They can also bring in evidence and tell the reader how to take it."
+        "A phrase cannot prove this."
       ],
-      "nearMissIndex": 0,
+      "nearMissIndex": 3,
       "distinguisher": "Ask what the reader knows after the phrase that was not known before it.",
       "distinguisherIsHint": true,
       "sourceIds": [
@@ -297,16 +297,16 @@
       "prompt": "In sentence 3, what does “But” tell the reader?",
       "choices": [
         "That sentence 3 gives another example of the same idea",
-        "That what people assume in sentence 2 is not the whole story",
         "That the writer has finished with bees and turned to honey",
+        "That what people assume in sentence 2 is not the whole story",
         "That the writer does not like bees"
       ],
-      "correctAnswer": 1,
+      "correctAnswer": 2,
       "explanation": "Sentence 2 blames one cause. “But” warns the reader that this answer is too simple.",
       "choiceExplanations": [
         "The two ideas pull apart.",
-        "Sentence 2 blames one cause. “But” warns the reader that this answer is too simple.",
         "The subject is still the decline of bees.",
+        "Sentence 2 blames one cause. “But” warns the reader that this answer is too simple.",
         "No such feeling is shown."
       ],
       "nearMissIndex": 0,
@@ -464,18 +464,18 @@
       "skill": "reasoning-writing",
       "prompt": "The writer wants to add a quotation from a beekeeper after sentence 4. Which is the best way to lead into it?",
       "choices": [
-        "“Quote:”",
+        "“Ana Reyes, who has kept bees beside one such orchard for thirty years, has watched it happen:”",
         "“A beekeeper, who knows a great deal about bees, once said something about this that I would like to quote:”",
         "“It is a well-known fact, as anyone who has ever stood in an orchard will tell you, that”",
-        "“Ana Reyes, who has kept bees beside one such orchard for thirty years, has watched it happen:”"
+        "“Quote:”"
       ],
-      "correctAnswer": 3,
+      "correctAnswer": 0,
       "explanation": "It names the speaker, gives a reason to trust her, and ties her words to the idea that came just before.",
       "choiceExplanations": [
-        "This gives the reader no help.",
+        "It names the speaker, gives a reason to trust her, and ties her words to the idea that came just before.",
         "This does not say why it matters.",
         "A quotation is one person’s view.",
-        "It names the speaker, gives a reason to trust her, and ties her words to the idea that came just before."
+        "This gives the reader no help."
       ],
       "nearMissIndex": 1,
       "distinguisher": "The reader wants to know who is speaking, and why this person.",
@@ -507,17 +507,17 @@
       "prompt": "A student says, “This writer uses transitions well because there are so many of them.” What is wrong with this comment?",
       "choices": [
         "There are no transitions in the draft.",
-        "Transitions belong only at the beginning of a paragraph.",
+        "It counts the transitions and does not say what relationship any of them shows.",
         "Good writers never use transitions, since the ideas should be clear without them.",
-        "It counts the transitions and does not say what relationship any of them shows."
+        "Transitions belong only at the beginning of a paragraph."
       ],
-      "correctAnswer": 3,
+      "correctAnswer": 1,
       "explanation": "A paragraph can be full of “however” and “moreover” and still make no sense. What matters is whether each one is true.",
       "choiceExplanations": [
         "There are several.",
-        "They can appear anywhere.",
+        "A paragraph can be full of “however” and “moreover” and still make no sense. What matters is whether each one is true.",
         "Good writers use them often.",
-        "A paragraph can be full of “however” and “moreover” and still make no sense. What matters is whether each one is true."
+        "They can appear anywhere."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Ask what an exam reader would learn about the argument from the student’s sentence.",
@@ -549,17 +549,17 @@
       "prompt": "A writer uses “moreover” before an idea that contradicts the one before it. What is the most likely effect on a reader?",
       "choices": [
         "The reader will not notice, since transitions are only decoration.",
-        "The reader will expect support, meet a contradiction, and have to go back.",
+        "The reader will stop trusting the evidence and go to look for its source.",
         "The reader will be more persuaded, since the word sounds formal.",
-        "The reader will stop trusting the evidence and go to look for its source."
+        "The reader will expect support, meet a contradiction, and have to go back."
       ],
-      "correctAnswer": 1,
+      "correctAnswer": 3,
       "explanation": "A transition is a promise about what comes next. A false one costs the reader time and costs the writer trust.",
       "choiceExplanations": [
         "Transitions guide the reader.",
-        "A transition is a promise about what comes next. A false one costs the reader time and costs the writer trust.",
+        "The problem is the link and not the evidence.",
         "A formal word in the wrong place does harm.",
-        "The problem is the link and not the evidence."
+        "A transition is a promise about what comes next. A false one costs the reader time and costs the writer trust."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Think of a road sign that points the wrong way.",
