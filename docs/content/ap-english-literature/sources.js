@@ -58,4 +58,10 @@ export const sources = [
     url: "https://fiveable.me/ap-lit/unit-4",
     note: "Checked for coverage and for common mistakes.",
   },
+  {
+    id: "fiveable-5",
+    label: "Fiveable: AP English Literature Unit 5 review",
+    url: "https://fiveable.me/ap-lit/unit-5",
+    note: "Checked for coverage and for common mistakes.",
+  },
 ];

@@ -354,6 +354,34 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["woolf-monday.txt"],
     label: "Project Gutenberg #29220 (Virginia Woolf, Monday or Tuesday)",
   },
+  "shelley-ozymandias": {
+    files: ["shelley-poems.txt"],
+    label: "Project Gutenberg #4800 (Shelley, Complete Poetical Works)",
+  },
+  "whitman-spider": {
+    files: ["whitman-leaves.txt"],
+    label: "Project Gutenberg #1322 (Whitman, Leaves of Grass)",
+  },
+  "keats-to-autumn": {
+    files: ["keats-1820.txt"],
+    label: "Project Gutenberg #23684 (Keats, Poems Published in 1820)",
+  },
+  "burns-red-rose": {
+    files: ["burns-poems.txt"],
+    label: "Project Gutenberg #1279 (Burns, Poems and Songs)",
+  },
+  "hardy-man-killed": {
+    files: ["hardy-laughingstocks.txt"],
+    label: "Project Gutenberg #2997 (Hardy, Time’s Laughingstocks)",
+  },
+  "dickinson-hope": {
+    files: ["dickinson-poems-complete.txt"],
+    label: "Project Gutenberg #12242 (Dickinson, Poems, Three Series)",
+  },
+  "lazarus-colossus": {
+    files: ["lazarus-poems.txt"],
+    label: "Project Gutenberg #3295 (The Poems of Emma Lazarus, Volume 1)",
+  },
   "walden-": {
     files: ["thoreau-walden.txt"],
     label:

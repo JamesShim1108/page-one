@@ -11,14 +11,14 @@
     "sourceReview": "ced_review",
     "order": 15,
     "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works.",
-    "readyTopicCount": 21,
-    "questionCount": 194,
+    "readyTopicCount": 26,
+    "questionCount": 244,
     "unitStates": [
       1,
       1,
       1,
       1,
-      0,
+      1,
       0,
       0,
       0,
@@ -820,19 +820,198 @@
       "number": 5,
       "title": "Poetry II",
       "period": "Multiple-choice weighting 36–45% with Units 2 and 8",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Read Shelley, Whitman, Burns, Hardy, Keats, Dickinson, and Lazarus. See what a form promises, how a metaphor grows, and what an old story does inside a new poem.",
+      "quizzes": [
+        {
+          "id": "lit-5-practice",
+          "courseId": "lit",
+          "unitId": "lit-5",
+          "title": "Unit 5 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lit-5-1",
+              "questionIds": [
+                "lit-5-1-q04"
+              ]
+            },
+            {
+              "topicId": "lit-5-2",
+              "questionIds": [
+                "lit-5-2-q04"
+              ]
+            },
+            {
+              "topicId": "lit-5-3",
+              "questionIds": [
+                "lit-5-3-q04"
+              ]
+            },
+            {
+              "topicId": "lit-5-4",
+              "questionIds": [
+                "lit-5-4-q04"
+              ]
+            },
+            {
+              "topicId": "lit-5-5",
+              "questionIds": [
+                "lit-5-5-q04"
+              ]
+            },
+            {
+              "topicId": "lit-5-1",
+              "questionIds": [
+                "lit-5-1-q06"
+              ]
+            },
+            {
+              "topicId": "lit-5-2",
+              "questionIds": [
+                "lit-5-2-q06"
+              ]
+            },
+            {
+              "topicId": "lit-5-3",
+              "questionIds": [
+                "lit-5-3-q06"
+              ]
+            },
+            {
+              "topicId": "lit-5-4",
+              "questionIds": [
+                "lit-5-4-q06"
+              ]
+            },
+            {
+              "topicId": "lit-5-5",
+              "questionIds": [
+                "lit-5-5-q06"
+              ]
+            },
+            {
+              "topicId": "lit-5-1",
+              "questionIds": [
+                "lit-5-1-q08"
+              ]
+            },
+            {
+              "topicId": "lit-5-2",
+              "questionIds": [
+                "lit-5-2-q08"
+              ]
+            },
+            {
+              "topicId": "lit-5-3",
+              "questionIds": [
+                "lit-5-3-q08"
+              ]
+            },
+            {
+              "topicId": "lit-5-4",
+              "questionIds": [
+                "lit-5-4-q08"
+              ]
+            },
+            {
+              "topicId": "lit-5-5",
+              "questionIds": [
+                "lit-5-5-q08"
+              ]
+            },
+            {
+              "topicId": "lit-5-1",
+              "questionIds": [
+                "lit-5-1-q10"
+              ]
+            },
+            {
+              "topicId": "lit-5-2",
+              "questionIds": [
+                "lit-5-2-q10"
+              ]
+            },
+            {
+              "topicId": "lit-5-3",
+              "questionIds": [
+                "lit-5-3-q10"
+              ]
+            },
+            {
+              "topicId": "lit-5-4",
+              "questionIds": [
+                "lit-5-4-q10"
+              ]
+            },
+            {
+              "topicId": "lit-5-5",
+              "questionIds": [
+                "lit-5-5-q10"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "lit-5-1-quiz",
+          "title": "The Shape of a Poem topic quiz"
+        },
+        {
+          "id": "lit-5-2-quiz",
+          "title": "Too Much and Too Little topic quiz"
+        },
+        {
+          "id": "lit-5-3-quiz",
+          "title": "Pictures That Think topic quiz"
+        },
+        {
+          "id": "lit-5-4-quiz",
+          "title": "Metaphors That Grow topic quiz"
+        },
+        {
+          "id": "lit-5-5-quiz",
+          "title": "Borrowed Stories topic quiz"
+        }
+      ],
+      "topicCount": 5,
+      "firstTopic": {
+        "id": "lit-5-1",
+        "courseId": "lit",
+        "unitId": "lit-5",
+        "order": 1,
+        "code": "5.1",
+        "title": "The Shape of a Poem",
+        "period": "Unit 5",
+        "status": "ready",
+        "summary": "One poem keeps fourteen lines in step. The other lets each line run as far as it needs. Both have a reason."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "lit-5-frq-1",
+          "title": "Quaint and curious",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lit-5-frq-2",
+          "title": "The soft-dying day",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

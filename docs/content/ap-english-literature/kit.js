@@ -30,6 +30,11 @@ const kit = courseKit({
     4.3: "Patterns and Contrasts",
     4.4: "How Close Is the Narrator?",
     4.5: "A Thesis That Leads Somewhere",
+    5.1: "The Shape of a Poem",
+    5.2: "Too Much and Too Little",
+    5.3: "Pictures That Think",
+    5.4: "Metaphors That Grow",
+    5.5: "Borrowed Stories",
   },
   frqStyle: {
     exam: "AP English Literature",

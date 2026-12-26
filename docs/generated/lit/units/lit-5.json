@@ -19,19 +19,254 @@
     "number": 5,
     "title": "Poetry II",
     "period": "Multiple-choice weighting 36–45% with Units 2 and 8",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Read Shelley, Whitman, Burns, Hardy, Keats, Dickinson, and Lazarus. See what a form promises, how a metaphor grows, and what an old story does inside a new poem.",
+    "quizzes": [
+      {
+        "id": "lit-5-practice",
+        "courseId": "lit",
+        "unitId": "lit-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lit-5-1",
+            "questionIds": [
+              "lit-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "lit-5-2",
+            "questionIds": [
+              "lit-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "lit-5-3",
+            "questionIds": [
+              "lit-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "lit-5-4",
+            "questionIds": [
+              "lit-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "lit-5-5",
+            "questionIds": [
+              "lit-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "lit-5-1",
+            "questionIds": [
+              "lit-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "lit-5-2",
+            "questionIds": [
+              "lit-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "lit-5-3",
+            "questionIds": [
+              "lit-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "lit-5-4",
+            "questionIds": [
+              "lit-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "lit-5-5",
+            "questionIds": [
+              "lit-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "lit-5-1",
+            "questionIds": [
+              "lit-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "lit-5-2",
+            "questionIds": [
+              "lit-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "lit-5-3",
+            "questionIds": [
+              "lit-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "lit-5-4",
+            "questionIds": [
+              "lit-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "lit-5-5",
+            "questionIds": [
+              "lit-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "lit-5-1",
+            "questionIds": [
+              "lit-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "lit-5-2",
+            "questionIds": [
+              "lit-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "lit-5-3",
+            "questionIds": [
+              "lit-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "lit-5-4",
+            "questionIds": [
+              "lit-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "lit-5-5",
+            "questionIds": [
+              "lit-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "lit-5-1-quiz",
+        "title": "The Shape of a Poem topic quiz"
+      },
+      {
+        "id": "lit-5-2-quiz",
+        "title": "Too Much and Too Little topic quiz"
+      },
+      {
+        "id": "lit-5-3-quiz",
+        "title": "Pictures That Think topic quiz"
+      },
+      {
+        "id": "lit-5-4-quiz",
+        "title": "Metaphors That Grow topic quiz"
+      },
+      {
+        "id": "lit-5-5-quiz",
+        "title": "Borrowed Stories topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "lit-5-1",
+      "courseId": "lit",
+      "unitId": "lit-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "The Shape of a Poem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "One poem keeps fourteen lines in step. The other lets each line run as far as it needs. Both have a reason."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "lit-5-frq-1",
+        "title": "Quaint and curious",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lit-5-frq-2",
+        "title": "The soft-dying day",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "lit-5-1",
+      "courseId": "lit",
+      "unitId": "lit-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "The Shape of a Poem",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "One poem keeps fourteen lines in step. The other lets each line run as far as it needs. Both have a reason."
+    },
+    {
+      "id": "lit-5-2",
+      "courseId": "lit",
+      "unitId": "lit-5",
+      "order": 2,
+      "code": "5.2",
+      "title": "Too Much and Too Little",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "One speaker promises to love until the seas run dry. Another says that war is “quaint.” Neither of them means it, and both of them do."
+    },
+    {
+      "id": "lit-5-3",
+      "courseId": "lit",
+      "unitId": "lit-5",
+      "order": 3,
+      "code": "5.3",
+      "title": "Pictures That Think",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Keats writes a poem about dying without mentioning death. He does it with apples, gnats, and the light on a field."
+    },
+    {
+      "id": "lit-5-4",
+      "courseId": "lit",
+      "unitId": "lit-5",
+      "order": 4,
+      "code": "5.4",
+      "title": "Metaphors That Grow",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Hope has feathers. A soul spins thread. Follow a comparison as far as the poet does, and no farther."
+    },
+    {
+      "id": "lit-5-5",
+      "courseId": "lit",
+      "unitId": "lit-5",
+      "order": 5,
+      "code": "5.5",
+      "title": "Borrowed Stories",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Two statues, two poems. One says, “Look on my works.” The other says, “Give me your tired, your poor.”"
+    }
+  ]
 }

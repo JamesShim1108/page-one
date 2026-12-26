@@ -84,7 +84,10 @@ const frostCapitals = [
   ["WHEN the wind works against us", "When the wind works against us"],
 ];
 
+const hardyCapitals = [["HAD he and I but met", "Had he and I but met"]];
+
 const corrections = {
+  "hardy-man-killed": hardyCapitals,
   "frost-storm-": frostCapitals,
   "battuta-": gibbOcrCorrections,
   "zhao-": zhaoOcrCorrections,
@@ -96,6 +99,8 @@ const corrections = {
 
 function normalize(text) {
   return text
+    .replace(/ {3,}_?\d+(?=\r?\n)/g, "") // Line numbers beside a poem
+    .replace(/\n\s*\d\.\s*\n/g, "\n") // Stanza numbers
     .replace(/[‘’]/g, "'")
     .replace(/[“”]/g, '"')
     .replace(/\s+/g, " ")
