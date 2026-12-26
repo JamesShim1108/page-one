@@ -17020,6 +17020,1350 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s18-001",
+      "skillId": "rw-boundaries",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The saguaro, a cactus of the Sonoran Desert, grows slowly at first. After eight years, a young plant may be less than two inches tall, and it may live for 150 years.",
+      "blank": "Desert, grows",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Desert, grows"
+        },
+        {
+          "id": "B",
+          "text": "Desert; grows"
+        },
+        {
+          "id": "C",
+          "text": "Desert grows"
+        },
+        {
+          "id": "D",
+          "text": "Desert, and grows"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "“A cactus of the Sonoran Desert” renames the saguaro. It can be taken out, so it needs a comma at each end.",
+      "rationales": {
+        "B": "A semicolon needs a complete sentence on each side.",
+        "C": "The phrase that begins with “a cactus” has a comma before it and needs one after it.",
+        "D": "“And” would need another verb before it to join to."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-002",
+      "skillId": "rw-boundaries",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "In 1921, Bessie Coleman earned a pilot’s license in France. At the time, no flying school in the United States would teach her. She learned French in order to apply.",
+      "blank": "France. At the time,",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "France, at the time,"
+        },
+        {
+          "id": "B",
+          "text": "France. At the time,"
+        },
+        {
+          "id": "C",
+          "text": "France at the time"
+        },
+        {
+          "id": "D",
+          "text": "France at the time;"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "“Coleman earned a pilot’s license” and “no flying school would teach her” are both complete sentences. A period can separate them.",
+      "rationales": {
+        "A": "This joins two complete sentences with only commas.",
+        "C": "With no mark, “in France at the time no flying school” runs two sentences together.",
+        "D": "The phrase “at the time” belongs to the second sentence and not to the first."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-003",
+      "skillId": "rw-boundaries",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Lake Baikal, in southern Siberia, is the deepest lake in the world, and it holds about a fifth of the liquid fresh water on Earth’s surface. Some of its fish live nowhere else.",
+      "blank": "world, and it",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "world, it"
+        },
+        {
+          "id": "B",
+          "text": "world it"
+        },
+        {
+          "id": "C",
+          "text": "world, and, it"
+        },
+        {
+          "id": "D",
+          "text": "world, and it"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "Two complete sentences can be joined by a comma and a word such as “and.”",
+      "rationales": {
+        "A": "“Lake Baikal is” and “it holds” each begin a complete sentence, and a comma alone cannot join them.",
+        "B": "With no mark, a reader takes “the world it holds” as one phrase.",
+        "C": "A comma after “and” cuts it off from the sentence that it introduces."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-004",
+      "skillId": "rw-boundaries",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Sequoyah could not read English, but he understood what writing could do. By 1821, he had finished a set of symbols for his own language: one for each syllable in Cherokee.",
+      "blank": "language:",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "language:"
+        },
+        {
+          "id": "B",
+          "text": "language;"
+        },
+        {
+          "id": "C",
+          "text": "language. There"
+        },
+        {
+          "id": "D",
+          "text": "language"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "A colon can follow a complete sentence and introduce an explanation. “One for each syllable” explains the set of symbols.",
+      "rationales": {
+        "B": "What follows is not a complete sentence, so a semicolon does not fit.",
+        "C": "This leaves the words “There one for each syllable,” which have no verb.",
+        "D": "Without a mark, “language one for each” runs together."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-005",
+      "skillId": "rw-boundaries",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Because a cuttlefish can change the color of its skin in less than a second, many biologists were surprised to find that most cuttlefish are probably color-blind.",
+      "blank": "second, many",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "second. Many"
+        },
+        {
+          "id": "B",
+          "text": "second; many"
+        },
+        {
+          "id": "C",
+          "text": "second, many"
+        },
+        {
+          "id": "D",
+          "text": "second many"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "“Because a cuttlefish can change” is a dependent clause. A comma separates it from the main clause that follows.",
+      "rationales": {
+        "A": "The first part begins with “because” and cannot stand alone.",
+        "B": "A semicolon needs a complete sentence before it, and “because” makes this one incomplete.",
+        "D": "An opening part that begins with “because” is followed by a comma."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-006",
+      "skillId": "rw-boundaries",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Three things make the platypus unusual: although a mammal, it lays eggs; the male has a poisonous spur on each back leg; and it hunts underwater with its eyes closed.",
+      "blank": "unusual: although",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "unusual, though"
+        },
+        {
+          "id": "B",
+          "text": "unusual; although"
+        },
+        {
+          "id": "C",
+          "text": "unusual, although"
+        },
+        {
+          "id": "D",
+          "text": "unusual: although"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The first part is a complete sentence and promises three things. A colon introduces them, and semicolons separate them.",
+      "rationales": {
+        "A": "The list that follows needs a mark that can introduce it.",
+        "B": "What follows the semicolon is part of the list and does not stand alone here.",
+        "C": "A comma does not introduce a list that uses semicolons."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-007",
+      "skillId": "rw-boundaries",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "The painter Alma Thomas taught art at a school in Washington, D.C., for 35 years and had her first show at a major New York museum in 1972, when she was 80.",
+      "blank": "D.C., for 35 years",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "D.C.; for 35 years,"
+        },
+        {
+          "id": "B",
+          "text": "D.C., for 35 years"
+        },
+        {
+          "id": "C",
+          "text": "D.C. For 35 years"
+        },
+        {
+          "id": "D",
+          "text": "D.C., for 35 years:"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The subject “Thomas” has two verbs, “taught” and “had.” No comma, colon, or semicolon is needed before “and had.”",
+      "rationales": {
+        "A": "The words before and after belong to one sentence with two verbs, “taught” and “had.”",
+        "C": "This leaves the words after it without a subject.",
+        "D": "The words before the colon and after it share one subject, so they should not be cut apart."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-008",
+      "skillId": "rw-boundaries",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Mangrove trees stand in salt water that would kill most plants; their roots keep out much of the salt, and some kinds push the rest out through their leaves.",
+      "blank": "plants;",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "plants, however"
+        },
+        {
+          "id": "B",
+          "text": "plants,"
+        },
+        {
+          "id": "C",
+          "text": "plants;"
+        },
+        {
+          "id": "D",
+          "text": "plants, but,"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "Both parts are complete sentences, and the second explains the first. A semicolon can join them.",
+      "rationales": {
+        "A": "“However” with only commas cannot join two complete sentences.",
+        "B": "“Mangrove trees stand” and “their roots keep” each begin a complete sentence, and a comma alone cannot join them.",
+        "D": "There is no reason for a comma after “but.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-009",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The dots of the braille alphabet are arranged in groups of up to six. A reader moves a finger across the page and feels the pattern of each letter.",
+      "blank": "are arranged",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "is arranged"
+        },
+        {
+          "id": "B",
+          "text": "was arranged"
+        },
+        {
+          "id": "C",
+          "text": "are arranged"
+        },
+        {
+          "id": "D",
+          "text": "has been arranged"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "The subject is “dots,” which is plural. “Of the braille alphabet” comes between the subject and the verb.",
+      "rationales": {
+        "A": "This is singular, and the subject is “dots.”",
+        "B": "This is singular too, and the rest of the text is in the present.",
+        "D": "This is singular, and the subject is plural."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-010",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "A pangolin has no teeth. When it is frightened, it rolls into a ball and wraps its tail around the soft parts of the body, with the hard scales on the outside.",
+      "blank": "its tail",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "its tail"
+        },
+        {
+          "id": "B",
+          "text": "it’s tail"
+        },
+        {
+          "id": "C",
+          "text": "their tail"
+        },
+        {
+          "id": "D",
+          "text": "its’ tail"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The tail belongs to one pangolin, so the possessive “its” is needed. It has no apostrophe.",
+      "rationales": {
+        "B": "This means “it is.”",
+        "C": "This is plural, and the text is about one pangolin.",
+        "D": "There is no such word."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-011",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Wangari Maathai founded the Green Belt Movement in Kenya in 1977. By the time she won the Nobel Peace Prize in 2004, the movement had planted tens of millions of trees.",
+      "blank": "had planted",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "has planted"
+        },
+        {
+          "id": "B",
+          "text": "plants"
+        },
+        {
+          "id": "C",
+          "text": "will plant"
+        },
+        {
+          "id": "D",
+          "text": "had planted"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "“By the time she won” names a moment in the past. What was finished before that moment takes “had.”",
+      "rationales": {
+        "A": "This connects the past with the present, but the sentence is about a time before 2004.",
+        "B": "The sentence is about the past.",
+        "C": "This is about the future."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-012",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Carved from a single dark stone, the statue has a calm face. The figure is now in a museum in Cairo, where it stands alone in a small, dim room.",
+      "blank": "the statue has a calm face.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the sculptor gave the statue a calm face."
+        },
+        {
+          "id": "B",
+          "text": "the statue has a calm face."
+        },
+        {
+          "id": "C",
+          "text": "a calm face was given to the statue."
+        },
+        {
+          "id": "D",
+          "text": "visitors notice the statue’s calm face."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "The opening phrase describes whatever comes right after the comma. Only the statue was carved from a single stone.",
+      "rationales": {
+        "A": "This says that the sculptor was carved from stone.",
+        "C": "This says that the face, and not the statue, was carved from a single stone.",
+        "D": "This says that the visitors were carved from stone."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-013",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The museum’s collection of old typewriters, some of which still work, is open to the public on the first Sunday of each month. Visitors may type a letter on any of them.",
+      "blank": "is open",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "are open"
+        },
+        {
+          "id": "B",
+          "text": "were open"
+        },
+        {
+          "id": "C",
+          "text": "is open"
+        },
+        {
+          "id": "D",
+          "text": "have been open"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The subject is “collection,” which is singular. “Typewriters” and “some of which still work” come between the subject and the verb.",
+      "rationales": {
+        "A": "This is plural, and the subject is “collection.”",
+        "B": "This is plural, and “each month” calls for the present.",
+        "D": "This is plural, and the subject is singular."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-014",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Neither the captain nor the sailors were aware that the island had moved on the chart. Two maps, drawn a century apart, placed it in different seas.",
+      "blank": "were aware",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "was aware"
+        },
+        {
+          "id": "B",
+          "text": "were aware"
+        },
+        {
+          "id": "C",
+          "text": "is aware"
+        },
+        {
+          "id": "D",
+          "text": "has been aware"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "With “neither … nor,” the verb agrees with the subject closer to it. “Sailors” is plural, so the verb is “were.”",
+      "rationales": {
+        "A": "When subjects are joined by “nor,” the verb agrees with the nearer one, “sailors.”",
+        "C": "This is singular, and the text is about the past.",
+        "D": "This is singular, and the nearer subject is plural."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-015",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Ibn Battuta left Morocco in 1325, meaning to be gone for a year or two. He traveled for nearly thirty years, stopping in dozens of lands before he came home for good and told his story to a scribe.",
+      "blank": "stopping",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "stopped"
+        },
+        {
+          "id": "B",
+          "text": "he stopped"
+        },
+        {
+          "id": "C",
+          "text": "had stopped"
+        },
+        {
+          "id": "D",
+          "text": "stopping"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The main verb is “traveled.” “Stopping” adds a detail about the travels without starting a new sentence.",
+      "rationales": {
+        "A": "After the comma, this would need “and” before it.",
+        "B": "This would join two complete sentences with only a comma.",
+        "C": "This leaves a second verb with nothing to join it to the first."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-016",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "The judges liked the bridge design from the students in Ohio more than that of the students in Utah. It used less steel and could carry a heavier load, though it cost a little more.",
+      "blank": "that of the students in Utah",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the students in Utah"
+        },
+        {
+          "id": "B",
+          "text": "that of the students in Utah"
+        },
+        {
+          "id": "C",
+          "text": "those of the students in Utah"
+        },
+        {
+          "id": "D",
+          "text": "Utah"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "A comparison should set like things side by side. “That” stands for “the design,” so the two designs are compared.",
+      "rationales": {
+        "A": "This compares a design with a group of students.",
+        "C": "“Those” is plural, and it should stand for one design.",
+        "D": "This compares a design with a state."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-017",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "Venus takes about 225 Earth days to go once around the Sun. It takes about 243 Earth days to spin once around. In other words, a day on Venus, measured by its spin, is longer than a year.",
+      "blank": "In other words,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "In other words,"
+        },
+        {
+          "id": "B",
+          "text": "For example,"
+        },
+        {
+          "id": "C",
+          "text": "However,"
+        },
+        {
+          "id": "D",
+          "text": "Meanwhile,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The last sentence says what the two numbers mean, in simpler words.",
+      "rationales": {
+        "B": "The sentence restates what the numbers mean and is not an example of them.",
+        "C": "Nothing here goes against the sentences before it.",
+        "D": "The sentence is not about something else that happens at the same time."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-018",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The inventor of Velcro got the idea from the seeds that stuck to his dog’s fur. Similarly, many other inventions have been modeled on plants and animals. The nose of one fast train is shaped like the beak of a kingfisher.",
+      "blank": "Similarly,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Instead,"
+        },
+        {
+          "id": "B",
+          "text": "Similarly,"
+        },
+        {
+          "id": "C",
+          "text": "As a result,"
+        },
+        {
+          "id": "D",
+          "text": "In contrast,"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "Velcro was modeled on nature, and so were many other inventions.",
+      "rationales": {
+        "A": "The other inventions do not take the place of Velcro.",
+        "C": "Velcro did not cause the other inventions.",
+        "D": "The other inventions are like Velcro in this way."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-019",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "A stretch of rain forest holds an enormous number of plants, so farmers once assumed that the soil beneath it was rich. In fact, most of the nutrients are in the plants, and the soil is often poor.",
+      "blank": "In fact,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Likewise,"
+        },
+        {
+          "id": "B",
+          "text": "For this reason,"
+        },
+        {
+          "id": "C",
+          "text": "In fact,"
+        },
+        {
+          "id": "D",
+          "text": "Finally,"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The farmers assumed one thing, and the truth is something else. “In fact” corrects a mistaken idea.",
+      "rationales": {
+        "A": "This would introduce something that agrees with the farmers.",
+        "B": "What the farmers assumed did not cause the soil to be poor.",
+        "D": "The sentence does not come at the end of a series."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-020",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "To make ink from oak galls, a scribe first crushed the galls and soaked them in water. Next, iron salts were added, which turned the pale liquid black.",
+      "blank": "Next,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Next,"
+        },
+        {
+          "id": "B",
+          "text": "For instance,"
+        },
+        {
+          "id": "C",
+          "text": "Nevertheless,"
+        },
+        {
+          "id": "D",
+          "text": "In short,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The word “first” tells you that this is a process. The next step needs a word that shows order.",
+      "rationales": {
+        "B": "Adding iron is a new step and not an example of soaking.",
+        "C": "The second step does not go against the first.",
+        "D": "The sentence does not sum up what came before."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-021",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "Some lichens grow less than a millimeter each year. Because the rate is steady, a scientist can measure a patch and estimate how long the rock has been bare. Thus, lichens can serve as a kind of clock.",
+      "blank": "Thus,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Still,"
+        },
+        {
+          "id": "B",
+          "text": "Thus,"
+        },
+        {
+          "id": "C",
+          "text": "Otherwise,"
+        },
+        {
+          "id": "D",
+          "text": "Next,"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "The steady rate is the reason that lichens can be used in this way. The last sentence is the conclusion.",
+      "rationales": {
+        "A": "The last sentence does not go against the others.",
+        "C": "This would introduce what happens if the rate were not steady.",
+        "D": "The last sentence is a conclusion and not a later step."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-022",
+      "skillId": "rw-transitions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Johannes Vermeer was admired in his own city, but he painted slowly, and only about 35 of his works are known. Consequently, when he died in 1675, few people outside Delft had heard of him.",
+      "blank": "Consequently,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nonetheless,"
+        },
+        {
+          "id": "B",
+          "text": "By comparison,"
+        },
+        {
+          "id": "C",
+          "text": "Specifically,"
+        },
+        {
+          "id": "D",
+          "text": "Consequently,"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "With so few paintings to be seen, it is not surprising that he was little known elsewhere. The second sentence gives a result.",
+      "rationales": {
+        "A": "That few had heard of him fits with the small number of paintings and does not go against it.",
+        "B": "Nothing is being compared.",
+        "C": "The sentence is a result and not a detail of the one before."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-023",
+      "skillId": "rw-transitions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "The tail feathers of a male peacock are heavy, easy to see, and slow to grow. They would seem to be nothing but a burden. Then again, females tend to choose the males with the most impressive tails, so the feathers may be worth the cost.",
+      "blank": "Then again,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Accordingly,"
+        },
+        {
+          "id": "B",
+          "text": "In addition,"
+        },
+        {
+          "id": "C",
+          "text": "Then again,"
+        },
+        {
+          "id": "D",
+          "text": "Subsequently,"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "The first sentences give the case against the tail. The last one gives something on the other side.",
+      "rationales": {
+        "A": "The choice of the females is not a result of the burden.",
+        "B": "The sentence gives a benefit, while the ones before it give costs.",
+        "D": "The sentence is not about something that happened later."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-024",
+      "skillId": "rw-transitions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Steelpans were first made in Trinidad from used oil drums. A maker hammers the bottom of a drum into a bowl and then shapes small areas that ring at different notes. As such, a single pan can play a full melody, which an ordinary drum cannot do.",
+      "blank": "As such,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "As such,"
+        },
+        {
+          "id": "B",
+          "text": "On the contrary,"
+        },
+        {
+          "id": "C",
+          "text": "At the same time,"
+        },
+        {
+          "id": "D",
+          "text": "In the first place,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "Because it has areas that ring at different notes, the pan can play a melody. The last sentence follows from the one before.",
+      "rationales": {
+        "B": "The sentence agrees with the ones before it.",
+        "C": "The sentence gives a result and not another event.",
+        "D": "The sentence does not begin a list of reasons."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-025",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Tu Youyou is a Chinese scientist who was born in 1930.\n• In the 1970s, she and her team found a treatment for malaria in a plant called sweet wormwood.\n• An ancient Chinese text had recommended the plant for fevers.\n• She shared a Nobel Prize in 2015.",
+      "stem": "The student wants to introduce Tu Youyou to an audience that has never heard of her. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sweet wormwood had been recommended for fevers in an ancient Chinese text."
+        },
+        {
+          "id": "B",
+          "text": "Tu Youyou shared the prize in 2015."
+        },
+        {
+          "id": "C",
+          "text": "Tu Youyou, a Chinese scientist, shared a Nobel Prize in 2015 for work on a treatment for malaria."
+        },
+        {
+          "id": "D",
+          "text": "In the 1970s, a team found a treatment for malaria in a plant."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "People who do not know her need to be told who she is and what she did.",
+      "rationales": {
+        "A": "This does not mention Tu.",
+        "B": "Someone who has never heard of her would not know which prize or why.",
+        "D": "This leaves out her name."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-026",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Bristlecone pines grow in dry mountains in the western United States.\n• One living bristlecone pine is more than 4,800 years old.\n• Coast redwoods grow in the fog along the coast of California.\n• The oldest known coast redwoods are more than 2,200 years old.\n• Coast redwoods are the tallest trees in the world.",
+      "stem": "The student wants to make a comparison between the two trees by age. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Bristlecone pines grow in dry mountains, while coast redwoods grow in coastal fog."
+        },
+        {
+          "id": "B",
+          "text": "Coast redwoods can live for more than 2,200 years, and they are the tallest trees in the world."
+        },
+        {
+          "id": "C",
+          "text": "The oldest bristlecone pine is more than twice as old as the oldest known coast redwoods."
+        },
+        {
+          "id": "D",
+          "text": "Both bristlecone pines and coast redwoods can live for a very long time."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "A comparison by age needs the ages of both. 4,800 is more than twice 2,200.",
+      "rationales": {
+        "A": "This compares where they live.",
+        "B": "This gives the age of only one of the trees.",
+        "D": "This names something that they share and gives no comparison of their ages."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-027",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Before the 1900s, sailors measured the depth of the sea by lowering a rope with a weight.\n• Each measurement could take hours.\n• By the 1950s, ships were using sonar.\n• Sonar sends a sound down and measures how long it takes for the echo to return.\n• Mapmakers joined many of these readings to draw mountains and valleys on the sea floor.",
+      "stem": "The student wants to explain how the ocean floor was mapped, without naming the date. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "By the 1950s, ships could send a sound to the sea floor and wait for its echo."
+        },
+        {
+          "id": "B",
+          "text": "Lowering a rope with a weight could take hours, so sailors measured few places."
+        },
+        {
+          "id": "C",
+          "text": "The sea floor has mountains and valleys, just as the land does."
+        },
+        {
+          "id": "D",
+          "text": "Ships timed the echo of a sound to find the depth, and mapmakers joined many of these readings."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The answer gives the method in two steps and mentions no date.",
+      "rationales": {
+        "A": "This names a date, which the student wants to leave out.",
+        "B": "This describes an older method and not how the floor was mapped.",
+        "C": "This says what was found and not how it was mapped."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-028",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• The moai are stone statues on Easter Island in the Pacific Ocean.\n• There are about 900 of them.\n• Most were carved between about 1200 and 1600.\n• On average, a statue is about 13 feet tall and weighs about 14 tons.\n• The island is only about 15 miles long.",
+      "stem": "The student wants to emphasize how unusual the statues are for their size. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "About 900 stone statues stand on Easter Island, which is about 15 miles long."
+        },
+        {
+          "id": "B",
+          "text": "On an island only about 15 miles long, people carved statues that weigh about 14 tons on average."
+        },
+        {
+          "id": "C",
+          "text": "Most of the statues on Easter Island were carved between about 1200 and 1600."
+        },
+        {
+          "id": "D",
+          "text": "The statues, which are called moai, are made of stone and stand near the Pacific Ocean."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "Setting the small island beside the weight of the statues makes their size stand out.",
+      "rationales": {
+        "A": "This is about how many there are and not about their size.",
+        "C": "This is about when they were made.",
+        "D": "This gives no measurement at all."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-029",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Gee’s Bend, Alabama, lies in a loop of a river.\n• In 1962, the ferry across the river was stopped.\n• People then had to drive about an hour to reach the county seat, where they could register to vote.\n• Ferry service began again in 2006.\n• Gee’s Bend is also known for its quilts.",
+      "stem": "The student wants to use the example of the Gee’s Bend ferry to support a general claim about transportation. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "In 1962, the ferry at Gee’s Bend was stopped, and it did not run again until 2006."
+        },
+        {
+          "id": "B",
+          "text": "Transportation matters to small towns, and some of them are also known for their crafts."
+        },
+        {
+          "id": "C",
+          "text": "How easily people can travel affects their rights: when the ferry at Gee’s Bend stopped, registering to vote took a drive of about an hour."
+        },
+        {
+          "id": "D",
+          "text": "Gee’s Bend, which lies in a loop of a river, is known both for its ferry and for its quilts."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "The answer has both parts that the student wants: a general claim, and the ferry as evidence for it.",
+      "rationales": {
+        "A": "This gives the example but makes no general claim.",
+        "B": "This makes a claim but does not use the ferry.",
+        "D": "This describes the place and supports no claim."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s18-030",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Stones in a dry lake in Death Valley leave long trails behind them, as if they had been pushed.\n• Some people thought that strong winds slid the stones over wet mud.\n• In 2013, researchers watched the stones move.\n• Thin sheets of ice had formed on a shallow pond around the stones.\n• Light winds of about 10 miles per hour pushed the ice, which pushed the stones.",
+      "stem": "The student wants to present a reason to doubt an earlier explanation. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Some people thought that strong winds moved the stones of Death Valley over wet mud."
+        },
+        {
+          "id": "B",
+          "text": "Although strong winds had been given the credit, researchers saw the stones move in light winds, pushed by thin ice."
+        },
+        {
+          "id": "C",
+          "text": "The stones in a dry lake in Death Valley leave long trails, as if they had been pushed."
+        },
+        {
+          "id": "D",
+          "text": "In 2013, researchers watched the stones of a dry lake in Death Valley."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The earlier idea needed strong winds. The researchers saw the stones move without them.",
+      "rationales": {
+        "A": "This gives the earlier explanation and no reason to doubt it.",
+        "C": "This describes the puzzle and not an explanation.",
+        "D": "This does not say what they saw."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-rs-001",
       "skillId": "rw-rhetorical-synthesis",
       "difficulty": "easy",
