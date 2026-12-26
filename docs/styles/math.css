@@ -773,6 +773,9 @@ body:has(.question-actions) .calc-launcher {
 .math-op--limit .math-op-drawn {
   flex-direction: column;
 }
+.math-op--limit + .math-fraction {
+  margin-inline-start: 0.25em;
+}
 .math-op--limit .math-op-sign {
   font-family: inherit;
   font-size: 1em;

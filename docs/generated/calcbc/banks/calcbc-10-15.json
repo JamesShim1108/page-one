@@ -1,0 +1,580 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-15",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 15,
+    "code": "10.15",
+    "title": "Representing Functions as Power Series",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "Do not start from zero. Take a series that you know, and change it."
+  },
+  "framework": null,
+  "contentRevision": "d4a3041d74689740",
+  "questions": [
+    {
+      "id": "calcbc-10-15-q01",
+      "topicId": "calcbc-10-15",
+      "concept": "substitute",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which is the Maclaurin series for e^(2x)?",
+      "choices": [
+        "Σ[n = 0, ∞] 2xⁿ/n!",
+        "Σ[n = 0, ∞] 2ⁿxⁿ/n!",
+        "Σ[n = 0, ∞] 2ⁿxⁿ",
+        "Σ[n = 0, ∞] x²ⁿ/n!"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Put 2x in for x: (2x)ⁿ = 2ⁿxⁿ.",
+      "choiceExplanations": [
+        "The 2 is raised to the power n as well.",
+        "Put 2x in for x: (2x)ⁿ = 2ⁿxⁿ.",
+        "Do not lose the factorials.",
+        "This is e^(x²)."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Replace x with 2x in every term.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-15-q02",
+      "topicId": "calcbc-10-15",
+      "concept": "substitute",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which is the Maclaurin series for 1/(1 + x)?",
+      "choices": [
+        "1 + x + x² + x³ + ⋯",
+        "1 − x + x²/2! − x³/3! + ⋯",
+        "−1 − x − x² − x³ − ⋯",
+        "1 − x + x² − x³ + ⋯"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Put −x in for x in 1/(1 − x).",
+      "choiceExplanations": [
+        "This is 1/(1 − x).",
+        "This is e^(−x).",
+        "Replace x with −x. Do not change the sign of the whole series.",
+        "Put −x in for x in 1/(1 − x)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "1 + x = 1 − (−x).",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-15-q03",
+      "topicId": "calcbc-10-15",
+      "concept": "substitute",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What are the first three nonzero terms of the Maclaurin series for sin(x²)?",
+      "choices": [
+        "x² − x⁶/6 + x¹⁰/120",
+        "x² − x⁴/6 + x⁶/120",
+        "x³ − x⁵/6 + x⁷/120",
+        "x² − x⁵/6 + x⁷/120"
+      ],
+      "correctAnswer": 0,
+      "explanation": "sin u = u − u³/3! + u⁵/5!, with u = x².",
+      "choiceExplanations": [
+        "sin u = u − u³/3! + u⁵/5!, with u = x².",
+        "Use the odd powers of x²: x², x⁶, and x¹⁰.",
+        "This is x² times sin x.",
+        "(x²)³ = x⁶. Multiply the powers."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Put x² in for x.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-15-q04",
+      "topicId": "calcbc-10-15",
+      "concept": "substitute",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What are the first three nonzero terms of the Maclaurin series for x cos x?",
+      "choices": [
+        "x − x²/2 + x⁴/24",
+        "1 − x³/2 + x⁵/24",
+        "x − x³/2 + x⁵/24",
+        "x − x³/6 + x⁵/120"
+      ],
+      "correctAnswer": 2,
+      "explanation": "x(1 − x²/2! + x⁴/4!) = x − x³/2 + x⁵/24.",
+      "choiceExplanations": [
+        "Multiply every term by x and not only the first.",
+        "The first term is x · 1.",
+        "x(1 − x²/2! + x⁴/4!) = x − x³/2 + x⁵/24.",
+        "This is sin x."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply the series for cosine by x.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-15-q05",
+      "topicId": "calcbc-10-15",
+      "concept": "calculus",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Differentiating 1/(1 − x) = Σ[n = 0, ∞] xⁿ term by term gives which equation?",
+      "choices": [
+        "1/(1 − x)² = Σ[n = 0, ∞] xⁿ⁻¹",
+        "ln(1 − x) = Σ[n = 1, ∞] nxⁿ⁻¹",
+        "−1/(1 − x)² = Σ[n = 1, ∞] nxⁿ⁻¹",
+        "1/(1 − x)² = Σ[n = 1, ∞] nxⁿ⁻¹"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The derivative of (1 − x)^(−1) is (1 − x)^(−2), and the derivative of xⁿ is nxⁿ⁻¹.",
+      "choiceExplanations": [
+        "The power n comes down in front.",
+        "Differentiate the left side too.",
+        "The chain rule gives another minus sign.",
+        "The derivative of (1 − x)^(−1) is (1 − x)^(−2), and the derivative of xⁿ is nxⁿ⁻¹."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Differentiate both sides.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-15-q06",
+      "topicId": "calcbc-10-15",
+      "concept": "calculus",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What are the first three nonzero terms of the Maclaurin series for ∫[0, x] e^(−t²) dt?",
+      "choices": [
+        "1 − x² + x⁴/2",
+        "x − x³/3 + x⁵/10",
+        "x − x²/2 + x³/6",
+        "x − x³ + x⁵/2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Integrate 1 − t² + t⁴/2 to get x − x³/3 + x⁵/10.",
+      "choiceExplanations": [
+        "This is e^(−x²). Integrate it.",
+        "Integrate 1 − t² + t⁴/2 to get x − x³/3 + x⁵/10.",
+        "This is the integral of e^(−t).",
+        "Divide by the new power each time."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the series for e^(−t²) first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-15-q07",
+      "topicId": "calcbc-10-15",
+      "concept": "substitute",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Which is the Maclaurin series for x/(1 − x³)?",
+      "choices": [
+        "Σ[n = 0, ∞] x³ⁿ",
+        "Σ[n = 0, ∞] x³ⁿ + x",
+        "Σ[n = 0, ∞] x³ⁿ⁺¹",
+        "Σ[n = 0, ∞] x⁴ⁿ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "1/(1 − x³) = Σ x³ⁿ, and x times this is Σ x³ⁿ⁺¹.",
+      "choiceExplanations": [
+        "Multiply by x.",
+        "Multiply x³ⁿ by x. Do not add x.",
+        "1/(1 − x³) = Σ x³ⁿ, and x times this is Σ x³ⁿ⁺¹.",
+        "x · x³ⁿ = x³ⁿ⁺¹. Add the powers."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "It is geometric, with first term x and ratio x³.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-15-q08",
+      "topicId": "calcbc-10-15",
+      "concept": "read",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "If f(x) = x²sin x, what is f⁽⁵⁾(0)?",
+      "choices": [
+        "−20",
+        "0",
+        "1",
+        "−1/6"
+      ],
+      "correctAnswer": 0,
+      "explanation": "x²sin x = x³ − x⁵/6 + ⋯. f⁽⁵⁾(0) = 5! · (−1/6) = −20.",
+      "choiceExplanations": [
+        "x²sin x = x³ − x⁵/6 + ⋯. f⁽⁵⁾(0) = 5! · (−1/6) = −20.",
+        "The series does have an x⁵ term.",
+        "This is the coefficient of x³.",
+        "This is the coefficient of x⁵. Multiply by 5!."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the coefficient of x⁵ in the series.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-10-15-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "topicId": "calcbc-10-15",
+      "title": "Topic 10.15 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-10-15-q01",
+        "calcbc-10-15-q02",
+        "calcbc-10-15-q03"
+      ]
+    },
+    {
+      "id": "calcbc-10-15-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "topicId": "calcbc-10-15",
+      "title": "Representing Functions as Power Series topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-10-15-q04",
+        "calcbc-10-15-q05",
+        "calcbc-10-15-q06",
+        "calcbc-10-15-q07",
+        "calcbc-10-15-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "substitute": {
+      "id": "substitute",
+      "title": "Put something else in for x",
+      "section": "substitute",
+      "topicId": "calcbc-10-15"
+    },
+    "calculus": {
+      "id": "calculus",
+      "title": "Term by term",
+      "section": "calculus",
+      "topicId": "calcbc-10-15"
+    },
+    "read": {
+      "id": "read",
+      "title": "Get a high derivative for free",
+      "section": "read",
+      "topicId": "calcbc-10-15"
+    }
+  },
+  "assets": {}
+}

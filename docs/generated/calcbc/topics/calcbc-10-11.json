@@ -1,0 +1,507 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-11",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 11,
+    "code": "10.11",
+    "title": "Finding Taylor Polynomial Approximations of Functions",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "How does a calculator know cos(0.3)? It uses a polynomial that copies the curve near one point."
+  },
+  "framework": null,
+  "contentRevision": "b6850f58a62845ba",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-11",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 11,
+    "code": "10.11",
+    "title": "Finding Taylor Polynomial Approximations of Functions",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-11-taylor-polynomial",
+        "topicId": "calcbc-10-11",
+        "term": "Taylor polynomial",
+        "definition": "A polynomial that matches a function and its first n derivatives at x = a."
+      },
+      {
+        "id": "calcbc-10-11-center",
+        "topicId": "calcbc-10-11",
+        "term": "Center",
+        "definition": "The value a where the polynomial matches the function."
+      },
+      {
+        "id": "calcbc-10-11-maclaurin-polynomial",
+        "topicId": "calcbc-10-11",
+        "term": "Maclaurin polynomial",
+        "definition": "A Taylor polynomial centered at x = 0."
+      }
+    ],
+    "sections": [
+      {
+        "id": "match",
+        "title": "Copy one derivative at a time",
+        "conceptTitle": "Copy one derivative at a time",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "y = cos x, with polynomials of degree 2 and 4",
+            "alt": "The cosine curve from −4 to 4. A dashed parabola, 1 − x²/2, follows it from about −1 to 1. A second dashed curve of degree 4 follows it from about −2 to 2 before it turns up.",
+            "window": {
+              "x": [
+                -4,
+                4
+              ],
+              "y": [
+                -2,
+                2
+              ]
+            },
+            "height": 260,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "functions": [
+              {
+                "expr": "cos(x)",
+                "label": "cos x",
+                "labelAt": 3.2
+              },
+              {
+                "expr": "1 - x^2/2",
+                "dashed": true,
+                "color": 2,
+                "label": "P₂",
+                "labelAt": 2.1,
+                "labelPosition": "e"
+              },
+              {
+                "expr": "1 - x^2/2 + x^4/24",
+                "dashed": true,
+                "color": 3,
+                "label": "P₄",
+                "labelAt": 3.4,
+                "labelPosition": "nw"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "P₂ has the same value, slope, and second derivative as cos x at 0. P₄ matches two more. As the degree goes up, the polynomial stays close to the curve for longer."
+          }
+        ],
+        "takeaway": "Match the value, the slope, the bend, and more."
+      },
+      {
+        "id": "formula",
+        "title": "Where n! comes from",
+        "conceptTitle": "Where n! comes from",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose P(x) = c₀ + c₁(x − a) + c₂(x − a)² + c₃(x − a)³. Differentiate three times and put in x = a. You get 3 · 2 · 1 · c₃. For this to equal f‴(a), c₃ must be f‴(a)/3!."
+          },
+          {
+            "type": "paragraph",
+            "text": "So the Taylor polynomial about x = a is f(a) + f′(a)(x − a) + (f″(a)/2!)(x − a)² + (f‴(a)/3!)(x − a)³ + ⋯, up to the degree that you want."
+          },
+          {
+            "type": "order",
+            "title": "Find the polynomial of degree 2 for ln x about x = 1",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find the derivatives: 1/x and −1/x².",
+              "Put in x = 1: f(1) = 0, f′(1) = 1, f″(1) = −1.",
+              "Divide by the factorials: 0, 1, −1/2.",
+              "Write (x − 1) − (1/2)(x − 1)²."
+            ],
+            "why": "Keep (x − 1) as it is. Do not multiply it out."
+          },
+          {
+            "type": "callout",
+            "title": "Do not forget to divide by n!",
+            "text": "If f″(2) = 6, the coefficient of (x − 2)² is 3 and not 6."
+          }
+        ],
+        "takeaway": "Derivative over factorial."
+      },
+      {
+        "id": "use",
+        "title": "Use it, and read it backward",
+        "conceptTitle": "Use it, and read it backward",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To estimate f(2.1), put x = 2.1 into the polynomial about 2. The closer you are to the center, the better the estimate."
+          },
+          {
+            "type": "paragraph",
+            "text": "You can also go backward. If P₃(x) = 4 − 2x + 5x² − 3x³ is the polynomial for f about 0, then f‴(0)/3! = −3, so f‴(0) = −18."
+          },
+          {
+            "type": "sort",
+            "title": "Read the polynomial 4 − 2x + 5x² − 3x³",
+            "prompt": "Multiply each coefficient by the right factorial.",
+            "bins": [
+              "4",
+              "−2",
+              "10",
+              "−18"
+            ],
+            "items": [
+              {
+                "text": "f(0)",
+                "bin": 0,
+                "why": "The constant term, times 0! = 1."
+              },
+              {
+                "text": "f′(0)",
+                "bin": 1,
+                "why": "−2 · 1!."
+              },
+              {
+                "text": "f″(0)",
+                "bin": 2,
+                "why": "5 · 2! = 10."
+              },
+              {
+                "text": "f‴(0)",
+                "bin": 3,
+                "why": "−3 · 3! = −18."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Coefficient times factorial gives the derivative."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "A maximum without a graph",
+        "body": "The Taylor polynomial of degree 2 for f about x = 1 is 7 − 4(x − 1)².",
+        "transferQuestion": "Does f have a relative maximum, a relative minimum, or neither at x = 1?",
+        "feedback": "There is no (x − 1) term, so f′(1) = 0. The next coefficient gives f″(1) = −4 · 2! = −8 < 0. By the second derivative test, f has a relative maximum at x = 1."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "How does a calculator know cos(0.3)? It uses a polynomial that copies the curve near one point.",
+    "minutes": 9,
+    "learningGoals": [
+      "LIM-8.A Represent a function at a point as a Taylor polynomial.",
+      "LIM-8.B Approximate function values using a Taylor polynomial."
+    ],
+    "bigIdea": "The coefficient of (x − a)ⁿ is f⁽ⁿ⁾(a)/n!.",
+    "context": "A tangent line matches a curve in height and slope. Why stop there? Match the bend too, and the change in the bend, and so on."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-11.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

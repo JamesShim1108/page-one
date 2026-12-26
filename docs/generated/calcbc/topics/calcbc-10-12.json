@@ -1,0 +1,456 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-12",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 12,
+    "code": "10.12",
+    "title": "Lagrange Error Bound",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "A Taylor polynomial is only an estimate. This bound says how far off it can be, in the worst case."
+  },
+  "framework": null,
+  "contentRevision": "eed4a9d77385fd6a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-12",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 12,
+    "code": "10.12",
+    "title": "Lagrange Error Bound",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-12-lagrange-error-bound",
+        "topicId": "calcbc-10-12",
+        "term": "Lagrange error bound",
+        "definition": "M · |x − a|ⁿ⁺¹/(n + 1)!, where M is at least as large as the next derivative between a and x."
+      },
+      {
+        "id": "calcbc-10-12-error-of-an-approximation",
+        "topicId": "calcbc-10-12",
+        "term": "Error of an approximation",
+        "definition": "The size of the difference |f(x) − Pₙ(x)|."
+      }
+    ],
+    "sections": [
+      {
+        "id": "formula",
+        "title": "It looks like the next term",
+        "conceptTitle": "It looks like the next term",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The next term of the polynomial would be f⁽ⁿ⁺¹⁾(a)/(n + 1)! · (x − a)ⁿ⁺¹. The error bound is the same thing with one change: in place of the derivative at a, use M, the largest size that this derivative can have between a and x."
+          },
+          {
+            "type": "order",
+            "title": "How good is P₃(x) = x − x³/6 as an estimate of sin x at x = 0.5?",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "The degree is 3, so use the fourth derivative of sin x, which is sin x.",
+              "Its size is never more than 1, so let M = 1.",
+              "Write the bound: 1 · |0.5 − 0|⁴/4!.",
+              "Calculate: 0.0625/24, about 0.0026."
+            ],
+            "why": "The true error is about 0.00026. A bound is a promise and not a measurement."
+          }
+        ],
+        "takeaway": "The next term, with the worst derivative."
+      },
+      {
+        "id": "m",
+        "title": "How to choose M",
+        "conceptTitle": "How to choose M",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "M must be at least as large as |f⁽ⁿ⁺¹⁾| everywhere between a and x. Often the question gives it: “|f⁽⁴⁾(x)| ≤ 12 for 0 ≤ x ≤ 1.” For sin x and cos x, use 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "For eˣ between 0 and 1, every derivative is eˣ, and the largest value is e. Because e < 3, you can use M = 3. A larger M is safe. A smaller one is not."
+          },
+          {
+            "type": "sort",
+            "title": "Which M would you use?",
+            "prompt": "You need the largest size of the next derivative.",
+            "bins": [
+              "1",
+              "3",
+              "6"
+            ],
+            "items": [
+              {
+                "text": "f(x) = cos x, any degree",
+                "bin": 0,
+                "why": "Every derivative of cosine is between −1 and 1."
+              },
+              {
+                "text": "f(x) = eˣ for 0 ≤ x ≤ 1",
+                "bin": 1,
+                "why": "e is less than 3."
+              },
+              {
+                "text": "P₂ for a function with |f‴(x)| ≤ 6",
+                "bin": 2,
+                "why": "The degree is 2, so use the third derivative."
+              },
+              {
+                "text": "f(x) = sin x, any degree",
+                "bin": 0,
+                "why": "Every derivative of sine is between −1 and 1."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "One degree higher",
+            "text": "For a polynomial of degree 3, use the fourth derivative, the fourth power, and 4!. All three numbers match."
+          }
+        ],
+        "takeaway": "Largest size, one degree higher."
+      },
+      {
+        "id": "use",
+        "title": "What the answer means",
+        "conceptTitle": "What the answer means",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If P₃(1) = 2.4 and the error is at most 0.05, then f(1) is between 2.35 and 2.45. You do not know whether it is above or below 2.4."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the series for f(x) alternates and its terms decrease to 0, you may use the alternating bound in place of this one. It is usually easier."
+          }
+        ],
+        "takeaway": "Estimate, plus or minus the bound."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Work backward to the degree",
+        "body": "You want to estimate sin 1 with an error below 0.001.",
+        "transferQuestion": "Which degree is enough, by this bound?",
+        "feedback": "With M = 1 and |x − a| = 1, the bound is 1/(n + 1)!. 6! = 720 is too small, and 7! = 5,040 is enough, so n = 6. (The polynomial of degree 6 for sine has no x⁶ term, so it is the same as the one of degree 5.)"
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "A Taylor polynomial is only an estimate. This bound says how far off it can be, in the worst case.",
+    "minutes": 8,
+    "learningGoals": [
+      "LIM-8.C Determine the error bound associated with a Taylor polynomial approximation."
+    ],
+    "bigIdea": "|f(x) − Pₙ(x)| ≤ M · |x − a|ⁿ⁺¹/(n + 1)!.",
+    "context": "The alternating bound from Topic 10.10 needs alternating signs. This one works for any function, as long as you can put a limit on the next derivative."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-12.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

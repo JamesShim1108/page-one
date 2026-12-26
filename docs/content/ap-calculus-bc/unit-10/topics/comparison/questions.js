@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("10.6", [
+  question(
+    "direct",
+    3,
+    "easy",
+    "Which comparison shows that Σ 1/(n² + 5) converges?",
+    [
+      [
+        "1/(n² + 5) > 1/n², and Σ 1/n² converges",
+        "The inequality is backward, and larger would prove nothing.",
+      ],
+      ["1/(n² + 5) < 1/n², and Σ 1/n² converges", null],
+      ["1/(n² + 5) < 1/5, and Σ 1/5 converges", "Σ 1/5 diverges."],
+      [
+        "1/(n² + 5) < 1/n, and Σ 1/n diverges",
+        "This is true, but it does not help. You need a series that converges.",
+      ],
+    ],
+    "A",
+    "A larger denominator makes a smaller fraction, and Σ 1/n² is a p-series with p = 2.",
+    "You need “smaller than something that converges.”",
+  ),
+  question(
+    "direct",
+    3,
+    "easy",
+    "Suppose that 0 ≤ aₙ ≤ bₙ for every n. Which statement must be true?",
+    [
+      ["If Σ aₙ converges, then Σ bₙ converges.", "bₙ could be much larger."],
+      ["If Σ bₙ diverges, then Σ aₙ diverges.", "aₙ could be much smaller."],
+      ["Σ aₙ and Σ bₙ both converge or both diverge.", "Take aₙ = 1/n² and bₙ = 1/n."],
+      ["If Σ bₙ converges, then Σ aₙ converges.", null],
+    ],
+    "C",
+    "A total that is smaller than a finite total is finite.",
+    "Which direction traps the smaller series?",
+  ),
+  question(
+    "direct",
+    1,
+    "medium",
+    "Which comparison shows that Σ[n = 2, ∞] 1/(√n − 1) diverges?",
+    [
+      ["1/(√n − 1) > 1/√n, and Σ 1/√n diverges", null],
+      [
+        "1/(√n − 1) > 1/n², and Σ 1/n² converges",
+        "Larger than a convergent series proves nothing.",
+      ],
+      [
+        "1/(√n − 1) < 1, and Σ 1 diverges",
+        "Smaller than a divergent series proves nothing.",
+      ],
+      [
+        "1/(√n − 1) < 1/√n, and Σ 1/√n diverges",
+        "The denominator is smaller, so the fraction is larger.",
+      ],
+    ],
+    "B",
+    "Taking 1 away from the denominator makes the fraction larger. Σ 1/√n has p = 1/2.",
+    "You need “larger than something that diverges.”",
+  ),
+  question(
+    "limit",
+    1,
+    "medium",
+    "You want to test Σ (4n − 1)/(n³ + 2n) with the limit comparison test. Which series should you use?",
+    [
+      ["Σ 1/n", "The limit would be 0."],
+      ["Σ 1/n³", "The limit would be infinite."],
+      ["Σ 1/n²", null],
+      ["Σ 4n", "Keep the largest part of the bottom too."],
+    ],
+    "A",
+    "The terms act like 4n/n³ = 4/n², and the limit of the ratio is 4.",
+    "Keep the largest power on top and on the bottom.",
+  ),
+  question(
+    "choose",
+    1,
+    "medium",
+    "Which statement about Σ 2ⁿ/(3ⁿ + 1) is true?",
+    [
+      ["It diverges, because 2ⁿ grows without limit.", "3ⁿ grows faster."],
+      ["It diverges by comparison with Σ (2/3)ⁿ.", "This geometric series converges."],
+      ["It converges by comparison with Σ 1/3ⁿ.", "The terms are larger than 1/3ⁿ."],
+      ["It converges by comparison with Σ (2/3)ⁿ.", null],
+    ],
+    "A",
+    "2ⁿ/(3ⁿ + 1) < 2ⁿ/3ⁿ = (2/3)ⁿ, and |2/3| < 1.",
+    "What is left when you drop the 1?",
+  ),
+  question(
+    "direct",
+    3,
+    "medium",
+    "A student writes, “1/(n + 5) < 1/n and Σ 1/n diverges, so Σ 1/(n + 5) diverges.” What is wrong?",
+    [
+      ["The inequality is false.", "It is true."],
+      ["The reason is not valid. Smaller terms prove nothing.", null],
+      [
+        "The conclusion is false, because Σ 1/(n + 5) converges.",
+        "The series does diverge. The reason is what fails.",
+      ],
+      ["Σ 1/n converges.", "The harmonic series diverges."],
+    ],
+    "C",
+    "A limit comparison with 1/n works: the limit is 1, so both diverge.",
+    "Is the conclusion wrong, or only the reason?",
+  ),
+  question(
+    "direct",
+    1,
+    "medium",
+    "Which argument shows that Σ (sin² n)/n² converges?",
+    [
+      ["sin² n goes to 0.", "It does not."],
+      ["(sin² n)/n² ≥ 1/n², and Σ 1/n² converges.", "The inequality is backward."],
+      ["0 ≤ (sin² n)/n² ≤ 1/n², and Σ 1/n² converges.", null],
+      ["(sin² n)/n² ≤ 1/n, and Σ 1/n diverges.", "This proves nothing."],
+    ],
+    "B",
+    "sin² n is between 0 and 1.",
+    "What is the largest value of sin² n?",
+  ),
+  question(
+    "limit",
+    1,
+    "hard",
+    "Which statement about Σ sin(1/n) is true?",
+    [
+      ["It diverges by limit comparison with Σ 1/n.", null],
+      [
+        "It converges by limit comparison with Σ 1/n².",
+        "The ratio with 1/n² grows without limit.",
+      ],
+      [
+        "It diverges, because sine goes up and down.",
+        "1/n is between 0 and 1, so sin(1/n) is positive.",
+      ],
+      ["It converges, because sin(1/n) goes to 0.", "This is not enough."],
+    ],
+    "D",
+    "Let u = 1/n. Then sin(1/n)/(1/n) = (sin u)/u, whose limit is 1, and Σ 1/n diverges.",
+    "For a small angle, what is sin x close to?",
+  ),
+]);

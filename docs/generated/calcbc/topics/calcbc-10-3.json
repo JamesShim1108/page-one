@@ -1,0 +1,438 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-3",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 3,
+    "code": "10.3",
+    "title": "The nth Term Test for Divergence",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "The quickest test there is. It can catch a series that diverges, but it can never prove that one converges."
+  },
+  "framework": null,
+  "contentRevision": "9499f9171493b92e",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-3",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 3,
+    "code": "10.3",
+    "title": "The nth Term Test for Divergence",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-3-nth-term-test",
+        "topicId": "calcbc-10-3",
+        "term": "nth term test",
+        "definition": "If the limit of aₙ is not 0 or does not exist, then the series Σ aₙ diverges."
+      },
+      {
+        "id": "calcbc-10-3-inconclusive",
+        "topicId": "calcbc-10-3",
+        "term": "Inconclusive",
+        "definition": "Giving no answer. Another test is needed."
+      }
+    ],
+    "sections": [
+      {
+        "id": "test",
+        "title": "Do the terms go to 0?",
+        "conceptTitle": "Do the terms go to 0?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Add numbers that stay close to 1/2, over and over, and the total grows forever. For a series to settle down, what you add must shrink to nothing."
+          },
+          {
+            "type": "paragraph",
+            "text": "So find the limit of aₙ. For Σ n/(2n + 1), the terms go to 1/2. The limit is not 0, so the series diverges by the nth term test."
+          },
+          {
+            "type": "order",
+            "title": "Write a complete answer for Σ n²/(3n² + 1)",
+            "prompt": "Put the sentences in order.",
+            "steps": [
+              "The terms are aₙ = n²/(3n² + 1).",
+              "lim[n → ∞] aₙ = 1/3.",
+              "This limit is not 0.",
+              "So the series diverges by the nth term test."
+            ],
+            "why": "Name the test, show the limit, and compare it with 0."
+          }
+        ],
+        "takeaway": "Limit not 0: diverges."
+      },
+      {
+        "id": "trap",
+        "title": "The most common mistake in this unit",
+        "conceptTitle": "The most common mistake in this unit",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The terms of 1 + 1/2 + 1/3 + 1/4 + ⋯ go to 0. The series still diverges, as you will see in Topic 10.5. The terms of 1/2 + 1/4 + 1/8 + ⋯ also go to 0, and that series converges."
+          },
+          {
+            "type": "paragraph",
+            "text": "So a limit of 0 proves nothing. Write “the test is inconclusive,” and try another test."
+          },
+          {
+            "type": "sort",
+            "title": "What does the nth term test tell you?",
+            "prompt": "Find the limit of the terms.",
+            "bins": [
+              "Diverges",
+              "Inconclusive"
+            ],
+            "items": [
+              {
+                "text": "Σ (n + 1)/n",
+                "bin": 0,
+                "why": "The limit is 1."
+              },
+              {
+                "text": "Σ 1/n²",
+                "bin": 1,
+                "why": "The limit is 0."
+              },
+              {
+                "text": "Σ cos(1/n)",
+                "bin": 0,
+                "why": "The limit is cos 0 = 1."
+              },
+              {
+                "text": "Σ 1/√n",
+                "bin": 1,
+                "why": "The limit is 0. The series happens to diverge, but this test does not show it."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Limit 0: keep looking."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Turn it around",
+        "body": "The test also says something about every series that converges.",
+        "transferQuestion": "If Σ aₙ converges, what is lim[n → ∞] aₙ? What about Σ (aₙ + 3)?",
+        "feedback": "The limit of aₙ must be 0. Then aₙ + 3 goes to 3, so Σ (aₙ + 3) diverges by the nth term test."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "The quickest test there is. It can catch a series that diverges, but it can never prove that one converges.",
+    "minutes": 5,
+    "learningGoals": [
+      "LIM-7.A Determine whether a series converges or diverges."
+    ],
+    "bigIdea": "If aₙ does not go to 0, the series diverges. If it does go to 0, you know nothing yet.",
+    "context": "You now have two kinds of series that you know. Before you try anything clever on a new one, spend five seconds on this test."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

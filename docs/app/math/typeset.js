@@ -10,17 +10,18 @@
 //   { type: "root", sign, inside, group }
 //   { type: "base", inside }        the _a of log_a
 //   { type: "fraction", top, bottom }
+// A factorial sign is plain text, but it stays with the number or group before it.
 
 const FUNCTION = "arcsin|arccos|arctan|sin|cos|tan|sec|csc|cot|ln|log|exp";
-const SUPERSCRIPT = "⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿˣᵗᵏ";
-const SUBSCRIPT = "₀₁₂₃₄₅₆₇₈₉ₐₑᵢₙₖₘₓₜ";
+const SUPERSCRIPT = "⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿˣᵗᵏ⁽⁾";
+const SUBSCRIPT = "₀₁₂₃₄₅₆₇₈₉₊₋ₐₑᵢₙₖₘₓₜ";
 const ATOM = new RegExp(
-  `[A-Za-zα-ωΑ-Ω][A-Za-zα-ωΑ-Ω]*[${SUBSCRIPT}]*[′″]*[${SUPERSCRIPT}]*|\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?[${SUPERSCRIPT}]*|\\.\\d+|[${SUPERSCRIPT}]+`,
+  `[A-Za-zα-ωΑ-Ω][A-Za-zα-ωΑ-Ω]*[${SUBSCRIPT}]*[′″‴]*[${SUPERSCRIPT}]*|\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?[${SUPERSCRIPT}]*|\\.\\d+|[${SUPERSCRIPT}]+`,
   "uy",
 );
 const UNIT = /^(?:s|m|cm|mm|km|L|mL|mol|g|kg|h|min|yr|K|N|J|ha|mi)[²³]?$/;
 const CALLED = new RegExp(
-  `^(?:[fghFGHPNTRCESVQ][′″]*|(?:${FUNCTION})[${SUPERSCRIPT}]*)$`,
+  `^(?:[fghFGHPNTRCESVQ][′″‴]*|(?:${FUNCTION})[${SUPERSCRIPT}]*)$`,
   "u",
 );
 const WIDEST = 44;
@@ -54,6 +55,13 @@ function scan(text) {
     ) {
       items.push({ type: "base", inside: text[at + 1] });
       at += 2;
+    } else if (
+      mark === "!" &&
+      (items.at(-1)?.type === "group" || /^(?:\d+|[a-z])$/.test(items.at(-1)?.text ?? ""))
+    ) {
+      // n! and (2n + 1)! belong to the fraction that they are in.
+      items.push({ type: "factorial", text: mark });
+      at += 1;
     } else if (mark === "√" || mark === "∛") {
       if (end > 0) {
         items.push({
@@ -95,6 +103,13 @@ function topOf(items, slash) {
   let from = slash;
   while (from > 0 && items[from - 1].type !== "mark") from -= 1;
   if (from === slash) return null;
+  // The power in |x − a|³/3! belongs to everything between the bars.
+  if (items[from - 1]?.text === "|" && SUPERSCRIPT.includes(items[from].source[0])) {
+    from -= 2;
+    while (from >= 0 && items[from].text !== "|") from -= 1;
+    if (from < 0) return null;
+    while (from > 0 && items[from - 1].type !== "mark") from -= 1;
+  }
   // sin x/2 could be (sin x)/2 or sin(x/2).
   if (isSpace(items[from - 1]) && isFunction(items[from - 2])) return null;
   if (items[from - 1]?.text === "/" || items[from - 1]?.text === "_") return null;
@@ -113,6 +128,7 @@ function bottomOf(items, slash) {
     const joins =
       next.type === "power" ||
       next.type === "base" ||
+      next.type === "factorial" ||
       (last.type === "group" &&
         next.type === "atom" &&
         SUPERSCRIPT.includes(next.text[0])) ||
@@ -161,7 +177,7 @@ export function parseMath(text, { flat = false } = {}) {
     else if (node !== "") nodes.push(node);
   };
   const addItem = (item) => {
-    if (item.type === "atom" || item.type === "mark") return add(item.text);
+    if (["atom", "mark", "factorial"].includes(item.type)) return add(item.text);
     const inside = parseMath(item.inside, { flat: flat || item.type === "power" });
     if (item.type !== "group") return add({ ...item, source: undefined, inside });
     // A group with nothing to set inside it is only text.

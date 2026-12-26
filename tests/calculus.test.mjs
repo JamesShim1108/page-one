@@ -959,3 +959,102 @@ test("AP Calculus BC Unit 9 lessons and free-response keys match measurements", 
     Array.from({ length: 9 }, (_, index) => `9.${index + 1}`),
   );
 });
+
+// Unit 10. Sums are added up term by term, and Taylor coefficients come from divided
+// differences on a small circle, so no key is checked with the formula that produced it.
+const addUp = (term, from, terms = 4000) => {
+  let total = 0;
+  for (let n = from + terms - 1; n >= from; n -= 1) total += term(n);
+  return total;
+};
+const factorial = (n) => (n < 2 ? 1 : n * factorial(n - 1));
+const SUMS = [
+  ["10-1-q01", "11/6", 11 / 6, () => addUp((n) => 1 / n, 1, 3)],
+  ["10-1-q03", "3", 3, () => (3e6 + 1) / (1e6 + 2)],
+  ["10-1-q04", "1/6", 1 / 6, () => 4 - 1 / 3 - (4 - 1 / 2)],
+  ["10-1-q05", "1", 1, () => addUp((n) => 1 / n - 1 / (n + 1), 1)],
+  ["10-1-q08", "3/2", 1.5, () => addUp((n) => 1 / n - 1 / (n + 2), 1)],
+  ["10-2-q01", "3/2", 1.5, () => addUp((n) => (1 / 3) ** n, 0, 60)],
+  ["10-2-q04", "8", 8, () => addUp((n) => 12 * (-1 / 2) ** n, 0, 60)],
+  ["10-2-q05", "2", 2, () => addUp((n) => 6 * (1 / 4) ** n, 1, 60)],
+  ["10-2-q06", "1", 1, () => addUp((n) => 3 ** n / 4 ** (n + 1), 0, 200)],
+  ["10-2-q08", "1/3", 6, () => addUp((n) => 4 * (1 / 3) ** n, 0, 60)],
+  ["10-3-q08", "It diverges, because its terms go to e.", E, () => (1 + 1e-6) ** 1e6],
+  ["10-4-q04", "1/(2e)", 1 / (2 * E), () => simpson((x) => x * exp(-x * x), 1, 12)],
+  ["10-8-q03", "1/3", 1 / 3, () => 100001 / 100000 / 3],
+  ["10-14-q04", "e²", E * E, () => addUp((n) => 2 ** n / factorial(n), 0, 40)],
+  [
+    "10-14-q08",
+    "−1",
+    -1,
+    () => addUp((n) => ((-1) ** n * PI ** (2 * n)) / factorial(2 * n), 0, 20),
+  ],
+];
+// The coefficient of (x − a)ⁿ in the Taylor series of f, from a polynomial through points
+// that lie close to a.
+const coefficient = (f, a, n, h = 0.05) => {
+  const xs = Array.from({ length: 11 }, (_, k) => (k - 5) * h);
+  const rows = xs.map((x) => [...xs.map((_, power) => x ** power), f(a + x)]);
+  for (let column = 0; column < 11; column += 1) {
+    const best = rows
+      .slice(column)
+      .reduce(
+        (top, row, index) =>
+          abs(row[column]) > abs(rows[top][column]) ? column + index : top,
+        column,
+      );
+    [rows[column], rows[best]] = [rows[best], rows[column]];
+    rows.forEach((row, index) => {
+      if (index === column) return;
+      const factor = row[column] / rows[column][column];
+      row.forEach((_, k) => (row[k] -= factor * rows[column][k]));
+    });
+  }
+  return rows[n][11] / rows[n][n];
+};
+
+test("AP Calculus BC Unit 10 keys match sums and series found another way", async () => {
+  for (const [id, text, exact, measure] of SUMS) {
+    assert.equal(await keyIn("calcbc", id), text);
+    const measured = measure();
+    assert.ok(abs(exact - measured) < 2e-3, `${id}: ${exact} and ${measured}`);
+  }
+  const series = [
+    [exp, 0, [1, 1, 1 / 2]],
+    [log, 1, [0, 1, -1 / 2]],
+    [cos, 0, [1, 0, -1 / 2, 0, 1 / 24]],
+    [(x) => sin(x * x), 0, [0, 0, 1, 0, 0, 0, -1 / 6]],
+    [(x) => x * cos(x), 0, [0, 1, 0, -1 / 2, 0, 1 / 24]],
+    [(x) => simpson((t) => exp(-t * t), 0, x, 200), 0, [0, 1, 0, -1 / 3, 0, 1 / 10]],
+    [(x) => x / (1 - x ** 3), 0, [0, 1, 0, 0, 1, 0, 0]],
+    [(x) => x * x * sin(x), 0, [0, 0, 0, 1, 0, -20 / 120]],
+    [(x) => 1 / (1 + x * x), 0, [1, 0, -1, 0, 1]],
+    // Free response: 1/(5 − x) about x = 3.
+    [(x) => 1 / (5 - x), 3, [1 / 2, 1 / 4, 1 / 8]],
+  ];
+  for (const [f, a, expected] of series)
+    expected.forEach((value, n) => {
+      const found = coefficient(f, a, n);
+      assert.ok(abs(found - value) < 2e-3, `${f} at ${a}, degree ${n}: ${found}`);
+    });
+});
+
+test("AP Calculus BC Unit 10 error bounds hold, and its lessons quote real totals", async () => {
+  const total = addUp((n) => (-1) ** (n + 1) / n ** 2, 1, 200000);
+  assert.ok(abs(total - 31 / 36) < 1 / 16 && abs(total - 0.8225) < 1e-3);
+  assert.ok(abs(sin(0.5) - (0.5 - 0.125 / 6)) < 0.0625 / 24);
+  assert.ok(abs(cos(0.2) - 0.98) < 0.2 ** 4 / 24);
+  // How many terms the harmonic series needs, from 10.5.
+  const passes = (goal) => {
+    let sum = 0;
+    let n = 0;
+    while (sum <= goal) sum += 1 / (n += 1);
+    return n;
+  };
+  assert.deepEqual([passes(2), passes(4)], [4, 31]);
+  assert.ok(passes(10) > 12000);
+  assert.deepEqual(
+    (await generated("calcbc/units/calcbc-10.json")).topics.map((topic) => topic.code),
+    Array.from({ length: 15 }, (_, index) => `10.${index + 1}`),
+  );
+});

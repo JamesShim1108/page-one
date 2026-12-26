@@ -1,0 +1,580 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-12",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 12,
+    "code": "10.12",
+    "title": "Lagrange Error Bound",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "A Taylor polynomial is only an estimate. This bound says how far off it can be, in the worst case."
+  },
+  "framework": null,
+  "contentRevision": "eed4a9d77385fd6a",
+  "questions": [
+    {
+      "id": "calcbc-10-12-q01",
+      "topicId": "calcbc-10-12",
+      "concept": "formula",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "Which expression is the Lagrange error bound for the Taylor polynomial of degree n for f about x = a?",
+      "choices": [
+        "M|x − a|ⁿ/n!",
+        "M|x − a|ⁿ⁺¹/(n + 1)!",
+        "M|x|ⁿ⁺¹/(n + 1)!",
+        "M|x − a|ⁿ⁺¹/n!"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The power, the factorial, and the derivative are all one higher than the degree.",
+      "choiceExplanations": [
+        "Every n should be one higher.",
+        "The power, the factorial, and the derivative are all one higher than the degree.",
+        "The distance is measured from the center, a.",
+        "The factorial should be (n + 1)!."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "It looks like the next term of the polynomial.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-10-12-q02",
+      "topicId": "calcbc-10-12",
+      "concept": "m",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "In the Lagrange error bound for a polynomial of degree 3, what must M be?",
+      "choices": [
+        "The value of f‴ at the center",
+        "The largest value of |f(x)| between a and x",
+        "The smallest value of |f⁽⁴⁾| between a and x",
+        "At least as large as |f⁽⁴⁾| between a and x"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For degree 3, use the fourth derivative at its largest.",
+      "choiceExplanations": [
+        "Go one degree higher, and look at the whole interval.",
+        "Use a derivative of f.",
+        "The bound has to cover the worst case.",
+        "For degree 3, use the fourth derivative at its largest."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which derivative comes next, and in the best or the worst case?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-10-12-q03",
+      "topicId": "calcbc-10-12",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For a function f, |f‴(x)| ≤ 6 for 0 ≤ x ≤ 0.1. What is the Lagrange error bound when the Taylor polynomial of degree 2 about x = 0 is used to estimate f(0.1)?",
+      "choices": [
+        "0.001",
+        "0.03",
+        "0.0001",
+        "0.006"
+      ],
+      "correctAnswer": 0,
+      "explanation": "6(0.1)³/3! = 0.001.",
+      "choiceExplanations": [
+        "6(0.1)³/3! = 0.001.",
+        "This uses the power 2 and 2!. Go one higher.",
+        "Cube 0.1. Do not raise it to the fourth power.",
+        "Divide by 3! = 6."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Degree 2 means the third power and 3!.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-12-q04",
+      "topicId": "calcbc-10-12",
+      "concept": "m",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "1 − x²/2 is used to estimate cos x at x = 0.3. Taking it as the polynomial of degree 2, which is the Lagrange error bound with M = 1?",
+      "choices": [
+        "(0.3)²/2",
+        "(0.3)³/3",
+        "(0.3)³/6",
+        "(0.3)⁴/4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "n + 1 = 3, so the bound is |0.3|³/3!.",
+      "choiceExplanations": [
+        "This is the last term that was used.",
+        "The denominator is 3!.",
+        "n + 1 = 3, so the bound is |0.3|³/3!.",
+        "For degree 2, the power is 3."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is n + 1?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-12-q05",
+      "topicId": "calcbc-10-12",
+      "concept": "use",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "All derivatives of f have size at most 1. What is the smallest degree n for which the Lagrange bound for f(1), about x = 0, is less than 1/100?",
+      "choices": [
+        "n = 3",
+        "n = 5",
+        "n = 99",
+        "n = 4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The bound is 1/(n + 1)!. 1/5! = 1/120 < 1/100, so n = 4.",
+      "choiceExplanations": [
+        "1/4! = 1/24 is too large.",
+        "One degree lower is enough.",
+        "The denominator is a factorial, so it grows quickly.",
+        "The bound is 1/(n + 1)!. 1/5! = 1/120 < 1/100, so n = 4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the first factorial that is greater than 100.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-12-q06",
+      "topicId": "calcbc-10-12",
+      "concept": "use",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "P₃(1) = 2.4 is an estimate of f(1), and the Lagrange error bound is 0.05. What can you conclude?",
+      "choices": [
+        "f(1) = 2.45",
+        "2.35 ≤ f(1) ≤ 2.45",
+        "f(1) is exactly 0.05 away from 2.4",
+        "f(1) ≥ 2.4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "|f(1) − 2.4| ≤ 0.05.",
+      "choiceExplanations": [
+        "The bound is the largest possible error and not the real one.",
+        "|f(1) − 2.4| ≤ 0.05.",
+        "It is at most that far away.",
+        "The error could go in either direction."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Go down and up from the estimate.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-10-12-q07",
+      "topicId": "calcbc-10-12",
+      "concept": "m",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The Taylor polynomial of degree 3 for eˣ about x = 0 is used to estimate e¹. Using M = 3, what is the Lagrange error bound?",
+      "choices": [
+        "1/2",
+        "3/4",
+        "1/8",
+        "1/24"
+      ],
+      "correctAnswer": 2,
+      "explanation": "3 · 1⁴/4! = 3/24 = 1/8.",
+      "choiceExplanations": [
+        "This is 3/3!. Go one degree higher.",
+        "The denominator is 4! and not 4.",
+        "3 · 1⁴/4! = 3/24 = 1/8.",
+        "This uses M = 1, but eˣ is larger than 1 there."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "M times a power of 1, over a factorial.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-12-q08",
+      "topicId": "calcbc-10-12",
+      "concept": "use",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "|f‴(x)| ≤ 6 for all x. For which x does the Taylor polynomial of degree 2 about x = 4 have an error bound of at most 0.008?",
+      "choices": [
+        "|x − 4| ≤ 0.2",
+        "|x| ≤ 0.2",
+        "|x − 4| ≤ 0.02",
+        "|x − 4| ≤ 0.002"
+      ],
+      "correctAnswer": 0,
+      "explanation": "6|x − 4|³/3! = |x − 4|³ ≤ 0.008, and the cube root of 0.008 is 0.2.",
+      "choiceExplanations": [
+        "6|x − 4|³/3! = |x − 4|³ ≤ 0.008, and the cube root of 0.008 is 0.2.",
+        "The distance is measured from the center, 4.",
+        "0.02³ = 0.000008.",
+        "Take the cube root of 0.008. Do not divide it by 4."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Write the bound, and solve for |x − 4|.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-10-12-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "topicId": "calcbc-10-12",
+      "title": "Topic 10.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-10-12-q01",
+        "calcbc-10-12-q02",
+        "calcbc-10-12-q03"
+      ]
+    },
+    {
+      "id": "calcbc-10-12-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "topicId": "calcbc-10-12",
+      "title": "Lagrange Error Bound topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-10-12-q04",
+        "calcbc-10-12-q05",
+        "calcbc-10-12-q06",
+        "calcbc-10-12-q07",
+        "calcbc-10-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "formula": {
+      "id": "formula",
+      "title": "It looks like the next term",
+      "section": "formula",
+      "topicId": "calcbc-10-12"
+    },
+    "m": {
+      "id": "m",
+      "title": "How to choose M",
+      "section": "m",
+      "topicId": "calcbc-10-12"
+    },
+    "use": {
+      "id": "use",
+      "title": "What the answer means",
+      "section": "use",
+      "topicId": "calcbc-10-12"
+    }
+  },
+  "assets": {}
+}

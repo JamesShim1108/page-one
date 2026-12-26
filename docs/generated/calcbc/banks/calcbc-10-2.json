@@ -1,0 +1,574 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 2,
+    "code": "10.2",
+    "title": "Working with Geometric Series",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "The most useful series of all. You can tell at a glance whether it converges, and you can find its sum."
+  },
+  "framework": null,
+  "contentRevision": "378212c55a661597",
+  "questions": [
+    {
+      "id": "calcbc-10-2-q01",
+      "topicId": "calcbc-10-2",
+      "concept": "sum",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the sum of Σ[n = 0, ∞] (1/3)ⁿ?",
+      "choices": [
+        "1/2",
+        "3/2",
+        "2/3",
+        "3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "a = 1 and r = 1/3, so the sum is 1/(2/3) = 3/2.",
+      "choiceExplanations": [
+        "This starts at n = 1. Here the first term is 1.",
+        "a = 1 and r = 1/3, so the sum is 1/(2/3) = 3/2.",
+        "This is 1 − r. Divide 1 by it.",
+        "Divide by 1 − 1/3 and not by 1/3."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is the term for n = 0?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-2-q02",
+      "topicId": "calcbc-10-2",
+      "concept": "ratio",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "Which series converges?",
+      "choices": [
+        "Σ (3/2)ⁿ",
+        "Σ (−1)ⁿ",
+        "Σ 0.1(1.01)ⁿ",
+        "Σ 5(−2/3)ⁿ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "|r| = 2/3 < 1.",
+      "choiceExplanations": [
+        "r is greater than 1.",
+        "|r| = 1, so the terms do not go to 0.",
+        "r = 1.01. The small first term does not matter.",
+        "|r| = 2/3 < 1."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for a ratio between −1 and 1.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-10-2-q03",
+      "topicId": "calcbc-10-2",
+      "concept": "ratio",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the common ratio of 12 − 6 + 3 − 3/2 + ⋯?",
+      "choices": [
+        "−1/2",
+        "1/2",
+        "−6",
+        "−2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "−6/12 = −1/2, and 3/(−6) = −1/2.",
+      "choiceExplanations": [
+        "−6/12 = −1/2, and 3/(−6) = −1/2.",
+        "The signs change, so the ratio is negative.",
+        "This is a term.",
+        "Divide a term by the one before it, and not the other way around."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Divide the second term by the first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-2-q04",
+      "topicId": "calcbc-10-2",
+      "concept": "sum",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the sum of 12 − 6 + 3 − 3/2 + ⋯?",
+      "choices": [
+        "24",
+        "6",
+        "8",
+        "9"
+      ],
+      "correctAnswer": 2,
+      "explanation": "r = −1/2, so the sum is 12/(1 + 1/2) = 12/(3/2) = 8.",
+      "choiceExplanations": [
+        "This uses r = 1/2.",
+        "This is the sum of the first two terms.",
+        "r = −1/2, so the sum is 12/(1 + 1/2) = 12/(3/2) = 8.",
+        "This is the sum of the first three terms."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Be careful with 1 − r when r is negative.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-2-q05",
+      "topicId": "calcbc-10-2",
+      "concept": "sum",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the sum of Σ[n = 1, ∞] 6(1/4)ⁿ?",
+      "choices": [
+        "8",
+        "3/2",
+        "24",
+        "2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The first term is 6/4 = 3/2, and (3/2)/(3/4) = 2.",
+      "choiceExplanations": [
+        "This would be right if the series started at n = 0.",
+        "This is only the first term.",
+        "Divide by 3/4 and not by 1/4.",
+        "The first term is 6/4 = 3/2, and (3/2)/(3/4) = 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Put in n = 1 to find the first term.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-2-q06",
+      "topicId": "calcbc-10-2",
+      "concept": "sum",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the sum of Σ[n = 0, ∞] 3ⁿ/4ⁿ⁺¹?",
+      "choices": [
+        "4",
+        "1",
+        "1/4",
+        "3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The first term is 1/4, and r = 3/4. So the sum is (1/4)/(1/4) = 1.",
+      "choiceExplanations": [
+        "The first term is 1/4 and not 1.",
+        "The first term is 1/4, and r = 3/4. So the sum is (1/4)/(1/4) = 1.",
+        "This is the first term.",
+        "The first term is for n = 0."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Write out the first two terms.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-2-q07",
+      "topicId": "calcbc-10-2",
+      "concept": "ratio",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For which values of x does Σ[n = 0, ∞] (x/5)ⁿ converge?",
+      "choices": [
+        "x < 5",
+        "−1 < x < 1",
+        "−5 < x < 5",
+        "−5 ≤ x ≤ 5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The ratio is x/5, and |x/5| < 1 means |x| < 5.",
+      "choiceExplanations": [
+        "A large negative x does not work either.",
+        "It is x/5 that must lie in this interval.",
+        "The ratio is x/5, and |x/5| < 1 means |x| < 5.",
+        "At the ends, |r| = 1, and the series diverges."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What is the ratio here?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-2-q08",
+      "topicId": "calcbc-10-2",
+      "concept": "sum",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "A geometric series has first term 4 and sum 6. What is its common ratio?",
+      "choices": [
+        "1/3",
+        "3/2",
+        "−1/3",
+        "2/3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "4/(1 − r) = 6, so 1 − r = 2/3, and r = 1/3.",
+      "choiceExplanations": [
+        "4/(1 − r) = 6, so 1 − r = 2/3, and r = 1/3.",
+        "This is 6/4. A series with this ratio diverges.",
+        "Then the sum would be 3.",
+        "This is 4/6, which equals 1 − r."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Write the formula, and solve for r.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-10-2-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "topicId": "calcbc-10-2",
+      "title": "Topic 10.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-10-2-q01",
+        "calcbc-10-2-q02",
+        "calcbc-10-2-q03"
+      ]
+    },
+    {
+      "id": "calcbc-10-2-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "topicId": "calcbc-10-2",
+      "title": "Working with Geometric Series topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-10-2-q04",
+        "calcbc-10-2-q05",
+        "calcbc-10-2-q06",
+        "calcbc-10-2-q07",
+        "calcbc-10-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "ratio": {
+      "id": "ratio",
+      "title": "Always times the same number",
+      "section": "ratio",
+      "topicId": "calcbc-10-2"
+    },
+    "sum": {
+      "id": "sum",
+      "title": "First term over 1 − r",
+      "section": "sum",
+      "topicId": "calcbc-10-2"
+    }
+  },
+  "assets": {}
+}

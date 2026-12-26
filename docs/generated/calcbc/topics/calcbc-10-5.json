@@ -1,0 +1,604 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-5",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 5,
+    "code": "10.5",
+    "title": "Harmonic Series and p-Series",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "Σ 1/n diverges, and Σ 1/n² converges. The power makes all the difference, and the border is at 1."
+  },
+  "framework": null,
+  "contentRevision": "9d499e45fad06e73",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-5",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 5,
+    "code": "10.5",
+    "title": "Harmonic Series and p-Series",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-5-harmonic-series",
+        "topicId": "calcbc-10-5",
+        "term": "Harmonic series",
+        "definition": "Σ 1/n, which diverges."
+      },
+      {
+        "id": "calcbc-10-5-p-series",
+        "topicId": "calcbc-10-5",
+        "term": "p-series",
+        "definition": "A series of the form Σ 1/nᵖ. It converges when p > 1."
+      },
+      {
+        "id": "calcbc-10-5-alternating-harmonic-series",
+        "topicId": "calcbc-10-5",
+        "term": "Alternating harmonic series",
+        "definition": "1 − 1/2 + 1/3 − 1/4 + ⋯, which converges."
+      }
+    ],
+    "sections": [
+      {
+        "id": "harmonic",
+        "title": "The slowest climb",
+        "conceptTitle": "The slowest climb",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The harmonic series is 1 + 1/2 + 1/3 + 1/4 + ⋯. It diverges, but it takes its time. You need 4 terms to pass 2, 31 terms to pass 4, and more than 12,000 terms to pass 10."
+          },
+          {
+            "type": "paragraph",
+            "text": "Here is a way to see that it has no limit. Group the terms: 1/3 + 1/4 is more than 1/2. The next four terms add up to more than 1/2, and so do the next eight. You can add 1/2 as many times as you like."
+          }
+        ],
+        "takeaway": "It climbs slowly, but it never stops."
+      },
+      {
+        "id": "powers",
+        "title": "One rule for every power",
+        "conceptTitle": "One rule for every power",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Partial sums of Σ 1/n and Σ 1/n²",
+            "alt": "Dots for n from 1 to 10. For 1 over n squared, they level off below the dashed line at about 1.64. For 1 over n, they keep rising and reach about 2.93.",
+            "window": {
+              "x": [
+                0,
+                11
+              ],
+              "y": [
+                0,
+                3.4
+              ]
+            },
+            "height": 260,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "axisLabels": {
+              "x": "n",
+              "y": "Sₙ"
+            },
+            "interactive": false,
+            "asymptotes": [
+              {
+                "y": 1.645
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "at": [
+                  2,
+                  1.25
+                ]
+              },
+              {
+                "at": [
+                  3,
+                  1.361
+                ]
+              },
+              {
+                "at": [
+                  4,
+                  1.424
+                ]
+              },
+              {
+                "at": [
+                  5,
+                  1.464
+                ]
+              },
+              {
+                "at": [
+                  6,
+                  1.491
+                ]
+              },
+              {
+                "at": [
+                  7,
+                  1.512
+                ]
+              },
+              {
+                "at": [
+                  8,
+                  1.527
+                ]
+              },
+              {
+                "at": [
+                  9,
+                  1.54
+                ]
+              },
+              {
+                "at": [
+                  10,
+                  1.55
+                ],
+                "label": "p = 2",
+                "position": "s"
+              },
+              {
+                "at": [
+                  2,
+                  1.5
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  3,
+                  1.833
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  4,
+                  2.083
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  5,
+                  2.283
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  6,
+                  2.45
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  7,
+                  2.593
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  8,
+                  2.718
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  9,
+                  2.829
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  10,
+                  2.929
+                ],
+                "open": true,
+                "label": "p = 1",
+                "position": "n"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A p-series has the form Σ 1/nᵖ. It converges when p > 1. It diverges when p ≤ 1. At exactly p = 1, it is the harmonic series, and it diverges."
+          },
+          {
+            "type": "sort",
+            "title": "Converge or diverge?",
+            "prompt": "Write each term as 1/nᵖ, and find p.",
+            "bins": [
+              "Converges",
+              "Diverges"
+            ],
+            "items": [
+              {
+                "text": "Σ 1/√n",
+                "bin": 1,
+                "why": "p = 1/2."
+              },
+              {
+                "text": "Σ 1/n^(1.01)",
+                "bin": 0,
+                "why": "p = 1.01, which is more than 1."
+              },
+              {
+                "text": "Σ √n/n²",
+                "bin": 0,
+                "why": "√n/n² = 1/n^(3/2), so p = 3/2."
+              },
+              {
+                "text": "Σ 7/n",
+                "bin": 1,
+                "why": "It is 7 times the harmonic series."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Not the same as a geometric series",
+            "text": "In 1/n², the counter is at the bottom of the power. In (1/2)ⁿ, it is the power itself. Ask where the n is."
+          }
+        ],
+        "takeaway": "p greater than 1 converges."
+      },
+      {
+        "id": "alternating",
+        "title": "Change the signs, and it converges",
+        "conceptTitle": "Change the signs, and it converges",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The alternating harmonic series is 1 − 1/2 + 1/3 − 1/4 + ⋯. Because it steps forward and back, it settles down. It converges to ln 2, about 0.693. You will see why in Topic 10.7."
+          }
+        ],
+        "takeaway": "Signs can save a series."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Connection",
+        "title": "Where the rule comes from",
+        "body": "Use the integral test on 1/xᵖ.",
+        "transferQuestion": "Why does ∫[1, ∞] 1/xᵖ dx change its behavior at p = 1?",
+        "feedback": "For p ≠ 1, an antiderivative is x^(1 − p)/(1 − p). If p > 1, the power is negative, and it goes to 0. If p < 1, the power is positive, and it grows without limit. At p = 1, the antiderivative is ln x, which also grows without limit."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "Σ 1/n diverges, and Σ 1/n² converges. The power makes all the difference, and the border is at 1.",
+    "minutes": 5,
+    "learningGoals": [
+      "LIM-7.A Determine whether a series converges or diverges."
+    ],
+    "bigIdea": "Σ 1/nᵖ converges when p > 1 and diverges when p ≤ 1.",
+    "context": "With the integral test, you can settle a whole family of series at once. You will compare other series with this family for the rest of the unit."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

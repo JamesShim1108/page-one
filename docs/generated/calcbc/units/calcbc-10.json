@@ -5,7 +5,7 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
@@ -19,19 +19,422 @@
     "number": 10,
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    {
+      "id": "calcbc-10-2",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 2,
+      "code": "10.2",
+      "title": "Working with Geometric Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "The most useful series of all. You can tell at a glance whether it converges, and you can find its sum."
+    },
+    {
+      "id": "calcbc-10-3",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 3,
+      "code": "10.3",
+      "title": "The nth Term Test for Divergence",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "The quickest test there is. It can catch a series that diverges, but it can never prove that one converges."
+    },
+    {
+      "id": "calcbc-10-4",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 4,
+      "code": "10.4",
+      "title": "Integral Test for Convergence",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "A series is a staircase, and an integral is a ramp. If one goes to infinity, so does the other."
+    },
+    {
+      "id": "calcbc-10-5",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 5,
+      "code": "10.5",
+      "title": "Harmonic Series and p-Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Σ 1/n diverges, and Σ 1/n² converges. The power makes all the difference, and the border is at 1."
+    },
+    {
+      "id": "calcbc-10-6",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 6,
+      "code": "10.6",
+      "title": "Comparison Tests for Convergence",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "This series looks a lot like one that I know. Two tests turn that feeling into a proof."
+    },
+    {
+      "id": "calcbc-10-7",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 7,
+      "code": "10.7",
+      "title": "Alternating Series Test for Convergence",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Two steps forward, one step back. If the steps shrink to nothing, you end up somewhere."
+    },
+    {
+      "id": "calcbc-10-8",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 8,
+      "code": "10.8",
+      "title": "Ratio Test for Convergence",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Factorials? Powers of n? Ask how each term compares with the one before it."
+    },
+    {
+      "id": "calcbc-10-9",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 9,
+      "code": "10.9",
+      "title": "Determining Absolute or Conditional Convergence",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Some series converge on their own strength. Others converge only because their signs cancel."
+    },
+    {
+      "id": "calcbc-10-10",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 10,
+      "code": "10.10",
+      "title": "Alternating Series Error Bound",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Stop adding early, and you will be off by a little. For an alternating series, you know how little."
+    },
+    {
+      "id": "calcbc-10-11",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 11,
+      "code": "10.11",
+      "title": "Finding Taylor Polynomial Approximations of Functions",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "How does a calculator know cos(0.3)? It uses a polynomial that copies the curve near one point."
+    },
+    {
+      "id": "calcbc-10-12",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 12,
+      "code": "10.12",
+      "title": "Lagrange Error Bound",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "A Taylor polynomial is only an estimate. This bound says how far off it can be, in the worst case."
+    },
+    {
+      "id": "calcbc-10-13",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 13,
+      "code": "10.13",
+      "title": "Radius and Interval of Convergence of Power Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Put an x into a series, and it converges for some values and not for others. Find out which."
+    },
+    {
+      "id": "calcbc-10-14",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 14,
+      "code": "10.14",
+      "title": "Finding Taylor or Maclaurin Series for a Function",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Four series to know by heart. With them, you can build almost everything else."
+    },
+    {
+      "id": "calcbc-10-15",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 15,
+      "code": "10.15",
+      "title": "Representing Functions as Power Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Do not start from zero. Take a series that you know, and change it."
+    }
+  ]
 }

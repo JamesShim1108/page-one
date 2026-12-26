@@ -24,6 +24,22 @@ test("fractions, exponents, and roots are found in a line of text", () => {
   assert.deepEqual(kinds("(log_a x)/(log_a b)"), ["fraction"]);
 });
 
+test("factorials and series terms stay inside their fractions", () => {
+  const [term] = parseMath("xⁿ/n!");
+  assert.deepEqual(term.bottom.inside, ["n!"]);
+  const [odd] = parseMath("x²ⁿ⁺¹/(2n + 1)!");
+  assert.deepEqual(odd.bottom.inside, ["(2n + 1)!"]);
+  const [coefficient] = parseMath("f⁽ⁿ⁾(a)/n!");
+  assert.deepEqual(coefficient.top.inside, ["f⁽ⁿ⁾(a)"]);
+  assert.deepEqual(kinds("|aₙ₊₁/aₙ| and (n + 1)!/n!"), ["fraction", "fraction"]);
+  const [third] = parseMath("f‴(a)/3!");
+  assert.deepEqual(third.top.inside, ["f‴(a)"]);
+  const [plain, bound] = parseMath("at most M|x − a|ⁿ⁺¹/(n + 1)!");
+  assert.equal(plain, "at most ");
+  assert.deepEqual(bound.top.inside, ["M|x − a|ⁿ⁺¹"]);
+  assert.deepEqual(kinds("That was fast! And/or slow!"), []);
+});
+
 test("lines with two readings, units, and words keep their slash", () => {
   for (const text of [
     "sin x/2",

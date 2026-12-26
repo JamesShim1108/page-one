@@ -1,0 +1,503 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-8",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 8,
+    "code": "10.8",
+    "title": "Ratio Test for Convergence",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "Factorials? Powers of n? Ask how each term compares with the one before it."
+  },
+  "framework": null,
+  "contentRevision": "a510f6a29206583f",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-8",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 8,
+    "code": "10.8",
+    "title": "Ratio Test for Convergence",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-8-ratio-test",
+        "topicId": "calcbc-10-8",
+        "term": "Ratio test",
+        "definition": "A test that uses the limit L of |aₙ₊₁/aₙ|: below 1 converges, above 1 diverges, and 1 is inconclusive."
+      },
+      {
+        "id": "calcbc-10-8-factorial",
+        "topicId": "calcbc-10-8",
+        "term": "Factorial",
+        "definition": "n! = n(n − 1)(n − 2) ⋯ 1. By definition, 0! = 1."
+      }
+    ],
+    "sections": [
+      {
+        "id": "test",
+        "title": "Almost geometric",
+        "conceptTitle": "Almost geometric",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In Σ n/3ⁿ, the terms are 1/3, 2/9, 3/27, and so on. Far out, going from n to n + 1 hardly changes the n, but it always divides by 3. So each term is about 1/3 of the one before."
+          },
+          {
+            "type": "table",
+            "caption": "The ratio test, with L = lim |aₙ₊₁/aₙ|",
+            "columns": [
+              "Value of L",
+              "Conclusion"
+            ],
+            "rows": [
+              [
+                "L < 1",
+                "converges (absolutely)"
+              ],
+              [
+                "L > 1, or infinite",
+                "diverges"
+              ],
+              [
+                "L = 1",
+                "inconclusive"
+              ]
+            ]
+          },
+          {
+            "type": "order",
+            "title": "Test Σ n/3ⁿ",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Write the ratio: ((n + 1)/3ⁿ⁺¹) ÷ (n/3ⁿ).",
+              "Turn it into a product: ((n + 1)/3ⁿ⁺¹) · (3ⁿ/n).",
+              "Simplify: (1/3) · (n + 1)/n.",
+              "Take the limit: L = 1/3.",
+              "1/3 < 1, so the series converges by the ratio test."
+            ],
+            "why": "Next term on top, this term below."
+          }
+        ],
+        "takeaway": "Next over this, and then the limit."
+      },
+      {
+        "id": "factorials",
+        "title": "Factorials melt away",
+        "conceptTitle": "Factorials melt away",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "(n + 1)! = (n + 1) · n!, so (n + 1)!/n! = n + 1. This is why the ratio test is so good with factorials."
+          },
+          {
+            "type": "paragraph",
+            "text": "For Σ 2ⁿ/n!, the ratio is 2/(n + 1), and L = 0. It converges. For Σ n!/10ⁿ, the ratio is (n + 1)/10, which grows without limit. It diverges, although the first terms are tiny."
+          },
+          {
+            "type": "sort",
+            "title": "Simplify each ratio",
+            "prompt": "Find what is left.",
+            "bins": [
+              "n + 1",
+              "1/(n + 1)",
+              "5"
+            ],
+            "items": [
+              {
+                "text": "(n + 1)!/n!",
+                "bin": 0,
+                "why": "Everything but n + 1 cancels."
+              },
+              {
+                "text": "n!/(n + 1)!",
+                "bin": 1,
+                "why": "It is upside down."
+              },
+              {
+                "text": "5ⁿ⁺¹/5ⁿ",
+                "bin": 2,
+                "why": "One factor of 5 is left."
+              },
+              {
+                "text": "(n + 2)!/((n + 2) · n!)",
+                "bin": 0,
+                "why": "(n + 2)! = (n + 2)(n + 1) · n!."
+              }
+            ]
+          }
+        ],
+        "takeaway": "(n + 1)!/n! = n + 1."
+      },
+      {
+        "id": "which",
+        "title": "Which test, then?",
+        "conceptTitle": "Which test, then?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The ratio test fails on every p-series. For Σ 1/n³, the ratio is (n/(n + 1))³, and L = 1. This says nothing."
+          },
+          {
+            "type": "sort",
+            "title": "Which test fits best?",
+            "prompt": "Look at the shape of the terms.",
+            "bins": [
+              "Ratio test",
+              "Comparison with a p-series",
+              "nth term test",
+              "Alternating series test"
+            ],
+            "items": [
+              {
+                "text": "Σ n²/2ⁿ",
+                "bin": 0,
+                "why": "A power with n in the exponent."
+              },
+              {
+                "text": "Σ n/(n³ + 1)",
+                "bin": 1,
+                "why": "Only powers of n. It acts like 1/n²."
+              },
+              {
+                "text": "Σ (2n + 1)/(n + 4)",
+                "bin": 2,
+                "why": "The terms go to 2."
+              },
+              {
+                "text": "Σ (−1)ⁿ/(5n + 2)",
+                "bin": 3,
+                "why": "The signs alternate, and the sizes decrease to 0."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Exponents and factorials: ratio."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Six tests, and no more",
+        "body": "The course description lists the tests that the exam can ask for.",
+        "transferQuestion": "Can you name all six from memory?",
+        "feedback": "The nth term test for divergence, the integral test, the comparison test, the limit comparison test, the alternating series test, and the ratio test. You also need geometric series and p-series."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "Factorials? Powers of n? Ask how each term compares with the one before it.",
+    "minutes": 7,
+    "learningGoals": [
+      "LIM-7.A Determine whether a series converges or diverges."
+    ],
+    "bigIdea": "If lim[n → ∞] |aₙ₊₁/aₙ| = L, the series converges when L < 1 and diverges when L > 1.",
+    "context": "In a geometric series, the ratio of terms is always the same. In many others, it settles down to a number in the long run, and that number decides."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-8.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}
