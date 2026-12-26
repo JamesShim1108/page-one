@@ -11,15 +11,15 @@
     "sourceReview": "ced_review",
     "order": 15,
     "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works.",
-    "readyTopicCount": 26,
-    "questionCount": 244,
+    "readyTopicCount": 31,
+    "questionCount": 294,
     "unitStates": [
       1,
       1,
       1,
       1,
       1,
-      0,
+      1,
       0,
       0,
       0
@@ -1020,19 +1020,198 @@
       "number": 6,
       "title": "Longer Fiction or Drama II",
       "period": "Multiple-choice weighting 15–18% with Units 3 and 9",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Read scenes from Macbeth and The Great Gatsby. Watch a man argue against himself and lose, and learn when to doubt a charming narrator.",
+      "quizzes": [
+        {
+          "id": "lit-6-practice",
+          "courseId": "lit",
+          "unitId": "lit-6",
+          "title": "Unit 6 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lit-6-1",
+              "questionIds": [
+                "lit-6-1-q04"
+              ]
+            },
+            {
+              "topicId": "lit-6-2",
+              "questionIds": [
+                "lit-6-2-q04"
+              ]
+            },
+            {
+              "topicId": "lit-6-3",
+              "questionIds": [
+                "lit-6-3-q04"
+              ]
+            },
+            {
+              "topicId": "lit-6-4",
+              "questionIds": [
+                "lit-6-4-q04"
+              ]
+            },
+            {
+              "topicId": "lit-6-5",
+              "questionIds": [
+                "lit-6-5-q04"
+              ]
+            },
+            {
+              "topicId": "lit-6-1",
+              "questionIds": [
+                "lit-6-1-q06"
+              ]
+            },
+            {
+              "topicId": "lit-6-2",
+              "questionIds": [
+                "lit-6-2-q06"
+              ]
+            },
+            {
+              "topicId": "lit-6-3",
+              "questionIds": [
+                "lit-6-3-q06"
+              ]
+            },
+            {
+              "topicId": "lit-6-4",
+              "questionIds": [
+                "lit-6-4-q06"
+              ]
+            },
+            {
+              "topicId": "lit-6-5",
+              "questionIds": [
+                "lit-6-5-q06"
+              ]
+            },
+            {
+              "topicId": "lit-6-1",
+              "questionIds": [
+                "lit-6-1-q08"
+              ]
+            },
+            {
+              "topicId": "lit-6-2",
+              "questionIds": [
+                "lit-6-2-q08"
+              ]
+            },
+            {
+              "topicId": "lit-6-3",
+              "questionIds": [
+                "lit-6-3-q08"
+              ]
+            },
+            {
+              "topicId": "lit-6-4",
+              "questionIds": [
+                "lit-6-4-q08"
+              ]
+            },
+            {
+              "topicId": "lit-6-5",
+              "questionIds": [
+                "lit-6-5-q08"
+              ]
+            },
+            {
+              "topicId": "lit-6-1",
+              "questionIds": [
+                "lit-6-1-q10"
+              ]
+            },
+            {
+              "topicId": "lit-6-2",
+              "questionIds": [
+                "lit-6-2-q10"
+              ]
+            },
+            {
+              "topicId": "lit-6-3",
+              "questionIds": [
+                "lit-6-3-q10"
+              ]
+            },
+            {
+              "topicId": "lit-6-4",
+              "questionIds": [
+                "lit-6-4-q10"
+              ]
+            },
+            {
+              "topicId": "lit-6-5",
+              "questionIds": [
+                "lit-6-5-q10"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "lit-6-1-quiz",
+          "title": "Foils and Contradictions topic quiz"
+        },
+        {
+          "id": "lit-6-2-quiz",
+          "title": "When the Story Jumps topic quiz"
+        },
+        {
+          "id": "lit-6-3-quiz",
+          "title": "What the Narrator Leaves Out topic quiz"
+        },
+        {
+          "id": "lit-6-4-quiz",
+          "title": "More Than an Object topic quiz"
+        },
+        {
+          "id": "lit-6-5-quiz",
+          "title": "Room for Complexity topic quiz"
+        }
+      ],
+      "topicCount": 5,
+      "firstTopic": {
+        "id": "lit-6-1",
+        "courseId": "lit",
+        "unitId": "lit-6",
+        "order": 1,
+        "code": "6.1",
+        "title": "Foils and Contradictions",
+        "period": "Unit 6",
+        "status": "ready",
+        "summary": "Two soldiers hear the same prophecy. One of them asks what it is for. The other one’s hair stands up."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "lit-6-frq-1",
+          "title": "He knew better",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lit-6-frq-2",
+          "title": "Just out of reach of his hand",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

@@ -382,6 +382,14 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["lazarus-poems.txt"],
     label: "Project Gutenberg #3295 (The Poems of Emma Lazarus, Volume 1)",
   },
+  "macbeth-": {
+    files: ["shakespeare-macbeth.txt"],
+    label: "Project Gutenberg #1533 (Shakespeare, Macbeth)",
+  },
+  "gatsby-": {
+    files: ["fitzgerald-gatsby.txt"],
+    label: "Project Gutenberg #64317 (Fitzgerald, The Great Gatsby)",
+  },
   "walden-": {
     files: ["thoreau-walden.txt"],
     label:

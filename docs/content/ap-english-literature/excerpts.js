@@ -657,4 +657,116 @@ export const excerpts = {
     text: 'Not like the brazen giant of Greek fame,\nWith conquering limbs astride from land to land;\nHere at our sea-washed, sunset gates shall stand\nA mighty woman with a torch, whose flame\nIs the imprisoned lightning, and her name\nMother of Exiles.  From her beacon-hand\nGlows world-wide welcome; her mild eyes command\nThe air-bridged harbor that twin cities frame.\n"Keep, ancient lands, your storied pomp!" cries she\nWith silent lips.  "Give me your tired, your poor,\nYour huddled masses yearning to be free,\nThe wretched refuse of your teeming shore.\nSend these, the homeless, tempest-tost to me,\nI lift my lamp beside the golden door!"',
     note: "The “brazen giant of Greek fame” is the Colossus of Rhodes, a huge bronze statue of the sun god that stood beside a harbor in the ancient world. “Storied pomp” is the grand show of old and famous places. “Teeming” means crowded. “Refuse,” with the stress on the first part, means what is thrown away.",
   },
+  macbethAside: {
+    id: "macbeth-aside",
+    type: "source",
+    verse: true,
+    sourceType: "primary",
+    kind: "Tragedy",
+    source: "CED Unit 6: Longer Fiction or Drama II",
+    ced_review: "pending",
+    attribution:
+      "William Shakespeare, Macbeth, Act 1, Scene 3, first performed about 1606. Three witches have told Macbeth that he will be Thane of Cawdor and then king. He has just learned that he has in fact been made Thane of Cawdor. Banquo, another general, was with him.",
+    citation: "William Shakespeare, Macbeth. Project Gutenberg eBook #1533.",
+    text: "BANQUO.\nThat, trusted home,\nMight yet enkindle you unto the crown,\nBesides the Thane of Cawdor. But ’tis strange:\nAnd oftentimes to win us to our harm,\nThe instruments of darkness tell us truths;\nWin us with honest trifles, to betray’s\nIn deepest consequence.—\nCousins, a word, I pray you.\n\nMACBETH.\n[Aside.] Two truths are told,\nAs happy prologues to the swelling act\nOf the imperial theme.—I thank you, gentlemen.—\n[Aside.] This supernatural soliciting\nCannot be ill; cannot be good. If ill,\nWhy hath it given me earnest of success,\nCommencing in a truth? I am Thane of Cawdor:\nIf good, why do I yield to that suggestion\nWhose horrid image doth unfix my hair,\nAnd make my seated heart knock at my ribs,\nAgainst the use of nature? Present fears\nAre less than horrible imaginings.\nMy thought, whose murder yet is but fantastical,\nShakes so my single state of man\nThat function is smother’d in surmise,\nAnd nothing is but what is not.\n. . .\n\nMACBETH.\nGive me your favour. My dull brain was wrought\nWith things forgotten. Kind gentlemen, your pains\nAre register’d where every day I turn\nThe leaf to read them.—",
+    note: "“Enkindle” means set on fire with hope. “Soliciting” here means tempting. “Earnest” means a first payment or promise. “Fantastical” means only imagined. Words marked “[Aside.]” are heard by the audience and not by the other characters.",
+  },
+  macbethIf: {
+    id: "macbeth-if-it-were-done",
+    type: "source",
+    verse: true,
+    sourceType: "primary",
+    kind: "Tragedy",
+    source: "CED Unit 6: Longer Fiction or Drama II",
+    ced_review: "pending",
+    attribution:
+      "William Shakespeare, Macbeth, Act 1, Scene 7. King Duncan is a guest in Macbeth’s castle, and Macbeth and his wife are planning to murder him that night. Macbeth is alone.",
+    citation: "William Shakespeare, Macbeth. Project Gutenberg eBook #1533.",
+    text: "If it were done when ’tis done, then ’twere well\nIt were done quickly. If th’ assassination\nCould trammel up the consequence, and catch\nWith his surcease success; that but this blow\nMight be the be-all and the end-all—here,\nBut here, upon this bank and shoal of time,\nWe’d jump the life to come. But in these cases\nWe still have judgement here; that we but teach\nBloody instructions, which being taught, return\nTo plague th’ inventor. This even-handed justice\nCommends th’ ingredience of our poison’d chalice\nTo our own lips. He’s here in double trust:\nFirst, as I am his kinsman and his subject,\nStrong both against the deed; then, as his host,\nWho should against his murderer shut the door,\nNot bear the knife myself. Besides, this Duncan\nHath borne his faculties so meek, hath been\nSo clear in his great office, that his virtues\nWill plead like angels, trumpet-tongued, against\nThe deep damnation of his taking-off;\n. . .\nI have no spur\nTo prick the sides of my intent, but only\nVaulting ambition, which o’erleaps itself\nAnd falls on th’ other—",
+    note: "“Trammel up” means catch in a net. “Surcease” means an ending, here Duncan’s death. “Jump” means risk. “Chalice” means cup. “Faculties” are powers. “Taking-off” means murder. A “spur” is worn on the heel to make a horse go faster.",
+  },
+  macbethDagger: {
+    id: "macbeth-dagger",
+    type: "source",
+    verse: true,
+    sourceType: "primary",
+    kind: "Tragedy",
+    source: "CED Unit 6: Longer Fiction or Drama II",
+    ced_review: "pending",
+    attribution:
+      "William Shakespeare, Macbeth, Act 2, Scene 1. It is night, and Macbeth is on his way to murder the king.",
+    citation: "William Shakespeare, Macbeth. Project Gutenberg eBook #1533.",
+    text: "Is this a dagger which I see before me,\nThe handle toward my hand? Come, let me clutch thee:—\nI have thee not, and yet I see thee still.\nArt thou not, fatal vision, sensible\nTo feeling as to sight? or art thou but\nA dagger of the mind, a false creation,\nProceeding from the heat-oppressed brain?\nI see thee yet, in form as palpable\nAs this which now I draw.\nThou marshall’st me the way that I was going;\nAnd such an instrument I was to use.",
+    note: "“Sensible to feeling” means able to be felt. “Palpable” means able to be touched. “Marshall’st” means lead.",
+  },
+  gatsbyKiss: {
+    id: "gatsby-kiss",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 6: Longer Fiction or Drama II",
+    ced_review: "pending",
+    attribution:
+      "F. Scott Fitzgerald, The Great Gatsby, 1925, end of Chapter 6. The narrator is Nick Carraway. His neighbor Jay Gatsby loves Nick’s cousin Daisy, who married Tom Buchanan while Gatsby was away. Gatsby has just given a party, and Daisy did not enjoy it.",
+    citation:
+      "F. Scott Fitzgerald, The Great Gatsby (1925). Project Gutenberg eBook #64317.",
+    text: "He broke off and began to walk up and down a desolate path of fruit rinds and discarded favours and crushed flowers.\n\n“I wouldn’t ask too much of her,” I ventured. “You can’t repeat the past.”\n\n“Can’t repeat the past?” he cried incredulously. “Why of course you can!”\n\nHe looked around him wildly, as if the past were lurking here in the shadow of his house, just out of reach of his hand. . . .\n\nOne autumn night, five years before, they had been walking down the street when the leaves were falling, and they came to a place where there were no trees and the sidewalk was white with moonlight. They stopped here and turned toward each other. . . .\n\nHis heart beat faster as Daisy’s white face came up to his own. He knew that when he kissed this girl, and forever wed his unutterable visions to her perishable breath, his mind would never romp again like the mind of God. So he waited, listening for a moment longer to the tuning-fork that had been struck upon a star. Then he kissed her. . . .\n\nThrough all he said, even through his appalling sentimentality, I was reminded of something—an elusive rhythm, a fragment of lost words, that I had heard somewhere a long time ago. . . . But they made no sound, and what I had almost remembered was uncommunicable forever.",
+    note: "“Favours” are small party gifts. “Unutterable” means impossible to put into words. “Perishable” means sure to decay. A “tuning-fork” is a piece of metal that gives one pure note.",
+  },
+  gatsbyNick: {
+    id: "gatsby-nick-opening",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 6: Longer Fiction or Drama II",
+    ced_review: "pending",
+    attribution:
+      "F. Scott Fitzgerald, the opening of The Great Gatsby, 1925. The narrator is Nick Carraway.",
+    citation:
+      "F. Scott Fitzgerald, The Great Gatsby (1925). Project Gutenberg eBook #64317.",
+    text: "In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since.\n\n“Whenever you feel like criticizing anyone,” he told me, “just remember that all the people in this world haven’t had the advantages that you’ve had.”\n\nHe didn’t say any more, but we’ve always been unusually communicative in a reserved way, and I understood that he meant a great deal more than that. In consequence, I’m inclined to reserve all judgements, a habit that has opened up many curious natures to me and also made me the victim of not a few veteran bores. . . . the intimate revelations of young men, or at least the terms in which they express them, are usually plagiaristic and marred by obvious suppressions. . . .\n\nAnd, after boasting this way of my tolerance, I come to the admission that it has a limit. . . . When I came back from the East last autumn I felt that I wanted the world to be in uniform and at a sort of moral attention forever; I wanted no more riotous excursions with privileged glimpses into the human heart.",
+    note: "“Reserve” means hold back. “Plagiaristic” means copied from someone else. “Suppressions” are things left out on purpose. “Riotous” means wild.",
+  },
+  gatsbyCareless: {
+    id: "gatsby-careless-people",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 6: Longer Fiction or Drama II",
+    ced_review: "pending",
+    attribution:
+      "F. Scott Fitzgerald, The Great Gatsby, 1925, from the last chapter. Three people have died, partly because of what Tom and Daisy did. Nick has just met Tom by chance on a street in New York, and Tom has been defending himself.",
+    citation:
+      "F. Scott Fitzgerald, The Great Gatsby (1925). Project Gutenberg eBook #64317.",
+    text: "I couldn’t forgive him or like him, but I saw that what he had done was, to him, entirely justified. It was all very careless and confused. They were careless people, Tom and Daisy—they smashed up things and creatures and then retreated back into their money or their vast carelessness, or whatever it was that kept them together, and let other people clean up the mess they had made …\n\nI shook hands with him; it seemed silly not to, for I felt suddenly as though I were talking to a child.",
+    note: "“Retreated” means went back to a safe place.",
+  },
+  gatsbyLight: {
+    id: "gatsby-green-light",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 6: Longer Fiction or Drama II",
+    ced_review: "pending",
+    attribution:
+      "F. Scott Fitzgerald, The Great Gatsby, 1925, end of Chapter 1. It is night. Nick sees his neighbor Gatsby for the first time. He does not know yet that Daisy lives across the bay.",
+    citation:
+      "F. Scott Fitzgerald, The Great Gatsby (1925). Project Gutenberg eBook #64317.",
+    text: "But I didn’t call to him, for he gave a sudden intimation that he was content to be alone—he stretched out his arms toward the dark water in a curious way, and, far as I was from him, I could have sworn he was trembling. Involuntarily I glanced seaward—and distinguished nothing except a single green light, minute and far away, that might have been the end of a dock. When I looked once more for Gatsby he had vanished, and I was alone again in the unquiet darkness.",
+    note: "An “intimation” is a hint. “Involuntarily” means without meaning to. “Minute” here means very small.",
+  },
+  gatsbyLightLater: {
+    id: "gatsby-light-later",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 6: Longer Fiction or Drama II",
+    ced_review: "pending",
+    attribution:
+      "F. Scott Fitzgerald, The Great Gatsby, 1925, Chapter 5. Gatsby and Daisy have met again after five years, and he is showing her his house.",
+    citation:
+      "F. Scott Fitzgerald, The Great Gatsby (1925). Project Gutenberg eBook #64317.",
+    text: "“If it wasn’t for the mist we could see your home across the bay,” said Gatsby. “You always have a green light that burns all night at the end of your dock.”\n\nDaisy put her arm through his abruptly, but he seemed absorbed in what he had just said. Possibly it had occurred to him that the colossal significance of that light had now vanished forever. Compared to the great distance that had separated him from Daisy it had seemed very near to her, almost touching her. It had seemed as close as a star to the moon. Now it was again a green light on a dock. His count of enchanted objects had diminished by one.",
+    note: "“Abruptly” means suddenly. “Colossal” means huge. “Diminished” means grown smaller.",
+  },
 };

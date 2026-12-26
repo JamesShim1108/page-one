@@ -975,6 +975,12 @@
 .verse-line.is-indented {
   text-indent: -1.1em;
 }
+.verse-line.is-speaker {
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font: 600 0.78rem/1.7 var(--sans);
+  letter-spacing: 0.03em;
+}
 .verse-line[data-line]::before {
   content: attr(data-line);
   position: absolute;

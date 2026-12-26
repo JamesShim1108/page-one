@@ -59,6 +59,11 @@ export function renderSource(block, renderText = esc, assets = {}) {
 // that starts with spaces is indented.
 export function verse(text, renderText = esc) {
   let count = 0;
+  // A scene from a play names its speakers, and an excerpt may skip lines. Numbers would
+  // mislead in both, so only a whole poem gets them.
+  const isSpeaker = (line) => /^[A-Z][A-Z' ]+\.$/.test(line.trim());
+  const lines = text.split("\n");
+  const numbered = !lines.some((line) => isSpeaker(line) || line.trim() === ". . .");
   const stanzas = bookText(text)
     .split(/\n{2,}/)
     .map((stanza) =>
@@ -66,8 +71,8 @@ export function verse(text, renderText = esc) {
         .split("\n")
         .map((line) => {
           count += 1;
-          const number = count % 5 === 0 ? ` data-line="${count}"` : "";
-          return `<span class="verse-line${/^\s/.test(line) ? " is-indented" : ""}"${number}>${renderText(line.trim())}</span>`;
+          const number = numbered && count % 5 === 0 ? ` data-line="${count}"` : "";
+          return `<span class="verse-line${/^\s/.test(line) ? " is-indented" : ""}${isSpeaker(line) ? " is-speaker" : ""}"${number}>${renderText(line.trim())}</span>`;
         })
         .join(" "),
     );

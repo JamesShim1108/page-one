@@ -35,6 +35,11 @@ const kit = courseKit({
     5.3: "Pictures That Think",
     5.4: "Metaphors That Grow",
     5.5: "Borrowed Stories",
+    6.1: "Foils and Contradictions",
+    6.2: "When the Story Jumps",
+    6.3: "What the Narrator Leaves Out",
+    6.4: "More Than an Object",
+    6.5: "Room for Complexity",
   },
   frqStyle: {
     exam: "AP English Literature",
