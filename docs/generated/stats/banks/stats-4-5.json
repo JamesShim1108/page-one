@@ -1,0 +1,607 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-5",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 5,
+    "code": "4.5",
+    "title": "Carrying Out a Test for a Population Mean or Population Mean Difference",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How many standard errors is your sample from the claim? That is all a t-statistic says."
+  },
+  "framework": null,
+  "contentRevision": "7fb8b4c92317f8d1",
+  "questions": [
+    {
+      "id": "stats-4-5-q01",
+      "topicId": "stats-4-5",
+      "concept": "statistic",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "A sample of 36 has x̄ = 52 and s = 9. The null hypothesis is μ = 50. What is the value of t?",
+      "choices": [
+        "0.22",
+        "1.33",
+        "2",
+        "8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "t = (52 − 50)/(9/√36) = 2/1.5 = 1.33.",
+      "choiceExplanations": [
+        "This divides by 9 and forgets √n.",
+        "t = (52 − 50)/(9/√36) = 2/1.5 = 1.33.",
+        "This is only the difference of the means.",
+        "This divides by 9/36 and leaves out the square root."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the standard error first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-5-q02",
+      "topicId": "stats-4-5",
+      "concept": "decision",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "A t-test gives a p-value of 0.032. With α = 0.05, what is the decision?",
+      "choices": [
+        "Fail to reject H₀, because 0.032 is small",
+        "Accept H₀, because 0.032 is less than 0.05",
+        "Reject Hₐ, because 0.032 is not 0",
+        "Reject H₀, because 0.032 is less than 0.05"
+      ],
+      "correctAnswer": 3,
+      "explanation": "When the p-value is at most α, reject the null.",
+      "choiceExplanations": [
+        "A small p-value is evidence against H₀.",
+        "We never accept H₀.",
+        "The decision is about H₀.",
+        "When the p-value is at most α, reject the null."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare the two numbers.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-5-q03",
+      "topicId": "stats-4-5",
+      "concept": "pvalue",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "What does a p-value assume?",
+      "choices": [
+        "That H₀ is true",
+        "That the sample mean equals μ₀",
+        "That the sample is the whole population",
+        "That Hₐ is true"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It asks how surprising the data would be if the null were true.",
+      "choiceExplanations": [
+        "It asks how surprising the data would be if the null were true.",
+        "The sample mean is nearly always different.",
+        "It is a sample.",
+        "It assumes the reverse."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Finish the sentence: “If ____ is true, the probability of a result this extreme is…”",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-5-q04",
+      "topicId": "stats-4-5",
+      "concept": "statistic",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "In a test of H₀: μ = 20 and Hₐ: μ > 20, a sample of 16 has x̄ = 22.5 and s = 4. What are t and the degrees of freedom?",
+      "choices": [
+        "t = 0.625, df = 15",
+        "t = 2.5, df = 16",
+        "t = 2.5, df = 15",
+        "t = 10, df = 15"
+      ],
+      "correctAnswer": 2,
+      "explanation": "SE = 4/√16 = 1, so t = 2.5/1 = 2.5, with df = 16 − 1 = 15.",
+      "choiceExplanations": [
+        "This divides by 4 and not by the standard error.",
+        "Subtract 1 from n for df.",
+        "SE = 4/√16 = 1, so t = 2.5/1 = 2.5, with df = 16 − 1 = 15.",
+        "This divides 2.5 by 4/16."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is 4 divided by √16?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-5-q05",
+      "topicId": "stats-4-5",
+      "concept": "pvalue",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A test of H₀: μ = 8 and Hₐ: μ < 8 hours of battery life gives a p-value of 0.07. Which interpretation is correct?",
+      "choices": [
+        "There is a 7% chance that the mean is 8",
+        "7% of the batteries last less than 8 hours",
+        "The mean is 7% less than 8 hours",
+        "If the mean is 8, a t this low or lower has a 7% chance"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It is the probability of a result at least this extreme, computed as if H₀ were true.",
+      "choiceExplanations": [
+        "A p-value is not the chance that H₀ is true.",
+        "It is not about single batteries.",
+        "It is not a percent change.",
+        "It is the probability of a result at least this extreme, computed as if H₀ were true."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which choice begins with an assumption?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-5-q06",
+      "topicId": "stats-4-5",
+      "concept": "pvalue",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A test statistic is t = 2.0 with 24 degrees of freedom. The area to its right is 0.028. What is the p-value for the two-sided alternative?",
+      "choices": [
+        "0.014",
+        "0.056",
+        "0.972",
+        "0.028"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Double the area in one tail: 2(0.028) = 0.056.",
+      "choiceExplanations": [
+        "This divides by 2.",
+        "Double the area in one tail: 2(0.028) = 0.056.",
+        "This is the area to the left.",
+        "This is for a one-sided test."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "“Two-sided” means that both tails count.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-5-q07",
+      "topicId": "stats-4-5",
+      "concept": "conclusion",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A test of H₀: μd = 0 and Hₐ: μd > 0 gives a p-value of 0.19. Here, μd is the mean change in the speed of all runners who might train with a new method (after − before). Which conclusion is best?",
+      "choices": [
+        "The method does not work",
+        "There is convincing evidence that μd is 0",
+        "There is not convincing evidence that the mean speed goes up",
+        "The mean speed of these runners did not change at all"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The p-value is large, so we fail to reject H₀. Say it in terms of the alternative and the population.",
+      "choiceExplanations": [
+        "Failing to find evidence is not proof of no effect.",
+        "A test cannot show that H₀ is true.",
+        "The p-value is large, so we fail to reject H₀. Say it in terms of the alternative and the population.",
+        "The sample may well have changed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for careful language about Hₐ.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-5-q08",
+      "topicId": "stats-4-5",
+      "concept": "conclusion",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A sample of 10,000 shows that a new pill lowers blood pressure by 0.2 points on average, with a p-value of 0.001. What is the best comment?",
+      "choices": [
+        "There is strong evidence of an effect, but it may be too small to matter",
+        "The result must be a mistake, since the sample is so large",
+        "The pill has no effect, since 0.2 is close to 0",
+        "The pill has a large effect, since the p-value is so small"
+      ],
+      "correctAnswer": 0,
+      "explanation": "With a very large sample, even a tiny difference can be statistically significant.",
+      "choiceExplanations": [
+        "With a very large sample, even a tiny difference can be statistically significant.",
+        "Large samples are not mistakes.",
+        "There is strong evidence of some effect.",
+        "The p-value does not measure the size of the effect."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask two questions. Is there an effect? Is it large?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-4-5-quick",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-5",
+      "title": "Topic 4.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-4-5-q01",
+        "stats-4-5-q02",
+        "stats-4-5-q03"
+      ]
+    },
+    {
+      "id": "stats-4-5-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-5",
+      "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-4-5-q04",
+        "stats-4-5-q05",
+        "stats-4-5-q06",
+        "stats-4-5-q07",
+        "stats-4-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "statistic": {
+      "id": "statistic",
+      "title": "The test statistic",
+      "section": "statistic",
+      "topicId": "stats-4-5"
+    },
+    "pvalue": {
+      "id": "pvalue",
+      "title": "The p-value",
+      "section": "pvalue",
+      "topicId": "stats-4-5"
+    },
+    "decision": {
+      "id": "decision",
+      "title": "The decision",
+      "section": "decision",
+      "topicId": "stats-4-5"
+    },
+    "conclusion": {
+      "id": "conclusion",
+      "title": "The conclusion",
+      "section": "conclusion",
+      "topicId": "stats-4-5"
+    }
+  },
+  "assets": {}
+}

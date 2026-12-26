@@ -51,4 +51,22 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-statistics-unit-3-cheat-sheet/",
     note: "Checked for coverage of the unit’s 15 topics, formulas, and exam tips.",
   },
+  {
+    id: "fiveable-4",
+    label: "Fiveable: AP Statistics Unit 4 review",
+    url: "https://fiveable.me/ap-stats/unit-4",
+    note: "Checked for common mistakes, such as treating matched pairs as two independent samples.",
+  },
+  {
+    id: "albert-4",
+    label: "Albert: AP Statistics Unit 4 cheat sheet",
+    url: "https://www.albert.io/blog/ap-statistics-unit-4-cheat-sheet/",
+    note: "Checked for coverage of the unit’s 10 topics, formulas, and exam tips.",
+  },
+  {
+    id: "albert-5",
+    label: "Albert: AP Statistics Unit 5 cheat sheet",
+    url: "https://www.albert.io/blog/ap-statistics-unit-5-cheat-sheet/",
+    note: "Checked for coverage of the unit’s 5 topics, formulas, and exam tips.",
+  },
 ];

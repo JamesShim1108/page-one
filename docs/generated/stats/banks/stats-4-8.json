@@ -1,0 +1,601 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-8",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 8,
+    "code": "4.8",
+    "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Look for zero. Then look at how far away the interval is."
+  },
+  "framework": null,
+  "contentRevision": "e80a64d7596b2ef8",
+  "questions": [
+    {
+      "id": "stats-4-8-q01",
+      "topicId": "stats-4-8",
+      "concept": "interpret",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "A 95% interval for the difference in mean commute, city − suburb, is (−14, −6) minutes. What does it say?",
+      "choices": [
+        "City commutes are 6 to 14 minutes longer on average",
+        "City commutes are 6 to 14 minutes shorter on average",
+        "The two commutes take the same time",
+        "Every single city commute is at least 6 to 14 minutes long"
+      ],
+      "correctAnswer": 1,
+      "explanation": "City − suburb is negative, so the mean for the city is lower.",
+      "choiceExplanations": [
+        "The sign is negative.",
+        "City − suburb is negative, so the mean for the city is lower.",
+        "0 is not in the interval.",
+        "It is about a difference in means."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which mean must be smaller for the difference to be negative?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-8-q02",
+      "topicId": "stats-4-8",
+      "concept": "claim",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Which 95% interval for μ₁ − μ₂ gives convincing evidence of a difference?",
+      "choices": [
+        "(−3.1, 0.4)",
+        "(−0.2, 6.5)",
+        "(−5.0, 5.0)",
+        "(1.3, 7.9)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "0 is not in the interval, so “no difference” is not plausible.",
+      "choiceExplanations": [
+        "It goes from negative to positive.",
+        "It contains 0.",
+        "Its center is 0.",
+        "0 is not in the interval, so “no difference” is not plausible."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for the one that leaves out 0.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-8-q03",
+      "topicId": "stats-4-8",
+      "concept": "interpret",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "What must an interpretation of an interval for μ₁ − μ₂ include?",
+      "choices": [
+        "The two populations and the variable, in context",
+        "The name of the calculator and the menu that was used",
+        "The values of s₁ and s₂",
+        "The size of each sample and how it was taken"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For example, “the difference in mean height (boys − girls) for all students at the school.”",
+      "choiceExplanations": [
+        "For example, “the difference in mean height (boys − girls) for all students at the school.”",
+        "This is never needed.",
+        "These are used in the calculation only.",
+        "This is useful but is not a part of the interpretation."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What would a reader need to know what the numbers are about?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-8-q04",
+      "topicId": "stats-4-8",
+      "concept": "claim",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A 95% interval for the difference in mean test score, new method − old method, is (−1.5, 8.2). A salesperson says, “The interval is mostly positive, so the new method is better.” What is the best reply?",
+      "choices": [
+        "He is right, since 8.2 is much greater than 1.5 is",
+        "He is right, since the middle is positive",
+        "He is wrong, since 0 is a plausible difference",
+        "He is wrong, since the interval is too narrow"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The interval contains 0, so there is not convincing evidence of a difference.",
+      "choiceExplanations": [
+        "Size does not decide it.",
+        "The middle is only the estimate.",
+        "The interval contains 0, so there is not convincing evidence of a difference.",
+        "It is wide."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Is 0 inside or outside?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-8-q05",
+      "topicId": "stats-4-8",
+      "concept": "claim",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A 95% interval for the difference in mean weight loss, plan A − plan B, is (0.4, 1.1) pounds. A magazine writes, “Plan A is FAR better.” What is the best comment?",
+      "choices": [
+        "The headline is right, since 0 is not in the interval",
+        "The headline is wrong, since the plans are equal",
+        "The headline is right, since 1.1 is more than twice 0.4",
+        "Plan A does better on average, but by about a pound at most"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The evidence for a difference is convincing. Its size is small.",
+      "choiceExplanations": [
+        "This shows a difference and not a large one.",
+        "0 is not plausible.",
+        "These are the ends of the interval.",
+        "The evidence for a difference is convincing. Its size is small."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Separate “Is there a difference?” from “How large is it?”",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-8-q06",
+      "topicId": "stats-4-8",
+      "concept": "cause",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A random sample of coffee drinkers and one of tea drinkers give an interval for the difference in mean stress that is entirely above 0. May we say that coffee causes stress?",
+      "choices": [
+        "Yes, because 0 is not in the interval",
+        "No, because no one assigned people to coffee or tea",
+        "No, because the interval might be wrong",
+        "Yes, because the samples were random"
+      ],
+      "correctAnswer": 1,
+      "explanation": "People who choose coffee may differ in other ways, such as working longer hours.",
+      "choiceExplanations": [
+        "This shows a difference and not its cause.",
+        "People who choose coffee may differ in other ways, such as working longer hours.",
+        "This is always true and is not the main reason.",
+        "This allows us to speak about the populations."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What kind of study allows a claim about cause?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-8-q07",
+      "topicId": "stats-4-8",
+      "concept": "interpret",
+      "difficulty": "hard",
+      "skill": "collect-data",
+      "prompt": "An interval for μ₁ − μ₂ is (3, 9). What is the interval for μ₂ − μ₁ from the same data?",
+      "choices": [
+        "(3, 9)",
+        "(−3, 9)",
+        "(−9, −3)",
+        "(1/9, 1/3)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Reverse the signs, and then write the smaller number first.",
+      "choiceExplanations": [
+        "Changing the order changes the signs.",
+        "Both ends change sign.",
+        "Reverse the signs, and then write the smaller number first.",
+        "These are reciprocals."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "If A is 3 to 9 more than B, how does B compare with A?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-4-8-q08",
+      "topicId": "stats-4-8",
+      "concept": "claim",
+      "difficulty": "hard",
+      "skill": "collect-data",
+      "prompt": "A 90% interval for μ₁ − μ₂ is (0.2, 5.8). What do we know about the 95% interval from the same data?",
+      "choices": [
+        "It is wider, and it might contain 0",
+        "It is narrower, and it does not contain 0",
+        "It has a different center",
+        "It cannot contain 0, since the 90% interval does not"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The lower limit of 0.2 is close to 0, and the 95% interval stretches farther in both directions.",
+      "choiceExplanations": [
+        "The lower limit of 0.2 is close to 0, and the 95% interval stretches farther in both directions.",
+        "More confidence gives a wider interval.",
+        "The center does not change.",
+        "A wider interval may reach 0."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Does the interval grow or shrink? How close is 0?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-4-8-quick",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-8",
+      "title": "Topic 4.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-4-8-q01",
+        "stats-4-8-q02",
+        "stats-4-8-q03"
+      ]
+    },
+    {
+      "id": "stats-4-8-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-8",
+      "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-4-8-q04",
+        "stats-4-8-q05",
+        "stats-4-8-q06",
+        "stats-4-8-q07",
+        "stats-4-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "interpret": {
+      "id": "interpret",
+      "title": "Read the signs",
+      "section": "interpret",
+      "topicId": "stats-4-8"
+    },
+    "claim": {
+      "id": "claim",
+      "title": "Where is zero?",
+      "section": "claim",
+      "topicId": "stats-4-8"
+    },
+    "cause": {
+      "id": "cause",
+      "title": "What may you say about cause?",
+      "section": "cause",
+      "topicId": "stats-4-8"
+    }
+  },
+  "assets": {}
+}

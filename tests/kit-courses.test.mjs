@@ -12,7 +12,7 @@ const writing = async (folder, unit) =>
 const UNITS = {
   bio: { folder: "ap-biology", topics: { 1: 7, 2: 10, 3: 5, 4: 6 } },
   gov: { folder: "ap-us-government", topics: { 1: 9, 2: 15, 3: 13, 4: 10, 5: 13 } },
-  stats: { folder: "ap-statistics", topics: { 1: 13, 2: 12, 3: 15 } },
+  stats: { folder: "ap-statistics", topics: { 1: 13, 2: 12, 3: 15, 4: 10 } },
   hug: { folder: "ap-human-geography", topics: { 1: 7, 2: 12, 3: 8 } },
   lang: { folder: "ap-english-language", topics: { 1: 3, 2: 3, 3: 4, 4: 4 } },
   lit: { folder: "ap-english-literature", topics: { 1: 5, 2: 6, 3: 5 } },
@@ -108,6 +108,18 @@ const KEYS = {
   "stats-3-15-q01": (120 * 60) / 200,
   "stats-3-15-q02": (2 - 1) * (3 - 1),
   "stats-3-15-q03": (24 - 16) ** 2 / 16,
+  "stats-4-1-q01": 24 / Math.sqrt(36),
+  "stats-4-1-q04": 25 * (6 / 3) ** 2,
+  "stats-4-2-q02": 25 - 1,
+  "stats-4-2-q04": 6 / Math.sqrt(16),
+  "stats-4-3-q06": 8 / Math.sqrt(160 / 40),
+  "stats-4-3-q08": 200 * 0.1,
+  "stats-4-5-q06": 2 * 0.028,
+  "stats-4-6-q01": 70 - 64,
+  "stats-4-7-q02": 24.5 - 21,
+  "stats-4-7-q04": Math.sqrt(144 / 36 + 225 / 45),
+  "stats-4-10-q01": 6 / 2.4,
+  "stats-4-10-q04": 5 / Math.sqrt(100 / 50 + 100 / 50),
 };
 
 // Keys that are rounded in the choices.
@@ -123,6 +135,10 @@ const ROUNDED = {
   "stats-3-2-q05": 0.02275,
   "stats-3-3-q04": 1.96 * Math.sqrt(0.25 / 400),
   "stats-3-7-q08": 0.00135,
+  "stats-4-1-q06": 0.02275,
+  "stats-4-5-q01": 2 / (9 / 6),
+  "stats-4-6-q04": Math.sqrt(36 / 36 + 64 / 64),
+  "stats-4-6-q05": 0.02275,
 };
 
 test("calculated keys agree with an independent calculation", async () => {

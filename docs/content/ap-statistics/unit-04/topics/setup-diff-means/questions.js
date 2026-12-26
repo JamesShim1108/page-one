@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("4.9", [
+  question(
+    "procedure",
+    2,
+    "easy",
+    "A farmer assigns two fertilizers at random to 60 plots, 30 each, and compares the mean harvest. Which test fits?",
+    [
+      ["A one-sample t-test for a mean difference", "The plots are not paired."],
+      ["A two-sample t-test for a difference in means", null],
+      [
+        "A two-sample z-test for a difference in proportions",
+        "Harvest is a number and not a yes or no.",
+      ],
+      ["A chi-square test for homogeneity", "This is for categorical data."],
+    ],
+    "A",
+    "There are two independent groups and one quantitative variable.",
+    "Two groups, and a number for each plot.",
+  ),
+  question(
+    "hypotheses",
+    2,
+    "easy",
+    "What is the null hypothesis for a two-sample t-test?",
+    [
+      ["x̄₁ − x̄₂ = 0", "Hypotheses are about population means."],
+      ["μ₁ − μ₂ > 0", "This is an alternative."],
+      ["μ₁ ≠ μ₂", "This is an alternative too."],
+      ["μ₁ − μ₂ = 0", null],
+    ],
+    "C",
+    "It says that there is no difference between the population means. You may also write μ₁ = μ₂.",
+    "What does “null” suggest about the difference?",
+  ),
+  question(
+    "hypotheses",
+    2,
+    "easy",
+    "A coach believes that players who sleep more than 8 hours jump higher, on average, than those who sleep less. Let μ₁ be the mean for those who sleep more. What is the alternative?",
+    [
+      ["μ₁ > μ₂", null],
+      ["μ₁ = μ₂", "This says that sleep makes no difference."],
+      ["μ₁ ≠ μ₂", "The coach names a direction."],
+      ["μ₁ < μ₂", "This is the reverse of what the coach believes."],
+    ],
+    "B",
+    "The belief to be tested is that the first mean is higher.",
+    "Turn the coach’s sentence into symbols.",
+  ),
+  question(
+    "conditions",
+    4,
+    "medium",
+    "Independent random samples of 25 and 60 are taken from two large cities. The sample of 25 has an outlier far from the other values. What is the problem?",
+    [
+      ["The samples have different sizes", "This is allowed."],
+      [
+        "The cities are too large for a sample",
+        "A large population makes the 10% check easy.",
+      ],
+      ["A sample under 30 should have no strong outliers", null],
+      [
+        "There is no problem, since 25 + 60 is more than 30",
+        "Each sample is checked by itself.",
+      ],
+    ],
+    "A",
+    "With only 25 values, the outlier could have a large effect on the mean, and a t-test might mislead.",
+    "Which of the two samples needs a look at its graph?",
+  ),
+  question(
+    "procedure",
+    2,
+    "medium",
+    "Which question calls for a two-sample t-test?",
+    [
+      ["Do more than half of all teens own a bicycle?", "This is about one proportion."],
+      [
+        "Is there an association between grade level and favorite sport?",
+        "This is about two categorical variables.",
+      ],
+      [
+        "Did the same 30 runners get faster after a month of training?",
+        "This is paired.",
+      ],
+      ["Do nurses sleep fewer hours on average than teachers do?", null],
+    ],
+    "C",
+    "It compares the means of a quantitative variable for two separate populations.",
+    "Look for two separate groups and a number.",
+  ),
+  question(
+    "parameter",
+    2,
+    "medium",
+    "A test compares the mean screen time of 9th graders and 12th graders in a state. What is the best definition of μ₁?",
+    [
+      ["The mean screen time in the sample of 9th graders", "This is a statistic, x̄₁."],
+      ["The mean daily screen time of all 9th graders in the state", null],
+      ["The number of 9th graders in the state", "This is a count."],
+      ["The screen time of a typical 9th grader", "This is too vague."],
+    ],
+    "D",
+    "Name the measure (mean), the variable, and the population.",
+    "A parameter describes a whole population.",
+  ),
+  question(
+    "conditions",
+    4,
+    "hard",
+    "A researcher uses the first 40 customers at each of two stores on one morning. Which condition is in doubt?",
+    [
+      ["The sample data condition, since 40 is too small", "40 is at least 30."],
+      [
+        "The 10% condition, since stores have few customers",
+        "Most stores serve far more than 400 people.",
+      ],
+      ["Randomization, since the customers were not chosen at random", null],
+      [
+        "None of them, since the samples are equal in size",
+        "Equal sizes are not a condition.",
+      ],
+    ],
+    "A",
+    "People who shop early may differ from others. The result may not apply to all customers.",
+    "How were the customers chosen?",
+  ),
+  question(
+    "parameter",
+    4,
+    "hard",
+    "Volunteers are assigned at random to two apps. A test finds convincing evidence of a difference in mean words learned. To whom may the result be applied with the most confidence?",
+    [
+      ["To people like those who took part", null],
+      [
+        "To no one, since they were volunteers",
+        "Random assignment still gives useful evidence.",
+      ],
+      ["To all volunteers in every study", "These are different people."],
+      [
+        "To all people who want to learn a language",
+        "The volunteers were not a random sample of them.",
+      ],
+    ],
+    "C",
+    "Random assignment supports a claim about cause. Without random sampling, we cannot apply it to everyone.",
+    "Which two kinds of randomness are there, and which one was used?",
+  ),
+]);

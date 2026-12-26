@@ -1,0 +1,613 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-6",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 6,
+    "code": "4.6",
+    "title": "Sampling Distributions for the Difference Between Two Sample Means",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Subtract two means, and the uncertainty in both comes along. It adds up. It never cancels."
+  },
+  "framework": null,
+  "contentRevision": "af98a76116e91095",
+  "questions": [
+    {
+      "id": "stats-4-6-q01",
+      "topicId": "stats-4-6",
+      "concept": "center",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "Population 1 has a mean of 70, and population 2 has a mean of 64. What is the mean of the sampling distribution of x̄₁ − x̄₂?",
+      "choices": [
+        "3",
+        "6",
+        "67",
+        "134"
+      ],
+      "correctAnswer": 1,
+      "explanation": "μ₁ − μ₂ = 70 − 64 = 6.",
+      "choiceExplanations": [
+        "This is half of the difference.",
+        "μ₁ − μ₂ = 70 − 64 = 6.",
+        "This is the average of the two means.",
+        "This adds them."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Subtract in the order that is given.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-6-q02",
+      "topicId": "stats-4-6",
+      "concept": "spread",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "To find the standard deviation of x̄₁ − x̄₂ for independent samples, what do you do with σ₁²/n₁ and σ₂²/n₂?",
+      "choices": [
+        "Subtract them, and then take the square root",
+        "Multiply them, and then take the square root",
+        "Add them, and then divide by 2",
+        "Add them, and then take the square root"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The variation in both samples adds to the variation in the difference.",
+      "choiceExplanations": [
+        "Variances add, even for a difference.",
+        "They are not multiplied.",
+        "This would be an average.",
+        "The variation in both samples adds to the variation in the difference."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Does taking a second sample add uncertainty or remove it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-6-q03",
+      "topicId": "stats-4-6",
+      "concept": "shape",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Two populations are skewed. Which pair of sample sizes allows a normal model for x̄₁ − x̄₂?",
+      "choices": [
+        "40 and 35",
+        "15 and 15",
+        "29 and 5",
+        "10 and 200"
+      ],
+      "correctAnswer": 0,
+      "explanation": "If the populations are not normal, each sample should have at least 30 values.",
+      "choiceExplanations": [
+        "If the populations are not normal, each sample should have at least 30 values.",
+        "Neither one is large enough.",
+        "Neither one reaches 30.",
+        "Both have to be large."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check each sample separately.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-6-q04",
+      "topicId": "stats-4-6",
+      "concept": "spread",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Population 1 has σ₁ = 6, and population 2 has σ₂ = 8. Independent random samples of 36 and 64 are taken. What is the standard deviation of x̄₁ − x̄₂?",
+      "choices": [
+        "0.29",
+        "2",
+        "1.41",
+        "10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "√(36/36 + 64/64) = √2 ≈ 1.41.",
+      "choiceExplanations": [
+        "This adds 6/36 and 8/64.",
+        "This adds 6/√36 and 8/√64.",
+        "√(36/36 + 64/64) = √2 ≈ 1.41.",
+        "This is √(6² + 8²) and forgets the sample sizes."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Square each σ, divide by its n, add, and then take the square root.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-6-q05",
+      "topicId": "stats-4-6",
+      "concept": "use",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "The sampling distribution of x̄₁ − x̄₂ is approximately normal with a mean of 5 and a standard deviation of 2. What is the probability that x̄₁ − x̄₂ is less than 1?",
+      "choices": [
+        "0.309",
+        "0.477",
+        "0.977",
+        "0.023"
+      ],
+      "correctAnswer": 3,
+      "explanation": "z = (1 − 5)/2 = −2, and the area to the left is about 0.023.",
+      "choiceExplanations": [
+        "This is the area to the left of z = −0.5.",
+        "This is the area between 1 and 5.",
+        "This is the area to the right.",
+        "z = (1 − 5)/2 = −2, and the area to the left is about 0.023."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How many standard deviations is 1 below 5?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-6-q06",
+      "topicId": "stats-4-6",
+      "concept": "conditions",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "In an experiment, 50 volunteers are assigned at random to two diets. Which conditions does this design need for the sampling distribution?",
+      "choices": [
+        "Two random samples from the population",
+        "Only that the treatments were assigned at random",
+        "Two groups with the same mean",
+        "Samples of less than 10% of all people"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For an experiment, random assignment meets the randomization condition, and no 10% check is needed.",
+      "choiceExplanations": [
+        "Experiments often use volunteers.",
+        "For an experiment, random assignment meets the randomization condition, and no 10% check is needed.",
+        "This is what the study asks about.",
+        "This is for sampling without replacement."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Were people sampled, or were treatments assigned?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-6-q07",
+      "topicId": "stats-4-6",
+      "concept": "use",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "For two brands of tires, μ₁ − μ₂ = 0. Independent random samples give an SD of 500 miles for x̄₁ − x̄₂. A test finds x̄₁ − x̄₂ = 1,600 miles. What does this suggest?",
+      "choices": [
+        "Nothing, since differences vary from sample to sample",
+        "Brand 1 lasts exactly 1,600 miles longer",
+        "It would be rare if the brands were equal",
+        "The samples must have been too small"
+      ],
+      "correctAnswer": 2,
+      "explanation": "1,600 is 3.2 standard deviations from 0. This is the reasoning behind a test.",
+      "choiceExplanations": [
+        "They seldom vary by this much.",
+        "This is an estimate from samples.",
+        "1,600 is 3.2 standard deviations from 0. This is the reasoning behind a test.",
+        "The SD already takes their size into account."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many standard deviations from 0 is 1,600?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-6-q08",
+      "topicId": "stats-4-6",
+      "concept": "conditions",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "A teacher compares the heights of 30 brothers with the heights of their own 30 sisters. Why does the formula for independent samples not apply?",
+      "choices": [
+        "The values come in pairs that are related",
+        "Height is not a quantitative variable",
+        "The two groups have different means",
+        "The samples are far too small for it"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Tall brothers tend to have tall sisters. The samples are not independent, so work with the 30 differences.",
+      "choiceExplanations": [
+        "Tall brothers tend to have tall sisters. The samples are not independent, so work with the 30 differences.",
+        "It is.",
+        "This is allowed.",
+        "Each one has 30 values."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "If you know a brother’s height, do you know something about his sister’s?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-4-6-quick",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-6",
+      "title": "Topic 4.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-4-6-q01",
+        "stats-4-6-q02",
+        "stats-4-6-q03"
+      ]
+    },
+    {
+      "id": "stats-4-6-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-6",
+      "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-4-6-q04",
+        "stats-4-6-q05",
+        "stats-4-6-q06",
+        "stats-4-6-q07",
+        "stats-4-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "center": {
+      "id": "center",
+      "title": "Center",
+      "section": "center",
+      "topicId": "stats-4-6"
+    },
+    "spread": {
+      "id": "spread",
+      "title": "Spread",
+      "section": "spread",
+      "topicId": "stats-4-6"
+    },
+    "shape": {
+      "id": "shape",
+      "title": "Shape",
+      "section": "shape",
+      "topicId": "stats-4-6"
+    },
+    "conditions": {
+      "id": "conditions",
+      "title": "Conditions",
+      "section": "conditions",
+      "topicId": "stats-4-6"
+    },
+    "use": {
+      "id": "use",
+      "title": "How unusual is it?",
+      "section": "use",
+      "topicId": "stats-4-6"
+    }
+  },
+  "assets": {}
+}
